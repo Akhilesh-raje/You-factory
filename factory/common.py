@@ -94,25 +94,38 @@ def _repair_json(text):
 
 
 def _patch_stray_quotes(text, max_fixes=300):
-    """The weaker free models sometimes write a narration string containing its own,
-    un-escaped double quote (he called it "freedom") which ends the JSON string early.
-    json then reports "Expecting ',' / ':' delimiter" right at that quote. Escaping it
-    and re-parsing, repeated, recovers almost all of these without guessing at content."""
+    """Fixes two things the weaker free model does, one JSONDecodeError at a time, each time
+    re-parsing to find the next one:
+    1. a narration string containing its own un-escaped double quote (he called it "freedom"),
+       which ends the JSON string early - json reports "Expecting ',' / ':' delimiter" right at
+       that quote; escaping it recovers almost all of these without guessing at content.
+    2. a trailing comma before a closing bracket ({"a":1,} or [1,2,]) - json reports "Expecting
+       property name enclosed in double quotes" (object) or "Expecting value" (array) right
+       after the comma; dropping that one comma is always a safe, meaning-preserving fix."""
     for _ in range(max_fixes):
         try:
             return json.loads(text, strict=False)
         except json.JSONDecodeError as e:
             # json reports the position of the next real token; walk back over whitespace
-            # to the thing right before it, which is the stray quote that closed the
-            # string early (the parser was happy with everything up to and including it).
+            # to the thing right before it, which is the stray quote/comma that caused this
+            # (the parser was happy with everything up to and including it).
             q = e.pos - 1
             while q >= 0 and text[q] in " \t\n\r":
                 q -= 1
             if "delimiter" in e.msg and q >= 0 and text[q] == '"':
                 text = text[:q] + '\\"' + text[q + 1:]
                 continue
+            # Trailing comma before a closing bracket: older json (3.12, what CI runs) reports
+            # it as "Expecting property name enclosed in double quotes" / "Expecting value" with
+            # e.pos AFTER the comma (so the walk-back above lands on it, at q); newer json (3.13+)
+            # reports "Illegal trailing comma ..." with e.pos AT the comma itself. Check both spots.
+            if "property name" in e.msg or "Expecting value" in e.msg or "trailing comma" in e.msg:
+                p = e.pos if 0 <= e.pos < len(text) and text[e.pos] == "," else q
+                if p >= 0 and p < len(text) and text[p] == ",":
+                    text = text[:p] + text[p + 1:]
+                    continue
             raise
-    raise json.JSONDecodeError("too many stray quotes to patch", text, 0)
+    raise json.JSONDecodeError("too many stray quotes/commas to patch", text, 0)
 
 
 def _parse_json(text):
