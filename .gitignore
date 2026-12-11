@@ -1,0 +1,13 @@
+node_modules
+.venv-tts
+out
+public/audio
+public/maps
+public/images
+public/shorts
+assets/*.jpg
+assets/music
+.DS_Store
+secrets
+__pycache__
+factory/state/today_topic.json

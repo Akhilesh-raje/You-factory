@@ -1,0 +1,55 @@
+{
+ "channel": "Polo",
+ "handle": "@PoloHistory",
+ "contact_email": "CHANGE-ME@example.com",
+ "niche": "World history and geography told with animated maps: empires, rulers, wars, trade routes, lost cities, borders, and why countries today are rich, poor or shaped the way they are. Every continent and era; mix famous topics with surprising, little-known ones. Map-driven explainers for a global English-speaking audience.",
+ "seed_ideas": [
+  "Mansa Musa: the richest man who ever lived",
+  "Why the Mongol Empire collapsed so fast",
+  "How Venice got rich with no land",
+  "Why Russia is so big",
+  "The Silk Road: what really moved on it",
+  "Why Ethiopia was never colonized",
+  "How Britain ruled India with so few people",
+  "Why Australia's population lives on the coast",
+  "The Inca road system",
+  "Why Constantinople fell in 1453",
+  "How tiny Portugal built a global empire",
+  "Why Switzerland stayed neutral",
+  "The Khmer Empire and Angkor",
+  "Why Egypt lives on 5% of its land"
+ ],
+ "audience_tz": "America/New_York",
+ "publish_hour_local": 10,
+ "short_offsets_hours": [
+  -4,
+  -2,
+  3
+ ],
+ "youtube_api_audited": false,
+ "voice": "bm_george",
+ "voice_speed": 1.1,
+ "target_words": [
+  1100,
+  1450
+ ],
+ "short_words": [
+  45,
+  85
+ ],
+ "min_views_for_demand": 300000,
+ "topic_candidates_per_day": 10,
+ "topics_to_score_per_day": 6,
+ "llm": {
+  "gemini_models": [
+   "gemini-flash-latest",
+   "gemini-flash-lite-latest"
+  ],
+  "openrouter_models": [
+   "deepseek/deepseek-chat-v3.1:free",
+   "meta-llama/llama-3.3-70b-instruct:free"
+  ]
+ },
+ "keep_days_in_repo": 0,
+ "drive_folder": "Polo-Factory"
+}

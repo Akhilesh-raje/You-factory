@@ -1,0 +1,103 @@
+{
+ "title": "MANSA MUSA: / PILGRIMAGE OF GOLD",
+ "shortTitle": [
+  "MANSA MUSA:",
+  "PILGRIMAGE OF GOLD"
+ ],
+ "localVoice": "bm_george",
+ "localSpeed": 1.0,
+ "captions": false,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep001/mansa_musa_crop.jpg",
+   "caption": "Mansa Musa",
+   "sub": "Catalan Atlas, 1375",
+   "old": true,
+   "fit": "contain",
+   "narration": "In 1324, the ruler of Mali set out on a pilgrimage to Mecca that made his kingdom famous across the medieval world.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mali",
+    "Mauritania",
+    "Algeria",
+    "Egypt",
+    "Saudi Arabia"
+   ],
+   "highlight": [
+    "Mali"
+   ],
+   "color": "#d4a843",
+   "margin": 0.28,
+   "mapScale": 1.0,
+   "bg": "images/ep001/sahara_caravan.jpg",
+   "caption": "MALI · 1324",
+   "routes": [
+    {
+     "cue": "cairo",
+     "path": [
+      [
+       -9.0,
+       12.5
+      ],
+      [
+       -3.0,
+       16.8
+      ],
+      [
+       31.2,
+       30.0
+      ],
+      [
+       39.8,
+       21.4
+      ]
+     ],
+     "label": "Cairo & Mecca"
+    }
+   ],
+   "narration": "His enormous entourage crossed the Sahara and passed through Cairo, where chroniclers wrote of his extraordinary generosity with gold.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep001/mansa_musa_atlas.jpg",
+   "caption": "The Catalan Atlas",
+   "sub": "drawn in 1375",
+   "old": true,
+   "move": "in",
+   "narration": "Half a century later, European mapmakers placed him on the Catalan Atlas holding gold, turning Mali into a legend of wealth.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep001/timbuktu_manuscript.jpg",
+   "caption": "Timbuktu",
+   "sub": "centre of astronomy & law",
+   "move": "in",
+   "narration": "Yet Mali was more than gold. Its city of Timbuktu became a renowned centre of manuscripts, mosques, and scholarship.",
+   "shots": [
+    {
+     "cue": "mosques",
+     "type": "photo",
+     "src": "images/ep001/sankore.jpg",
+     "caption": "Sankore Mosque",
+     "sub": "Timbuktu, Mali",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "WHO WERE AFRICA'S OTHER EMPIRES?",
+   "by": "Full Episode on Empires of Africa",
+   "bg": "images/ep001/africa_space.jpg",
+   "narration": "And Mali was just one of Africa's great precolonial civilizations. Watch the full episode to explore all nine.",
+   "shots": []
+  }
+ ]
+}

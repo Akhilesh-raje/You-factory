@@ -1,0 +1,238 @@
+"""Research + write one episode with the free LLM, fact-check it, repair it, and download its photos.
+
+  python factory/write_episode.py <name>      (reads factory/state/today_topic.json)
+
+Writes episode/<name>.json, episode/vshorts/<name>-s1..3.json, public/images/<name>/*.jpg + credits.json,
+factory/state/<name>.meta.json (title, description, tags, thumbnail text/photo, shorts titles).
+"""
+import json, re, sys, time
+from common import CFG, FACTORY, ROOT, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text
+from quality_gate import repair_episode, repair_short, GateError
+
+PALETTE = ["#d4a843", "#b83227", "#2b8a57", "#2457a6", "#a66d2e", "#7a4ea3"]
+
+SYSTEM = """You write scripts for a faceless YouTube history channel that uses animated satellite maps and real
+archival photos. Style: clear, gripping, accurate. Short sentences, one idea each, written for a curious 14-year-old.
+Every number is concrete and rounded, with "about" where sources differ. Only state facts that appear in the
+RESEARCH text you are given. Never invent quotes. Output strictly valid JSON matching the schema."""
+
+_P = ROOT / "akhilesh.md"
+if _P.exists():  # the creator's voice: SYSTEM gets the channel-voice part only
+    _t = _P.read_text(encoding="utf-8")
+    _v = _t.split("## Channel voice", 1)[-1].split("\n## ", 1)[0] if "## Channel voice" in _t else ""
+    if _v.strip():
+        SYSTEM += "\n\nWrite in this creator's voice:\n" + _v.strip()
+
+
+def visual_schema(photo_keys):
+    return f"""A visual is one of:
+ {{"type":"photo","key":<one of the PHOTO keys>,"caption":"2-5 words","sub":"date or place"}}
+ {{"type":"map","focus":["modern country names that frame the area"],"highlight":["countries to colour"],"label":"2-5 WORDS"}}
+ {{"type":"compare","title":"short","a":{{"label":"..","value":"~$1,700"}},"b":{{"label":"..","value":"~$11,000"}}}}
+ {{"type":"bars","title":"short","sub":"unit, year","items":[{{"label":"..","value":12.5}}, ...2-4 items]}}
+PHOTO keys you may use (each at most twice in the whole video, never twice in a row): {json.dumps(photo_keys)}"""
+
+
+def research(topic):
+    wiki = topic.get("wiki") or []
+    if not wiki:
+        r = http("https://en.wikipedia.org/w/api.php?action=opensearch&limit=3&format=json&search=" + __import__("urllib.parse").parse.quote(topic["topic"]))
+        wiki = r[1]
+    text = wiki_text(wiki)
+    if len(text) < 3000:
+        raise SystemExit(f"Not enough Wikipedia material for {topic['topic']!r} ({len(text)} chars)")
+    files = wiki_images(wiki)
+    q = llm_json(f"""Topic: {topic['topic']}. Give 5 short Wikimedia Commons search queries for real historical
+photos, paintings, artefacts, maps and places in this story (people, cities, objects). JSON: {{"queries":[...]}}""", temperature=0.4)
+    for s in q.get("queries", [])[:5]:
+        files += commons_search(s, 10)
+        time.sleep(1)
+    info = commons_info(files)
+    photos = {}
+    for t, m in info.items():
+        k = slug(re.sub(r"\.[a-z]+$", "", m["file"]), 28)
+        if k not in photos:
+            photos[k] = m
+        if len(photos) >= 40:
+            break
+    if len(photos) < 8:
+        raise SystemExit(f"Only {len(photos)} free-licence photos found; topic too thin")
+    log(f"research: {len(text):,} chars from {wiki}, {len(photos)} photos")
+    return wiki, text, photos
+
+
+def write(topic, text, photos):
+    lo, hi = CFG["target_words"]
+    keys = {k: f"{v['desc'] or v['file']} ({v['date']})"[:110] for k, v in photos.items()}
+    prompt = f"""TOPIC: {topic['topic']}
+ANGLE: {topic.get('angle') or 'answer the obvious question a viewer has about this topic'}
+WORKING TITLE: {topic.get('title', '')}
+
+RESEARCH (the only facts you may use):
+{text}
+
+PHOTOS available (key: description):
+{json.dumps(keys, ensure_ascii=False, indent=0)}
+
+Write the video. Rules:
+- {lo}-{hi} words of narration in total, 5-7 chapters. Chapter 1 opens with a hook that states the surprising payoff
+  in the first 2 sentences (no "In this video"). The last chapter answers the question clearly, then asks viewers a
+  question for the comments and says: "Subscribe to {CFG['channel']} for a new story every day."
+- Each scene = 25-60 words of narration + its first visual + 1-3 extra shots. Every shot has a "cue": ONE word that
+  appears in that scene's narration AFTER the previous cue and is not said earlier in the scene.
+- New visual every 4-6 seconds (about every 12-15 words). At least 12 different photos and 6 maps overall.
+- Maps: use modern country names (e.g. "Dem. Rep. Congo", "Central African Rep.", "S. Sudan", "Côte d'Ivoire",
+  "United Kingdom"). Do not put France, Netherlands, USA, Russia, Chile, Denmark or Norway in focus.
+- Also write 3 YouTube Shorts (each {CFG['short_words'][0]}-{CFG['short_words'][1]} words, 3-5 scenes). Each Short = one
+  surprising fact from the research. First sentence = the payoff. Short visuals: photo, map, or
+  {{"type":"stat","value":"120,000","label":"short label"}} or {{"type":"text","text":"short statement"}}.
+{visual_schema(list(photos))}
+
+Return JSON:
+{{"title":"<= 65 chars, 1-2 KEY WORDS in caps, honest", "thumbnail_text":"2-4 words, caps", "thumbnail_photo":"photo key",
+ "description":"2 short paragraphs, no chapters, no hashtags", "tags":["12-16 search phrases"], "hashtags":["3-5"],
+ "chapters":[{{"title":"chapter name, 2-5 words","date":"era tag e.g. 1324 or 11TH CENTURY",
+   "scenes":[{{"narration":"...","visual":{{...}},"shots":[{{"cue":"word","visual":{{...}}}}]}}]}}],
+ "shorts":[{{"title_line1":"MAX 18 CHARS","title_line2":"MAX 22 CHARS","yt_title":"<= 55 chars",
+   "scenes":[{{"narration":"...","visual":{{...}}}}]}}]}}"""
+    return llm_json(prompt, SYSTEM, max_tokens=24000)
+
+
+def fact_check(ep, text):
+    sents = []
+    for ch in ep["chapters"]:
+        for sc in ch["scenes"]:
+            sents += [s for s in re.split(r"(?<=[.!?])\s+", sc["narration"]) if re.search(r"\d", s)]
+    for sh in ep["shorts"]:
+        for sc in sh["scenes"]:
+            sents += [s for s in re.split(r"(?<=[.!?])\s+", sc["narration"]) if re.search(r"\d", s)]
+    if not sents:
+        return ep, []
+    r = llm_json(f"""RESEARCH:\n{text}\n\nCheck each sentence below against the RESEARCH only. For any sentence whose
+number, date or claim is wrong or not supported, give a corrected sentence that IS supported (keep it the same length
+and keep its key words; use "about" for uncertain numbers). JSON: {{"fixes":[{{"old":"exact sentence","new":"fixed sentence"}}]}}
+Only list sentences that need a fix.\n\nSENTENCES:\n""" + "\n".join(f"- {s}" for s in sents), temperature=0.1)
+    fixes = [f for f in r.get("fixes", []) if f.get("old") and f.get("new") and f["old"] != f["new"]]
+    blob = json.dumps(ep, ensure_ascii=False)
+    applied = []
+    for f in fixes:
+        o, n = json.dumps(f["old"], ensure_ascii=False)[1:-1], json.dumps(f["new"], ensure_ascii=False)[1:-1]
+        if o in blob:
+            blob = blob.replace(o, n); applied.append(f)
+    log(f"fact-check: {len(sents)} numeric sentences, {len(applied)} corrected")
+    return json.loads(blob), applied
+
+
+def to_visual(v, name, photos, i, long_form=True):
+    t = v.get("type")
+    if t == "photo" and v.get("key") in photos:
+        m = photos[v["key"]]
+        d = {"type": "image" if long_form else "photo", "src": f"images/{name}/{v['key']}.jpg",
+             "caption": v.get("caption", "")[:40], "sub": v.get("sub", "")[:40], "move": ["in", "left", "out", "right"][i % 4]}
+        if m["h"] > m["w"] * 0.9:
+            d["fit"] = "contain"
+        if re.search(r"1[0-8]\d\d|engraving|painting|drawing|manuscript", (m["desc"] + m["date"]).lower()):
+            d["old"] = True
+        return d
+    if t == "map":
+        d = {"type": "map", "focus": v.get("focus") or v.get("highlight") or [], "highlight": v.get("highlight") or [],
+             "color": PALETTE[i % len(PALETTE)], "guide": False, "margin": 0.25}
+        if v.get("label"):
+            d["label" if long_form else "caption"] = v["label"][:40].upper()
+        return d
+    if t == "compare" and long_form:
+        a, b = v.get("a", {}), v.get("b", {})
+        return {"type": "info", "kind": "compare", "title": v.get("title", "")[:40],
+                "items": [{"label": a.get("label", ""), "value": str(a.get("value", "")), "sub": "approx.", "color": PALETTE[1]},
+                          {"label": b.get("label", ""), "value": str(b.get("value", "")), "sub": "approx.", "color": PALETTE[2]}]}
+    if t == "bars" and long_form:
+        items = [{"label": x.get("label", ""), "value": float(re.sub(r"[^\d.]", "", str(x.get("value", 0))) or 0),
+                  "color": PALETTE[k % len(PALETTE)]} for k, x in enumerate(v.get("items", [])[:4])]
+        return {"type": "info", "kind": "bars", "title": v.get("title", "")[:40], "sub": v.get("sub", "")[:40], "items": items}
+    if t == "stat" and not long_form:
+        return {"type": "stat", "value": str(v.get("value", ""))[:12], "label": v.get("label", "")[:30]}
+    if t == "text" and not long_form:
+        return {"type": "text", "text": v.get("text", "")[:90]}
+    return None  # unknown -> the gate swaps in a photo
+
+
+def convert(ep, name, photos):
+    scenes, n = [], 0
+    for ch in ep["chapters"]:
+        scenes.append({"type": "title", "text": ch["title"].upper()[:40], "narration": "", "hold": 2})
+        for sc in ch["scenes"]:
+            first = to_visual(sc.get("visual", {}), name, photos, n) or {"type": "image"}
+            n += 1
+            shots = []
+            for sh in sc.get("shots", []):
+                vis = to_visual(sh.get("visual", {}), name, photos, n) or {"type": "image"}
+                n += 1
+                shots.append({"cue": str(sh.get("cue", "")).lower(), **vis})
+            scenes.append({**first, "date": ch.get("date", "")[:20].upper(), "narration": sc["narration"].strip(), "shots": shots})
+    meta = {"title": ep["title"], "localVoice": CFG["voice"], "localSpeed": CFG["voice_speed"], "captions": False, "guide": False}
+    shorts = []
+    for k, sh in enumerate(ep.get("shorts", [])[:3], 1):
+        ss = []
+        for j, sc in enumerate(sh["scenes"]):
+            vis = to_visual(sc.get("visual", {}), name, photos, j, long_form=False) or {"type": "photo"}
+            ss.append({**vis, "narration": sc["narration"].strip(), "shots": []})
+        l1, l2 = sh.get("title_line1", "")[:18].upper(), sh.get("title_line2", "")[:22].upper()
+        shorts.append({"id": f"{name}-s{k}", "title": f"{l1} / {l2}", "shortTitle": [l1, l2], "localVoice": CFG["voice"],
+                       "localSpeed": CFG["voice_speed"], "captions": False, "guide": False, "scenes": ss,
+                       "yt_title": sh.get("yt_title", f"{l1} {l2}")[:55]})
+    return {**meta, "scenes": scenes}, shorts
+
+
+def download(name, photos, used):
+    out = ROOT / "public" / "images" / name
+    out.mkdir(parents=True, exist_ok=True)
+    credits = {}
+    for k in sorted(used):
+        m = photos[k]
+        p = out / f"{k}.jpg"
+        if not p.exists():
+            p.write_bytes(http(m["url"], raw=True, timeout=180))
+            time.sleep(1.5)
+        credits[k] = {"file": m["file"], "artist": m["artist"], "license": m["license"]}
+    (out / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1), encoding="utf-8")
+    log(f"downloaded {len(used)} photos")
+
+
+def main(name):
+    topic = json.loads((FACTORY / "state" / "today_topic.json").read_text(encoding="utf-8"))
+    wiki, text, photos = research(topic)
+    for attempt in (1, 2):
+        try:
+            raw = write(topic, text, photos)
+            raw, fixes = fact_check(raw, text)
+            episode, shorts = convert(raw, name, photos)
+            episode, used, notes = repair_episode(episode, name, photos)
+            shorts = [repair_short(s, name, photos, used) for s in shorts]
+            break
+        except (GateError, KeyError, TypeError, ValueError) as e:
+            log(f"attempt {attempt} rejected: {e}")
+            if attempt == 2:
+                raise
+    for s in shorts:
+        used |= {re.search(r"images/[^/]+/([^.]+)\.jpg", json.dumps(sc)).group(1)
+                 for sc in s["scenes"] if re.search(r"images/[^/]+/([^.]+)\.jpg", json.dumps(sc))}
+    download(name, photos, used)
+    (ROOT / "episode" / "vshorts").mkdir(parents=True, exist_ok=True)
+    (ROOT / "episode" / f"{name}.json").write_text(json.dumps(episode, ensure_ascii=False, indent=1), encoding="utf-8")
+    for s in shorts:
+        yt_title = s.pop("yt_title")
+        (ROOT / "episode" / "vshorts" / f"{s.pop('id')}.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
+        s["yt_title"] = yt_title
+    thumb = raw.get("thumbnail_photo") if raw.get("thumbnail_photo") in used else sorted(used)[0]
+    meta = {"topic": topic, "wiki": wiki, "title": raw["title"][:95], "description": raw.get("description", ""),
+            "tags": raw.get("tags", [])[:16], "hashtags": raw.get("hashtags", [])[:5],
+            "thumbnail_text": raw.get("thumbnail_text", raw["title"])[:30], "thumbnail_photo": thumb,
+            "shorts": [{"id": f"{name}-s{k}", "yt_title": s["yt_title"]} for k, s in enumerate(shorts, 1)],
+            "fact_fixes": fixes, "gate_notes": notes}
+    (FACTORY / "state" / f"{name}.meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    words = sum(len(s.get("narration", "").split()) for s in episode["scenes"])
+    log(f"WROTE {name}: {meta['title']!r}, {len(episode['scenes'])} scenes, {words} words, {len(shorts)} shorts")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

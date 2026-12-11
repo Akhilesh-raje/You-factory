@@ -1,0 +1,159 @@
+"""Shared helpers for the YTT factory: config, state, HTTP, the free LLM (Gemini -> OpenRouter fallback),
+Wikipedia and Wikimedia Commons. Standard library only."""
+import json, os, pathlib, re, time, urllib.parse, urllib.request, urllib.error
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent          # the video project (empires-of-africa)
+FACTORY = pathlib.Path(__file__).resolve().parent
+CFG = json.loads((FACTORY / "config.json").read_text(encoding="utf-8"))
+STATE_F = FACTORY / "state" / "published.json"
+
+
+def log(msg):
+    print(f"[factory {time.strftime('%H:%M:%S')}] {msg}", flush=True)
+
+
+def state():
+    return json.loads(STATE_F.read_text(encoding="utf-8")) if STATE_F.exists() else []
+
+
+def save_state(s):
+    STATE_F.parent.mkdir(parents=True, exist_ok=True)
+    STATE_F.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+UA = {"User-Agent": f"YTTFactory/1.0 (educational history videos; {CFG.get('contact_email', 'no-email')})"}
+
+
+def http(url, data=None, headers=None, timeout=120, raw=False, tries=6):
+    h = {**UA, **(headers or {})}
+    body = json.dumps(data).encode() if isinstance(data, (dict, list)) else data
+    if body is not None:
+        h.setdefault("Content-Type", "application/json")
+    for i in range(tries):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h), timeout=timeout).read()
+            return r if raw else json.loads(r)
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and i < tries - 1:
+                time.sleep(min(90, 10 * (i + 1)))
+                continue
+            raise RuntimeError(f"HTTP {e.code} for {url.split('?')[0]}: {e.read()[:300]!r}")
+        except (urllib.error.URLError, TimeoutError) as e:
+            if i < tries - 1:
+                time.sleep(10 * (i + 1)); continue
+            raise RuntimeError(f"network error for {url.split('?')[0]}: {e}")
+
+
+# ---------------------------------------------------------------- LLM
+def _parse_json(text):
+    text = text.strip()
+    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        a, b = min([i for i in (text.find("{"), text.find("[")) if i >= 0] or [0]), max(text.rfind("}"), text.rfind("]"))
+        return json.loads(text[a:b + 1])
+
+
+def llm_json(prompt, system="", max_tokens=16000, temperature=0.7):
+    """Ask the free models for JSON. Tries each Gemini model in config, then OpenRouter free models."""
+    errors = []
+    gkey = os.environ.get("GEMINI_API_KEY")
+    for model in CFG["llm"]["gemini_models"] if gkey else []:
+        try:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={gkey}"
+            body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                    "generationConfig": {"responseMimeType": "application/json", "temperature": temperature,
+                                         "maxOutputTokens": max_tokens}}
+            if system:
+                body["systemInstruction"] = {"parts": [{"text": system}]}
+            r = http(url, body, timeout=300, tries=3)
+            text = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
+            log(f"LLM ok: gemini/{model}")
+            return _parse_json(text)
+        except Exception as e:  # noqa: BLE001  try the next model
+            errors.append(f"gemini/{model}: {str(e)[:200]}")
+    okey = os.environ.get("OPENROUTER_API_KEY")
+    for model in CFG["llm"]["openrouter_models"] if okey else []:
+        try:
+            msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
+            r = http("https://openrouter.ai/api/v1/chat/completions",
+                     {"model": model, "messages": msgs, "temperature": temperature, "max_tokens": max_tokens,
+                      "response_format": {"type": "json_object"}},
+                     headers={"Authorization": f"Bearer {okey}", "X-Title": "YTT Factory"}, timeout=300, tries=3)
+            log(f"LLM ok: openrouter/{model}")
+            return _parse_json(r["choices"][0]["message"]["content"])
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"openrouter/{model}: {str(e)[:200]}")
+    raise RuntimeError("All free LLMs failed:\n  " + "\n  ".join(errors or ["no GEMINI_API_KEY / OPENROUTER_API_KEY set"]))
+
+
+# ---------------------------------------------------------------- Wikipedia / Commons
+WP = "https://en.wikipedia.org/w/api.php?"
+CM = "https://commons.wikimedia.org/w/api.php?"
+OK_LICENCES = re.compile(r"^(public domain|pd|cc0|cc by(-sa)?( \d\.\d)?|no restrictions|attribution)", re.I)
+BAD_EXT = (".svg", ".webm", ".ogv", ".ogg", ".pdf", ".djvu", ".gif", ".mp3", ".wav", ".stl")
+
+
+def wiki_text(titles, max_chars=16000):
+    """Plain-text extracts of Wikipedia pages (redirects followed)."""
+    out = []
+    for t in titles:
+        r = http(WP + urllib.parse.urlencode({"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1,
+                                              "titles": t, "format": "json", "formatversion": 2}))
+        for p in r["query"]["pages"]:
+            if p.get("extract"):
+                out.append(f"### {p['title']}\n{p['extract']}")
+    text = "\n\n".join(out)
+    text = re.sub(r"\n==+ (See also|References|Further reading|External links|Notes|Bibliography) ==+[\s\S]*?(?=\n### |\Z)", "", text)
+    return text[:max_chars]
+
+
+def wiki_images(titles):
+    files = []
+    for t in titles:
+        r = http(WP + urllib.parse.urlencode({"action": "query", "prop": "images", "imlimit": 60, "redirects": 1,
+                                              "titles": t, "format": "json", "formatversion": 2}))
+        for p in r["query"]["pages"]:
+            files += [i["title"] for i in p.get("images", [])]
+    return files
+
+
+def commons_search(q, n=12):
+    r = http(CM + urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": q, "srnamespace": 6,
+                                          "srlimit": n, "format": "json", "formatversion": 2}))
+    return [s["title"] for s in r["query"]["search"]]
+
+
+def commons_info(file_titles):
+    """Licence, author, description, size and a 1920px URL for up to 50 'File:...' titles per call."""
+    res = {}
+    titles = [t for t in dict.fromkeys(file_titles) if not t.lower().endswith(BAD_EXT)]
+    for i in range(0, len(titles), 45):
+        r = http(CM + urllib.parse.urlencode({"action": "query", "titles": "|".join(titles[i:i + 45]), "prop": "imageinfo",
+                                              "iiprop": "url|size|extmetadata", "iiurlwidth": 1920, "format": "json",
+                                              "formatversion": 2}))
+        for p in r["query"].get("pages", []):
+            ii = (p.get("imageinfo") or [None])[0]
+            if not ii:
+                continue
+            m = ii.get("extmetadata", {})
+            lic = m.get("LicenseShortName", {}).get("value", "")
+            if not OK_LICENCES.match(lic.strip()) or "nc" in lic.lower() or "nd" in lic.lower().split():
+                continue
+            strip = lambda s: re.sub(r"\s+", " ", re.sub("<[^>]+>", "", s or "")).strip()
+            if ii.get("width", 0) < 800:
+                continue
+            res[p["title"]] = {
+                "file": p["title"].removeprefix("File:"), "license": lic,
+                "artist": (strip(m.get("Artist", {}).get("value")) or "unknown")[:70],
+                "desc": strip(m.get("ImageDescription", {}).get("value") or m.get("ObjectName", {}).get("value"))[:140],
+                "date": strip(m.get("DateTimeOriginal", {}).get("value"))[:20],
+                "url": ii.get("thumburl") or ii["url"], "w": ii.get("width", 0), "h": ii.get("height", 0),
+            }
+        time.sleep(1)
+    return res
+
+
+def slug(s, n=40):
+    return re.sub(r"[^a-z0-9]+", "_", s.lower()).strip("_")[:n] or "x"
