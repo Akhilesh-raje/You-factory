@@ -1,0 +1,50 @@
+{
+ "title": "THE UNSINKABLE / AIRCRAFT CARRIER",
+ "shortTitle": [
+  "THE UNSINKABLE",
+  "AIRCRAFT CARRIER"
+ ],
+ "localVoice": "am_onyx",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261211r16/san_guang_river_fusing_taoyu.jpg",
+   "caption": "The Chain",
+   "sub": "Strategic Map",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Taiwan is often called an 'unsinkable aircraft carrier' because of its location in the First Island Chain.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan",
+    "Taiwan",
+    "Philippines"
+   ],
+   "highlight": [
+    "Taiwan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "THE CORK",
+   "narration": "It’s the 'cork' that controls access to the Pacific Ocean. If it moves, the whole world's security flips.",
+   "shots": [],
+   "bg": "images/ep20261211r16/1.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261211r16/1934_showa_9_panoramaic_map_.jpg",
+   "caption": "Contested Ground",
+   "sub": "Strategic Value",
+   "move": "out",
+   "narration": "That’s why this small island is the most contested spot on the planet today.",
+   "shots": []
+  }
+ ]
+}
