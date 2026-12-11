@@ -1,0 +1,44 @@
+# The doctor: whenever a factory run fails, a free AI model reads the failure and acts on it
+# (retry once / open a fix PR / tell you what only you can do). See factory/doctor.py.
+# Variables: AUTO_MERGE_FIXES = "true" lets it merge its own fix and re-run without asking you.
+name: doctor
+on:
+  workflow_run:
+    workflows: [daily-factory]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      run_id: { description: "Failed run id to examine", required: true }
+
+permissions: { contents: write, pull-requests: write, issues: write, actions: write }
+concurrency: { group: doctor, cancel-in-progress: false }
+
+jobs:
+  doctor:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'failure' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      AUTO_MERGE_FIXES: ${{ vars.AUTO_MERGE_FIXES }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Diagnose and act
+        run: |
+          RUN=${{ github.event.workflow_run.id || inputs.run_id }}
+          # a run the doctor itself started is never retried again (no loops)
+          NORETRY=""; case "${{ github.event.workflow_run.display_title }}" in *"retry by doctor"*) NORETRY="--no-retry";; esac
+          pip install -q pyyaml
+          cd factory && python doctor.py "$RUN" $NORETRY
+      - name: Save the doctor's notes
+        if: always()
+        run: |
+          git config user.name "factory-doctor" && git config user.email "factory-doctor@users.noreply.github.com"
+          cp factory/state/doctor.json /tmp/doctor.json 2>/dev/null || exit 0
+          git checkout -q -f main && git pull -q --rebase origin main
+          cp /tmp/doctor.json factory/state/doctor.json && git add factory/state/doctor.json
+          git diff --cached --quiet || { git commit -q -m "doctor notes" && git push -q origin HEAD:main; }
