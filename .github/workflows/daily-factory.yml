@@ -38,6 +38,8 @@ jobs:
         run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
       - uses: actions/cache@v4
         with:
           path: |
@@ -49,7 +51,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-color-emoji
           npm install --no-audit --no-fund
-          [ -x .venv-tts/bin/python ] || python3 -m venv .venv-tts
+          [ -x .venv-tts/bin/python ] || python3.12 -m venv .venv-tts
           .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy pillow google-api-python-client google-auth-oauthlib \
             'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
           sh scripts/get_bluemarble.sh
