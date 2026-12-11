@@ -2,7 +2,7 @@
 
   python factory/write_episode.py <name>      (reads factory/state/today_topic.json)
 
-Writes episode/<name>.json, episode/vshorts/<name>-s1..3.json, public/images/<name>/*.jpg + credits.json,
+Writes episode/<name>.json, episode/vshorts/<name>-s1..4.json, public/images/<name>/*.jpg + credits.json,
 factory/state/<name>.meta.json (title, description, tags, thumbnail text/photo, shorts titles).
 """
 import json, random, re, sys, time
@@ -114,8 +114,8 @@ Write the video. Rules:
 - New visual every 4-6 seconds (about every 12-15 words). At least 12 different photos and 6 maps overall.
 - Maps: use modern country names (e.g. "Dem. Rep. Congo", "Central African Rep.", "S. Sudan", "Côte d'Ivoire",
   "United Kingdom"). Do not put France, Netherlands, USA, Russia, Chile, Denmark or Norway in focus.
-- Also write 3 YouTube Shorts (each {CFG['short_words'][0]}-{CFG['short_words'][1]} words, 3-5 scenes). Each Short = one
-  surprising fact from the research. First sentence = the payoff. Short visuals: photo, map, or
+- Also write 4 YouTube Shorts (each {CFG['short_words'][0]}-{CFG['short_words'][1]} words, 3-5 scenes). Each Short = a DIFFERENT
+  surprising fact from the research (no two Shorts on the same fact). First sentence = the payoff. Short visuals: photo, map, or
   {{"type":"stat","value":"120,000","label":"short label"}} or {{"type":"text","text":"short statement"}}.
 {visual_schema(list(photos))}
 
@@ -273,7 +273,7 @@ def convert(ep, name, photos):
             scenes.append({**first, "date": ch.get("date", "")[:20].upper(), "narration": nar, "shots": shots})
     meta = {"title": ep["title"], "localVoice": voice, "localSpeed": CFG["voice_speed"], "captions": True, "guide": False}
     shorts = []
-    for k, sh in enumerate(ep.get("shorts", [])[:3], 1):
+    for k, sh in enumerate(ep.get("shorts", [])[:4], 1):
         ss = []
         for j, sc in enumerate(sh["scenes"]):
             nar = str(sc.get("narration", "")).strip()

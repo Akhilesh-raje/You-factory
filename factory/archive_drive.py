@@ -8,7 +8,7 @@ Layout on Drive (your Gemini AI Pro 2 TB storage):
   Polo-Factory/
     2026-12-12  The Mali Empire's Gold/
       video/      <name>.mp4  <name>-4k.mp4
-      shorts/     <name>-s1.mp4 ... -s3.mp4
+      shorts/     <name>-s1.mp4 ... -s4.mp4
       thumbnail/  <name>-thumbnail.jpg
       captions/   <name>.srt
       script/     episode json, meta, credits, youtube.txt, platforms-copy.md, uploaded.json
@@ -56,12 +56,12 @@ def main(name, prune=False):
     title = meta.get("title", name)[:80]
     groups = {
         "video": [out / f"{name}-final.mp4", out / f"{name}-4k-final.mp4"],
-        "shorts": [out / f"vshort-{name}-s{i}-final.mp4" for i in (1, 2, 3)],
+        "shorts": [out / f"vshort-{name}-s{i}-final.mp4" for i in (1, 2, 3, 4)],
         "thumbnail": [out / f"{name}-thumbnail.jpg"],
         "captions": [out / f"{name}-captions.srt"],
         "script": [ROOT / "episode" / f"{name}.json", st / f"{name}.meta.json", out / f"{name}-youtube.txt",
                    out / f"{name}-uploaded.json", out / f"{name}-manifest.json", ROOT / "public" / "images" / name / "credits.json",
-                   *[ROOT / "episode" / "vshorts" / f"{name}-s{i}.json" for i in (1, 2, 3)]],
+                   *[ROOT / "episode" / "vshorts" / f"{name}-s{i}.json" for i in (1, 2, 3, 4)]],
     }
     svc = drive()
     root = folder(svc, BASE)

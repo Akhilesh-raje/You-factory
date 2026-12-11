@@ -1,4 +1,4 @@
-# Continuous video factory (each finished video starts the next, up to MAX_VIDEOS_PER_DAY): topic -> research -> script -> fact-check/quality gate -> voice -> render
+# Video factory: MAX_VIDEOS_PER_DAY long videos a day (default 2) at US peak hours: topic -> research -> script -> fact-check/quality gate -> voice -> render
 # -> thumbnail -> YouTube upload -> Instagram Reel -> Google Drive archive (1 folder per video).
 # Runs on GitHub's free runners (public repo = unlimited minutes). Your PC is never needed.
 #
@@ -14,9 +14,11 @@
 #   AUDIENCE_TZ         e.g. America/New_York
 #   PRIVATE_ONLY        "true" = upload as private drafts you publish by hand; "false" = goes public by itself
 #   PAUSED              "true" to skip runs without deleting anything
-#   CONTINUOUS          "false" = only the two scheduled runs a day; default: chain runs back to back
-#   MAX_VIDEOS_PER_DAY  cap for continuous mode (default 6; the free Gemini quota and Instagram's
-#                       25 posts/day limit run out around here anyway)
+#   MAX_VIDEOS_PER_DAY  long videos per US day, counted from New York midnight (default 2). Each one
+#                       also makes 3 Shorts. More than ~2-3 a day on a new channel risks YouTube's
+#                       "mass-produced / repetitive content" rule, which blocks monetization.
+#   CONTINUOUS          "true" = when a video finishes, start the next at once (until the cap);
+#                       default: only the two scheduled runs (plus the doctor's retries)
 
 name: daily-factory
 run-name: ${{ inputs.retry == '1' && 'retry by doctor' || 'daily-factory' }}
@@ -34,8 +36,28 @@ concurrency: { group: factory, cancel-in-progress: false }
 permissions: { contents: write, issues: write, actions: write }
 
 jobs:
-  make:
+  gate:  # enforces the daily cap for every way a run can start (schedule, continuous chain, doctor)
     if: vars.PAUSED != 'true'
+    runs-on: ubuntu-latest
+    outputs: { go: "${{ steps.c.outputs.go }}" }
+    env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+    steps:
+      - id: c
+        run: |
+          MAX=${{ vars.MAX_VIDEOS_PER_DAY || 2 }}
+          SINCE=$(python3 -c "import datetime as d,zoneinfo as z;print(d.datetime.now(z.ZoneInfo('${{ vars.AUDIENCE_TZ || 'America/New_York' }}')).replace(hour=0,minute=0,second=0,microsecond=0).astimezone(d.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))")
+          # count runs whose "6 Upload to YouTube" step actually succeeded (a run skipped by this gate,
+          # or one that finished without uploading, doesn't use up a slot)
+          DONE=0
+          for id in $(gh run list -R "$GITHUB_REPOSITORY" -w daily-factory.yml -L 100 --created ">=$SINCE" --json databaseId,conclusion --jq '.[] | select(.conclusion=="success") | .databaseId'); do
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/jobs" --jq '[.jobs[].steps[]? | select(.name=="6 Upload to YouTube" and .conclusion=="success")] | length')
+            DONE=$((DONE + n))
+          done
+          echo "videos published today: $DONE / $MAX"
+          if [ "$DONE" -lt "$MAX" ] || [ -n "${{ inputs.topic }}" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; echo "daily cap reached - skipping"; fi
+  make:
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 340
     env:
@@ -94,7 +116,9 @@ jobs:
       - name: 4 Voice + render (resumable, retries stuck chunks)
         run: |
           N=${{ steps.ep.outputs.name }}
-          node scripts/pipeline.mjs $N --shorts $N-s1,$N-s2,$N-s3 --concurrency 4 --only voice,maps,check,mix,render,mux,srt,shorts
+          # every Short the writer produced (normally 4; fewer if a weak fallback model wrote fewer)
+          SH=$(ls episode/vshorts/ | grep -E "^$N-s[0-9]+\.json$" | sed 's/\.json$//' | paste -sd, -)
+          node scripts/pipeline.mjs $N --shorts "$SH" --concurrency 4 --only voice,maps,check,mix,render,mux,srt,shorts
       - name: 5 Package metadata
         id: pkg
         run: .venv-tts/bin/python factory/package.py ${{ steps.ep.outputs.name }}
@@ -153,11 +177,6 @@ jobs:
           # unstaged changes" and silently drop this commit from main every single run.
           for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 5; done
       - name: 9 Start the next video (continuous mode)
-        if: ${{ success() && vars.CONTINUOUS != 'false' && vars.PAUSED != 'true' }}
-        run: |
-          MAX=${{ vars.MAX_VIDEOS_PER_DAY || 6 }}
-          DONE=$(gh run list -w daily-factory.yml -L 100 --created ">=$(date -u +%F)" --json conclusion --jq '[.[] | select(.conclusion=="success")] | length')
-          DONE=$((DONE + 1))  # this run isn't marked successful until it ends
-          echo "videos finished today (UTC): $DONE / $MAX"
-          if [ "$DONE" -lt "$MAX" ]; then gh workflow run daily-factory.yml --ref main && echo "next video started"; else echo "daily cap reached; the next scheduled run starts again tomorrow"; fi
+        if: ${{ success() && vars.CONTINUOUS == 'true' && vars.PAUSED != 'true' }}
+        run: gh workflow run daily-factory.yml --ref main && echo "next video queued (the gate job enforces the daily cap)"
       # Failures are handled by .github/workflows/doctor.yml (diagnose, retry, fix PR, or an issue for you).
