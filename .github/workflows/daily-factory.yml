@@ -1,5 +1,5 @@
 # Twice-daily video factory: topic -> research -> script -> fact-check/quality gate -> voice -> render
-# -> thumbnail -> YouTube upload (scheduled) -> Instagram Reel -> Google Drive archive (1 folder per video).
+# -> thumbnail -> YouTube upload -> Instagram Reel -> Google Drive archive (1 folder per video).
 # Runs on GitHub's free runners (public repo = unlimited minutes). Your PC is never needed.
 #
 # Secrets (Settings > Secrets and variables > Actions > Secrets):
@@ -8,18 +8,19 @@
 #   YT_TOKEN_JSON       contents of secrets/token.json (YouTube upload)
 #   DRIVE_TOKEN_JSON    contents of secrets/token_drive.json (Drive archive, same account, 2nd login -
 #                       Google won't allow youtube + drive.file scopes in one consent screen)
-#   IG_ACCESS_TOKEN     long-lived Meta token, see scripts/upload_instagram.py for the one-time setup
-#   IG_USER_ID          your Instagram Business Account id, see scripts/upload_instagram.py
+#   IG_ACCESS_TOKEN     long-lived Instagram token (see scripts/upload_instagram.py)
+#   IG_USER_ID          only needed for a Facebook-Login (EAA...) token
 # Variables (same page, "Variables" tab):
 #   AUDIENCE_TZ         e.g. America/New_York
-#   PRIVATE_ONLY        "true" until Google approves the API audit, then "false"
+#   PRIVATE_ONLY        "true" = upload as private drafts you publish by hand; "false" = goes public by itself
 #   PAUSED              "true" to skip runs without deleting anything
 
 name: daily-factory
 on:
   schedule:
-    - cron: "41 21 * * *"   # 03:11 IST / run "am" -> video ready ~5h later, scheduled for 10:00 US Eastern next day
-    - cron: "41 9 * * *"    # 15:11 IST / run "pm" -> second video of the day, ~12h offset from the first
+    # Timed so the video goes out at US peak hours (render takes ~40-60 min):
+    - cron: "15 16 * * *"   # 11:15 New York (EST) / 21:45 IST -> live ~12:15 NY
+    - cron: "15 0 * * *"    # 19:15 New York (EST) / 05:45 IST -> live ~20:15 NY
   workflow_dispatch:
     inputs:
       topic: { description: "Optional: force a topic for this run", required: false }
@@ -55,26 +56,31 @@ jobs:
             .venv-tts
             ~/.cache/huggingface
             ~/.cache/remotion
-          key: tts-v2-${{ runner.os }}
+          key: tts-v3-cpu-${{ runner.os }}
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-color-emoji
           npm install --no-audit --no-fund
           [ -x .venv-tts/bin/python ] || python3.12 -m venv .venv-tts
+          # CPU-only torch first: the default Linux wheel drags in ~3 GB of CUDA libraries this
+          # runner can't use (20+ min installs, and a cache too big to keep).
+          .venv-tts/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy pillow google-api-python-client google-auth-oauthlib \
             'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
           sh scripts/get_bluemarble.sh
       - name: Episode name
         id: ep
-        # Two runs/day -> two distinct names, "am"/"pm" by which cron slot is closer right now
-        # (never "am"+"am" twice in a row even if a run is manually re-dispatched mid-slot).
-        run: |
-          H=$(date -u +%H)
-          SLOT=am; [ "$H" -ge 3 ] && [ "$H" -lt 15 ] && SLOT=pm
-          echo "name=ep$(date -u +%Y%m%d)$SLOT" >> "$GITHUB_OUTPUT"
+        # date + run number: unique for every run, so a re-run never collides with (and gets
+        # skipped as "already uploaded" by) an earlier episode of the same day
+        run: echo "name=ep$(date -u +%Y%m%d)r${{ github.run_number }}" >> "$GITHUB_OUTPUT"
       - name: 1 Find topic
+        env:
+          FORCED_TOPIC: ${{ github.event.inputs.topic }}
         run: |
-          if [ -n "${{ github.event.inputs.topic }}" ]; then echo "${{ github.event.inputs.topic }}" > factory/wishlist.txt; fi
+          # put a forced topic FIRST in the wishlist (don't wipe the rest of it)
+          if [ -n "$FORCED_TOPIC" ]; then
+            { printf '%s\n' "$FORCED_TOPIC"; cat factory/wishlist.txt 2>/dev/null || true; } > /tmp/wl && mv /tmp/wl factory/wishlist.txt
+          fi
           .venv-tts/bin/python factory/find_topic.py
       - name: 2 Research, write, fact-check, quality gate
         run: .venv-tts/bin/python factory/write_episode.py ${{ steps.ep.outputs.name }}
@@ -85,21 +91,10 @@ jobs:
           N=${{ steps.ep.outputs.name }}
           node scripts/pipeline.mjs $N --shorts $N-s1,$N-s2,$N-s3 --concurrency 4 --only voice,maps,check,mix,render,mux,srt,shorts
       - name: 5 Package metadata
+        id: pkg
         run: .venv-tts/bin/python factory/package.py ${{ steps.ep.outputs.name }}
-      - name: 6 Upload to YouTube
-        if: env.YT_TOKEN_JSON != ''
-        run: |
-          WHEN=$(TZ="$TZ_AUD" date -d "+1 day" +"%Y-%m-%d 10:00")
-          FLAG=""; [ "${{ vars.PRIVATE_ONLY || 'true' }}" = "true" ] && FLAG="--private-only"
-          .venv-tts/bin/python scripts/upload_youtube.py ${{ steps.ep.outputs.name }} --publish "$WHEN" --tz "$TZ_AUD" $FLAG
-      - name: 6b Post to Instagram (first Short, as a Reel)
-        if: env.IG_ACCESS_TOKEN != '' && env.IG_USER_ID != ''
-        run: .venv-tts/bin/python scripts/upload_instagram.py ${{ steps.ep.outputs.name }}
-      - name: 7 Archive to Google Drive (one folder per video) and prune
-        if: env.DRIVE_TOKEN_JSON != ''
-        run: cd factory && ../.venv-tts/bin/python archive_drive.py ${{ steps.ep.outputs.name }} --prune  # deletes the runner copy only after Drive confirms it
       - name: Keep the files downloadable for 7 days (Actions run > Artifacts)
-        if: always()
+        if: ${{ !cancelled() && steps.pkg.outcome == 'success' }}
         uses: actions/upload-artifact@v4
         with:
           name: ${{ steps.ep.outputs.name }}
@@ -108,25 +103,53 @@ jobs:
             out/*-thumbnail.jpg
             out/*-captions.srt
             out/*-youtube.txt
+            out/*-instagram.txt
           if-no-files-found: ignore
           retention-days: 7
+      # Each publishing step runs whenever the video exists, even if another platform failed.
+      - name: 6 Upload to YouTube
+        id: yt
+        if: ${{ !cancelled() && steps.pkg.outcome == 'success' && env.YT_TOKEN_JSON != '' }}
+        run: |
+          FLAG=""; [ "${{ vars.PRIVATE_ONLY || 'false' }}" = "true" ] && FLAG="--private-only"
+          .venv-tts/bin/python scripts/upload_youtube.py ${{ steps.ep.outputs.name }} --publish now --tz "$TZ_AUD" $FLAG
+      - name: 6b Post to Instagram (first Short, as a Reel)
+        id: ig
+        if: ${{ !cancelled() && steps.pkg.outcome == 'success' && env.IG_ACCESS_TOKEN != '' }}
+        run: .venv-tts/bin/python scripts/upload_instagram.py ${{ steps.ep.outputs.name }}
+      - name: 7 Archive to Google Drive (one folder per video) and prune
+        if: ${{ !cancelled() && steps.pkg.outcome == 'success' && env.DRIVE_TOKEN_JSON != '' }}
+        run: cd factory && ../.venv-tts/bin/python archive_drive.py ${{ steps.ep.outputs.name }} --prune  # deletes the runner copy only after Drive confirms it
+      - name: Summary (links)
+        if: always()
+        run: |
+          N=${{ steps.ep.outputs.name }}
+          {
+            echo "## $N"
+            [ -f "factory/state/$N.meta.json" ] && python3 -c "import json;print('**'+json.load(open('factory/state/$N.meta.json'))['title']+'**')"
+            [ -f "out/$N-uploaded.json" ] && python3 -c "import json;d=json.load(open('out/$N-uploaded.json'));[print(f'- YouTube {k}: https://youtu.be/{v}') for k,v in d.items() if k!='publish_at'];print('- public at:', d.get('publish_at','private draft'))"
+            [ -f "out/$N-ig-uploaded.json" ] && python3 -c "import json;d=json.load(open('out/$N-ig-uploaded.json'));print('- Instagram:', d.get('permalink') or d.get('reel'))"
+          } >> "$GITHUB_STEP_SUMMARY" || true
       - name: 8 Record state (small JSON only; videos live on Drive)
         if: always()
         run: |
           .venv-tts/bin/python factory/mark_published.py ${{ steps.ep.outputs.name }} || true
           git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
-          # Separate calls: `git add` aborts ALL of them if even one pathspec matches nothing
-          # (e.g. out/*-uploaded.json when the upload step was skipped), which silently lost
-          # every episode's state on a run with no YT_TOKEN_JSON secret yet - exactly today.
+          # One `git add` per path: a single call with several paths aborts entirely if ANY of them
+          # matches nothing or is gitignored (public/images, out/ are ignored) - that silently
+          # dropped every run's state until now. out/ files are small JSON/txt: force-add them.
           shopt -s nullglob
-          git add factory/state episode public/images || true
-          for f in out/*-uploaded.json out/*-ig-uploaded.json out/*-manifest.json out/*-youtube.txt out/*-instagram.txt; do git add "$f" 2>/dev/null || true; done
-          git commit -m "factory: ${{ steps.ep.outputs.name }} ($(date -u +%F))" && git push || echo "nothing to commit"
+          for p in factory/state factory/wishlist.txt episode; do [ -e "$p" ] && git add "$p" || true; done
+          for f in out/*-uploaded.json out/*-ig-uploaded.json out/*-manifest.json out/*-youtube.txt out/*-instagram.txt; do git add -f "$f" || true; done
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -q -m "factory: ${{ steps.ep.outputs.name }} ($(date -u +%F))"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
       - name: Report failure as an issue (emails you)
         if: failure()
+        continue-on-error: true
         uses: actions/github-script@v7
         with:
           script: |
             await github.rest.issues.create({ owner: context.repo.owner, repo: context.repo.repo,
               title: `Factory failed: ${new Date().toISOString().slice(0,10)}`,
-              body: `Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}\nThe next scheduled run will try again. Re-run this one from the Actions tab after fixing.` });
+              body: `Run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}\nThe next scheduled run will try again.` });

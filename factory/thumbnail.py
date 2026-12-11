@@ -15,7 +15,7 @@ def main(name):
     for i, line in enumerate(l for l in lines if l):
         y = 150 + i * (size + 30)
         color = "white" if i == 0 else "0xffd23f"
-        draw.append(f"drawtext=fontfile='{font}':text='{line}':fontsize={size}:fontcolor={color}:x=60:y={y}:"
+        draw.append(f"drawtext=fontfile='{font}':expansion=none:text='{line}':fontsize={size}:fontcolor={color}:x=60:y={y}:"
                     f"box=1:boxcolor=black@0.85:boxborderw=22")
     vf = ("scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,eq=contrast=1.12:saturation=1.25,"
           "drawbox=x=0:y=0:w=760:h=720:color=black@0.35:t=fill," + ",".join(draw))

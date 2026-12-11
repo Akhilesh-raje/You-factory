@@ -6,7 +6,7 @@ Writes episode/<name>.json, episode/vshorts/<name>-s1..3.json, public/images/<na
 factory/state/<name>.meta.json (title, description, tags, thumbnail text/photo, shorts titles).
 """
 import json, re, sys, time
-from common import CFG, FACTORY, ROOT, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text
+from common import CFG, FACTORY, ROOT, add_skipped, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text
 from quality_gate import repair_episode, repair_short, GateError
 
 PALETTE = ["#d4a843", "#b83227", "#2b8a57", "#2457a6", "#a66d2e", "#7a4ea3"]
@@ -43,8 +43,8 @@ def research(topic):
         raise SystemExit(f"Not enough Wikipedia material for {topic['topic']!r} ({len(text)} chars)")
     files = wiki_images(wiki)
     q = llm_json(f"""Topic: {topic['topic']}. Give 5 short Wikimedia Commons search queries for real historical
-photos, paintings, artefacts, maps and places in this story (people, cities, objects). JSON: {{"queries":[...]}}""", temperature=0.4)
-    for s in q.get("queries", [])[:5]:
+photos, paintings, artefacts, maps and places in this story (people, cities, objects). JSON: {{"queries":[...]}}""", temperature=0.4, cheap=True)
+    for s in (q.get("queries", []) if isinstance(q, dict) else q if isinstance(q, list) else [])[:5]:
         files += commons_search(s, 10)
         time.sleep(1)
     info = commons_info(files)
@@ -166,7 +166,7 @@ Return ONLY the new chapters as JSON: {{"chapters":[{{"title":"chapter name, 2-5
         except Exception as e:  # noqa: BLE001  extension failing is not fatal - the normal gate/retry still applies
             log(f"  extend round skipped: {str(e)[:150]}")
             break
-        new_chapters = more.get("chapters") or []
+        new_chapters = (more.get("chapters") if isinstance(more, dict) else more if isinstance(more, list) else None) or []
         if not new_chapters:
             break
         raw["chapters"] = have + new_chapters
@@ -189,8 +189,9 @@ def fact_check(ep, text):
     r = llm_json(f"""RESEARCH:\n{text}\n\nCheck each sentence below against the RESEARCH only. For any sentence whose
 number, date or claim is wrong or not supported, give a corrected sentence that IS supported (keep it the same length
 and keep its key words; use "about" for uncertain numbers). JSON: {{"fixes":[{{"old":"exact sentence","new":"fixed sentence"}}]}}
-Only list sentences that need a fix.\n\nSENTENCES:\n""" + "\n".join(f"- {s}" for s in sents), temperature=0.1)
-    fixes = [f for f in r.get("fixes", []) if f.get("old") and f.get("new") and f["old"] != f["new"]]
+Only list sentences that need a fix.\n\nSENTENCES:\n""" + "\n".join(f"- {s}" for s in sents), temperature=0.1, cheap=True)
+    r = r if isinstance(r, dict) else {"fixes": r if isinstance(r, list) else []}
+    fixes = [f for f in r.get("fixes", []) if isinstance(f, dict) and f.get("old") and f.get("new") and f["old"] != f["new"]]
     blob = json.dumps(ep, ensure_ascii=False)
     applied = []
     for f in fixes:
@@ -293,8 +294,21 @@ def download(name, photos, used):
 
 
 def main(name):
-    topic = json.loads((FACTORY / "state" / "today_topic.json").read_text(encoding="utf-8"))
-    wiki, text, photos = research(topic)
+    # A topic can turn out unusable only once we look (too little Wikipedia text, too few freely
+    # licensed photos). Don't fail the whole day for that: remember it as skipped so it's never
+    # proposed again, pick a fresh topic, try again (up to 3 topics).
+    for t_try in range(3):
+        topic = json.loads((FACTORY / "state" / "today_topic.json").read_text(encoding="utf-8"))
+        try:
+            wiki, text, photos = research(topic)
+            break
+        except SystemExit as e:  # research() exits this way only for a topic that's too thin
+            log(f"topic {topic['topic']!r} unusable: {e}")
+            add_skipped(topic["topic"], e)
+            if t_try == 2:
+                raise SystemExit(f"3 topics in a row were unusable, last: {e}")
+            import find_topic
+            find_topic.main()
     too_short = False  # once we've seen a too-short rejection, every retry gets the blunter prompt
     for attempt in (1, 2, 3, 4):  # the weaker fallback model (used once daily quota is hit) needs more tries
         try:
@@ -305,8 +319,8 @@ def main(name):
             episode, used, notes = repair_episode(episode, name, photos)
             shorts = [repair_short(s, name, photos, used) for s in shorts]
             break
-        except (GateError, KeyError, TypeError, ValueError) as e:
-            log(f"attempt {attempt} rejected: {e}")
+        except Exception as e:  # noqa: BLE001  GateError, a bad/missing key, unparseable JSON, every model failing once...
+            log(f"attempt {attempt} rejected: {type(e).__name__}: {str(e)[:300]}")
             if "words is outside" in str(e) and re.match(r"^\d+ words", str(e)):
                 too_short = int(str(e).split()[0]) < CFG["target_words"][0]
             if attempt == 4:

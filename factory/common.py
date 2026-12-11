@@ -16,6 +16,20 @@ def state():
     return json.loads(STATE_F.read_text(encoding="utf-8")) if STATE_F.exists() else []
 
 
+SKIP_F = FACTORY / "state" / "skipped.json"
+
+
+def skipped():
+    """Topics that turned out unusable (too little Wikipedia text / too few free photos)."""
+    return json.loads(SKIP_F.read_text(encoding="utf-8")) if SKIP_F.exists() else []
+
+
+def add_skipped(topic, reason):
+    s = skipped() + [{"topic": topic, "reason": str(reason)[:200], "date": time.strftime("%Y-%m-%d")}]
+    SKIP_F.parent.mkdir(parents=True, exist_ok=True)
+    SKIP_F.write_text(json.dumps(s[-300:], ensure_ascii=False, indent=1), encoding="utf-8")
+
+
 def save_state(s):
     STATE_F.parent.mkdir(parents=True, exist_ok=True)
     STATE_F.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -25,7 +39,7 @@ UA = {"User-Agent": f"YTTFactory/1.0 (educational history videos; {CFG.get('cont
       "Referer": "https://commons.wikimedia.org/"}
 
 
-def http(url, data=None, headers=None, timeout=120, raw=False, tries=6):
+def http(url, data=None, headers=None, timeout=120, raw=False, tries=6, retry_codes=(429, 500, 502, 503, 504)):
     h = {**UA, **(headers or {})}
     body = json.dumps(data).encode() if isinstance(data, (dict, list)) else data
     if body is not None:
@@ -41,10 +55,10 @@ def http(url, data=None, headers=None, timeout=120, raw=False, tries=6):
                 # give up fast so a blocked IP doesn't burn 30+ minutes retrying every photo.
                 time.sleep(4)
                 continue
-            if e.code in (429, 500, 502, 503, 504) and i < tries - 1:
+            if e.code in retry_codes and i < tries - 1:
                 time.sleep(min(90, 10 * (i + 1)))
                 continue
-            raise RuntimeError(f"HTTP {e.code} for {url.split('?')[0]}: {e.read()[:300]!r}")
+            raise RuntimeError(f"HTTP {e.code} for {url.split('?')[0]}: {e.read()[:2000]!r}")
         except (urllib.error.URLError, TimeoutError) as e:
             if i < tries - 1:
                 time.sleep(10 * (i + 1)); continue
@@ -148,11 +162,24 @@ def _parse_json(text):
         return _repair_json(text[a:])
 
 
-def llm_json(prompt, system="", max_tokens=16000, temperature=0.7):
-    """Ask the free models for JSON. Tries each Gemini model in config, then OpenRouter free models."""
+_DEAD_MODELS = set()  # out of daily quota / not available to this key: skip for the rest of the run
+
+
+def llm_json(prompt, system="", max_tokens=16000, temperature=0.7, cheap=False):
+    """Ask the free models for JSON. Tries each Gemini model in config, then OpenRouter free models.
+    Every Gemini model has its OWN free daily quota, so listing several multiplies what we can use
+    per day. cheap=True (search queries, fact-check) tries the lite models first, saving the strong
+    models' small daily quota for the script itself. A model that says its DAILY quota is used up,
+    or that doesn't exist for this key, is skipped for the rest of the run instead of being retried
+    (each retry of a dead model used to waste ~100 s)."""
     errors = []
     gkey = os.environ.get("GEMINI_API_KEY")
-    for model in CFG["llm"]["gemini_models"] if gkey else []:
+    models = list(CFG["llm"]["gemini_models"]) if gkey else []
+    if cheap:
+        models = [m for m in models if "lite" in m] + [m for m in models if "lite" not in m]
+    for model in models:
+        if model in _DEAD_MODELS:
+            continue
         try:
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={gkey}"
             body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -160,7 +187,20 @@ def llm_json(prompt, system="", max_tokens=16000, temperature=0.7):
                                          "maxOutputTokens": max_tokens}}
             if system:
                 body["systemInstruction"] = {"parts": [{"text": system}]}
-            r = http(url, body, timeout=300, tries=5)
+            for minute_retry in range(3):
+                try:
+                    r = http(url, body, timeout=300, tries=4, retry_codes=(500, 502, 503, 504))
+                    break
+                except RuntimeError as e:
+                    msg = str(e)
+                    if "HTTP 404" in msg or ("HTTP 400" in msg and "not found" in msg.lower()):
+                        _DEAD_MODELS.add(model); raise
+                    if "HTTP 429" in msg:
+                        if "PerDay" in msg or "per day" in msg.lower() or minute_retry == 2:
+                            _DEAD_MODELS.add(model); raise
+                        time.sleep(35)  # per-minute limit: wait it out, same model
+                        continue
+                    raise
             cand = r["candidates"][0]
             text = "".join(p.get("text", "") for p in cand["content"]["parts"])
             if cand.get("finishReason") == "MAX_TOKENS":
@@ -181,6 +221,8 @@ def llm_json(prompt, system="", max_tokens=16000, temperature=0.7):
             return _parse_json(r["choices"][0]["message"]["content"])
         except Exception as e:  # noqa: BLE001
             errors.append(f"openrouter/{model}: {str(e)[:200]}")
+    if not errors and _DEAD_MODELS:
+        errors = [f"every Gemini model is out of its free daily quota or unavailable ({', '.join(sorted(_DEAD_MODELS))}); quota resets at midnight Pacific"]
     raise RuntimeError("All free LLMs failed:\n  " + "\n  ".join(errors or ["no GEMINI_API_KEY / OPENROUTER_API_KEY set"]))
 
 

@@ -145,7 +145,9 @@ try {
     }
     if (!DRY) { // rebuild src/vshorts.json from every voiced Short (same as vshorts.sh)
       const out = {};
-      for (const f of fs.readdirSync("episode/vshorts").filter((f) => f.endsWith(".timeline.json"))) {
+      // only this run's Shorts: episode/vshorts/ keeps every past episode's files, and bundling all of
+      // them made src/vshorts.json (and every Remotion bundle) grow forever
+      for (const f of fs.readdirSync("episode/vshorts").filter((f) => f.endsWith(".timeline.json") && (!SHORTS.length || SHORTS.includes(f.replace(".timeline.json", ""))))) {
         const id = f.replace(".timeline.json", ""), j = `episode/vshorts/${id}.json`;
         if (fs.existsSync(j)) out[id] = { title: readJSON(j).shortTitle, scenes: readJSON(`episode/vshorts/${f}`).scenes };
       }

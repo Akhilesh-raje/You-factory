@@ -5,7 +5,7 @@ A line in factory/wishlist.txt always wins (your manual override): the first unu
   python factory/find_topic.py            -> writes factory/state/today_topic.json
 """
 import datetime as dt, json, os, re, sys
-from common import CFG, FACTORY, ROOT, llm_json, log, state
+from common import CFG, FACTORY, ROOT, llm_json, log, skipped, state
 
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -49,7 +49,7 @@ def demand(yt, query):
 
 
 def main():
-    done = [p["topic"] for p in state()]
+    done = [p["topic"] for p in state()] + [p["topic"] for p in skipped()]
     wl = FACTORY / "wishlist.txt"
     if wl.exists():
         for line in wl.read_text(encoding="utf-8").splitlines():
@@ -72,7 +72,11 @@ rise and fall, one ruler's story, "why X", "how X got rich", mysteries. Each mus
 historical photos, and have solid English Wikipedia coverage.
 Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types into YouTube search (3-7 words)",
 "title":"click-worthy honest title under 65 chars","angle":"one sentence: the question the video answers",
-"wiki":["2-3 exact English Wikipedia page titles"]}}]}}""", temperature=0.9)["topics"]
+"wiki":["2-3 exact English Wikipedia page titles"]}}]}}""", temperature=0.9)
+        ideas = ideas.get("topics", []) if isinstance(ideas, dict) else ideas if isinstance(ideas, list) else []
+        ideas = [i for i in ideas if isinstance(i, dict) and i.get("topic")]
+        for i in ideas:
+            i.setdefault("query", i["topic"]); i.setdefault("wiki", [])
         ideas = [i for i in ideas if not too_close(i["topic"], done)]
         if not ideas:
             raise SystemExit("LLM gave no new topics")
@@ -84,7 +88,7 @@ Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types in
                 sc, ev = demand(yt, i["query"])
                 log(f"demand {sc:>5}  {i['query']}")
                 scored.append({**i, "score": sc, "evidence": ev})
-        except Exception as e:  # noqa: BLE001  no YouTube token yet: fall back to the LLM's first idea
+        except (Exception, SystemExit) as e:  # noqa: BLE001  no/expired YouTube token: fall back to the LLM's order
             log(f"demand check skipped ({str(e)[:150]}); using LLM order")
             scored = [{**i, "score": None, "evidence": []} for i in ideas]
         pick = max(scored, key=lambda x: x["score"] or 0)

@@ -46,7 +46,14 @@ def _creds(scopes, token_name, env_var):
     elif tok.exists():
         creds = Credentials.from_authorized_user_file(str(tok), scopes)
     if creds and creds.expired and creds.refresh_token:
-        creds.refresh(Request())
+        try:
+            creds.refresh(Request())
+        except Exception as e:  # noqa: BLE001
+            raise SystemExit(f"{env_var}: Google refused to refresh this token ({e}). It was revoked or expired - "
+                             "if the Google Cloud app is still in 'Testing', tokens die after 7 days: publish the app "
+                             "('In production'), run scripts/get_token.py again and update the secret.")
+    if (not creds or not creds.valid) and os.environ.get("CI"):
+        raise SystemExit(f"{env_var} is missing or invalid; run scripts/get_token.py on your PC and paste the file into the secret.")
     if not creds or not creds.valid:
         flow = InstalledAppFlow.from_client_secrets_file(str(SECRETS / "client_secret.json"), scopes)
         creds = flow.run_local_server(port=0)
@@ -68,17 +75,45 @@ def youtube():
     return build("youtube", "v3", credentials=creds(), cache_discovery=False)
 
 
+def clean(s):
+    """YouTube rejects a title/description/tag containing < or > (400 invalidTitle/invalidDescription)."""
+    return re.sub(r"[<>]", "", s or "")
+
+
+def fit_bytes(s, n):
+    b = s.encode("utf-8")[:n]
+    return b.decode("utf-8", "ignore")
+
+
+def fit_tags(tags):
+    """The 500-char tag limit counts a tag with a space as if it were quoted (+2) plus the commas."""
+    out = []
+    for t in (clean(t).replace('"', "").strip() for t in tags):
+        if not t or len(t) > 100 or t.lower() in (x.lower() for x in out):
+            continue
+        if sum(len(x) + (2 if " " in x else 0) for x in out + [t]) + len(out) > 480:
+            break
+        out.append(t)
+    return out
+
+
 def parse_meta(path):
     """Split <name>-youtube.txt into TITLE / DESCRIPTION / TAGS."""
     txt = pathlib.Path(path).read_text(encoding="utf-8")
     blocks = dict(re.findall(r"^(TITLE|DESCRIPTION|TAGS)\s*\n(.*?)(?=^\s*(?:TITLE|DESCRIPTION|TAGS)\s*$|\Z)", txt, re.S | re.M))
-    title = blocks.get("TITLE", "").strip()
-    if len(title) > 100:
-        sys.exit(f"Title is {len(title)} characters; YouTube allows 100 (aim for <= 70).")
-    tags = [t.strip() for t in blocks.get("TAGS", "").split(",") if t.strip()]
-    while len(", ".join(tags)) > 490:  # YouTube caps tags at 500 characters
-        tags.pop()
-    return title, blocks.get("DESCRIPTION", "").strip()[:5000], tags
+    title = clean(blocks.get("TITLE", "")).strip()[:100]
+    tags = fit_tags(blocks.get("TAGS", "").split(","))
+    return title, fit_bytes(clean(blocks.get("DESCRIPTION", "")).strip(), 4990), tags
+
+
+def plan_times(n_shorts, tz):
+    """Publish the long video ~20 min from now, the Shorts after it, spaced 2 h apart.
+    The workflow runs at the audience's peak hours, so 'now' IS the right time; a fixed
+    clock time (the old way) made the two daily runs collide on the same slot, and
+    'publish time minus 4 h' for a Short could land in the past (API rejects that)."""
+    now = dt.datetime.now(ZoneInfo(tz))
+    long_at = now + dt.timedelta(minutes=20)
+    return long_at, [long_at + dt.timedelta(hours=1 + 2 * i) for i in range(n_shorts)]
 
 
 def upload(yt, file, title, desc, tags, when, private_only, made_for_kids=False):
@@ -88,21 +123,43 @@ def upload(yt, file, title, desc, tags, when, private_only, made_for_kids=False)
         status["privacyStatus"] = "private"
     else:
         status.update(privacyStatus="private", publishAt=when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
-    body = {"snippet": {"title": title[:100], "description": desc, "tags": tags, "categoryId": "27", "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+    body = {"snippet": {"title": clean(title)[:100], "description": desc, "tags": tags, "categoryId": "27",
+                        "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": status}
-    req = yt.videos().insert(part="snippet,status", body=body, media_body=MediaFileUpload(str(ROOT / file), chunksize=16 * 1024 * 1024, resumable=True))
+    req = yt.videos().insert(part="snippet,status", body=body, notifySubscribers=True,
+                             media_body=MediaFileUpload(str(ROOT / file), chunksize=16 * 1024 * 1024, resumable=True))
     resp = None
     while resp is None:
-        st, resp = req.next_chunk()
+        st, resp = req.next_chunk(num_retries=5)  # transient 5xx/network blips mid-upload: retried, not fatal
         if st:
             print(f"  {file}: {int(st.progress() * 100)}%", flush=True)
     return resp["id"]
 
 
+def extras(yt, vid, man):
+    """Thumbnail + captions. Neither may sink the run: custom thumbnails need a phone-verified
+    channel (403 until then), and captions are a nice-to-have."""
+    from googleapiclient.http import MediaFileUpload
+    if man.get("thumbnail") and (ROOT / man["thumbnail"]).exists():
+        try:
+            yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(ROOT / man["thumbnail"]))).execute()
+            print("  thumbnail set")
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! thumbnail not set ({str(e)[:200]}). If it says permissions: verify the channel's phone number "
+                  "at youtube.com/verify, then custom thumbnails work.")
+    if man.get("captions") and (ROOT / man["captions"]).exists():
+        try:
+            yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": "en", "name": "English", "isDraft": False}},
+                                 media_body=MediaFileUpload(str(ROOT / man["captions"]))).execute()
+            print("  captions added")
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! captions not added: {str(e)[:200]}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("name")
-    ap.add_argument("--publish", help='long-video publish time, e.g. "2026-12-20 10:00" (in --tz)')
+    ap.add_argument("--publish", default="now", help='"now" (default: long video in ~20 min, Shorts every 2 h after) or "YYYY-MM-DD HH:MM" in --tz')
     ap.add_argument("--tz", default="America/New_York", help="time zone of your MAIN audience (check YouTube Analytics > Audience)")
     ap.add_argument("--private-only", action="store_true", help="upload as private drafts, publish by hand")
     ap.add_argument("--no-shorts", action="store_true")
@@ -111,41 +168,49 @@ def main():
 
     man = json.loads((ROOT / f"out/{a.name}-manifest.json").read_text(encoding="utf-8"))
     title, desc, tags = parse_meta(ROOT / man["metadata"])
-    when = dt.datetime.strptime(a.publish, "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo(a.tz)) if a.publish else None
+    shorts = [] if a.no_shorts else man.get("shorts", [])
+    if a.publish == "now":
+        when, short_times = plan_times(len(shorts), a.tz)
+    else:
+        when = dt.datetime.strptime(a.publish, "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo(a.tz))
+        short_times = [when + dt.timedelta(hours=1 + 2 * i) for i in range(len(shorts))]
     done_f = ROOT / f"out/{a.name}-uploaded.json"
     done = json.loads(done_f.read_text()) if done_f.exists() else {}
 
     plan = [("long", man["video"], title, desc, tags, when)]
-    if not a.no_shorts:
-        offsets = [-4, -2, 2, 4, 6, 8]
-        for i, s in enumerate(man.get("shorts", [])):
-            st = s["title"].replace(" / ", " ").replace("/", " ").title().strip()
-            st = (st[:55] + " #shorts") if "#shorts" not in st.lower() else st[:60]
-            sd = f"Full documentary on the channel. {title}\n\n#shorts"
-            plan.append((s["id"], s["video"], st, sd, tags[:8], when + dt.timedelta(hours=offsets[i % len(offsets)]) if when else None))
+    for s, w in zip(shorts, short_times):
+        st = re.sub(r"\s+", " ", s["title"].replace(" / ", " ").replace("/", " ")).strip()  # NOT .title(): it turned "Didn't" into "Didn'T"
+        st = (st[:90] + " #shorts") if "#shorts" not in st.lower() else st[:100]
+        sd = f"Full documentary on the channel. {title}\n\n#shorts #history #geography"
+        plan.append((s["id"], s["video"], st, sd, tags[:8], w))
 
     for key, file, t, d, tg, w in plan:
-        print(f"{'SKIP (done)' if key in done else 'UPLOAD'}  {key:<12} {w.isoformat() if w else 'private draft'}  {t}")
+        print(f"{'SKIP (done)' if key in done else 'UPLOAD'}  {key:<12} {'private draft' if a.private_only else w.isoformat()}  {t}")
     if a.dry:
         return
     yt = youtube()
+    failures = []
     for key, file, t, d, tg, w in plan:
         if key in done:
             continue
+        if not (ROOT / file).exists():
+            failures.append(f"{key}: {file} missing"); continue
         if key != "long" and done.get("long"):  # link every Short to the long video
             d = d.replace("Full documentary on the channel.", f"Full documentary: https://youtu.be/{done['long']}")
-        vid = upload(yt, file, t, d, tg, w, a.private_only)
+        try:
+            vid = upload(yt, file, t, d, tg, w, a.private_only)
+        except Exception as e:  # noqa: BLE001  one failed Short must not stop the others
+            failures.append(f"{key}: {str(e)[:300]}"); print(f"  ! {key} failed: {str(e)[:300]}"); continue
         done[key] = vid
+        if key == "long" and not a.private_only:
+            done["publish_at"] = w.isoformat()
         done_f.write_text(json.dumps(done, indent=1))
         print(f"  -> https://youtu.be/{vid}")
         if key == "long":
-            from googleapiclient.http import MediaFileUpload
-            if man.get("thumbnail"):
-                yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(ROOT / man["thumbnail"]))).execute()
-            if man.get("captions") and (ROOT / man["captions"]).exists():
-                yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": "en", "name": "English", "isDraft": False}},
-                                     media_body=MediaFileUpload(str(ROOT / man["captions"]))).execute()
-    print("All uploads done. Check them in YouTube Studio before the publish time.")
+            extras(yt, vid, man)
+    print("Uploads done." if not failures else "Some uploads failed:\n  " + "\n  ".join(failures))
+    if "long" not in done:
+        sys.exit("The main video did not upload.")
 
 
 if __name__ == "__main__":

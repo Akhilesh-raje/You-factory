@@ -1,102 +1,127 @@
 """
-Publish one Short as an Instagram Reel, via the official Instagram Graph API (Content Publishing).
+Publish one Short as an Instagram Reel, via the official Instagram API (Content Publishing).
 
   python scripts/upload_instagram.py <name> --dry     # show what would be posted, post nothing
   python scripts/upload_instagram.py <name>
 
 Reads out/<name>-manifest.json for the first Short's rendered .mp4 and out/<name>-instagram.txt
-for the caption (hook + hashtags, written by factory/package.py). Already-posted names are
+for the caption (hook + hashtags, written by factory/package.py). An already-posted episode is
 remembered in out/<name>-ig-uploaded.json so a re-run never double-posts.
 
-The Graph API needs the *video itself* reachable at a public https URL (it fetches it, it does
-not accept a file upload) - this script hosts it as a GitHub Release asset on this same repo
-(public repo = free, no size limit that matters here) purely as a temporary handoff file: Meta
-downloads it once during container creation, after which the release asset can be deleted.
+Works with either kind of token:
+  - Instagram Login ("Unified login", token starts with IG...)  -> graph.instagram.com, account "me"
+  - Facebook Login (Page-linked, token starts with EAA...)       -> graph.facebook.com, needs IG_USER_ID
+Instagram Login has no direct file upload (Meta's resumable upload is Facebook-Login-only), so
+Meta has to download the video from a public https URL: it's put on a GitHub Release of this
+public repo just long enough for Meta to fetch it, then deleted.
 
-One-time setup (free, ~15 minutes) - see README/the chat guide for the full walkthrough:
-  1. Convert your Instagram account to a Professional (Business or Creator) account, in the app.
-  2. Create a Facebook Page (any name) and link it to that Instagram account (Instagram app:
-     Settings -> Account Center -> Accounts -> link; or do it from the Facebook Page's settings).
-  3. developers.facebook.com -> Create App -> type "Other" -> "Business" -> add the
-     "Instagram Graph API" product.
-  4. Graph API Explorer (developers.facebook.com/tools/explorer): pick your app, generate a
-     User Access Token with instagram_basic, instagram_content_publish, pages_show_list,
-     pages_read_engagement -> "Generate Access Token" -> approve.
-  5. Exchange it for a long-lived token (60 days, auto-refreshable):
-     GET https://graph.facebook.com/v21.0/oauth/access_token?grant_type=fb_exchange_token
-         &client_id=<APP_ID>&client_secret=<APP_SECRET>&fb_exchange_token=<SHORT_TOKEN>
-  6. Find your Instagram Business Account ID:
-     GET https://graph.facebook.com/v21.0/me/accounts?access_token=<LONG_TOKEN>   (lists your Pages -> page id)
-     GET https://graph.facebook.com/v21.0/<PAGE_ID>?fields=instagram_business_account&access_token=<LONG_TOKEN>
-  7. Add two GitHub secrets: IG_ACCESS_TOKEN (the long-lived token) and IG_USER_ID (the id from step 6).
+Secrets: IG_ACCESS_TOKEN (required), IG_USER_ID (only for Facebook-Login tokens).
+A long-lived Instagram token lasts 60 days; every run refreshes it (Meta extends it by 60 days
+from the refresh), so a channel that posts daily never lets it expire.
 """
 import argparse, json, os, pathlib, subprocess, sys, time, urllib.parse, urllib.request, urllib.error
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-GRAPH = "https://graph.facebook.com/v21.0"
+TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+IG_LOGIN = TOKEN.startswith("IG")
+GRAPH = "https://graph.instagram.com" if IG_LOGIN else "https://graph.facebook.com"
+REPO = os.environ.get("GITHUB_REPOSITORY", "")
 
 
 def api(method, path, **params):
-    token = os.environ["IG_ACCESS_TOKEN"]
-    url = f"{GRAPH}/{path}"
     params = {k: v for k, v in params.items() if v is not None}
-    if method == "GET":
-        url += "?" + urllib.parse.urlencode({**params, "access_token": token})
-        req = urllib.request.Request(url)
-    else:
-        body = urllib.parse.urlencode({**params, "access_token": token}).encode()
-        req = urllib.request.Request(url, data=body, method="POST")
+    q = urllib.parse.urlencode({**params, "access_token": TOKEN})
+    url = f"{GRAPH}/{path}"
+    req = urllib.request.Request(url + "?" + q) if method == "GET" else urllib.request.Request(url, data=q.encode(), method="POST")
     for attempt in range(4):
         try:
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=90) as r:
                 return json.loads(r.read())
         except urllib.error.HTTPError as e:
-            detail = e.read().decode("utf-8", "replace")[:500]
-            if e.code in (500, 502, 503) and attempt < 3:
-                time.sleep(10 * (attempt + 1)); continue
+            detail = e.read().decode("utf-8", "replace")[:800]
+            if e.code >= 500 and attempt < 3:
+                time.sleep(15 * (attempt + 1)); continue
             raise RuntimeError(f"Instagram API {e.code} on {path}: {detail}")
+        except (urllib.error.URLError, TimeoutError) as e:
+            if attempt < 3:
+                time.sleep(15 * (attempt + 1)); continue
+            raise RuntimeError(f"network error on {path}: {e}")
+
+
+def refresh_token():
+    """Extend the 60-day token. Meta refuses tokens younger than 24 h - that's fine, skip quietly."""
+    if not IG_LOGIN:
+        return
+    try:
+        r = api("GET", "refresh_access_token", grant_type="ig_refresh_token")
+        days = int(r.get("expires_in", 0)) // 86400
+        print(f"  token refreshed, valid ~{days} more days")
+        if r.get("access_token") and r["access_token"] != TOKEN:
+            # never print it: this repo is public, and so are its Actions logs
+            print("::add-mask::" + r["access_token"])
+            print("::warning::Instagram issued a new token string on refresh. The old one keeps working until it "
+                  "expires; generate a fresh long-lived token and update the IG_ACCESS_TOKEN secret within ~50 days.")
+    except Exception as e:  # noqa: BLE001
+        print(f"  token refresh skipped: {str(e)[:200]}")
+
+
+def gh(*args, check=True):
+    return subprocess.run(["gh", *args, "-R", REPO], capture_output=True, text=True, check=check)
 
 
 def host_on_github_release(name, file_path):
-    """Upload the rendered mp4 as a GitHub Release asset and return its public download URL.
-    Reuses a release tagged ig-<name> if this is a re-run (so retries don't pile up assets)."""
+    """Upload the mp4 as a GitHub Release asset; returns (stable github.com URL, tag)."""
     tag = f"ig-{name}"
-    exists = subprocess.run(["gh", "release", "view", tag], capture_output=True, text=True)
-    if exists.returncode != 0:
-        subprocess.run(["gh", "release", "create", tag, "--title", f"ig temp host: {name}",
-                         "--notes", "Temporary public URL so Meta can fetch this video. Safe to delete after the Reel is published.",
-                         "-R", os.environ.get("GITHUB_REPOSITORY", "")], check=True)
-    subprocess.run(["gh", "release", "upload", tag, str(file_path), "--clobber",
-                    "-R", os.environ.get("GITHUB_REPOSITORY", "")], check=True)
-    info = json.loads(subprocess.run(["gh", "release", "view", tag, "--json", "assets",
-                                       "-R", os.environ.get("GITHUB_REPOSITORY", "")],
-                                      capture_output=True, text=True, check=True).stdout)
+    if gh("release", "view", tag, check=False).returncode != 0:
+        gh("release", "create", tag, "--title", f"ig temp host: {name}", "--latest=false",
+           "--notes", "Temporary public URL so Meta can fetch this video. Deleted automatically after posting.")
+    gh("release", "upload", tag, str(file_path), "--clobber")
+    info = json.loads(gh("release", "view", tag, "--json", "assets").stdout)
     for a in info["assets"]:
         if a["name"] == pathlib.Path(file_path).name:
             return a["url"], tag
     raise RuntimeError("uploaded release asset but could not find its download URL")
 
 
+def final_url(url):
+    """github.com/.../releases/download/... answers with a redirect to a signed CDN URL. In case
+    Meta's fetcher doesn't follow redirects, this gives the URL it redirects to."""
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, *a, **k):
+            return None
+    try:
+        urllib.request.build_opener(NoRedirect).open(urllib.request.Request(url, method="HEAD"), timeout=30)
+    except urllib.error.HTTPError as e:
+        if e.code in (301, 302, 303, 307, 308) and e.headers.get("Location"):
+            return e.headers["Location"]
+    return url
+
+
 def delete_release(tag):
-    subprocess.run(["gh", "release", "delete", tag, "--yes", "--cleanup-tag",
-                    "-R", os.environ.get("GITHUB_REPOSITORY", "")], check=False)
+    gh("release", "delete", tag, "--yes", "--cleanup-tag", check=False)
 
 
-def publish_reel(ig_user_id, video_url, caption):
-    created = api("POST", f"{ig_user_id}/media", media_type="REELS", video_url=video_url, caption=caption, share_to_feed=True)
-    creation_id = created["id"]
-    for _ in range(60):  # up to ~10 min: Meta downloads + transcodes the video server-side
-        status = api("GET", creation_id, fields="status_code,status")
-        code = status.get("status_code")
+def publish_reel(account, video_url, caption):
+    created = api("POST", f"{account}/media", media_type="REELS", video_url=video_url, caption=caption)
+    cid = created["id"]
+    for _ in range(90):  # up to 15 min: Meta downloads + transcodes the video server-side
+        st = api("GET", cid, fields="status_code,status")
+        code = st.get("status_code")
         if code == "FINISHED":
             break
-        if code == "ERROR":
-            raise RuntimeError(f"Instagram container failed: {status}")
+        if code in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Instagram could not process the video: {st}")
         time.sleep(10)
     else:
-        raise RuntimeError("Instagram container never finished processing (timed out after 10 min)")
-    pub = api("POST", f"{ig_user_id}/media_publish", creation_id=creation_id)
-    return pub["id"]
+        raise RuntimeError("Instagram container never finished processing (15 min)")
+    for attempt in range(3):  # publish can briefly say 'media not ready' right after FINISHED
+        try:
+            return api("POST", f"{account}/media_publish", creation_id=cid)["id"]
+        except RuntimeError as e:
+            if attempt == 2:
+                raise
+            print(f"  publish retry: {str(e)[:150]}")
+            time.sleep(20)
 
 
 def main():
@@ -106,31 +131,44 @@ def main():
     a = ap.parse_args()
 
     man = json.loads((ROOT / f"out/{a.name}-manifest.json").read_text(encoding="utf-8"))
-    shorts = man.get("shorts", [])
+    shorts = [s for s in man.get("shorts", []) if (ROOT / s["video"]).exists()]
     if not shorts:
-        sys.exit("no Shorts in this manifest to post")
+        sys.exit("no rendered Short found to post")
     video_path = ROOT / shorts[0]["video"]
-    caption_path = ROOT / man.get("ig_caption", f"out/{a.name}-instagram.txt")
-    caption = caption_path.read_text(encoding="utf-8") if caption_path.exists() else man.get("metadata", "")
+    cap_f = ROOT / man.get("ig_caption", f"out/{a.name}-instagram.txt")
+    caption = cap_f.read_text(encoding="utf-8") if cap_f.exists() else shorts[0].get("title", "")
 
     done_f = ROOT / f"out/{a.name}-ig-uploaded.json"
     done = json.loads(done_f.read_text()) if done_f.exists() else {}
     if done.get("reel"):
-        print(f"SKIP (already posted): https://instagram.com/reel/{done['reel']}")
+        print(f"SKIP (already posted): media {done['reel']}")
         return
-    print(f"POST  {video_path.name}\n--- caption ---\n{caption}\n---")
+    print(f"POST  {video_path.name} ({video_path.stat().st_size // 1_000_000} MB) via {GRAPH}\n--- caption ---\n{caption}\n---")
     if a.dry:
         return
+    if not TOKEN:
+        sys.exit("IG_ACCESS_TOKEN is not set")
+    account = "me" if IG_LOGIN else os.environ.get("IG_USER_ID", "").strip()
+    if not account:
+        sys.exit("IG_USER_ID is required for a Facebook-Login (EAA...) token")
 
-    ig_user_id = os.environ["IG_USER_ID"]
+    refresh_token()
     url, tag = host_on_github_release(a.name, video_path)
     try:
-        media_id = publish_reel(ig_user_id, url, caption)
+        try:
+            media_id = publish_reel(account, url, caption)
+        except RuntimeError as e:
+            print(f"  first attempt failed ({str(e)[:200]}); retrying with the direct CDN URL")
+            media_id = publish_reel(account, final_url(url), caption)
     finally:
-        delete_release(tag)  # done or failed, no reason to keep a multi-hundred-MB asset around
-    done["reel"] = media_id
+        delete_release(tag)  # done or failed: no reason to keep a public copy around
+    try:
+        link = api("GET", media_id, fields="permalink").get("permalink", "")
+    except Exception:  # noqa: BLE001
+        link = ""
+    done.update(reel=media_id, permalink=link)
     done_f.write_text(json.dumps(done, indent=1))
-    print(f"  -> published Instagram Reel, media id {media_id}")
+    print(f"  -> published Instagram Reel {media_id} {link}")
 
 
 if __name__ == "__main__":
