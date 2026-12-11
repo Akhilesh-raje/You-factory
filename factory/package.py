@@ -27,7 +27,7 @@ def main(name):
         desc += [f"- {c.get('file', k).replace('File:', '')}: {c.get('artist', 'unknown')}, {c.get('license', '')}"
                  for k, c in credits.items()][:30]
         desc += [""]
-    desc += ["Maps: NASA Blue Marble. Sources: Wikipedia and the works it cites. Narration voice is synthetic (Kokoro TTS).",
+    desc += ["Maps: NASA Blue Marble. Sources: Wikipedia and the works it cites.",
              "", " ".join("#" + h.lstrip("#") for h in meta.get("hashtags", []))]
     text = "\n".join(desc)[:4900]
     (out / f"{name}-youtube.txt").write_text(

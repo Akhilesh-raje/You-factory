@@ -111,9 +111,33 @@ def plan_times(n_shorts, tz):
     The workflow runs at the audience's peak hours, so 'now' IS the right time; a fixed
     clock time (the old way) made the two daily runs collide on the same slot, and
     'publish time minus 4 h' for a Short could land in the past (API rejects that)."""
-    now = dt.datetime.now(ZoneInfo(tz))
+    # Continuous mode makes a video every ~45 min, around the clock. Publishing each one the
+    # moment it's done would dump several at 3 a.m. New York and split views between videos
+    # released minutes apart, so long videos go into a queue: at least GAP_H apart, and never
+    # inside the audience's night (moved to QUIET_END the next morning).
+    GAP_H, QUIET_START, QUIET_END = 2, 23, 7
+    zone = ZoneInfo(tz)
+    now = dt.datetime.now(zone)
     long_at = now + dt.timedelta(minutes=20)
-    return long_at, [long_at + dt.timedelta(hours=1 + 2 * i) for i in range(n_shorts)]
+    last_f = ROOT / "factory" / "state" / "last_publish.json"
+    try:
+        last = dt.datetime.fromisoformat(json.loads(last_f.read_text())["long"]).astimezone(zone)
+        long_at = max(long_at, last + dt.timedelta(hours=GAP_H))
+    except Exception:  # noqa: BLE001  first run / unreadable file: no queue yet
+        pass
+    if long_at.hour >= QUIET_START or long_at.hour < QUIET_END:
+        day = long_at.date() + dt.timedelta(days=1 if long_at.hour >= QUIET_START else 0)
+        long_at = dt.datetime.combine(day, dt.time(QUIET_END, 0), zone)
+    last_f.parent.mkdir(parents=True, exist_ok=True)
+    last_f.write_text(json.dumps({"long": long_at.isoformat()}))
+    shorts = []
+    for i in range(n_shorts):
+        t = long_at + dt.timedelta(hours=1 + 2 * i)
+        if t.hour >= QUIET_START or t.hour < QUIET_END:  # same night rule for Shorts
+            t = dt.datetime.combine(t.date() + dt.timedelta(days=1 if t.hour >= QUIET_START else 0),
+                                    dt.time(QUIET_END, 0), zone) + dt.timedelta(minutes=40 * (i + 1))
+        shorts.append(t)
+    return long_at, shorts
 
 
 def upload(yt, file, title, desc, tags, when, private_only, made_for_kids=False):

@@ -1,12 +1,17 @@
 """
-Publish one Short as an Instagram Reel, via the official Instagram API (Content Publishing).
+Publish every rendered Short as its own Instagram Reel, via the official Instagram API
+(Content Publishing).
 
   python scripts/upload_instagram.py <name> --dry     # show what would be posted, post nothing
   python scripts/upload_instagram.py <name>
 
-Reads out/<name>-manifest.json for the first Short's rendered .mp4 and out/<name>-instagram.txt
-for the caption (hook + hashtags, written by factory/package.py). An already-posted episode is
-remembered in out/<name>-ig-uploaded.json so a re-run never double-posts.
+Reads out/<name>-manifest.json for every Short's rendered .mp4. Each Reel gets its own caption
+(that Short's own hook/title line) followed by the shared hashtag set from
+out/<name>-instagram.txt (hook + hashtags, written by factory/package.py), so the posts don't
+look like duplicates of each other. Shorts are posted one after another with a short pause
+between each (Instagram processes each container server-side anyway, so this is mild spacing,
+not real time-of-day spreading). Already-posted Shorts are remembered per-id in
+out/<name>-ig-uploaded.json so a re-run never double-posts any of them.
 
 Works with either kind of token:
   - Instagram Login ("Unified login", token starts with IG...)  -> graph.instagram.com, account "me"
@@ -124,6 +129,13 @@ def publish_reel(account, video_url, caption):
             time.sleep(20)
 
 
+def caption_for(idx, short, shared_tags, episode_hook):
+    """First Short gets the episode's own written hook (matches the main video); every other
+    Short gets its own title as the hook instead, so the posts don't all read identically."""
+    hook = episode_hook if idx == 0 else (short.get("title") or episode_hook).strip()
+    return f"{hook}\n.\n.\n.\n{shared_tags}"[:2200]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("name")
@@ -134,41 +146,61 @@ def main():
     shorts = [s for s in man.get("shorts", []) if (ROOT / s["video"]).exists()]
     if not shorts:
         sys.exit("no rendered Short found to post")
-    video_path = ROOT / shorts[0]["video"]
+
     cap_f = ROOT / man.get("ig_caption", f"out/{a.name}-instagram.txt")
-    caption = cap_f.read_text(encoding="utf-8") if cap_f.exists() else shorts[0].get("title", "")
+    full_caption = cap_f.read_text(encoding="utf-8") if cap_f.exists() else shorts[0].get("title", "")
+    hook, _, tags = full_caption.partition("\n.\n.\n.\n")
+    if not tags:  # no separator found (short fallback caption, or a hand-edited file): no tags to split out
+        hook, tags = full_caption, ""
 
     done_f = ROOT / f"out/{a.name}-ig-uploaded.json"
     done = json.loads(done_f.read_text()) if done_f.exists() else {}
-    if done.get("reel"):
-        print(f"SKIP (already posted): media {done['reel']}")
+    posted = {r["short_id"] for r in done.get("reels", [])}
+    todo = [(i, s) for i, s in enumerate(shorts) if s["id"] not in posted]
+    if not todo:
+        print(f"SKIP (already posted all {len(shorts)} Shorts)")
         return
-    print(f"POST  {video_path.name} ({video_path.stat().st_size // 1_000_000} MB) via {GRAPH}\n--- caption ---\n{caption}\n---")
-    if a.dry:
-        return
-    if not TOKEN:
+
+    if not TOKEN and not a.dry:
         sys.exit("IG_ACCESS_TOKEN is not set")
     account = "me" if IG_LOGIN else os.environ.get("IG_USER_ID", "").strip()
-    if not account:
+    if not account and not a.dry:
         sys.exit("IG_USER_ID is required for a Facebook-Login (EAA...) token")
 
     refresh_token()
-    url, tag = host_on_github_release(a.name, video_path)
-    try:
+    failures = []
+    for i, s in todo:
+        video_path = ROOT / s["video"]
+        caption = caption_for(i, s, tags, hook)
+        print(f"POST [{i + 1}/{len(shorts)}] {video_path.name} ({video_path.stat().st_size // 1_000_000} MB) "
+              f"via {GRAPH}\n--- caption ---\n{caption}\n---")
+        if a.dry:
+            continue
+        url, tag = host_on_github_release(f"{a.name}-{s['id']}", video_path)
         try:
-            media_id = publish_reel(account, url, caption)
-        except RuntimeError as e:
-            print(f"  first attempt failed ({str(e)[:200]}); retrying with the direct CDN URL")
-            media_id = publish_reel(account, final_url(url), caption)
-    finally:
-        delete_release(tag)  # done or failed: no reason to keep a public copy around
-    try:
-        link = api("GET", media_id, fields="permalink").get("permalink", "")
-    except Exception:  # noqa: BLE001
-        link = ""
-    done.update(reel=media_id, permalink=link)
-    done_f.write_text(json.dumps(done, indent=1))
-    print(f"  -> published Instagram Reel {media_id} {link}")
+            try:
+                media_id = publish_reel(account, url, caption)
+            except RuntimeError as e:
+                print(f"  first attempt failed ({str(e)[:200]}); retrying with the direct CDN URL")
+                media_id = publish_reel(account, final_url(url), caption)
+        except Exception as e:  # noqa: BLE001  one Short failing must not sink the rest
+            print(f"  FAILED to post {s['id']}: {str(e)[:300]}")
+            failures.append(s["id"])
+            delete_release(tag)
+            continue
+        delete_release(tag)  # done: no reason to keep a public copy around
+        try:
+            link = api("GET", media_id, fields="permalink").get("permalink", "")
+        except Exception:  # noqa: BLE001
+            link = ""
+        done.setdefault("reels", []).append({"short_id": s["id"], "media_id": media_id, "permalink": link})
+        done["reel"], done["permalink"] = media_id, link  # back-compat: last-posted, read by the Summary step
+        done_f.write_text(json.dumps(done, indent=1))
+        print(f"  -> published Instagram Reel {media_id} {link}")
+        if i != todo[-1][0]:
+            time.sleep(30)  # brief spacing between back-to-back container creations
+    if failures:
+        print(f"posted {len(todo) - len(failures)}/{len(todo)} Shorts; failed: {', '.join(failures)} (will retry next run)")
 
 
 if __name__ == "__main__":

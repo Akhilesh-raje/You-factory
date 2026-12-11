@@ -70,6 +70,11 @@ Already published (do NOT repeat or closely overlap): {json.dumps(done[-120:])}
 Propose {CFG['topic_candidates_per_day']} NEW video topics that people already search for. Mix formats: rich vs poor neighbours,
 rise and fall, one ruler's story, "why X", "how X got rich", mysteries. Each must be explainable with maps and real
 historical photos, and have solid English Wikipedia coverage.
+At least a third of the topics should be the HISTORY BEHIND something currently in the news or trending online
+right now - a border dispute, a conflict, an election that redrew influence, a natural disaster that reshaped a
+region, a resource discovery, a country renaming itself or changing its flag/capital, and similar - told as "the
+real story behind X", never as a live news report (no breaking-news claims, no numbers you cannot also find on
+Wikipedia). Use your own knowledge of what's currently happening in the world to choose these.
 Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types into YouTube search (3-7 words)",
 "title":"click-worthy honest title under 65 chars","angle":"one sentence: the question the video answers",
 "wiki":["2-3 exact English Wikipedia page titles"]}}]}}""", temperature=0.9)

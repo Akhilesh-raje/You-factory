@@ -5,7 +5,7 @@
 Writes episode/<name>.json, episode/vshorts/<name>-s1..3.json, public/images/<name>/*.jpg + credits.json,
 factory/state/<name>.meta.json (title, description, tags, thumbnail text/photo, shorts titles).
 """
-import json, re, sys, time
+import json, random, re, sys, time
 from common import CFG, FACTORY, ROOT, add_skipped, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text
 from quality_gate import repair_episode, repair_short, GateError
 
@@ -14,7 +14,23 @@ PALETTE = ["#d4a843", "#b83227", "#2b8a57", "#2457a6", "#a66d2e", "#7a4ea3"]
 SYSTEM = """You write scripts for a faceless YouTube history channel that uses animated satellite maps and real
 archival photos. Style: clear, gripping, accurate. Short sentences, one idea each, written for a curious 14-year-old.
 Every number is concrete and rounded, with "about" where sources differ. Only state facts that appear in the
-RESEARCH text you are given. Never invent quotes. Output strictly valid JSON matching the schema."""
+RESEARCH text you are given. Never invent quotes. Output strictly valid JSON matching the schema.
+
+RETENTION IS THE #1 PRIORITY - modern viewers decide whether to keep watching within seconds, over and over,
+for the whole video. Write every scene as an open loop: end it on a question, a surprising half-fact, or a
+"but then..." turn that the NEXT scene immediately answers or pays off - which itself opens a new loop. Never
+let two scenes in a row feel settled or complete on their own; the viewer should always feel one more answer is
+one sentence away. The cold open (first chapter) must hook with the single strangest or highest-stakes fact in
+the whole story, not background or setup. Avoid throat-clearing ("Let's talk about...", "In this video...").
+Cut every sentence that doesn't advance the hook chain - if it can be deleted without losing a fact or a
+question, delete it.
+
+SOUND HUMAN, NOT LIKE AN AI. Write the way a sharp storyteller talks out loud: contractions, plain words,
+varied sentence length, the odd one-word sentence. Never use these tell-tale AI phrases or anything like them:
+"delve", "tapestry", "testament to", "rich history", "nestled", "a pivotal moment", "it's worth noting",
+"in conclusion", "fascinating", "intriguing", "embark", "journey through", "the annals of history",
+"stands as", "shrouded in mystery", "little did they know", "fast forward to", "buckle up". No summing-up
+moral at the end; end on the last surprising fact or a question that sends them to the next video."""
 
 _P = ROOT / "akhilesh.md"
 if _P.exists():  # the creator's voice: SYSTEM gets the channel-voice part only
@@ -236,6 +252,10 @@ def to_visual(v, name, photos, i, long_form=True):
 
 
 def convert(ep, name, photos):
+    # Pick one voice for this whole episode (long video + its Shorts share it, so a Short cut
+    # from the long video never jumps voice mid-clip) - a mix of male and female, US and UK
+    # Kokoro voices, so the channel doesn't sound like one person every single day.
+    voice = random.choice(CFG.get("voices") or [CFG["voice"]])
     scenes, n = [], 0
     for ch in ep["chapters"]:
         scenes.append({"type": "title", "text": ch["title"].upper()[:40], "narration": "", "hold": 2})
@@ -251,7 +271,7 @@ def convert(ep, name, photos):
             if not nar:  # a weaker fallback model occasionally drops this key on one scene -
                 continue  # drop just that scene rather than crash or render a mute gap
             scenes.append({**first, "date": ch.get("date", "")[:20].upper(), "narration": nar, "shots": shots})
-    meta = {"title": ep["title"], "localVoice": CFG["voice"], "localSpeed": CFG["voice_speed"], "captions": False, "guide": False}
+    meta = {"title": ep["title"], "localVoice": voice, "localSpeed": CFG["voice_speed"], "captions": True, "guide": False}
     shorts = []
     for k, sh in enumerate(ep.get("shorts", [])[:3], 1):
         ss = []
@@ -262,8 +282,8 @@ def convert(ep, name, photos):
             vis = to_visual(sc.get("visual", {}), name, photos, j, long_form=False) or {"type": "photo"}
             ss.append({**vis, "narration": nar, "shots": []})
         l1, l2 = sh.get("title_line1", "")[:18].upper(), sh.get("title_line2", "")[:22].upper()
-        shorts.append({"id": f"{name}-s{k}", "title": f"{l1} / {l2}", "shortTitle": [l1, l2], "localVoice": CFG["voice"],
-                       "localSpeed": CFG["voice_speed"], "captions": False, "guide": False, "scenes": ss,
+        shorts.append({"id": f"{name}-s{k}", "title": f"{l1} / {l2}", "shortTitle": [l1, l2], "localVoice": voice,
+                       "localSpeed": CFG["voice_speed"], "captions": True, "guide": False, "scenes": ss,
                        "yt_title": sh.get("yt_title", f"{l1} {l2}")[:55]})
     return {**meta, "scenes": scenes}, shorts
 
