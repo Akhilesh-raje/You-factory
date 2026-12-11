@@ -6,7 +6,7 @@ Writes episode/<name>.json, episode/vshorts/<name>-s1..4.json, public/images/<na
 factory/state/<name>.meta.json (title, description, tags, thumbnail text/photo, shorts titles).
 """
 import json, random, re, sys, time
-from common import CFG, FACTORY, ROOT, add_skipped, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text
+from common import CFG, FACTORY, ROOT, add_skipped, learnings, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text
 from quality_gate import repair_episode, repair_short, GateError
 
 PALETTE = ["#d4a843", "#b83227", "#2b8a57", "#2457a6", "#a66d2e", "#7a4ea3"]
@@ -31,6 +31,9 @@ varied sentence length, the odd one-word sentence. Never use these tell-tale AI 
 "in conclusion", "fascinating", "intriguing", "embark", "journey through", "the annals of history",
 "stands as", "shrouded in mystery", "little did they know", "fast forward to", "buckle up". No summing-up
 moral at the end; end on the last surprising fact or a question that sends them to the next video."""
+
+if learnings():  # what the channel's own analytics say works (scripts/learn.py, refreshed daily)
+    SYSTEM += "\n\nLESSONS FROM THIS CHANNEL'S OWN RESULTS - apply them:\n" + learnings()
 
 _P = ROOT / "akhilesh.md"
 if _P.exists():  # the creator's voice: SYSTEM gets the channel-voice part only

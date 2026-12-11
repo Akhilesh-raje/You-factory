@@ -30,6 +30,15 @@ def add_skipped(topic, reason):
     SKIP_F.write_text(json.dumps(s[-300:], ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def learnings():
+    """Lessons from how past videos performed (written daily by scripts/learn.py), or ""."""
+    f = FACTORY / "state" / "learnings.json"
+    try:
+        return json.loads(f.read_text(encoding="utf-8")).get("lessons", "") if f.exists() else ""
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def save_state(s):
     STATE_F.parent.mkdir(parents=True, exist_ok=True)
     STATE_F.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -1,0 +1,43 @@
+# Every 3 hours: reply warmly to real commenters (YouTube + Instagram), link each Short to its full
+# video, and (once a day) refresh the lessons learned from how the videos performed.
+# Settings (repo Variables, optional): MAX_REPLIES_PER_DAY (default 20 per platform),
+# MAX_REPLIES_PER_RUN (default 6), ENGAGE_PAUSED = "true" to stop replying.
+name: engage
+on:
+  schedule:
+    - cron: "37 */3 * * *"
+  workflow_dispatch:
+
+concurrency: { group: engage, cancel-in-progress: false }
+permissions: { contents: write }
+
+jobs:
+  engage:
+    if: vars.ENGAGE_PAUSED != 'true' && vars.PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      MAX_REPLIES_PER_DAY: ${{ vars.MAX_REPLIES_PER_DAY }}
+      MAX_REPLIES_PER_RUN: ${{ vars.MAX_REPLIES_PER_RUN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q google-api-python-client google-auth google-auth-oauthlib
+      - name: Learn from results (at most once a day)
+        run: python scripts/learn.py || echo "learning skipped"
+      - name: Reply to comments, link Shorts to full videos
+        run: python scripts/engage.py
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
+          for f in factory/state/engaged.json factory/state/learnings.json; do [ -e "$f" ] && git add "$f"; done
+          git diff --cached --quiet && { echo "nothing to save"; exit 0; }
+          git commit -q -m "engage: replies and lessons ($(date -u +%F\ %H:%M))"
+          for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 5; done

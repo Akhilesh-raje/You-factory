@@ -5,7 +5,7 @@ A line in factory/wishlist.txt always wins (your manual override): the first unu
   python factory/find_topic.py            -> writes factory/state/today_topic.json
 """
 import datetime as dt, json, os, re, sys
-from common import CFG, FACTORY, ROOT, llm_json, log, skipped, state
+from common import CFG, FACTORY, ROOT, learnings, llm_json, log, skipped, state
 
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -75,6 +75,7 @@ right now - a border dispute, a conflict, an election that redrew influence, a n
 region, a resource discovery, a country renaming itself or changing its flag/capital, and similar - told as "the
 real story behind X", never as a live news report (no breaking-news claims, no numbers you cannot also find on
 Wikipedia). Use your own knowledge of what's currently happening in the world to choose these.
+{("What this channel's own results show so far (follow these):" + chr(10) + learnings()) if learnings() else ""}
 Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types into YouTube search (3-7 words)",
 "title":"click-worthy honest title under 65 chars","angle":"one sentence: the question the video answers",
 "wiki":["2-3 exact English Wikipedia page titles"]}}]}}""", temperature=0.9)

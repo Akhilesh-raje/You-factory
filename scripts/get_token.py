@@ -9,6 +9,8 @@ with Drive's drive.file scope in a single consent screen for an unverified app:
   "This request contains scopes that cannot be requested together"
 
   1st popup -> secrets/token.json        -> paste into GitHub secret YT_TOKEN_JSON
+               (YouTube upload + comments + read-only Analytics. For Analytics also enable
+               "YouTube Analytics API" in the Google Cloud project: APIs & Services -> Library)
   2nd popup -> secrets/token_drive.json  -> paste into GitHub secret DRIVE_TOKEN_JSON
 """
 from upload_youtube import creds, drive_creds, SECRETS

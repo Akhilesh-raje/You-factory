@@ -30,7 +30,8 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # consent screen for an unverified app ("scopes that cannot be requested together"). So this
 # is two separate OAuth logins/tokens, not one: YouTube scopes -> token.json / YT_TOKEN_JSON,
 # Drive scope -> token_drive.json / DRIVE_TOKEN_JSON. Same Google account, two approvals.
-YT_SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]
+YT_SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl",
+             "https://www.googleapis.com/auth/yt-analytics.readonly"]  # analytics: read-only, for the learning loop
 DRIVE_SCOPES = ["https://www.googleapis.com/auth/drive.file"]  # only folders/files this app creates
 SECRETS = ROOT / "secrets"
 
@@ -42,9 +43,11 @@ def _creds(scopes, token_name, env_var):
     tok = SECRETS / token_name
     creds = None
     if os.environ.get(env_var):  # CI: token passed as a secret
-        creds = Credentials.from_authorized_user_info(json.loads(os.environ[env_var]), scopes)
+        # the token's OWN scopes, not `scopes`: refreshing an older token while asking for a scope it
+        # was never granted (e.g. analytics, added later) makes Google refuse with invalid_scope
+        creds = Credentials.from_authorized_user_info(json.loads(os.environ[env_var]))
     elif tok.exists():
-        creds = Credentials.from_authorized_user_file(str(tok), scopes)
+        creds = Credentials.from_authorized_user_file(str(tok))
     if creds and creds.expired and creds.refresh_token:
         try:
             creds.refresh(Request())
@@ -68,6 +71,11 @@ def creds():  # YouTube scopes - kept as the default for existing callers
 
 def drive_creds():
     return _creds(DRIVE_SCOPES, "token_drive.json", "DRIVE_TOKEN_JSON")
+
+
+def has_scope(scope):
+    c = creds()
+    return bool(c.scopes) and any(scope in x for x in c.scopes)
 
 
 def youtube():
