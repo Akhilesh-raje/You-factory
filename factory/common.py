@@ -165,6 +165,28 @@ def _parse_json(text):
 _DEAD_MODELS = set()  # out of daily quota / not available to this key: skip for the rest of the run
 
 
+_OR_MODELS = None
+
+
+def _openrouter_models():
+    """Free OpenRouter models come and go every few weeks, so a fixed list goes stale. Use the
+    configured ones that still exist, then the free models with the biggest context window."""
+    global _OR_MODELS
+    if _OR_MODELS is None:
+        want = CFG["llm"].get("openrouter_models", [])
+        try:
+            data = http("https://openrouter.ai/api/v1/models", timeout=60, tries=2).get("data", [])
+            free = [m for m in data if str(m.get("id", "")).endswith(":free") and int(m.get("context_length") or 0) >= 32000]
+            ids = {m["id"] for m in free}
+            big = [m["id"] for m in sorted(free, key=lambda m: -int(m.get("context_length") or 0))]
+            _OR_MODELS = ([w for w in want if w in ids] + [b for b in big if b not in want])[:4]
+            log(f"openrouter free models: {', '.join(_OR_MODELS) or 'none'}")
+        except Exception as e:  # noqa: BLE001  list unavailable: fall back to the configured ones
+            log(f"openrouter model list unavailable ({str(e)[:100]}); using config")
+            _OR_MODELS = want
+    return _OR_MODELS
+
+
 def llm_json(prompt, system="", max_tokens=16000, temperature=0.7, cheap=False):
     """Ask the free models for JSON. Tries each Gemini model in config, then OpenRouter free models.
     Every Gemini model has its OWN free daily quota, so listing several multiplies what we can use
@@ -210,7 +232,7 @@ def llm_json(prompt, system="", max_tokens=16000, temperature=0.7, cheap=False):
         except Exception as e:  # noqa: BLE001  try the next model
             errors.append(f"gemini/{model}: {str(e)[:200]}")
     okey = os.environ.get("OPENROUTER_API_KEY")
-    for model in CFG["llm"]["openrouter_models"] if okey else []:
+    for model in _openrouter_models() if okey else []:
         try:
             msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
             r = http("https://openrouter.ai/api/v1/chat/completions",
