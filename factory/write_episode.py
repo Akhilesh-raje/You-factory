@@ -95,7 +95,7 @@ Return JSON:
    "scenes":[{{"narration":"...","visual":{{...}},"shots":[{{"cue":"word","visual":{{...}}}}]}}]}}],
  "shorts":[{{"title_line1":"MAX 18 CHARS","title_line2":"MAX 22 CHARS","yt_title":"<= 55 chars",
    "scenes":[{{"narration":"...","visual":{{...}}}}]}}]}}"""
-    return llm_json(prompt, SYSTEM, max_tokens=24000)
+    return llm_json(prompt, SYSTEM, max_tokens=32000)
 
 
 def fact_check(ep, text):

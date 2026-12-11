@@ -45,14 +45,60 @@ def http(url, data=None, headers=None, timeout=120, raw=False, tries=6):
 
 
 # ---------------------------------------------------------------- LLM
+def _repair_json(text):
+    """Last resort for a response that got cut off mid-object (hit the token limit, or the
+    model just trailed off). Walks it char by char tracking open strings/arrays/objects and
+    the last position where we sat cleanly between two values (an ok point to cut at).
+    Tries closing everything right where the text ends first (keeps the most content);
+    if that still isn't valid JSON, falls back to cutting at the last ok point instead
+    (drops only the dangling, unparseable tail)."""
+    stack, in_str, esc, last_ok = [], False, False, 0
+    for i, c in enumerate(text):
+        if in_str:
+            if esc: esc = False
+            elif c == "\\": esc = True
+            elif c == '"': in_str = False; last_ok = i + 1
+            continue
+        if c == '"': in_str = True
+        elif c in "{[": stack.append(c)
+        elif c in "}]":
+            if stack: stack.pop()
+            last_ok = i + 1
+        elif c == ",": last_ok = i  # cut before a trailing comma, not after it
+        elif c not in " \t\n\r": last_ok = i + 1
+
+    def close(base, open_stack):
+        out = base
+        for c in reversed(open_stack):
+            out += "}" if c == "{" else "]"
+        return out
+
+    attempt = text.rstrip()
+    if in_str:
+        attempt += '"'
+    else:
+        attempt = attempt.rstrip(",")
+    try:
+        return json.loads(close(attempt, stack))
+    except json.JSONDecodeError:
+        pass
+    cut = text[:last_ok].rstrip().rstrip(",")
+    return json.loads(close(cut, stack))
+
+
 def _parse_json(text):
     text = text.strip()
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
     try:
         return json.loads(text)
     except json.JSONDecodeError:
-        a, b = min([i for i in (text.find("{"), text.find("[")) if i >= 0] or [0]), max(text.rfind("}"), text.rfind("]"))
+        pass
+    a = min([i for i in (text.find("{"), text.find("[")) if i >= 0] or [0])
+    b = max(text.rfind("}"), text.rfind("]"))
+    try:
         return json.loads(text[a:b + 1])
+    except json.JSONDecodeError:
+        return _repair_json(text[a:])
 
 
 def llm_json(prompt, system="", max_tokens=16000, temperature=0.7):
@@ -68,7 +114,10 @@ def llm_json(prompt, system="", max_tokens=16000, temperature=0.7):
             if system:
                 body["systemInstruction"] = {"parts": [{"text": system}]}
             r = http(url, body, timeout=300, tries=3)
-            text = "".join(p.get("text", "") for p in r["candidates"][0]["content"]["parts"])
+            cand = r["candidates"][0]
+            text = "".join(p.get("text", "") for p in cand["content"]["parts"])
+            if cand.get("finishReason") == "MAX_TOKENS":
+                log(f"  ! gemini/{model} hit the {max_tokens}-token limit; repairing truncated JSON")
             log(f"LLM ok: gemini/{model}")
             return _parse_json(text)
         except Exception as e:  # noqa: BLE001  try the next model
