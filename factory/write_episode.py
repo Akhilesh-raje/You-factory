@@ -184,18 +184,28 @@ def convert(ep, name, photos):
 
 
 def download(name, photos, used):
+    """One photo failing to download (Wikimedia's CDN occasionally blocks even after our
+    retries) must not sink the whole episode: skip it and keep going. quality_gate's repair
+    functions already tolerate a photo being missing by falling back to another visual."""
     out = ROOT / "public" / "images" / name
     out.mkdir(parents=True, exist_ok=True)
-    credits = {}
+    credits, failed = {}, set()
     for k in sorted(used):
         m = photos[k]
         p = out / f"{k}.jpg"
-        if not p.exists():
-            p.write_bytes(http(m["url"], raw=True, timeout=180))
-            time.sleep(1.5)
-        credits[k] = {"file": m["file"], "artist": m["artist"], "license": m["license"]}
+        try:
+            if not p.exists():
+                p.write_bytes(http(m["url"], raw=True, timeout=180, tries=4))
+                time.sleep(2)
+            credits[k] = {"file": m["file"], "artist": m["artist"], "license": m["license"]}
+        except Exception as e:  # noqa: BLE001
+            failed.add(k)
+            log(f"  ! photo {k} failed, skipping: {str(e)[:200]}")
     (out / "credits.json").write_text(json.dumps(credits, ensure_ascii=False, indent=1), encoding="utf-8")
-    log(f"downloaded {len(used)} photos")
+    log(f"downloaded {len(credits)}/{len(used)} photos" + (f" ({len(failed)} skipped)" if failed else ""))
+    if len(credits) < 2:
+        raise RuntimeError(f"only {len(credits)} photo(s) downloaded, too few for a video")
+    return failed
 
 
 def main(name):
@@ -216,7 +226,24 @@ def main(name):
     for s in shorts:
         used |= {re.search(r"images/[^/]+/([^.]+)\.jpg", json.dumps(sc)).group(1)
                  for sc in s["scenes"] if re.search(r"images/[^/]+/([^.]+)\.jpg", json.dumps(sc))}
-    download(name, photos, used)
+    failed = download(name, photos, used)
+    if failed:
+        # Swap any reference to a photo that didn't download for one that did, so the
+        # schema the renderer expects (type "image"/"photo" + "src") never changes shape.
+        used -= failed
+        survivors = iter(sorted(used) * 3)  # cycle: there are always fewer bad photos than good
+
+        def _fix(obj):
+            if isinstance(obj, dict):
+                src = obj.get("src", "")
+                if any(src.endswith(f"/{k}.jpg") for k in failed):
+                    obj["src"] = f"images/{name}/{next(survivors)}.jpg"
+                for v in obj.values():
+                    _fix(v)
+            elif isinstance(obj, list):
+                for v in obj:
+                    _fix(v)
+        _fix(episode); _fix(shorts)
     (ROOT / "episode" / "vshorts").mkdir(parents=True, exist_ok=True)
     (ROOT / "episode" / f"{name}.json").write_text(json.dumps(episode, ensure_ascii=False, indent=1), encoding="utf-8")
     for s in shorts:
