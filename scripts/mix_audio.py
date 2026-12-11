@@ -32,6 +32,28 @@ sfx_pop = load_audio("sfx/pop.wav")
 sfx_hit = load_audio("sfx/hit.wav")
 
 
+def ambient_bed(n_samples: int) -> np.ndarray:
+    """A quiet, royalty-free (procedurally generated, no licensed track needed) drone that sits
+    under the whole mix so the ~0.7-0.8s gaps between narration lines are never true silence -
+    measured on real renders, those gaps read as dead air and invite a swipe away on Shorts.
+    Low root/fifth/octave sines with a slow detune wobble and an even slower volume "breath",
+    kept far enough below the narration (~-27dB under a normalized peak) to stay subliminal."""
+    t = np.arange(n_samples) / SR
+    freqs = (55.0, 82.5, 110.0, 164.8)  # A1, E2, A2, E3: a simple open cinematic drone
+    bed = np.zeros(n_samples, dtype=np.float32)
+    for i, f in enumerate(freqs):
+        detune = 1 + 0.0015 * np.sin(2 * np.pi * 0.06 * t + i * 1.7)
+        bed += np.sin(2 * np.pi * f * detune * t).astype(np.float32)
+    bed /= len(freqs)
+    bed *= 0.6 + 0.4 * np.sin(2 * np.pi * t / 9.5 + 1.0)  # slow breathing swell
+    fade = min(SR * 2, n_samples // 4)
+    if fade > 0:
+        bed[:fade] *= np.linspace(0, 1, fade, dtype=np.float32)
+        bed[-fade:] *= np.linspace(1, 0, fade, dtype=np.float32)
+    bed *= 0.045
+    return np.stack([bed, bed], axis=1)
+
+
 def cue_time(words, cue, default=-1.0):
     if not cue:
         return default
@@ -45,7 +67,7 @@ def cue_time(words, cue, default=-1.0):
 
 total_frames = sum(round(s["duration"] * FPS) for s in tl["scenes"])
 total_samples = int(total_frames / FPS * SR) + SR
-mix = np.zeros((total_samples, 2), dtype=np.float32)
+mix = ambient_bed(total_samples)
 
 
 def add(buf: np.ndarray, start_sec: float, vol: float = 1.0):

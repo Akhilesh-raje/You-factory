@@ -26,7 +26,8 @@ const VW = 1080, VH = 1920;
 type Cfg = { title: string[]; scenes: any[] };
 const ALL = vshorts as unknown as Record<string, Cfg>;
 const total = (c: Cfg) => c.scenes.reduce((a, s) => a + s.duration, 0);
-const TAIL = 2.6; // seconds after the narration for the "full story" card
+const TAIL = 1.8; // seconds after the narration for the "full story" card (was 2.6: measured
+// ~3.3s of true silence at the end of every Short - trimmed so completion rate stops paying for it)
 export const vshortFrames = (id: string, fps: number) => Math.round(((ALL[id] && total(ALL[id]) + TAIL) || 1) * fps);
 
 const useT = () => useCurrentFrame() / useVideoConfig().fps;
@@ -304,9 +305,15 @@ export const VShort: React.FC<{ id: string }> = ({ id }) => {
   const small = ease(prog(t, 2.3, 2.8));
   const titleIn = backOut(clamp01(frame / 10));
   const ctaIn = clamp01((frame - (durationInFrames - TAIL * fps)) / 8);
+  const openFade = clamp01(frame / 4); // kills the one unbranded "bare map" instant at frame 0
+  // Both Subscribe popups (mid-video + outro) must hide the channel-name footer while they're
+  // on screen - they share the same bottom-of-screen real estate and were stacking illegibly.
+  const subAt = [Math.round(durationInFrames * 0.45), durationInFrames - Math.round(TAIL * fps)];
+  const subWindow = Math.round(Math.min(3.2, TAIL) * fps);
+  const subscribeVisible = subAt.some((at) => frame >= at && frame < at + subWindow);
   let from = 0;
   return (
-    <AbsoluteFill style={{ background: "#000" }}>
+    <AbsoluteFill style={{ background: "#000", opacity: openFade }}>
       {c.scenes.map((s, i) => {
         const len = Math.round((s.duration + (i === c.scenes.length - 1 ? TAIL : 0)) * fps);
         const el = <Sequence key={i} from={from} durationInFrames={len}><Scene s={s} idx={i} /></Sequence>;
@@ -324,10 +331,10 @@ export const VShort: React.FC<{ id: string }> = ({ id }) => {
       {/* progress bar */}
       <div style={{ position: "absolute", top: 0, left: 0, height: 14, width: VW * (frame / durationInFrames), background: "#ffd400" }} />
 
-      {[Math.round(durationInFrames * 0.45), durationInFrames - Math.round(TAIL * fps)].map((at, i) => (
-        <Sequence key={"s" + i} from={at} durationInFrames={Math.round(Math.min(3.2, TAIL) * fps)}><Subscribe /></Sequence>
+      {subAt.map((at, i) => (
+        <Sequence key={"s" + i} from={at} durationInFrames={subWindow}><Subscribe /></Sequence>
       ))}
-      {ctaIn < 0.5 && <div style={{ position: "absolute", bottom: 60, width: VW, textAlign: "center", fontFamily: BOLD, letterSpacing: 2, fontSize: 40, color: "rgba(255,255,255,0.7)" }}>{brand.channel.toUpperCase()}</div>}
+      {!subscribeVisible && ctaIn < 0.5 && <div style={{ position: "absolute", bottom: 60, width: VW, textAlign: "center", fontFamily: BOLD, letterSpacing: 2, fontSize: 40, color: "rgba(255,255,255,0.7)" }}>{brand.channel.toUpperCase()}</div>}
       {ctaIn > 0 && (
         <div style={{ position: "absolute", top: 520, left: 70, width: VW - 140, padding: "40px 30px", boxSizing: "border-box", textAlign: "center",
           background: "#111", border: "6px solid #ffd400", borderRadius: 26, boxShadow: "0 20px 60px rgba(0,0,0,0.7)", transform: `scale(${backOut(ctaIn)})` }}>
