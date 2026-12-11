@@ -145,5 +145,8 @@ jobs:
           for f in out/*-uploaded.json out/*-ig-uploaded.json out/*-manifest.json out/*-youtube.txt out/*-instagram.txt; do git add -f "$f" || true; done
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -q -m "factory: ${{ steps.ep.outputs.name }} ($(date -u +%F))"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          # --autostash: the render/package steps leave unstaged leftovers (e.g. regenerated
+          # src/vshorts.json) that otherwise make `git pull --rebase` refuse with "You have
+          # unstaged changes" and silently drop this commit from main every single run.
+          for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 5; done
       # Failures are handled by .github/workflows/doctor.yml (diagnose, retry, fix PR, or an issue for you).
