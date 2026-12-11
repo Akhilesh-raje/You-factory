@@ -61,13 +61,23 @@ photos, paintings, artefacts, maps and places in this story (people, cities, obj
     return wiki, text, photos
 
 
-def write(topic, text, photos):
+def write(topic, text, photos, strict=False):
     lo, hi = CFG["target_words"]
     keys = {k: f"{v['desc'] or v['file']} ({v['date']})"[:110] for k, v in photos.items()}
+    # A weaker fallback model (the free daily quota on the main one runs out fast under real
+    # traffic) tends to under-write: 3-4 thin chapters instead of 5-7, well short of {lo}. A
+    # plain retry with the same prompt reproduces the same mistake, so a rejected-for-too-short
+    # retry gets this extra, blunter paragraph instead.
+    length_warning = f"""
+CRITICAL LENGTH REQUIREMENT - your previous attempt was too short and was rejected: you must
+write AT LEAST {lo} words of narration, ideally {(lo + hi) // 2}. Count as you go. If you are
+tempted to wrap up before chapter 5, DON'T - write all 5-7 chapters in full, each with 2-4
+scenes of 25-60 words. A short, thin answer is a failed answer here.
+""" if strict else ""
     prompt = f"""TOPIC: {topic['topic']}
 ANGLE: {topic.get('angle') or 'answer the obvious question a viewer has about this topic'}
 WORKING TITLE: {topic.get('title', '')}
-
+{length_warning}
 RESEARCH (the only facts you may use):
 {text}
 
@@ -232,9 +242,10 @@ def download(name, photos, used):
 def main(name):
     topic = json.loads((FACTORY / "state" / "today_topic.json").read_text(encoding="utf-8"))
     wiki, text, photos = research(topic)
-    for attempt in (1, 2, 3):  # the weaker fallback model (used once daily quota is hit) needs more tries
+    too_short = False  # once we've seen a too-short rejection, every retry gets the blunter prompt
+    for attempt in (1, 2, 3, 4):  # the weaker fallback model (used once daily quota is hit) needs more tries
         try:
-            raw = write(topic, text, photos)
+            raw = write(topic, text, photos, strict=too_short)
             raw, fixes = fact_check(raw, text)
             episode, shorts = convert(raw, name, photos)
             episode, used, notes = repair_episode(episode, name, photos)
@@ -242,7 +253,9 @@ def main(name):
             break
         except (GateError, KeyError, TypeError, ValueError) as e:
             log(f"attempt {attempt} rejected: {e}")
-            if attempt == 3:
+            if "words is outside" in str(e) and re.match(r"^\d+ words", str(e)):
+                too_short = int(str(e).split()[0]) < CFG["target_words"][0]
+            if attempt == 4:
                 raise
     for s in shorts:
         used |= {re.search(r"images/[^/]+/([^.]+)\.jpg", json.dumps(sc)).group(1)
