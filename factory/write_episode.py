@@ -98,6 +98,12 @@ Return JSON:
  "thumbnail_text":"2-4 words, caps, can state the subject (the thumbnail image carries the shock, the title asks it)",
  "thumbnail_photo":"photo key",
  "description":"2 short paragraphs, no chapters, no hashtags", "tags":["12-16 search phrases"], "hashtags":["3-5"],
+ "ig_caption":"Instagram Reels caption, 1-3 short punchy lines, hook first (can repeat the title's question in a
+   different, more casual phrasing), 1-2 line-break emoji allowed, end with a comments-bait question. NO hashtags here.",
+ "ig_hashtags":["22-28 Instagram hashtags for this video, lowercase no #, mix of: 4-5 broad history/education tags
+   (e.g. historyfacts, didyouknow, mapsofhistory, geopolitics, geography), 10-12 topic-specific tags from this
+   episode's countries/people/era, 8-10 mid-size niche tags (e.g. historytok, worldhistory, historylovers). No
+   banned/shadowbanned tags, no single-letter or purely numeric tags."],
  "chapters":[{{"title":"chapter name, 2-5 words","date":"era tag e.g. 1324 or 11TH CENTURY",
    "scenes":[{{"narration":"...","visual":{{...}},"shots":[{{"cue":"word","visual":{{...}}}}]}}]}}],
  "shorts":[{{"title_line1":"MAX 18 CHARS, the question/tension not the answer","title_line2":"MAX 22 CHARS",
@@ -268,6 +274,8 @@ def main(name):
     thumb = raw.get("thumbnail_photo") if raw.get("thumbnail_photo") in used else sorted(used)[0]
     meta = {"topic": topic, "wiki": wiki, "title": raw["title"][:95], "description": raw.get("description", ""),
             "tags": raw.get("tags", [])[:16], "hashtags": raw.get("hashtags", [])[:5],
+            "ig_caption": raw.get("ig_caption", raw["title"])[:2000],
+            "ig_hashtags": [re.sub(r"[^a-z0-9]", "", h.lower()) for h in raw.get("ig_hashtags", [])][:28],
             "thumbnail_text": raw.get("thumbnail_text", raw["title"])[:30], "thumbnail_photo": thumb,
             "shorts": [{"id": f"{name}-s{k}", "yt_title": s["yt_title"]} for k, s in enumerate(shorts, 1)],
             "fact_fixes": fixes, "gate_notes": notes}

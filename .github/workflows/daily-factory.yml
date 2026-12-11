@@ -1,11 +1,13 @@
-# Daily video factory: topic -> research -> script -> fact-check/quality gate -> voice -> render
-# -> thumbnail -> YouTube upload (scheduled) -> Google Drive archive (1 folder per video).
+# Twice-daily video factory: topic -> research -> script -> fact-check/quality gate -> voice -> render
+# -> thumbnail -> YouTube upload (scheduled) -> Instagram Reel -> Google Drive archive (1 folder per video).
 # Runs on GitHub's free runners (public repo = unlimited minutes). Your PC is never needed.
 #
 # Secrets (Settings > Secrets and variables > Actions > Secrets):
 #   GEMINI_API_KEY      aistudio.google.com (free)
 #   OPENROUTER_API_KEY  openrouter.ai (optional backup LLM)
 #   YT_TOKEN_JSON       contents of secrets/token.json (YouTube + Drive, one login)
+#   IG_ACCESS_TOKEN     long-lived Meta token, see scripts/upload_instagram.py for the one-time setup
+#   IG_USER_ID          your Instagram Business Account id, see scripts/upload_instagram.py
 # Variables (same page, "Variables" tab):
 #   AUDIENCE_TZ         e.g. America/New_York
 #   PRIVATE_ONLY        "true" until Google approves the API audit, then "false"
@@ -14,7 +16,8 @@
 name: daily-factory
 on:
   schedule:
-    - cron: "41 21 * * *"   # 03:11 IST daily -> video ready ~5h later, scheduled for 10:00 US Eastern next day
+    - cron: "41 21 * * *"   # 03:11 IST / run "am" -> video ready ~5h later, scheduled for 10:00 US Eastern next day
+    - cron: "41 9 * * *"    # 15:11 IST / run "pm" -> second video of the day, ~12h offset from the first
   workflow_dispatch:
     inputs:
       topic: { description: "Optional: force a topic for this run", required: false }
@@ -31,6 +34,9 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       TZ_AUD: ${{ vars.AUDIENCE_TZ || 'America/New_York' }}
     steps:
       - uses: actions/checkout@v4
@@ -57,7 +63,12 @@ jobs:
           sh scripts/get_bluemarble.sh
       - name: Episode name
         id: ep
-        run: echo "name=ep$(date -u +%Y%m%d)" >> "$GITHUB_OUTPUT"
+        # Two runs/day -> two distinct names, "am"/"pm" by which cron slot is closer right now
+        # (never "am"+"am" twice in a row even if a run is manually re-dispatched mid-slot).
+        run: |
+          H=$(date -u +%H)
+          SLOT=am; [ "$H" -ge 3 ] && [ "$H" -lt 15 ] && SLOT=pm
+          echo "name=ep$(date -u +%Y%m%d)$SLOT" >> "$GITHUB_OUTPUT"
       - name: 1 Find topic
         run: |
           if [ -n "${{ github.event.inputs.topic }}" ]; then echo "${{ github.event.inputs.topic }}" > factory/wishlist.txt; fi
@@ -78,6 +89,9 @@ jobs:
           WHEN=$(TZ="$TZ_AUD" date -d "+1 day" +"%Y-%m-%d 10:00")
           FLAG=""; [ "${{ vars.PRIVATE_ONLY || 'true' }}" = "true" ] && FLAG="--private-only"
           .venv-tts/bin/python scripts/upload_youtube.py ${{ steps.ep.outputs.name }} --publish "$WHEN" --tz "$TZ_AUD" $FLAG
+      - name: 6b Post to Instagram (first Short, as a Reel)
+        if: env.IG_ACCESS_TOKEN != '' && env.IG_USER_ID != ''
+        run: .venv-tts/bin/python scripts/upload_instagram.py ${{ steps.ep.outputs.name }}
       - name: 7 Archive to Google Drive (one folder per video) and prune
         if: env.YT_TOKEN_JSON != ''
         run: cd factory && ../.venv-tts/bin/python archive_drive.py ${{ steps.ep.outputs.name }} --prune  # deletes the runner copy only after Drive confirms it
@@ -103,7 +117,7 @@ jobs:
           # every episode's state on a run with no YT_TOKEN_JSON secret yet - exactly today.
           shopt -s nullglob
           git add factory/state episode public/images || true
-          for f in out/*-uploaded.json out/*-manifest.json out/*-youtube.txt; do git add "$f" 2>/dev/null || true; done
+          for f in out/*-uploaded.json out/*-ig-uploaded.json out/*-manifest.json out/*-youtube.txt out/*-instagram.txt; do git add "$f" 2>/dev/null || true; done
           git commit -m "factory: ${{ steps.ep.outputs.name }} ($(date -u +%F))" && git push || echo "nothing to commit"
       - name: Report failure as an issue (emails you)
         if: failure()
