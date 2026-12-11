@@ -147,7 +147,7 @@ def llm_json(prompt, system="", max_tokens=16000, temperature=0.7):
                                          "maxOutputTokens": max_tokens}}
             if system:
                 body["systemInstruction"] = {"parts": [{"text": system}]}
-            r = http(url, body, timeout=300, tries=3)
+            r = http(url, body, timeout=300, tries=5)
             cand = r["candidates"][0]
             text = "".join(p.get("text", "") for p in cand["content"]["parts"])
             if cand.get("finishReason") == "MAX_TOKENS":
@@ -163,7 +163,7 @@ def llm_json(prompt, system="", max_tokens=16000, temperature=0.7):
             r = http("https://openrouter.ai/api/v1/chat/completions",
                      {"model": model, "messages": msgs, "temperature": temperature, "max_tokens": max_tokens,
                       "response_format": {"type": "json_object"}},
-                     headers={"Authorization": f"Bearer {okey}", "X-Title": "YTT Factory"}, timeout=300, tries=3)
+                     headers={"Authorization": f"Bearer {okey}", "X-Title": "YTT Factory"}, timeout=300, tries=5)
             log(f"LLM ok: openrouter/{model}")
             return _parse_json(r["choices"][0]["message"]["content"])
         except Exception as e:  # noqa: BLE001
