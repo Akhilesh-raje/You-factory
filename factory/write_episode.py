@@ -106,13 +106,15 @@ Return JSON:
 
 
 def fact_check(ep, text):
+    # .get(...,"") not [...]: a weaker fallback model occasionally drops a key on one scene -
+    # that single scene should just contribute no sentences to check, not crash the whole episode.
     sents = []
     for ch in ep["chapters"]:
         for sc in ch["scenes"]:
-            sents += [s for s in re.split(r"(?<=[.!?])\s+", sc["narration"]) if re.search(r"\d", s)]
+            sents += [s for s in re.split(r"(?<=[.!?])\s+", sc.get("narration", "")) if re.search(r"\d", s)]
     for sh in ep["shorts"]:
         for sc in sh["scenes"]:
-            sents += [s for s in re.split(r"(?<=[.!?])\s+", sc["narration"]) if re.search(r"\d", s)]
+            sents += [s for s in re.split(r"(?<=[.!?])\s+", sc.get("narration", "")) if re.search(r"\d", s)]
     if not sents:
         return ep, []
     r = llm_json(f"""RESEARCH:\n{text}\n\nCheck each sentence below against the RESEARCH only. For any sentence whose
@@ -175,14 +177,20 @@ def convert(ep, name, photos):
                 vis = to_visual(sh.get("visual", {}), name, photos, n) or {"type": "image"}
                 n += 1
                 shots.append({"cue": str(sh.get("cue", "")).lower(), **vis})
-            scenes.append({**first, "date": ch.get("date", "")[:20].upper(), "narration": sc["narration"].strip(), "shots": shots})
+            nar = str(sc.get("narration", "")).strip()
+            if not nar:  # a weaker fallback model occasionally drops this key on one scene -
+                continue  # drop just that scene rather than crash or render a mute gap
+            scenes.append({**first, "date": ch.get("date", "")[:20].upper(), "narration": nar, "shots": shots})
     meta = {"title": ep["title"], "localVoice": CFG["voice"], "localSpeed": CFG["voice_speed"], "captions": False, "guide": False}
     shorts = []
     for k, sh in enumerate(ep.get("shorts", [])[:3], 1):
         ss = []
         for j, sc in enumerate(sh["scenes"]):
+            nar = str(sc.get("narration", "")).strip()
+            if not nar:
+                continue
             vis = to_visual(sc.get("visual", {}), name, photos, j, long_form=False) or {"type": "photo"}
-            ss.append({**vis, "narration": sc["narration"].strip(), "shots": []})
+            ss.append({**vis, "narration": nar, "shots": []})
         l1, l2 = sh.get("title_line1", "")[:18].upper(), sh.get("title_line2", "")[:22].upper()
         shorts.append({"id": f"{name}-s{k}", "title": f"{l1} / {l2}", "shortTitle": [l1, l2], "localVoice": CFG["voice"],
                        "localSpeed": CFG["voice_speed"], "captions": False, "guide": False, "scenes": ss,
@@ -218,7 +226,7 @@ def download(name, photos, used):
 def main(name):
     topic = json.loads((FACTORY / "state" / "today_topic.json").read_text(encoding="utf-8"))
     wiki, text, photos = research(topic)
-    for attempt in (1, 2):
+    for attempt in (1, 2, 3):  # the weaker fallback model (used once daily quota is hit) needs more tries
         try:
             raw = write(topic, text, photos)
             raw, fixes = fact_check(raw, text)
@@ -228,7 +236,7 @@ def main(name):
             break
         except (GateError, KeyError, TypeError, ValueError) as e:
             log(f"attempt {attempt} rejected: {e}")
-            if attempt == 2:
+            if attempt == 3:
                 raise
     for s in shorts:
         used |= {re.search(r"images/[^/]+/([^.]+)\.jpg", json.dumps(sc)).group(1)
