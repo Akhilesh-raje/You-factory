@@ -121,6 +121,59 @@ Return JSON:
     return llm_json(prompt, SYSTEM, max_tokens=32000)
 
 
+def _chapter_words(raw):
+    return sum(len(sc.get("narration", "").split()) for ch in raw.get("chapters", []) for sc in ch.get("scenes", []))
+
+
+def extend(topic, text, photos, raw, max_rounds=2):
+    """The weak fallback model sometimes just stops early - 3-4 solid chapters instead of 5-7 -
+    no matter how the prompt is worded (write()'s strict=True mode covers that). Rather than
+    throw the whole thing away and reroll (expensive, and loses perfectly good chapters),
+    ask for more chapters that continue the story, and append them. Much cheaper than a full
+    retry, and the existing content is never discarded."""
+    lo, hi = CFG["target_words"]
+    keys = {k: f"{v['desc'] or v['file']} ({v['date']})"[:110] for k, v in photos.items()}
+    for _ in range(max_rounds):
+        words = _chapter_words(raw)
+        if words >= lo:
+            break
+        have = raw.get("chapters", [])
+        prompt = f"""You already wrote part of this video script below. CONTINUE it - do not repeat or
+rewrite anything already written, only add what comes next.
+
+TOPIC: {topic['topic']}
+RESEARCH (the only facts you may use):
+{text}
+
+PHOTOS available (key: description):
+{json.dumps(keys, ensure_ascii=False, indent=0)}
+
+Chapters written so far ({words} words, titled: {', '.join(c.get('title', '') for c in have)}):
+{json.dumps(have, ensure_ascii=False)}
+
+Write {max(2, 6 - len(have))} MORE chapters continuing the story (at least {lo - words} more words of
+narration). If the story isn't finished, continue it; if it already reached its natural end, instead
+go deeper on a detail the earlier chapters only touched on. The LAST of these new chapters must answer
+the video's core question clearly, ask viewers a question for the comments, and end with: "Subscribe
+to {CFG['channel']} for a new story every day." Same format and rules as before: 25-60 words/scene,
+each shot has a "cue" word, new visual every 4-6 seconds (about every 12-15 words).
+{visual_schema(list(photos))}
+
+Return ONLY the new chapters as JSON: {{"chapters":[{{"title":"chapter name, 2-5 words","date":"era tag",
+ "scenes":[{{"narration":"...","visual":{{...}},"shots":[{{"cue":"word","visual":{{...}}}}]}}]}}]}}"""
+        try:
+            more = llm_json(prompt, SYSTEM, max_tokens=16000)
+        except Exception as e:  # noqa: BLE001  extension failing is not fatal - the normal gate/retry still applies
+            log(f"  extend round skipped: {str(e)[:150]}")
+            break
+        new_chapters = more.get("chapters") or []
+        if not new_chapters:
+            break
+        raw["chapters"] = have + new_chapters
+        log(f"  extended: +{len(new_chapters)} chapters, {_chapter_words(raw)} words total")
+    return raw
+
+
 def fact_check(ep, text):
     # .get(...,"") not [...]: a weaker fallback model occasionally drops a key on one scene -
     # that single scene should just contribute no sentences to check, not crash the whole episode.
@@ -246,6 +299,7 @@ def main(name):
     for attempt in (1, 2, 3, 4):  # the weaker fallback model (used once daily quota is hit) needs more tries
         try:
             raw = write(topic, text, photos, strict=too_short)
+            raw = extend(topic, text, photos, raw)
             raw, fixes = fact_check(raw, text)
             episode, shorts = convert(raw, name, photos)
             episode, used, notes = repair_episode(episode, name, photos)
