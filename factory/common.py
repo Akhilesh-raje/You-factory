@@ -35,10 +35,14 @@ def http(url, data=None, headers=None, timeout=120, raw=False, tries=6):
             r = urllib.request.urlopen(urllib.request.Request(url, data=body, headers=h), timeout=timeout).read()
             return r if raw else json.loads(r)
         except urllib.error.HTTPError as e:
-            if e.code in (403, 429, 500, 502, 503, 504) and i < tries - 1:
-                # Wikimedia's CDN rate-limits/blocks shared cloud IPs (GitHub Actions included)
-                # with a 403 "robot policy" response; it usually clears after a short backoff.
-                time.sleep(min(90, 15 * (i + 1)))
+            if e.code == 403 and i == 0:
+                # Wikimedia's CDN sometimes blocks shared cloud IPs (GitHub Actions included)
+                # outright for every request, not just transiently - one quick retry, then
+                # give up fast so a blocked IP doesn't burn 30+ minutes retrying every photo.
+                time.sleep(4)
+                continue
+            if e.code in (429, 500, 502, 503, 504) and i < tries - 1:
+                time.sleep(min(90, 10 * (i + 1)))
                 continue
             raise RuntimeError(f"HTTP {e.code} for {url.split('?')[0]}: {e.read()[:300]!r}")
         except (urllib.error.URLError, TimeoutError) as e:
