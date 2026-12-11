@@ -98,7 +98,12 @@ jobs:
         run: |
           .venv-tts/bin/python factory/mark_published.py ${{ steps.ep.outputs.name }} || true
           git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
-          git add factory/state episode out/*-uploaded.json out/*-manifest.json out/*-youtube.txt public/images 2>/dev/null || true
+          # Separate calls: `git add` aborts ALL of them if even one pathspec matches nothing
+          # (e.g. out/*-uploaded.json when the upload step was skipped), which silently lost
+          # every episode's state on a run with no YT_TOKEN_JSON secret yet - exactly today.
+          shopt -s nullglob
+          git add factory/state episode public/images || true
+          for f in out/*-uploaded.json out/*-manifest.json out/*-youtube.txt; do git add "$f" 2>/dev/null || true; done
           git commit -m "factory: ${{ steps.ep.outputs.name }} ($(date -u +%F))" && git push || echo "nothing to commit"
       - name: Report failure as an issue (emails you)
         if: failure()
