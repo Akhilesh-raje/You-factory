@@ -93,17 +93,44 @@ def _repair_json(text):
     return json.loads(close(cut, stack))
 
 
+def _patch_stray_quotes(text, max_fixes=300):
+    """The weaker free models sometimes write a narration string containing its own,
+    un-escaped double quote (he called it "freedom") which ends the JSON string early.
+    json then reports "Expecting ',' / ':' delimiter" right at that quote. Escaping it
+    and re-parsing, repeated, recovers almost all of these without guessing at content."""
+    for _ in range(max_fixes):
+        try:
+            return json.loads(text, strict=False)
+        except json.JSONDecodeError as e:
+            # json reports the position of the next real token; walk back over whitespace
+            # to the thing right before it, which is the stray quote that closed the
+            # string early (the parser was happy with everything up to and including it).
+            q = e.pos - 1
+            while q >= 0 and text[q] in " \t\n\r":
+                q -= 1
+            if "delimiter" in e.msg and q >= 0 and text[q] == '"':
+                text = text[:q] + '\\"' + text[q + 1:]
+                continue
+            raise
+    raise json.JSONDecodeError("too many stray quotes to patch", text, 0)
+
+
 def _parse_json(text):
     text = text.strip()
     text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text)
     try:
-        return json.loads(text)
+        return json.loads(text, strict=False)
     except json.JSONDecodeError:
         pass
     a = min([i for i in (text.find("{"), text.find("[")) if i >= 0] or [0])
     b = max(text.rfind("}"), text.rfind("]"))
+    body = text[a:b + 1]
     try:
-        return json.loads(text[a:b + 1])
+        return json.loads(body, strict=False)
+    except json.JSONDecodeError:
+        pass
+    try:
+        return _patch_stray_quotes(body)
     except json.JSONDecodeError:
         return _repair_json(text[a:])
 
