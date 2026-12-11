@@ -26,30 +26,41 @@ import argparse, datetime as dt, json, os, pathlib, re, sys
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl",
-          "https://www.googleapis.com/auth/drive.file"]  # drive.file: only folders/files this app creates
+# Google rejects youtube.upload/youtube.force-ssl requested together with drive.file in ONE
+# consent screen for an unverified app ("scopes that cannot be requested together"). So this
+# is two separate OAuth logins/tokens, not one: YouTube scopes -> token.json / YT_TOKEN_JSON,
+# Drive scope -> token_drive.json / DRIVE_TOKEN_JSON. Same Google account, two approvals.
+YT_SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]
+DRIVE_SCOPES = ["https://www.googleapis.com/auth/drive.file"]  # only folders/files this app creates
 SECRETS = ROOT / "secrets"
 
 
-def creds():
+def _creds(scopes, token_name, env_var):
     from google.oauth2.credentials import Credentials
     from google.auth.transport.requests import Request
     from google_auth_oauthlib.flow import InstalledAppFlow
-    from googleapiclient.discovery import build
-    tok = SECRETS / "token.json"
+    tok = SECRETS / token_name
     creds = None
-    if os.environ.get("YT_TOKEN_JSON"):  # CI: token passed as a secret
-        creds = Credentials.from_authorized_user_info(json.loads(os.environ["YT_TOKEN_JSON"]), SCOPES)
+    if os.environ.get(env_var):  # CI: token passed as a secret
+        creds = Credentials.from_authorized_user_info(json.loads(os.environ[env_var]), scopes)
     elif tok.exists():
-        creds = Credentials.from_authorized_user_file(str(tok), SCOPES)
+        creds = Credentials.from_authorized_user_file(str(tok), scopes)
     if creds and creds.expired and creds.refresh_token:
         creds.refresh(Request())
     if not creds or not creds.valid:
-        flow = InstalledAppFlow.from_client_secrets_file(str(SECRETS / "client_secret.json"), SCOPES)
+        flow = InstalledAppFlow.from_client_secrets_file(str(SECRETS / "client_secret.json"), scopes)
         creds = flow.run_local_server(port=0)
         SECRETS.mkdir(exist_ok=True)
         tok.write_text(creds.to_json())
     return creds
+
+
+def creds():  # YouTube scopes - kept as the default for existing callers
+    return _creds(YT_SCOPES, "token.json", "YT_TOKEN_JSON")
+
+
+def drive_creds():
+    return _creds(DRIVE_SCOPES, "token_drive.json", "DRIVE_TOKEN_JSON")
 
 
 def youtube():

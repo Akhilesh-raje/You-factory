@@ -5,7 +5,9 @@
 # Secrets (Settings > Secrets and variables > Actions > Secrets):
 #   GEMINI_API_KEY      aistudio.google.com (free)
 #   OPENROUTER_API_KEY  openrouter.ai (optional backup LLM)
-#   YT_TOKEN_JSON       contents of secrets/token.json (YouTube + Drive, one login)
+#   YT_TOKEN_JSON       contents of secrets/token.json (YouTube upload)
+#   DRIVE_TOKEN_JSON    contents of secrets/token_drive.json (Drive archive, same account, 2nd login -
+#                       Google won't allow youtube + drive.file scopes in one consent screen)
 #   IG_ACCESS_TOKEN     long-lived Meta token, see scripts/upload_instagram.py for the one-time setup
 #   IG_USER_ID          your Instagram Business Account id, see scripts/upload_instagram.py
 # Variables (same page, "Variables" tab):
@@ -34,6 +36,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+      DRIVE_TOKEN_JSON: ${{ secrets.DRIVE_TOKEN_JSON }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -93,7 +96,7 @@ jobs:
         if: env.IG_ACCESS_TOKEN != '' && env.IG_USER_ID != ''
         run: .venv-tts/bin/python scripts/upload_instagram.py ${{ steps.ep.outputs.name }}
       - name: 7 Archive to Google Drive (one folder per video) and prune
-        if: env.YT_TOKEN_JSON != ''
+        if: env.DRIVE_TOKEN_JSON != ''
         run: cd factory && ../.venv-tts/bin/python archive_drive.py ${{ steps.ep.outputs.name }} --prune  # deletes the runner copy only after Drive confirms it
       - name: Keep the files downloadable for 7 days (Actions run > Artifacts)
         if: always()

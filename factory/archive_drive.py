@@ -1,7 +1,8 @@
 """Archive one episode to its own Google Drive folder, then prune heavy files from the runner.
 
-Uses the SAME Google login as the YouTube uploader (scope drive.file = it can only see
-folders/files it created itself, nothing else in your Drive). No rclone needed.
+Uses the SAME Google account as the YouTube uploader, but its own token (DRIVE_TOKEN_JSON,
+scope drive.file = it can only see folders/files it created itself, nothing else in your
+Drive) - Google won't allow youtube + drive.file in one consent request. No rclone needed.
 
 Layout on Drive (your Gemini AI Pro 2 TB storage):
   Polo-Factory/
@@ -24,8 +25,8 @@ FOLDER = "application/vnd.google-apps.folder"
 
 def drive():
     from googleapiclient.discovery import build
-    from upload_youtube import creds
-    return build("drive", "v3", credentials=creds(), cache_discovery=False)
+    from upload_youtube import drive_creds
+    return build("drive", "v3", credentials=drive_creds(), cache_discovery=False)
 
 
 def folder(svc, name, parent=None):

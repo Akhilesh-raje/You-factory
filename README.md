@@ -15,8 +15,10 @@ are set) → Google Drive archive, one folder per video.
 - Secrets:
   - `GEMINI_API_KEY` (required) — aistudio.google.com, free tier.
   - `OPENROUTER_API_KEY` (backup LLM, optional).
-  - `YT_TOKEN_JSON` — from `python scripts/get_token.py` (one-time local sign-in). Enables YouTube
-    upload + Google Drive archive (same Google login, `drive.file` scope).
+  - `YT_TOKEN_JSON`, `DRIVE_TOKEN_JSON` — both from `python scripts/get_token.py` (one-time local
+    sign-in, same Google account, **two separate logins/tokens** — Google rejects YouTube's
+    upload scopes combined with Drive's `drive.file` scope in a single consent screen). First
+    enables YouTube upload, second enables the Drive archive.
   - `IG_ACCESS_TOKEN`, `IG_USER_ID` — see the setup walkthrough at the top of
     `scripts/upload_instagram.py`. Enables posting the first Short as an Instagram Reel each run.
 - Variables: `AUDIENCE_TZ`, `PRIVATE_ONLY` (`true` until YouTube's API audit passes), `PAUSED`.

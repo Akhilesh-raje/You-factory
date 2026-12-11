@@ -2,8 +2,21 @@
   pip install google-api-python-client google-auth-oauthlib
   put your OAuth "Desktop app" client file at secrets/client_secret.json, then:
   python scripts/get_token.py
-Opens Google sign-in (pick the channel's account) and writes secrets/token.json.
-Paste that file's whole contents into the GitHub secret YT_TOKEN_JSON. Covers YouTube + Drive."""
-from upload_youtube import creds, SECRETS
+
+Opens Google sign-in TWICE (same account both times) and writes two token files. This is two
+separate logins, not one, because Google rejects requesting YouTube's upload scopes together
+with Drive's drive.file scope in a single consent screen for an unverified app:
+  "This request contains scopes that cannot be requested together"
+
+  1st popup -> secrets/token.json        -> paste into GitHub secret YT_TOKEN_JSON
+  2nd popup -> secrets/token_drive.json  -> paste into GitHub secret DRIVE_TOKEN_JSON
+"""
+from upload_youtube import creds, drive_creds, SECRETS
+
+print("Step 1/2: sign in for YOUTUBE upload (a browser tab will open)...")
 creds()
-print("Saved", SECRETS / "token.json", "-> copy its contents into the GitHub secret YT_TOKEN_JSON")
+print("Saved", SECRETS / "token.json", "-> copy its contents into the GitHub secret YT_TOKEN_JSON\n")
+
+print("Step 2/2: sign in again for GOOGLE DRIVE archiving (same account, another browser tab)...")
+drive_creds()
+print("Saved", SECRETS / "token_drive.json", "-> copy its contents into the GitHub secret DRIVE_TOKEN_JSON")
