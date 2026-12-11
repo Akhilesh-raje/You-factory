@@ -78,6 +78,11 @@ Write the video. Rules:
 - {lo}-{hi} words of narration in total, 5-7 chapters. Chapter 1 opens with a hook that states the surprising payoff
   in the first 2 sentences (no "In this video"). The last chapter answers the question clearly, then asks viewers a
   question for the comments and says: "Subscribe to {CFG['channel']} for a new story every day."
+- Titles open a curiosity gap instead of stating the answer. A title that already tells the viewer the fact
+  ("Earthquake Capital", "The Impossible Border") lets them feel done before they click. Ask the question the video
+  answers, or name the tension, instead: "Why Does This One Country Get Hit Every Single Year?" beats "Earthquake
+  Capital"; "The Border That Shouldn't Exist" beats "The Impossible Border". Still honest, still concrete - never
+  bait a question the video doesn't actually answer.
 - Each scene = 25-60 words of narration + its first visual + 1-3 extra shots. Every shot has a "cue": ONE word that
   appears in that scene's narration AFTER the previous cue and is not said earlier in the scene.
 - New visual every 4-6 seconds (about every 12-15 words). At least 12 different photos and 6 maps overall.
@@ -89,12 +94,14 @@ Write the video. Rules:
 {visual_schema(list(photos))}
 
 Return JSON:
-{{"title":"<= 65 chars, 1-2 KEY WORDS in caps, honest", "thumbnail_text":"2-4 words, caps", "thumbnail_photo":"photo key",
+{{"title":"<= 65 chars, a QUESTION or a tension - not the answer, 1-2 KEY WORDS in caps, honest",
+ "thumbnail_text":"2-4 words, caps, can state the subject (the thumbnail image carries the shock, the title asks it)",
+ "thumbnail_photo":"photo key",
  "description":"2 short paragraphs, no chapters, no hashtags", "tags":["12-16 search phrases"], "hashtags":["3-5"],
  "chapters":[{{"title":"chapter name, 2-5 words","date":"era tag e.g. 1324 or 11TH CENTURY",
    "scenes":[{{"narration":"...","visual":{{...}},"shots":[{{"cue":"word","visual":{{...}}}}]}}]}}],
- "shorts":[{{"title_line1":"MAX 18 CHARS","title_line2":"MAX 22 CHARS","yt_title":"<= 55 chars",
-   "scenes":[{{"narration":"...","visual":{{...}}}}]}}]}}"""
+ "shorts":[{{"title_line1":"MAX 18 CHARS, the question/tension not the answer","title_line2":"MAX 22 CHARS",
+   "yt_title":"<= 55 chars, same question/tension rule","scenes":[{{"narration":"...","visual":{{...}}}}]}}]}}"""
     return llm_json(prompt, SYSTEM, max_tokens=32000)
 
 
