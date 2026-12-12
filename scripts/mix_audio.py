@@ -67,7 +67,7 @@ def cue_time(words, cue, default=-1.0):
 
 total_frames = sum(round(s["duration"] * FPS) for s in tl["scenes"])
 total_samples = int(total_frames / FPS * SR) + SR
-mix = ambient_bed(total_samples)
+mix = np.zeros((total_samples, 2), dtype=np.float32)  # voice + sfx; the soundtrack is added at the end
 
 
 def add(buf: np.ndarray, start_sec: float, vol: float = 1.0):
@@ -103,6 +103,31 @@ for idx, s in enumerate(tl["scenes"]):
                 if la >= 0:
                     add(sfx_pop, t + st + la, 0.22)
     t += dur
+
+# Polo's own soundtrack (scripts/music.py), ducked under the voice: louder in the pauses, quiet
+# while she speaks, so the music carries the emotion without ever covering a word.
+import os, sys
+sys.path.insert(0, str(ROOT / "scripts"))
+try:
+    import music
+    name = pathlib.Path(os.environ.get("MIX_OUT", "out/ep-audio.wav")).stem.replace("-audio", "")
+    end = int(round(t * SR))
+    m = music.make(end / SR, music.seed_for(name))[:end]
+    mono = np.abs(mix[:end]).mean(axis=1)
+    win = int(0.35 * SR)
+    c = np.cumsum(np.concatenate([[0.0], mono]))
+    env = (c[win:] - c[:-win]) / win
+    env = np.concatenate([env, np.full(len(mono) - len(env), env[-1] if len(env) else 0.0)])
+    active = np.clip(env / 0.04, 0, 1)
+    k = int(0.25 * SR)  # smooth the ducking so it breathes instead of pumping
+    c2 = np.cumsum(np.concatenate([[0.0], active]))
+    smooth = np.concatenate([(c2[k:] - c2[:-k]) / k, np.full(k, active[-1] if len(active) else 0.0)])[: len(active)]
+    gain = (0.17 - 0.11 * smooth).astype(np.float32)
+    mix[:end] += m * gain[:, None]
+    print(f"soundtrack: {end / SR:.1f}s, seed {music.seed_for(name)}")
+except Exception as e:  # noqa: BLE001  never lose a video over the music
+    print(f"soundtrack skipped ({e}); falling back to the ambient bed")
+    mix += ambient_bed(len(mix))
 
 peak = np.max(np.abs(mix))
 if peak > 0.98:

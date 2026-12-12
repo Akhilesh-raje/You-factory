@@ -44,7 +44,11 @@ def save_state(s):
     STATE_F.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
-UA = {"User-Agent": f"YTTFactory/1.0 (educational history videos; {CFG.get('contact_email', 'no-email')}; +https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'anon/anon')})",
+# Wikimedia's User-Agent policy: name the tool and give a real way to reach its operator. The repo URL
+# is that contact; a placeholder e-mail ("CHANGE-ME@...") looks fake and is left out.
+_MAIL = CFG.get("contact_email", "")
+_MAIL = "" if (not _MAIL or "change-me" in _MAIL.lower() or "example." in _MAIL.lower()) else f"; {_MAIL}"
+UA = {"User-Agent": f"PoloHistoryFactory/1.1 (educational history videos; +https://github.com/{os.environ.get('GITHUB_REPOSITORY', 'Akhilesh-raje/You-factory')}{_MAIL}) python-urllib",
       "Referer": "https://commons.wikimedia.org/"}
 
 
@@ -294,6 +298,21 @@ def commons_search(q, n=12):
     return [s["title"] for s in r["query"]["search"]]
 
 
+THUMB_STEPS = (1920, 1280, 960)  # Wikimedia's standard sizes; anything else (or the original) gets 403/429
+
+
+def std_thumb(url, width):
+    """Resized copy at the biggest STANDARD width the image has. Wikimedia blocks automated downloads
+    of original files and of non-standard sizes from cloud servers ("Please honor our robot policy")."""
+    m = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons)/([0-9a-f]/[0-9a-f]{2})/([^/]+)$", url)
+    step = next((s for s in THUMB_STEPS if width > s), None)
+    if not m or not step:
+        return url
+    base, h, name = m.groups()
+    suffix = ".png" if name.lower().endswith((".svg", ".tif", ".tiff")) else ""
+    return f"{base}/thumb/{h}/{name}/{step}px-{name}{suffix}"
+
+
 def commons_info(file_titles):
     """Licence, author, description, size and a 1920px URL for up to 50 'File:...' titles per call."""
     res = {}
@@ -311,14 +330,14 @@ def commons_info(file_titles):
             if not OK_LICENCES.match(lic.strip()) or "nc" in lic.lower() or "nd" in lic.lower().split():
                 continue
             strip = lambda s: re.sub(r"\s+", " ", re.sub("<[^>]+>", "", s or "")).strip()
-            if ii.get("width", 0) < 800:
+            if ii.get("width", 0) < 960:  # smallest standard thumbnail size that still looks good in HD
                 continue
             res[p["title"]] = {
                 "file": p["title"].removeprefix("File:"), "license": lic,
                 "artist": (strip(m.get("Artist", {}).get("value")) or "unknown")[:70],
                 "desc": strip(m.get("ImageDescription", {}).get("value") or m.get("ObjectName", {}).get("value"))[:140],
                 "date": strip(m.get("DateTimeOriginal", {}).get("value"))[:20],
-                "url": ii.get("thumburl") or ii["url"], "w": ii.get("width", 0), "h": ii.get("height", 0),
+                "url": std_thumb(ii["url"], ii.get("width", 0)), "w": ii.get("width", 0), "h": ii.get("height", 0),
             }
         time.sleep(1)
     return res

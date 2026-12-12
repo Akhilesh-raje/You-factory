@@ -49,6 +49,24 @@ def sentences(text: str):
 
 def clean(w): return re.sub(r"[^a-z0-9']", "", w.lower())
 
+def delivery(sent, i):
+    """Human rhythm instead of one flat speed: a question slows a touch and leaves room to think,
+    a "..." is a real dramatic pause, a short punchy line lands slower, a surprise is a bit quicker.
+    Small deterministic variation so no two gaps are identical."""
+    s, n = sent.strip(), len(sent.split())
+    jitter = ((i * 37) % 7) / 100  # 0-0.06 s
+    if s.endswith(("...", "…")):
+        return speed * 0.93, 0.48 + jitter
+    if s.endswith("?"):
+        return speed * 0.96, 0.30 + jitter
+    if s.endswith("!"):
+        return speed * 1.03, 0.22 + jitter
+    if n <= 4:
+        return speed * 0.92, 0.30 + jitter
+    if n >= 22:
+        return speed * 1.02, 0.16 + jitter
+    return speed, SENT_GAP + jitter
+
 scenes, total = [], 0.0
 for i, s in enumerate(script["scenes"]):
     text = (s.get("narration") or "").strip()
@@ -57,9 +75,10 @@ for i, s in enumerate(script["scenes"]):
         continue
     audio = [np.zeros(int(SR * LEAD), np.float32)]
     t, words = LEAD, []
-    for sent in sentences(text):
+    for si, sent in enumerate(sentences(text)):
         cur = None
-        for r in pipe(sent, voice=voice, speed=speed, split_pattern=None):
+        sp, gap = delivery(sent, si + i)
+        for r in pipe(sent, voice=voice, speed=sp, split_pattern=None):
             seg = r.audio.cpu().numpy() if hasattr(r.audio, "cpu") else np.asarray(r.audio, np.float32)
             for tok in r.tokens or []:
                 if tok.start_ts is None:
@@ -72,7 +91,7 @@ for i, s in enumerate(script["scenes"]):
                     words.append(cur); cur = None
             audio.append(seg); t += len(seg) / SR
         if cur: words.append(cur)
-        audio.append(np.zeros(int(SR * SENT_GAP), np.float32)); t += SENT_GAP
+        audio.append(np.zeros(int(SR * gap), np.float32)); t += gap
     audio[-1] = np.zeros(int(SR * TAIL), np.float32)  # last gap becomes the tail
     wav = np.concatenate(audio)
     # punctuation-only "words" (a stray quote mark) are merged into the previous word

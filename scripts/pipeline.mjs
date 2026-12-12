@@ -158,7 +158,17 @@ try {
       if (fresh(fin, `episode/vshorts/${id}.timeline.json`)) { log(`${id} up to date`); continue; }
       const pf = `out/.props-${id}.json`; if (!DRY) fs.writeFileSync(pf, JSON.stringify({ id }));
       run(NPX, ["remotion", "render", "VShort", raw, `--props=${pf}`, `--concurrency=${CONC}`, "--image-format=jpeg", "--log=error", ...(WIN ? ["--gl=angle"] : [])]);
-      loudnorm(raw, fin);
+      // Polo's soundtrack under the Short, ducked under her voice (sidechain); skipped on any error
+      let src = raw;
+      try {
+        const secs = ffDur(raw), mus = `out/.music-${id}.wav`, withMusic = `out/vshort-${id}-music.mp4`;
+        run(PY, ["scripts/music.py", mus, String(secs), id]);
+        run("ffmpeg", ["-v", "error", "-y", "-i", raw, "-i", mus, "-filter_complex",
+          "[0:a]asplit=2[v][sc];[1:a]volume=0.30[m];[m][sc]sidechaincompress=threshold=0.02:ratio=6:attack=30:release=350[md];[v][md]amix=inputs=2:duration=first:normalize=0[a]",
+          "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", withMusic]);
+        src = withMusic;
+      } catch (e) { log(`  ${id}: music skipped (${String(e).slice(0, 120)})`); }
+      loudnorm(src, fin);
     }
   });
 

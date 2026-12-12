@@ -121,7 +121,9 @@ jobs:
           node scripts/pipeline.mjs $N --shorts "$SH" --concurrency 4 --only voice,maps,check,mix,render,mux,srt,shorts
       - name: 5 Package metadata
         id: pkg
-        run: .venv-tts/bin/python factory/package.py ${{ steps.ep.outputs.name }}
+        run: |
+          .venv-tts/bin/python factory/package.py ${{ steps.ep.outputs.name }}
+          .venv-tts/bin/python factory/short_covers.py ${{ steps.ep.outputs.name }} || echo "short covers skipped"
       - name: Keep the files downloadable for 7 days (Actions run > Artifacts)
         if: ${{ !cancelled() && steps.pkg.outcome == 'success' }}
         uses: actions/upload-artifact@v4

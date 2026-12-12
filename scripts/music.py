@@ -1,0 +1,136 @@
+"""
+Polo's own soundtrack, generated from scratch (no licensed music, no copyright claims, ever).
+
+  python scripts/music.py <out.wav> <seconds> [seed]
+
+Same identity every video, different every time:
+  - the POLO SIGNATURE: a 4-note rising motif (A-C-E-A) on a soft bell, at the start and the very end
+  - warm string-like pads on a cinematic minor progression, chosen per video from a small set
+  - a gentle piano-like arpeggio that enters after the intro and drops out for the outro
+  - a soft low root note underneath
+Music is mastered to peak ~1.0; the caller sets the level and ducks it under the voice.
+"""
+import sys, zlib
+import numpy as np
+
+SR = 48000
+A4 = 440.0
+NOTE = {n: i for i, n in enumerate(["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"])}
+
+# minor-key cinematic progressions (chords as note names, root first); the key is shifted per video
+PROGRESSIONS = [
+    [["A", "C", "E"], ["F", "A", "C"], ["C", "E", "G"], ["G", "B", "D"]],   # i  VI III VII  (epic, hopeful)
+    [["A", "C", "E"], ["D", "F", "A"], ["F", "A", "C"], ["E", "G#", "B"]],  # i  iv VI  V    (dramatic)
+    [["A", "C", "E"], ["F", "A", "C"], ["D", "F", "A"], ["E", "G#", "B"]],  # i  VI iv  V    (mysterious)
+    [["A", "C", "E"], ["G", "B", "D"], ["F", "A", "C"], ["G", "B", "D"]],   # i VII VI VII   (adventure)
+]
+
+
+def hz(name, octave):
+    return A4 * 2 ** ((NOTE[name] - 9) / 12 + (octave - 4))
+
+
+def tone(f, n, harmonics=6, rolloff=1.8, detune=0.0):
+    t = np.arange(n) / SR
+    out = np.zeros(n, np.float32)
+    for k in range(1, harmonics + 1):
+        for d in ((-detune, detune) if detune else (0.0,)):
+            out += (np.sin(2 * np.pi * f * k * (1 + d) * t) / k ** rolloff).astype(np.float32)
+    return out / (harmonics * (2 if detune else 1)) * 2
+
+
+def pluck(f, dur=1.4, bright=5):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    env = np.minimum(t / 0.004, 1) * np.exp(-t * 3.2)
+    return tone(f, n, harmonics=bright, rolloff=2.2) * env.astype(np.float32)
+
+
+def bell(f, dur=2.6):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    env = (np.minimum(t / 0.003, 1) * np.exp(-t * 1.6)).astype(np.float32)
+    # bell-like: a few slightly inharmonic partials
+    s = sum(np.sin(2 * np.pi * f * r * t) * a for r, a in ((1, 1), (2.01, 0.45), (3.02, 0.2), (4.2, 0.12)))
+    return (s * env).astype(np.float32)
+
+
+def add(buf, x, at):
+    i = int(at * SR)
+    j = min(len(buf), i + len(x))
+    if j > i:
+        buf[i:j] += x[: j - i]
+
+
+def space(x, taps=((0.19, 0.32), (0.31, 0.22), (0.47, 0.14), (0.71, 0.08))):
+    """Cheap 'room': a few decaying echoes, so dry synth tones stop sounding like a test signal."""
+    out = x.copy()
+    for d, g in taps:
+        k = int(d * SR)
+        out[k:] += x[:-k] * g
+    return out
+
+
+def signature(buf, at, octave=5, vol=0.55, shift=0):
+    for i, (n, o) in enumerate((("A", 0), ("C", 1), ("E", 1), ("A", 1))):
+        name = list(NOTE)[(NOTE[n] + shift) % 12]
+        add(buf, bell(hz(name, octave + o)) * vol, at + i * 0.21)
+
+
+def make(seconds, seed=0):
+    rng = np.random.default_rng(seed)
+    prog = PROGRESSIONS[seed % len(PROGRESSIONS)]
+    shift = int(rng.choice([0, 2, -2, 3, -3]))  # key per video, within a pleasant range
+    bpm = float(rng.choice([72, 76, 80, 84]))
+    bar = 4 * 60 / bpm
+    n = int(seconds * SR) + SR
+    pad, arp, bass, sig = (np.zeros(n, np.float32) for _ in range(4))
+    names = list(NOTE)
+    sh = lambda nm: names[(NOTE[nm] + shift) % 12]
+    intro, outro = min(6.0, seconds * 0.15), max(seconds - 8.0, seconds * 0.8)
+
+    t, b = 0.0, 0
+    while t < seconds:
+        chord = [sh(x) for x in prog[b % len(prog)]]
+        m = int((bar + 1.2) * SR)  # overlap into the next bar for smooth crossfades
+        env = np.ones(m, np.float32)
+        a = int(1.1 * SR)
+        env[:a] = np.linspace(0, 1, a) ** 2
+        env[-a:] = np.linspace(1, 0, a) ** 2
+        for i, nm in enumerate(chord):
+            add(pad, tone(hz(nm, 3 if i == 0 else 4), m, harmonics=7, detune=0.0025) * env * 0.33, t)
+        add(bass, tone(hz(chord[0], 2), m, harmonics=2) * env * 0.5, t)
+        if intro <= t < outro:  # arpeggio: root-3rd-5th-octave-5th-3rd..., eighth notes
+            pattern = [(chord[0], 4), (chord[1], 4), (chord[2], 4), (chord[0], 5), (chord[2], 4), (chord[1], 4), (chord[2], 4), (chord[0], 5)]
+            step = bar / 8
+            for k, (nm, o) in enumerate(pattern):
+                add(arp, pluck(hz(nm, o)) * (0.22 + 0.06 * (k % 2 == 0)), t + k * step)
+        t += bar
+        b += 1
+
+    signature(sig, 0.25, shift=shift)
+    signature(sig, max(seconds - 3.2, 0.5), shift=shift, vol=0.45)
+    mix = space(pad) * 0.9 + space(arp) * 0.8 + bass * 0.55 + space(sig, ((0.23, 0.4), (0.46, 0.25), (0.69, 0.14))) * 0.9
+    # gentle swell in and out
+    f_in, f_out = int(1.5 * SR), int(3.0 * SR)
+    mix[:f_in] *= np.linspace(0, 1, f_in)
+    end = int(seconds * SR)
+    mix = mix[:end]
+    mix[-f_out:] *= np.linspace(1, 0, min(f_out, len(mix)))
+    mix /= max(np.abs(mix).max(), 1e-6)
+    # slight stereo width: pad/arp drift between channels
+    t_ = np.arange(len(mix)) / SR
+    pan = (0.5 + 0.12 * np.sin(2 * np.pi * 0.05 * t_)).astype(np.float32)
+    return np.stack([mix * (1 - pan) * 2 * 0.7, mix * pan * 2 * 0.7], axis=1).astype(np.float32)
+
+
+def seed_for(name):
+    return zlib.crc32(name.encode()) & 0xFFFF
+
+
+if __name__ == "__main__":
+    import soundfile as sf
+    out, secs = sys.argv[1], float(sys.argv[2])
+    seed = int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3].isdigit() else seed_for(sys.argv[3] if len(sys.argv) > 3 else out)
+    sf.write(out, make(secs, seed), SR)
+    print(f"music: {secs:.1f}s -> {out}")

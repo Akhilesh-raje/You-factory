@@ -82,6 +82,8 @@ photos, paintings, artefacts, maps and places in this story (people, cities, obj
 
 def write(topic, text, photos, strict=False):
     lo, hi = CFG["target_words"]
+    HOST = (CFG.get("host") or {}).get("name", "the host")
+    PERSONALITY = (CFG.get("host") or {}).get("personality", "warm and curious")
     keys = {k: f"{v['desc'] or v['file']} ({v['date']})"[:110] for k, v in photos.items()}
     # A weaker fallback model (the free daily quota on the main one runs out fast under real
     # traffic) tends to under-write: 3-4 thin chapters instead of 5-7, well short of {lo}. A
@@ -105,8 +107,18 @@ PHOTOS available (key: description):
 
 Write the video. Rules:
 - {lo}-{hi} words of narration in total, 5-7 chapters. Chapter 1 opens with a hook that states the surprising payoff
-  in the first 2 sentences (no "In this video"). The last chapter answers the question clearly, then asks viewers a
-  question for the comments and says: "Subscribe to {CFG['channel']} for a new story every day."
+  in the first 2 sentences (no "In this video"). Right AFTER that hook (2nd or 3rd sentence of the video, never the
+  first), {HOST} introduces herself in ONE natural line, varied every video, e.g. "I'm {HOST}, welcome to {CFG['channel']} -
+  and this one honestly blew my mind." The last chapter answers the question clearly, then {HOST} signs off in her own
+  words: asks viewers one question for the comments, and something like "I'm {HOST}, this was {CFG['channel']} - subscribe
+  for a new story every day, and I'll see you in the next one."
+- THE HOST: the whole video is narrated by {HOST}, the channel's host - {PERSONALITY}. Write her as a real person
+  performing it out loud, with real feelings: let her react ("Wait... it gets stranger.", "Honestly? I didn't believe
+  this either.", "And this is the part that gets me."), lower her voice for tragedy, speed up for chases and battles,
+  sound genuinely delighted at a clever twist. Use punctuation the voice actually performs: "..." for a dramatic
+  pause, "—" for a sudden turn, "?" for real questions to the viewer, "!" only for true surprise (max one per scene).
+  Talk TO the viewer ("you", "imagine you're standing here"). Mix very short sentences with medium ones. She never
+  claims personal experiences she couldn't have had (no "when I visited..."); her feelings are reactions to the story.
 - Titles open a curiosity gap instead of stating the answer. A title that already tells the viewer the fact
   ("Earthquake Capital", "The Impossible Border") lets them feel done before they click. Ask the question the video
   answers, or name the tension, instead: "Why Does This One Country Get Hit Every Single Year?" beats "Earthquake
@@ -117,6 +129,8 @@ Write the video. Rules:
 - New visual every 4-6 seconds (about every 12-15 words). At least 12 different photos and 6 maps overall.
 - Maps: use modern country names (e.g. "Dem. Rep. Congo", "Central African Rep.", "S. Sudan", "Côte d'Ivoire",
   "United Kingdom"). Do not put France, Netherlands, USA, Russia, Chile, Denmark or Norway in focus.
+- Shorts are narrated by {HOST} too, same personality, but NO introduction (straight into the payoff); the last line
+  invites them to the full story on {CFG['channel']}.
 - Also write 4 YouTube Shorts (each {CFG['short_words'][0]}-{CFG['short_words'][1]} words, 3-5 scenes). Each Short = a DIFFERENT
   surprising fact from the research (no two Shorts on the same fact). First sentence = the payoff. Short visuals: photo, map, or
   {{"type":"stat","value":"120,000","label":"short label"}} or {{"type":"text","text":"short statement"}}.
@@ -258,7 +272,7 @@ def convert(ep, name, photos):
     # Pick one voice for this whole episode (long video + its Shorts share it, so a Short cut
     # from the long video never jumps voice mid-clip) - a mix of male and female, US and UK
     # Kokoro voices, so the channel doesn't sound like one person every single day.
-    voice = random.choice(CFG.get("voices") or [CFG["voice"]])
+    voice = (CFG.get("host") or {}).get("voice") or CFG["voice"]  # one host, one voice: the channel's identity
     scenes, n = [], 0
     for ch in ep["chapters"]:
         scenes.append({"type": "title", "text": ch["title"].upper()[:40], "narration": "", "hold": 2})

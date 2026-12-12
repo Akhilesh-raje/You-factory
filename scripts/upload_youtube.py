@@ -209,6 +209,7 @@ def main():
     done_f = ROOT / f"out/{a.name}-uploaded.json"
     done = json.loads(done_f.read_text()) if done_f.exists() else {}
 
+    covers = {s["id"]: s.get("cover") for s in shorts}
     plan = [("long", man["video"], title, desc, tags, when)]
     for s, w in zip(shorts, short_times):
         st = re.sub(r"\s+", " ", s["title"].replace(" / ", " ").replace("/", " ")).strip()  # NOT .title(): it turned "Didn't" into "Didn'T"
@@ -240,6 +241,13 @@ def main():
         print(f"  -> https://youtu.be/{vid}")
         if key == "long":
             extras(yt, vid, man)
+        elif covers.get(key) and (ROOT / covers[key]).exists():
+            from googleapiclient.http import MediaFileUpload
+            try:  # same phone-verification rule as the long video's thumbnail
+                yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(ROOT / covers[key]))).execute()
+                print("  short thumbnail set")
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! short thumbnail not set ({str(e)[:120]})")
     print("Uploads done." if not failures else "Some uploads failed:\n  " + "\n  ".join(failures))
     if "long" not in done:
         sys.exit("The main video did not upload.")

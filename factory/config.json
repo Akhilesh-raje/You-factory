@@ -27,8 +27,10 @@
   3
  ],
  "youtube_api_audited": false,
- "voice": "bm_george",
- "voices": ["af_heart", "af_bella", "bf_emma", "am_michael", "am_onyx", "bm_george", "bm_fable"],
+ "voice": "af_heart",
+ "voices": [
+  "af_heart"
+ ],
  "voice_speed": 1.22,
  "target_words": [
   1100,
@@ -56,5 +58,10 @@
   ]
  },
  "keep_days_in_repo": 0,
- "drive_folder": "Polo-Factory"
+ "drive_folder": "Polo-Factory",
+ "host": {
+  "name": "Maya",
+  "voice": "af_heart",
+  "personality": "warm, curious and a little playful; genuinely amazed by history and shows it; talks to the viewer like a smart friend, never like a textbook"
+ }
 }

@@ -74,18 +74,20 @@ def gh(*args, check=True):
     return subprocess.run(["gh", *args, "-R", REPO], capture_output=True, text=True, check=check)
 
 
-def host_on_github_release(name, file_path):
-    """Upload the mp4 as a GitHub Release asset; returns (stable github.com URL, tag)."""
+def host_on_github_release(name, file_path, extra=None):
+    """Upload the mp4 (and optionally its cover image) as GitHub Release assets; returns
+    (video URL, tag, cover URL or None)."""
     tag = f"ig-{name}"
     if gh("release", "view", tag, check=False).returncode != 0:
         gh("release", "create", tag, "--title", f"ig temp host: {name}", "--latest=false",
            "--notes", "Temporary public URL so Meta can fetch this video. Deleted automatically after posting.")
-    gh("release", "upload", tag, str(file_path), "--clobber")
+    gh("release", "upload", tag, str(file_path), *([str(extra)] if extra else []), "--clobber")
     info = json.loads(gh("release", "view", tag, "--json", "assets").stdout)
-    for a in info["assets"]:
-        if a["name"] == pathlib.Path(file_path).name:
-            return a["url"], tag
-    raise RuntimeError("uploaded release asset but could not find its download URL")
+    urls = {a["name"]: a["url"] for a in info["assets"]}
+    video = urls.get(pathlib.Path(file_path).name)
+    if not video:
+        raise RuntimeError("uploaded release asset but could not find its download URL")
+    return video, tag, urls.get(pathlib.Path(extra).name) if extra else None
 
 
 def final_url(url):
@@ -106,8 +108,9 @@ def delete_release(tag):
     gh("release", "delete", tag, "--yes", "--cleanup-tag", check=False)
 
 
-def publish_reel(account, video_url, caption):
-    created = api("POST", f"{account}/media", media_type="REELS", video_url=video_url, caption=caption)
+def publish_reel(account, video_url, caption, cover_url=None):
+    created = api("POST", f"{account}/media", media_type="REELS", video_url=video_url, caption=caption,
+                  cover_url=cover_url, share_to_feed="true")
     cid = created["id"]
     for _ in range(90):  # up to 15 min: Meta downloads + transcodes the video server-side
         st = api("GET", cid, fields="status_code,status")
@@ -176,13 +179,14 @@ def main():
               f"via {GRAPH}\n--- caption ---\n{caption}\n---")
         if a.dry:
             continue
-        url, tag = host_on_github_release(f"{a.name}-{s['id']}", video_path)
+        cover = ROOT / s["cover"] if s.get("cover") and (ROOT / s["cover"]).exists() else None
+        url, tag, cover_url = host_on_github_release(f"{a.name}-{s['id']}", video_path, cover)
         try:
             try:
-                media_id = publish_reel(account, url, caption)
+                media_id = publish_reel(account, url, caption, cover_url)
             except RuntimeError as e:
-                print(f"  first attempt failed ({str(e)[:200]}); retrying with the direct CDN URL")
-                media_id = publish_reel(account, final_url(url), caption)
+                print(f"  first attempt failed ({str(e)[:200]}); retrying with direct CDN URLs")
+                media_id = publish_reel(account, final_url(url), caption, final_url(cover_url) if cover_url else None)
         except Exception as e:  # noqa: BLE001  one Short failing must not sink the rest
             print(f"  FAILED to post {s['id']}: {str(e)[:300]}")
             failures.append(s["id"])
