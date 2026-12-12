@@ -5,7 +5,7 @@
  * Data: src/kids_timeline.json  { scenes: [{ type, duration, audio, ...props }] }
  */
 import React from "react";
-import { AbsoluteFill, Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import data from "./kids_timeline.json";
 
 export const KW = 1920, KH = 1080, KFPS = 30;
@@ -121,6 +121,35 @@ const Pip: React.FC<{ x: number; y: number; scale?: number; bob?: number; wink?:
   </g>
 );
 
+/** Polo, the Mini Polo mascot (clay snow-leopard explorer), animated like clay stop-motion:
+ *  squash-and-stretch hops, a soft contact shadow, a slight 3D tilt toward the viewer. */
+const Polo: React.FC<{ x: number; y: number; h: number; at?: number; hop?: number; tilt?: number }> = ({ x, y, h, at = 0, hop = 0, tilt = 0 }) => {
+  const f = useCurrentFrame(), { fps } = useVideoConfig();
+  const enter = spring({ frame: f - at * fps, fps, config: { damping: 8, stiffness: 120 } });
+  const beat = hop ? Math.abs(Math.sin(((f - at * fps) / fps) * Math.PI * hop)) : 0;   // hops per second
+  const squash = 1 - 0.07 * (1 - beat) * (hop ? 1 : 0);                                // lands = squashes
+  const stretch = 1 + 0.05 * beat;
+  const wobble = Math.sin(f / 9) * 2.5;
+  const lift = beat * h * 0.08;
+  return (
+    <div style={{ position: "absolute", left: x - h * 0.45, top: y - h, width: h * 0.9, height: h, perspective: 900,
+      opacity: enter > 0.02 ? 1 : 0 }}>
+      <div style={{ position: "absolute", left: "15%", width: "70%", bottom: -h * 0.03, height: h * 0.06, borderRadius: "50%",
+        background: "rgba(60,40,20,0.22)", transform: `scale(${(1 - beat * 0.25) * enter})`, filter: "blur(6px)" }} />
+      <Img src={staticFile("kids/mini-polo.png")} style={{ position: "absolute", width: "100%", height: "100%", objectFit: "contain",
+        transformOrigin: "50% 100%",
+        transform: `translateY(${-lift}px) scale(${enter * squash * (1 / stretch) + (enter - 1) * 0}, ${enter * stretch / squash}) rotateY(${tilt + wobble * 2}deg) rotateZ(${wobble}deg)` }} />
+    </div>
+  );
+};
+
+const Logo: React.FC = () => (
+  <div style={{ position: "absolute", right: 40, top: 26, padding: "10px 26px", borderRadius: 40, background: "#fff",
+    border: `5px solid ${INK}`, boxShadow: "6px 6px 0 rgba(0,0,0,0.15)", fontFamily: BOLD, fontSize: 46, transform: "rotate(-3deg)" }}>
+    <span style={{ color: "#f39c12" }}>mini</span> <span style={{ color: "#2e86de" }}>Polo</span>
+  </div>
+);
+
 const Paper: React.FC<{ guides?: { top: number; size: number } }> = ({ guides }) => (
   <svg width={KW} height={KH} style={{ position: "absolute" }}>
     <PencilDefs />
@@ -129,7 +158,7 @@ const Paper: React.FC<{ guides?: { top: number; size: number } }> = ({ guides })
     <g opacity={0.9} filter="url(#pencil)">
       <circle cx={130} cy={120} r={58} fill="#ffd54a" stroke={INK} strokeWidth={4} />
       {Array.from({ length: 10 }, (_, k) => { const a = (k / 10) * Math.PI * 2; return <line key={k} x1={130 + 72 * Math.cos(a)} y1={120 + 72 * Math.sin(a)} x2={130 + 98 * Math.cos(a)} y2={120 + 98 * Math.sin(a)} stroke="#f39c12" strokeWidth={6} strokeLinecap="round" />; })}
-      <path d="M1600 140 q20 -50 70 -30 q30 -40 80 -5 q50 0 40 45 q10 40 -45 40 h-120 q-50 0 -25 -50z" fill="#fff" stroke={INK} strokeWidth={4} />
+      <path d="M1180 120 q20 -50 70 -30 q30 -40 80 -5 q50 0 40 45 q10 40 -45 40 h-120 q-50 0 -25 -50z" fill="#fff" stroke={INK} strokeWidth={4} />
       <path d="M0 1080 q240 -90 480 -20 q260 -80 520 0 q260 -70 520 10 q220 -50 400 10 v20 z" fill="#9be38f" stroke={INK} strokeWidth={4} />
     </g>
     {guides && [0, 0.5, 1].map((k, i) => (
@@ -140,9 +169,10 @@ const Paper: React.FC<{ guides?: { top: number; size: number } }> = ({ guides })
 );
 
 const RAINBOW = ["#e63b3b", "#f39c12", "#27ae60", "#2e86de", "#8e44ad"];
-const Title: React.FC<{ text: string; y: number; size: number; color?: string; at?: number }> = ({ text, y, size, at = 0 }) => {
+const Title: React.FC<{ text: string; y: number; size: number; color?: string; at?: number; left?: number }> = ({ text, y, size, at = 0, left }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig();
-  return <div style={{ position: "absolute", top: y, width: KW, textAlign: "center", fontFamily: BOLD, fontSize: size * 1.35, letterSpacing: 2 }}>
+  return <div style={{ position: "absolute", top: y, ...(left !== undefined ? { left, textAlign: "left" as const } : { width: KW, textAlign: "center" as const }),
+    fontFamily: BOLD, fontSize: size * 1.35, letterSpacing: 2 }}>
     {text.split("").map((ch, i) => {
       const sp = spring({ frame: f - at * fps - i * 1.6, fps, config: { damping: 9, stiffness: 140 } });
       return <span key={i} style={{ display: "inline-block", color: ch === " " ? undefined : RAINBOW[i % RAINBOW.length],
@@ -155,9 +185,11 @@ const Intro: React.FC<{ s: any }> = ({ s }) => {
   const f = useCurrentFrame(), { fps } = useVideoConfig();
   const pop = spring({ frame: f, fps, config: { damping: 9 } });
   const big = drawStrokes((LETTERS[s.letter] || []).map((st) => st.map(([x, y]) => [810 + x * 3, 300 + y * 3] as P)), interpolate(f, [fps * 0.6, fps * 2.4], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }), 16, s.color || "#e63b3b");
-  return (<AbsoluteFill><Paper /><Title text={s.title} y={110} size={92} at={0.2} />
+  return (<AbsoluteFill><Paper /><Title text={s.brand || "Mini Polo"} y={70} size={96} at={0.1} />
+    <Title text={s.title} y={230} size={62} at={1.2} />
     <svg width={KW} height={KH} style={{ position: "absolute" }}><PencilDefs />{big.paths}
-      <Pip x={big.tip ? big.tip[0] : 1420} y={big.tip ? big.tip[1] : 760} scale={pop} bob={big.tip ? 0 : Math.sin(f / 6) * 8} /></svg></AbsoluteFill>);
+      <Pip x={big.tip ? big.tip[0] : 1180} y={big.tip ? big.tip[1] : 760} scale={pop * 0.8} bob={big.tip ? 0 : Math.sin(f / 6) * 8} /></svg>
+    <Polo x={430} y={1010} h={640} at={0.15} hop={1} tilt={-12} /><Logo /></AbsoluteFill>);
 };
 
 const Trace: React.FC<{ s: any }> = ({ s }) => {
@@ -169,9 +201,9 @@ const Trace: React.FC<{ s: any }> = ({ s }) => {
   const dr = drawStrokes(strokes, t, 46, s.color || "#e63b3b");
   const nums = strokes.map((st, i) => <g key={i}><circle cx={st[0][0]} cy={st[0][1] - 34} r={24} fill="#fff" stroke={INK} strokeWidth={3} />
     <text x={st[0][0]} y={st[0][1] - 25} textAnchor="middle" fontFamily={BOLD} fontSize={28} fill={INK}>{i + 1}</text></g>);
-  return (<AbsoluteFill><Paper guides={{ top, size }} /><Title text={s.title} y={90} size={80} />
+  return (<AbsoluteFill><Paper guides={{ top, size }} /><Title text={s.title} y={150} size={80} left={230} />
     <svg width={KW} height={KH} style={{ position: "absolute" }}><PencilDefs />{ghost}{dr.paths}{t < 0.05 && nums}
-      <Pip x={dr.tip ? dr.tip[0] : x0 + size + 140} y={dr.tip ? dr.tip[1] : top + size} bob={dr.tip ? 0 : Math.sin(f / 6) * 8} wink={!dr.tip && t >= 1} /></svg></AbsoluteFill>);
+      <Pip x={dr.tip ? dr.tip[0] : x0 + size + 140} y={dr.tip ? dr.tip[1] : top + size} bob={dr.tip ? 0 : Math.sin(f / 6) * 8} wink={!dr.tip && t >= 1} /></svg><Logo /></AbsoluteFill>);
 };
 
 const DrawObject: React.FC<{ s: any }> = ({ s }) => {
@@ -193,7 +225,7 @@ const DrawObject: React.FC<{ s: any }> = ({ s }) => {
     <div style={{ position: "absolute", left: KW / 2 + 140, top: 360, fontFamily: BOLD, fontSize: 280, color: INK, opacity: fillIn,
       transform: `scale(${0.6 + 0.4 * fillIn})`, transformOrigin: "left center", textShadow: "6px 6px 0 rgba(0,0,0,0.12)" }}>
       <span style={{ color: s.color || "#e63b3b" }}>{first}</span>{rest}</div>
-    <Title text={s.title} y={80} size={84} at={0} /></AbsoluteFill>);
+    <Title text={s.title} y={80} size={84} at={0} /><Logo /></AbsoluteFill>);
 };
 
 const Phonics: React.FC<{ s: any }> = ({ s }) => {
@@ -208,7 +240,7 @@ const Phonics: React.FC<{ s: any }> = ({ s }) => {
         return <div key={i} style={{ fontFamily: BOLD, fontSize: 170, color: i % 2 ? "#3f7fd6" : s.color || "#e63b3b",
           transform: `scale(${0.2 + 0.8 * sp}) translateY(${-30 * Math.sin(Math.min(1, sp) * Math.PI)}px)`, opacity: sp > 0.02 ? 1 : 0 }}>{b}</div>;
       })}
-    </div></AbsoluteFill>);
+    </div><Polo x={1640} y={1040} h={430} at={0.2} hop={2} tilt={10} /><Logo /></AbsoluteFill>);
 };
 
 const Outro: React.FC<{ s: any }> = ({ s }) => {
@@ -221,8 +253,8 @@ const Outro: React.FC<{ s: any }> = ({ s }) => {
     return <polygon key={i} points={pts} fill={["#ffcf33", "#ff8fb1", "#7cd67c", "#6fb8ff"][i % 4]} stroke={INK} strokeWidth={3} filter="url(#pencil)" />;
   });
   return (<AbsoluteFill><Paper /><svg width={KW} height={KH} style={{ position: "absolute" }}><PencilDefs />{stars}
-    <Pip x={KW / 2 + 40} y={700} scale={1.15} bob={Math.sin(f / 5) * 10} wink /></svg>
-    <Title text={s.title} y={170} size={110} /></AbsoluteFill>);
+    </svg><Polo x={KW / 2} y={1040} h={680} at={0} hop={1.6} tilt={0} />
+    <Title text={s.title} y={110} size={110} /><Logo /></AbsoluteFill>);
 };
 
 const SCENES: Record<string, React.FC<{ s: any }>> = { intro: Intro, trace: Trace, draw: DrawObject, phonics: Phonics, outro: Outro };

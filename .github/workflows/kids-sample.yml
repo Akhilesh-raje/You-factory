@@ -39,14 +39,14 @@ jobs:
           mkdir -p out
           npx remotion render KidsLesson out/kids-raw.mp4 --concurrency=4 --image-format=jpeg --jpeg-quality=90 --log=error
           D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/kids-raw.mp4)
-          .venv-tts/bin/python scripts/music.py out/kids-music.wav "$D" kids happy
+          .venv-tts/bin/python scripts/kids_music.py src/kids_timeline.json out/kids-music.wav 1
           ffmpeg -v error -y -i out/kids-raw.mp4 -i out/kids-music.wav -filter_complex \
-            "[0:a]asplit=2[v][sc];[1:a]volume=0.32[m];[m][sc]sidechaincompress=threshold=0.02:ratio=5:attack=30:release=400[md];[v][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]" \
+            "[0:a]asplit=2[v][sc];[1:a]volume=0.30[m];[m][sc]sidechaincompress=threshold=0.02:ratio=5:attack=30:release=400[md];[v][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]" \
             -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k out/kids-final.mp4
           ffmpeg -v error -y -i out/kids-final.mp4 -vf scale=960:-2 -c:v libx264 -preset veryfast -crf 28 -c:a aac -b:a 96k out/kids-sample-small.mp4
-          for t in 2 8 15 23 30 38 45; do ffmpeg -v error -y -ss $t -i out/kids-final.mp4 -frames:v 1 -vf scale=640:-2 out/f$t.jpg || true; done
-          ffmpeg -v error -y -i out/f2.jpg -i out/f8.jpg -i out/f15.jpg -filter_complex "[0][1][2]hstack=3" out/kids-sheet-1.jpg
-          ffmpeg -v error -y -i out/f23.jpg -i out/f30.jpg -i out/f38.jpg -filter_complex "[0][1][2]hstack=3" out/kids-sheet-2.jpg || true
+          for t in 3 12 20 30 40 47 52; do ffmpeg -v error -y -ss $t -i out/kids-final.mp4 -frames:v 1 -vf scale=640:-2 out/f$t.jpg || true; done
+          ffmpeg -v error -y -i out/f3.jpg -i out/f12.jpg -i out/f20.jpg -filter_complex "[0][1][2]hstack=3" out/kids-sheet-1.jpg
+          ffmpeg -v error -y -i out/f30.jpg -i out/f47.jpg -i out/f52.jpg -filter_complex "[0][1][2]hstack=3" out/kids-sheet-2.jpg || true
           ls -la out
       - name: Push to the previews branch
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }

@@ -1,21 +1,70 @@
 {
  "name": "kids-letter-a",
  "voice": "af_heart",
- "speed": 0.92,
+ "speed": 0.9,
  "scenes": [
-  {"type": "intro", "letter": "A", "title": "Let's learn A!", "color": "#e63b3b",
-   "narration": "Hi friends! I'm Pip the Pencil. Today, let's learn the letter A!", "min": 4.5},
-  {"type": "trace", "letter": "A", "title": "Big A", "color": "#e63b3b",
-   "narration": "This is big A. Watch me draw it. Down... down... and across! Big A!", "min": 7.5},
-  {"type": "trace", "letter": "a", "title": "Small a", "color": "#3f7fd6",
-   "narration": "And this is small a. Round and round... and down. Small a!", "min": 6.5},
-  {"type": "draw", "object": "apple", "word": "Apple", "title": "A is for...", "color": "#e63b3b",
-   "narration": "A is for... apple! A red, round, yummy apple. Apple!", "min": 7},
-  {"type": "draw", "object": "ant", "word": "Ant", "title": "A is for...", "color": "#8a5a2b",
-   "narration": "A is for... ant! A tiny little ant. Ant!", "min": 6.5},
-  {"type": "phonics", "title": "A says...", "beats": ["A", "a", "apple!"], "beatAt": 0.9, "beatGap": 1.0, "color": "#e63b3b",
-   "narration": "A says... a, a, apple! Say it with me. A, a, apple!", "min": 5.5},
-  {"type": "outro", "title": "Great job!",
-   "narration": "Great job! You learned the letter A. See you next time, friends!", "min": 4.5}
+  {
+   "type": "intro",
+   "letter": "A",
+   "brand": "Mini Polo",
+   "title": "Let's learn A!",
+   "color": "#e63b3b",
+   "narration": "Hello friends! It's me, Polo, and this is... Mini Polo! Today, we are going to learn the letter A!",
+   "min": 7
+  },
+  {
+   "type": "trace",
+   "letter": "A",
+   "title": "Big A",
+   "color": "#e63b3b",
+   "narration": "This is big A. Watch the pencil. Down this way... down that way... and a line across the middle. That's big A!",
+   "min": 9
+  },
+  {
+   "type": "trace",
+   "letter": "a",
+   "title": "Small a",
+   "color": "#3f7fd6",
+   "narration": "Now, small a. Go round like a little ball... then straight down. That's small a!",
+   "min": 8
+  },
+  {
+   "type": "draw",
+   "object": "apple",
+   "word": "Apple",
+   "title": "A is for...",
+   "color": "#e63b3b",
+   "narration": "What starts with A? A big, red, juicy apple! Crunch, crunch!",
+   "min": 8
+  },
+  {
+   "type": "draw",
+   "object": "ant",
+   "word": "Ant",
+   "title": "A is for...",
+   "color": "#8a5a2b",
+   "narration": "And look who's coming... a tiny little ant! Hello, little ant!",
+   "min": 7.5
+  },
+  {
+   "type": "phonics",
+   "title": "A says...",
+   "beats": [
+    "A",
+    "a",
+    "apple!"
+   ],
+   "beatAt": 1.2,
+   "beatGap": 1.2,
+   "color": "#e63b3b",
+   "narration": "A makes the sound... a! Can you say it with me? ... a, a, apple! Great!",
+   "min": 8
+  },
+  {
+   "type": "outro",
+   "title": "Great job!",
+   "narration": "Yay, great job, friends! You learned the letter A. See you next time on... Mini Polo!",
+   "min": 7
+  }
  ]
 }
