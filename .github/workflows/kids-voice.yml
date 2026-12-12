@@ -1,27 +1,45 @@
-# Mini Polo voice auditions: soft young-girl / child-like voices, free (Kokoro + WORLD vocoder). Nothing published.
+# Mini Polo voice auditions v2: natively expressive free voices, no pitch processing. Nothing published.
 name: kids-voice
 on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
   voices:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
-      - name: Voices
+      - name: Tools + af_sky reference (Kokoro, natural)
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
           python -m venv /tmp/vk && /tmp/vk/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          /tmp/vk/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy scipy pyworld \
+          /tmp/vk/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy scipy \
             'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
-          mkdir -p aud && /tmp/vk/bin/python scripts/audition.py childvoice aud && cat aud/runs.jsonl
+          mkdir -p aud episode
+          python -c "import json;json.dump({'title':'ref-sky','localVoice':'af_sky','localSpeed':1.0,'languageCode':'en-US','scenes':[{'narration':'Hi there! I love finding new things every day. Shall we go and explore the garden together? It is going to be so much fun!'}]},open('episode/ref-sky.json','w'))"
+          /tmp/vk/bin/python scripts/tts_local.py episode/ref-sky.json >/dev/null
+          ffmpeg -v error -y -i public/audio/ref-sky/scene-0.mp3 -ar 24000 -ac 1 aud/ref-sky.wav
+      - name: Orpheus 3B (Apache-2.0, CPU via llama.cpp)
+        continue-on-error: true
+        run: |
+          python -m venv /tmp/vo && /tmp/vo/bin/pip install -q orpheus-cpp soundfile numpy
+          /tmp/vo/bin/pip install -q llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+          timeout 60m /tmp/vo/bin/python scripts/audition.py orpheus aud
+      - name: Chatterbox (MIT) with af_sky's natural voice, high excitement
+        continue-on-error: true
+        env: { REF_SKY: aud/ref-sky.wav }
+        run: |
+          python -m venv /tmp/vc && /tmp/vc/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vc/bin/pip install -q chatterbox-tts soundfile
+          timeout 50m /tmp/vc/bin/python scripts/audition.py chatterbox_kids aud
       - name: Push to the previews branch
+        if: always()
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |
+          cat aud/runs.jsonl || true
           git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv
           mkdir -p pv/audition
-          for f in aud/aud-*.wav; do ffmpeg -v error -y -i "$f" -b:a 160k "pv/audition/$(basename "${f%.wav}").mp3"; done
+          for f in aud/aud-kids-orpheus-*.wav aud/aud-kids-chatterbox-*.wav; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" -b:a 160k "pv/audition/$(basename "${f%.wav}").mp3"; done
           cd pv && git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
-          git add -A && git commit -q -m "kids voices" && git push -q origin previews || echo "nothing new"
+          git add -A && git commit -q -m "kids voices v2" && git push -q origin previews || echo "nothing new"

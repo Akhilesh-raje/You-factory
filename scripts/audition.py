@@ -74,6 +74,43 @@ if ENGINE == "kokoro":
         wav, sr = sf.read(str(ROOT / "public" / "audio" / n / "scene-0.mp3"))
         save(n, wav, sr, t0, ch, "kokoro", v)
 
+elif ENGINE in ("orpheus", "chatterbox_kids"):
+    # Natively expressive voices only: no pitch/formant processing (that made a "sore throat" sound).
+    import numpy as np
+    KIDS_X = ["Hiii friends! It's me, Polo! <chuckle> Welcome to Mini Polo!",
+              "Ooh, do you know what starts with A?",
+              "A big... red... juicy APPLE! Wow!",
+              "Can you say it with me? Apple! Yaaay, great job!",
+              "Now let's find something else... Look! A tiny, tiny little ant!"]
+    if ENGINE == "orpheus":
+        from orpheus_cpp import OrpheusCpp
+        orph = OrpheusCpp(verbose=False)
+        for v in ("tara", "leah", "jess", "mia", "zoe"):
+            t0 = time.time(); parts = []; sr = 24000
+            for line in KIDS_X:
+                out = orph.tts(line, options={"voice_id": v, "temperature": 0.7})
+                if isinstance(out, tuple):
+                    sr, w = out
+                else:
+                    w = out
+                w = np.asarray(w).squeeze().astype("float32")
+                if w.dtype != np.float32 or np.abs(w).max() > 2:
+                    w = w / 32768.0
+                parts += [w, gap(sr, 0.18)]
+            save(f"aud-kids-orpheus-{v}", np.concatenate(parts), sr, t0, "kids", "orpheus", v)
+    else:
+        import torch
+        from chatterbox.tts import ChatterboxTTS
+        torch.set_num_threads(os.cpu_count() or 4)
+        m = ChatterboxTTS.from_pretrained(device="cpu")
+        ref = os.environ.get("REF_SKY")  # Kokoro af_sky (the voice the owner liked), natural - no pitch change
+        for ex, cfg in ((0.85, 0.3), (1.1, 0.25)):
+            t0 = time.time(); parts = []
+            for line in KIDS_X:
+                w = m.generate(line.replace("<chuckle>", "hehe!"), audio_prompt_path=ref, exaggeration=ex, cfg_weight=cfg)
+                parts += [w.squeeze(0).numpy(), gap(m.sr, 0.18)]
+            save(f"aud-kids-chatterbox-sky-excited{int(ex * 100)}", np.concatenate(parts), m.sr, t0, "kids", "chatterbox", f"af_sky ref, exaggeration {ex}")
+
 elif ENGINE == "childvoice":
     # A child's voice differs from an adult's in two separate ways: higher pitch (F0) AND a shorter vocal tract
     # (formants higher). Plain pitch-shifting moves both together and sounds like a chipmunk; the WORLD vocoder
