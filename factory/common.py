@@ -295,6 +295,8 @@ def wiki_images(titles):
 def commons_search(q, n=12):
     r = http(CM + urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": q, "srnamespace": 6,
                                           "srlimit": n, "format": "json", "formatversion": 2}))
+    if "query" not in r:
+        log(f"  commons search {q!r} returned no results block: {str(r.get('error') or r)[:200]}")
     return [s["title"] for s in (r.get("query") or {}).get("search", [])]
 
 

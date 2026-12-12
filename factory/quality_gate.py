@@ -85,14 +85,21 @@ def repair_episode(ep, name, photos):
     order = list(photos)
 
     def photo(avoid=None):
-        for k in sorted(order, key=lambda k: uses[k]):
-            if k != avoid and uses[k] < 2:
-                uses[k] += 1
-                m = photos[k]
-                d = {"type": "image", "src": f"images/{name}/{k}.jpg", "caption": "", "move": "in"}
-                if m["h"] > m["w"] * 0.9:
-                    d["fit"] = "contain"
-                return d
+        # Each photo is used at most twice; a topic with few free photos (ancient camel warfare had 15)
+        # may reuse one a 3rd/4th time rather than kill the whole video - with a different camera
+        # move each time so it never looks like the same shot.
+        for cap in (2, 3, 4):
+            for k in sorted(order, key=lambda k: uses[k]):
+                if k != avoid and uses[k] < cap:
+                    move = ("in", "out", "left", "right")[uses[k] % 4]
+                    uses[k] += 1
+                    m = photos[k]
+                    d = {"type": "image", "src": f"images/{name}/{k}.jpg", "caption": "", "move": move}
+                    if m["h"] > m["w"] * 0.9:
+                        d["fit"] = "contain"
+                    if cap > 2:
+                        notes.append(f"few photos: {k} used {uses[k]}x")
+                    return d
         raise GateError("ran out of photos")
 
     def key_of(v):

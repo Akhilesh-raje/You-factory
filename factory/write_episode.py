@@ -67,6 +67,17 @@ photos, paintings, artefacts, maps and places in this story (people, cities, obj
         files += commons_search(s, 10)
         time.sleep(1)
     info = commons_info(files)
+    if len(info) < 30:  # thin topic: a second, broader round (era, places, art, maps, objects)
+        q2 = llm_json(f"""Topic: {topic['topic']}. The first image searches found too little. Give 8 BROADER Wikimedia
+Commons search queries: the era and region, famous places involved, museum artefacts, historical maps of the region,
+paintings of related scenes, the animals/weapons/peoples involved. Short queries, 1-4 words.
+JSON: {{"queries":[...]}}""", temperature=0.6, cheap=True)
+        more = []
+        for s in (q2.get("queries", []) if isinstance(q2, dict) else q2 if isinstance(q2, list) else [])[:8]:
+            more += commons_search(s, 10)
+            time.sleep(1)
+        info.update(commons_info([f for f in more if f not in info]))
+        log(f"research: second photo round -> {len(info)} candidates")
     photos = {}
     for t, m in info.items():
         k = slug(re.sub(r"\.[a-z]+$", "", m["file"]), 28)
