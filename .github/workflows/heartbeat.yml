@@ -5,6 +5,7 @@
 #   - daily-factory: during each video slot (11:00-14:00 and 19:00-22:00 New York) if no factory run
 #     started in the last 2 h. The factory's own gate still enforces the daily cap and slot gap.
 #   - engage: when its last run started more than 3 h ago.
+#   Both for every channel: "main" plus each channels/<name>/config.json with "enabled": true.
 # The cron lines below only (re)start the heartbeat if the chain ever breaks; a second heartbeat
 # can't run alongside (concurrency group).
 name: heartbeat
@@ -25,29 +26,35 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       R: ${{ github.repository }}
     steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: channels }
       - name: Keep time for ~5.5 hours
         run: |
           set +e
-          last_started() {  # minutes since the newest run of a workflow was created (9999 if none)
-            t=$(gh run list -R "$R" -w "$1" -L 1 --json createdAt --jq '.[0].createdAt // empty')
+          last_started() {  # minutes since this channel's newest run of a workflow (9999 if none)
+            t=$(gh run list -R "$R" -w "$1" -L 40 --json createdAt,displayTitle --jq "[.[] | select((.displayTitle | endswith(\"[$2]\")) or (\"$2\" == \"main\" and (.displayTitle | test(\"\\\\[\") | not)))][0].createdAt // empty")
             [ -z "$t" ] && { echo 9999; return; }
             echo $(( ( $(date -u +%s) - $(date -u -d "$t" +%s) ) / 60 ))
           }
           END=$(( $(date +%s) + 325*60 ))
           while [ "$(date +%s)" -lt "$END" ]; do
+            git pull -q 2>/dev/null || true   # pick up channels enabled since this heartbeat started
+            CHS="main $(for f in channels/*/config.json; do [ -f "$f" ] && python3 -c "import json,sys;sys.exit(0 if json.load(open('$f')).get('enabled') else 1)" && basename "$(dirname "$f")"; done)"
             H=$(TZ="${{ vars.AUDIENCE_TZ || 'America/New_York' }}" date +%H | sed 's/^0//')
-            if { [ "$H" -ge 11 ] && [ "$H" -lt 14 ]; } || { [ "$H" -ge 19 ] && [ "$H" -lt 22 ]; }; then
-              m=$(last_started daily-factory.yml)
-              if [ "$m" -ge 120 ]; then
-                echo "$(date -u +%H:%M) video slot open, last factory run ${m} min ago -> starting it"
-                gh workflow run daily-factory.yml -R "$R" --ref main
+            for CH in $CHS; do
+              if { [ "$H" -ge 11 ] && [ "$H" -lt 14 ]; } || { [ "$H" -ge 19 ] && [ "$H" -lt 22 ]; }; then
+                m=$(last_started daily-factory.yml "$CH")
+                if [ "$m" -ge 120 ]; then
+                  echo "$(date -u +%H:%M) [$CH] video slot open, last factory run ${m} min ago -> starting it"
+                  gh workflow run daily-factory.yml -R "$R" --ref main -f channel="$CH"
+                fi
               fi
-            fi
-            m=$(last_started engage.yml)
-            if [ "$m" -ge 180 ]; then
-              echo "$(date -u +%H:%M) engage last ran ${m} min ago -> starting it"
-              gh workflow run engage.yml -R "$R" --ref main
-            fi
+              m=$(last_started engage.yml "$CH")
+              if [ "$m" -ge 180 ]; then
+                echo "$(date -u +%H:%M) [$CH] engage last ran ${m} min ago -> starting it"
+                gh workflow run engage.yml -R "$R" --ref main -f channel="$CH"
+              fi
+            done
             sleep 600
           done
       - name: Hand over to the next heartbeat

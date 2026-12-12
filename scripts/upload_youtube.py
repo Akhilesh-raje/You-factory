@@ -66,7 +66,8 @@ def _creds(scopes, token_name, env_var):
 
 
 def creds():  # YouTube scopes - kept as the default for existing callers
-    return _creds(YT_SCOPES, "token.json", "YT_TOKEN_JSON")
+    ch = os.environ.get("CHANNEL") or "main"  # each channel has its own sign-in (its own YouTube channel)
+    return _creds(YT_SCOPES, "token.json" if ch == "main" else f"token_{ch}.json", "YT_TOKEN_JSON")
 
 
 def drive_creds():
@@ -127,7 +128,8 @@ def plan_times(n_shorts, tz):
     zone = ZoneInfo(tz)
     now = dt.datetime.now(zone)
     long_at = now + dt.timedelta(minutes=20)
-    last_f = ROOT / "factory" / "state" / "last_publish.json"
+    ch = os.environ.get("CHANNEL") or "main"
+    last_f = ROOT / "factory" / "state" / ("" if ch == "main" else ch) / "last_publish.json"
     try:
         last = dt.datetime.fromisoformat(json.loads(last_f.read_text())["long"]).astimezone(zone)
         long_at = max(long_at, last + dt.timedelta(hours=GAP_H))

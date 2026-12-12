@@ -6,13 +6,14 @@ Writes episode/<name>.json, episode/vshorts/<name>-s1..4.json, public/images/<na
 factory/state/<name>.meta.json (title, description, tags, thumbnail text/photo, shorts titles).
 """
 import json, random, re, sys, time
-from common import CFG, FACTORY, ROOT, add_skipped, learnings, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text
+from common import CFG, FACTORY, ROOT, STATE, add_skipped, learnings, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text
 from quality_gate import repair_episode, repair_short, GateError
 
 PALETTE = ["#d4a843", "#b83227", "#2b8a57", "#2457a6", "#a66d2e", "#7a4ea3"]
 
-SYSTEM = """You write scripts for a faceless YouTube history channel that uses animated satellite maps and real
-archival photos. Style: clear, gripping, accurate. Short sentences, one idea each, written for a curious 14-year-old.
+SYSTEM = f"""You write scripts for the faceless YouTube channel "{CFG['channel']}", which uses animated satellite maps and
+real archival photos. What the channel is about: {CFG['niche']}
+Style: clear, gripping, accurate. Short sentences, one idea each, written for a curious 14-year-old.
 Every number is concrete and rounded, with "about" where sources differ. Only state facts that appear in the
 RESEARCH text you are given. Never invent quotes. Output strictly valid JSON matching the schema.
 
@@ -356,7 +357,7 @@ def main(name):
     # licensed photos). Don't fail the whole day for that: remember it as skipped so it's never
     # proposed again, pick a fresh topic, try again (up to 3 topics).
     for t_try in range(3):
-        topic = json.loads((FACTORY / "state" / "today_topic.json").read_text(encoding="utf-8"))
+        topic = json.loads((STATE / "today_topic.json").read_text(encoding="utf-8"))
         try:
             wiki, text, photos = research(topic)
             break
@@ -419,7 +420,7 @@ def main(name):
             "thumbnail_text": raw.get("thumbnail_text", raw["title"])[:30], "thumbnail_photo": thumb,
             "shorts": [{"id": f"{name}-s{k}", "yt_title": s["yt_title"]} for k, s in enumerate(shorts, 1)],
             "fact_fixes": fixes, "gate_notes": notes}
-    (FACTORY / "state" / f"{name}.meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    (STATE / f"{name}.meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     words = sum(len(s.get("narration", "").split()) for s in episode["scenes"])
     log(f"WROTE {name}: {meta['title']!r}, {len(episode['scenes'])} scenes, {words} words, {len(shorts)} shorts")
 

@@ -6,7 +6,7 @@
 Records them in the manifest ("carousel": [...], "story_image": ...)."""
 import json, sys, textwrap
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
-from common import CFG, FACTORY, ROOT, log
+from common import CFG, FACTORY, ROOT, STATE, log
 
 YELLOW, WHITE = (255, 210, 63), (255, 255, 255)
 
@@ -51,7 +51,7 @@ def brand(draw, w, h, i=None, n=None):
 
 
 def main(name):
-    meta = json.loads((FACTORY / "state" / f"{name}.meta.json").read_text(encoding="utf-8"))
+    meta = json.loads((STATE / f"{name}.meta.json").read_text(encoding="utf-8"))
     mf = ROOT / "out" / f"{name}-manifest.json"
     man = json.loads(mf.read_text(encoding="utf-8"))
     imgs = sorted((ROOT / "public" / "images" / name).glob("*.jpg"))

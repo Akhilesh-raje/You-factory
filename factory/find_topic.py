@@ -5,7 +5,7 @@ A line in factory/wishlist.txt always wins (your manual override): the first unu
   python factory/find_topic.py            -> writes factory/state/today_topic.json
 """
 import datetime as dt, json, os, re, sys
-from common import CFG, FACTORY, ROOT, learnings, llm_json, log, skipped, state
+from common import CFG, FACTORY, ROOT, STATE, WISHLIST, learnings, llm_json, log, skipped, state
 
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -50,7 +50,7 @@ def demand(yt, query):
 
 def main():
     done = [p["topic"] for p in state()] + [p["topic"] for p in skipped()]
-    wl = FACTORY / "wishlist.txt"
+    wl = WISHLIST
     if wl.exists():
         for line in wl.read_text(encoding="utf-8").splitlines():
             # "topic | Wikipedia Page; Another Page" - the pages are optional but make research reliable
@@ -110,7 +110,7 @@ Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types in
         pick = max(scored, key=lambda x: x["score"] or 0)
 
     pick["date"] = dt.date.today().isoformat()
-    out = FACTORY / "state" / "today_topic.json"
+    out = STATE / "today_topic.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(pick, ensure_ascii=False, indent=1), encoding="utf-8")
     log(f"TOPIC: {pick['topic']}  (score {pick['score']})")

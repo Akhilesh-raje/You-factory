@@ -5,7 +5,19 @@ import json, os, pathlib, re, time, urllib.parse, urllib.request, urllib.error
 ROOT = pathlib.Path(__file__).resolve().parent.parent          # the video project (empires-of-africa)
 FACTORY = pathlib.Path(__file__).resolve().parent
 CFG = json.loads((FACTORY / "config.json").read_text(encoding="utf-8"))
-STATE_F = FACTORY / "state" / "published.json"
+
+# Several channels run on this one engine. CHANNEL (env) picks one: "main" is the original Polo
+# channel (settings in factory/config.json, memory in factory/state/). Any other channel lives in
+# channels/<name>/: its config.json overrides the base settings, its own wishlist.txt, and its
+# memory goes to factory/state/<name>/ - so channels never share topics, replies or playlists.
+CHANNEL = (os.environ.get("CHANNEL") or "main").strip() or "main"
+if CHANNEL != "main":
+    _over = json.loads((ROOT / "channels" / CHANNEL / "config.json").read_text(encoding="utf-8"))
+    for _k, _v in _over.items():
+        CFG[_k] = {**CFG[_k], **_v} if isinstance(_v, dict) and isinstance(CFG.get(_k), dict) else _v
+STATE = FACTORY / "state" if CHANNEL == "main" else FACTORY / "state" / CHANNEL
+WISHLIST = FACTORY / "wishlist.txt" if CHANNEL == "main" else ROOT / "channels" / CHANNEL / "wishlist.txt"
+STATE_F = STATE / "published.json"
 
 
 def log(msg):
@@ -16,7 +28,7 @@ def state():
     return json.loads(STATE_F.read_text(encoding="utf-8")) if STATE_F.exists() else []
 
 
-SKIP_F = FACTORY / "state" / "skipped.json"
+SKIP_F = STATE / "skipped.json"
 
 
 def skipped():
@@ -32,7 +44,7 @@ def add_skipped(topic, reason):
 
 def learnings():
     """Lessons from how past videos performed (written daily by scripts/learn.py), or ""."""
-    f = FACTORY / "state" / "learnings.json"
+    f = STATE / "learnings.json"
     try:
         return json.loads(f.read_text(encoding="utf-8")).get("lessons", "") if f.exists() else ""
     except Exception:  # noqa: BLE001

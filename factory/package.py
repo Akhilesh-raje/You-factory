@@ -2,7 +2,7 @@
 tags) and fill the manifest's thumbnail / metadata / Short titles for the uploader.
   python factory/package.py <name>"""
 import json, sys
-from common import FACTORY, ROOT, log
+from common import FACTORY, ROOT, STATE, log
 
 
 def stamp(s):
@@ -11,7 +11,7 @@ def stamp(s):
 
 def main(name):
     out = ROOT / "out"
-    meta = json.loads((FACTORY / "state" / f"{name}.meta.json").read_text(encoding="utf-8"))
+    meta = json.loads((STATE / f"{name}.meta.json").read_text(encoding="utf-8"))
     mf = out / f"{name}-manifest.json"
     man = json.loads(mf.read_text(encoding="utf-8"))
     cred_f = ROOT / "public" / "images" / name / "credits.json"

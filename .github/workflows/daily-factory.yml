@@ -17,11 +17,15 @@
 #   MAX_VIDEOS_PER_DAY  long videos per US day, counted from New York midnight (default 2). Each one
 #                       also makes 3 Shorts. More than ~2-3 a day on a new channel risks YouTube's
 #                       "mass-produced / repetitive content" rule, which blocks monetization.
+#   CHANNELS: every channel runs on this same workflow (input "channel"). Another channel's own
+#   sign-ins are secrets with its name appended: YT_TOKEN_JSON_<NAME>, IG_ACCESS_TOKEN_<NAME>
+#   (and IG_USER_ID_<NAME>). A channel without them still makes videos (Artifacts) but posts nothing.
+#   It never falls back to the main channel's accounts.
 #   CONTINUOUS          "true" = when a video finishes, start the next at once (until the cap);
 #                       default: only the two scheduled runs (plus the doctor's retries)
 
 name: daily-factory
-run-name: ${{ inputs.retry == '1' && 'retry by doctor' || 'daily-factory' }}
+run-name: ${{ inputs.retry == '1' && 'retry by doctor' || 'daily-factory' }} [${{ inputs.channel || 'main' }}]
 on:
   schedule:
     # Timed so the video goes out at US peak hours (render takes ~40-60 min):
@@ -38,8 +42,9 @@ on:
     inputs:
       topic: { description: "Optional: force a topic for this run", required: false }
       retry: { description: "Set by the doctor workflow when it re-runs a failed run", required: false }
+      channel: { description: "Which channel: main, or a folder name under channels/", required: false, default: "main" }
 
-concurrency: { group: factory, cancel-in-progress: false }
+concurrency: { group: "factory-${{ inputs.channel || 'main' }}", cancel-in-progress: false }
 permissions: { contents: write, issues: write, actions: write }
 
 jobs:
@@ -59,7 +64,9 @@ jobs:
           RECENT=$(date -u -d "-$GAP hours" +%Y-%m-%dT%H:%M:%SZ)
           [ "$RECENT" \< "$SINCE" ] && FROM=$RECENT || FROM=$SINCE
           DONE=0; LAST=""
-          for row in $(gh run list -R "$GITHUB_REPOSITORY" -w daily-factory.yml -L 100 --created ">=$FROM" --json databaseId,conclusion,updatedAt --jq '.[] | select(.conclusion=="success") | "\(.databaseId),\(.updatedAt)"'); do
+          CH="${{ inputs.channel || 'main' }}"
+          # this channel's runs only (titles end in "[channel]"; old untagged runs were all "main")
+          for row in $(gh run list -R "$GITHUB_REPOSITORY" -w daily-factory.yml -L 100 --created ">=$FROM" --json databaseId,conclusion,updatedAt,displayTitle --jq ".[] | select(.conclusion==\"success\") | select((.displayTitle | endswith(\"[$CH]\")) or (\"$CH\" == \"main\" and (.displayTitle | test(\"\\\\[\") | not))) | \"\\(.databaseId),\\(.updatedAt)\""); do
             id=${row%%,*}; at=${row#*,}
             n=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/jobs" --jq '[.jobs[].steps[]? | select(.name=="6 Upload to YouTube" and .conclusion=="success")] | length')
             [ "$n" -gt 0 ] || continue
@@ -80,10 +87,12 @@ jobs:
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-      YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+      CHANNEL: ${{ inputs.channel || 'main' }}
+      # main: YT_TOKEN_JSON etc. Other channels: YT_TOKEN_JSON_<NAME> etc. - never the main accounts.
+      YT_TOKEN_JSON: ${{ secrets[format('YT_TOKEN_JSON{0}', (inputs.channel && inputs.channel != 'main') && format('_{0}', inputs.channel) || '')] }}
       DRIVE_TOKEN_JSON: ${{ secrets.DRIVE_TOKEN_JSON }}
-      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
-      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets[format('IG_ACCESS_TOKEN{0}', (inputs.channel && inputs.channel != 'main') && format('_{0}', inputs.channel) || '')] }}
+      IG_USER_ID: ${{ secrets[format('IG_USER_ID{0}', (inputs.channel && inputs.channel != 'main') && format('_{0}', inputs.channel) || '')] }}
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       YT_SHORTS_PER_VIDEO: ${{ vars.YT_SHORTS_PER_VIDEO }}
       TZ_AUD: ${{ vars.AUDIENCE_TZ || 'America/New_York' }}
@@ -117,14 +126,17 @@ jobs:
         id: ep
         # date + run number: unique for every run, so a re-run never collides with (and gets
         # skipped as "already uploaded" by) an earlier episode of the same day
-        run: echo "name=ep$(date -u +%Y%m%d)r${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+        run: |
+          P=""; [ "$CHANNEL" != "main" ] && P="$CHANNEL-"
+          echo "name=${P}ep$(date -u +%Y%m%d)r${{ github.run_number }}" >> "$GITHUB_OUTPUT"
       - name: 1 Find topic
         env:
           FORCED_TOPIC: ${{ github.event.inputs.topic }}
         run: |
           # put a forced topic FIRST in the wishlist (don't wipe the rest of it)
+          WL=factory/wishlist.txt; [ "$CHANNEL" != "main" ] && WL="channels/$CHANNEL/wishlist.txt"
           if [ -n "$FORCED_TOPIC" ]; then
-            { printf '%s\n' "$FORCED_TOPIC"; cat factory/wishlist.txt 2>/dev/null || true; } > /tmp/wl && mv /tmp/wl factory/wishlist.txt
+            { printf '%s\n' "$FORCED_TOPIC"; cat "$WL" 2>/dev/null || true; } > /tmp/wl && mv /tmp/wl "$WL"
           fi
           .venv-tts/bin/python factory/find_topic.py
       - name: 2 Research, write, fact-check, quality gate
@@ -174,9 +186,10 @@ jobs:
         if: always()
         run: |
           N=${{ steps.ep.outputs.name }}
+          SD=factory/state; [ "$CHANNEL" != "main" ] && SD="factory/state/$CHANNEL"
           {
-            echo "## $N"
-            [ -f "factory/state/$N.meta.json" ] && python3 -c "import json;print('**'+json.load(open('factory/state/$N.meta.json'))['title']+'**')"
+            echo "## $N ($CHANNEL)"
+            [ -f "$SD/$N.meta.json" ] && python3 -c "import json;print('**'+json.load(open('$SD/$N.meta.json'))['title']+'**')"
             [ -f "out/$N-uploaded.json" ] && python3 -c "import json;d=json.load(open('out/$N-uploaded.json'));[print(f'- YouTube {k}: https://youtu.be/{v}') for k,v in d.items() if k!='publish_at'];print('- public at:', d.get('publish_at','private draft'))"
             [ -f "out/$N-ig-uploaded.json" ] && python3 -c "import json;d=json.load(open('out/$N-ig-uploaded.json'));print('- Instagram:', d.get('permalink') or d.get('reel'))"
           } >> "$GITHUB_STEP_SUMMARY" || true
@@ -189,7 +202,7 @@ jobs:
           # matches nothing or is gitignored (public/images, out/ are ignored) - that silently
           # dropped every run's state until now. out/ files are small JSON/txt: force-add them.
           shopt -s nullglob
-          for p in factory/state factory/wishlist.txt episode; do [ -e "$p" ] && git add "$p" || true; done
+          for p in factory/state factory/wishlist.txt channels episode; do [ -e "$p" ] && git add "$p" || true; done
           for f in out/*-uploaded.json out/*-ig-uploaded.json out/*-manifest.json out/*-youtube.txt out/*-instagram.txt; do git add -f "$f" || true; done
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -q -m "factory: ${{ steps.ep.outputs.name }} ($(date -u +%F))"
@@ -199,8 +212,8 @@ jobs:
           for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 5; done
       - name: 9 Start the next video (continuous mode)
         if: ${{ success() && vars.CONTINUOUS == 'true' && vars.PAUSED != 'true' }}
-        run: gh workflow run daily-factory.yml --ref main && echo "next video queued (the gate job enforces the daily cap)"
+        run: gh workflow run daily-factory.yml --ref main -f channel="$CHANNEL" && echo "next video queued (the gate job enforces the daily cap)"
       - name: Kick the comment-reply job (backup for GitHub's unreliable scheduler)
         if: always()
-        run: gh workflow run engage.yml --ref main || true
+        run: gh workflow run engage.yml --ref main -f channel="$CHANNEL" || true
       # Failures are handled by .github/workflows/doctor.yml (diagnose, retry, fix PR, or an issue for you).

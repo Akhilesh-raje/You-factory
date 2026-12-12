@@ -14,9 +14,9 @@ import argparse, json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "factory"))
 sys.path.insert(0, str(ROOT / "scripts"))
-from common import CFG, llm_json, log  # noqa: E402
+from common import CFG, STATE as _STATE_DIR, llm_json, log  # noqa: E402
 
-STATE = ROOT / "factory" / "state" / "playlists.json"
+STATE = _STATE_DIR / "playlists.json"
 MAX_SERIES = 8
 
 

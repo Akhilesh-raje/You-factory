@@ -22,9 +22,9 @@ import argparse, datetime as dt, json, os, pathlib, re, sys, urllib.parse, urlli
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "factory"))
 sys.path.insert(0, str(ROOT / "scripts"))
-from common import CFG, llm_json, log  # noqa: E402
+from common import CFG, STATE as _STATE_DIR, llm_json, log  # noqa: E402
 
-STATE = ROOT / "factory" / "state" / "engaged.json"
+STATE = _STATE_DIR / "engaged.json"
 PER_DAY = int(os.environ.get("MAX_REPLIES_PER_DAY") or 20)
 PER_RUN = int(os.environ.get("MAX_REPLIES_PER_RUN") or 6)
 TODAY = dt.date.today().isoformat()

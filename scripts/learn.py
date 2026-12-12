@@ -17,9 +17,9 @@ import argparse, datetime as dt, json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "factory"))
 sys.path.insert(0, str(ROOT / "scripts"))
-from common import CFG, llm_json, log  # noqa: E402
+from common import CFG, STATE, llm_json, log  # noqa: E402
 
-OUT = ROOT / "factory" / "state" / "learnings.json"
+OUT = STATE / "learnings.json"
 
 
 def main():

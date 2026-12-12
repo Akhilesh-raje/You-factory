@@ -16,7 +16,7 @@ Layout on Drive (your Gemini AI Pro 2 TB storage):
   python factory/archive_drive.py <name> [--prune]
 """
 import datetime as dt, json, mimetypes, sys
-from common import CFG, FACTORY, ROOT, log
+from common import CFG, FACTORY, ROOT, STATE, log
 
 sys.path.insert(0, str(ROOT / "scripts"))
 BASE = CFG.get("drive_folder", "Polo-Factory")
@@ -51,7 +51,7 @@ def put(svc, path, parent):
 
 
 def main(name, prune=False):
-    out, st = ROOT / "out", FACTORY / "state"
+    out, st = ROOT / "out", STATE
     meta = json.loads((st / f"{name}.meta.json").read_text(encoding="utf-8")) if (st / f"{name}.meta.json").exists() else {}
     title = meta.get("title", name)[:80]
     groups = {

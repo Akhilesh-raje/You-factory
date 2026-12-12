@@ -137,8 +137,11 @@ def issue(title, body):
     log(f"issue: {r.stdout.strip() or r.stderr.strip()[:200]}")
 
 
+RUN_CHANNEL = "main"  # set in main(): which channel the failed run belonged to
+
+
 def rerun():
-    r = sh("gh", "workflow", "run", "daily-factory.yml", "-R", REPO, "-f", "retry=1", check=False)
+    r = sh("gh", "workflow", "run", "daily-factory.yml", "-R", REPO, "-f", "retry=1", "-f", f"channel={RUN_CHANNEL}", check=False)
     log("re-run requested" if r.returncode == 0 else f"re-run failed: {r.stderr[:200]}")
 
 
@@ -152,6 +155,13 @@ def record(entry):
 
 
 def main(run_id, may_retry=True):
+    global RUN_CHANNEL
+    try:  # the run's title ends in "[channel]" (untagged = main)
+        t = json.loads(sh("gh", "run", "view", str(run_id), "--json", "displayTitle", "-R", REPO).stdout)["displayTitle"]
+        m = re.search(r"\[([\w-]+)\]\s*$", t)
+        RUN_CHANNEL = m.group(1) if m else "main"
+    except Exception:  # noqa: BLE001
+        RUN_CHANNEL = "main"
     url = f"https://github.com/{REPO}/actions/runs/{run_id}"
     step = failed_step(run_id)
     logtext = failure_log(run_id)

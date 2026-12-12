@@ -11,7 +11,7 @@ import json, pathlib, subprocess, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "factory"))
-from common import CFG, FACTORY, llm_json, log  # noqa: E402
+from common import CFG, CHANNEL, FACTORY, STATE, llm_json, log  # noqa: E402
 
 
 def main(name):
@@ -21,7 +21,7 @@ def main(name):
     up = json.loads(up_f.read_text())
     if not up.get("long"):
         return
-    meta = json.loads((FACTORY / "state" / f"{name}.meta.json").read_text(encoding="utf-8"))
+    meta = json.loads((STATE / f"{name}.meta.json").read_text(encoding="utf-8"))
     yt_txt = ROOT / "out" / f"{name}-youtube.txt"
     desc = yt_txt.read_text(encoding="utf-8")[:2500] if yt_txt.exists() else ""
     url = f"https://youtu.be/{up['long']}"
@@ -54,18 +54,18 @@ Return JSON:
     lines += ["## X / Twitter", r.get("x_post", ""), "", "## Facebook history group", r.get("facebook_group", ""), "",
               "## Also, once (YouTube Studio)", "Studio > Content > each Short > Edit > **Related video** > pick the full video above."]
     body = "\n".join(lines)
-    res = subprocess.run(["gh", "issue", "create", "--title", f"Share kit: {meta['title']}", "--body", body],
+    res = subprocess.run(["gh", "issue", "create", "--title", f"Share kit{'' if CHANNEL == 'main' else ' [' + CFG['channel'] + ']'}: {meta['title']}", "--body", body],
                          capture_output=True, text=True)
     log(f"share kit: {res.stdout.strip() or res.stderr.strip()[:200]}")
     return res.returncode == 0
 
 
 def pending():
-    sf = FACTORY / "state" / "share_kits.json"
+    sf = STATE / "share_kits.json"
     sent = json.loads(sf.read_text()) if sf.exists() else []
     for up in sorted((ROOT / "out").glob("*-uploaded.json"))[-6:]:
         name = up.name.replace("-uploaded.json", "")
-        if name in sent or not (FACTORY / "state" / f"{name}.meta.json").exists():
+        if name in sent or not (STATE / f"{name}.meta.json").exists():
             continue
         try:
             if main(name):
