@@ -124,6 +124,7 @@ jobs:
         run: |
           .venv-tts/bin/python factory/package.py ${{ steps.ep.outputs.name }}
           .venv-tts/bin/python factory/short_covers.py ${{ steps.ep.outputs.name }} || echo "short covers skipped"
+          .venv-tts/bin/python factory/ig_assets.py ${{ steps.ep.outputs.name }} || echo "instagram carousel/story images skipped"
       - name: Keep the files downloadable for 7 days (Actions run > Artifacts)
         if: ${{ !cancelled() && steps.pkg.outcome == 'success' }}
         uses: actions/upload-artifact@v4
@@ -144,7 +145,7 @@ jobs:
         run: |
           FLAG=""; [ "${{ vars.PRIVATE_ONLY || 'false' }}" = "true" ] && FLAG="--private-only"
           .venv-tts/bin/python scripts/upload_youtube.py ${{ steps.ep.outputs.name }} --publish now --tz "$TZ_AUD" $FLAG
-      - name: 6b Post to Instagram (every Short, as Reels)
+      - name: 6b Post to Instagram (every Short as a Reel + fact carousel + Story)
         id: ig
         if: ${{ !cancelled() && steps.pkg.outcome == 'success' && env.IG_ACCESS_TOKEN != '' }}
         run: .venv-tts/bin/python scripts/upload_instagram.py ${{ steps.ep.outputs.name }}

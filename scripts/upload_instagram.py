@@ -111,17 +111,38 @@ def delete_release(tag):
 def publish_reel(account, video_url, caption, cover_url=None):
     created = api("POST", f"{account}/media", media_type="REELS", video_url=video_url, caption=caption,
                   cover_url=cover_url, share_to_feed="true")
-    cid = created["id"]
-    for _ in range(90):  # up to 15 min: Meta downloads + transcodes the video server-side
+    return wait_and_publish(account, created["id"])
+
+
+def wait_ready(cid, minutes=15):
+    for _ in range(minutes * 6):  # Meta downloads + processes the media server-side
         st = api("GET", cid, fields="status_code,status")
         code = st.get("status_code")
         if code == "FINISHED":
-            break
+            return
         if code in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"Instagram could not process the video: {st}")
+            raise RuntimeError(f"Instagram could not process the media: {st}")
         time.sleep(10)
-    else:
-        raise RuntimeError("Instagram container never finished processing (15 min)")
+    raise RuntimeError(f"Instagram container {cid} never finished processing")
+
+
+def publish_carousel(account, image_urls, caption):
+    kids = []
+    for u in image_urls:
+        k = api("POST", f"{account}/media", image_url=u, is_carousel_item="true")["id"]
+        wait_ready(k, 5)
+        kids.append(k)
+    cid = api("POST", f"{account}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
+    return wait_and_publish(account, cid)
+
+
+def publish_story(account, video_url=None, image_url=None):
+    cid = api("POST", f"{account}/media", media_type="STORIES", video_url=video_url, image_url=image_url)["id"]
+    return wait_and_publish(account, cid)
+
+
+def wait_and_publish(account, cid):
+    wait_ready(cid)
     for attempt in range(3):  # publish can briefly say 'media not ready' right after FINISHED
         try:
             return api("POST", f"{account}/media_publish", creation_id=cid)["id"]
@@ -162,7 +183,6 @@ def main():
     todo = [(i, s) for i, s in enumerate(shorts) if s["id"] not in posted]
     if not todo:
         print(f"SKIP (already posted all {len(shorts)} Shorts)")
-        return
 
     if not TOKEN and not a.dry:
         sys.exit("IG_ACCESS_TOKEN is not set")
@@ -205,6 +225,66 @@ def main():
             time.sleep(30)  # brief spacing between back-to-back container creations
     if failures:
         print(f"posted {len(todo) - len(failures)}/{len(todo)} Shorts; failed: {', '.join(failures)} (will retry next run)")
+    extras(a, man, shorts, account, full_caption, done, done_f)
+
+
+def extras(a, man, shorts, account, caption, done, done_f):
+    """A swipeable fact carousel in the feed and a Story announcing the video. Either failing is logged
+    and retried on the next run; it never affects the Reels."""
+    cards = [ROOT / c for c in man.get("carousel", []) if (ROOT / c).exists()]
+    if len(cards) >= 2 and not done.get("carousel"):
+        print(f"POST carousel ({len(cards)} cards)")
+        if not a.dry:
+            tag = None
+            try:
+                urls, tag = host_files(f"{a.name}-carousel", cards)
+                mid = publish_carousel(account, [urls[c.name] for c in cards[:10]], caption)
+                done["carousel"] = mid
+                done_f.write_text(json.dumps(done, indent=1))
+                print(f"  -> published carousel {mid}")
+            except Exception as e:  # noqa: BLE001
+                print(f"  ! carousel failed: {str(e)[:300]}")
+            finally:
+                if tag:
+                    delete_release(tag)
+    if not done.get("story"):
+        clip = ROOT / shorts[0]["video"] if shorts else None
+        img = ROOT / man["story_image"] if man.get("story_image") and (ROOT / man["story_image"]).exists() else None
+        print(f"POST story ({'video clip' if clip else 'image'})")
+        if a.dry:
+            return
+        tag = None
+        try:
+            files = [f for f in (clip, img) if f]
+            urls, tag = host_files(f"{a.name}-story", files)
+            try:  # a Story video can be at most 60 s; if Meta refuses the clip, the image goes up instead
+                if not clip:
+                    raise RuntimeError("no clip")
+                mid = publish_story(account, video_url=urls[clip.name])
+            except Exception as e:  # noqa: BLE001
+                if not img:
+                    raise
+                print(f"  story clip refused ({str(e)[:150]}); posting the story image")
+                mid = publish_story(account, image_url=urls[img.name])
+            done["story"] = mid
+            done_f.write_text(json.dumps(done, indent=1))
+            print(f"  -> published story {mid}")
+        except Exception as e:  # noqa: BLE001
+            print(f"  ! story failed: {str(e)[:300]}")
+        finally:
+            if tag:
+                delete_release(tag)
+
+
+def host_files(name, files):
+    """Several files on one temporary GitHub Release; returns ({file name: URL}, tag)."""
+    tag = f"ig-{name}"
+    if gh("release", "view", tag, check=False).returncode != 0:
+        gh("release", "create", tag, "--title", f"ig temp host: {name}", "--latest=false",
+           "--notes", "Temporary public URLs so Meta can fetch these files. Deleted automatically after posting.")
+    gh("release", "upload", tag, *[str(f) for f in files], "--clobber")
+    info = json.loads(gh("release", "view", tag, "--json", "assets").stdout)
+    return {x["name"]: x["url"] for x in info["assets"]}, tag
 
 
 if __name__ == "__main__":

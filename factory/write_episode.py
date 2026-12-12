@@ -143,6 +143,9 @@ Return JSON:
  "description":"2 short paragraphs, no chapters, no hashtags", "tags":["12-16 search phrases"], "hashtags":["3-5"],
  "ig_caption":"Instagram Reels caption, 1-3 short punchy lines, hook first (can repeat the title's question in a
    different, more casual phrasing), 1-2 line-break emoji allowed, end with a comments-bait question. NO hashtags here.",
+ "carousel":["5 swipeable fact cards for an Instagram carousel post: card 1 = the hook question (<= 60 chars),
+   cards 2-5 = one surprising fact each (<= 110 chars), ONLY facts already stated in your narration, plain words,
+   no hashtags, no emoji"],
  "ig_hashtags":["22-28 Instagram hashtags for this video, lowercase no #, mix of: 4-5 broad history/education tags
    (e.g. historyfacts, didyouknow, mapsofhistory, geopolitics, geography), 10-12 topic-specific tags from this
    episode's countries/people/era, 8-10 mid-size niche tags (e.g. historytok, worldhistory, historylovers). No
@@ -394,6 +397,7 @@ def main(name):
             "tags": raw.get("tags", [])[:16], "hashtags": raw.get("hashtags", [])[:5],
             "ig_caption": raw.get("ig_caption", raw["title"])[:2000],
             "ig_hashtags": [re.sub(r"[^a-z0-9]", "", h.lower()) for h in raw.get("ig_hashtags", [])][:28],
+            "carousel": [str(x).strip()[:140] for x in raw.get("carousel", []) if str(x).strip()][:6],
             "thumbnail_text": raw.get("thumbnail_text", raw["title"])[:30], "thumbnail_photo": thumb,
             "shorts": [{"id": f"{name}-s{k}", "yt_title": s["yt_title"]} for k, s in enumerate(shorts, 1)],
             "fact_fixes": fixes, "gate_notes": notes}
