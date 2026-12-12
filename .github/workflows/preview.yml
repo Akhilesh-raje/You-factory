@@ -1,0 +1,51 @@
+# Small previews of a finished run, for review without downloading 500 MB: a contact sheet
+# (thumbnail, Short cover, Instagram card, frames from the long video and a Short) and a 30-second
+# audio clip, pushed to the "previews" branch (keeps the newest 15).
+name: preview
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: { description: "daily-factory run id", required: true }
+
+permissions: { contents: write, actions: read }
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: art
+      - name: Make the preview
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          cd art/*/ 2>/dev/null || cd art
+          ls -la . | head -40
+          N=$(ls *-final.mp4 2>/dev/null | grep -v '^vshort' | head -1 | sed 's/-final.mp4$//')
+          [ -z "$N" ] && N=$(ls out/*-final.mp4 | grep -v vshort | head -1 | xargs basename | sed 's/-final.mp4$//')
+          F=$(find . -name "$N-final.mp4" | head -1); S=$(find . -name "vshort-$N-s1-final.mp4" | head -1)
+          T=$(find . -name "$N-thumbnail.jpg" | head -1); C=$(find . -name "$N-s1-cover.jpg" | head -1); K=$(find . -name "$N-carousel-1.jpg" | head -1)
+          mkdir -p /tmp/p && D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F" | cut -d. -f1)
+          i=0; for t in 3 $((D/4)) $((D/2)) $((D*3/4)); do ffmpeg -v error -y -ss $t -i "$F" -frames:v 1 -vf scale=640:-2 /tmp/p/f$i.jpg; i=$((i+1)); done
+          ffmpeg -v error -y -ss 2 -i "$S" -frames:v 1 -vf scale=360:-2 /tmp/p/s.jpg
+          ffmpeg -v error -y -i "$T" -vf scale=640:-2 /tmp/p/t.jpg
+          ffmpeg -v error -y -i "$C" -vf scale=360:-2 /tmp/p/c.jpg
+          ffmpeg -v error -y -i "$K" -vf scale=360:-2 /tmp/p/k.jpg
+          ffmpeg -v error -y -i /tmp/p/t.jpg -i /tmp/p/f0.jpg -i /tmp/p/f1.jpg -filter_complex "[0][1][2]hstack=3" /tmp/p/row1.jpg
+          ffmpeg -v error -y -i /tmp/p/f2.jpg -i /tmp/p/f3.jpg -filter_complex "[0][1]hstack=2" /tmp/p/row2.jpg
+          ffmpeg -v error -y -i /tmp/p/s.jpg -i /tmp/p/c.jpg -i /tmp/p/k.jpg -filter_complex "[0]scale=-2:640[a];[1]scale=-2:640[b];[2]scale=-2:640[c];[a][b][c]hstack=3" /tmp/p/row3.jpg
+          mkdir -p /tmp/out && cp /tmp/p/row1.jpg /tmp/out/$N-1.jpg && cp /tmp/p/row2.jpg /tmp/out/$N-2.jpg && cp /tmp/p/row3.jpg /tmp/out/$N-3.jpg
+          ffmpeg -v error -y -ss 0 -t 30 -i "$F" -vn -b:a 96k /tmp/out/$N-voice.mp3
+          ffmpeg -v error -y -ss 0 -t 20 -i "$S" -vn -b:a 96k /tmp/out/$N-short-voice.mp3
+          ls -la /tmp/out
+      - name: Push to the previews branch
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv 2>/dev/null || {
+            mkdir pv && cd pv && git init -q && git checkout -q -b previews && git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" && cd ..; }
+          cd pv && cp /tmp/out/* . && ls -t *-1.jpg | tail -n +16 | sed 's/-1.jpg$//' | while read n; do rm -f "$n"-*; done
+          git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "preview ${{ inputs.run_id }}" && git push -q origin previews
