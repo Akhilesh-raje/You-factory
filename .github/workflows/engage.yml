@@ -30,6 +30,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q google-api-python-client google-auth google-auth-oauthlib
+      - name: Publish scheduled videos YouTube left private (safety net) + status report
+        run: python scripts/yt_status.py --fix || echo "status check skipped"
       - name: Learn from results (at most once a day)
         run: python scripts/learn.py || echo "learning skipped"
       - name: Reply to comments, link Shorts to full videos
