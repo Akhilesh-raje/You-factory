@@ -43,7 +43,7 @@ def block(draw, text, w, top, size, color, max_chars):
 
 def brand(draw, w, h, i=None, n=None):
     f = font(40)
-    tag = f"{CFG['channel'].upper()}  ·  {CFG.get('handle', '')}"
+    tag = f"{CFG['channel'].upper()}  ·  {CFG.get('ig_handle') or CFG.get('handle', '')}"
     draw.text(((w - draw.textlength(tag, font=f)) / 2, h - 90), tag, font=f, fill=(255, 255, 255, 200))
     if i and n:
         fd, pg = font(34), f"{i}/{n}"
