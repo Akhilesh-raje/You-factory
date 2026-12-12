@@ -295,7 +295,7 @@ def wiki_images(titles):
 def commons_search(q, n=12):
     r = http(CM + urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": q, "srnamespace": 6,
                                           "srlimit": n, "format": "json", "formatversion": 2}))
-    return [s["title"] for s in r["query"]["search"]]
+    return [s["title"] for s in (r.get("query") or {}).get("search", [])]
 
 
 THUMB_STEPS = (1920, 1280, 960)  # Wikimedia's standard sizes; anything else (or the original) gets 403/429
