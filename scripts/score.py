@@ -650,3 +650,34 @@ if __name__ == "__main__":
     seed = int(sys.argv[4]) if len(sys.argv) > 4 else 1
     sf.write(out, make(secs, seed, style), SR)
     print("wrote", out)
+
+
+def make_long(seconds, seed=0, style="deep", start=None, movement=150.0, xfade=6.0):
+    """Long videos: a chain of ~2.5-minute movements (each its own seed, its own arc), crossfaded, so the
+    score keeps developing instead of looping or stretching one idea over ten minutes."""
+    if seconds <= movement * 1.3:
+        return make(seconds, seed, style, start=start)
+    n = int(seconds * SR); out = np.zeros((n, 2), np.float32)
+    pos, i, xf = 0.0, 0, int(xfade * SR)
+    while pos < seconds:
+        length = min(movement, seconds - pos + xfade)
+        seg_ = make(length, seed * 31 + i, style, start=start if i == 0 else None)
+        a = int(pos * SR); seg_ = seg_[: max(0, n - a)]
+        if i > 0:
+            k = min(xf, len(seg_))
+            seg_[:k] *= np.linspace(0, 1, k)[:, None]
+            out[a:a + k] *= np.linspace(1, 0, k)[:, None] ** 0.8 if a + k <= n else 1
+        out[a:a + len(seg_)] += seg_
+        pos += length - xfade; i += 1
+    return out / max(1.0, float(np.abs(out).max()) / 0.89)
+
+
+# which score each channel uses (owner's picks from the auditions, 2026-12-13)
+CHANNEL_STYLE = {"bharat": ["hindi_santoor"], "main": ["deep", "orchestral", "hybrid"], "kids": ["kids_disco", "kids_jungle", "kids_bubble"]}
+
+
+def for_channel(channel, seconds, seed):
+    styles = CHANNEL_STYLE.get(channel, CHANNEL_STYLE["main"])
+    style = styles[seed % len(styles)]
+    start = start_for(style, min(seconds, 150), seed) if channel == "bharat" else None   # Hindi: a new entry point every video
+    return style, make_long(seconds, seed, style, start=start)

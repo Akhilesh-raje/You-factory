@@ -120,7 +120,7 @@ jobs:
           # CPU-only torch first: the default Linux wheel drags in ~3 GB of CUDA libraries this
           # runner can't use (20+ min installs, and a cache too big to keep).
           .venv-tts/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy pillow google-api-python-client google-auth-oauthlib \
+          .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy scipy pillow google-api-python-client google-auth-oauthlib \
             'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
           sh scripts/get_bluemarble.sh
       - name: Channel settings

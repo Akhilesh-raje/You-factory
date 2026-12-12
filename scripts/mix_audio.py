@@ -109,10 +109,15 @@ for idx, s in enumerate(tl["scenes"]):
 import os, sys
 sys.path.insert(0, str(ROOT / "scripts"))
 try:
-    import music
+    import music, score
     name = pathlib.Path(os.environ.get("MIX_OUT", "out/ep-audio.wav")).stem.replace("-audio", "")
     end = int(round(t * SR))
-    m = music.make(end / SR, music.seed_for(name))[:end]
+    if os.environ.get("MUSIC_ENGINE", "score") == "score":   # the composed scores picked in the auditions
+        style, m = score.for_channel(os.environ.get("CHANNEL") or "main", end / SR + 0.1, music.seed_for(name))
+        m = m[:end]
+        print("score:", style)
+    else:                                                    # the old generator, kept as a fallback
+        m = music.make(end / SR, music.seed_for(name))[:end]
     mono = np.abs(mix[:end]).mean(axis=1)
     win = int(0.35 * SR)
     c = np.cumsum(np.concatenate([[0.0], mono]))
