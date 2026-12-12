@@ -30,16 +30,17 @@ jobs:
           T=$(find . -name "$N-thumbnail.jpg" | head -1); C=$(find . -name "$N-s1-cover.jpg" | head -1); K=$(find . -name "$N-carousel-1.jpg" | head -1)
           mkdir -p /tmp/p && D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F" | cut -d. -f1)
           i=0; for t in 3 $((D/4)) $((D/2)) $((D*3/4)); do ffmpeg -v error -y -ss $t -i "$F" -frames:v 1 -vf scale=640:-2 /tmp/p/f$i.jpg; i=$((i+1)); done
-          ffmpeg -v error -y -ss 2 -i "$S" -frames:v 1 -vf scale=360:-2 /tmp/p/s.jpg
-          ffmpeg -v error -y -i "$T" -vf scale=640:-2 /tmp/p/t.jpg
-          ffmpeg -v error -y -i "$C" -vf scale=360:-2 /tmp/p/c.jpg
-          ffmpeg -v error -y -i "$K" -vf scale=360:-2 /tmp/p/k.jpg
+          blank() { ffmpeg -v error -y -f lavfi -i "color=c=gray:s=$2" -frames:v 1 "$1"; }  # stand-in for a missing file
+          [ -n "$S" ] && ffmpeg -v error -y -ss 2 -i "$S" -frames:v 1 -vf scale=360:-2 /tmp/p/s.jpg || blank /tmp/p/s.jpg 360x640
+          [ -n "$T" ] && ffmpeg -v error -y -i "$T" -vf scale=640:-2 /tmp/p/t.jpg || blank /tmp/p/t.jpg 640x360
+          [ -n "$C" ] && ffmpeg -v error -y -i "$C" -vf scale=360:-2 /tmp/p/c.jpg || ffmpeg -v error -y -ss 1 -i "$S" -frames:v 1 -vf scale=360:-2 /tmp/p/c.jpg || blank /tmp/p/c.jpg 360x640
+          [ -n "$K" ] && ffmpeg -v error -y -i "$K" -vf scale=360:-2 /tmp/p/k.jpg || ffmpeg -v error -y -ss 8 -i "$S" -frames:v 1 -vf scale=360:-2 /tmp/p/k.jpg || blank /tmp/p/k.jpg 360x450
           ffmpeg -v error -y -i /tmp/p/t.jpg -i /tmp/p/f0.jpg -i /tmp/p/f1.jpg -filter_complex "[0][1][2]hstack=3" /tmp/p/row1.jpg
           ffmpeg -v error -y -i /tmp/p/f2.jpg -i /tmp/p/f3.jpg -filter_complex "[0][1]hstack=2" /tmp/p/row2.jpg
           ffmpeg -v error -y -i /tmp/p/s.jpg -i /tmp/p/c.jpg -i /tmp/p/k.jpg -filter_complex "[0]scale=-2:640[a];[1]scale=-2:640[b];[2]scale=-2:640[c];[a][b][c]hstack=3" /tmp/p/row3.jpg
           mkdir -p /tmp/out && cp /tmp/p/row1.jpg /tmp/out/$N-1.jpg && cp /tmp/p/row2.jpg /tmp/out/$N-2.jpg && cp /tmp/p/row3.jpg /tmp/out/$N-3.jpg
           ffmpeg -v error -y -ss 0 -t 30 -i "$F" -vn -b:a 96k /tmp/out/$N-voice.mp3
-          ffmpeg -v error -y -ss 0 -t 20 -i "$S" -vn -b:a 96k /tmp/out/$N-short-voice.mp3
+          [ -n "$S" ] && ffmpeg -v error -y -ss 0 -t 20 -i "$S" -vn -b:a 96k /tmp/out/$N-short-voice.mp3 || true
           ls -la /tmp/out
       - name: Push to the previews branch
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }

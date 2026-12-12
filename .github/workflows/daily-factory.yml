@@ -170,6 +170,9 @@ jobs:
             out/*-captions.srt
             out/*-youtube.txt
             out/*-instagram.txt
+            out/*-cover.jpg
+            out/*-carousel-*.jpg
+            out/*-story.jpg
           if-no-files-found: ignore
           retention-days: 7
       # Each publishing step runs whenever the video exists, even if another platform failed.
