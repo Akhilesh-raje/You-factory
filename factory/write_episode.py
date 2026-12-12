@@ -459,6 +459,8 @@ def main(name):
         _fix(episode); _fix(shorts)
     (ROOT / "episode" / "vshorts").mkdir(parents=True, exist_ok=True)
     (ROOT / "episode" / f"{name}.json").write_text(json.dumps(episode, ensure_ascii=False, indent=1), encoding="utf-8")
+    (ROOT / "out").mkdir(exist_ok=True)
+    (ROOT / "out" / f"{name}-research.txt").write_text(text, encoding="utf-8")  # for the reviewer's copy check
     for s in shorts:
         yt_title = s.pop("yt_title")
         (ROOT / "episode" / "vshorts" / f"{s.pop('id')}.json").write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")

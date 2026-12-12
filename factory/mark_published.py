@@ -6,6 +6,14 @@ name = sys.argv[1]
 mf = STATE / f"{name}.meta.json"
 # Only once a video actually went OUT (on YouTube or Instagram): a run that died before rendering,
 # or a test run of a channel with no accounts yet, must not burn its topic.
+def _review(name):  # the reviewer's verdict + prediction, kept so results can be compared with it later
+    try:
+        r = json.loads((ROOT / "out" / f"{name}-review.json").read_text(encoding="utf-8"))
+        return {"verdict": r.get("verdict"), "prediction": r.get("prediction", {})}
+    except Exception:  # noqa: BLE001
+        return {}
+
+
 def _posted(p):
     try:
         d = json.loads(p.read_text())
@@ -23,7 +31,7 @@ if mf.exists() and (ROOT / "out" / f"{name}-manifest.json").exists() and (
     if meta["topic"].get("series") and not meta["topic"]["series"].get("news"):
         series_advance(meta["topic"]["series"]["region"])
     s.append({"name": name, "date": dt.date.today().isoformat(), "topic": meta["topic"].get("topic", meta["title"]),
-              "series": meta["topic"].get("series"),
+              "series": meta["topic"].get("series"), "review": _review(name),
               "title": meta["title"], "youtube": json.loads(up.read_text()) if up.exists() else {},
               "instagram": json.loads(ig.read_text()) if ig.exists() else {}})
     save_state(s)

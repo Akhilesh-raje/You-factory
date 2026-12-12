@@ -72,6 +72,12 @@ def main():
     else:
         log("token has no analytics scope yet (re-run get_token.py) - using public counts only")
 
+    # what the reviewer predicted before publishing, so the lessons can say how good its judgement is
+    from common import state as _published
+    for p in _published():
+        yid = (p.get("youtube") or {}).get("long")
+        if yid in rows and (p.get("review") or {}).get("prediction"):
+            rows[yid]["predicted_overall"] = p["review"]["prediction"].get("overall")
     data = sorted(rows.values(), key=lambda x: -x["views_per_day"])
     if len(data) < 3:
         log("fewer than 3 public videos - not enough to learn from yet")
@@ -84,6 +90,8 @@ subs_gained are the strongest signals when present; Shorts and long videos are j
 {json.dumps(data, ensure_ascii=False)}
 Previous lessons: {old.get('lessons', '(none)')}
 
+Where "predicted_overall" (the reviewer's 1-10 guess before publishing) exists, also say in one lesson how well
+those predictions matched reality and what the reviewer over- or under-rates.
 Write 4-8 short, concrete lessons the next videos should follow: which topic types, title patterns and angles
 over- or under-perform, and what to do more / less of. Only claim what the numbers support; with little data,
 say what to test next instead of over-concluding. Keep lessons that still hold, drop ones the new data contradicts.

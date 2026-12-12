@@ -146,6 +146,17 @@ jobs:
           .venv-tts/bin/python factory/find_topic.py
       - name: 2 Research, write, fact-check, quality gate
         run: .venv-tts/bin/python factory/write_episode.py ${{ steps.ep.outputs.name }}
+      - name: 2b Review (rights, copy check, policy, prediction)
+        id: review
+        run: |
+          .venv-tts/bin/python factory/review.py ${{ steps.ep.outputs.name }} || true
+          V=$(python3 -c "import json;print(json.load(open('out/${{ steps.ep.outputs.name }}-review.json'))['verdict'])" 2>/dev/null || echo pass)
+          echo "verdict=$V" >> "$GITHUB_OUTPUT"
+          if [ "$V" = "hold" ]; then
+            gh issue create --title "Held for your review: ${{ steps.ep.outputs.name }} ($CHANNEL)" --body "The reviewer held this video. It will be uploaded to YouTube as PRIVATE (not public) and not posted to Instagram. Check it in YouTube Studio and publish it yourself if it's fine.
+
+          $(cat out/${{ steps.ep.outputs.name }}-review.json)" || true
+          fi
       - name: 3 Thumbnail
         run: .venv-tts/bin/python factory/thumbnail.py ${{ steps.ep.outputs.name }}
       - name: 4 Voice + render (resumable, retries stuck chunks)
@@ -184,10 +195,11 @@ jobs:
         if: ${{ !cancelled() && steps.pkg.outcome == 'success' && env.YT_TOKEN_JSON != '' }}
         run: |
           FLAG=""; [ "${{ vars.PRIVATE_ONLY || 'false' }}" = "true" ] && FLAG="--private-only"
+          [ "${{ steps.review.outputs.verdict }}" = "hold" ] && FLAG="--private-only"  # the reviewer held it
           .venv-tts/bin/python scripts/upload_youtube.py ${{ steps.ep.outputs.name }} --publish now --tz "$TZ_AUD" $FLAG
       - name: 6b Post to Instagram (every Short as a Reel + fact carousel + Story)
         id: ig
-        if: ${{ !cancelled() && steps.pkg.outcome == 'success' && env.IG_ACCESS_TOKEN != '' }}
+        if: ${{ !cancelled() && steps.pkg.outcome == 'success' && env.IG_ACCESS_TOKEN != '' && steps.review.outputs.verdict != 'hold' }}
         run: .venv-tts/bin/python scripts/upload_instagram.py ${{ steps.ep.outputs.name }}
       - name: 7 Archive to Google Drive (one folder per video) and prune
         if: ${{ !cancelled() && steps.pkg.outcome == 'success' && env.DRIVE_TOKEN_JSON != '' }}
