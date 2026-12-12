@@ -331,7 +331,14 @@ def download(name, photos, used):
         p = out / f"{k}.jpg"
         try:
             if not p.exists():
-                p.write_bytes(http(f"https://commons.wikimedia.org/wiki/Special:FilePath/{__import__('urllib.parse').parse.quote(m['file'])}?width=1920", raw=True, timeout=180, tries=4))
+                # m["url"] is a STANDARD-size thumbnail no wider than the photo (common.std_thumb).
+                # "Special:FilePath?width=1920" asks for an upscale on any photo narrower than 1920px,
+                # which Wikimedia answers with HTTP 400 - that lost 37/38 photos on 12 Dec.
+                try:
+                    data = http(m["url"], raw=True, timeout=180, tries=4)
+                except Exception:  # noqa: BLE001  one fallback: the plain file path (original size)
+                    data = http(f"https://commons.wikimedia.org/wiki/Special:FilePath/{__import__('urllib.parse').parse.quote(m['file'])}", raw=True, timeout=180, tries=2)
+                p.write_bytes(data)
                 time.sleep(2)
             credits[k] = {"file": m["file"], "artist": m["artist"], "license": m["license"]}
         except Exception as e:  # noqa: BLE001

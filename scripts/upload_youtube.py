@@ -201,6 +201,10 @@ def main():
     man = json.loads((ROOT / f"out/{a.name}-manifest.json").read_text(encoding="utf-8"))
     title, desc, tags = parse_meta(ROOT / man["metadata"])
     shorts = [] if a.no_shorts else man.get("shorts", [])
+    # YouTube caps how many videos a (new) channel may upload per 24 h - it refused the 3rd Short of
+    # the 2nd video on 12 Dec ("uploadLimitExceeded" at ~10/day). 2 videos x (1 + 3 Shorts) = 8 fits;
+    # every Short still goes to Instagram. Raise YT_SHORTS_PER_VIDEO once the channel's limit grows.
+    shorts = shorts[: int(os.environ.get("YT_SHORTS_PER_VIDEO") or 3)]
     if a.publish == "now":
         when, short_times = plan_times(len(shorts), a.tz)
     else:
