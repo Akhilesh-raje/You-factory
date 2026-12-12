@@ -1,0 +1,58 @@
+# Voice lab: compare free open-source voices (Kokoro, Chatterbox Multilingual, Indic Parler-TTS) on the same
+# Hindi and kids text. Results -> "previews" branch as lab-*.mp3. Nothing is published.
+name: voice-lab
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Free disk
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+      - name: Tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+      - name: Kokoro references + kids voice candidates
+        run: |
+          python -m venv /tmp/vk && /tmp/vk/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vk/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy \
+            'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
+          mkdir -p lab episode src
+          mk() { python -c "import json,sys;json.dump({'title':'t','localVoice':sys.argv[1],'localSpeed':float(sys.argv[3]),'languageCode':sys.argv[4],'scenes':[{'narration':sys.argv[2]}]},open('episode/'+sys.argv[5]+'.json','w'),ensure_ascii=False)" "$@"; }
+          mk hf_alpha "राजस्थान के जैसलमेर में एक गांव है जिसका नाम है कुलधरा। आज हम उसका राज़ जानेंगे।" 1.0 hi-IN ref-hi
+          mk af_sky "Hello friends! It's me, Polo. Today we are going to learn something new and fun!" 0.95 en-US ref-en
+          for v in af_sky af_nicole af_bella; do mk $v "Hello friends! It's me, Polo, and this is Mini Polo! What starts with A? A big, red, juicy apple! Can you say it with me? Apple! Yay, great job!" 0.92 en-US kids-$v; done
+          for n in ref-hi ref-en kids-af_sky kids-af_nicole kids-af_bella; do /tmp/vk/bin/python scripts/tts_local.py episode/$n.json >/dev/null 2>&1 || echo "kokoro failed: $n"; done
+          ffmpeg -v error -y -i public/audio/ref-hi/scene-0.mp3 -ar 24000 lab/ref-hi.wav
+          # a younger, softer timbre: raise pitch ~3 semitones (cartoon-style), keep the speed
+          ffmpeg -v error -y -i public/audio/ref-en/scene-0.mp3 -af "asetrate=44100*1.19,aresample=24000,atempo=0.84" lab/ref-en.wav
+          for v in af_sky af_nicole af_bella; do
+            ffmpeg -v error -y -i public/audio/kids-$v/scene-0.mp3 -af "asetrate=44100*1.19,aresample=44100,atempo=0.84" -b:a 128k lab/lab-kokoro-kids-$v-young.mp3
+          done
+          cp public/audio/kids-af_sky/scene-0.mp3 lab/lab-kokoro-kids-af_sky-normal.mp3
+          ls -la lab
+      - name: Chatterbox Multilingual (MIT)
+        continue-on-error: true
+        env: { REF_HI: lab/ref-hi.wav, REF_EN: lab/ref-en.wav }
+        run: |
+          python -m venv /tmp/vc && /tmp/vc/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vc/bin/pip install -q chatterbox-tts soundfile
+          timeout 80m /tmp/vc/bin/python scripts/voice_lab.py chatterbox lab
+      - name: Indic Parler-TTS + Parler mini (Apache-2.0)
+        continue-on-error: true
+        run: |
+          python -m venv /tmp/vp && /tmp/vp/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vp/bin/pip install -q git+https://github.com/huggingface/parler-tts.git soundfile
+          timeout 50m /tmp/vp/bin/python scripts/voice_lab.py parler lab
+      - name: Push to the previews branch
+        if: always()
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv
+          cp lab/lab-*.mp3 pv/ 2>/dev/null || true
+          cd pv && git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "voice lab" && git push -q origin previews || echo "nothing new"
