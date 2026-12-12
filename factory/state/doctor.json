@@ -6,5 +6,13 @@
   "kind": "bug",
   "summary": "The Wikimedia Commons search helper assumes the API response always contains a 'query' key, causing a KeyError when the API returns an error or unexpected response structure.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/10 - auto-merged and re-ran"
+ },
+ {
+  "run": "48993930399",
+  "date": "2026-12-12 15:58",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "bug",
+  "summary": "The script is generating invalid Wikimedia thumbnail URLs that lack the required width suffix, causing the server to reject 37 out of 38 image requests with HTTP 400 errors.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/11 - auto-merged and re-ran"
  }
 ]
