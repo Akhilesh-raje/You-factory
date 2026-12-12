@@ -10,7 +10,7 @@ Same identity every video, different every time:
   - a soft low root note underneath
 Music is mastered to peak ~1.0; the caller sets the level and ducks it under the voice.
 """
-import sys, zlib
+import os, sys, zlib
 import numpy as np
 
 SR = 48000
@@ -85,7 +85,9 @@ def signature(buf, at, octave=5, vol=0.55, shift=0, notes=(("A", 0), ("C", 1), (
         add(buf, bell(hz(name, octave + o)) * vol, at + i * 0.21)
 
 
-def make(seconds, seed=0, mood="cinematic"):
+def make(seconds, seed=0, mood="lofi"):
+    if mood == "lofi":
+        return _lofi(seconds, seed)
     rng = np.random.default_rng(seed)
     happy = mood == "happy"
     prog = (HAPPY if happy else PROGRESSIONS)[seed % len(HAPPY if happy else PROGRESSIONS)]
@@ -134,6 +136,68 @@ def make(seconds, seed=0, mood="cinematic"):
     return np.stack([mix * (1 - pan) * 2 * 0.7, mix * pan * 2 * 0.7], axis=1).astype(np.float32)
 
 
+# ---------------------------------------------------------------- lo-fi (default for Polo / Polo Hindi)
+LOFI = [  # jazzy 7th chords: (root, [chord tones as semitones above C4])
+    [("D", [2, 5, 9, 12]), ("G", [7, 11, 14, 17]), ("C", [0, 4, 7, 11]), ("A", [9, 12, 16, 19])],      # ii V I vi
+    [("F", [5, 9, 12, 16]), ("E", [4, 7, 11, 14]), ("A", [9, 12, 16, 19]), ("D", [2, 5, 9, 12])],      # IV iii vi ii
+    [("C", [0, 4, 7, 11]), ("A", [9, 12, 16, 19]), ("F", [5, 9, 12, 16]), ("G", [7, 11, 14, 17])],     # I vi IV V
+]
+
+
+def _rhodes(f, dur):
+    n = int(dur * SR); t = np.arange(n) / SR
+    tine = np.sin(2 * np.pi * f * t) + 0.32 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t / 0.6) + 0.08 * np.sin(2 * np.pi * 7.1 * f * t) * np.exp(-t / 0.08)
+    trem = 1 + 0.12 * np.sin(2 * np.pi * 4.2 * t)
+    e = np.minimum(t / 0.012, 1) * np.exp(-t / 2.2)
+    return (tine * trem * e).astype(np.float32)
+
+
+def _lofi(seconds, seed, binaural=True):
+    rng = np.random.default_rng(seed)
+    prog = LOFI[seed % len(LOFI)]
+    shift = int(rng.choice([0, 2, -2, 3, -1]))
+    bpm = float(rng.choice([70, 72, 75, 78]))
+    beat, swing = 60 / bpm, 0.11
+    n = int(seconds * SR) + SR
+    keys, drums, bass, bell = (np.zeros(n, np.float32) for _ in range(4))
+    t, b = 0.0, 0
+    pent = [0, 2, 4, 7, 9]
+    while t < seconds:
+        root, tones = prog[(b // 4) % 4]
+        if b % 4 == 0:  # chord every bar, gently rolled
+            for k, st in enumerate(tones):
+                add(keys, _rhodes(A4 * 2 ** ((st + shift - 9) / 12 - 1 + 1), beat * 4.5) * 0.22, t + k * 0.018)
+            rf = A4 * 2 ** ((NOTE[root] + shift - 9) / 12 - 2)
+            add(bass, tone(rf, int(beat * 3.6 * SR), harmonics=2) * np.exp(-np.arange(int(beat * 3.6 * SR)) / SR / 1.6).astype(np.float32) * 0.5, t)
+        if b % 2 == 0:   # soft kick on 1 and 3
+            m = int(0.25 * SR); tt = np.arange(m) / SR
+            add(drums, (np.sin(2 * np.pi * np.cumsum(45 + 55 * np.exp(-tt / 0.04)) / SR) * np.exp(-tt / 0.16)).astype(np.float32) * 0.45, t)
+        else:            # brushed snare on 2 and 4
+            m = int(0.22 * SR); x = rng.standard_normal(m).astype(np.float32)
+            x = np.convolve(x, np.ones(6) / 6, "same")
+            add(drums, x * np.exp(-np.arange(m) / SR / 0.07) * 0.13, t)
+        for h in (0.5,):  # swung, quiet hat
+            m = int(0.04 * SR); x = np.diff(rng.standard_normal(m + 1)).astype(np.float32)
+            add(drums, x * np.exp(-np.arange(m) / SR / 0.012) * 0.035, t + beat * (h + swing))
+        if rng.random() < 0.18:  # an occasional music-box note
+            add(bell, _rhodes(A4 * 2 ** ((pent[rng.integers(5)] + shift + 3) / 12 + 0.25), 2.0) * 0.12, t + beat * 0.5)
+        t += beat; b += 1
+    mono = keys + bass + drums + space(bell)
+    crackle = (rng.random(n) < 0.0009).astype(np.float32) * rng.standard_normal(n).astype(np.float32) * 0.05
+    hiss = np.convolve(rng.standard_normal(n).astype(np.float32), np.ones(40) / 40, "same") * 0.012
+    mono = (mono + crackle + hiss)[: int(seconds * SR)]
+    f_in, f_out = int(2.0 * SR), int(3.0 * SR)
+    mono[:f_in] *= np.linspace(0, 1, f_in); mono[-f_out:] *= np.linspace(1, 0, min(f_out, len(mono)))
+    mono /= max(np.abs(mono).max(), 1e-6)
+    L, R = mono * 0.8, mono * 0.8
+    if binaural:  # very quiet alpha binaural layer (10 Hz): only headphones "hear" the beat; speakers just a soft tone
+        tt = np.arange(len(mono)) / SR
+        lvl = 0.035 * np.minimum(1, np.minimum(tt / 6, (tt[-1] - tt) / 6 + 1e-9))
+        L = L + (np.sin(2 * np.pi * 180 * tt) * lvl).astype(np.float32)
+        R = R + (np.sin(2 * np.pi * 190 * tt) * lvl).astype(np.float32)
+    return np.stack([L, R], axis=1).astype(np.float32)
+
+
 def seed_for(name):
     return zlib.crc32(name.encode()) & 0xFFFF
 
@@ -142,6 +206,6 @@ if __name__ == "__main__":
     import soundfile as sf
     out, secs = sys.argv[1], float(sys.argv[2])
     seed = int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3].isdigit() else seed_for(sys.argv[3] if len(sys.argv) > 3 else out)
-    mood = sys.argv[4] if len(sys.argv) > 4 else "cinematic"
+    mood = sys.argv[4] if len(sys.argv) > 4 else os.environ.get("MUSIC_MOOD", "lofi")
     sf.write(out, make(secs, seed, mood), SR)
     print(f"music: {secs:.1f}s -> {out}")

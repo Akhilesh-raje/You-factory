@@ -122,7 +122,7 @@ try:
     k = int(0.25 * SR)  # smooth the ducking so it breathes instead of pumping
     c2 = np.cumsum(np.concatenate([[0.0], active]))
     smooth = np.concatenate([(c2[k:] - c2[:-k]) / k, np.full(k, active[-1] if len(active) else 0.0)])[: len(active)]
-    gain = (0.17 - 0.11 * smooth).astype(np.float32)
+    gain = (0.15 - 0.10 * smooth).astype(np.float32)  # lo-fi is denser than the old score: a touch lower
     mix[:end] += m * gain[:, None]
     print(f"soundtrack: {end / SR:.1f}s, seed {music.seed_for(name)}")
 except Exception as e:  # noqa: BLE001  never lose a video over the music
