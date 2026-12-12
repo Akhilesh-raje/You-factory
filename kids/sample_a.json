@@ -1,7 +1,7 @@
 {
  "name": "kids-letter-a",
- "voice": "af_heart",
- "speed": 0.9,
+ "voice": "af_sky",
+ "speed": 0.92,
  "scenes": [
   {
    "type": "intro",
@@ -17,7 +17,7 @@
    "letter": "A",
    "title": "Big A",
    "color": "#e63b3b",
-   "narration": "This is big A. Watch the pencil. Down this way... down that way... and a line across the middle. That's big A!",
+   "narration": "This is big A. Watch my clay roll. Down this way... down that way... and a line across the middle. That's big A!",
    "min": 9
   },
   {
@@ -66,5 +66,6 @@
    "narration": "Yay, great job, friends! You learned the letter A. See you next time on... Mini Polo!",
    "min": 7
   }
- ]
+ ],
+ "pitch": 1.15
 }

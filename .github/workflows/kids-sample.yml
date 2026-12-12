@@ -34,7 +34,7 @@ jobs:
             'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
       - name: Voice + timeline
         run: .venv-tts/bin/python scripts/kids_build.py "${{ inputs.lesson }}"
-      - name: Render (pencil animation)
+      - name: Render (clay stop-motion)
         run: |
           mkdir -p out
           npx remotion render KidsLesson out/kids-raw.mp4 --concurrency=4 --image-format=jpeg --jpeg-quality=90 --log=error

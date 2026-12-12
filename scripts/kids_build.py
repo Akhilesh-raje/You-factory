@@ -13,6 +13,16 @@ ep = {"title": name, "localVoice": lesson.get("voice", "af_heart"), "localSpeed"
 (ROOT / "episode" / f"{name}.json").write_text(json.dumps(ep, ensure_ascii=False), encoding="utf-8")
 subprocess.run([sys.executable, "scripts/tts_local.py", f"episode/{name}.json"], cwd=ROOT, check=True)
 tl = json.loads((ROOT / "src" / "timeline.json").read_text(encoding="utf-8"))
+pitch = float(lesson.get("pitch", 1.0))  # e.g. 1.19 = ~3 semitones up: a younger, softer, cartoon-girl timbre
+if pitch != 1.0:
+    for t in tl["scenes"]:
+        a = ROOT / "public" / t["audio"] if t.get("audio") else None
+        if a and a.exists():
+            tmp = a.with_suffix(".p.mp3")
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(a), "-af",
+                            f"aresample=44100,asetrate={44100 * pitch:.0f},aresample=44100,atempo={1 / pitch:.4f},"
+                            "equalizer=f=3500:t=q:w=1:g=2,equalizer=f=250:t=q:w=1:g=-3", "-b:a", "160k", str(tmp)], check=True)
+            tmp.replace(a)
 out = []
 for s, t in zip(lesson["scenes"], tl["scenes"]):
     out.append({**{k: v for k, v in s.items() if k not in ("narration", "min")},
