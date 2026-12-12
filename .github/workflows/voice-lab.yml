@@ -1,7 +1,10 @@
 # Voice lab: compare free open-source voices (Kokoro, Chatterbox Multilingual, Indic Parler-TTS) on the same
 # Hindi and kids text. Results -> "previews" branch as lab-*.mp3. Nothing is published.
 name: voice-lab
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: "'' = everything, 'hindi' = Chatterbox Hindi number test only", default: "" }
 permissions: { contents: write }
 
 jobs:
@@ -37,12 +40,13 @@ jobs:
           ls -la lab
       - name: Chatterbox Multilingual (MIT)
         continue-on-error: true
-        env: { REF_HI: lab/ref-hi.wav, REF_EN: lab/ref-en.wav }
+        env: { REF_HI: lab/ref-hi.wav, REF_EN: lab/ref-en.wav, LAB_ONLY: "${{ inputs.only }}" }
         run: |
           python -m venv /tmp/vc && /tmp/vc/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           /tmp/vc/bin/pip install -q chatterbox-tts soundfile
           timeout 80m /tmp/vc/bin/python scripts/voice_lab.py chatterbox lab
       - name: Indic Parler-TTS + Parler mini (Apache-2.0)
+        if: inputs.only == ''
         continue-on-error: true
         run: |
           python -m venv /tmp/vp && /tmp/vp/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu

@@ -16,6 +16,16 @@ HINDI = ("राजस्थान के जैसलमेर से बस 18
 KIDS = ("Hello friends! It's me, Polo, and this is Mini Polo! Today, we are going to learn the letter A! "
         "What starts with A? A big, red, juicy apple! Can you say it with me? Apple! Yay, great job!")
 
+# number-heavy test (raw digits on purpose): the voice gets them as spoken Hindi via hindi_norm
+HINDI_NUM = ("राजस्थान के जैसलमेर से बस 18 किमी दूर एक गांव है... कुलधरा। कहा जाता है कि 1825 की एक रात यहां के "
+             "करीब 1,500 लोग अचानक गायब हो गए। 84 गांव, एक ही रात में खाली! लेकिन सच क्या है? सोचिए ज़रा... 19वीं सदी में "
+             "कोई अपना घर, अपने खेत, अपना सब कुछ क्यों छोड़ देगा? आज, लगभग 200 साल बाद, यहां हर साल 2.5 लाख से ज़्यादा "
+             "लोग आते हैं। चलिए, इस राज़ की परतें खोलते हैं।")
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from hindi_norm import speak_hi  # noqa: E402
+if os.environ.get("LAB_ONLY") == "hindi":
+    HINDI = speak_hi(HINDI_NUM)
+    print("spoken text:", HINDI, flush=True)
 engine, out = sys.argv[1], pathlib.Path(sys.argv[2])
 out.mkdir(parents=True, exist_ok=True)
 
@@ -34,7 +44,10 @@ if engine == "chatterbox":
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
     torch.set_num_threads(os.cpu_count() or 4)
     m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
-    for lang, text, ref, tag in (("hi", HINDI, os.environ.get("REF_HI"), "hindi"), ("en", KIDS, os.environ.get("REF_EN"), "kids")):
+    jobs = (("hi", HINDI, os.environ.get("REF_HI"), "hindi"), ("en", KIDS, os.environ.get("REF_EN"), "kids"))
+    if os.environ.get("LAB_ONLY") == "hindi":
+        jobs = (("hi", HINDI, os.environ.get("REF_HI"), "hindi-numbers"),)
+    for lang, text, ref, tag in jobs:
         for ex, cfg in ((0.55, 0.5), (0.8, 0.35)):
             parts = []
             for chunk in [c.strip() for c in text.replace("? ", "?|").replace("। ", "।|").replace("! ", "!|").split("|") if c.strip()]:
