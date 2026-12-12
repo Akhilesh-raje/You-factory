@@ -331,7 +331,7 @@ def download(name, photos, used):
         p = out / f"{k}.jpg"
         try:
             if not p.exists():
-                p.write_bytes(http(m["url"], raw=True, timeout=180, tries=4))
+                p.write_bytes(http(f"https://commons.wikimedia.org/wiki/Special:FilePath/{__import__('urllib.parse').parse.quote(m['file'])}?width=1920", raw=True, timeout=180, tries=4))
                 time.sleep(2)
             credits[k] = {"file": m["file"], "artist": m["artist"], "license": m["license"]}
         except Exception as e:  # noqa: BLE001
