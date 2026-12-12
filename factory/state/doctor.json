@@ -1,0 +1,10 @@
+[
+ {
+  "run": "48987163808",
+  "date": "2026-12-12 14:47",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "bug",
+  "summary": "The Wikimedia Commons search helper assumes the API response always contains a 'query' key, causing a KeyError when the API returns an error or unexpected response structure.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/10 - auto-merged and re-ran"
+ }
+]
