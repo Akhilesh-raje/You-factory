@@ -18,7 +18,8 @@ def main():
     a = ap.parse_args()
     from upload_youtube import youtube
     yt = youtube()
-    me = yt.channels().list(part="contentDetails,status", mine=True).execute()["items"][0]
+    me = yt.channels().list(part="contentDetails,status,snippet", mine=True).execute()["items"][0]
+    print(f"channel: {me['snippet']['title']} ({me['snippet'].get('customUrl', '')})")
     print("channel status:", json.dumps(me.get("status", {})))
     items = yt.playlistItems().list(part="contentDetails", playlistId=me["contentDetails"]["relatedPlaylists"]["uploads"],
                                     maxResults=30).execute().get("items", [])
