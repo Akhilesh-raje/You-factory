@@ -1,0 +1,78 @@
+# Auditions (nothing is published, production is untouched):
+#  voices  - same script per channel through Kokoro / Chatterbox / Parler / Indic Parler / AI4Bharat Indic-TTS / Indic-Speak
+#  judge   - Whisper listens to every clip and scores how clearly the words came through, + real-time factor
+#  music   - three composed directions per channel under the same narration
+# Results -> "previews" branch, folder audition/
+name: audition
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+
+jobs:
+  audition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Free disk + tools
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          mkdir -p aud && nproc && free -g
+      - name: Kokoro (current production engine)
+        run: |
+          python -m venv /tmp/vk && /tmp/vk/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vk/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy scipy \
+            'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
+          /tmp/vk/bin/python scripts/audition.py kokoro aud
+          ffmpeg -v error -y -i aud/aud-hindi-kokoro-hf_alpha.wav -t 12 -ar 24000 aud/ref-hi.wav
+      - name: AI4Bharat Indic-TTS (FastPitch + HiFi-GAN, MIT)
+        continue-on-error: true
+        run: |
+          python -m venv /tmp/vi && /tmp/vi/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vi/bin/pip install -q 'coqui-tts' soundfile
+          mkdir -p /tmp/indictts && cd /tmp/indictts
+          curl -sSL -o hi.zip https://github.com/AI4Bharat/Indic-TTS/releases/download/v1-checkpoints-release/hi.zip && unzip -q hi.zip && find . -maxdepth 3 | head -20
+          cd - && timeout 30m /tmp/vi/bin/python scripts/audition.py indictts aud
+      - name: Chatterbox Multilingual (MIT)
+        continue-on-error: true
+        env: { REF_HI: aud/ref-hi.wav }
+        run: |
+          python -m venv /tmp/vc && /tmp/vc/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vc/bin/pip install -q chatterbox-tts soundfile
+          timeout 70m /tmp/vc/bin/python scripts/audition.py chatterbox aud
+      - name: Parler-TTS mini + Indic Parler-TTS (Apache-2.0)
+        continue-on-error: true
+        run: |
+          python -m venv /tmp/vp && /tmp/vp/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vp/bin/pip install -q git+https://github.com/huggingface/parler-tts.git soundfile
+          /tmp/vp/bin/pip uninstall -y -q torchaudio || true   # a CUDA build gets pulled in; parler doesn't need it
+          timeout 60m /tmp/vp/bin/python scripts/audition.py parler aud
+      - name: Bodhan Indic-Speak (3B, Indic Open Model License)
+        continue-on-error: true
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo "skipped: gated model, needs HF_TOKEN"; exit 0; fi
+          python -m venv /tmp/vs && /tmp/vs/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vs/bin/pip install -q "transformers>=5" snac soundfile huggingface_hub accelerate
+          timeout 80m /tmp/vs/bin/python scripts/audition.py indicspeak aud
+      - name: Judge (Whisper intelligibility) + music auditions
+        if: always()
+        run: |
+          python -m venv /tmp/vj && /tmp/vj/bin/pip install -q faster-whisper soundfile numpy scipy
+          /tmp/vj/bin/python scripts/audition.py judge aud || true
+          /tmp/vj/bin/python scripts/audition_music.py aud || true
+          cat aud/report.json || cat aud/runs.jsonl
+      - name: Push to the previews branch
+        if: always()
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv
+          mkdir -p pv/audition
+          for f in aud/aud-*.wav aud/music-*.wav; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" -b:a 160k "pv/audition/$(basename "${f%.wav}").mp3"; done
+          cp aud/report.json aud/runs.jsonl pv/audition/ 2>/dev/null || true
+          cd pv && git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "auditions" && git push -q origin previews || echo "nothing new"

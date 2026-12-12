@@ -56,6 +56,8 @@ class Score:
         i = int(start * SR)
         if i >= self.n or i + len(sig) <= 0:
             return
+        if i < 0:
+            sig, i = sig[-i:], 0
         s = sig[: self.n - i] * gain
         l, r = np.cos((pan + 1) * np.pi / 4), np.sin((pan + 1) * np.pi / 4)
         self.L[i:i + len(s)] += s * l
@@ -322,7 +324,179 @@ def hindi(sec, seed):
     return S.finish(0.40, 3.4)
 
 
-STYLES = {"deep": deep, "orchestral": orchestral, "hybrid": hybrid, "hindi": hindi}
+# ---------------------------------------------------------------- Polo Hindi: two more directions
+def _santoor(S, f, start, vel=0.5, pan=0.0):
+    n = int(2.6 * SR); t = np.arange(n) / SR
+    x = np.zeros(n, np.float32)
+    for det in (1.0, 1.0019):  # paired strings, very slightly apart
+        for h in range(1, 8):
+            fh = f * det * h * (1 + 0.0006 * h * h)
+            x += (vel / h ** 1.4) * np.sin(2 * np.pi * fh * t) * np.exp(-t * (1.1 + 0.6 * h))
+    x *= np.minimum(1, t / 0.005)
+    S.put(lp(x * 0.5, 2000), start, pan, 0.5)
+
+
+def _baya(S, start, vel=0.5):
+    n = int(0.9 * SR); t = np.arange(n) / SR
+    f = 70 + 22 * (1 - np.exp(-t / 0.12))  # the bass drum's gentle upward glide
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.35) * vel * np.minimum(1, t / 0.004)
+    S.put(x.astype(np.float32), start, -0.05, 0.75)
+
+
+BHUPALI = ["D4", "E4", "F#4", "A4", "B4", "D5"]
+
+
+def hindi_strings(sec, seed):
+    """H2: warm cinematic storytelling: tanpura bed + string ensemble, a cello sings a Bhupali line."""
+    S = Score(sec, seed)
+    a, b, c = arc(sec)
+    S.tanpura(hz(note("D3")), 0, sec, 0.7)
+    prog = [["D3", "A3", "F#4"], ["B2", "F#3", "D4"], ["G2", "D3", "B3"], ["E3", "B3", "G4"], ["G2", "D3", "B3"], ["D3", "A3", "F#4"]]
+    for i, (t0, st) in enumerate(chords_over(sec, len(prog))):
+        dyn = 0.75 if t0 < a else (1.0 if t0 < b else (1.2 if t0 < c else 0.8))
+        S.strings(hz(note(prog[i][0])), max(0, t0 - 0.6), st + 1.6, 0.22 * dyn, pan=-0.3, voices=4, cutoff=1300)
+        S.strings(hz(note(prog[i][1])), max(0, t0 - 0.6), st + 1.6, 0.14 * dyn, pan=0.3, voices=5, cutoff=1900)
+        if t0 >= b and t0 < sec - st:
+            S.strings(hz(note(prog[i][2]) + 12), t0, st + 1, 0.06 * dyn, pan=0.1, voices=6, cutoff=2800)
+    line = [("A3", 2.0), ("B3", 1.0), ("D4", 2.4), ("B3", 1.0), ("A3", 1.4), ("F#3", 2.6)]
+    t = a + 0.5
+    for nm, dur in line:
+        S.strings(hz(note(nm)), t, dur + 0.4, 0.16, pan=0.0, voices=3, cutoff=1600); t += dur
+    S.piano(hz(note("D3")), sec - 6, 0.3, 6); S.piano(hz(note("F#3")), sec - 5.5, 0.25, 6)
+    return S.finish(0.38, 3.4)
+
+
+def hindi_santoor(sec, seed):
+    """H3: intimate and atmospheric: deep pads, sparse santoor phrases, a soft hand-played bass drum heartbeat."""
+    S = Score(sec, seed)
+    a, b, c = arc(sec)
+    S.drone(hz(note("D2")), 0, sec, 0.3)
+    S.tanpura(hz(note("D3")), 0, sec, 0.45)
+    for i, (t0, st) in enumerate(chords_over(sec, 4)):
+        ch = [["D3", "A3", "F#4"], ["B2", "F#3", "D4"], ["G2", "D3", "B3"], ["D3", "A3", "E4"]][i]
+        for k, nm in enumerate(ch):
+            S.pad(hz(note(nm)), max(0, t0 - 1.5), st + 3, 0.15, bright=0.5, pan=(-0.35, 0.0, 0.35)[k])
+    t = a
+    while t < sec - 7:
+        if S.rng.random() < 0.7:
+            run = S.rng.integers(2, 5); start_i = S.rng.integers(0, 3)
+            for j in range(run):
+                _santoor(S, hz(note(BHUPALI[min(5, start_i + j)])), t + j * 0.28 + S.rng.normal(0, 0.01), S.rng.uniform(0.4, 0.6), pan=0.2)
+        t += S.rng.choice([1.8, 2.4, 3.0])
+    beat = 60 / 62
+    t = b - 4 * beat
+    while t < c:
+        _baya(S, t + S.rng.normal(0, 0.015), S.rng.uniform(0.35, 0.5))
+        t += beat * S.rng.choice([2, 2, 1.5, 2.5])
+    return S.finish(0.40, 3.4)
+
+
+# ---------------------------------------------------------------- Mini Polo: playful clay-world music
+def _marimba(S, f, start, vel=0.5, pan=0.0):
+    n = int(1.4 * SR); t = np.arange(n) / SR
+    x = (np.sin(2 * np.pi * f * t) * np.exp(-t * 3.2) + 0.25 * np.sin(2 * np.pi * f * 3.93 * t) * np.exp(-t * 9)
+         + 0.06 * np.sin(2 * np.pi * f * 9.2 * t) * np.exp(-t * 22)) * vel
+    x *= np.minimum(1, t / 0.003)
+    S.put(lp(x.astype(np.float32), 2500), start, pan, 0.6)
+
+
+def _pizz(S, f, start, vel=0.5, pan=0.0):
+    n = int(0.9 * SR); t = np.arange(n) / SR
+    x = sum((1 / h ** 1.5) * np.sin(2 * np.pi * f * h * t) * np.exp(-t * (4 + 2.5 * h)) for h in range(1, 7)) * vel
+    x *= np.minimum(1, t / 0.004)
+    S.put(lp(x.astype(np.float32), 1800), start, pan, 0.6)
+
+
+def _wood(S, start, vel=0.3, pitch=520, pan=0.0):
+    n = int(0.12 * SR); t = np.arange(n) / SR
+    x = (np.sin(2 * np.pi * pitch * t) * np.exp(-t / 0.025) + lp(S.rng.standard_normal(n), 1500) * 0.15 * np.exp(-t / 0.008)) * vel
+    S.put(lp(x.astype(np.float32), 1800), start, pan, 0.6)
+
+
+def _woodwind(S, f, start, dur, vel=0.5, pan=0.1, odd=True):
+    n = int((dur + 0.3) * SR); t = np.arange(n) / SR
+    vib = 1 + 0.003 * np.clip((t - 0.25) / 0.4, 0, 1) * np.sin(2 * np.pi * 5 * t)
+    ph = 2 * np.pi * np.cumsum(f * vib) / SR
+    x = np.sin(ph) + (0.3 * np.sin(3 * ph) + 0.12 * np.sin(5 * ph) if odd else 0.15 * np.sin(2 * ph))
+    S.put(lp((x * env_ar(n, 0.06, 0.25) * vel).astype(np.float32), 2600), start, pan, 0.5)
+
+
+KIDS_PROG = [["C3", "E4", "G4", "C5"], ["A2", "E4", "A4", "C5"], ["F2", "F4", "A4", "C5"], ["G2", "D4", "G4", "B4"]]
+# a composed tune in C major: phrases A, A', B, A'' (scale-degree melodies, beats)
+KIDS_TUNE = {
+    "A": [("E5", 1), ("G5", 1), ("E5", 0.5), ("D5", 0.5), ("C5", 1), ("D5", 1), ("E5", 1), ("D5", 2)],
+    "A2": [("E5", 1), ("G5", 1), ("E5", 0.5), ("D5", 0.5), ("C5", 1), ("D5", 1), ("D5", 1), ("C5", 2)],
+    "B": [("A4", 1), ("C5", 1), ("F5", 1.5), ("E5", 0.5), ("D5", 1), ("B4", 1), ("D5", 2)],
+    "A3": [("G5", 1), ("E5", 1), ("C5", 1), ("D5", 0.5), ("E5", 0.5), ("C5", 3)],
+}
+
+
+def _kids_frame(sec, seed, bpm, lead, perc, bass="pizz", warm=0.12):
+    S = Score(sec, seed)
+    beat = 60 / bpm
+    bars = int(sec / (beat * 4))
+    order = ["A", "A2", "B", "A3"]
+    for bar in range(bars):
+        t0 = bar * 4 * beat
+        ch = KIDS_PROG[bar % 4] if bar < bars - 1 else KIDS_PROG[0]
+        intro, outro = bar < 2, bar >= bars - 1
+        # warm pad underneath, quiet
+        for k, nm in enumerate(ch[1:]):
+            S.pad(hz(note(nm) - 12), t0, beat * 4 + 1.2, warm * (0.6 if intro else 1), bright=0.45, pan=(-0.3, 0, 0.3)[k], voices=2)
+        # bass: root on 1 and 3, a passing note sometimes
+        for bt in (0, 2):
+            f = hz(note(ch[0]) + (7 if bt == 2 and S.rng.random() < 0.5 else 0))
+            if bass == "pizz":
+                _pizz(S, f, t0 + bt * beat + S.rng.normal(0, 0.006), 0.6 if not intro else 0.4, -0.1)
+            else:
+                _marimba(S, f, t0 + bt * beat, 0.6, -0.1)
+        if not intro and not outro:
+            perc(S, t0, beat, bar)
+    # tune enters after the intro, phrase order A A' B A'', then ends on the home note
+    t = 2 * 4 * beat
+    for ph in order * 3:
+        for nm, d in KIDS_TUNE[ph]:
+            if t + d * beat > sec - 4 * beat:
+                break
+            lead(S, hz(note(nm) - 12), t + S.rng.normal(0, 0.008), d * beat)
+            t += d * beat
+        if t > sec - 4 * beat:
+            break
+    lead(S, hz(note("C4")), sec - 4 * beat, beat * 3)
+    return S.finish(0.22, 1.6)
+
+
+def kids_marimba(sec, seed):
+    """K1: marimba tune, pizzicato bass, soft wood blocks on 2 and 4"""
+    def lead(S, f, t, d): _marimba(S, f, t, 0.55, 0.15)
+    def perc(S, t0, beat, bar):
+        for bt in (1, 3):
+            _wood(S, t0 + bt * beat + S.rng.normal(0, 0.008), S.rng.uniform(0.18, 0.26), 520 if bt == 1 else 600, -0.2)
+    return _kids_frame(sec, seed, 104, lead, perc)
+
+
+def kids_storybook(sec, seed):
+    """K2: clarinet-like tune over soft strings, pizzicato and a gentle pat on the knee"""
+    def lead(S, f, t, d): _woodwind(S, f, t, d * 0.95, 0.5, 0.1, odd=True)
+    def perc(S, t0, beat, bar):
+        if bar % 2 == 0:
+            _wood(S, t0 + 2 * beat, 0.15, 380, 0.2)
+    return _kids_frame(sec, seed, 96, lead, perc, warm=0.18)
+
+
+def kids_clayband(sec, seed):
+    """K3: a little clay band: flute-like tune, marimba bass, wood blocks + soft 'shaker' made from wood ticks"""
+    def lead(S, f, t, d): _woodwind(S, f * 2, t, d * 0.9, 0.38, 0.15, odd=False)
+    def perc(S, t0, beat, bar):
+        for k in range(8):
+            if k % 2 == 1 or S.rng.random() < 0.3:
+                _wood(S, t0 + k * beat / 2 + S.rng.normal(0, 0.008), 0.09 if k % 2 else 0.06, 900, 0.3)
+        _wood(S, t0 + beat, 0.2, 480, -0.2); _wood(S, t0 + 3 * beat, 0.2, 480, -0.2)
+    return _kids_frame(sec, seed, 110, lead, perc, bass="marimba")
+
+
+STYLES = {"deep": deep, "orchestral": orchestral, "hybrid": hybrid, "hindi": hindi, "hindi_strings": hindi_strings,
+          "hindi_santoor": hindi_santoor, "kids_marimba": kids_marimba, "kids_storybook": kids_storybook, "kids_clayband": kids_clayband}
 
 
 def make(seconds, seed=0, style="deep"):
