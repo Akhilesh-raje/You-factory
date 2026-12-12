@@ -30,6 +30,17 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 # consent screen for an unverified app ("scopes that cannot be requested together"). So this
 # is two separate OAuth logins/tokens, not one: YouTube scopes -> token.json / YT_TOKEN_JSON,
 # Drive scope -> token_drive.json / DRIVE_TOKEN_JSON. Same Google account, two approvals.
+def _lang():  # the channel's language ("hi" for a Hindi channel), from its config.json
+    ch = os.environ.get("CHANNEL") or "main"
+    try:
+        if ch != "main":
+            return json.loads((ROOT / "channels" / ch / "config.json").read_text(encoding="utf-8")).get("language", "en")
+    except Exception:  # noqa: BLE001
+        pass
+    return "en"
+
+
+LANG = _lang()
 YT_SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl",
              "https://www.googleapis.com/auth/yt-analytics.readonly"]  # analytics: read-only, for the learning loop
 DRIVE_SCOPES = ["https://www.googleapis.com/auth/drive.file"]  # only folders/files this app creates
@@ -158,7 +169,7 @@ def upload(yt, file, title, desc, tags, when, private_only, made_for_kids=False)
     else:
         status.update(privacyStatus="private", publishAt=when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
     body = {"snippet": {"title": clean(title)[:100], "description": desc, "tags": tags, "categoryId": "27",
-                        "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+                        "defaultLanguage": LANG, "defaultAudioLanguage": LANG},
             "status": status}
     req = yt.videos().insert(part="snippet,status", body=body, notifySubscribers=True,
                              media_body=MediaFileUpload(str(ROOT / file), chunksize=16 * 1024 * 1024, resumable=True))

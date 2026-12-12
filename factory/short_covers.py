@@ -3,7 +3,7 @@ darkened, with its two title lines in huge type. Used as the Instagram Reel cove
 YouTube Short's thumbnail.
   python factory/short_covers.py <name>   -> out/<short-id>-cover.jpg for each Short in the manifest"""
 import json, re, subprocess, sys
-from common import ROOT, log
+from common import ROOT, display_font, headline, log
 
 
 def dur(path):
@@ -16,13 +16,13 @@ def dur(path):
 
 
 def clean(s):
-    return re.sub(r"[^A-Z0-9 ?!$%,.&-]", "", (s or "").upper()).strip()
+    return headline(s)
 
 
 def main(name):
     mf = ROOT / "out" / f"{name}-manifest.json"
     man = json.loads(mf.read_text(encoding="utf-8"))
-    font = (ROOT / "src" / "fonts" / "Anton-Regular.ttf").as_posix().replace(":", "\\:")
+    font = display_font().as_posix().replace(":", "\\:")
     made = 0
     for s in man.get("shorts", []):
         video = ROOT / s["video"]

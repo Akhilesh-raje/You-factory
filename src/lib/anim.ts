@@ -15,7 +15,8 @@ export type Word = { w: string; start: number; end: number };
 /** Time (seconds) when the first word starting with `cue` is spoken. */
 export function cueTime(words: Word[], cue: string | undefined, fallback = 0) {
   if (!cue) return fallback;
-  const c = cue.toLowerCase();
-  const hit = words.find((w) => w.w.toLowerCase().replace(/[^a-z0-9']/g, "").startsWith(c));
+  const norm = (x: string) => x.toLowerCase().replace(/[^\p{L}\p{M}\p{N}']/gu, "");  // any alphabet
+  const c = norm(cue);
+  const hit = words.find((w) => norm(w.w).startsWith(c));
   return hit ? hit.start : fallback;
 }

@@ -44,10 +44,10 @@ print(f"Kokoro TTS device: {_device}" + (f" ({torch.cuda.get_device_name(0)})" i
 pipe = KPipeline(lang_code=voice[0], repo_id="hexgrad/Kokoro-82M", device=_device)
 
 def sentences(text: str):
-    parts = re.split(r'(?<=[.!?])\s+|(?<=[.!?]["”])\s+', text.strip())
+    parts = re.split(r'(?<=[.!?।])\s+|(?<=[.!?।]["”])\s+', text.strip())  # । = Hindi full stop
     return [p for p in parts if p]
 
-def clean(w): return re.sub(r"[^a-z0-9']", "", w.lower())
+def clean(w): return re.sub(r"[^\w\u0900-\u097F']", "", w.lower())  # \w = letters of ANY script (Hindi too)
 
 def delivery(sent, i):
     """Human rhythm instead of one flat speed: a question slows a touch and leaves room to think,
@@ -55,6 +55,7 @@ def delivery(sent, i):
     Small deterministic variation so no two gaps are identical."""
     s, n = sent.strip(), len(sent.split())
     jitter = ((i * 37) % 7) / 100  # 0-0.06 s
+    s = s.rstrip("।").rstrip() + ("." if s.endswith("।") else "")  # Hindi full stop counts as "."
     if s.endswith(("...", "…")):
         return speed * 0.93, 0.48 + jitter
     if s.endswith("?"):
@@ -78,6 +79,7 @@ for i, s in enumerate(script["scenes"]):
     for si, sent in enumerate(sentences(text)):
         cur = None
         sp, gap = delivery(sent, si + i)
+        t0, n0 = t, len(words)
         for r in pipe(sent, voice=voice, speed=sp, split_pattern=None):
             seg = r.audio.cpu().numpy() if hasattr(r.audio, "cpu") else np.asarray(r.audio, np.float32)
             for tok in r.tokens or []:
@@ -91,6 +93,17 @@ for i, s in enumerate(script["scenes"]):
                     words.append(cur); cur = None
             audio.append(seg); t += len(seg) / SR
         if cur: words.append(cur)
+        if len(words) == n0 and t > t0:
+            # Kokoro gives word timings only for English. For other languages (Hindi...), spread the
+            # sentence's words over its audio by length, so captions and shot cues still line up.
+            ws = sent.split()
+            total_chars = sum(len(w) for w in ws) or 1
+            pos = t0 + 0.04
+            span = max(t - t0 - 0.08, 0.1)
+            for w in ws:
+                d = span * len(w) / total_chars
+                words.append({"w": w, "start": pos, "end": pos + d * 0.92})
+                pos += d
         audio.append(np.zeros(int(SR * gap), np.float32)); t += gap
     audio[-1] = np.zeros(int(SR * TAIL), np.float32)  # last gap becomes the tail
     wav = np.concatenate(audio)

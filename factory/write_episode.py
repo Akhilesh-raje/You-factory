@@ -33,6 +33,8 @@ varied sentence length, the odd one-word sentence. Never use these tell-tale AI 
 "stands as", "shrouded in mystery", "little did they know", "fast forward to", "buckle up". No summing-up
 moral at the end; end on the last surprising fact or a question that sends them to the next video."""
 
+if CFG.get("language_rules"):  # a non-English channel (e.g. Hindi): how to write in its language
+    SYSTEM += "\n\nLANGUAGE - follow exactly:\n" + CFG["language_rules"]
 if brain():  # the channel's saved rules (factory/brain.md + its own brain): what to make and what never to
     SYSTEM += "\n\nTHE CHANNEL'S BRAIN - rules you must follow:\n" + brain()
 if learnings():  # what the channel's own analytics say works (scripts/learn.py, refreshed daily)

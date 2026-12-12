@@ -45,7 +45,7 @@ def fix_names(names):
 
 
 def clean(w):
-    return re.sub(r"[^a-z0-9']", "", w.lower())
+    return re.sub(r"[^\w\u0900-\u097F']", "", w.lower())  # any alphabet (Hindi vowel signs included)
 
 
 def fix_cues(narration, shots, notes):

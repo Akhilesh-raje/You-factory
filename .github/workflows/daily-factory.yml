@@ -113,7 +113,7 @@ jobs:
           key: tts-v3-cpu-${{ runner.os }}
       - name: Install
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-color-emoji
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-color-emoji fonts-noto-core
           npm install --no-audit --no-fund
           [ -x .venv-tts/bin/python ] || python3.12 -m venv .venv-tts
           # CPU-only torch first: the default Linux wheel drags in ~3 GB of CUDA libraries this
@@ -122,6 +122,10 @@ jobs:
           .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy pillow google-api-python-client google-auth-oauthlib \
             'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
           sh scripts/get_bluemarble.sh
+      - name: Channel settings
+        # the channel's audience time zone (posting times, US night/Indian night rules) and its fonts
+        run: |
+          [ "$CHANNEL" != "main" ] && echo "TZ_AUD=$(python3 scripts/slot_open.py "$CHANNEL" --tz)" >> "$GITHUB_ENV" || true
       - name: Episode name
         id: ep
         # date + run number: unique for every run, so a re-run never collides with (and gets

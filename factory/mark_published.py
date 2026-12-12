@@ -4,9 +4,18 @@ from common import FACTORY, ROOT, STATE, WISHLIST, save_state, state
 
 name = sys.argv[1]
 mf = STATE / f"{name}.meta.json"
-# Only once a video was actually rendered (manifest exists): a run that died at render must not
-# burn its topic - the next run should be free to make it.
-if mf.exists() and (ROOT / "out" / f"{name}-manifest.json").exists():
+# Only once a video actually went OUT (on YouTube or Instagram): a run that died before rendering,
+# or a test run of a channel with no accounts yet, must not burn its topic.
+def _posted(p):
+    try:
+        d = json.loads(p.read_text())
+        return bool(d.get("long") or d.get("reel") or d.get("reels"))
+    except Exception:  # noqa: BLE001
+        return False
+
+
+if mf.exists() and (ROOT / "out" / f"{name}-manifest.json").exists() and (
+        _posted(ROOT / "out" / f"{name}-uploaded.json") or _posted(ROOT / "out" / f"{name}-ig-uploaded.json")):
     meta = json.loads(mf.read_text(encoding="utf-8"))
     up = ROOT / "out" / f"{name}-uploaded.json"
     ig = ROOT / "out" / f"{name}-ig-uploaded.json"
@@ -18,5 +27,6 @@ if mf.exists() and (ROOT / "out" / f"{name}-manifest.json").exists():
     wl = WISHLIST  # drop the wishlist line we just used
     if wl.exists():
         used = meta["topic"].get("topic", "").strip().lower()
-        keep = [l for l in wl.read_text(encoding="utf-8").splitlines() if l.strip().lower() != used]
+        # a line may carry its Wikipedia pages ("topic | Page; Page"): compare the topic part only
+        keep = [l for l in wl.read_text(encoding="utf-8").splitlines() if l.partition("|")[0].strip().lower() != used]
         wl.write_text("\n".join(keep) + ("\n" if keep else ""), encoding="utf-8")

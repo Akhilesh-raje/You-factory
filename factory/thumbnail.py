@@ -1,15 +1,15 @@
 """Thumbnail with ffmpeg only: the chosen photo, darkened on the left, 2-4 huge words in Anton.
   python factory/thumbnail.py <name>   -> out/<name>-thumbnail.jpg (1280x720, < 2 MB)"""
 import json, re, subprocess, sys
-from common import FACTORY, ROOT, STATE, log
+from common import FACTORY, ROOT, STATE, display_font, headline, log
 
 
 def main(name):
     meta = json.loads((STATE / f"{name}.meta.json").read_text(encoding="utf-8"))
     photo = ROOT / "public" / "images" / name / f"{meta['thumbnail_photo']}.jpg"
-    words = re.sub(r"[^A-Z0-9 ?!$%-]", "", meta["thumbnail_text"].upper()).split()[:4] or ["HISTORY"]
+    words = headline(meta["thumbnail_text"]).split()[:4] or [headline(meta["title"]).split()[0]]
     lines = [" ".join(words[:2]), " ".join(words[2:])] if len(words) > 2 else [" ".join(words)]
-    font = (ROOT / "src" / "fonts" / "Anton-Regular.ttf").as_posix().replace(":", "\\:")
+    font = display_font().as_posix().replace(":", "\\:")
     size = 150 if max(len(l) for l in lines) <= 10 else 118
     draw = []
     for i, line in enumerate(l for l in lines if l):

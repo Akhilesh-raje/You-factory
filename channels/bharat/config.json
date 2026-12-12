@@ -1,0 +1,53 @@
+{
+ "enabled": false,
+ "channel": "Bharat Ke Anokhe Raaz",
+ "handle": "@BharatKeRaaz",
+ "ig_handle": "@bharat.ke.raaz",
+ "language": "hi",
+ "script": "devanagari",
+ "font_file": "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf",
+ "audience_tz": "Asia/Kolkata",
+ "slots": [
+  [
+   12,
+   15
+  ],
+  [
+   18,
+   22
+  ]
+ ],
+ "niche": "Hindi channel for Indian viewers: the curious questions about India people google late at night - mysterious places, local legends and the real history behind them, strange customs, geography of India (why a river, a desert, a border is the way it is), forgotten kings and empires, and the real story behind things in the news. Told with animated maps and real archival photos.",
+ "seed_ideas": [
+  "Kuldhara gaon raaton-raat khali kyun ho gaya?",
+  "Rajasthan mein registan kaise bana?",
+  "Bharat aur Pakistan ki border itni tedhi kyun hai?",
+  "Nalanda ki library mahino tak kyun jalti rahi?",
+  "Chola samrajya ne samundar paar kaise raj kiya?",
+  "Roopkund jheel mein sainkdon kankaal kahan se aaye?",
+  "Goa 450 saal Portugal ke paas kyun raha?",
+  "Lakshadweep mein log kaise base?",
+  "Mughal itne ameer kaise the?",
+  "Sundarbans ke baagh insaanon par hamla kyun karte hain?"
+ ],
+ "host": {
+  "name": "Meera",
+  "voice": "hf_alpha",
+  "personality": "warm, curious, a little filmy; talks like a smart elder sister telling a gripping story at night; genuinely amazed and says so"
+ },
+ "voices": [
+  "hf_alpha"
+ ],
+ "voice": "hf_alpha",
+ "voice_speed": 1.1,
+ "language_rules": "Write ALL narration (every chapter, scene and Short) in natural spoken Hindi in Devanagari script - the way a young Indian storyteller talks on YouTube, NOT textbook or shuddh Hindi. Everyday English words Indians actually use (map, army, empire, border, trade, record) stay English, written in Devanagari (मैप, आर्मी, बॉर्डर). Use Western digits for numbers and years (1857, 2,000). End sentences with । ? or !. Use '...' for dramatic pauses. The YouTube title: Hinglish in Latin letters, the way Indians type searches, with the curiosity question first (e.g. 'Kuldhara Raaton-Raat Khali Kyun Ho Gaya? | Rajasthan Ka Sabse Bada Raaz'). thumbnail_text: 2-4 punchy Hindi words in Devanagari. Shorts' two title lines: Hindi in Devanagari. ig_caption: Hinglish. Hashtags: English and Hinglish. Carousel cards: Hindi in Devanagari. Host intro line in Hindi, e.g. 'मैं हूँ मीरा, और आप देख रहे हैं Bharat Ke Anokhe Raaz'.",
+ "labels": {
+  "swipe": "आगे देखें  →",
+  "want": "पूरी कहानी जाननी है?",
+  "watch": "पूरा वीडियो YouTube पर देखें",
+  "bio": "लिंक बायो में",
+  "new": "नया वीडियो",
+  "now": "अब YouTube पर · लिंक बायो में",
+  "full": "पूरी कहानी YouTube पर: "
+ }
+}

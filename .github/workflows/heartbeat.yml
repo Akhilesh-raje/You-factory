@@ -27,7 +27,7 @@ jobs:
       R: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: channels }
+        with: { sparse-checkout: "channels\nscripts" }
       - name: Keep time for ~5.5 hours
         run: |
           set +e
@@ -40,9 +40,8 @@ jobs:
           while [ "$(date +%s)" -lt "$END" ]; do
             git pull -q 2>/dev/null || true   # pick up channels enabled since this heartbeat started
             CHS="main $(for f in channels/*/config.json; do [ -f "$f" ] && python3 -c "import json,sys;sys.exit(0 if json.load(open('$f')).get('enabled') else 1)" && basename "$(dirname "$f")"; done)"
-            H=$(TZ="${{ vars.AUDIENCE_TZ || 'America/New_York' }}" date +%H | sed 's/^0//')
             for CH in $CHS; do
-              if { [ "$H" -ge 11 ] && [ "$H" -lt 14 ]; } || { [ "$H" -ge 19 ] && [ "$H" -lt 22 ]; }; then
+              if python3 scripts/slot_open.py "$CH"; then  # the channel's own time zone + posting windows
                 m=$(last_started daily-factory.yml "$CH")
                 if [ "$m" -ge 120 ]; then
                   echo "$(date -u +%H:%M) [$CH] video slot open, last factory run ${m} min ago -> starting it"

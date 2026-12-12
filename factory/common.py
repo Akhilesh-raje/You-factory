@@ -70,6 +70,23 @@ def trending_now(n=80):
     return []
 
 
+def display_font():
+    """Font for thumbnails, covers and Instagram cards: config "font_file" (e.g. a Devanagari font for
+    a Hindi channel), else Anton."""
+    f = CFG.get("font_file")
+    p = pathlib.Path(f) if f else ROOT / "src" / "fonts" / "Anton-Regular.ttf"
+    return p if p.exists() else ROOT / "src" / "fonts" / "Anton-Regular.ttf"
+
+
+def headline(s, extra=""):
+    """Text for big on-image titles: UPPERCASE Latin for English channels; Hindi (no capital letters)
+    keeps its own script plus digits and basic punctuation."""
+    s = s or ""
+    if CFG.get("script") == "devanagari":
+        return re.sub(r"[^\u0900-\u097FA-Za-z0-9 ?!%,.-" + re.escape(extra) + "]", "", s).strip()
+    return re.sub(r"[^A-Z0-9 ?!$%,.&-" + re.escape(extra) + "]", "", s.upper()).strip()
+
+
 def learnings():
     """Lessons from how past videos performed (written daily by scripts/learn.py), or ""."""
     f = STATE / "learnings.json"

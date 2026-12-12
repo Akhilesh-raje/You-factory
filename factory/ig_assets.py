@@ -6,13 +6,17 @@
 Records them in the manifest ("carousel": [...], "story_image": ...)."""
 import json, sys, textwrap
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
-from common import CFG, FACTORY, ROOT, STATE, log
+from common import CFG, FACTORY, ROOT, STATE, display_font, headline, log
 
 YELLOW, WHITE = (255, 210, 63), (255, 255, 255)
+# On-image labels; a channel can translate them with "labels" in its config.json
+L = {"swipe": "SWIPE  →", "want": "WANT THE WHOLE STORY?", "watch": "WATCH THE FULL VIDEO ON YOUTUBE",
+     "bio": "LINK IN BIO", "new": "NEW VIDEO", "now": "NOW ON YOUTUBE · LINK IN BIO", "full": "Full story on YouTube: ",
+     **CFG.get("labels", {})}
 
 
 def font(size):
-    return ImageFont.truetype(str(ROOT / "src" / "fonts" / "Anton-Regular.ttf"), size)
+    return ImageFont.truetype(str(display_font()), size)
 
 
 def background(photo, w, h, dark=0.45):
@@ -60,19 +64,19 @@ def main(name):
     pick = lambda k: photos[k % len(photos)] if photos else None
 
     cards = meta.get("carousel") or [meta["title"]]
-    cards = cards[:5] + ["Full story on YouTube: " + CFG["channel"]]
+    cards = cards[:5] + [L["full"] + CFG["channel"]]
     W, H, out = 1080, 1350, []
     for i, text in enumerate(cards, 1):
         im = background(pick(i - 1), W, H, dark=0.5 if i > 1 else 0.38).convert("RGBA")
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
         if i == 1:
-            block(d, text.upper(), W, 470, 104, WHITE, 16)
-            block(d, "SWIPE  →", W, 1080, 56, YELLOW, 30)
+            block(d, headline(text), W, 470, 104, WHITE, 16)
+            block(d, L["swipe"], W, 1080, 56, YELLOW, 30)
         elif i == len(cards):
-            block(d, "WANT THE WHOLE STORY?", W, 420, 92, YELLOW, 18)
-            block(d, "WATCH THE FULL VIDEO ON YOUTUBE", W, 700, 64, WHITE, 24)
-            block(d, "LINK IN BIO", W, 960, 60, YELLOW, 24)
+            block(d, L["want"], W, 420, 92, YELLOW, 18)
+            block(d, L["watch"], W, 700, 64, WHITE, 24)
+            block(d, L["bio"], W, 960, 60, YELLOW, 24)
         else:
             block(d, f"#{i - 1}", W, 330, 120, YELLOW, 10)
             block(d, text, W, 540, 76, WHITE, 24)
@@ -87,9 +91,9 @@ def main(name):
     im = background(pick(0), W, H, 0.4).convert("RGBA")
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    block(d, "NEW VIDEO", W, 380, 90, YELLOW, 20)
-    block(d, meta["title"].upper(), W, 600, 92, WHITE, 18)
-    block(d, "NOW ON YOUTUBE · LINK IN BIO", W, 1500, 52, YELLOW, 32)
+    block(d, L["new"], W, 380, 90, YELLOW, 20)
+    block(d, headline(meta["title"]), W, 600, 92, WHITE, 18)
+    block(d, L["now"], W, 1500, 52, YELLOW, 32)
     brand(d, W, H)
     sp = ROOT / "out" / f"{name}-story.jpg"
     Image.alpha_composite(im, layer).convert("RGB").save(sp, quality=90)
