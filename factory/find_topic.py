@@ -5,7 +5,7 @@ A line in factory/wishlist.txt always wins (your manual override): the first unu
   python factory/find_topic.py            -> writes factory/state/today_topic.json
 """
 import datetime as dt, json, os, re, sys
-from common import CFG, FACTORY, ROOT, STATE, WISHLIST, learnings, llm_json, log, skipped, state
+from common import CFG, FACTORY, ROOT, STATE, WISHLIST, brain, learnings, trending_now, llm_json, log, skipped, state
 
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -48,6 +48,32 @@ def demand(yt, query):
     return round(score, 2), ev[:4]
 
 
+def judge(cands):
+    """The quality gate for IDEAS: check every candidate against the brain, approve or reject with a reason,
+    then take the best-scoring approved one. Returns None if the judge is unavailable."""
+    try:
+        r = llm_json(f"""You are the strict editor of the channel "{CFG['channel']}". Approve or reject each video idea
+using ONLY the channel's brain below. Reject anything that breaks a rule, is generic, is a near-duplicate, or would be
+hard to make well (thin Wikipedia coverage, no likely photos). Approve only ideas that are clearly great.
+
+THE BRAIN:
+{brain()}
+
+Ideas: {json.dumps([{"i": k, "topic": c["topic"], "title": c.get("title", ""), "angle": c.get("angle", "")} for k, c in enumerate(cands)], ensure_ascii=False)}
+JSON: {{"verdicts":[{{"i":0,"approve":true,"reason":"short"}}]}}""", temperature=0.1)
+        v = r.get("verdicts", []) if isinstance(r, dict) else []
+        ok = {x["i"] for x in v if isinstance(x, dict) and x.get("approve") and isinstance(x.get("i"), int)}
+        for x in v:
+            if isinstance(x, dict) and isinstance(x.get("i"), int) and x["i"] < len(cands):
+                log(f"  judge {'APPROVE' if x.get('approve') else 'reject '} {cands[x['i']]['topic'][:60]} - {str(x.get('reason', ''))[:80]}")
+        good = [c for k, c in enumerate(cands) if k in ok]
+        log(f"judge: {len(good)}/{len(cands)} ideas approved")
+        return max(good, key=lambda x: x["score"] or 0) if good else None
+    except Exception as e:  # noqa: BLE001
+        log(f"judge unavailable ({str(e)[:120]}); taking the best demand score")
+        return None
+
+
 def main():
     done = [p["topic"] for p in state()] + [p["topic"] for p in skipped()]
     wl = WISHLIST
@@ -66,25 +92,22 @@ def main():
         pick = None
 
     if not pick:
+        trends = trending_now()
+        log(f"scout: {len(trends)} trending Wikipedia articles as signals")
         ideas = llm_json(
             f"""You plan videos for the YouTube channel "{CFG['channel']}". Niche: {CFG['niche']}
 Example ideas: {json.dumps(CFG['seed_ideas'])}
 Already published (do NOT repeat or closely overlap): {json.dumps(done[-120:])}
-Propose {CFG['topic_candidates_per_day']} NEW video topics. THE CHANNEL'S THEME: each video is ONE oddly specific question
-that a curious person would type into Google at 2 a.m. - unexpected, concrete, a little strange, with a satisfying
-answer. Phrase every topic AS that question ("How were camels trained for war?", "What did Alexander's men think when
-they first saw elephants?", "Why does this tribe still refuse all contact?"). NEVER generic overviews ("The history of
-Rome", "The Ottoman Empire explained"). Good sources of such questions: strange customs and rituals, why a people or
-religion is the way it is today, odd borders and capitals, animals and tricks in ancient wars, first encounters between
-cultures, things that "should" have happened but didn't. Questions about peoples, tribes and religions are welcome -
-ask them with curiosity and respect (explain WHY they are the way they are; never mock, insult or stereotype a group,
-which also gets videos demonetized). Each must be explainable with maps and real historical photos, and have solid
-English Wikipedia coverage. The "title" should keep the question form.
-At least a third of the topics should be the HISTORY BEHIND something currently in the news or trending online
-right now - a border dispute, a conflict, an election that redrew influence, a natural disaster that reshaped a
-region, a resource discovery, a country renaming itself or changing its flag/capital, and similar - told as "the
-real story behind X", never as a live news report (no breaking-news claims, no numbers you cannot also find on
-Wikipedia). Use your own knowledge of what's currently happening in the world to choose these.
+Propose {CFG['topic_candidates_per_day']} NEW video topics that follow THE CHANNEL'S BRAIN below exactly.
+
+THE BRAIN (rules for this channel - follow them, never guess):
+{brain()}
+
+Each topic must be explainable with maps and real historical photos and have solid English Wikipedia coverage.
+At least a third of the topics should be inspired by what people are reading about RIGHT NOW (yesterday's most-read
+Wikipedia articles below): find the curious, timeless question hiding behind a trending subject - the history behind
+it, never a news report.
+Trending right now: {json.dumps(trends[:80], ensure_ascii=False)}
 {("What this channel's own results show so far (follow these):" + chr(10) + learnings()) if learnings() else ""}
 Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types into YouTube search (3-7 words)",
 "title":"click-worthy honest title under 65 chars","angle":"one sentence: the question the video answers",
@@ -107,7 +130,7 @@ Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types in
         except (Exception, SystemExit) as e:  # noqa: BLE001  no/expired YouTube token: fall back to the LLM's order
             log(f"demand check skipped ({str(e)[:150]}); using LLM order")
             scored = [{**i, "score": None, "evidence": []} for i in ideas]
-        pick = max(scored, key=lambda x: x["score"] or 0)
+        pick = judge(scored) or max(scored, key=lambda x: x["score"] or 0)
 
     pick["date"] = dt.date.today().isoformat()
     out = STATE / "today_topic.json"

@@ -6,7 +6,7 @@ Writes episode/<name>.json, episode/vshorts/<name>-s1..4.json, public/images/<na
 factory/state/<name>.meta.json (title, description, tags, thumbnail text/photo, shorts titles).
 """
 import json, random, re, sys, time
-from common import CFG, FACTORY, ROOT, STATE, add_skipped, learnings, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text
+from common import CFG, FACTORY, ROOT, STATE, add_skipped, brain, learnings, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text
 from quality_gate import repair_episode, repair_short, GateError
 
 PALETTE = ["#d4a843", "#b83227", "#2b8a57", "#2457a6", "#a66d2e", "#7a4ea3"]
@@ -33,6 +33,8 @@ varied sentence length, the odd one-word sentence. Never use these tell-tale AI 
 "stands as", "shrouded in mystery", "little did they know", "fast forward to", "buckle up". No summing-up
 moral at the end; end on the last surprising fact or a question that sends them to the next video."""
 
+if brain():  # the channel's saved rules (factory/brain.md + its own brain): what to make and what never to
+    SYSTEM += "\n\nTHE CHANNEL'S BRAIN - rules you must follow:\n" + brain()
 if learnings():  # what the channel's own analytics say works (scripts/learn.py, refreshed daily)
     SYSTEM += "\n\nLESSONS FROM THIS CHANNEL'S OWN RESULTS - apply them:\n" + learnings()
 

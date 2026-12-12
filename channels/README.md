@@ -3,6 +3,8 @@
 Every channel uses the same code, so every fix and upgrade reaches all of them. Each channel has:
 - `channels/<name>/config.json` - overrides the main settings (`factory/config.json`): name, handles,
   niche, example ideas, host and voice. Anything not listed is inherited.
+- `channels/<name>/brain.md` - its rules: what to make, what never to make, the host (on top of the
+  main brain `factory/brain.md`, which applies to every channel). The topic judge and the writer follow it.
 - `channels/<name>/wishlist.txt` - its own forced topics.
 - its own memory in `factory/state/<name>/` (topics, replies, playlists, lessons) - nothing is shared.
 - its own accounts, as GitHub secrets with the name appended (UPPERCASE):

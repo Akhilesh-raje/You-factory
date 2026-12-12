@@ -42,6 +42,34 @@ def add_skipped(topic, reason):
     SKIP_F.write_text(json.dumps(s[-300:], ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def brain():
+    """The rules the AI must follow: the main brain (all channels) + this channel's own brain.
+    factory/brain.md, plus factory/brain_main.md (main) or channels/<name>/brain.md."""
+    parts = []
+    for f in (FACTORY / "brain.md",
+              FACTORY / "brain_main.md" if CHANNEL == "main" else ROOT / "channels" / CHANNEL / "brain.md"):
+        if f.exists():
+            parts.append(f.read_text(encoding="utf-8").strip())
+    return "\n\n".join(parts)
+
+
+def trending_now(n=80):
+    """What the world is curious about right now: yesterday's most-read English Wikipedia articles
+    (Wikimedia's official pageviews API - free, no scraping). Returns article titles."""
+    import datetime as _dt
+    for back in (1, 2):
+        d = _dt.date.today() - _dt.timedelta(days=back)
+        try:
+            r = http(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/{d:%Y/%m/%d}", timeout=60, tries=2)
+            arts = r["items"][0]["articles"]
+            skip = ("Main_Page", "Special:", "Wikipedia:", "Portal:", "File:", "Help:", "Talk:", "Template:")
+            titles = [a["article"].replace("_", " ") for a in arts if not a["article"].startswith(skip) and a["article"] != "-"]
+            return titles[:n]
+        except Exception as e:  # noqa: BLE001  not published yet for yesterday / API down
+            log(f"trending: {d} unavailable ({str(e)[:100]})")
+    return []
+
+
 def learnings():
     """Lessons from how past videos performed (written daily by scripts/learn.py), or ""."""
     f = STATE / "learnings.json"
