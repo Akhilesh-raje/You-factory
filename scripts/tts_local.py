@@ -60,9 +60,26 @@ def pipe(text, voice=None, speed=1.0, split_pattern=None):
     return _pipe(text, voice=KOKORO_VOICE, speed=speed, split_pattern=split_pattern)
 
 
+# Spending cap: the total characters ever sent to Sarvam for this channel are counted in
+# factory/state/<channel>/sarvam_usage.json; past "sarvamBudgetChars" the free voice takes over.
+_CH = os.environ.get("CHANNEL") or "main"
+USAGE_F = ROOT / "factory" / "state" / ("" if _CH == "main" else _CH) / "sarvam_usage.json"
+BUDGET = int(script.get("sarvamBudgetChars") or 0)
+
+
+def _usage():
+    try:
+        return json.loads(USAGE_F.read_text())["chars"]
+    except Exception:  # noqa: BLE001
+        return 0
+
+
 def sarvam(text, pace):
-    """One sentence through Sarvam Bulbul v3 -> float32 mono at SR. Raises on any failure."""
+    """One phrase group through Sarvam Bulbul v3 -> float32 mono at SR. Raises on any failure
+    (including the spending cap being reached)."""
     import base64, io, urllib.request
+    if BUDGET and _usage() + len(text) > BUDGET:
+        raise RuntimeError(f"Sarvam spending cap reached ({_usage():,}/{BUDGET:,} characters)")
     body = json.dumps({"text": text[:2500], "target_language_code": script.get("languageCode", "hi-IN"),
                        "model": "bulbul:v3", "speaker": voice.split(":", 1)[1], "pace": max(0.5, min(2.0, pace)),
                        "speech_sample_rate": SR, "temperature": script.get("voiceTemperature", 0.7)}).encode()
@@ -76,6 +93,8 @@ def sarvam(text, pace):
             wav, sr = sf.read(io.BytesIO(base64.b64decode("".join(data["audios"]))), dtype="float32")
             if wav.ndim > 1:
                 wav = wav.mean(axis=1)
+            USAGE_F.parent.mkdir(parents=True, exist_ok=True)
+            USAGE_F.write_text(json.dumps({"chars": _usage() + len(text)}))
             if sr != SR:  # resample (linear is fine for speech at these rates)
                 x = np.linspace(0, len(wav) - 1, int(len(wav) * SR / sr))
                 wav = np.interp(x, np.arange(len(wav)), wav).astype(np.float32)

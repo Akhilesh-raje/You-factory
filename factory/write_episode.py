@@ -353,8 +353,12 @@ def convert(ep, name, photos):
             if not nar:  # a weaker fallback model occasionally drops this key on one scene -
                 continue  # drop just that scene rather than crash or render a mute gap
             scenes.append({**first, "date": ch.get("date", "")[:20].upper(), "narration": nar, "shots": shots})
-    vx = {"localVoiceFallback": CFG.get("voice_fallback", "af_heart"), "languageCode": CFG.get("language_code", "en-IN")}
-    meta = {"title": ep["title"], "localVoice": voice, "localSpeed": CFG["voice_speed"], "captions": True, "guide": False, **vx}
+    vx = {"localVoiceFallback": CFG.get("voice_fallback", "af_heart"), "languageCode": CFG.get("language_code", "en-IN"),
+          "sarvamBudgetChars": CFG.get("sarvam_budget_chars", 0)}
+    # "paid_voice_for": "shorts" = the paid voice only on Shorts (short, first impression, cheap);
+    # the long video uses the free fallback voice.
+    long_voice = CFG.get("voice_fallback", voice) if CFG.get("paid_voice_for") == "shorts" else voice
+    meta = {"title": ep["title"], "localVoice": long_voice, "localSpeed": CFG["voice_speed"], "captions": True, "guide": False, **vx}
     shorts = []
     for k, sh in enumerate(ep.get("shorts", [])[:4], 1):
         ss = []
