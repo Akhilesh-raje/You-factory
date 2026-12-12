@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 
 concurrency: { group: engage, cancel-in-progress: false }
-permissions: { contents: write }
+permissions: { contents: write, issues: write }
 
 jobs:
   engage:
@@ -34,13 +34,18 @@ jobs:
         run: python scripts/yt_status.py --fix || echo "status check skipped"
       - name: Learn from results (at most once a day)
         run: python scripts/learn.py || echo "learning skipped"
+      - name: Share kits for new videos (e-mailed to you as issues)
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: python scripts/share_kit.py || echo "share kits skipped"
+      - name: Series playlists
+        run: python scripts/playlists.py || echo "playlists skipped"
       - name: Reply to comments, link Shorts to full videos
         run: python scripts/engage.py
       - name: Save state
         if: always()
         run: |
           git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
-          for f in factory/state/engaged.json factory/state/learnings.json; do [ -e "$f" ] && git add "$f"; done
+          for f in factory/state/engaged.json factory/state/learnings.json factory/state/playlists.json factory/state/share_kits.json; do [ -e "$f" ] && git add "$f"; done
           git diff --cached --quiet && { echo "nothing to save"; exit 0; }
           git commit -q -m "engage: replies and lessons ($(date -u +%F\ %H:%M))"
           for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 5; done
