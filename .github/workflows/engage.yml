@@ -6,6 +6,7 @@ name: engage
 on:
   schedule:
     - cron: "37 */3 * * *"
+    - cron: "7 1-23/3 * * *"   # second set of start times: GitHub's scheduler sometimes skips runs
   workflow_dispatch:
 
 concurrency: { group: engage, cancel-in-progress: false }
