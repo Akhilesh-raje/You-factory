@@ -1,50 +1,70 @@
-# Mini Polo: Blender clay stop-motion test (free, CPU Cycles on the runner). Nothing is published.
+# Mini Polo: Blender clay stop-motion test (free, CPU Cycles on GitHub runners). Nothing is published.
+# stills = 8 check frames; full = 25 s video rendered in 6 parallel chunks, then assembled.
 name: clay-anim
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: "stills (8 check frames, fast) or full (25 s video)", default: "stills" }
+      mode: { description: "stills or full", default: "stills" }
 permissions: { contents: write }
 
 jobs:
-  clay:
+  render:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix: { chunk: [0, 1, 2, 3, 4, 5] }
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.11" }
+        if: inputs.mode == 'full' || matrix.chunk == 0
       - name: Blender 4.2 LTS
+        if: inputs.mode == 'full' || matrix.chunk == 0
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libxi6 libxkbcommon0 libxrender1 libxxf86vm1 libxfixes3 libsm6 libgl1 libegl1 >/dev/null
           curl -sSL -o /tmp/b.tar.xz https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
           mkdir -p /tmp/blender && tar -xf /tmp/b.tar.xz -C /tmp/blender --strip-components=1
-          /tmp/blender/blender --version | head -1; nproc
       - name: Render
+        if: inputs.mode == 'full' || matrix.chunk == 0
+        env:
+          CLAY_START: ${{ matrix.chunk * 100 + 1 }}
+          CLAY_END: ${{ matrix.chunk * 100 + 100 }}
         run: |
-          mkdir -p out/clay
-          START=$(date +%s)
-          /tmp/blender/blender -b --python scripts/clay_scene.py -- out/clay "${{ inputs.mode }}" 2>&1 | grep -E "still|Error|Traceback|error|Fra:.*Sample 1/|Saved" | grep -v "^$" | tail -400
-          echo "render wall time: $(( $(date +%s) - START )) s" | tee out/clay/timing.txt
-          ls out/clay | head; ls out/clay | wc -l
-      - name: Assemble the video (on twos) + clay-world music
+          mkdir -p out/clay; START=$(date +%s)
+          /tmp/blender/blender -b --python scripts/clay_scene.py -- out/clay "${{ inputs.mode }}" 2>&1 | grep -E "^still|Traceback|Error" | tail -50
+          echo "chunk ${{ matrix.chunk }}: $(ls out/clay | wc -l) images, $(( $(date +%s) - START )) s" | tee out/clay/timing-${{ matrix.chunk }}.txt
+      - uses: actions/upload-artifact@v4
+        if: inputs.mode == 'full' || matrix.chunk == 0
+        with: { name: "clay-${{ matrix.chunk }}", path: out/clay, retention-days: 2 }
+
+  assemble:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: parts, pattern: "clay-*", merge-multiple: true }
+      - name: Video (on twos) + clay-world music, contact sheets
         if: inputs.mode == 'full'
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           pip install -q numpy scipy soundfile
-          python scripts/score.py kids_marimba 25 out/clay/music.wav 5
-          ffmpeg -v error -y -framerate 12 -pattern_type glob -i 'out/clay/f_*.png' -i out/clay/music.wav \
-            -vf "fps=24,format=yuv420p" -c:v libx264 -preset veryfast -crf 20 -af "volume=0.55" -c:a aac -b:a 160k -shortest out/clay/mini-polo-clay-test.mp4
-          ffmpeg -v error -y -i out/clay/mini-polo-clay-test.mp4 -vf scale=960:-2 -c:v libx264 -preset veryfast -crf 26 -c:a copy out/clay/mini-polo-clay-test-small.mp4
-          for t in 2 5 8 13 17 19 23; do ffmpeg -v error -y -ss $t -i out/clay/mini-polo-clay-test.mp4 -frames:v 1 -vf scale=480:-2 out/clay/s$t.jpg; done
-          ffmpeg -v error -y -i out/clay/s2.jpg -i out/clay/s5.jpg -i out/clay/s8.jpg -i out/clay/s13.jpg -filter_complex "[0][1][2][3]xstack=inputs=4:layout=0_0|w0_0|0_h0|w0_h0" out/clay/clay-sheet-1.jpg
-          ffmpeg -v error -y -i out/clay/s17.jpg -i out/clay/s19.jpg -i out/clay/s23.jpg -filter_complex "[0][1][2]hstack=3" out/clay/clay-sheet-2.jpg
+          python scripts/score.py kids_marimba 25 parts/music.wav 5
+          ls parts/f_*.png | wc -l
+          ffmpeg -v error -y -framerate 12 -pattern_type glob -i 'parts/f_*.png' -i parts/music.wav \
+            -vf "fps=24,format=yuv420p" -c:v libx264 -preset veryfast -crf 20 -af "volume=0.55" -c:a aac -b:a 160k -shortest parts/mini-polo-clay-test.mp4
+          ffmpeg -v error -y -i parts/mini-polo-clay-test.mp4 -vf scale=960:-2 -c:v libx264 -preset veryfast -crf 25 -c:a copy parts/mini-polo-clay-test-small.mp4
+          for t in 2 5 8 13 17 19 23; do ffmpeg -v error -y -ss $t -i parts/mini-polo-clay-test.mp4 -frames:v 1 -vf scale=480:-2 parts/s$t.jpg; done
+          ffmpeg -v error -y -i parts/s2.jpg -i parts/s5.jpg -i parts/s8.jpg -i parts/s13.jpg -filter_complex "[0][1][2][3]xstack=inputs=4:layout=0_0|w0_0|0_h0|w0_h0" parts/clay-sheet-1.jpg
+          ffmpeg -v error -y -i parts/s17.jpg -i parts/s19.jpg -i parts/s23.jpg -filter_complex "[0][1][2]hstack=3" parts/clay-sheet-2.jpg
+          cat parts/timing-*.txt > parts/timing.txt
       - name: Push to the previews branch
-        if: always()
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
           git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv
           mkdir -p pv/clay
-          for f in out/clay/still_*.png; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" -q:v 3 "pv/clay/$(basename "${f%.png}").jpg"; done
-          cp out/clay/mini-polo-clay-test-small.mp4 out/clay/clay-sheet-*.jpg out/clay/timing.txt pv/clay/ 2>/dev/null || true
+          for f in parts/still_*.png; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" -q:v 3 "pv/clay/$(basename "${f%.png}").jpg"; done
+          cp parts/mini-polo-clay-test-small.mp4 parts/clay-sheet-*.jpg parts/timing*.txt pv/clay/ 2>/dev/null || true
           cd pv && git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
           git add -A && git commit -q -m "clay test" && git push -q origin previews || echo "nothing new"

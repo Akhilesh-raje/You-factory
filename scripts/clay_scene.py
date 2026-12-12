@@ -47,7 +47,7 @@ def clay(hexcol, rough=0.62, gloss=False):
         L.new(mp.outputs["Vector"], t.inputs["Vector"])
     add = N.new("ShaderNodeMath"); add.operation = "MULTIPLY_ADD"; add.inputs[1].default_value = 0.45
     L.new(vor.outputs["Distance"], add.inputs[0]); L.new(noise.outputs["Fac"], add.inputs[2])
-    bump = N.new("ShaderNodeBump"); bump.inputs["Strength"].default_value = 0.0 if gloss else 0.16
+    bump = N.new("ShaderNodeBump"); bump.inputs["Strength"].default_value = 0.0 if gloss else 0.24
     bump.inputs["Distance"].default_value = 0.03
     L.new(add.outputs["Value"], bump.inputs["Height"])
     L.new(bump.outputs["Normal"], bsdf.inputs["Normal"])
@@ -107,7 +107,7 @@ def capsule(name, top, length, r, col, parent=None):
 
 # ---------------------------------------------------------------- the set (a miniature clay diorama)
 ground = bpy.ops.mesh.primitive_plane_add(size=60); g = bpy.context.active_object
-finish(g, "#8fd16a", sub=0)
+finish(g, "#74c450", sub=0)
 bpy.ops.mesh.primitive_plane_add(size=60, location=(0, 7, 6), rotation=(math.pi / 2, 0, 0)); bd = bpy.context.active_object
 finish(bd, "#a9dcf3", sub=0, rough=0.8)
 sphere("sun", (-3.6, 6.7, 4.0), 0.75, (1, 0.25, 1), "#ffd23f")
@@ -130,7 +130,7 @@ for _ in range(26):
     sphere("flower", (x, y, 0.18), 0.055, (1, 1, 0.8), random.choice(["#ff7aa8", "#ffd23f", "#ffffff", "#ff8f4a", "#b58cff"]))
 
 # ---------------------------------------------------------------- Polo (snow leopard cub explorer)
-FUR, SPOT, WHITE, PINK = "#f1e6d2", "#5b4a3a", "#fffaf2", "#ef9aa5"
+FUR, SPOT, WHITE, PINK = "#ecd9b8", "#4a3a2c", "#fff7ea", "#ef9aa5"
 root = empty("polo_root", (-4.2, 0, 0))
 squash = empty("polo_squash", (0, 0, 0), root)
 body = sphere("body", (0, 0, 0.48), 0.30, (1, 0.88, 1.08), FUR, squash)
@@ -161,23 +161,23 @@ sphere("nose", (0, -0.355, 0.245), 0.045, (1.2, 0.8, 0.8), "#e0707f", neck)
 mouth = sphere("mouth", (0, -0.335, 0.13), 0.05, (1, 0.35, 0.35), "#7a2430", neck)
 eyes = []
 for side in (1, -1):
-    e = sphere("eye", (0.125 * side, -0.27, 0.34), 0.058, (1, 0.8, 1.1), "#1d1a1a", neck, gloss=True)
-    sphere("glint", (0.125 * side + 0.018, -0.318, 0.37), 0.016, (1, 1, 1), "#ffffff", neck, gloss=True)
+    e = sphere("eye", (0.125 * side, -0.265, 0.33), 0.075, (1, 0.75, 1.15), "#1d1a1a", neck, gloss=True)
+    sphere("glint", (0.125 * side + 0.022, -0.318, 0.365), 0.022, (1, 1, 1), "#ffffff", neck, gloss=True)
     sphere("cheek", (0.21 * side, -0.24, 0.2), 0.055, (1, 0.5, 0.7), "#f4b4b9", neck)
     eyes.append(e)
 # spots: small clay dabs pressed onto the head and body
-for _ in range(16):
-    th, ph = random.uniform(0, math.tau), random.uniform(0.35, 1.25)
+for _ in range(30):
+    th, ph = random.uniform(0, math.tau), random.uniform(0.3, 1.3)
     v = Vector((math.sin(ph) * math.cos(th), math.sin(ph) * math.sin(th), math.cos(ph)))
     if v.y < -0.45:
         continue
-    sphere("hspot", (v.x * 0.335, v.y * 0.3, 0.27 + v.z * 0.29), random.uniform(0.03, 0.045), (1, 1, 0.8), SPOT, neck, sub=0, seg=12)
-for _ in range(22):
-    th, ph = random.uniform(0, math.tau), random.uniform(0.5, 2.4)
+    sphere("hspot", (v.x * 0.335, v.y * 0.3, 0.27 + v.z * 0.29), random.uniform(0.035, 0.055), (1, 1, 0.75), SPOT, neck, sub=0, seg=12)
+for _ in range(45):
+    th, ph = random.uniform(0, math.tau), random.uniform(0.4, 2.5)
     v = Vector((math.sin(ph) * math.cos(th), math.sin(ph) * math.sin(th), math.cos(ph)))
     if v.y < -0.4:
         continue
-    sphere("bspot", (v.x * 0.29, v.y * 0.255, 0.48 + v.z * 0.33), random.uniform(0.032, 0.05), (1, 1, 0.8), SPOT, squash, sub=0, seg=12)
+    sphere("bspot", (v.x * 0.29, v.y * 0.255, 0.48 + v.z * 0.33), random.uniform(0.04, 0.062), (1, 1, 0.75), SPOT, squash, sub=0, seg=12)
 # explorer kit
 cyl("brim", (0, 0.02, 0.55), 0.4, 0.04, "#c8955a", neck, bevel=0.015)
 sphere("crown", (0, 0.02, 0.6), 0.27, (1, 1, 0.62), "#d3a265", neck)
@@ -198,7 +198,7 @@ letter_root = empty("letter_root", (1.05, 0.15, 6))
 bpy.ops.object.text_add()
 txt = bpy.context.active_object
 txt.data.body = "A"; txt.data.align_x = "CENTER"; txt.data.size = 1.9
-txt.data.extrude = 0.2; txt.data.bevel_depth = 0.07; txt.data.bevel_resolution = 5
+txt.data.extrude = 0.24; txt.data.bevel_depth = 0.1; txt.data.bevel_resolution = 5
 txt.parent = letter_root; txt.location = (0, 0, 0.07); txt.rotation_euler = (math.pi / 2, 0, 0)
 txt.data.materials.append(clay("#e8413c"))
 
@@ -209,7 +209,7 @@ leaf_root = empty("leaf_root", (0.05, 0, 0.85), apple_root)
 sphere("leaf", (0.13, 0, 0.02), 0.12, (1.2, 0.35, 0.55), "#3fb54a", leaf_root)
 
 # ---------------------------------------------------------------- camera + light
-cam_data = bpy.data.cameras.new("cam"); cam_data.lens = 38
+cam_data = bpy.data.cameras.new("cam"); cam_data.lens = 40
 cam_data.dof.use_dof = True; cam_data.dof.aperture_fstop = 4.5
 cam = bpy.data.objects.new("cam", cam_data); scene.collection.objects.link(cam); scene.camera = cam
 target = empty("cam_target", (0.3, 0.4, 0.75))
@@ -337,9 +337,9 @@ def pose(frame):
     lf = 0.0 if t < 16.6 else 1 - math.exp(-(t - 16.6) * 8) * math.cos((t - 16.6) * 14)
     leaf_root.scale = (max(0.001, lf),) * 3
     # --- camera: slow purposeful push-in, a gentle drift toward the action
-    cx = -0.6 + 0.9 * seg(t, 0, 12) + 0.4 * seg(t, 15.5, 18)
-    cam.location = (cx, -8.2 + 1.3 * seg(t, 0, SECONDS), 1.75 - 0.15 * seg(t, 0, SECONDS))
-    target.location = (cx * 0.85 + 0.1, 0.4, 0.8)
+    cx = -1.9 + 1.6 * seg(t, 0.5, 4.5) + 0.75 * seg(t, 6.8, 8.0) + 0.3 * seg(t, 10.5, 12.6) + 0.45 * seg(t, 15.6, 17.4) - 0.3 * seg(t, 21.5, 23.5)
+    cam.location = (cx, -6.0 + 0.9 * seg(t, 0, SECONDS), 1.55 - 0.12 * seg(t, 0, SECONDS))
+    target.location = (cx * 0.9 + 0.1, 0.3, 0.78)
     # --- tiny texture "boil": real clay shifts a little between hand-made poses
     for mp in MAPPINGS:
         mp.inputs["Location"].default_value = (rnd.uniform(-0.004, 0.004), rnd.uniform(-0.004, 0.004), 0)
@@ -362,8 +362,9 @@ scene.cycles.caustics_refractive = False
 r.use_persistent_data = True
 r.image_settings.file_format = "PNG"
 scene.view_settings.view_transform = "AgX"
+scene.view_settings.exposure = -0.15
 try:
-    scene.view_settings.look = "AgX - Medium High Contrast"
+    scene.view_settings.look = "AgX - Punchy"
 except Exception:  # noqa: BLE001
     pass
 
@@ -380,5 +381,7 @@ else:
     r.resolution_x, r.resolution_y = 1280, 720
     scene.cycles.samples = int(os.environ.get("CLAY_SAMPLES", "24"))
     scene.frame_step = 2                                  # on twos: render each pose once
+    scene.frame_start = int(os.environ.get("CLAY_START", "1"))
+    scene.frame_end = int(os.environ.get("CLAY_END", str(int(SECONDS * FPS))))
     r.filepath = os.path.join(OUT, "f_")
     bpy.ops.render.render(animation=True)
