@@ -70,9 +70,16 @@ def main():
             f"""You plan videos for the YouTube channel "{CFG['channel']}". Niche: {CFG['niche']}
 Example ideas: {json.dumps(CFG['seed_ideas'])}
 Already published (do NOT repeat or closely overlap): {json.dumps(done[-120:])}
-Propose {CFG['topic_candidates_per_day']} NEW video topics that people already search for. Mix formats: rich vs poor neighbours,
-rise and fall, one ruler's story, "why X", "how X got rich", mysteries. Each must be explainable with maps and real
-historical photos, and have solid English Wikipedia coverage.
+Propose {CFG['topic_candidates_per_day']} NEW video topics. THE CHANNEL'S THEME: each video is ONE oddly specific question
+that a curious person would type into Google at 2 a.m. - unexpected, concrete, a little strange, with a satisfying
+answer. Phrase every topic AS that question ("How were camels trained for war?", "What did Alexander's men think when
+they first saw elephants?", "Why does this tribe still refuse all contact?"). NEVER generic overviews ("The history of
+Rome", "The Ottoman Empire explained"). Good sources of such questions: strange customs and rituals, why a people or
+religion is the way it is today, odd borders and capitals, animals and tricks in ancient wars, first encounters between
+cultures, things that "should" have happened but didn't. Questions about peoples, tribes and religions are welcome -
+ask them with curiosity and respect (explain WHY they are the way they are; never mock, insult or stereotype a group,
+which also gets videos demonetized). Each must be explainable with maps and real historical photos, and have solid
+English Wikipedia coverage. The "title" should keep the question form.
 At least a third of the topics should be the HISTORY BEHIND something currently in the news or trending online
 right now - a border dispute, a conflict, an election that redrew influence, a natural disaster that reshaped a
 region, a resource discovery, a country renaming itself or changing its flag/capital, and similar - told as "the
