@@ -1,5 +1,15 @@
 # Channel brain - Bharat Ke Anokhe Raaz (Hindi)
 
+## Audience
+Average-to-high thinkers: curious adults who want the real story, context and evidence - not masala. Respect their
+intelligence: explain causes, show both sides where historians disagree, give numbers and dates, end with insight.
+
+## The state series
+The channel travels India one state / union territory at a time, 10 videos each, then the cycle repeats. Each video is
+about something locally famous in that region that hardly anyone has made good content on - NOT the obvious tourist
+facts. Mix the 10: history, a custom or festival and why it exists, a legend and the evidence, geography, a forgotten
+ruler or battle, a place, a craft or food and its origin, the history behind something in the news.
+
 ## What this channel is
 Hindi videos for Indian viewers. Each video is ONE curious question about India people google at night:
 mysterious places, local legends and the real history behind them, strange customs, the geography of India,
@@ -19,3 +29,6 @@ Meera - warm, curious, a little filmy; a smart elder sister telling a gripping s
 - Current party politics, politicians, elections.
 - Ghost stories presented as real: a legend is told as a legend, then the evidence.
 - Unverified "viral" claims. Generic overviews ("Bharat ka itihaas").
+- Over-covered stories every channel has done (Kuldhara ghosts, Bhangarh fort, Taj Mahal myths) unless there is a
+  genuinely new angle backed by sources.
+- Clickbait that the video doesn't deliver; exaggerating local pride or shaming any region.

@@ -70,6 +70,36 @@ def trending_now(n=80):
     return []
 
 
+def series_now():
+    """A channel can run in SERIES mode (config "series"): it works through a list of regions (e.g. every
+    Indian state and UT), N videos each, then starts the cycle again. Returns
+    {"region", "n" (1-based video number in this region), "of", "cycle"} or None."""
+    cfg = CFG.get("series")
+    if not cfg or not cfg.get("regions"):
+        return None
+    f = STATE / "series.json"
+    s = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"idx": 0, "count": 0, "cycle": 1}
+    regions = cfg["regions"]
+    return {"region": regions[s["idx"] % len(regions)], "n": s["count"] + 1, "of": cfg.get("per_region", 10),
+            "cycle": s["cycle"]}
+
+
+def series_advance():
+    """Called once a series video was really published: count it, move to the next region after N."""
+    cfg = CFG.get("series")
+    if not cfg or not cfg.get("regions"):
+        return
+    f = STATE / "series.json"
+    s = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"idx": 0, "count": 0, "cycle": 1}
+    s["count"] += 1
+    if s["count"] >= cfg.get("per_region", 10):
+        s["count"], s["idx"] = 0, s["idx"] + 1
+        if s["idx"] % len(cfg["regions"]) == 0:
+            s["cycle"] += 1
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(s, indent=1), encoding="utf-8")
+
+
 def display_font():
     """Font for thumbnails, covers and Instagram cards: config "font_file" (e.g. a Devanagari font for
     a Hindi channel), else Anton."""

@@ -1,6 +1,6 @@
 """Append today's episode to factory/state/published.json (topic memory, so nothing repeats)."""
 import datetime as dt, json, sys
-from common import FACTORY, ROOT, STATE, WISHLIST, save_state, state
+from common import FACTORY, ROOT, STATE, WISHLIST, save_state, series_advance, state
 
 name = sys.argv[1]
 mf = STATE / f"{name}.meta.json"
@@ -20,7 +20,10 @@ if mf.exists() and (ROOT / "out" / f"{name}-manifest.json").exists() and (
     up = ROOT / "out" / f"{name}-uploaded.json"
     ig = ROOT / "out" / f"{name}-ig-uploaded.json"
     s = [p for p in state() if p.get("name") != name]
+    if meta["topic"].get("series"):
+        series_advance()
     s.append({"name": name, "date": dt.date.today().isoformat(), "topic": meta["topic"].get("topic", meta["title"]),
+              "series": meta["topic"].get("series"),
               "title": meta["title"], "youtube": json.loads(up.read_text()) if up.exists() else {},
               "instagram": json.loads(ig.read_text()) if ig.exists() else {}})
     save_state(s)

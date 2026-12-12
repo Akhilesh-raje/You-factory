@@ -114,7 +114,7 @@ scenes of 25-60 words. A short, thin answer is a failed answer here.
     prompt = f"""TOPIC: {topic['topic']}
 ANGLE: {topic.get('angle') or 'answer the obvious question a viewer has about this topic'}
 WORKING TITLE: {topic.get('title', '')}
-{length_warning}
+{(f"SERIES: part {topic['series']['n']} of the {topic['series']['region']} series - mention {topic['series']['region']} early and naturally, and in the last chapter tease that the series continues with more of {topic['series']['region']}'s untold stories." + chr(10)) if topic.get('series') else ""}{length_warning}
 RESEARCH (the only facts you may use):
 {text}
 

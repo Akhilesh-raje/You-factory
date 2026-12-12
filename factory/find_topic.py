@@ -5,7 +5,7 @@ A line in factory/wishlist.txt always wins (your manual override): the first unu
   python factory/find_topic.py            -> writes factory/state/today_topic.json
 """
 import datetime as dt, json, os, re, sys
-from common import CFG, FACTORY, ROOT, STATE, WISHLIST, brain, learnings, trending_now, llm_json, log, skipped, state
+from common import CFG, FACTORY, ROOT, STATE, WISHLIST, brain, learnings, series_now, trending_now, llm_json, log, skipped, state
 
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -91,8 +91,19 @@ def main():
     else:
         pick = None
 
+    ser = None if pick else series_now()
+    series_block = ""
+    if ser:
+        log(f"series: {ser['region']} - video {ser['n']}/{ser['of']} (cycle {ser['cycle']})")
+        series_block = f"""
+SERIES MODE - this video is {ser['n']} of {ser['of']} in the "{ser['region']}" series (cycle {ser['cycle']}).
+EVERY topic you propose must be about {ser['region']}: something locally famous there that hardly anyone has made
+good content about - not the obvious tourist facts everyone already knows. Spread the series across different
+kinds of topics (history, a custom or festival and why it exists, a legend and the evidence behind it, geography,
+a forgotten ruler or battle, a place, a craft or food and its origin, the history behind something in the news).
+Already done in this series and overall are in the published list - don't repeat them."""
     if not pick:
-        trends = trending_now()
+        trends = trending_now() if not ser else []
         log(f"scout: {len(trends)} trending Wikipedia articles as signals")
         ideas = llm_json(
             f"""You plan videos for the YouTube channel "{CFG['channel']}". Niche: {CFG['niche']}
@@ -108,6 +119,7 @@ At least a third of the topics should be inspired by what people are reading abo
 Wikipedia articles below): find the curious, timeless question hiding behind a trending subject - the history behind
 it, never a news report.
 Trending right now: {json.dumps(trends[:80], ensure_ascii=False)}
+{series_block}
 {("What this channel's own results show so far (follow these):" + chr(10) + learnings()) if learnings() else ""}
 Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types into YouTube search (3-7 words)",
 "title":"click-worthy honest title under 65 chars","angle":"one sentence: the question the video answers",
@@ -132,6 +144,8 @@ Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types in
             scored = [{**i, "score": None, "evidence": []} for i in ideas]
         pick = judge(scored) or max(scored, key=lambda x: x["score"] or 0)
 
+    if ser and pick.get("evidence") != ["from wishlist.txt"]:
+        pick["series"] = {"region": ser["region"], "n": ser["n"], "of": ser["of"]}
     pick["date"] = dt.date.today().isoformat()
     out = STATE / "today_topic.json"
     out.parent.mkdir(parents=True, exist_ok=True)

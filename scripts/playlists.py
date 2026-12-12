@@ -14,7 +14,7 @@ import argparse, json, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "factory"))
 sys.path.insert(0, str(ROOT / "scripts"))
-from common import CFG, STATE as _STATE_DIR, llm_json, log  # noqa: E402
+from common import CFG, STATE as _STATE_DIR, llm_json, log, state  # noqa: E402
 
 STATE = _STATE_DIR / "playlists.json"
 MAX_SERIES = 8
@@ -39,7 +39,14 @@ def main():
     if not todo:
         log("playlists: nothing new"); return
 
-    r = llm_json(f"""You organise the YouTube channel "{CFG['channel']}" (world history & geography) into SERIES playlists.
+    # Series channels (e.g. one series per Indian state): the playlist is the region's series - no AI needed.
+    region_of = {p["youtube"]["long"]: p["series"]["region"] for p in state()
+                 if p.get("series") and isinstance(p.get("youtube"), dict) and p["youtube"].get("long")}
+    fmt = (CFG.get("series") or {}).get("playlist_name", "{region} Series")
+    assign = [{"id": v["id"], "series": fmt.format(region=region_of[v["id"]])} for v in todo if v["id"] in region_of]
+    todo = [v for v in todo if v["id"] not in region_of]
+
+    r = {"assign": [], "new_series": []} if not todo else llm_json(f"""You organise the YouTube channel "{CFG['channel']}" (world history & geography) into SERIES playlists.
 Existing series: {json.dumps(list(s['series']))}
 Put each video below into exactly one series. Reuse an existing series whenever it reasonably fits. Only create a
 new series if none fits, and keep the channel to at most {MAX_SERIES} series in total. A series name is 2-5 words,
@@ -50,11 +57,12 @@ Videos: {json.dumps([{"id": v["id"], "title": v["snippet"]["title"]} for v in to
 JSON: {{"assign":[{{"id":"...","series":"..."}}], "new_series":[{{"name":"...","description":"..."}}]}}""", temperature=0.3, cheap=True)
     r = r if isinstance(r, dict) else {}
     desc = {n.get("name"): n.get("description", "") for n in r.get("new_series", []) if isinstance(n, dict)}
-    for x in r.get("assign", []):
-        if not isinstance(x, dict) or x.get("id") not in {v["id"] for v in todo} or not x.get("series"):
+    ok_ids = {v["id"] for v in todo} | {a["id"] for a in assign}
+    for x in assign + list(r.get("assign", [])):
+        if not isinstance(x, dict) or x.get("id") not in ok_ids or not x.get("series"):
             continue
         name = str(x["series"]).strip()[:150]
-        if name not in s["series"] and len(s["series"]) >= MAX_SERIES:
+        if name not in s["series"] and len(s["series"]) >= MAX_SERIES and x not in assign:
             log(f"  series cap reached; skipping new series {name!r}"); continue
         log(f"playlist {name!r} <- {x['id']}")
         if a.dry:
