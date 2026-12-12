@@ -109,12 +109,12 @@ def capsule(name, top, length, r, col, parent=None):
 ground = bpy.ops.mesh.primitive_plane_add(size=60); g = bpy.context.active_object
 finish(g, "#74c450", sub=0)
 bpy.ops.mesh.primitive_plane_add(size=60, location=(0, 7, 6), rotation=(math.pi / 2, 0, 0)); bd = bpy.context.active_object
-finish(bd, "#a9dcf3", sub=0, rough=0.8)
-sphere("sun", (-3.6, 6.7, 4.0), 0.75, (1, 0.25, 1), "#ffd23f")
+finish(bd, "#86cdf2", sub=0, rough=0.8)
+sphere("sun", (-2.9, 6.7, 2.75), 0.6, (1, 0.25, 1), "#ffd23f")
 for k in range(9):
     a = k / 9 * math.tau
-    sphere(f"ray{k}", (-3.6 + 1.05 * math.cos(a), 6.75, 4.0 + 1.05 * math.sin(a)), 0.13, (1, 0.5, 1), "#ffb02e")
-for cx, cz, s in ((2.2, 4.1, 1.0), (5.3, 3.3, 0.8), (-6.4, 3.0, 0.7)):
+    sphere(f"ray{k}", (-2.9 + 0.85 * math.cos(a), 6.75, 2.75 + 0.85 * math.sin(a)), 0.11, (1, 0.5, 1), "#ffb02e")
+for cx, cz, s in ((1.6, 2.95, 0.8), (4.6, 2.6, 0.65), (-5.4, 2.5, 0.6)):
     for dx, dz, r in ((0, 0, 0.45), (0.45, -0.08, 0.36), (-0.45, -0.1, 0.34), (0.2, 0.22, 0.34)):
         sphere("cloud", (cx + dx * s, 6.6, cz + dz * s), r * s, (1, 0.45, 0.82), "#ffffff")
 for x, y, r, col in ((-6, 5.0, 3.2, "#7cc35c"), (-1.5, 6.0, 3.6, "#8bd06b"), (4.5, 5.2, 3.4, "#74bb55"), (9, 5.6, 3.0, "#86cc66")):
@@ -228,7 +228,7 @@ light("fill", (5.5, -4.5, 3.0), 380, 5, (0.85, 0.92, 1.0))
 light("rim", (2.5, 4.5, 5.5), 500, 3, (1.0, 0.97, 0.92))
 world = bpy.data.worlds.new("w"); scene.world = world; world.use_nodes = True
 world.node_tree.nodes["Background"].inputs["Color"].default_value = (0.55, 0.75, 0.92, 1)
-world.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.55
+world.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.7
 
 # ---------------------------------------------------------------- animation (a pose function of time)
 def ease(x):
@@ -266,7 +266,7 @@ def pose(frame):
         jump_back = math.sin(math.pi * (t - 7.7) / 0.6) * 0.25
     x -= 0.18 * seg(t, 7.7, 8.3)
     x += 0.18 * seg(t, 10.6, 12.6) * 0                   # (keeps the walk exact)
-    hop, u = hop_curve(t, 18.0, 4, 0.75, 0.42)
+    hop, u = hop_curve(t, 18.0, 4, 0.75, 0.28)
     bob = 0.035 * abs(math.sin(t * math.pi * 4)) if walking else 0.0
     root.location = (x, 0, bob + jump_back + hop)
     root.rotation_euler = (0, 0, face + (0.04 * math.sin(t * 8) if walking else 0))
