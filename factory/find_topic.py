@@ -53,9 +53,12 @@ def main():
     wl = FACTORY / "wishlist.txt"
     if wl.exists():
         for line in wl.read_text(encoding="utf-8").splitlines():
-            t = line.strip()
+            # "topic | Wikipedia Page; Another Page" - the pages are optional but make research reliable
+            t, _, pages = line.strip().partition("|")
+            t = t.strip()
+            wiki = [w.strip() for w in pages.split(";") if w.strip()]
             if t and not t.startswith("#") and not too_close(t, done):
-                pick = {"topic": t, "query": t, "wiki": [], "angle": "", "score": None, "evidence": ["from wishlist.txt"]}
+                pick = {"topic": t, "query": t, "wiki": wiki, "angle": "", "score": None, "evidence": ["from wishlist.txt"]}
                 break
         else:
             pick = None
