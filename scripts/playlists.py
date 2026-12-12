@@ -70,6 +70,8 @@ JSON: {{"assign":[{{"id":"...","series":"..."}}], "new_series":[{{"name":"...","
                 "playlistId": s["series"][name], "resourceId": {"kind": "youtube#video", "videoId": x["id"]}}}).execute()
             s["done"].append(x["id"])
         except Exception as e:  # noqa: BLE001  quota etc.: try again next run
+            if "409" in str(e) or "already exists" in str(e):  # it's in the playlist already: done
+                s["done"].append(x["id"]); continue
             log(f"  ! playlist step failed: {str(e)[:200]}")
     if not a.dry:
         STATE.parent.mkdir(parents=True, exist_ok=True)

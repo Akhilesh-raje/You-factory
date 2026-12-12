@@ -222,7 +222,9 @@ def main():
         done_f.write_text(json.dumps(done, indent=1))
         print(f"  -> published Instagram Reel {media_id} {link}")
         if i != todo[-1][0]:
-            time.sleep(30)  # brief spacing between back-to-back container creations
+            # 6 posts in 10 minutes looked like a bot: Instagram blocked API access on 12 Dec.
+            # Space posts out like a person would (default 8 min; runner time is free).
+            time.sleep(int(os.environ.get("IG_GAP_SECONDS") or 480))
     if failures:
         print(f"posted {len(todo) - len(failures)}/{len(todo)} Shorts; failed: {', '.join(failures)} (will retry next run)")
     extras(a, man, shorts, account, full_caption, done, done_f)
@@ -231,6 +233,8 @@ def main():
 def extras(a, man, shorts, account, caption, done, done_f):
     """A swipeable fact carousel in the feed and a Story announcing the video. Either failing is logged
     and retried on the next run; it never affects the Reels."""
+    if not a.dry:
+        time.sleep(int(os.environ.get("IG_GAP_SECONDS") or 480))
     cards = [ROOT / c for c in man.get("carousel", []) if (ROOT / c).exists()]
     if len(cards) >= 2 and not done.get("carousel"):
         print(f"POST carousel ({len(cards)} cards)")
@@ -242,6 +246,7 @@ def extras(a, man, shorts, account, caption, done, done_f):
                 done["carousel"] = mid
                 done_f.write_text(json.dumps(done, indent=1))
                 print(f"  -> published carousel {mid}")
+                time.sleep(int(os.environ.get("IG_GAP_SECONDS") or 480))
             except Exception as e:  # noqa: BLE001
                 print(f"  ! carousel failed: {str(e)[:300]}")
             finally:

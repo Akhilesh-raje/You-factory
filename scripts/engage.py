@@ -180,6 +180,9 @@ def instagram_side(s, dry):
         me = ig("GET", acct, fields="id,username")
         media = ig("GET", f"{acct}/media", fields="id,caption,timestamp", limit=15).get("data", [])
     except RuntimeError as e:
+        if "API access blocked" in str(e):
+            log("::warning::Instagram says 'API access blocked'. Open the Instagram app > Settings > Account status "
+                "(and developers.facebook.com > your app > Alerts) to see why; posting resumes once it's lifted.")
         log(f"instagram: skipped ({e})"); return
     todo = []
     for m in media:
