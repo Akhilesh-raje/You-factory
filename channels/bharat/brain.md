@@ -36,3 +36,12 @@ Meera - warm, curious, a little filmy; a smart elder sister telling a gripping s
 ## Rhythm
 A new state or union territory every video, in a shuffled order, until each has 10 videos; then it starts again.
 News explainers are paused for now. Each state's videos form its own playlist.
+
+## Voice and delivery (owner's standing instruction - always)
+- Sound like a real Indian woman telling a story, not a newsreader or a machine: natural spoken Hindi with an Indian
+  accent, the everyday Hindi-English mix people actually speak, never stiff shuddh Hindi.
+- Emotional depth: wonder at the surprising parts, a lowered, slower voice for tragedy and loss, rising energy for
+  battles and chases, warmth when talking to the viewer. Write the script so these moments are obvious from the words
+  and punctuation ("...", "!", "?"), so the voice can perform them.
+- Short spoken sentences, real pauses, contractions of speech ("बात ये है कि...", "सोचिए ज़रा..."). Never read like a
+  Wikipedia article.
