@@ -149,6 +149,8 @@ jobs:
         run: .venv-tts/bin/python factory/thumbnail.py ${{ steps.ep.outputs.name }}
       - name: 4 Voice + render (resumable, retries stuck chunks)
         run: |
+          # this channel's name/handle on the videos (src/brand.json is read by the Shorts template)
+          .venv-tts/bin/python -c "import sys,json;sys.path.insert(0,'factory');import common as c;json.dump({'channel':c.CFG['channel'],'handle':c.CFG.get('handle','')},open('src/brand.json','w'),ensure_ascii=False)"
           N=${{ steps.ep.outputs.name }}
           # every Short the writer produced (normally 4; fewer if a weak fallback model wrote fewer)
           SH=$(ls episode/vshorts/ | grep -E "^$N-s[0-9]+\.json$" | sed 's/\.json$//' | paste -sd, -)
