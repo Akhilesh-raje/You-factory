@@ -74,6 +74,33 @@ if ENGINE == "kokoro":
         wav, sr = sf.read(str(ROOT / "public" / "audio" / n / "scene-0.mp3"))
         save(n, wav, sr, t0, ch, "kokoro", v)
 
+elif ENGINE == "childvoice":
+    # A child's voice differs from an adult's in two separate ways: higher pitch (F0) AND a shorter vocal tract
+    # (formants higher). Plain pitch-shifting moves both together and sounds like a chipmunk; the WORLD vocoder
+    # lets us move them independently and moderately, which sounds like a soft young girl instead.
+    import numpy as np, soundfile as sf, pyworld as pw
+    from scipy.interpolate import interp1d
+    def childify(x, sr, f0_ratio, formant):
+        x = x.astype(np.float64)
+        f0, sp, ap = pw.wav2world(x, sr)
+        f0 = f0 * f0_ratio
+        bins = sp.shape[1]; k = np.arange(bins); src = np.clip(k / formant, 0, bins - 1)
+        sp2 = interp1d(k, sp, axis=1)(src); ap2 = interp1d(k, ap, axis=1)(src)
+        y = pw.synthesize(f0, np.ascontiguousarray(sp2), np.ascontiguousarray(ap2), sr)
+        return y.astype("float32")
+    (ROOT / "episode").mkdir(exist_ok=True)
+    for v, sp_ in (("af_sky", 0.92), ("af_nicole", 0.95), ("af_bella", 0.92), ("af_kore", 0.92)):
+        n = f"aud-kids-kokoro-{v}-src"
+        json.dump({"title": n, "localVoice": v, "localSpeed": sp_, "languageCode": "en-US", "scenes": [{"narration": SCRIPTS["kids"]}]},
+                  open(ROOT / "episode" / f"{n}.json", "w"), ensure_ascii=False)
+        subprocess.run([sys.executable, "scripts/tts_local.py", f"episode/{n}.json"], cwd=ROOT, check=True, capture_output=True)
+        wav, sr = sf.read(str(ROOT / "public" / "audio" / n / "scene-0.mp3"))
+        if wav.ndim > 1:
+            wav = wav.mean(1)
+        for tag, r, fm in (("softgirl", 1.32, 1.10), ("child", 1.45, 1.17)):
+            t0 = time.time()
+            save(f"aud-kids-world-{v}-{tag}", childify(wav, sr, r, fm), sr, t0, "kids", "kokoro+world", f"{v}-{tag}")
+
 elif ENGINE == "chatterbox":
     import torch, numpy as np
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS

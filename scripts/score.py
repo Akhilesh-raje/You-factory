@@ -499,8 +499,149 @@ STYLES = {"deep": deep, "orchestral": orchestral, "hybrid": hybrid, "hindi": hin
           "hindi_santoor": hindi_santoor, "kids_marimba": kids_marimba, "kids_storybook": kids_storybook, "kids_clayband": kids_clayband}
 
 
-def make(seconds, seed=0, style="deep"):
-    return STYLES[style](seconds, seed)
+# ---------------------------------------------------------------- Mini Polo: dance grooves (bouncy but soft)
+def _kick(S, t, vel=0.6):
+    n = int(0.3 * SR); tt = np.arange(n) / SR
+    x = np.sin(2 * np.pi * np.cumsum(48 + 70 * np.exp(-tt / 0.03)) / SR) * np.exp(-tt / 0.13) * vel
+    S.put(x.astype(np.float32) * np.minimum(1, tt / 0.002), t, 0.0, 0.9)
+
+
+def _clap(S, t, vel=0.3, pan=0.0):  # a soft "pat" clap: band-limited, no sharp crack
+    n = int(0.25 * SR); tt = np.arange(n) / SR
+    x = lp(hp(S.rng.standard_normal(n), 700), 2800) * (np.exp(-tt / 0.06) + 0.5 * np.exp(-np.maximum(0, tt - 0.012) / 0.05) * (tt > 0.012))
+    S.put((x * vel).astype(np.float32), t, pan, 0.5)
+
+
+def _shaker(S, t, vel=0.1, pan=0.25):
+    n = int(0.09 * SR); tt = np.arange(n) / SR
+    x = lp(hp(S.rng.standard_normal(n), 2500), 5000) * np.sin(np.pi * tt / tt[-1]) * vel
+    S.put(x.astype(np.float32), t, pan, 0.5)
+
+
+def _bass(S, f, t, dur, vel=0.6):
+    n = int((dur + 0.05) * SR); tt = np.arange(n) / SR
+    x = (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(4 * np.pi * f * tt)) * env_ar(n, 0.01, 0.06) * vel
+    S.put(lp(x.astype(np.float32), 900), t, 0.0, 0.7)
+
+
+def _kalimba(S, f, t, vel=0.4, pan=0.0):
+    n = int(1.0 * SR); tt = np.arange(n) / SR
+    x = (np.sin(2 * np.pi * f * tt) * np.exp(-tt * 4.5) + 0.18 * np.sin(2 * np.pi * f * 5.4 * tt) * np.exp(-tt * 14)) * vel
+    S.put(lp((x * np.minimum(1, tt / 0.003)).astype(np.float32), 2600), t, pan, 0.55)
+
+
+DANCE_PROG = [["C3", "E4", "G4", "C5"], ["A2", "C4", "E4", "A4"], ["F2", "C4", "F4", "A4"], ["G2", "D4", "G4", "B4"]]
+DANCE_HOOK = [  # call ... and response, so it never repeats bar-for-bar
+    [("G4", 0.5), ("G4", 0.5), ("A4", 0.5), ("G4", 0.5), ("E4", 1.0), ("C4", 1.0)],
+    [("D4", 0.5), ("E4", 0.5), ("G4", 0.5), ("E4", 0.5), ("D4", 2.0)],
+    [("G4", 0.5), ("G4", 0.5), ("A4", 0.5), ("C5", 0.5), ("A4", 1.0), ("G4", 1.0)],
+    [("E4", 0.5), ("D4", 0.5), ("C4", 0.5), ("D4", 0.5), ("C4", 2.0)],
+]
+
+
+def _dance(sec, seed, bpm, groove, lead_fn, swing=0.0):
+    S = Score(sec, seed)
+    beat = 60 / bpm
+    bars = int(sec / (4 * beat))
+    for bar in range(bars):
+        t0 = bar * 4 * beat
+        ch = DANCE_PROG[bar % 4] if bar < bars - 1 else DANCE_PROG[0]
+        section = "intro" if bar < 2 else ("break" if bars > 10 and bar in (bars // 2, bars // 2 + 1) else ("end" if bar >= bars - 1 else "groove"))
+        for k, nm in enumerate(ch[1:]):  # soft pad, always
+            S.pad(hz(note(nm) - 12), t0, beat * 4 + 1.0, 0.07, bright=0.4, pan=(-0.3, 0, 0.3)[k], voices=2)
+        groove(S, t0, beat, bar, ch, section, swing)
+        if section in ("groove", "break") and bar >= 2:
+            hook = DANCE_HOOK[(bar - 2) % 4]
+            tt = t0
+            for nm, d in hook:
+                lead_fn(S, hz(note(nm)), tt + (swing * beat * 0.5 if round((tt - t0) / beat * 2) % 2 else 0), d * beat)
+                tt += d * beat
+    _kalimba(S, hz(note("C5")), (bars - 1) * 4 * beat, 0.45)
+    return S.finish(0.18, 1.4)
+
+
+def _off(beat, k, swing):  # 8th-note position with optional swing
+    return k * beat / 2 + (swing * beat / 2 if k % 2 else 0)
+
+
+def kids_disco(sec, seed):
+    """D1 clay disco: soft four-on-the-floor, offbeat bass, kalimba stabs, gentle claps (118 bpm)"""
+    def groove(S, t0, beat, bar, ch, sec_, sw):
+        root = hz(note(ch[0]))
+        for b in range(4):
+            if sec_ != "break":
+                _kick(S, t0 + b * beat, 0.5 if sec_ == "groove" else 0.3)
+            if sec_ != "intro":
+                _bass(S, root * (2 if b % 2 else 1), t0 + b * beat + beat / 2, beat * 0.4, 0.5)
+            if b in (1, 3) and sec_ == "groove":
+                _clap(S, t0 + b * beat + S.rng.normal(0, 0.004), 0.25)
+            _shaker(S, t0 + b * beat + beat / 2, 0.08)
+        if sec_ != "end":
+            for k in (3, 6):
+                for nm in ch[1:]:
+                    _kalimba(S, hz(note(nm)), t0 + _off(beat, k, sw), 0.2, 0.2)
+    return _dance(sec, seed, 118, groove, lambda S, f, t, d: _woodwind(S, f, t, d * 0.85, 0.42, 0.1, odd=False))
+
+
+def kids_jungle(sec, seed):
+    """D2 jungle shuffle: swung hand drums, marimba bass and riffs, pat-claps (110 bpm)"""
+    def groove(S, t0, beat, bar, ch, sec_, sw):
+        root = hz(note(ch[0]))
+        for k in range(8):
+            t = t0 + _off(beat, k, sw)
+            if k in (0, 3, 4) and sec_ != "break":
+                S.handdrum(t + S.rng.normal(0, 0.006), 0.5 if k != 3 else 0.35, True)
+            if k in (2, 6) and sec_ == "groove":
+                S.handdrum(t, 0.3, False)
+            if k % 2 and sec_ != "intro":
+                _shaker(S, t, 0.07)
+        if sec_ != "intro":
+            for k, mult in ((0, 1), (3, 1.5), (4, 2), (6, 1.5)):
+                _marimba(S, root * mult, t0 + _off(beat, k, sw), 0.45, -0.1)
+        if sec_ == "groove":
+            _clap(S, t0 + beat, 0.18); _clap(S, t0 + 3 * beat, 0.18)
+    return _dance(sec, seed, 110, groove, lambda S, f, t, d: _marimba(S, f, t, 0.5, 0.15), swing=0.32)
+
+
+def kids_bubble(sec, seed):
+    """D3 bubble pop: a light bouncy 'dembow-ish' skip, round bass, kalimba melody (100 bpm)"""
+    def groove(S, t0, beat, bar, ch, sec_, sw):
+        root = hz(note(ch[0]))
+        for b in range(4):
+            if sec_ != "break":
+                _kick(S, t0 + b * beat, 0.42)
+            if sec_ == "groove":
+                _clap(S, t0 + b * beat + beat * 0.75, 0.14, -0.15)   # the skip
+                if b % 2:
+                    _clap(S, t0 + b * beat + beat * 0.5, 0.12, 0.15)
+            if sec_ != "intro":
+                _bass(S, root, t0 + b * beat, beat * 0.7, 0.45)
+            _shaker(S, t0 + b * beat + beat / 2, 0.06)
+    return _dance(sec, seed, 100, groove, lambda S, f, t, d: _kalimba(S, f * 2, t, 0.5, 0.1))
+
+
+STYLES.update({"kids_disco": kids_disco, "kids_jungle": kids_jungle, "kids_bubble": kids_bubble})
+
+
+def make(seconds, seed=0, style="deep", start=None):
+    """start: begin from somewhere inside the piece (seconds), not always from its opening,
+    so videos don't all open the same way. None = from the top. A short fade-in hides the cut."""
+    if not start:
+        return STYLES[style](seconds, seed)
+    full = STYLES[style](seconds + start, seed)
+    n = int(seconds * SR)
+    out = full[int(start * SR):int(start * SR) + n].copy()
+    if len(out) < n:
+        out = np.concatenate([out, np.zeros((n - len(out), 2), np.float32)])
+    fi = int(1.2 * SR)
+    out[:fi] *= np.linspace(0, 1, fi)[:, None] ** 1.5
+    return out
+
+
+def start_for(style, seconds, seed):
+    """a different entry point per video: somewhere in the development or the revelation"""
+    rng = np.random.default_rng(seed + 991)
+    return float(rng.uniform(0.25, 0.6) * seconds)
 
 
 if __name__ == "__main__":
