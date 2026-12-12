@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 300
     env:
-      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_SECRET: ${{ secrets.HF_TOKEN }}
       PIP_DISABLE_PIP_VERSION_CHECK: "1"
     steps:
       - uses: actions/checkout@v4
@@ -34,7 +34,7 @@ jobs:
         continue-on-error: true
         run: |
           python -m venv /tmp/vi && /tmp/vi/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          /tmp/vi/bin/pip install -q 'coqui-tts' soundfile
+          /tmp/vi/bin/pip install -q 'coqui-tts[codec]' soundfile
           mkdir -p /tmp/indictts && cd /tmp/indictts
           curl -sSL -o hi.zip https://github.com/AI4Bharat/Indic-TTS/releases/download/v1-checkpoints-release/hi.zip && unzip -q hi.zip && find . -maxdepth 3 | head -20
           cd - && timeout 30m /tmp/vi/bin/python scripts/audition.py indictts aud
@@ -50,12 +50,14 @@ jobs:
         run: |
           python -m venv /tmp/vp && /tmp/vp/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           /tmp/vp/bin/pip install -q git+https://github.com/huggingface/parler-tts.git soundfile
-          /tmp/vp/bin/pip uninstall -y -q torchaudio || true   # a CUDA build gets pulled in; parler doesn't need it
+          /tmp/vp/bin/pip install -q --force-reinstall torch torchaudio --index-url https://download.pytorch.org/whl/cpu  # matching CPU pair
+          [ -n "$HF_SECRET" ] && export HF_TOKEN="$HF_SECRET"
           timeout 60m /tmp/vp/bin/python scripts/audition.py parler aud
       - name: Bodhan Indic-Speak (3B, Indic Open Model License)
         continue-on-error: true
         run: |
-          if [ -z "$HF_TOKEN" ]; then echo "skipped: gated model, needs HF_TOKEN"; exit 0; fi
+          if [ -z "$HF_SECRET" ]; then echo "skipped: gated model, needs HF_TOKEN"; exit 0; fi
+          export HF_TOKEN="$HF_SECRET"
           python -m venv /tmp/vs && /tmp/vs/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           /tmp/vs/bin/pip install -q "transformers>=5" snac soundfile huggingface_hub accelerate
           timeout 80m /tmp/vs/bin/python scripts/audition.py indicspeak aud
