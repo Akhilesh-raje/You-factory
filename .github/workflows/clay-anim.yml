@@ -25,10 +25,8 @@ jobs:
           mkdir -p /tmp/blender && tar -xf /tmp/b.tar.xz -C /tmp/blender --strip-components=1
       - name: Render
         if: inputs.mode == 'full' || matrix.chunk == 0
-        env:
-          CLAY_START: ${{ matrix.chunk * 100 + 1 }}
-          CLAY_END: ${{ matrix.chunk * 100 + 100 }}
         run: |
+          export CLAY_START=$(( ${{ matrix.chunk }} * 100 + 1 )) CLAY_END=$(( ${{ matrix.chunk }} * 100 + 100 ))
           mkdir -p out/clay; START=$(date +%s)
           /tmp/blender/blender -b --python scripts/clay_scene.py -- out/clay "${{ inputs.mode }}" 2>&1 | grep -E "^still|Traceback|Error" | tail -50
           echo "chunk ${{ matrix.chunk }}: $(ls out/clay | wc -l) images, $(( $(date +%s) - START )) s" | tee out/clay/timing-${{ matrix.chunk }}.txt
