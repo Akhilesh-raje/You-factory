@@ -49,7 +49,13 @@ print(f"Kokoro TTS device: {_device}" + (f" ({torch.cuda.get_device_name(0)})" i
 SARVAM = voice.startswith("sarvam:") and bool(os.environ.get("SARVAM_API_KEY"))
 if voice.startswith("sarvam:") and not SARVAM:
     print("SARVAM_API_KEY not set - using the free Kokoro fallback voice", flush=True)
-KOKORO_VOICE = script.get("localVoiceFallback", "af_heart") if voice.startswith("sarvam:") else voice
+# "chatterbox:<lang>" = Chatterbox Multilingual (free, MIT, expressive), run in its own virtualenv
+# (CHATTERBOX_PY = that venv's python). Voiced in one batch before the scenes are assembled; any group it
+# could not voice falls back to the Kokoro voice in "localVoiceFallback".
+CHATTER = voice.startswith("chatterbox:") and bool(os.environ.get("CHATTERBOX_PY"))
+if voice.startswith("chatterbox:") and not CHATTER:
+    print("CHATTERBOX_PY not set - using the free Kokoro fallback voice", flush=True)
+KOKORO_VOICE = script.get("localVoiceFallback", "af_heart") if voice.startswith(("sarvam:", "chatterbox:")) else voice
 _pipe = None
 
 
@@ -212,6 +218,12 @@ def speakable(text):
     sentence instead of being read as isolated digit blocks."""
     if not str(script.get("languageCode", "")).startswith("hi"):
         return text
+    try:  # the fuller normaliser (ordinals, units, money, lakh/crore, Devanagari digits)
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from hindi_norm import speak_hi
+        return speak_hi(text)
+    except Exception:  # noqa: BLE001
+        pass
     def num(m):
         raw = m.group(0)
         if "." in raw:
@@ -223,6 +235,50 @@ def speakable(text):
         return hindi_number(v) if v < 10**9 else raw
     text = re.sub(r"(?<![\w.])\d{1,3}(?:,\d{2,3})+(?:\.\d+)?|(?<![\w.])\d+(?:\.\d+)?", num, text)
     return text.replace("%", " प्रतिशत")
+
+CB_DIR = outdir / "cb"
+
+
+def cb_key(text):
+    return f"{zlib.crc32(text.encode('utf-8')):08x}"
+
+
+if CHATTER:
+    try:
+        jobs, seen = [], set()
+        for i, s in enumerate(script["scenes"]):
+            text = (s.get("narration") or "").strip()
+            for group, _g, _sp in (phrase_groups(text, i) if text else []):
+                sp_ = speakable(group); k = cb_key(sp_)
+                if k not in seen:
+                    seen.add(k); jobs.append({"key": k, "text": sp_, "lang": voice.split(":", 1)[1] or "hi"})
+        CB_DIR.mkdir(parents=True, exist_ok=True)
+        ref = ROOT / str(script.get("voiceReference") or f"channels/{_CH}/voice_ref.wav")
+        if not ref.exists():  # the reference timbre: our own Kokoro voice, never a real person
+            ref_text = script.get("voiceReferenceText") or "राजस्थान के जैसलमेर में एक गांव है जिसका नाम है कुलधरा। आज हम उसका राज़ जानेंगे।"
+            ref_wav = np.concatenate([np.asarray(r.audio, np.float32) if not hasattr(r.audio, "cpu") else r.audio.cpu().numpy()
+                                      for r in pipe(ref_text, speed=1.0, split_pattern=None)])
+            ref = CB_DIR / "ref.wav"; sf.write(ref, ref_wav, SR)
+        (CB_DIR / "jobs.json").write_text(json.dumps(jobs, ensure_ascii=False), encoding="utf-8")
+        subprocess.run([os.environ["CHATTERBOX_PY"], str(ROOT / "scripts" / "tts_chatterbox.py"), str(CB_DIR / "jobs.json"), str(CB_DIR), str(ref)],
+                       check=True, timeout=int(os.environ.get("CHATTERBOX_TIMEOUT", 3 * 3600)),
+                       env={**os.environ, **({"HF_HOME": os.environ["CB_HF_HOME"]} if os.environ.get("CB_HF_HOME") else {})})
+    except Exception as e:  # noqa: BLE001  never lose a video over the voice
+        print(f"  ! Chatterbox batch failed ({str(e)[:200]}) - groups without audio use Kokoro {KOKORO_VOICE}", flush=True)
+
+
+def cb_audio(spoken):
+    f = CB_DIR / f"{cb_key(spoken)}.wav"
+    if not (CHATTER and f.exists()):
+        return None
+    wav, sr = sf.read(f, dtype="float32")
+    if wav.ndim > 1:
+        wav = wav.mean(axis=1)
+    if sr != SR:
+        x = np.linspace(0, len(wav) - 1, int(len(wav) * SR / sr))
+        wav = np.interp(x, np.arange(len(wav)), wav).astype(np.float32)
+    return wav
+
 
 scenes, total = [], 0.0
 for i, s in enumerate(script["scenes"]):
@@ -236,14 +292,17 @@ for i, s in enumerate(script["scenes"]):
         cur = None
         t0, n0 = t, len(words)
         spoken = speakable(group)  # numbers -> words etc., for the voice only (captions keep the digits)
-        if SARVAM:
+        cbw = cb_audio(spoken)
+        if cbw is not None:
+            seg = trim(cbw); audio.append(seg); t += len(seg) / SR
+        elif SARVAM:
             try:
                 seg = trim(sarvam(spoken, sp))
                 audio.append(seg); t += len(seg) / SR
             except Exception as e:  # noqa: BLE001  switch the rest of the video to the free voice
                 print(f"  ! {e} - switching to the free Kokoro voice {KOKORO_VOICE}", flush=True)
                 SARVAM = False
-        if not SARVAM:
+        if not SARVAM and cbw is None:
             parts = [r for r in pipe(spoken, speed=sp, split_pattern=None)]
             for k, r in enumerate(parts):
                 seg = r.audio.cpu().numpy() if hasattr(r.audio, "cpu") else np.asarray(r.audio, np.float32)

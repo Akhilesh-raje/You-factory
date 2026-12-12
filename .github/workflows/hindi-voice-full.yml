@@ -1,0 +1,81 @@
+# Full-length dress rehearsal of the Polo Hindi voice: a real past episode voiced end-to-end with
+# Chatterbox through the production engine (tts_local.py), timed, first 2 minutes mixed with the
+# santoor score -> previews branch. Nothing is published.
+name: hindi-voice-full
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: "episode json", default: "episode/bharat-ep20261212r24.json" }
+permissions: { contents: write }
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env: { CHANNEL: bharat }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: |
+            3.11
+            3.12
+      - uses: actions/cache@v4
+        with:
+          path: |
+            .venv-tts
+            ~/.cache/huggingface
+          key: tts-v3-cpu-${{ runner.os }}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            .venv-cb
+            .cache-cb
+          key: chatterbox-v1-cpu-${{ runner.os }}
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          [ -x .venv-tts/bin/python ] || python3.12 -m venv .venv-tts
+          .venv-tts/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy scipy \
+            'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
+          if [ ! -x .venv-cb/bin/python ]; then
+            python3.11 -m venv .venv-cb
+            .venv-cb/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+            .venv-cb/bin/pip install -q chatterbox-tts soundfile
+          fi
+          echo "CHATTERBOX_PY=$PWD/.venv-cb/bin/python" >> "$GITHUB_ENV"; echo "CB_HF_HOME=$PWD/.cache-cb" >> "$GITHUB_ENV"
+      - name: Voice the whole episode (production engine)
+        run: |
+          START=$(date +%s)
+          .venv-tts/bin/python scripts/tts_local.py "${{ inputs.episode }}" --voice chatterbox:hi 2>&1 | grep -vE "Sampling|it/s" | tail -60
+          echo "WALL=$(( $(date +%s) - START ))" | tee -a "$GITHUB_ENV"
+      - name: Preview (first ~2 min with the santoor score)
+        run: |
+          N=$(python3 -c "import json;print(json.load(open('${{ inputs.episode }}'))['title'] if False else __import__('pathlib').Path('${{ inputs.episode }}').stem)")
+          ls public/audio/$N/*.mp3 | sort -V > list.txt
+          : > concat.txt; for f in $(cat list.txt); do echo "file '$PWD/$f'" >> concat.txt; done
+          ffmpeg -v error -y -f concat -safe 0 -i concat.txt -ar 48000 -ac 1 full-voice.wav
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 full-voice.wav)
+          echo "audio ${D}s voiced in ${WALL}s" | tee timing.txt
+          ffmpeg -v error -y -i full-voice.wav -t 125 voice2.wav
+          .venv-tts/bin/python - <<'PY'
+          import sys, numpy as np, soundfile as sf
+          sys.path.insert(0, "scripts"); import score
+          v, sr = sf.read("voice2.wav", dtype="float32")
+          style, m = score.for_channel("bharat", len(v) / sr + 3, 7)
+          n = len(v); m = m[:n]
+          win = int(0.35 * sr); c = np.cumsum(np.concatenate([[0.0], np.abs(v)])); e = (c[win:] - c[:-win]) / win
+          e = np.concatenate([e, np.zeros(n - len(e))]); act = np.clip(e / 0.04, 0, 1)
+          k = int(0.4 * sr); c2 = np.cumsum(np.concatenate([[0.0], act])); act = np.concatenate([(c2[k:] - c2[:-k]) / k, np.zeros(k)])[:n]
+          out = m * (0.17 - 0.11 * act)[:, None] + v[:, None]
+          sf.write("preview.wav", out / max(1, np.abs(out).max() / 0.97), sr); print("music", style)
+          PY
+          ffmpeg -v error -y -i preview.wav -b:a 160k polo-hindi-chatterbox-full-preview.mp3
+      - name: Push to the previews branch
+        if: always()
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv
+          cp polo-hindi-chatterbox-full-preview.mp3 timing.txt pv/ 2>/dev/null || true
+          cd pv && git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "hindi chatterbox full test" && git push -q origin previews || echo "nothing new"

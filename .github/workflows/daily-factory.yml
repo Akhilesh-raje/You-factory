@@ -104,7 +104,10 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
+        with:
+          python-version: |
+            3.11
+            3.12
       - uses: actions/cache@v4
         with:
           path: |
@@ -112,6 +115,13 @@ jobs:
             ~/.cache/huggingface
             ~/.cache/remotion
           key: tts-v3-cpu-${{ runner.os }}
+      - uses: actions/cache@v4
+        if: env.CHANNEL == 'bharat'
+        with:
+          path: |
+            .venv-cb
+            .cache-cb
+          key: chatterbox-v1-cpu-${{ runner.os }}
       - name: Install
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-noto-color-emoji fonts-noto-core
@@ -123,6 +133,17 @@ jobs:
           .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy scipy pillow google-api-python-client google-auth-oauthlib \
             'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
           sh scripts/get_bluemarble.sh
+      - name: Chatterbox voice (Polo Hindi - free, MIT; Kokoro stays as the fallback)
+        if: env.CHANNEL == 'bharat'
+        continue-on-error: true
+        run: |
+          if [ ! -x .venv-cb/bin/python ]; then
+            python3.11 -m venv .venv-cb
+            .venv-cb/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+            .venv-cb/bin/pip install -q chatterbox-tts soundfile
+          fi
+          .venv-cb/bin/python -c "import chatterbox.mtl_tts" && {
+            echo "CHATTERBOX_PY=$PWD/.venv-cb/bin/python" >> "$GITHUB_ENV"; echo "CB_HF_HOME=$PWD/.cache-cb" >> "$GITHUB_ENV"; }
       - name: Channel settings
         # the channel's audience time zone (posting times, US night/Indian night rules) and its fonts
         run: |
