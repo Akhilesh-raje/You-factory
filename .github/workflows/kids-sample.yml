@@ -1,0 +1,57 @@
+# Render a kids lesson sample (pencil animation) to the "previews" branch for review. Nothing is published.
+name: kids-sample
+on:
+  workflow_dispatch:
+    inputs:
+      lesson: { description: "lesson file", required: false, default: "kids/sample_a.json" }
+
+permissions: { contents: write }
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with:
+          path: |
+            .venv-tts
+            ~/.cache/huggingface
+            ~/.cache/remotion
+          key: tts-v3-cpu-${{ runner.os }}
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          npm install --no-audit --no-fund >/dev/null
+          [ -x .venv-tts/bin/python ] || python3.12 -m venv .venv-tts
+          .venv-tts/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy \
+            'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
+      - name: Voice + timeline
+        run: .venv-tts/bin/python scripts/kids_build.py "${{ inputs.lesson }}"
+      - name: Render (pencil animation)
+        run: |
+          mkdir -p out
+          npx remotion render KidsLesson out/kids-raw.mp4 --concurrency=4 --image-format=jpeg --jpeg-quality=90 --log=error
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/kids-raw.mp4)
+          .venv-tts/bin/python scripts/music.py out/kids-music.wav "$D" kids happy
+          ffmpeg -v error -y -i out/kids-raw.mp4 -i out/kids-music.wav -filter_complex \
+            "[0:a]asplit=2[v][sc];[1:a]volume=0.32[m];[m][sc]sidechaincompress=threshold=0.02:ratio=5:attack=30:release=400[md];[v][md]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5[a]" \
+            -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 160k out/kids-final.mp4
+          ffmpeg -v error -y -i out/kids-final.mp4 -vf scale=960:-2 -c:v libx264 -preset veryfast -crf 28 -c:a aac -b:a 96k out/kids-sample-small.mp4
+          for t in 2 8 15 23 30 38 45; do ffmpeg -v error -y -ss $t -i out/kids-final.mp4 -frames:v 1 -vf scale=640:-2 out/f$t.jpg || true; done
+          ffmpeg -v error -y -i out/f2.jpg -i out/f8.jpg -i out/f15.jpg -filter_complex "[0][1][2]hstack=3" out/kids-sheet-1.jpg
+          ffmpeg -v error -y -i out/f23.jpg -i out/f30.jpg -i out/f38.jpg -filter_complex "[0][1][2]hstack=3" out/kids-sheet-2.jpg || true
+          ls -la out
+      - name: Push to the previews branch
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv
+          cp out/kids-sample-small.mp4 out/kids-sheet-*.jpg pv/
+          cd pv && git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "kids sample" && git push -q origin previews

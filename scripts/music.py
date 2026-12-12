@@ -26,6 +26,14 @@ PROGRESSIONS = [
 ]
 
 
+# bright major-key progressions for the kids channel (mood="happy")
+HAPPY = [
+    [["C", "E", "G"], ["G", "B", "D"], ["A", "C", "E"], ["F", "A", "C"]],   # I  V  vi IV
+    [["C", "E", "G"], ["F", "A", "C"], ["G", "B", "D"], ["C", "E", "G"]],   # I  IV V  I
+    [["F", "A", "C"], ["G", "B", "D"], ["C", "E", "G"], ["A", "C", "E"]],   # IV V  I  vi
+]
+
+
 def hz(name, octave):
     return A4 * 2 ** ((NOTE[name] - 9) / 12 + (octave - 4))
 
@@ -71,17 +79,18 @@ def space(x, taps=((0.19, 0.32), (0.31, 0.22), (0.47, 0.14), (0.71, 0.08))):
     return out
 
 
-def signature(buf, at, octave=5, vol=0.55, shift=0):
-    for i, (n, o) in enumerate((("A", 0), ("C", 1), ("E", 1), ("A", 1))):
+def signature(buf, at, octave=5, vol=0.55, shift=0, notes=(("A", 0), ("C", 1), ("E", 1), ("A", 1))):
+    for i, (n, o) in enumerate(notes):
         name = list(NOTE)[(NOTE[n] + shift) % 12]
         add(buf, bell(hz(name, octave + o)) * vol, at + i * 0.21)
 
 
-def make(seconds, seed=0):
+def make(seconds, seed=0, mood="cinematic"):
     rng = np.random.default_rng(seed)
-    prog = PROGRESSIONS[seed % len(PROGRESSIONS)]
+    happy = mood == "happy"
+    prog = (HAPPY if happy else PROGRESSIONS)[seed % len(HAPPY if happy else PROGRESSIONS)]
     shift = int(rng.choice([0, 2, -2, 3, -3]))  # key per video, within a pleasant range
-    bpm = float(rng.choice([72, 76, 80, 84]))
+    bpm = float(rng.choice([104, 108, 112]) if happy else rng.choice([72, 76, 80, 84]))
     bar = 4 * 60 / bpm
     n = int(seconds * SR) + SR
     pad, arp, bass, sig = (np.zeros(n, np.float32) for _ in range(4))
@@ -108,8 +117,9 @@ def make(seconds, seed=0):
         t += bar
         b += 1
 
-    signature(sig, 0.25, shift=shift)
-    signature(sig, max(seconds - 3.2, 0.5), shift=shift, vol=0.45)
+    motif = (("C", 0), ("E", 0), ("G", 0), ("C", 1)) if happy else (("A", 0), ("C", 1), ("E", 1), ("A", 1))
+    signature(sig, 0.25, shift=shift, notes=motif)
+    signature(sig, max(seconds - 3.2, 0.5), shift=shift, vol=0.45, notes=motif)
     mix = space(pad) * 0.9 + space(arp) * 0.8 + bass * 0.55 + space(sig, ((0.23, 0.4), (0.46, 0.25), (0.69, 0.14))) * 0.9
     # gentle swell in and out
     f_in, f_out = int(1.5 * SR), int(3.0 * SR)
@@ -132,5 +142,6 @@ if __name__ == "__main__":
     import soundfile as sf
     out, secs = sys.argv[1], float(sys.argv[2])
     seed = int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3].isdigit() else seed_for(sys.argv[3] if len(sys.argv) > 3 else out)
-    sf.write(out, make(secs, seed), SR)
+    mood = sys.argv[4] if len(sys.argv) > 4 else "cinematic"
+    sf.write(out, make(secs, seed, mood), SR)
     print(f"music: {secs:.1f}s -> {out}")
