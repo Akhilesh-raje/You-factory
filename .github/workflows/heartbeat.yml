@@ -1,0 +1,55 @@
+# The heartbeat: a reliable clock for the whole factory.
+# GitHub's cron scheduler barely fired on this repo (1 of ~6 factory runs and 1 of ~14 engage runs
+# in 43 h on 11-12 Dec), so this job stays awake for ~5.5 h, checks every 10 minutes what is due,
+# starts it, then starts the next heartbeat before it ends. Public repo = free runner minutes.
+#   - daily-factory: during each video slot (11:00-14:00 and 19:00-22:00 New York) if no factory run
+#     started in the last 2 h. The factory's own gate still enforces the daily cap and slot gap.
+#   - engage: when its last run started more than 3 h ago.
+# The cron lines below only (re)start the heartbeat if the chain ever breaks; a second heartbeat
+# can't run alongside (concurrency group).
+name: heartbeat
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */2 * * *"
+
+concurrency: { group: heartbeat, cancel-in-progress: false }
+permissions: { actions: write, contents: read }
+
+jobs:
+  beat:
+    if: vars.PAUSED != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      R: ${{ github.repository }}
+    steps:
+      - name: Keep time for ~5.5 hours
+        run: |
+          set +e
+          last_started() {  # minutes since the newest run of a workflow was created (9999 if none)
+            t=$(gh run list -R "$R" -w "$1" -L 1 --json createdAt --jq '.[0].createdAt // empty')
+            [ -z "$t" ] && { echo 9999; return; }
+            echo $(( ( $(date -u +%s) - $(date -u -d "$t" +%s) ) / 60 ))
+          }
+          END=$(( $(date +%s) + 325*60 ))
+          while [ "$(date +%s)" -lt "$END" ]; do
+            H=$(TZ="${{ vars.AUDIENCE_TZ || 'America/New_York' }}" date +%H | sed 's/^0//')
+            if { [ "$H" -ge 11 ] && [ "$H" -lt 14 ]; } || { [ "$H" -ge 19 ] && [ "$H" -lt 22 ]; }; then
+              m=$(last_started daily-factory.yml)
+              if [ "$m" -ge 120 ]; then
+                echo "$(date -u +%H:%M) video slot open, last factory run ${m} min ago -> starting it"
+                gh workflow run daily-factory.yml -R "$R" --ref main
+              fi
+            fi
+            m=$(last_started engage.yml)
+            if [ "$m" -ge 180 ]; then
+              echo "$(date -u +%H:%M) engage last ran ${m} min ago -> starting it"
+              gh workflow run engage.yml -R "$R" --ref main
+            fi
+            sleep 600
+          done
+      - name: Hand over to the next heartbeat
+        if: always()
+        run: gh workflow run heartbeat.yml -R "$R" --ref main

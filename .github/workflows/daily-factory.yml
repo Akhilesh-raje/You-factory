@@ -69,7 +69,7 @@ jobs:
           echo "videos published today: $DONE / $MAX; last upload: ${LAST:-none}"
           GO=true
           [ "$DONE" -ge "$MAX" ] && { GO=false; echo "daily cap reached - skipping"; }
-          [ -n "$LAST" ] && [ "$LAST" \> "$RECENT" ] && [ "${{ github.event_name }}" = "schedule" ] && { GO=false; echo "a video went out less than $GAP h ago - this was a backup start time, skipping"; }
+          [ -n "$LAST" ] && [ "$LAST" \> "$RECENT" ] && [ "${{ inputs.retry }}" != "1" ] && { GO=false; echo "a video went out less than $GAP h ago - skipping (only a doctor retry or a forced topic may post sooner)"; }
           [ -n "${{ inputs.topic }}" ] && GO=true
           echo "go=$GO" >> "$GITHUB_OUTPUT"
   make:
