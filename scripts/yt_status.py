@@ -28,7 +28,11 @@ def main():
     for v in vids:
         st = v["status"]
         pub = st.get("publishAt")
-        overdue = st.get("privacyStatus") == "private" and pub and dt.datetime.fromisoformat(pub.replace("Z", "+00:00")) < now
+        up = dt.datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
+        overdue = st.get("privacyStatus") == "private" and (
+            (pub and dt.datetime.fromisoformat(pub.replace("Z", "+00:00")) < now)
+            # a Short left private with NO schedule (the very first run uploaded drafts): publish it too
+            or (not pub and "#shorts" in v["snippet"]["title"].lower() and now - up > dt.timedelta(hours=2)))
         print(f"{v['id']}  {st.get('privacyStatus'):8} publishAt={pub}  upload={st.get('uploadStatus')} "
               f"{('rejected=' + st['rejectionReason']) if st.get('rejectionReason') else ''}"
               f"{('failed=' + st['failureReason']) if st.get('failureReason') else ''} "
