@@ -1,0 +1,50 @@
+# Voice test: the same Hindi paragraph in several voices, pushed to the "previews" branch as MP3s,
+# so the owner can pick a voice by ear. Nothing is published.
+name: voice-test
+on:
+  workflow_dispatch:
+    inputs:
+      voices: { description: "space-separated: sarvam:<speaker> or Kokoro voice ids", required: false, default: "sarvam:priya sarvam:ritu sarvam:neha sarvam:roopa hf_alpha hf_beta" }
+
+permissions: { contents: write }
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with:
+          path: |
+            .venv-tts
+            ~/.cache/huggingface
+          key: tts-v3-cpu-${{ runner.os }}
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          [ -x .venv-tts/bin/python ] || python3.12 -m venv .venv-tts
+          .venv-tts/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy
+      - name: Voice the same paragraph in each voice
+        run: |
+          mkdir -p episode src /tmp/out
+          TEXT='राजस्थान के जैसलमेर से बस 18 किलोमीटर दूर एक गांव है... कुलधरा। कहा जाता है कि 1825 की एक रात यहां के हज़ारों लोग अचानक गायब हो गए। लेकिन सच क्या है? सोचिए ज़रा... कोई अपना घर, अपने खेत, अपना सब कुछ एक ही रात में क्यों छोड़ देगा? चलिए, आज इस राज़ की परतें खोलते हैं।'
+          for v in ${{ inputs.voices }}; do
+            n="voicetest-$(echo "$v" | tr ':' '-')"
+            python3 -c "import json,sys;json.dump({'title':'t','localVoice':sys.argv[1],'localSpeed':1.0,'localVoiceFallback':'hf_alpha','languageCode':'hi-IN','scenes':[{'narration':sys.argv[2]}]},open('episode/$n.json','w'),ensure_ascii=False)" "$v" "$TEXT"
+            .venv-tts/bin/python scripts/tts_local.py "episode/$n.json" 2>&1 | grep -v Warning | tail -3 || true
+            [ -f "public/audio/$n/scene-0.mp3" ] && cp "public/audio/$n/scene-0.mp3" "/tmp/out/$n.mp3"
+          done
+          ls -la /tmp/out
+      - name: Push to the previews branch
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv
+          cd pv && cp /tmp/out/*.mp3 . 2>/dev/null || true
+          git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "voice test" && git push -q origin previews || echo "nothing new"

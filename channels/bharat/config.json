@@ -32,14 +32,14 @@
  ],
  "host": {
   "name": "Meera",
-  "voice": "hf_alpha",
+  "voice": "sarvam:priya",
   "personality": "warm, curious, a little filmy; talks like a smart elder sister telling a gripping story at night; genuinely amazed and says so"
  },
  "voices": [
-  "hf_alpha"
+  "sarvam:priya"
  ],
- "voice": "hf_alpha",
- "voice_speed": 1.1,
+ "voice": "sarvam:priya",
+ "voice_speed": 1.0,
  "language_rules": "Write ALL narration (every chapter, scene and Short) in natural spoken Hindi in Devanagari script - the way a young Indian storyteller talks on YouTube, NOT textbook or shuddh Hindi. Everyday English words Indians actually use (map, army, empire, border, trade, record) stay English, written in Devanagari (मैप, आर्मी, बॉर्डर). Use Western digits for numbers and years (1857, 2,000). End sentences with । ? or !. Use '...' for dramatic pauses. The YouTube title: Hinglish in Latin letters, the way Indians type searches, with the curiosity question first (e.g. 'Kuldhara Raaton-Raat Khali Kyun Ho Gaya? | Rajasthan Ka Sabse Bada Raaz'). thumbnail_text: 2-4 punchy Hindi words in Devanagari. Shorts' two title lines: Hindi in Devanagari. ig_caption: Hinglish. Hashtags: English and Hinglish. Carousel cards: Hindi in Devanagari. Host intro line in Hindi, e.g. 'मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi'.",
  "labels": {
   "swipe": "आगे देखें  →",
@@ -110,5 +110,7 @@
  "target_words": [
   1250,
   1650
- ]
+ ],
+ "voice_fallback": "hf_alpha",
+ "language_code": "hi-IN"
 }

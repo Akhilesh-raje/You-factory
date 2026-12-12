@@ -41,7 +41,53 @@ outdir = ROOT / "public/audio" / name
 outdir.mkdir(parents=True, exist_ok=True)
 _device = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"Kokoro TTS device: {_device}" + (f" ({torch.cuda.get_device_name(0)})" if _device == "cuda" else ""), flush=True)
-pipe = KPipeline(lang_code=voice[0], repo_id="hexgrad/Kokoro-82M", device=_device)
+
+# Voice providers. "sarvam:<speaker>" = Sarvam Bulbul v3 (natural Indian voices, paid per character, needs
+# SARVAM_API_KEY); anything else is a free local Kokoro voice. If Sarvam fails (no key, out of credit,
+# outage) the run switches to the Kokoro voice in "localVoiceFallback" for the rest of the video, so a
+# video is never lost over the voice.
+SARVAM = voice.startswith("sarvam:") and bool(os.environ.get("SARVAM_API_KEY"))
+if voice.startswith("sarvam:") and not SARVAM:
+    print("SARVAM_API_KEY not set - using the free Kokoro fallback voice", flush=True)
+KOKORO_VOICE = script.get("localVoiceFallback", "af_heart") if voice.startswith("sarvam:") else voice
+_pipe = None
+
+
+def pipe(text, voice=None, speed=1.0, split_pattern=None):
+    global _pipe
+    if _pipe is None:
+        _pipe = KPipeline(lang_code=KOKORO_VOICE[0], repo_id="hexgrad/Kokoro-82M", device=_device)
+    return _pipe(text, voice=KOKORO_VOICE, speed=speed, split_pattern=split_pattern)
+
+
+def sarvam(text, pace):
+    """One sentence through Sarvam Bulbul v3 -> float32 mono at SR. Raises on any failure."""
+    import base64, io, urllib.request
+    body = json.dumps({"text": text[:2500], "target_language_code": script.get("languageCode", "hi-IN"),
+                       "model": "bulbul:v3", "speaker": voice.split(":", 1)[1], "pace": max(0.5, min(2.0, pace)),
+                       "speech_sample_rate": SR, "temperature": script.get("voiceTemperature", 0.7)}).encode()
+    req = urllib.request.Request("https://api.sarvam.ai/text-to-speech", data=body, method="POST", headers={
+        "api-subscription-key": os.environ["SARVAM_API_KEY"], "Content-Type": "application/json"})
+    last = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                data = json.loads(r.read())
+            wav, sr = sf.read(io.BytesIO(base64.b64decode("".join(data["audios"]))), dtype="float32")
+            if wav.ndim > 1:
+                wav = wav.mean(axis=1)
+            if sr != SR:  # resample (linear is fine for speech at these rates)
+                x = np.linspace(0, len(wav) - 1, int(len(wav) * SR / sr))
+                wav = np.interp(x, np.arange(len(wav)), wav).astype(np.float32)
+            return wav
+        except urllib.error.HTTPError as e:
+            last = f"HTTP {e.code}: {e.read()[:200]}"
+            if e.code in (400, 401, 402, 403):  # bad key / no credit / bad input: retrying won't help
+                break
+        except Exception as e:  # noqa: BLE001
+            last = str(e)[:200]
+        import time as _t; _t.sleep(3 * (attempt + 1))
+    raise RuntimeError(f"Sarvam TTS failed: {last}")
 
 def sentences(text: str):
     parts = re.split(r'(?<=[.!?।])\s+|(?<=[.!?।]["”])\s+', text.strip())  # । = Hindi full stop
@@ -80,7 +126,14 @@ for i, s in enumerate(script["scenes"]):
         cur = None
         sp, gap = delivery(sent, si + i)
         t0, n0 = t, len(words)
-        for r in pipe(sent, voice=voice, speed=sp, split_pattern=None):
+        if SARVAM:
+            try:
+                seg = sarvam(sent, sp)
+                audio.append(seg); t += len(seg) / SR
+            except Exception as e:  # noqa: BLE001  switch the rest of the video to the free voice
+                print(f"  ! {e} - switching to the free Kokoro voice {KOKORO_VOICE}", flush=True)
+                SARVAM = False
+        for r in ([] if SARVAM else pipe(sent, speed=sp, split_pattern=None)):
             seg = r.audio.cpu().numpy() if hasattr(r.audio, "cpu") else np.asarray(r.audio, np.float32)
             for tok in r.tokens or []:
                 if tok.start_ts is None:

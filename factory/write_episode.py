@@ -353,7 +353,8 @@ def convert(ep, name, photos):
             if not nar:  # a weaker fallback model occasionally drops this key on one scene -
                 continue  # drop just that scene rather than crash or render a mute gap
             scenes.append({**first, "date": ch.get("date", "")[:20].upper(), "narration": nar, "shots": shots})
-    meta = {"title": ep["title"], "localVoice": voice, "localSpeed": CFG["voice_speed"], "captions": True, "guide": False}
+    vx = {"localVoiceFallback": CFG.get("voice_fallback", "af_heart"), "languageCode": CFG.get("language_code", "en-IN")}
+    meta = {"title": ep["title"], "localVoice": voice, "localSpeed": CFG["voice_speed"], "captions": True, "guide": False, **vx}
     shorts = []
     for k, sh in enumerate(ep.get("shorts", [])[:4], 1):
         ss = []
@@ -364,7 +365,7 @@ def convert(ep, name, photos):
             vis = to_visual(sc.get("visual", {}), name, photos, j, long_form=False) or {"type": "photo"}
             ss.append({**vis, "narration": nar, "shots": []})
         l1, l2 = sh.get("title_line1", "")[:18].upper(), sh.get("title_line2", "")[:22].upper()
-        shorts.append({"id": f"{name}-s{k}", "title": f"{l1} / {l2}", "shortTitle": [l1, l2], "localVoice": voice,
+        shorts.append({"id": f"{name}-s{k}", "title": f"{l1} / {l2}", "shortTitle": [l1, l2], "localVoice": voice, **vx,
                        "localSpeed": CFG["voice_speed"], "captions": True, "guide": False, "scenes": ss,
                        "yt_title": sh.get("yt_title", f"{l1} {l2}")[:55]})
     return {**meta, "scenes": scenes}, shorts
