@@ -40,10 +40,13 @@ def main():
         log("playlists: nothing new"); return
 
     # Series channels (e.g. one series per Indian state): the playlist is the region's series - no AI needed.
-    region_of = {p["youtube"]["long"]: p["series"]["region"] for p in state()
-                 if p.get("series") and isinstance(p.get("youtube"), dict) and p["youtube"].get("long")}
-    fmt = (CFG.get("series") or {}).get("playlist_name", "{region} Series")
-    assign = [{"id": v["id"], "series": fmt.format(region=region_of[v["id"]])} for v in todo if v["id"] in region_of]
+    ser_of = {p["youtube"]["long"]: p["series"] for p in state()
+              if isinstance(p.get("series"), dict) and isinstance(p.get("youtube"), dict) and p["youtube"].get("long")}
+    scfg = CFG.get("series") or {}
+    fmt = scfg.get("playlist_name", "{region} Series")
+    name_of = lambda sr: scfg.get("news_playlist", "News Explained") if sr.get("news") else fmt.format(region=sr["region"])
+    region_of = ser_of
+    assign = [{"id": v["id"], "series": name_of(ser_of[v["id"]])} for v in todo if v["id"] in ser_of]
     todo = [v for v in todo if v["id"] not in region_of]
 
     r = {"assign": [], "new_series": []} if not todo else llm_json(f"""You organise the YouTube channel "{CFG['channel']}" (world history & geography) into SERIES playlists.

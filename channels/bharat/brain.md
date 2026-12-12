@@ -1,4 +1,4 @@
-# Channel brain - Bharat Ke Anokhe Raaz (Hindi)
+# Channel brain - Polo Hindi (@PoloHindii, Instagram @polo.hindii)
 
 ## Audience
 Average-to-high thinkers: curious adults who want the real story, context and evidence - not masala. Respect their
@@ -32,3 +32,8 @@ Meera - warm, curious, a little filmy; a smart elder sister telling a gripping s
 - Over-covered stories every channel has done (Kuldhara ghosts, Bhangarh fort, Taj Mahal myths) unless there is a
   genuinely new angle backed by sources.
 - Clickbait that the video doesn't deliver; exaggerating local pride or shaming any region.
+
+## Rhythm
+A new state or union territory every video, in a shuffled order, until each has 10 videos; then it starts again.
+Every third video is a news explainer: the history and context behind something important happening in India now
+(never live news, never party politics). Each state's videos form its own playlist.

@@ -54,50 +54,99 @@ def brain():
 
 
 def trending_now(n=80):
-    """What the world is curious about right now: yesterday's most-read English Wikipedia articles
-    (Wikimedia's official pageviews API - free, no scraping). Returns article titles."""
+    """What people are curious about right now: yesterday's most-read Wikipedia articles (Wikimedia's
+    official pageviews API - free, no scraping), for each language in config "trending_wiki" (default en)."""
     import datetime as _dt
-    for back in (1, 2):
-        d = _dt.date.today() - _dt.timedelta(days=back)
+    out = []
+    skip = ("Main_Page", "Special:", "Wikipedia:", "Portal:", "File:", "Help:", "Talk:", "Template:",
+            "मुखपृष्ठ", "विशेष:", "विकिपीडिया:")
+    for lang in CFG.get("trending_wiki", ["en"]):
+        for back in (1, 2):
+            d = _dt.date.today() - _dt.timedelta(days=back)
+            try:
+                r = http(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/{lang}.wikipedia/all-access/{d:%Y/%m/%d}", timeout=60, tries=2)
+                arts = r["items"][0]["articles"]
+                out += [a["article"].replace("_", " ") for a in arts if not a["article"].startswith(skip) and a["article"] != "-"][:n]
+                break
+            except Exception as e:  # noqa: BLE001  not published yet for yesterday / API down
+                log(f"trending {lang}: {d} unavailable ({str(e)[:100]})")
+    return out[: n * 2]
+
+
+def news_now(n=60):
+    """Today's headlines from the RSS feeds in config "news_feeds" (public feeds, read like any news
+    reader; only headlines are used, as signals for "the story behind the news" topics)."""
+    import xml.etree.ElementTree as ET
+    out = []
+    for url in CFG.get("news_feeds", []):
         try:
-            r = http(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/{d:%Y/%m/%d}", timeout=60, tries=2)
-            arts = r["items"][0]["articles"]
-            skip = ("Main_Page", "Special:", "Wikipedia:", "Portal:", "File:", "Help:", "Talk:", "Template:")
-            titles = [a["article"].replace("_", " ") for a in arts if not a["article"].startswith(skip) and a["article"] != "-"]
-            return titles[:n]
-        except Exception as e:  # noqa: BLE001  not published yet for yesterday / API down
-            log(f"trending: {d} unavailable ({str(e)[:100]})")
-    return []
+            root = ET.fromstring(http(url, raw=True, timeout=60, tries=2))
+            out += [re.sub(r"\s+-\s+[^-]+$", "", (i.findtext("title") or "")).strip() for i in root.iter("item")][:n]
+        except Exception as e:  # noqa: BLE001
+            log(f"news feed unavailable ({str(e)[:100]})")
+    return [t for t in dict.fromkeys(out) if t][: n * 2]
+
+
+def _series_state(cfg):
+    import random
+    f = STATE / "series.json"
+    s = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    regions, per = cfg["regions"], cfg.get("per_region", 10)
+    s.setdefault("counts", {}); s.setdefault("cycle", 1)
+    if "idx" in s and "order" not in s:  # older format: 10 in a row per region
+        s["order"], s["pos"] = list(regions), s.get("idx", 0) % len(regions)
+    left = [r for r in regions if s["counts"].get(r, 0) < per]
+    if not left:  # every region has its N videos: start the whole series again
+        s["counts"], s["cycle"], left = {}, s["cycle"] + 1, list(regions)
+    if not cfg.get("shuffle"):
+        s.setdefault("order", list(regions)); s.setdefault("pos", 0)
+    elif not s.get("order") or s.get("pos", 0) >= len(s["order"]) or s["order"][s["pos"]] not in left:
+        rest = [r for r in s.get("order", [])[s.get("pos", 0):] if r in left]
+        if rest:
+            s["order"], s["pos"] = rest, 0
+        else:  # new shuffled round through every region that still needs videos
+            s["order"], s["pos"] = random.sample(left, len(left)), 0
+    return f, s
 
 
 def series_now():
     """A channel can run in SERIES mode (config "series"): it works through a list of regions (e.g. every
-    Indian state and UT), N videos each, then starts the cycle again. Returns
-    {"region", "n" (1-based video number in this region), "of", "cycle"} or None."""
+    Indian state and UT), N videos each, then starts the cycle again. With "shuffle": true every video is
+    a NEW region in a shuffled order (one round through all regions, then another, until each has N).
+    Without it: N videos of one region in a row. With "news_every": k, every k-th published video is a
+    news explainer instead. Returns {"region", "n", "of", "cycle"} / {"news": True, ...} / None."""
     cfg = CFG.get("series")
     if not cfg or not cfg.get("regions"):
         return None
-    f = STATE / "series.json"
-    s = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"idx": 0, "count": 0, "cycle": 1}
-    regions = cfg["regions"]
-    return {"region": regions[s["idx"] % len(regions)], "n": s["count"] + 1, "of": cfg.get("per_region", 10),
-            "cycle": s["cycle"]}
+    k = cfg.get("news_every")
+    if k and len(state()) % k == k - 1:
+        return {"news": True, "region": "News Explained", "n": 0, "of": 0, "cycle": 0}
+    f, s = _series_state(cfg)
+    if cfg.get("shuffle"):
+        region = s["order"][s["pos"]]
+    else:
+        region = s["order"][s["pos"] % len(s["order"])]
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
+    return {"region": region, "n": s["counts"].get(region, 0) + 1, "of": cfg.get("per_region", 10), "cycle": s["cycle"]}
 
 
-def series_advance():
-    """Called once a series video was really published: count it, move to the next region after N."""
+def series_advance(region=None):
+    """Called once a series video was really published: count it for its region and move on (next
+    region in the shuffled order; or, without shuffle, the next region after N in a row)."""
     cfg = CFG.get("series")
     if not cfg or not cfg.get("regions"):
         return
-    f = STATE / "series.json"
-    s = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"idx": 0, "count": 0, "cycle": 1}
-    s["count"] += 1
-    if s["count"] >= cfg.get("per_region", 10):
-        s["count"], s["idx"] = 0, s["idx"] + 1
-        if s["idx"] % len(cfg["regions"]) == 0:
-            s["cycle"] += 1
+    f, s = _series_state(cfg)
+    region = region or s["order"][s["pos"] % len(s["order"])]
+    s["counts"][region] = s["counts"].get(region, 0) + 1
+    if cfg.get("shuffle"):
+        if s["order"][s["pos"]] == region:
+            s["pos"] += 1
+    elif s["counts"][region] >= cfg.get("per_region", 10):
+        s["pos"] += 1
     f.parent.mkdir(parents=True, exist_ok=True)
-    f.write_text(json.dumps(s, indent=1), encoding="utf-8")
+    f.write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
 def display_font():

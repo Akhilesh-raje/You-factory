@@ -1,8 +1,8 @@
 {
  "enabled": false,
- "channel": "Bharat Ke Anokhe Raaz",
- "handle": "@BharatKeRaaz",
- "ig_handle": "@bharat.ke.raaz",
+ "channel": "Polo Hindi",
+ "handle": "@PoloHindii",
+ "ig_handle": "@polo.hindii",
  "language": "hi",
  "script": "devanagari",
  "font_file": "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf",
@@ -40,7 +40,7 @@
  ],
  "voice": "hf_alpha",
  "voice_speed": 1.1,
- "language_rules": "Write ALL narration (every chapter, scene and Short) in natural spoken Hindi in Devanagari script - the way a young Indian storyteller talks on YouTube, NOT textbook or shuddh Hindi. Everyday English words Indians actually use (map, army, empire, border, trade, record) stay English, written in Devanagari (मैप, आर्मी, बॉर्डर). Use Western digits for numbers and years (1857, 2,000). End sentences with । ? or !. Use '...' for dramatic pauses. The YouTube title: Hinglish in Latin letters, the way Indians type searches, with the curiosity question first (e.g. 'Kuldhara Raaton-Raat Khali Kyun Ho Gaya? | Rajasthan Ka Sabse Bada Raaz'). thumbnail_text: 2-4 punchy Hindi words in Devanagari. Shorts' two title lines: Hindi in Devanagari. ig_caption: Hinglish. Hashtags: English and Hinglish. Carousel cards: Hindi in Devanagari. Host intro line in Hindi, e.g. 'मैं हूँ मीरा, और आप देख रहे हैं Bharat Ke Anokhe Raaz'.",
+ "language_rules": "Write ALL narration (every chapter, scene and Short) in natural spoken Hindi in Devanagari script - the way a young Indian storyteller talks on YouTube, NOT textbook or shuddh Hindi. Everyday English words Indians actually use (map, army, empire, border, trade, record) stay English, written in Devanagari (मैप, आर्मी, बॉर्डर). Use Western digits for numbers and years (1857, 2,000). End sentences with । ? or !. Use '...' for dramatic pauses. The YouTube title: Hinglish in Latin letters, the way Indians type searches, with the curiosity question first (e.g. 'Kuldhara Raaton-Raat Khali Kyun Ho Gaya? | Rajasthan Ka Sabse Bada Raaz'). thumbnail_text: 2-4 punchy Hindi words in Devanagari. Shorts' two title lines: Hindi in Devanagari. ig_caption: Hinglish. Hashtags: English and Hinglish. Carousel cards: Hindi in Devanagari. Host intro line in Hindi, e.g. 'मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi'.",
  "labels": {
   "swipe": "आगे देखें  →",
   "want": "पूरी कहानी जाननी है?",
@@ -90,6 +90,17 @@
    "Andaman and Nicobar Islands",
    "Lakshadweep",
    "Dadra and Nagar Haveli and Daman and Diu"
-  ]
- }
+  ],
+  "shuffle": true,
+  "news_every": 3,
+  "news_playlist": "India News Explained | Polo Hindi"
+ },
+ "news_feeds": [
+  "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",
+  "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi"
+ ],
+ "trending_wiki": [
+  "en",
+  "hi"
+ ]
 }

@@ -5,7 +5,7 @@ A line in factory/wishlist.txt always wins (your manual override): the first unu
   python factory/find_topic.py            -> writes factory/state/today_topic.json
 """
 import datetime as dt, json, os, re, sys
-from common import CFG, FACTORY, ROOT, STATE, WISHLIST, brain, learnings, series_now, trending_now, llm_json, log, skipped, state
+from common import CFG, FACTORY, ROOT, STATE, WISHLIST, brain, learnings, news_now, series_now, trending_now, llm_json, log, skipped, state
 
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -93,7 +93,16 @@ def main():
 
     ser = None if pick else series_now()
     series_block = ""
-    if ser:
+    if ser and ser.get("news"):
+        heads = news_now()
+        log(f"series: news explainer ({len(heads)} headlines as signals)")
+        series_block = f"""
+NEWS EXPLAINER - this video explains the history and context behind something important happening in India right
+now. Choose from today's headlines below: what a thoughtful viewer wants to finally understand (why it is happening,
+how it started, what the numbers say, what most people get wrong). Never live/breaking news, never party politics or
+elections, never unverified claims - only what Wikipedia and solid sources can back.
+Today's headlines: {json.dumps(heads[:60], ensure_ascii=False)}"""
+    elif ser:
         log(f"series: {ser['region']} - video {ser['n']}/{ser['of']} (cycle {ser['cycle']})")
         series_block = f"""
 SERIES MODE - this video is {ser['n']} of {ser['of']} in the "{ser['region']}" series (cycle {ser['cycle']}).
@@ -103,7 +112,7 @@ kinds of topics (history, a custom or festival and why it exists, a legend and t
 a forgotten ruler or battle, a place, a craft or food and its origin, the history behind something in the news).
 Already done in this series and overall are in the published list - don't repeat them."""
     if not pick:
-        trends = trending_now() if not ser else []
+        trends = trending_now() if (not ser or ser.get("news")) else []
         log(f"scout: {len(trends)} trending Wikipedia articles as signals")
         ideas = llm_json(
             f"""You plan videos for the YouTube channel "{CFG['channel']}". Niche: {CFG['niche']}
@@ -145,7 +154,7 @@ Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types in
         pick = judge(scored) or max(scored, key=lambda x: x["score"] or 0)
 
     if ser and pick.get("evidence") != ["from wishlist.txt"]:
-        pick["series"] = {"region": ser["region"], "n": ser["n"], "of": ser["of"]}
+        pick["series"] = {"region": ser["region"], "n": ser["n"], "of": ser["of"], **({"news": True} if ser.get("news") else {})}
     pick["date"] = dt.date.today().isoformat()
     out = STATE / "today_topic.json"
     out.parent.mkdir(parents=True, exist_ok=True)
