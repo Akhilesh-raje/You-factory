@@ -35,5 +35,4 @@ Meera - warm, curious, a little filmy; a smart elder sister telling a gripping s
 
 ## Rhythm
 A new state or union territory every video, in a shuffled order, until each has 10 videos; then it starts again.
-Every third video is a news explainer: the history and context behind something important happening in India now
-(never live news, never party politics). Each state's videos form its own playlist.
+News explainers are paused for now. Each state's videos form its own playlist.

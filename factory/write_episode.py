@@ -62,7 +62,7 @@ def research(topic):
     if not wiki:
         r = http("https://en.wikipedia.org/w/api.php?action=opensearch&limit=3&format=json&search=" + __import__("urllib.parse").parse.quote(topic["topic"]))
         wiki = r[1]
-    text = wiki_text(wiki)
+    text = wiki_text(wiki, CFG.get("research_chars", 16000))
     if len(text) < 3000:
         raise SystemExit(f"Not enough Wikipedia material for {topic['topic']!r} ({len(text)} chars)")
     files = wiki_images(wiki)
@@ -175,6 +175,52 @@ Return JSON:
 
 def _chapter_words(raw):
     return sum(len(sc.get("narration", "").split()) for ch in raw.get("chapters", []) for sc in ch.get("scenes", []))
+
+
+def polish(topic, text, raw):
+    """Editor pass (config "polish": true): a second, critical read of the whole narration that makes
+    it deeper and tighter - causes and consequences, the telling number, what most people get wrong -
+    and smoother to listen to, WITHOUT changing the structure or adding facts that aren't in the
+    research. Returns raw unchanged if the edit fails or comes back the wrong shape."""
+    if not CFG.get("polish"):
+        return raw
+    scenes = [sc for ch in raw.get("chapters", []) for sc in ch.get("scenes", [])]
+    lines = [sc.get("narration", "") for sc in scenes]
+    if not lines:
+        return raw
+    before = _chapter_words(raw)
+    try:
+        r = llm_json(f"""You are the senior editor of "{CFG['channel']}". Here is the narration of a finished script about
+"{topic['topic']}", one line per scene, in order. Improve EVERY line for a thoughtful, intelligent viewer:
+- add depth where it is thin: the cause behind an event, its consequence, the one telling number or detail, what most
+  people get wrong - but ONLY using facts present in the RESEARCH below. Never invent.
+- keep the hook chain: each line should still pull the viewer into the next one.
+- make it sound like a real person talking: natural rhythm, varied sentence length, no filler, no repetition.
+- keep the language, script and style of the original (and the host's intro/sign-off lines).
+- keep the SAME number of lines, in the same order; each line stays about the same length (within +-20%).
+
+THE CHANNEL'S RULES:
+{brain()}
+
+{("LANGUAGE:" + chr(10) + CFG["language_rules"]) if CFG.get("language_rules") else ""}
+
+RESEARCH:
+{text[:24000]}
+
+LINES: {json.dumps(lines, ensure_ascii=False)}
+JSON: {{"lines":["..."]}}""", temperature=0.4)
+        new = r.get("lines") if isinstance(r, dict) else None
+        if not isinstance(new, list) or len(new) != len(lines) or not all(isinstance(x, str) and x.strip() for x in new):
+            log("  polish: wrong shape, kept the original"); return raw
+        after = sum(len(x.split()) for x in new)
+        if not (0.85 * before <= after <= 1.25 * before):
+            log(f"  polish: length changed too much ({before} -> {after} words), kept the original"); return raw
+        for sc, x in zip(scenes, new):
+            sc["narration"] = x.strip()
+        log(f"  polished by the editor: {before} -> {after} words")
+    except Exception as e:  # noqa: BLE001
+        log(f"  polish skipped ({str(e)[:120]})")
+    return raw
 
 
 def extend(topic, text, photos, raw, max_rounds=2):
@@ -377,6 +423,7 @@ def main(name):
         try:
             raw = write(topic, text, photos, strict=too_short)
             raw = extend(topic, text, photos, raw)
+            raw = polish(topic, text, raw)
             raw, fixes = fact_check(raw, text)
             episode, shorts = convert(raw, name, photos)
             episode, used, notes = repair_episode(episode, name, photos)

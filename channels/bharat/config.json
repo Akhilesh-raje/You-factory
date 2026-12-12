@@ -92,7 +92,7 @@
    "Dadra and Nagar Haveli and Daman and Diu"
   ],
   "shuffle": true,
-  "news_every": 3,
+  "news_every": 0,
   "news_playlist": "India News Explained | Polo Hindi"
  },
  "news_feeds": [
@@ -102,5 +102,13 @@
  "trending_wiki": [
   "en",
   "hi"
+ ],
+ "polish": true,
+ "research_chars": 30000,
+ "topic_candidates_per_day": 14,
+ "topics_to_score_per_day": 8,
+ "target_words": [
+  1250,
+  1650
  ]
 }
