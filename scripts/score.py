@@ -1,0 +1,337 @@
+"""
+POLO score prototypes: composed, evolving cinematic music (no loops, no bells/pings, no binaural wobble).
+  python scripts/score.py <style> <seconds> <out.wav> [seed]
+styles:
+  deep        A. Deep cinematic ambient: warm low drone, slow evolving pads, air, sparse low piano
+  orchestral  B. Organic orchestral ambient: string ensemble (cello, violas, violins), sparse piano
+  hybrid      C. Atmospheric hybrid: pads + a soft, humanised hand-drum heartbeat + low harp
+  hindi       Polo Hindi identity: tanpura drone + warm pads + bansuri-like flute phrases (Raag Bhupali)
+Every piece follows one arc: intro (atmosphere) -> development (gentle movement) -> revelation
+(anticipation, more depth) -> ending (resolves on the home chord). Space is a natural stereo room
+(decorrelated reverb), nothing moves or pulses.
+"""
+import sys
+import numpy as np
+from scipy.signal import fftconvolve, butter, sosfilt
+
+SR = 48000
+
+
+def hz(semi_from_a4):
+    return 440.0 * 2 ** (semi_from_a4 / 12)
+
+
+def note(name_oct):  # "D3" -> semitones from A4
+    names = {"C": -9, "C#": -8, "Db": -8, "D": -7, "D#": -6, "Eb": -6, "E": -5, "F": -4, "F#": -3, "Gb": -3,
+             "G": -2, "G#": -1, "Ab": -1, "A": 0, "A#": 1, "Bb": 1, "B": 2}
+    n, o = name_oct[:-1], int(name_oct[-1])
+    return names[n] + (o - 4) * 12
+
+
+def lp(x, f, order=2):
+    return sosfilt(butter(order, f, "low", fs=SR, output="sos"), x, axis=0)
+
+
+def hp(x, f, order=2):
+    return sosfilt(butter(order, f, "high", fs=SR, output="sos"), x, axis=0)
+
+
+def env_ar(n, a, r, sustain_shape=None):
+    t = np.arange(n) / SR
+    e = np.minimum(1, t / max(a, 1e-3))
+    tail = np.clip((n / SR - t) / max(r, 1e-3), 0, 1)
+    e = e * tail
+    return (np.sin(e * np.pi / 2) ** 2).astype(np.float32)  # smooth, no clicks
+
+
+class Score:
+    def __init__(self, seconds, seed):
+        self.n = int(seconds * SR)
+        self.L = np.zeros(self.n, np.float32)
+        self.R = np.zeros(self.n, np.float32)
+        self.rng = np.random.default_rng(seed)
+        self.sec = seconds
+
+    def put(self, sig, start, pan=0.0, gain=1.0):
+        i = int(start * SR)
+        if i >= self.n or i + len(sig) <= 0:
+            return
+        s = sig[: self.n - i] * gain
+        l, r = np.cos((pan + 1) * np.pi / 4), np.sin((pan + 1) * np.pi / 4)
+        self.L[i:i + len(s)] += s * l
+        self.R[i:i + len(s)] += s * r
+
+    # ---------- instruments ----------
+    def pad(self, f, start, dur, gain=1.0, bright=1.0, pan=0.0, voices=3):
+        n = int(dur * SR); t = np.arange(n) / SR
+        out = np.zeros(n, np.float32)
+        for v in range(voices):
+            det = 2 ** ((v - (voices - 1) / 2) * 0.05 / 12)  # +-5 cents
+            ph = self.rng.random(8) * 6.28
+            for h in range(1, 7):
+                a = (1 / h ** 1.8) * (bright ** (h - 1))
+                # each harmonic breathes very slowly (warmth, not wobble)
+                br = 1 + 0.15 * np.sin(2 * np.pi * (0.05 + 0.02 * h) * t + ph[h])
+                out += (a * br * np.sin(2 * np.pi * f * det * h * t + ph[h])).astype(np.float32)
+        out *= env_ar(n, min(3.5, dur * 0.4), min(4.0, dur * 0.5)) / voices
+        self.put(out, start, pan, gain)
+
+    def drone(self, f, start, dur, gain=1.0):
+        n = int(dur * SR); t = np.arange(n) / SR
+        x = np.zeros(n, np.float32)
+        for h, a in ((1, 1), (2, 0.45), (3, 0.18), (4, 0.08)):
+            x += a * np.sin(2 * np.pi * f * h * t + self.rng.random() * 6)
+        sub = 0.6 * np.sin(2 * np.pi * f / 2 * t)
+        x = (x + sub) * (1 + 0.1 * np.sin(2 * np.pi * 0.07 * t))
+        self.put(x * env_ar(n, 5, 6), start, 0.0, gain)
+
+    def air(self, start, dur, gain=1.0, center=900):
+        n = int(dur * SR); t = np.arange(n) / SR
+        for pan in (-0.6, 0.6):
+            w = self.rng.standard_normal(n).astype(np.float32)
+            w = lp(hp(w, center * 0.5), center * 1.6, 2)
+            w *= (0.6 + 0.4 * np.sin(2 * np.pi * 0.04 * t + self.rng.random() * 6))
+            self.put(w * env_ar(n, 6, 6), start, pan, gain)
+
+    def piano(self, f, start, vel=0.5, dur=6.0, pan=0.0):
+        n = int(dur * SR); t = np.arange(n) / SR
+        x = np.zeros(n, np.float32)
+        B = 0.0003
+        for h in range(1, 9):
+            fh = f * h * np.sqrt(1 + B * h * h)
+            if fh > 4000:
+                break
+            a = vel ** (0.5 + h * 0.15) / h ** 1.3
+            x += a * np.sin(2 * np.pi * fh * t) * np.exp(-t * (0.35 + 0.45 * h))
+        x *= np.minimum(1, t / 0.006)  # felt hammer: soft onset
+        x[-int(0.3 * SR):] *= np.linspace(1, 0, int(0.3 * SR))
+        self.put(lp(x, 2200), start, pan, 0.5)
+
+    def strings(self, f, start, dur, gain=1.0, pan=0.0, voices=5, cutoff=2500):
+        n = int(dur * SR); t = np.arange(n) / SR
+        out = np.zeros(n, np.float32)
+        vib_in = np.clip((t - 0.8) / 1.5, 0, 1)
+        for v in range(voices):
+            det = 2 ** ((v - (voices - 1) / 2) * 0.07 / 12)
+            vib = 1 + 0.0022 * vib_in * np.sin(2 * np.pi * (5.0 + 0.3 * v) * t + self.rng.random() * 6)
+            phase = 2 * np.pi * np.cumsum(f * det * vib) / SR
+            for h in range(1, 13):
+                if f * h > cutoff * 1.5:
+                    break
+                out += (np.sin(h * phase + v) / h ** 1.15).astype(np.float32)
+        out = lp(out / voices, cutoff, 2)
+        bow = 1 + 0.08 * np.sin(2 * np.pi * 0.13 * t + self.rng.random() * 6)
+        self.put(out * bow * env_ar(n, min(1.6, dur * 0.3), min(2.5, dur * 0.4)), start, pan, gain)
+
+    def harp(self, f, start, vel=0.5, pan=0.0):
+        n = int(3.5 * SR); t = np.arange(n) / SR
+        x = np.zeros(n, np.float32)
+        for h in range(1, 7):
+            x += (vel / h ** 1.6) * np.sin(2 * np.pi * f * h * t) * np.exp(-t * (0.9 + 0.7 * h))
+        x *= np.minimum(1, t / 0.004)
+        self.put(lp(x, 1800), start, pan, 0.55)
+
+    def handdrum(self, start, vel=0.5, low=True):
+        n = int(0.6 * SR); t = np.arange(n) / SR
+        f0 = 62 if low else 95
+        body = np.sin(2 * np.pi * np.cumsum(f0 + 30 * np.exp(-t / 0.03)) / SR) * np.exp(-t / (0.22 if low else 0.14))
+        skin = lp(self.rng.standard_normal(n), 900) * np.exp(-t / 0.02) * 0.25
+        x = (body + skin) * vel * np.minimum(1, t / 0.003)
+        self.put(x.astype(np.float32), start, 0.05 if low else -0.15, 0.8)
+
+    def tanpura(self, f_sa, start, dur, gain=1.0):
+        # Pa - Sa' - Sa' - Sa (low), plucked in a slow cycle; jawari = harmonics that bloom then fade
+        strings_ = [f_sa * 0.75, f_sa, f_sa, f_sa / 2]
+        period = 4.4
+        t0 = start
+        while t0 < start + dur - 1:
+            for k, fs in enumerate(strings_):
+                n = int(5.5 * SR); t = np.arange(n) / SR
+                x = np.zeros(n, np.float32)
+                for h in range(1, 16):
+                    bloom = np.exp(-((t - 0.25 * h / 6) ** 2) / (0.5 + 0.1 * h)) * 0.6 + 0.4
+                    x += (1 / h ** 1.1) * bloom * np.sin(2 * np.pi * fs * h * t + h) * np.exp(-t / (2.6 - 0.1 * h if h < 20 else 0.5))
+                x *= np.minimum(1, t / 0.01)
+                x[-int(0.5 * SR):] *= np.linspace(1, 0, int(0.5 * SR))
+                self.put(lp(x, 2600), t0 + k * period / 4 + self.rng.normal(0, 0.02), -0.25 + 0.15 * k, gain * 0.35)
+            t0 += period
+
+    def flute(self, phrase, start, gain=1.0, pan=0.15):
+        """phrase: list of (semitones_from_A4, duration). Glides (meend) into each note, breathy."""
+        total = sum(d for _, d in phrase)
+        n = int((total + 1.0) * SR); t = np.arange(n) / SR
+        f = np.zeros(n)
+        amp = np.zeros(n)
+        pos = 0
+        prev = hz(phrase[0][0])
+        for semi, d in phrase:
+            m = int(d * SR)
+            target = hz(semi)
+            g = int(min(0.18, d * 0.3) * SR)
+            seg = np.full(m, target)
+            seg[:g] = prev * (target / prev) ** (np.linspace(0, 1, g) ** 0.7)
+            f[pos:pos + m] = seg
+            a = np.ones(m); a[:int(0.08 * SR)] = np.linspace(0.55, 1, int(0.08 * SR)); a[-int(0.1 * SR):] *= np.linspace(1, 0.7, int(0.1 * SR))
+            amp[pos:pos + m] = a
+            pos += m; prev = target
+        f[pos:] = prev
+        amp[pos:] = np.linspace(amp[pos - 1] if pos else 0, 0, n - pos)
+        vib = 1 + 0.004 * np.clip((t - 0.4) / 1, 0, 1) * np.sin(2 * np.pi * 5.2 * t)
+        ph = 2 * np.pi * np.cumsum(f * vib) / SR
+        tone_ = np.sin(ph) + 0.18 * np.sin(2 * ph) + 0.05 * np.sin(3 * ph)
+        breath = lp(hp(self.rng.standard_normal(n), 900), 2500) * 0.05
+        x = (tone_ + breath) * amp * env_ar(n, 0.15, 0.6)
+        self.put(lp(x.astype(np.float32), 3200), start, pan, gain)
+
+    # ---------- room + master ----------
+    def finish(self, wet=0.38, rt=3.2):
+        m = int(rt * SR)
+        t = np.arange(m) / SR
+        irs = []
+        for _ in range(2):
+            ir = self.rng.standard_normal(m).astype(np.float32) * np.exp(-t * 6.9 / rt)
+            ir = lp(ir, 3500)
+            ir[: int(0.025 * SR)] = 0
+            irs.append(ir / np.sqrt((ir ** 2).sum()))
+        dryL, dryR = self.L.copy(), self.R.copy()
+        wL = fftconvolve(dryL + 0.3 * dryR, irs[0])[: self.n]
+        wR = fftconvolve(dryR + 0.3 * dryL, irs[1])[: self.n]
+        L = dryL * (1 - wet) + wL * wet * 3
+        R = dryR * (1 - wet) + wR * wet * 3
+        st = np.stack([L, R], 1)
+        st = hp(st, 30, 2)
+        st = lp(st, 7500, 2)  # no harsh highs
+        fi, fo = int(2.5 * SR), int(5 * SR)
+        st[:fi] *= np.linspace(0, 1, fi)[:, None] ** 2
+        st[-fo:] *= np.linspace(1, 0, fo)[:, None] ** 1.5
+        st /= max(np.abs(st).max(), 1e-6)
+        return (st * 0.89).astype(np.float32)
+
+
+# ---------- the compositions ----------
+GEO_PROG = [  # D minor world: mysterious, open (add9 / maj7 colours), ends home on Dm(add9)
+    ["D3", "A3", "E4", "F4"], ["Bb2", "F3", "A3", "D4"], ["F2", "C3", "A3", "E4"], ["C3", "G3", "D4", "E4"],
+    ["G2", "D3", "Bb3", "F4"], ["Bb2", "F3", "D4", "A4"], ["A2", "E3", "C#4", "G4"], ["D3", "A3", "E4", "F4"],
+]
+
+
+def arc(sec):
+    """section boundaries (seconds): intro, development, revelation, ending"""
+    return 0.18 * sec, 0.55 * sec, 0.85 * sec
+
+
+def chords_over(sec, n_ch):
+    step = sec / n_ch
+    return [(i * step, step) for i in range(n_ch)]
+
+
+def deep(sec, seed):
+    S = Score(sec, seed)
+    a, b, c = arc(sec)
+    S.drone(hz(note("D2")), 0, sec, 0.38)
+    S.air(0, sec, 0.10, 700)
+    for i, (t0, st) in enumerate(chords_over(sec, 6)):
+        ch = GEO_PROG[[0, 1, 2, 4, 6, 7][i]]
+        lift = 1.0 if t0 < b else 1.25
+        for k, nm in enumerate(ch):
+            S.pad(hz(note(nm)), t0 - 1.5 if t0 else 0, st + 3.5, 0.22 * lift, bright=0.55 if t0 < b else 0.65, pan=(-0.45, -0.15, 0.15, 0.45)[k])
+        if b <= t0 < c:  # revelation: a high, soft octave voice joins
+            S.pad(hz(note(ch[-1]) + 12), t0, st + 3, 0.07, bright=0.4, pan=0.3)
+    # sparse low piano: four notes, never a repeating motif
+    for t_, nm, v in ((a + 2, "A3", 0.45), (a + 7.5, "F3", 0.4), (b + 1.5, "E4", 0.5), (b + 5.5, "D4", 0.45), (sec - 7, "A3", 0.35), (sec - 5.2, "D3", 0.4)):
+        if t_ < sec - 3:
+            S.piano(hz(note(nm)), t_, v, 7, pan=-0.1)
+    return S.finish(0.42, 3.8)
+
+
+def orchestral(sec, seed):
+    S = Score(sec, seed)
+    a, b, c = arc(sec)
+    prog = [GEO_PROG[i] for i in (0, 1, 2, 3, 4, 5, 6, 7)]
+    sl = chords_over(sec, len(prog))
+    for i, (t0, st) in enumerate(sl):
+        ch = prog[i]
+        dyn = 0.7 if t0 < a else (1.0 if t0 < b else (1.25 if t0 < c else 0.8))
+        S.strings(hz(note(ch[0]) - 12), max(0, t0 - 0.6), st + 1.6, 0.30 * dyn, pan=-0.35, voices=4, cutoff=1200)   # cellos/basses
+        S.strings(hz(note(ch[1])), max(0, t0 - 0.6), st + 1.6, 0.18 * dyn, pan=0.25, voices=5, cutoff=1800)          # violas
+        if t0 >= a:
+            S.strings(hz(note(ch[2])), max(0, t0 - 0.6), st + 1.6, 0.13 * dyn, pan=-0.1, voices=6, cutoff=2400)     # 2nd violins
+        if b <= t0 < sec - st:
+            S.strings(hz(note(ch[3]) + 12), t0, st + 1.2, 0.08 * dyn, pan=0.4, voices=6, cutoff=3000)              # 1st violins, high and soft
+    S.air(0, sec, 0.05, 600)
+    # a small piano idea that appears twice, the second time answered differently
+    motif1 = [("A4", 0), ("F4", 0.9), ("E4", 1.8), ("D4", 3.2)]
+    motif2 = [("A4", 0), ("C5", 0.9), ("A4", 1.8), ("E4", 3.0), ("F4", 4.4)]
+    for nm, dt in motif1:
+        S.piano(hz(note(nm)), a + 0.5 + dt, 0.42, 6, pan=0.15)
+    for nm, dt in motif2:
+        if b + 0.5 + dt < sec - 4:
+            S.piano(hz(note(nm)), b + 0.5 + dt, 0.45, 6, pan=0.15)
+    S.piano(hz(note("D3")), sec - 6, 0.35, 6); S.piano(hz(note("A3")), sec - 5.6, 0.3, 6)
+    return S.finish(0.36, 3.2)
+
+
+def hybrid(sec, seed):
+    S = Score(sec, seed)
+    a, b, c = arc(sec)
+    S.drone(hz(note("D2")), 0, sec, 0.35)
+    for i, (t0, st) in enumerate(chords_over(sec, 6)):
+        ch = GEO_PROG[[0, 1, 2, 3, 6, 7][i]]
+        for k, nm in enumerate(ch[1:]):
+            S.pad(hz(note(nm)), max(0, t0 - 1.5), st + 3, 0.17, bright=0.5, pan=(-0.4, 0, 0.4)[k])
+    S.air(0, sec, 0.06, 800)
+    # heartbeat hand drum at ~66 bpm: enters in development, fuller at the revelation, leaves before the end
+    beat = 60 / 66
+    t, k = a, 0
+    while t < c + beat * 2:
+        rev = t >= b
+        S.handdrum(t + S.rng.normal(0, 0.012), (0.55 if rev else 0.42) * S.rng.uniform(0.85, 1.1), True)
+        if k % 2 == 1 and S.rng.random() < (0.75 if rev else 0.45):
+            S.handdrum(t + beat * 0.5 + S.rng.normal(0, 0.015), 0.22 * S.rng.uniform(0.8, 1.1), False)
+        t += beat; k += 1
+    # low harp: chord tones, free rhythm, no fixed pattern
+    t = a + 1
+    chs = chords_over(sec, 6)
+    while t < sec - 6:
+        idx = min(int(t / (sec / 6)), 5)
+        ch = GEO_PROG[[0, 1, 2, 3, 6, 7][idx]]
+        if S.rng.random() < 0.65:
+            S.harp(hz(note(ch[S.rng.integers(1, 4)])), t, S.rng.uniform(0.35, 0.55), pan=S.rng.uniform(-0.3, 0.3))
+        t += beat * S.rng.choice([1, 1, 1.5, 2])
+    return S.finish(0.35, 3.0)
+
+
+def hindi(sec, seed):
+    S = Score(sec, seed)
+    a, b, c = arc(sec)
+    sa = hz(note("D3"))  # Sa = D
+    S.tanpura(sa, 0, sec, 1.0)
+    # warm pads on Sa-Pa and Sa-Ga (major, Bhupali colour), long and slow
+    for t0, st, ch in ((0, sec * 0.35, ["D3", "A3", "F#4"]), (sec * 0.33, sec * 0.3, ["B2", "F#3", "D4"]),
+                       (sec * 0.6, sec * 0.25, ["G2", "D3", "B3"]), (sec * 0.82, sec * 0.18 + 1, ["D3", "A3", "F#4"])):
+        for k, nm in enumerate(ch):
+            S.pad(hz(note(nm)), max(0, t0 - 1.5), st + 3, 0.15, bright=0.5, pan=(-0.35, 0.0, 0.35)[k])
+    # bansuri phrases in Raag Bhupali (S R G P D): Sa=D -> D E F# A B
+    D4, E4, Fs4, A4, B4, D5 = (note(x) for x in ("D4", "E4", "F#4", "A4", "B4", "D5"))
+    p1 = [(A4, 1.2), (B4, 0.6), (A4, 0.5), (Fs4, 1.0), (E4, 0.7), (D4, 2.2)]
+    p2 = [(Fs4, 0.8), (A4, 0.8), (B4, 1.0), (D5, 1.6), (B4, 0.6), (A4, 2.4)]
+    S.flute(p1, a + 0.5, 0.20)
+    if b + 0.5 + 7.4 < sec - 2:
+        S.flute(p2, b + 0.5, 0.22)
+    S.piano(hz(note("D3")), sec - 6, 0.3, 6)
+    return S.finish(0.40, 3.4)
+
+
+STYLES = {"deep": deep, "orchestral": orchestral, "hybrid": hybrid, "hindi": hindi}
+
+
+def make(seconds, seed=0, style="deep"):
+    return STYLES[style](seconds, seed)
+
+
+if __name__ == "__main__":
+    import soundfile as sf
+    style, secs, out = sys.argv[1], float(sys.argv[2]), sys.argv[3]
+    seed = int(sys.argv[4]) if len(sys.argv) > 4 else 1
+    sf.write(out, make(secs, seed, style), SR)
+    print("wrote", out)

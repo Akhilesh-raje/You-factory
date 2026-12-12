@@ -85,7 +85,7 @@ def signature(buf, at, octave=5, vol=0.55, shift=0, notes=(("A", 0), ("C", 1), (
         add(buf, bell(hz(name, octave + o)) * vol, at + i * 0.21)
 
 
-def make(seconds, seed=0, mood="lofi"):
+def make(seconds, seed=0, mood="cinematic"):
     if mood == "lofi":
         return _lofi(seconds, seed)
     rng = np.random.default_rng(seed)
@@ -206,6 +206,6 @@ if __name__ == "__main__":
     import soundfile as sf
     out, secs = sys.argv[1], float(sys.argv[2])
     seed = int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3].isdigit() else seed_for(sys.argv[3] if len(sys.argv) > 3 else out)
-    mood = sys.argv[4] if len(sys.argv) > 4 else os.environ.get("MUSIC_MOOD", "lofi")
+    mood = sys.argv[4] if len(sys.argv) > 4 else os.environ.get("MUSIC_MOOD", "cinematic")
     sf.write(out, make(secs, seed, mood), SR)
     print(f"music: {secs:.1f}s -> {out}")
