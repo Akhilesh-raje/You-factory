@@ -114,6 +114,97 @@ def delivery(sent, i):
         return speed * 1.02, 0.16 + jitter
     return speed, SENT_GAP + jitter
 
+
+# --- narration engine: phrase groups, contextual pauses, silence trimming, spoken numbers ---
+def phrase_groups(text, scene_i):
+    """Join sentences into natural phrase groups so the voice flows across sentence ends instead of
+    resetting after every full stop. A group ends early at a dramatic pause ("...") or a question.
+    Returns [(group_text, pause_after_seconds, pace)]."""
+    sents, out, buf = sentences(text), [], []
+    def close(k):
+        g = " ".join(buf).strip()
+        last = buf[-1].strip()
+        jitter = ((scene_i * 31 + k * 17) % 9) / 100      # 0-0.08 s, so no two gaps are identical
+        end = last.rstrip("।").rstrip() + ("." if last.endswith("।") else "")
+        if end.endswith(("...", "…")):
+            gap, pace = 0.42 + jitter * 2, speed * 0.95    # dramatic pause 0.42-0.58 s
+        elif end.endswith("?"):
+            gap, pace = 0.26 + jitter, speed * 0.98
+        elif end.endswith("!"):
+            gap, pace = 0.18 + jitter, speed * 1.03
+        elif len(g.split()) <= 5:
+            gap, pace = 0.24 + jitter, speed * 0.95        # a short punchy line lands, then a beat
+        else:
+            gap, pace = 0.15 + jitter, speed               # ordinary sentence end: 150-230 ms
+        out.append((g, gap, pace))
+    for k, sent in enumerate(sents):
+        buf.append(sent)
+        st = sent.strip()
+        chars = sum(len(b) for b in buf)
+        if st.endswith(("...", "…", "?")) or len(buf) >= 3 or chars >= 240 or k == len(sents) - 1:
+            close(k); buf = []
+    return out
+
+
+def trim(wav, keep_head=False, keep_tail=False, return_lead=False, thr=0.012, pad=0.035):
+    """Cut the voice model's own leading/trailing silence (keeping ~35 ms), so the pauses we add are
+    the pauses you hear - not ours plus a random amount of the model's."""
+    a = np.abs(wav)
+    idx = np.where(a > thr)[0]
+    lead = 0.0
+    if len(idx):
+        p = int(pad * SR)
+        s0 = 0 if keep_head else max(idx[0] - p, 0)
+        s1 = len(wav) if keep_tail else min(idx[-1] + p, len(wav))
+        lead = s0 / SR
+        wav = wav[s0:s1]
+    return (wav, lead) if return_lead else wav
+
+
+_H = ("शून्य एक दो तीन चार पाँच छह सात आठ नौ दस ग्यारह बारह तेरह चौदह पंद्रह सोलह सत्रह अठारह उन्नीस बीस इक्कीस "
+      "बाईस तेईस चौबीस पच्चीस छब्बीस सत्ताईस अट्ठाईस उनतीस तीस इकतीस बत्तीस तैंतीस चौंतीस पैंतीस छत्तीस सैंतीस "
+      "अड़तीस उनतालीस चालीस इकतालीस बयालीस तैंतालीस चवालीस पैंतालीस छियालीस सैंतालीस अड़तालीस उनचास पचास इक्यावन "
+      "बावन तिरपन चौवन पचपन छप्पन सत्तावन अट्ठावन उनसठ साठ इकसठ बासठ तिरसठ चौंसठ पैंसठ छियासठ सड़सठ अड़सठ उनहत्तर "
+      "सत्तर इकहत्तर बहत्तर तिहत्तर चौहत्तर पचहत्तर छिहत्तर सतहत्तर अठहत्तर उन्यासी अस्सी इक्यासी बयासी तिरासी "
+      "चौरासी पचासी छियासी सत्तासी अट्ठासी नवासी नब्बे इक्यानवे बानवे तिरानवे चौरानवे पचानवे छियानवे सत्तानवे "
+      "अट्ठानवे निन्यानवे").split()
+assert len(_H) == 100
+
+
+def hindi_number(n):
+    if n < 100:
+        return _H[n]
+    for size, word in ((10**7, "करोड़"), (10**5, "लाख"), (1000, "हज़ार"), (100, "सौ")):
+        if n >= size:
+            head, rest = divmod(n, size)
+            return (hindi_number(head) + " " + word + (" " + hindi_number(rest) if rest else "")).strip()
+    return str(n)
+
+
+def hindi_year(n):
+    if 1100 <= n <= 1999:
+        return _H[n // 100] + " सौ" + (" " + _H[n % 100] if n % 100 else "")
+    return hindi_number(n)
+
+
+def speakable(text):
+    """Text as it should be SPOKEN (the captions keep the original). For Hindi: numbers become words,
+    years read the Indian way (1857 -> अठारह सौ सत्तावन), % -> प्रतिशत, so numbers flow into the
+    sentence instead of being read as isolated digit blocks."""
+    if not str(script.get("languageCode", "")).startswith("hi"):
+        return text
+    def num(m):
+        raw = m.group(0)
+        if "." in raw:
+            a, b = raw.replace(",", "").split(".", 1)
+            return hindi_number(int(a)) + " दशमलव " + " ".join(_H[int(d)] for d in b)
+        v = int(raw.replace(",", ""))
+        if "," not in raw and len(raw) == 4 and 1000 <= v <= 2099:
+            return hindi_year(v)
+        return hindi_number(v) if v < 10**9 else raw
+    text = re.sub(r"(?<![\w.])\d{1,3}(?:,\d{2,3})+(?:\.\d+)?|(?<![\w.])\d+(?:\.\d+)?", num, text)
+    return text.replace("%", " प्रतिशत")
+
 scenes, total = [], 0.0
 for i, s in enumerate(script["scenes"]):
     text = (s.get("narration") or "").strip()
@@ -122,40 +213,46 @@ for i, s in enumerate(script["scenes"]):
         continue
     audio = [np.zeros(int(SR * LEAD), np.float32)]
     t, words = LEAD, []
-    for si, sent in enumerate(sentences(text)):
+    for si, (group, gap, sp) in enumerate(phrase_groups(text, i)):
         cur = None
-        sp, gap = delivery(sent, si + i)
         t0, n0 = t, len(words)
+        spoken = speakable(group)  # numbers -> words etc., for the voice only (captions keep the digits)
         if SARVAM:
             try:
-                seg = sarvam(sent, sp)
+                seg = trim(sarvam(spoken, sp))
                 audio.append(seg); t += len(seg) / SR
             except Exception as e:  # noqa: BLE001  switch the rest of the video to the free voice
                 print(f"  ! {e} - switching to the free Kokoro voice {KOKORO_VOICE}", flush=True)
                 SARVAM = False
-        for r in ([] if SARVAM else pipe(sent, speed=sp, split_pattern=None)):
-            seg = r.audio.cpu().numpy() if hasattr(r.audio, "cpu") else np.asarray(r.audio, np.float32)
-            for tok in r.tokens or []:
-                if tok.start_ts is None:
-                    continue
-                if cur is None:
-                    cur = {"w": "", "start": t + tok.start_ts, "end": t + tok.end_ts}
-                cur["w"] += tok.text
-                cur["end"] = t + (tok.end_ts or tok.start_ts)
-                if tok.whitespace:
-                    words.append(cur); cur = None
-            audio.append(seg); t += len(seg) / SR
+        if not SARVAM:
+            parts = [r for r in pipe(spoken, speed=sp, split_pattern=None)]
+            for k, r in enumerate(parts):
+                seg = r.audio.cpu().numpy() if hasattr(r.audio, "cpu") else np.asarray(r.audio, np.float32)
+                lead = 0.0
+                if k == 0 or k == len(parts) - 1:  # trim the model's own silence at the group's edges
+                    seg, lead = trim(seg, keep_head=(k != 0), keep_tail=(k != len(parts) - 1), return_lead=True)
+                for tok in (r.tokens or []) if spoken == group else []:  # token timings only when text is unchanged
+                    if tok.start_ts is None:
+                        continue
+                    if cur is None:
+                        cur = {"w": "", "start": t + tok.start_ts - lead, "end": t + tok.end_ts - lead}
+                    cur["w"] += tok.text
+                    cur["end"] = t + (tok.end_ts or tok.start_ts) - lead
+                    if tok.whitespace:
+                        words.append(cur); cur = None
+                audio.append(seg); t += len(seg) / SR
         if cur: words.append(cur)
         if len(words) == n0 and t > t0:
-            # Kokoro gives word timings only for English. For other languages (Hindi...), spread the
-            # sentence's words over its audio by length, so captions and shot cues still line up.
-            ws = sent.split()
-            total_chars = sum(len(w) for w in ws) or 1
-            pos = t0 + 0.04
-            span = max(t - t0 - 0.08, 0.1)
-            for w in ws:
-                d = span * len(w) / total_chars
-                words.append({"w": w, "start": pos, "end": pos + d * 0.92})
+            # No word timings (Sarvam, Hindi, or text the voice got in spoken form): spread the
+            # group's ORIGINAL words over its audio, giving punctuation extra time for the pause it gets.
+            ws = group.split()
+            weight = [len(w) + (5 if w.endswith(("...", "…")) else 3 if w.endswith((".", "।", "?", "!")) else 1 if w.endswith((",", ";", ":", "—")) else 0) for w in ws]
+            total_w = sum(weight) or 1
+            pos = t0 + 0.03
+            span = max(t - t0 - 0.06, 0.1)
+            for w, wt in zip(ws, weight):
+                d = span * wt / total_w
+                words.append({"w": w, "start": pos, "end": pos + d * (len(w) / wt if wt else 1) * 0.95})
                 pos += d
         audio.append(np.zeros(int(SR * gap), np.float32)); t += gap
     audio[-1] = np.zeros(int(SR * TAIL), np.float32)  # last gap becomes the tail
