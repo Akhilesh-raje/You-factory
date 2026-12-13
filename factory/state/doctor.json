@@ -198,5 +198,13 @@
   "kind": "transient",
   "summary": "The episode generation failed because the final script length of 906 words fell just slightly short of the quality gate's minimum word count threshold (937 words) after several repair and extension attempts.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49151016885",
+  "date": "2026-12-13 19:31",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The automated episode generation failed because multiple free LLM endpoints returned malformed JSON or failed to respond during text generation and expansion rounds, causing word counts to fall outside the acceptable range.",
+  "action": "re-ran the factory once"
  }
 ]
