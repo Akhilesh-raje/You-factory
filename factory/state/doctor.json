@@ -134,5 +134,13 @@
   "kind": "quota",
   "summary": "The workflow failed because the free-tier daily rate limits and quota limits were exceeded across multiple AI models (Gemini JSON parsing errors and OpenRouter rate limit 'free-models-per-day' errors) during the episode writing step.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "49140148162",
+  "date": "2026-12-13 17:40",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The check step failed because the scene assets generated undefined image filenames (`missing image undefined.jpg`), indicating that the pipeline failed to map or assign visual assets to the scene cues correctly before rendering.",
+  "action": "couldn't produce a safe fix ('old' text found 0x in scripts/pipeline.mjs (must be exactly once)); opened an issue"
  }
 ]
