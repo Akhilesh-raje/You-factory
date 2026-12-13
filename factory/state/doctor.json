@@ -70,5 +70,13 @@
   "kind": "bug",
   "summary": "The episode generation process produced a script where nearly all image references are 'undefined.jpg', causing the validation check to fail.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/26 - auto-merged and re-ran"
+ },
+ {
+  "run": "49130940001",
+  "date": "2026-12-13 16:17",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The episode generation process produced a JSON file where image references are 'undefined', causing the validation script to fail when checking for 'undefined.jpg'.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/27 - auto-merged and re-ran"
  }
 ]
