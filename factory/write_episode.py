@@ -303,8 +303,8 @@ Only list sentences that need a fix.\n\nSENTENCES:\n""" + "\n".join(f"- {s}" for
 def to_visual(v, name, photos, i, long_form=True):
     t = v.get("type")
     photo_key = v.get("key") or v.get("photo") or v.get("image") or v.get("label")
-    if t == "photo" and photo_key and str(photo_key) in photos:
-        pk = str(photo_key)
+    if (t == "photo" or not t) and photos:
+        pk = str(photo_key) if photo_key and str(photo_key) in photos else sorted(photos.keys())[i % len(photos)]
         m = photos[pk]
         d = {"type": "image" if long_form else "photo", "src": f"images/{name}/{pk}.jpg",
              "caption": v.get("caption", "")[:40], "sub": v.get("sub", "")[:40], "move": ["in", "left", "out", "right"][i % 4]}
