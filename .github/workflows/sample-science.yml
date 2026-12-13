@@ -1,0 +1,99 @@
+# ONE sample clay science short for the Polo Labs channel (code lives in the minipolo repo; runs here so it does not wait behind Mini Polo's render queue). Nothing is published; the result goes to the previews branch.
+name: sample-science
+on:
+  workflow_dispatch:
+    inputs:
+      stills_only: { description: "1 = only a few test pictures", default: "1" }
+permissions: { contents: write }
+env: { MP_REPO: minipolo-studio/minipolo }
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: "${{ env.MP_REPO }}", path: mp }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Voice, timing, captions, music
+        env: { CORE: "${{ github.workspace }}" }
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          python -m venv .venv-tts
+          .venv-tts/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy scipy \
+            'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
+          .venv-tts/bin/python mp/engine/science_sample.py voice work
+      - uses: actions/upload-artifact@v4
+        with: { name: sci-audio, path: work, retention-days: 3 }
+  render:
+    needs: voice
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { part: [0, 1, 2, 3, 4, 5] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: "${{ env.MP_REPO }}", path: mp }
+      - uses: actions/download-artifact@v4
+        with: { name: sci-audio, path: work }
+      - name: Blender 4.2 LTS
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libxi6 libxkbcommon0 libxrender1 libxxf86vm1 libxfixes3 libsm6 libgl1 libegl1 >/dev/null
+          curl -sSL -o /tmp/b.tar.xz https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+          mkdir -p /tmp/blender && tar -xf /tmp/b.tar.xz -C /tmp/blender --strip-components=1
+      - name: Render
+        env: { CORE: "${{ github.workspace }}", TIMING: work/timing.json }
+        run: |
+          mkdir -p out
+          if [ "${{ inputs.stills_only }}" = "1" ]; then
+            [ "${{ matrix.part }}" = "0" ] || exit 0
+            /tmp/blender/blender -b --python mp/engine/science_show.py -- out stills 2>&1 | grep -E "^still|Traceback|Error|line [0-9]" | tail -30
+            mkdir -p jpg; for f in out/still_*.png; do ffmpeg -v error -y -i "$f" -q:v 3 "jpg/sci-$(basename "${f%.png}").jpg"; done
+          else
+            export CLAY_START=$(( ${{ matrix.part }} * 96 + 1 )) CLAY_END=$(( ${{ matrix.part }} * 96 + 96 ))
+            S=$(date +%s)
+            /tmp/blender/blender -b --python mp/engine/science_show.py -- out full 2>&1 | grep -E "Traceback|Error|line [0-9]" | tail -30
+            echo "part ${{ matrix.part }}: $(ls out/f_*.png | wc -l) frames in $(( $(date +%s) - S )) s"
+          fi
+          ls out | head -3
+      - uses: actions/upload-artifact@v4
+        if: inputs.stills_only != '1'
+        with: { name: "sci-frames-${{ matrix.part }}", path: out, retention-days: 2 }
+      - name: Push stills to previews
+        if: inputs.stills_only == '1' && matrix.part == 0
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          git config --global user.name "polo-bot"; git config --global user.email "polo-bot@users.noreply.github.com"
+          git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv 2>/dev/null || {
+            mkdir pv && cd pv && git init -q -b previews && git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" && cd ..; }
+          mkdir -p pv/stills; cp jpg/*.jpg pv/stills/
+          cd pv && git add -A && git commit -q -m "science stills" && for i in 1 2 3; do git pull -q --rebase origin previews 2>/dev/null; git push -q origin HEAD:previews && break; sleep 4; done
+  assemble:
+    needs: render
+    if: inputs.stills_only != '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: "${{ env.MP_REPO }}", path: mp }
+      - uses: actions/download-artifact@v4
+        with: { name: sci-audio, path: work }
+      - uses: actions/download-artifact@v4
+        with: { path: frames, pattern: "sci-frames-*", merge-multiple: true }
+      - name: Assemble
+        env: { CORE: "${{ github.workspace }}", GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          echo "frames: $(ls frames/f_*.png | wc -l)"
+          python3 mp/engine/science_sample.py assemble frames work science_sample.mp4
+          for s in 1 5 10 15 20 23; do ffmpeg -v error -y -ss $s -i science_sample.mp4 -frames:v 1 -q:v 3 prev_$s.jpg; done
+          git config --global user.name "polo-bot"; git config --global user.email "polo-bot@users.noreply.github.com"
+          git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv 2>/dev/null || {
+            mkdir pv && cd pv && git init -q -b previews && git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" && cd ..; }
+          mkdir -p pv/samples/science; cp science_sample.mp4 prev_*.jpg pv/samples/science/
+          cd pv && git add -A && git commit -q -m "science sample" && for i in 1 2 3; do git pull -q --rebase origin previews 2>/dev/null; git push -q origin HEAD:previews && break; sleep 4; done
