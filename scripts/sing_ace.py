@@ -30,7 +30,7 @@ for backend in ("pt", "transformers", "torch"):
 else:
     thinking = False
 params = GenerationParams(caption=song["caption"], lyrics=song["lyrics"], duration=secs, bpm=song.get("bpm"),
-                          keyscale=song.get("key", ""), vocal_language="en", inference_steps=8, shift=3.0, seed=7, thinking=thinking)
+                          keyscale=song.get("key", ""), vocal_language="en", inference_steps=8, shift=3.0, seed=int(os.environ.get("ACE_SEED", "7")), thinking=thinking)
 cfg = GenerationConfig(batch_size=1, use_random_seed=False, audio_format="mp3")
 t1 = time.time()
 try:
