@@ -1,0 +1,900 @@
+{
+ "title": "How Do You Stop a 5,000kg WAR MACHINE?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/indian_war_elephants_at_gaug.jpg",
+   "caption": "War elephants at Gaugamela",
+   "sub": "331 BC",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "331 BC",
+   "narration": "Alexander the Great was so terrified of a new weapon that he spent the night before battle sacrificing to the God of Fear. I'm Maya, welcome to Polo - and this story is about the day the world's greatest conqueror met his match.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261213r26/alexander_the_great_356_23_b.jpg",
+     "caption": "Alexander the Great",
+     "sub": "Macedon",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iraq",
+    "Iran"
+   ],
+   "highlight": [
+    "Iraq"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PERSIAN EMPIRE",
+   "date": "331 BC",
+   "narration": "He was deep in the Persian Empire, near modern-day Iraq. His scouts came back with a report that sounded like a hallucination. The Persians didn't just have men and horses.",
+   "shots": [
+    {
+     "cue": "persians",
+     "type": "image",
+     "src": "images/ep20261213r26/batalla_de_gaugamela_m_a_n_i.jpg",
+     "caption": "Darius III of Persia",
+     "sub": "Battle of Gaugamela",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Weight Comparison",
+   "sub": "Kilograms",
+   "items": [
+    {
+     "label": "War Elephant",
+     "value": 5000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Cavalry Horse",
+     "value": 500.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "331 BC",
+   "narration": "They had fifteen massive, gray beasts from the far east. These elephants weighed roughly 3,500–5,000 kg (3–5 long tons). To a soldier from Greece, these were monsters from a nightmare.",
+   "shots": [
+    {
+     "cue": "monsters",
+     "type": "image",
+     "src": "images/ep20261213r26/elephant_and_castle_fresco_i.jpg",
+     "caption": "Medieval depiction of war elephants",
+     "sub": "12th Century",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/battle_of_gaugamela.jpg",
+   "caption": "The Battle of Gaugamela",
+   "sub": "331 BC",
+   "move": "out",
+   "old": true,
+   "date": "331 BC",
+   "narration": "Alexander called for a sacrifice to Phobos. That's the Greek god of panic and dread. But when he finally saw them in action, the nightmare became real.",
+   "shots": [
+    {
+     "cue": "action",
+     "type": "image",
+     "src": "images/ep20261213r26/the_battle_at_arbela_gaugame.jpg",
+     "caption": "The clash at Arbela",
+     "sub": "331 BC",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FIRST SIGHT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/pietro_da_cortona_battle_of_.jpg",
+   "caption": "The struggle at Gaugamela",
+   "sub": "331 BC",
+   "move": "in",
+   "old": true,
+   "date": "331 BC",
+   "narration": "At the Battle of Gaugamela, the Persians placed their elephants right in the center. They were there to do one thing: trample anyone who didn't run away first. Alexander was deeply impressed.",
+   "shots": [
+    {
+     "cue": "impressed",
+     "type": "image",
+     "src": "images/ep20261213r26/clay_tablet_rev_alexander_s_.jpg",
+     "caption": "Babylonian tablet recording the battle",
+     "sub": "331 BC",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/alexander_entering_babylon.jpg",
+   "caption": "Alexander enters Babylon",
+   "sub": "331 BC",
+   "move": "out",
+   "date": "331 BC",
+   "narration": "Some sources say the elephants didn't even fight that day because they were tired from marching. But Alexander didn't care. He captured all fifteen and added them to his own army.",
+   "shots": [
+    {
+     "cue": "army",
+     "type": "image",
+     "src": "images/ep20261213r26/stater_alexandria_alexander_.jpg",
+     "caption": "Coin showing Alexander with elephant sca",
+     "sub": "320 BC",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/le_brun_alexander_and_porus.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "331 BC",
+   "narration": "He even created a special job for his best officers: the Elephantarch. Think of it as a General for the heavy armor division. But he was about to learn that fifteen elephants were nothing.",
+   "shots": [
+    {
+     "cue": "nothing",
+     "type": "image",
+     "src": "images/ep20261213r26/waltersbacchustriumphsarcoph.jpg",
+     "caption": "Roman sarcophagus of triumph in India",
+     "sub": "2nd Century AD",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Pakistan",
+    "India"
+   ],
+   "highlight": [
+    "Pakistan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE ROAD TO INDIA",
+   "date": "331 BC",
+   "narration": "As he pushed further east into modern-day Pakistan and India, the rumors changed. The kings there didn't have fifteen elephants. They had thousands. Because the real monsters were waiting in the jungle.",
+   "shots": [
+    {
+     "cue": "jungle",
+     "type": "image",
+     "src": "images/ep20261213r26/conjectural_reconstruction_o.jpg",
+     "caption": "Ancient Indian city gateway",
+     "sub": "500 BC",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SPIKED WALLS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/porus_awaits_the_attack_of_a.jpg",
+   "caption": "King Porus prepares for battle",
+   "sub": "326 BC",
+   "move": "in",
+   "date": "326 BC",
+   "narration": "In 326 BC, Alexander reached the Hydaspes River. Waiting on the other side was King Porus. When it came to defeating Porus, who ruled in what is now Punjab region, Alexander found himself facing a force of between 85 and 100 war elephants at the Battle of the Hydaspes.",
+   "shots": [
+    {
+     "cue": "what",
+     "type": "image",
+     "src": "images/ep20261213r26/battle_of_gaugamela_arbela_p.jpg",
+     "caption": "Porus at the Hydaspes",
+     "sub": "17th Century painting",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/war_over_the_buddha_s_relics.jpg",
+   "caption": "Ancient relief of war elephants",
+   "sub": "Sanchi Stupa",
+   "move": "out",
+   "date": "326 BC",
+   "narration": "These weren't just wild animals. They were trained machines. Many had iron spikes fitted onto their tusks. Imagine a five-ton beast running at you with giant, metal-tipped spears.",
+   "shots": [
+    {
+     "cue": "spears",
+     "type": "image",
+     "src": "images/ep20261213r26/death_of_eleazer.jpg",
+     "caption": "The scale of an elephant in battle",
+     "sub": "1866 engraving",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/alexander_the_great_and_king.jpg",
+   "caption": "Alexander vs King Porus",
+   "sub": "1750 illustration",
+   "move": "in",
+   "old": true,
+   "date": "326 BC",
+   "narration": "Porus spaced them out in front of his infantry. He knew Alexander’s famous cavalry would be useless. Horses hate the smell of elephants. They won't charge them; they just panic and bolt.",
+   "shots": [
+    {
+     "cue": "panic",
+     "type": "image",
+     "src": "images/ep20261213r26/le_brun_alexander_and_porus.jpg",
+     "caption": "Alexander and Porus",
+     "sub": "1673 painting",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/the_phalanx_attacking_the_ce.jpg",
+   "caption": "The Macedonian Phalanx",
+   "sub": "Ancient formation",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "326 BC",
+   "narration": "When the battle started, the elephants smashed into the Macedonian phalanx. They lifted men with their trunks and threw them. They crushed soldiers under their feet. But Alexander’s men noticed one tiny weakness.",
+   "shots": [
+    {
+     "cue": "weakness",
+     "type": "image",
+     "src": "images/ep20261213r26/six_thousand_years_of_histor.jpg",
+     "caption": "The chaos of the elephant charge",
+     "sub": "Hydaspes",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WEAK SPOT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/the_phalanx_attacking_the_ce.jpg",
+   "caption": "Phalanx tactics",
+   "sub": "Macedon",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "326 BC",
+   "narration": "The Macedonians were smart. They realized that if you try to block an elephant, you die. So they changed their formation. They loosened their ranks to let the beasts pass right through.",
+   "shots": [
+    {
+     "cue": "through",
+     "type": "image",
+     "src": "images/ep20261213r26/schlacht_bei_zama_gem_lde_h_.jpg",
+     "caption": "Elephants passing through infantry ranks",
+     "sub": "Zama (later era)",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/battle_at_lanka_ramayana_uda.jpg",
+   "caption": "Drivers on war elephants",
+   "sub": "1648 painting",
+   "move": "out",
+   "old": true,
+   "date": "326 BC",
+   "narration": "Once the elephant was surrounded, the soldiers attacked the only soft parts: the legs. They threw javelins at the mahouts—the drivers—who sat on the elephants' necks. Without a driver, the elephant is just a giant, scared animal.",
+   "shots": [
+    {
+     "cue": "driver",
+     "type": "image",
+     "src": "images/ep20261213r26/king_naresuan_vs_mingyi_swa_.jpg",
+     "caption": "Close combat on elephants",
+     "sub": "Southeast Asia",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/elephantparadehue.jpg",
+   "caption": "The aftermath of Hydaspes",
+   "move": "in",
+   "fit": "contain",
+   "sub": "326 BC",
+   "date": "326 BC",
+   "narration": "The wounded elephants eventually panicked. They turned around and started trampling their own Indian army. It was a bloodbath on both sides. Alexander won, but his men were traumatized.",
+   "shots": [
+    {
+     "cue": "traumatized",
+     "type": "image",
+     "src": "images/ep20261213r26/tetradrachm_from_alexandria_.jpg",
+     "caption": "Alexander with the elephant crown",
+     "sub": "323 BC",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE GANGES VALLEY",
+   "date": "326 BC",
+   "narration": "Alexander manoeuvered and engaged with just his infantry and cavalry, ultimately defeating Porus' forces, including his elephant corps, albeit at some cost. But even this victory couldn't prepare them for what lay across the next river.",
+   "shots": [
+    {
+     "cue": "river",
+     "type": "image",
+     "src": "images/ep20261213r26/taxila_ruins.jpg",
+     "caption": "Ruins of ancient Taxila",
+     "sub": "Pakistan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE JUNGLE WALL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/conjectural_reconstruction_o.jpg",
+   "caption": "The Nanda Empire's gate",
+   "sub": "Magadha",
+   "move": "in",
+   "date": "326 BC",
+   "narration": "Alexander wanted to keep going. He wanted to see the end of the world. But his scouts came back with a new report about the Nanda Empire, just a few days' march away.",
+   "shots": [
+    {
+     "cue": "march",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NANDA EMPIRE"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Elephant Forces",
+   "items": [
+    {
+     "label": "King Porus",
+     "value": "100",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Nanda Empire",
+     "value": "6,000",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "326 BC",
+   "narration": "According to Plutarch, the Nanda force included 200,000 infantry; 80,000 cavalry; 6,000 elephants; and 8,000 chariots. But the number that broke the Macedonians was the elephants. According to Curtius, Alexander learned that the Nanda had 3,000 elephants. Plutarch inflates these numbers significantly... according to him, the Nanda force included... 6,000 elephants.",
+   "shots": [
+    {
+     "cue": "6,000",
+     "type": "image",
+     "src": "images/ep20261213r26/elephantparadehue.jpg",
+     "caption": "Modern elephant parade",
+     "sub": "Vietnam",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/mohra_muradu_ancient_buddhis.jpg",
+   "caption": "Buddhist ruins near Taxila",
+   "sub": "Pakistan",
+   "move": "in",
+   "date": "326 BC",
+   "narration": "Imagine that. They had just barely survived 100 elephants. Looking further east again, Alexander could see that the emperors and kings of the Nanda Empire and Gangaridai could deploy between 3,000 and 6,000 war elephants. The soldiers looked at their dented shields and their dead friends and they said: No.",
+   "shots": [
+    {
+     "cue": "no",
+     "type": "image",
+     "src": "images/ep20261213r26/ancient_taxila_university_si.jpg",
+     "caption": "Bhir Mound ruins",
+     "sub": "Taxila",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Pakistan"
+   ],
+   "highlight": [
+    "Pakistan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE BEAS RIVER",
+   "date": "326 BC",
+   "narration": "For the first time in his life, Alexander's men refused to follow him. They mutinied at the Beas River. And that’s when the world’s most famous army simply... stopped.",
+   "shots": [
+    {
+     "cue": "stopped",
+     "type": "image",
+     "src": "images/ep20261213r26/sirsukhwall_jpg.jpg",
+     "caption": "Ancient city wall of Sirsukh",
+     "sub": "Taxila",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "IF YOU CAN'T BEAT THEM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/alexander_entering_babylon.jpg",
+   "caption": "Alexander in Babylon",
+   "sub": "323 BC",
+   "move": "in",
+   "date": "323 BC",
+   "narration": "Alexander had to turn back. He never conquered India. But he didn't forget the elephants. By the time he got back to Babylon, he had a massive force of them guarding his palace.",
+   "shots": [
+    {
+     "cue": "palace",
+     "type": "image",
+     "src": "images/ep20261213r26/nubian_elephant_culture_nubi.jpg",
+     "caption": "Elephant culture artifact",
+     "sub": "Aswan",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/egypt_greece_reign_of_ptolem.jpg",
+   "caption": "Post-Alexander coin",
+   "sub": "305 BC",
+   "move": "out",
+   "fit": "contain",
+   "date": "323 BC",
+   "narration": "After he died, his generals fought over his empire. And the most important prize wasn't gold or land. It was the elephants. They even traded entire provinces for them.",
+   "shots": [
+    {
+     "cue": "traded",
+     "type": "image",
+     "src": "images/ep20261213r26/stater_alexandria_alexander_.jpg",
+     "caption": "Macedonian stater",
+     "sub": "Berlin Museum",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "highlight": [
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SELEUCID TERRITORY",
+   "date": "323 BC",
+   "narration": "Indeed, the Seleucid–Mauryan war of 305–303 BC ended with the Seleucids ceding vast eastern territories in exchange for 500 war elephants. It turns out, if you can't beat them, you buy them.",
+   "shots": [
+    {
+     "cue": "buy",
+     "type": "image",
+     "src": "images/ep20261213r26/an_elephant_pulling_a_superm.jpg",
+     "caption": "Elephants used in WWII",
+     "sub": "India, 1944",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GIANT'S LEGACY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/hannibal_traverse_le_rh_ne_h.jpg",
+   "caption": "The legacy of the elephant",
+   "move": "in",
+   "sub": "Vietnam",
+   "date": "PRESENT",
+   "narration": "In some regions they maintained a firm presence on the battlefield throughout the Medieval era. They only disappeared when gunpowder became common. A bullet doesn't care how big you are.",
+   "shots": [
+    {
+     "cue": "common",
+     "type": "image",
+     "src": "images/ep20261213r26/schlacht_bei_zama_gem_lde_h_.jpg",
+     "caption": "Battle of Zama",
+     "sub": "202 BC",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/south_asia_non_political_wit.jpg",
+   "caption": "Alexander meets Porus",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Charles Le Brun",
+   "date": "PRESENT",
+   "narration": "But for one moment in history, these animals were the ultimate weapon. They were the only thing that could make Alexander the Great look at a map and decide to go home.",
+   "shots": [
+    {
+     "cue": "home",
+     "type": "image",
+     "src": "images/ep20261213r26/tetradrachm_from_alexandria_.jpg",
+     "caption": "The conqueror's legacy",
+     "sub": "300 BC",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/indian_war_elephants_at_gaug.jpg",
+   "caption": "The nightmare of Gaugamela",
+   "sub": "Polo",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "PRESENT",
+   "narration": "Alexander the Great would come in contact with the Nanda Empire on the banks of the Beas River and was forced to return due to his army's unwillingness to advance. I'm Maya, this was Polo - subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261213r26/sirsukh_signboard_jpg.jpg",
+     "caption": "Alexander's final city",
+     "move": "in",
+     "sub": "Babylon"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MAHOUT'S BOND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/war_over_the_buddha_s_relics.jpg",
+   "caption": "Ancient elephant training",
+   "sub": "Sanchi Stupa",
+   "move": "in",
+   "date": "326 BC",
+   "narration": "To understand why Alexander’s men were so afraid, you have to look at how these giants were raised. In ancient India, catching and training a war elephant was a royal science. It wasn't just about size; it was about discipline.",
+   "shots": [
+    {
+     "cue": "giants",
+     "type": "image",
+     "src": "images/ep20261213r26/an_elephant_pulling_a_superm.jpg",
+     "caption": "Working giants",
+     "sub": "India",
+     "move": "left"
+    },
+    {
+     "cue": "discipline",
+     "type": "image",
+     "src": "images/ep20261213r26/perimeter_wall_of_the_sirsuk.jpg",
+     "caption": "Training the elite",
+     "move": "in",
+     "sub": "Ancient Relief"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/battle_at_lanka_ramayana_uda.jpg",
+   "caption": "The mahout at war",
+   "sub": "1648 painting",
+   "move": "right",
+   "old": true,
+   "date": "326 BC",
+   "narration": "Each elephant had a mahout, a lifelong partner who sat on its neck. These drivers were the brain of the beast. But they also carried a dark secret: a poisoned rod or a spike.",
+   "shots": [
+    {
+     "cue": "neck",
+     "type": "image",
+     "src": "images/ep20261213r26/a_picture_of_sirsukh_texila_.jpg",
+     "caption": "Guiding the beast",
+     "move": "in",
+     "sub": "Udaipur"
+    },
+    {
+     "cue": "also",
+     "type": "image",
+     "src": "images/ep20261213r26/pietro_da_cortona_battle_of_.jpg",
+     "caption": "The driver's role",
+     "sub": "331 BC",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/sirsukh_texila_by_usman_ghan.jpg",
+   "caption": "The center of the line",
+   "move": "in",
+   "sub": "Gaugamela",
+   "date": "326 BC",
+   "narration": "If the elephant turned on its own troops, the mahout was ordered to kill it instantly by driving that spike into its skull. Alexander’s archers realized this quickly. They didn't aim for the five-ton body.",
+   "shots": [
+    {
+     "cue": "skull",
+     "type": "image",
+     "src": "images/ep20261213r26/death_of_eleazer.jpg",
+     "caption": "The vulnerable mahout",
+     "sub": "1866 engraving",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "body",
+     "type": "image",
+     "src": "images/ep20261213r26/other_angle_of_sirsukh_taxil.jpg",
+     "caption": "Aiming for the head",
+     "move": "in",
+     "sub": "Ancient combat"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/clay_tablet_rev_alexander_s_.jpg",
+   "caption": "Records of the terror",
+   "sub": "Babylonian tablet",
+   "move": "left",
+   "date": "326 BC",
+   "narration": "They aimed for the man on top. Once the driver fell, the five-ton beast became a blind, screaming wreck that crushed everything in its path. But what happened when the elephants weren't alone?",
+   "shots": [
+    {
+     "cue": "wreck",
+     "type": "image",
+     "src": "images/ep20261213r26/west_asia_non_political_with.jpg",
+     "caption": "The chaos recorded",
+     "move": "in",
+     "sub": "331 BC"
+    },
+    {
+     "cue": "alone",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India",
+      "Pakistan"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT INDIA"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FIRE AND THE SCYTHE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/hannibal_traverse_le_rh_ne_h.jpg",
+   "caption": "Elephants in the West",
+   "sub": "1878 illustration",
+   "move": "in",
+   "old": true,
+   "date": "280 BC",
+   "narration": "After Alexander, his successors and even the Romans had to get creative to stop an elephant charge. They stopped trying to out-muscle them. Instead, they used the elephants' own senses against them.",
+   "shots": [
+    {
+     "cue": "creative",
+     "type": "image",
+     "src": "images/ep20261213r26/battle_of_gaugamela.jpg",
+     "caption": "Carthaginian tactics",
+     "move": "out",
+     "sub": "Rhone River"
+    },
+    {
+     "cue": "senses",
+     "type": "image",
+     "src": "images/ep20261213r26/elephant_and_castle_fresco_i.jpg",
+     "caption": "Medieval beast",
+     "sub": "12th Century",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/waltersbacchustriumphsarcoph.jpg",
+   "caption": "The armored tower",
+   "move": "out",
+   "sub": "San Baudelio",
+   "date": "280 BC",
+   "narration": "The Romans eventually used pots of fire and ox-drawn wagons covered in long, sharp spikes. They learned that elephants have incredibly sensitive feet. One well-placed spike could stop a charge faster than a hundred spears.",
+   "shots": [
+    {
+     "cue": "wagons",
+     "type": "image",
+     "src": "images/ep20261213r26/batalla_de_gaugamela_m_a_n_i.jpg",
+     "caption": "Fighting the fortress",
+     "move": "out",
+     "sub": "Spain"
+    },
+    {
+     "cue": "spears",
+     "type": "image",
+     "src": "images/ep20261213r26/six_thousand_years_of_histor.jpg",
+     "caption": "The wall of spikes",
+     "sub": "Arbela",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/alexander_the_great_and_king.jpg",
+   "caption": "The tactical shift",
+   "sub": "1750 illustration",
+   "move": "out",
+   "old": true,
+   "date": "280 BC",
+   "narration": "So, how did Alexander's men beat them? They didn't use brute force. They used agility, javelins to the eyes, and spears to the legs. They turned the most terrifying weapon of the ancient world into a liability.",
+   "shots": [
+    {
+     "cue": "agility",
+     "type": "image",
+     "src": "images/ep20261213r26/battle_of_gaugamela_arbela_p.jpg",
+     "caption": "Dodging the charge",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Hydaspes"
+    },
+    {
+     "cue": "liability",
+     "type": "image",
+     "src": "images/ep20261213r26/alexander_the_great_356_23_b.jpg",
+     "caption": "The giant defeated",
+     "move": "out",
+     "sub": "326 BC"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/porus_awaits_the_attack_of_a.jpg",
+   "caption": "The conqueror's choice",
+   "move": "out",
+   "sub": "Macedon",
+   "date": "280 BC",
+   "narration": "The first reaction was terror and a sacrifice to the God of Fear. The final answer was cold, hard math and a few sharp tools. If you were there, would you have stood your ground?",
+   "shots": [
+    {
+     "cue": "math",
+     "type": "image",
+     "src": "images/ep20261213r26/south_asia_non_political_wit.jpg",
+     "caption": "Analyzing the threat",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Bourg-en-Bresse"
+    },
+    {
+     "cue": "ground",
+     "type": "image",
+     "src": "images/ep20261213r26/nubian_elephant_culture_nubi.jpg",
+     "caption": "Standing fast",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Ancient Greece"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r26/egypt_greece_reign_of_ptolem.jpg",
+   "caption": "The legacy of the coin",
+   "sub": "305 BC",
+   "move": "in",
+   "fit": "contain",
+   "date": "280 BC",
+   "narration": "Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261213r26/king_naresuan_vs_mingyi_swa_.jpg",
+     "caption": "Alexander's image",
+     "move": "out",
+     "sub": "Ptolemaic Egypt"
+    }
+   ]
+  }
+ ]
+}
