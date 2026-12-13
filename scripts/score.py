@@ -681,3 +681,126 @@ def for_channel(channel, seconds, seed):
     style = styles[seed % len(styles)]
     start = start_for(style, min(seconds, 150), seed) if channel == "bharat" else None   # Hindi: a new entry point every video
     return style, make_long(seconds, seed, style, start=start)
+
+
+# ================================================================ Mini Polo kid-pop v2 (grid-locked "perfect beat")
+# Song form kids channels use: jingle -> groove -> build -> catchy chorus -> clap-along break -> chorus -> jingle.
+# Everything is quantised exactly to the beat (no humanising), soft timbres, bright major keys,
+# a short hook repeated with small changes (repetition + predictability = what holds little listeners).
+def _uke(S, freqs, t, vel=0.35, up=False, pan=-0.15):
+    order = freqs[::-1] if up else freqs
+    for k, f in enumerate(order):
+        n = int(0.9 * SR); tt = np.arange(n) / SR
+        x = sum((1 / h ** 1.2) * np.sin(2 * np.pi * f * h * tt) * np.exp(-tt * (5 + 2.2 * h)) for h in range(1, 7))
+        S.put(lp((x * vel * np.minimum(1, tt / 0.002)).astype(np.float32), 3200), t + k * 0.011, pan, 0.45)
+
+
+def _glock(S, f, t, vel=0.3, pan=0.2):  # soft glockenspiel: rounded, filtered, quick decay (not a sharp bell)
+    n = int(1.2 * SR); tt = np.arange(n) / SR
+    x = (np.sin(2 * np.pi * f * tt) * np.exp(-tt * 3.0) + 0.25 * np.sin(2 * np.pi * f * 2.76 * tt) * np.exp(-tt * 9)) * vel
+    S.put(lp((x * np.minimum(1, tt / 0.004)).astype(np.float32), 3000), t, pan, 0.5)
+
+
+def _riser(S, t, dur, vel=0.05):
+    n = int(dur * SR); tt = np.arange(n) / SR
+    w = S.rng.standard_normal(n).astype(np.float32)
+    cut = np.linspace(400, 3500, n)
+    out = np.zeros(n, np.float32); blk = 2048
+    for i in range(0, n, blk):  # a filter sweep, block by block
+        out[i:i + blk] = lp(w[i:i + blk], float(cut[i]), 2)
+    S.put(out * (tt / dur) ** 2 * vel, t, 0.0, 1.0)
+
+
+KP_CHORDS = {"I": [0, 4, 7], "V": [7, 11, 14], "vi": [9, 12, 16], "IV": [5, 9, 12], "ii": [2, 5, 9]}
+KP_SONGS = {  # name: (bpm, key root, verse prog, chorus prog, hook (degree, beats), feel)
+    "polo_party": (120, "C", ["I", "V", "vi", "IV"], ["IV", "V", "I", "vi"],
+                   [(4, 1), (4, .5), (5, .5), (4, 1), (2, 1), (0, 1), (2, .5), (4, .5), (2, 2)], "four"),
+    "clap_along": (112, "D", ["I", "IV", "I", "V"], ["I", "IV", "V", "I"],
+                   [(0, .5), (0, .5), (2, .5), (4, .5), (4, 1), (2, 1), (5, .5), (4, .5), (2, .5), (0, .5), (1, 2)], "clap"),
+    "bouncy_learn": (100, "F", ["I", "vi", "IV", "V"], ["I", "V", "IV", "I"],
+                     [(2, 1), (4, 1), (5, .5), (4, .5), (2, 1), (0, 1.5), (2, .5), (1, 2)], "bounce"),
+    "dance_break": (126, "G", ["vi", "IV", "I", "V"], ["IV", "I", "V", "vi"],
+                    [(4, .5), (5, .5), (4, .5), (2, .5), (4, 1), (7, 1), (5, .5), (4, .5), (2, 1), (4, 2)], "four"),
+}
+_SCALE = [0, 2, 4, 5, 7, 9, 11, 12, 14]
+
+
+def kidpop(sec, seed, song="polo_party"):
+    bpm, key, vprog, cprog, hook, feel = KP_SONGS[song]
+    S = Score(sec, seed)                      # music (pumped gently by the kick)
+    D = Score(sec, seed + 1)                  # drums
+    beat = 60 / bpm; bar = 4 * beat
+    root = note(key + "4")
+    bars = max(8, int(sec / bar))
+    # the song form, stretched to the video's length (chorus/verse repeat; jingle at both ends)
+    form = ["jingle"] * 2 + ["verse"] * 4 + ["build"] * 2 + ["chorus"] * 8 + ["break"] * 2 + ["chorus"] * 8
+    while len(form) < bars - 2:
+        form += ["verse"] * 4 + ["build"] * 2 + ["chorus"] * 8
+    form = form[:bars - 2] + ["jingle"] * 2
+    kicks = []
+    for b, part in enumerate(form):
+        t0 = b * bar
+        prog = cprog if part == "chorus" else vprog
+        ch = KP_CHORDS[prog[b % 4]]
+        chord_f = [hz(root + c - 12) for c in ch] + [hz(root + ch[0])]
+        bass_f = hz(root + ch[0] - 24)
+        if part == "jingle":                   # "Mi-ni Po-lo!" signature on the glock + a uke hit
+            for k, (deg, at) in enumerate(((4, 0), (2, 1), (7, 2), (4, 3)) if b % 2 == 0 else ((5, 0), (4, 1), (2, 2), (0, 3))):
+                _glock(S, hz(root + _SCALE[deg]), t0 + at * beat, 0.4)
+            _uke(S, chord_f, t0, 0.4)
+            if b == len(form) - 1 or b == 1:
+                _kick(D, t0 + 3 * beat, 0.5); _clap(D, t0 + 3 * beat, 0.25)
+            continue
+        drums = part in ("verse", "chorus", "build")
+        for k in range(4):
+            t = t0 + k * beat
+            if drums and (feel == "four" or k in (0, 2) or (feel == "bounce" and k == 3)):
+                _kick(D, t, 0.55 if part == "chorus" else 0.45); kicks.append(t)
+            if k in (1, 3) and part != "build":
+                _clap(D, t, 0.3 if part == "chorus" or feel == "clap" else 0.22)
+            if part == "break":                 # clap-along: just claps + bass on the beat, room to join in
+                _clap(D, t, 0.26); _bass(S, bass_f, t, beat * 0.4, 0.45)
+            if drums:
+                _shaker(D, t + beat / 2, 0.09 if part == "chorus" else 0.06)
+        if part in ("verse", "chorus"):         # bass: bouncy octave pattern
+            for k, mult in enumerate((1, 1, 2, 1, 1, 2, 1, 2) if part == "chorus" else (1, 0, 2, 0, 1, 0, 2, 0)):
+                if mult:
+                    _bass(S, bass_f * mult, t0 + k * beat / 2, beat * 0.35, 0.5)
+            for k, up in ((0, False), (1.5, False), (2, True), (3, False), (3.5, True)):   # uke strum D-DU-DU
+                _uke(S, chord_f, t0 + k * beat, 0.3 if not up else 0.22, up)
+        if part == "build":                     # 8ths -> 16ths claps rising, filter riser into the chorus
+            n_hits = 8 if b % 2 == 0 else 16
+            for k in range(n_hits):
+                _clap(D, t0 + k * bar / n_hits, 0.08 + 0.2 * (k / n_hits) * (1 if b % 2 else 0.6))
+            if b % 2 == 0:
+                _riser(S, t0, 2 * bar, 0.06)
+            _uke(S, chord_f, t0, 0.3)
+        if part in ("chorus", "verse") and (part == "chorus" or b % 2 == 1):  # the hook (verse: answer phrases only)
+            tt = t0; idx = 0
+            phrase = hook if (b % 2 == 0 or part == "verse") else hook[:-2] + [(hook[-2][0], hook[-2][1]), (0, hook[-1][1])]
+            for deg, d in phrase:
+                f = hz(root + _SCALE[min(deg, 8)])
+                if tt + d * beat > t0 + 2 * bar:
+                    break
+                if part == "chorus":
+                    _woodwind(S, f, tt, d * beat * 0.9, 0.42, 0.1, odd=False)
+                    _glock(S, f * 2, tt, 0.12)
+                else:
+                    _marimba(S, f, tt, 0.4, 0.15)
+                tt += d * beat; idx += 1
+        for k, c in enumerate(ch):              # soft pad glue
+            S.pad(hz(root + c - 12), t0, bar + 0.3, 0.05 if part != "break" else 0.03, bright=0.4, pan=(-0.3, 0, 0.3)[k % 3], voices=2)
+    # gentle "pump": the music breathes with the kick (the dance feel), never fully ducked
+    n = S.n; g = np.ones(n, np.float32)
+    for t in kicks:
+        i = int(t * SR); m = min(n - i, int(0.25 * SR))
+        if m > 0:
+            g[i:i + m] = np.minimum(g[i:i + m], 1 - 0.22 * np.exp(-np.arange(m) / SR / 0.09))
+    S.L *= g; S.R *= g
+    S.L += D.L; S.R += D.R
+    return S.finish(0.14, 1.2)
+
+
+for _name in KP_SONGS:
+    STYLES["kp_" + _name] = (lambda nm: (lambda sec, seed: kidpop(sec, seed, nm)))(_name)
+CHANNEL_STYLE["kids"] = ["kp_" + k for k in KP_SONGS]
