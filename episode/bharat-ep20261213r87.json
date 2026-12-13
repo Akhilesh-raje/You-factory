@@ -1,0 +1,811 @@
+{
+ "title": "Kerala Ke Beech Mein Puducherry Ka Hissa Kaise Aaya? | French Mystery",
+ "localVoice": "sarvam:priya",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/mahe_kerala.jpg",
+   "caption": "Mahe morning view",
+   "sub": "Kerala Coast",
+   "move": "in",
+   "date": "18TH CENTURY",
+   "narration": "Imagine karo. Aap Kerala ke lush green rasto par chal rahe ho... aur achanak aap ek aisi jagah pahunch jaate ho jahan board French mein likhe hain! Main hoon Meera, aur aap dekh rahe hain Polo Hindi — aur aaj ki kahani dimaag hila degi.",
+   "shots": [
+    {
+     "cue": "kerala",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/banner_of_kerala.jpg",
+     "caption": "Banner of Kerala",
+     "sub": "Malabar Coast",
+     "move": "left"
+    },
+    {
+     "cue": "french",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/french_india_postage_stamps.jpg",
+     "caption": "French India stamps",
+     "sub": "Archives",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MAHE ENCLAVE",
+   "date": "18TH CENTURY",
+   "narration": "Yeh jagah hai Mahe. Kerala ke andar, par control Puducherry ka! Sawal yeh hai... ki yeh anokha border map par aakhir aaya kaise?",
+   "shots": [
+    {
+     "cue": "puducherry",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/vue_du_palais_du_gouverneur.jpg",
+     "caption": "Governor Palace",
+     "sub": "1850",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MALABAR COAST PAR FRENCH ENTRY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/plan_de_mahe_avec_les_attaqu.jpg",
+   "caption": "Plan de Mahe",
+   "sub": "1726 Map",
+   "move": "left",
+   "old": true,
+   "date": "1724",
+   "narration": "Safar shuru hota hai 1724 mein, jab French East India Company ne Mahe mein fort banaya tha. French East India Company ne yahan ke local Raja Vazhunnavar ke sath ek accord sign kiya tha.",
+   "shots": [
+    {
+     "cue": "company",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/magasins_de_la_compagnie_des.jpg",
+     "caption": "Company stores",
+     "sub": "Pondicherry",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/mah_india_1867.jpg",
+   "caption": "Wharf of Mahe",
+   "sub": "1863 Print",
+   "move": "right",
+   "old": true,
+   "date": "1724",
+   "narration": "Unhone Mahe River ke mouth par apna fort khada kar diya. Local Malayalam mein is river aur region ko Mayyazhi kehte the, par French documents mein spelling badalkar Mahe ban gayi!",
+   "shots": [
+    {
+     "cue": "mayyazhi",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/mahe_light_house.jpg",
+     "caption": "Mahe Lighthouse",
+     "sub": "Modern view",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BADALTE HAATH AUR JUNG",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COLONIAL RIVALRY",
+   "date": "1761 - 1816",
+   "narration": "Lekin yeh chhota sa area shant nahi raha. British aur French ke beech lagataar wars chal rahi thi. 1761 mein British ne Mahe ko capture kar liya, par Treaty of Paris ke baad yeh wapas French ko mil gaya.",
+   "shots": [
+    {
+     "cue": "british",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/india_by_british_information.jpg",
+     "caption": "British map of India",
+     "sub": "1944",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/1751_map_of_india_from_histo.jpg",
+   "caption": "1751 Political map",
+   "sub": "Historical Atlas",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "1761 - 1816",
+   "narration": "And wait... yahan ek aur twist hai! Mysore ke ruler Hyder Ali ne Naluthara area French ko gift kar diya tha appreciation ke taur par. Aur fir Napoleonic Wars ke baad, 1816 mein yeh ek permanent French colony ban gaya.",
+   "shots": [
+    {
+     "cue": "french",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/1954_french_id_issued_at_the.jpg",
+     "caption": "French ID card",
+     "sub": "1944",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIBERATION STRUGGLE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/bharathan_statue_01.jpg",
+   "caption": "Freedom fighter statue",
+   "sub": "Tagore Park",
+   "move": "left",
+   "fit": "contain",
+   "date": "1948 - 1954",
+   "narration": "India ko independence mil chuki thi 1947 mein... par Mahe mein French rule tab bhi chal raha tha. Tab shuru hua ek fierce anti-colonial struggle, jise Gandhians jaise I. K. Kumaran ne lead kiya.",
+   "shots": [
+    {
+     "cue": "independence",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/keezhur_monument_puducherry.jpg",
+     "caption": "Keezhur monument",
+     "sub": "Puducherry",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/treaty_of_cession_of_french.jpg",
+   "caption": "Treaty of cession",
+   "sub": "1956",
+   "move": "right",
+   "date": "1948 - 1954",
+   "narration": "21 October 1948 ki raat... logo ne municipal office par attack kiya, French flag utaar kar Indian national flag hoist kar diya! Halanki French Navy ship aayi aur control wapas liya, par aakhirkaar 16 July 1954 ko Mahe liberate ho gaya.",
+   "shots": [
+    {
+     "cue": "liberate",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1954 LIBERATION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MAHE AAJ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/kallappally_mosque_new_mahe.jpg",
+   "caption": "Kallappally Mosque",
+   "sub": "New Mahe",
+   "move": "left",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "Aaj Mahe kaisa dikhta hai? Population hai about 42,000 log, jo predominantly Malayalis hain. Aur literacy rate? Bohat high... about 98 percent! Yahan ke log Vishu, Christmas, Onam aur Eid sab milkar celebrate karte hain.",
+   "shots": [
+    {
+     "cue": "literacy",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/sadananda_vaidyasala2.jpg",
+     "caption": "Ayurvedic shop",
+     "sub": "Kerala",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/mahe_light_house.jpg",
+   "caption": "Mahe Lighthouse",
+   "sub": "Malabar Coast",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "French culture ke nishaan ab kahan milte hain? St. Teresa's Shrine jo 1736 mein bani thi, aur Tagore Park mein Marianne ki statue. Geographically ye Kerala hai, par administratively Puducherry ka northernmost enclave!",
+   "shots": [
+    {
+     "cue": "puducherry",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/vue_du_palais_du_gouverneur.jpg",
+     "caption": "Governor Palace",
+     "sub": "Pondicherry",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PUDUCHERRY SERIES CONTINUES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PUDUCHERRY SERIES",
+   "date": "UNTOLD STORIES",
+   "narration": "Toh ye thi Mahe ki kahani — ek aisi jagah jo map par sabse alag dikhti hai. Yeh toh shuruwat thi, Puducherry series mein abhi aur bhi amazing aur untold stories baaki hain!",
+   "shots": [
+    {
+     "cue": "stories",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/french_india_postage_stamps.jpg",
+     "caption": "French India history",
+     "sub": "Archives",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/mahe_kerala.jpg",
+   "caption": "Mahe view",
+   "sub": "Polo Hindi",
+   "move": "right",
+   "date": "UNTOLD STORIES",
+   "narration": "Aapko kya lagta hai, aise borders history mein kaise bante honge? Mujhe comments mein batao. Main hoon Meera, yeh tha Polo Hindi — subscribe karo ek naye secret ke liye, aur milte hain agle map par!",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/bharathan_statue_01.jpg",
+     "caption": "Statue near park",
+     "sub": "Mahe",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FRENCH INDIA KA ASLI SACH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/malabar_district_map.jpg",
+   "caption": "Malabar map",
+   "sub": "Archives",
+   "move": "left",
+   "date": "COLONIAL MYTHS",
+   "narration": "Sochye zara... kya French sach mein ek bahut bada empire chhod kar gaye the India mein? Historians kuch aur hi kehte hain!",
+   "shots": [
+    {
+     "cue": "empire",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/1751_map_of_india_from_histo.jpg",
+     "caption": "1751 map",
+     "sub": "French India",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/kappad_beach_kerala.jpg",
+   "caption": "Governor palace",
+   "move": "in",
+   "sub": "Pondicherry",
+   "date": "COLONIAL MYTHS",
+   "narration": "19th century ke French writers likhte the ki unka 'immense empire' chhota ho gaya tha. Par archivist Alfred Martineau ne bataya ki yeh sach nahi hai.",
+   "shots": [
+    {
+     "cue": "writers",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/kadalundi_bird_sanctuary.jpg",
+     "caption": "Postage stamps",
+     "move": "in",
+     "sub": "French India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/india_by_british_information.jpg",
+   "caption": "British India map",
+   "sub": "1944",
+   "move": "left",
+   "fit": "contain",
+   "date": "COLONIAL MYTHS",
+   "narration": "Dupleix ne jo territories control kiye the, woh treaties aur alliances ke through the. Woh ek feudal system ki tarah tha, full annexation nahi!",
+   "shots": [
+    {
+     "cue": "treaties",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/treaty_of_cession_of_french.jpg",
+     "caption": "Treaty signing",
+     "sub": "1956",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FIVE SETTLEMENTS",
+   "date": "COLONIAL MYTHS",
+   "narration": "Yani France ne kabhi India mein koi bahut bada sovereign territory rule nahi kiya. Yeh bas paanch chhote trading settlements the!",
+   "shots": [
+    {
+     "cue": "settlements",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/mah_india_1867.jpg",
+     "caption": "Mahe wharf",
+     "sub": "1863 Print",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MALABAR COAST KI GEOGRAPHY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/malabarcoastmap.jpg",
+   "caption": "Malabar Coast",
+   "sub": "Southwest region",
+   "move": "left",
+   "date": "NATURAL WONDERS",
+   "narration": "Aur is region ki geography dekho! Malabar Coast kitna wet aur green hai. Yeh wahi jagah hai jahan Arabian Sea monsoon winds pehli baar hit karti hain.",
+   "shots": [
+    {
+     "cue": "geography",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/kappad_beach_kerala.jpg",
+     "caption": "Kappad beach",
+     "sub": "Kozhikode",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/silk_route.jpg",
+   "caption": "Silk route map",
+   "sub": "Historical routes",
+   "move": "right",
+   "date": "NATURAL WONDERS",
+   "narration": "Yahan ki rivers aur hills ne isko trade ka center banaya tha. Centuries pehle, Arab travelers ne bhi in ports ka zikr kiya tha.",
+   "shots": [
+    {
+     "cue": "trade",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/braun_calicut_kozhikode_ubhd.jpg",
+     "caption": "Calicut view",
+     "sub": "1572",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/ezhimala_beach_jpg.jpg",
+   "caption": "Mahe lighthouse",
+   "move": "in",
+   "sub": "Malabar Coast",
+   "date": "NATURAL WONDERS",
+   "narration": "Aur aaj bhi, Mahe ke andar wahi old architecture aur local life milti hai. Ek taraf Kerala ka tradition, toh dusri taraf French history ki yaad.",
+   "shots": [
+    {
+     "cue": "architecture",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/kallappally_mosque_new_mahe.jpg",
+     "caption": "Kallappally mosque",
+     "sub": "New Mahe",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/chalakudy_river_bank_on_a_su.jpg",
+   "caption": "Freedom fighter",
+   "move": "in",
+   "sub": "Tagore Park",
+   "date": "NATURAL WONDERS",
+   "narration": "Toh sawal yeh hai... itne saal beetne ke baad bhi aise borders kaise survive karte hain? Yeh power, politics aur local logo ki resistance ki kahani hai.",
+   "shots": [
+    {
+     "cue": "resistance",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/keezhur_monument_puducherry.jpg",
+     "caption": "Keezhur monument",
+     "sub": "Puducherry",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUBSCRIBE TO POLO HINDI",
+   "date": "NATURAL WONDERS",
+   "narration": "Aapko kya lagta hai, aise enclave borders aage bhi rehne chahiye ya change hone chahiye? Mujhe comments mein batao. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/anaimudipeak_dsc_4834.jpg",
+     "caption": "Mahe morning",
+     "move": "in",
+     "sub": "Polo Hindi"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MAHE KE LOG AUR BHASHA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/raja_ravi_varma_malabar_beau.jpg",
+   "caption": "Keralite woman",
+   "sub": "Malabar Coast",
+   "move": "right",
+   "fit": "contain",
+   "date": "DEMOGRAPHICS & CULTU",
+   "narration": "Chaliye thoda aur deep chalte hain. Mahe ki demographic reality kya hai? 2011 census ke hisaab se yahan ki population about 41,816 log hai.",
+   "shots": [
+    {
+     "cue": "population",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/sadananda_vaidyasala2.jpg",
+     "caption": "Ayurvedic shop",
+     "sub": "Kerala",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/malabar_district_map.jpg",
+   "caption": "District map",
+   "sub": "Malabar",
+   "move": "left",
+   "date": "DEMOGRAPHICS & CULTU",
+   "narration": "Yahan ke log predominantly Malayalis hain. Males about 46.5 percent hain aur females 54.5 percent. Sex ratio dekhiye... 1184 females per 1000 males!",
+   "shots": [
+    {
+     "cue": "females",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/malabar_squirrel_shaikh_zain.jpg",
+     "caption": "Malabar squirrel",
+     "sub": "Wildlife",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/meenkunnam_syro_malabar_chur.jpg",
+   "caption": "Syro Malabar Church",
+   "sub": "Kerala",
+   "move": "right",
+   "date": "DEMOGRAPHICS & CULTU",
+   "narration": "Yeh national average se bohot zyada hai. Aur literacy rate? Oho! About 98 percent! Male literacy 98.63 percent aur female literacy 97.25 percent hai.",
+   "shots": [
+    {
+     "cue": "literacy",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/old_malabar_the_juggler_2a_j.jpg",
+     "caption": "Old Malabar juggler",
+     "sub": "Archives",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/vembanad_lake_at_kumarakom.jpg",
+   "caption": "Kallappally Mosque",
+   "move": "in",
+   "sub": "New Mahe",
+   "date": "DEMOGRAPHICS & CULTU",
+   "narration": "Religious composition bhi unique hai. Hindus about 66.8 percent hain, Muslims about 30.7 percent, aur Christians about 2.29 percent hain.",
+   "shots": [
+    {
+     "cue": "muslims",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/2016_singapur_kampong_glam_m.jpg",
+     "caption": "Malabar Mosque",
+     "sub": "Singapore",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/fish_net_over_periyar_river.jpg",
+   "caption": "Governor palace",
+   "move": "in",
+   "sub": "Pondicherry",
+   "date": "DEMOGRAPHICS & CULTU",
+   "narration": "French language ka kya haal hai? Aaj town mein 100 se bhi kam log French bolte hain. Architecture mein hi thode French influences bache hain.",
+   "shots": [
+    {
+     "cue": "bolte",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/plan_of_billiapattam_river_b.jpg",
+     "caption": "Mahe Lighthouse",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Malabar Coast"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "POCKETS AUR WARDS KA JAAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MAHE POCKETS",
+   "date": "ADMINISTRATION",
+   "narration": "Mahe sirf ek chhota sa town nahi hai. Iske andar alag-alag pockets hain jo map par puzzle jaise jude hain, jaise Cherukallayi pocket aur Naluthara pocket.",
+   "shots": [
+    {
+     "cue": "pockets",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/plan_de_mahe_avec_les_attaqu.jpg",
+     "caption": "Plan de Mahe",
+     "sub": "1726 Map",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/ezhimala_beach_jpg.jpg",
+   "caption": "Ezhimala beach",
+   "sub": "Naval Academy",
+   "move": "right",
+   "date": "ADMINISTRATION",
+   "narration": "Naluthara mein chaar villages aate hain: Pandakkal, Pallur, Chalakara, aur Chembra. Yeh saare milkar Mahe Municipality banate hain jisme 15 wards hain.",
+   "shots": [
+    {
+     "cue": "villages",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/chalakudy_river_bank_on_a_su.jpg",
+     "caption": "River bank serenity",
+     "sub": "Kerala",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RIVERS AUR MONSOON KI KAHANI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/fish_net_over_periyar_river.jpg",
+   "caption": "Periyar river net",
+   "sub": "Muziris",
+   "move": "left",
+   "date": "GEOGRAPHY & CLIMATE",
+   "narration": "Yahan ki geography bhi kam mazedaar nahi hai. Mahe river ke north se shuru hokar south mein Azhiyoor tak yeh chhota sa territory phaila hua hai.",
+   "shots": [
+    {
+     "cue": "geography",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/malabarcoastmap.jpg",
+     "caption": "Malabar Coast map",
+     "sub": "Southwest India",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/gurudongmar_lake_sikkim_indi.jpg",
+   "caption": "Glacial lake",
+   "sub": "High altitude",
+   "move": "right",
+   "date": "GEOGRAPHY & CLIMATE",
+   "narration": "Aur climate? Tropical monsoon climate hai. December se March tak dry season hota hai, par jab westerly monsoon aati hai... toh yahan paani behisaab barasta hai!",
+   "shots": [
+    {
+     "cue": "monsoon",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/vembanad_lake_at_kumarakom.jpg",
+     "caption": "Vembanad Lake",
+     "sub": "Kumarakom",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MAHE KA ASLI RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/1954_french_id_issued_at_the.jpg",
+   "caption": "French ID card",
+   "sub": "Pondicherry",
+   "move": "left",
+   "fit": "contain",
+   "date": "THE FINAL TRUTH",
+   "narration": "Toh sawal yeh tha — yeh border map par aaya kaise? Jawab yeh hai ki colonial ambition aur local alliances ne isko ek unique political enclave bana diya.",
+   "shots": [
+    {
+     "cue": "ambition",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/south_malabar_1921.jpg",
+     "caption": "Treaty of cession",
+     "move": "in",
+     "sub": "1956"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/william_clark_the_english_me.jpg",
+   "caption": "Mahe morning",
+   "move": "in",
+   "sub": "Kerala",
+   "date": "THE FINAL TRUTH",
+   "narration": "Aaj bhi jab aap Mahe ki sadko par chalte ho, toh aapko ek taraf Kerala ki mitti aur dusri taraf European history ka anokha sangam dikhta hai.",
+   "shots": [
+    {
+     "cue": "history",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/gezicht_op_cananor_aan_de_ku.jpg",
+     "caption": "Freedom fighter statue",
+     "move": "in",
+     "sub": "Mahe"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AAPKA SAWAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r87/mary_ann_scott_moncrieff_pan.jpg",
+   "caption": "Keezhur monument",
+   "move": "in",
+   "sub": "Puducherry",
+   "date": "CONCLUSION",
+   "narration": "Aapko kya lagta hai? Aise chhote colonial enclaves aaj ke modern India mein ek historical miracle hain ya bas ek purana kissa? Mujhe comments mein zaroor batao.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/malabar_pied_hornbill_anthra.jpg",
+     "caption": "Mahe lighthouse",
+     "move": "in",
+     "sub": "Malabar Coast"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI",
+   "date": "CONCLUSION",
+   "narration": "Main hoon Meera. Yeh tha Polo Hindi. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261213r87/malabar_headland.jpg",
+     "caption": "French India stamps",
+     "move": "in",
+     "sub": "Archives"
+    }
+   ]
+  }
+ ]
+}
