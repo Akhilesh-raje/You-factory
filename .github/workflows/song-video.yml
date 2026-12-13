@@ -1,0 +1,91 @@
+# Mini Polo clay music video: listen to the song (beats + sung words) -> Blender clay animation in 12 parallel
+# chunks -> assemble with the song and sing-along lyrics. Nothing is published.
+name: song-video
+on:
+  workflow_dispatch:
+    inputs:
+      song: { description: "a_is_for_apple | twinkle", default: "a_is_for_apple" }
+      scene: { description: "day | night", default: "day" }
+      mode: { description: "stills | full", default: "stills" }
+permissions: { contents: write }
+
+jobs:
+  listen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q faster-whisper librosa soundfile
+          python scripts/song_timing.py kids/songs/audio/${{ inputs.song }}.mp3 kids/songs/${{ inputs.song }}.json timing.json
+          python -c "import json;t=json.load(open('timing.json'));[print(round(l['start'],2),round(l['end'],2),l['text']) for l in t['lines']]"
+      - uses: actions/upload-artifact@v4
+        with: { name: timing, path: timing.json }
+
+  render:
+    needs: listen
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix: { chunk: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11] }
+    steps:
+      - uses: actions/checkout@v4
+        if: inputs.mode == 'full' || matrix.chunk == 0
+      - uses: actions/download-artifact@v4
+        if: inputs.mode == 'full' || matrix.chunk == 0
+        with: { name: timing }
+      - name: Blender 4.2 LTS
+        if: inputs.mode == 'full' || matrix.chunk == 0
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxkbcommon0 libxrender1 libxxf86vm1 libxfixes3 libsm6 libgl1 libegl1 >/dev/null
+          curl -sSL -o /tmp/b.tar.xz https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz
+          mkdir -p /tmp/blender && tar -xf /tmp/b.tar.xz -C /tmp/blender --strip-components=1
+      - name: Render
+        if: inputs.mode == 'full' || matrix.chunk == 0
+        env: { SONG_TIMING: timing.json, SONG_SCENE: "${{ inputs.scene }}" }
+        run: |
+          D=$(python3 -c "import json;print(json.load(open('timing.json'))['duration'])")
+          PER=$(python3 -c "import math;print(2*math.ceil(math.ceil($D*24)/12/2))")
+          export CLAY_START=$(( ${{ matrix.chunk }} * PER + 1 )) CLAY_END=$(( ${{ matrix.chunk }} * PER + PER ))
+          mkdir -p out; START=$(date +%s)
+          /tmp/blender/blender -b --python scripts/clay_song.py -- out "${{ inputs.mode }}" 2>&1 | grep -E "^still|Traceback|Error|line [0-9]" | tail -40
+          echo "chunk ${{ matrix.chunk }} ($CLAY_START-$CLAY_END): $(ls out | wc -l) images, $(( $(date +%s) - START )) s" | tee out/timing-${{ matrix.chunk }}.txt
+      - uses: actions/upload-artifact@v4
+        if: inputs.mode == 'full' || matrix.chunk == 0
+        with: { name: "frames-${{ matrix.chunk }}", path: out, retention-days: 2 }
+
+  assemble:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: parts, pattern: "frames-*", merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { name: timing }
+      - name: Video + song + sing-along lyrics
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          mkdir -p pvout
+          for f in parts/still_*.png; do [ -f "$f" ] && ffmpeg -v error -y -i "$f" -q:v 3 "pvout/${{ inputs.song }}-$(basename "${f%.png}").jpg"; done
+          if [ "${{ inputs.mode }}" = "full" ]; then
+            python3 scripts/lyrics_ass.py timing.json lyrics.ass
+            ffmpeg -v error -y -framerate 12 -pattern_type glob -i 'parts/f_*.png' -i kids/songs/audio/${{ inputs.song }}.mp3 \
+              -vf "fps=24,subtitles=lyrics.ass:fontsdir=src/fonts,format=yuv420p" -c:v libx264 -preset veryfast -crf 20 -c:a aac -b:a 192k -shortest \
+              "pvout/mini-polo-${{ inputs.song }}.mp4"
+            ffmpeg -v error -y -i "pvout/mini-polo-${{ inputs.song }}.mp4" -vf scale=960:-2 -c:v libx264 -preset veryfast -crf 24 -c:a copy "pvout/mini-polo-${{ inputs.song }}-small.mp4"
+            rm "pvout/mini-polo-${{ inputs.song }}.mp4"
+            cat parts/timing-*.txt > "pvout/${{ inputs.song }}-render-timing.txt"
+          fi
+          ls -la pvout
+      - name: Push to the previews branch
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv
+          mkdir -p pv/songvideo && cp pvout/* pv/songvideo/
+          cd pv && git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "song video" && git push -q origin previews || echo "nothing new"
