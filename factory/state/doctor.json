@@ -158,5 +158,13 @@
   "kind": "transient",
   "summary": "The pipeline failed during the 'check' step because generated image files were missing or undefined for multiple scenes. Retrying the pipeline or re-running asset generation should resolve the issue.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49141540259",
+  "date": "2026-12-13 18:08",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The workflow failed because the free Gemini LLM models exceeded their rate limits and returned quota errors (HTTP 429), resulting in zero generated Shorts.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
