@@ -62,5 +62,13 @@
   "kind": "bug",
   "summary": "The pipeline check step failed because the video scenes are missing their corresponding image assets ('undefined.jpg'), indicating a defect in asset generation or reference mapping.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/25 - auto-merged and re-ran"
+ },
+ {
+  "run": "49129192405",
+  "date": "2026-12-13 15:58",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The AI generation service returned text that was too short and failed the quality gate word count check after multiple retry attempts.",
+  "action": "re-ran the factory once"
  }
 ]
