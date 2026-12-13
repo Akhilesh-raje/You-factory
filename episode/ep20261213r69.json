@@ -1,0 +1,997 @@
+{
+ "title": "How Did Ansel Adams Capture TONE Without Color?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/ansel_adams_monolith_the_fac.jpg",
+   "caption": "Half Dome, Yosemite",
+   "sub": "1927",
+   "move": "in",
+   "fit": "contain",
+   "date": "1927",
+   "narration": "In nineteen-twenty-seven, a young photographer stood before Half Dome with only one glass plate left in his heavy camera. I'm Maya, welcome to Polo — and this story completely changes how you look at a photograph.",
+   "shots": [
+    {
+     "cue": "photographer",
+     "type": "image",
+     "src": "images/ep20261213r69/ansel_adams_and_camera.jpg",
+     "caption": "Ansel Adams with camera",
+     "sub": "Yosemite",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "plate",
+     "type": "image",
+     "src": "images/ep20261213r69/ansel_adams_half_dome_apple.jpg",
+     "caption": "Yosemite trees in snow",
+     "sub": "1933",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/ansel_adams_wilderness_sign.jpg",
+   "caption": "Wilderness trail sign",
+   "sub": "Sierra Nevada",
+   "move": "right",
+   "date": "1927",
+   "narration": "His name was Ansel Adams. He screwed a dark red filter onto his lens to radically darken the sky. But he didn't just snap a picture.",
+   "shots": [
+    {
+     "cue": "lens",
+     "type": "image",
+     "src": "images/ep20261213r69/ansel_adams_national_archive.jpg",
+     "caption": "Glacier National Park",
+     "sub": "Montana",
+     "move": "in"
+    },
+    {
+     "cue": "picture",
+     "type": "image",
+     "src": "images/ep20261213r69/coloseum_mountain_kings_rive.jpg",
+     "caption": "Kings River Canyon",
+     "sub": "1936",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/lodgepole_pines_photo_by_ans.jpg",
+   "caption": "Lodgepole Pines",
+   "sub": "1921",
+   "move": "out",
+   "date": "1927",
+   "narration": "He visualized the final print right then and there. And that radical departure from reality changed photography forever.",
+   "shots": [
+    {
+     "cue": "reality",
+     "type": "image",
+     "src": "images/ep20261213r69/moonrise_hernandez_new_mexic.jpg",
+     "caption": "Moonrise Hernandez",
+     "sub": "1941",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/ansel_adams_farm_workers_and.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1927",
+   "narration": "But how did he manage to pull exact tones out of pure gray shadows? Let's trace his journey from a hyperactive San Francisco kid to a master of the darkroom.",
+   "shots": [
+    {
+     "cue": "journey",
+     "type": "image",
+     "src": "images/ep20261213r69/dark_room.jpg",
+     "caption": "Darkroom laboratory",
+     "sub": "Modern lab",
+     "move": "left"
+    },
+    {
+     "cue": "darkroom",
+     "type": "image",
+     "src": "images/ep20261213r69/smartphone_photography.jpg",
+     "caption": "Modern phone photo",
+     "sub": "Comparison",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FROM SAN FRANCISCO TO YOSEMITE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/wootton_bridge.jpg",
+   "caption": "Historic coastal view",
+   "sub": "Early 1900s",
+   "move": "right",
+   "old": true,
+   "date": "1916",
+   "narration": "Long before the cameras, young Ansel was running wild around the rocky coast of San Francisco. He was hyperactive, restless, and hated traditional school.",
+   "shots": [
+    {
+     "cue": "school",
+     "type": "image",
+     "src": "images/ep20261213r69/mus_e_de_l_elys_e_3.jpg",
+     "caption": "Museum archive",
+     "sub": "Lausanne",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/adams_the_tetons_and_the_sna.jpg",
+   "caption": "The Tetons and Snake River",
+   "sub": "1942",
+   "move": "out",
+   "date": "1916",
+   "narration": "Then in nineteen-sixteen, his family visited Yosemite National Park for the very first time. His father handed him an Eastman Kodak Brownie box camera.",
+   "shots": [
+    {
+     "cue": "camera",
+     "type": "image",
+     "src": "images/ep20261213r69/early_digital.jpg",
+     "caption": "Early digital camera",
+     "sub": "1991",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/boulevard_du_temple_by_dague.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1916",
+   "narration": "A new era began right there. He explored the High Sierra with retired geologist Francis Holman, learning how to camp and climb in the rugged mountains.",
+   "shots": [
+    {
+     "cue": "mountains",
+     "type": "image",
+     "src": "images/ep20261213r69/photograph_of_old_faithful_g.jpg",
+     "caption": "Old Faithful Geyser",
+     "sub": "Yellowstone",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/banner_peak_across_island_pa.jpg",
+   "caption": "Banner Peak icy lake",
+   "sub": "2010",
+   "move": "in",
+   "date": "1916",
+   "narration": "Photography wasn't even his first career choice. He spent his twenties determined to become a brilliant concert pianist.",
+   "shots": [
+    {
+     "cue": "pianist",
+     "type": "image",
+     "src": "images/ep20261213r69/portrait_of_jimmy_carter_by.jpg",
+     "caption": "Jimmy Carter portrait",
+     "sub": "1979",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "REJECTING SOFT FOCUS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/boulevard_du_temple_by_dague.jpg",
+   "caption": "Daguerreotype by Daguerre",
+   "sub": "1838",
+   "move": "right",
+   "old": true,
+   "date": "1923",
+   "narration": "In the early twenties, photography was all about pictorialism. Photographers tried to make photos look like hazy, soft-focus oil paintings.",
+   "shots": [
+    {
+     "cue": "paintings",
+     "type": "image",
+     "src": "images/ep20261213r69/1838_or_1839_frauenkirche_mu.jpg",
+     "caption": "Silver chloride paper",
+     "sub": "Munich",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/chicago_calder_diagonal.jpg",
+   "caption": "Diagonal architectural angles",
+   "sub": "Chicago",
+   "move": "out",
+   "date": "1923",
+   "narration": "Ansel experimented with bromoil processes, brushing oily ink onto paper to create moody, glowing effects. But he quickly grew tired of the fake painterly look.",
+   "shots": [
+    {
+     "cue": "moody",
+     "type": "image",
+     "src": "images/ep20261213r69/aktikompositsioon_19_j_k_nna.jpg",
+     "caption": "Aktikompositsioon art",
+     "sub": "1988",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "look",
+     "type": "image",
+     "src": "images/ep20261213r69/cheese_and_tomatoes.jpg",
+     "caption": "Close-up still life",
+     "sub": "Food photography",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/m_rlooga_arabidopsis_thalian.jpg",
+   "caption": "Scanning electron micrograph",
+   "sub": "Microscopic view",
+   "move": "left",
+   "fit": "contain",
+   "date": "1923",
+   "narration": "By nineteen-twenty-five, he rejected pictorialism entirely. He wanted sharp focus, high contrast, and brutal realism that showed nature as it actually was.",
+   "shots": [
+    {
+     "cue": "realism",
+     "type": "image",
+     "src": "images/ep20261213r69/mute_swans_cygnus_olor_and_c.jpg",
+     "caption": "Mute swans and cygnets",
+     "sub": "Oxford",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/baton_practice_manzanar_adam.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1923",
+   "narration": "Meeting photographer Paul Strand in New Mexico pushed him even further. Strand showed him how glossy paper could intensify every single tone.",
+   "shots": [
+    {
+     "cue": "paper",
+     "type": "image",
+     "src": "images/ep20261213r69/saturn_s_rings_in_ultraviole.jpg",
+     "caption": "Saturn rings in ultraviolet",
+     "sub": "Space view",
+     "move": "left"
+    },
+    {
+     "cue": "tone",
+     "type": "image",
+     "src": "images/ep20261213r69/photographer_photographing_n.jpg",
+     "caption": "Photographer in snow",
+     "sub": "Nevada",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "INVENTING THE ZONE SYSTEM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/infrared_hdr_all_saints_chur.jpg",
+   "caption": "Infrared HDR church",
+   "sub": "Canon Rebel",
+   "move": "right",
+   "date": "1940",
+   "narration": "To get absolute control over his prints, Ansel and chemist Fred Archer invented the Zone System. It sounds complicated, but the core idea is brilliant.",
+   "shots": [
+    {
+     "cue": "system",
+     "type": "image",
+     "src": "images/ep20261213r69/infrared_st_nicholas_church.jpg",
+     "caption": "Infrared St Nicholas",
+     "sub": "Church view",
+     "move": "in"
+    },
+    {
+     "cue": "brilliant",
+     "type": "image",
+     "src": "images/ep20261213r69/infrared_hdr_st_andrew_s_chu.jpg",
+     "caption": "Infrared St Andrew",
+     "sub": "HDR church",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Light Zones",
+   "sub": "Scale 0 to 10",
+   "items": [
+    {
+     "label": "Zone 0 (Black)",
+     "value": 0.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Zone V (Middle Gray)",
+     "value": 5.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Zone X (White)",
+     "value": 10.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1940",
+   "narration": "They divided light into eleven distinct zones, from pure black without detail all the way up to blazing white paper.",
+   "shots": [
+    {
+     "cue": "zones",
+     "type": "image",
+     "src": "images/ep20261213r69/ir_hdr_with_polarizing_filte.jpg",
+     "caption": "Polarizing filter IR",
+     "sub": "Experiment",
+     "move": "right"
+    },
+    {
+     "cue": "paper",
+     "type": "image",
+     "src": "images/ep20261213r69/infrared_hdr_st_mary_s_churc.jpg",
+     "caption": "Infrared St Mary",
+     "sub": "Church view",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/poinsettia_infrared_hdr_at_f.jpg",
+   "caption": "Poinsettia infrared HDR",
+   "sub": "F8 lens",
+   "move": "left",
+   "date": "1940",
+   "narration": "By measuring the exact light in the shadows and highlights of a scene, Ansel knew precisely how to expose his negative in the field.",
+   "shots": [
+    {
+     "cue": "shadows",
+     "type": "image",
+     "src": "images/ep20261213r69/ansel_adams_farm_workers_and.jpg",
+     "caption": "Manzanar farm workers",
+     "sub": "California",
+     "move": "out"
+    },
+    {
+     "cue": "field",
+     "type": "image",
+     "src": "images/ep20261213r69/ansel_adams_monolith_the_fac.jpg",
+     "caption": "Half Dome Monolith",
+     "sub": "1927",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/dark_room.jpg",
+   "caption": "Darkroom laboratory",
+   "sub": "Lab setup",
+   "move": "in",
+   "date": "1940",
+   "narration": "Then he controlled the chemical development of that negative in the darkroom to match his original vision. No guessing. Pure mathematical control.",
+   "shots": [
+    {
+     "cue": "vision",
+     "type": "image",
+     "src": "images/ep20261213r69/ansel_adams_and_camera.jpg",
+     "caption": "Ansel Adams portrait",
+     "sub": "Yosemite",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LEGACY OF PURE TONE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/looking_across_lake_toward_m.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1984",
+   "narration": "Ansel Adams spent the rest of his life fighting for environmental conservation, working with the Sierra Club, and documenting national parks.",
+   "shots": [
+    {
+     "cue": "conservation",
+     "type": "image",
+     "src": "images/ep20261213r69/ansel_adams_wilderness_sign.jpg",
+     "caption": "Wilderness trail sign",
+     "sub": "Sierra Nevada",
+     "move": "in"
+    },
+    {
+     "cue": "parks",
+     "type": "image",
+     "src": "images/ep20261213r69/ansel_adams_national_archive.jpg",
+     "caption": "Glacier National Park",
+     "sub": "Montana",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/portrait_of_jimmy_carter_by.jpg",
+   "caption": "Jimmy Carter portrait",
+   "sub": "1979",
+   "move": "out",
+   "fit": "contain",
+   "date": "1984",
+   "narration": "In nineteen-eighty, President Jimmy Carter awarded him the Presidential Medal of Freedom for his relentless advocacy and stunning artistic legacy.",
+   "shots": [
+    {
+     "cue": "legacy",
+     "type": "image",
+     "src": "images/ep20261213r69/president_gerald_r_ford_and.jpg",
+     "caption": "Ford and Adams",
+     "sub": "Oval Office",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/moonrise_hernandez_new_mexic.jpg",
+   "caption": "Moonrise Hernandez",
+   "sub": "1941",
+   "move": "left",
+   "date": "1984",
+   "narration": "He never just recorded reality. He translated how the wilderness felt in his soul onto black-and-white paper.",
+   "shots": [
+    {
+     "cue": "reality",
+     "type": "image",
+     "src": "images/ep20261213r69/ansel_adams_half_dome_apple.jpg",
+     "caption": "Yosemite snow trees",
+     "sub": "1933",
+     "move": "out"
+    },
+    {
+     "cue": "paper",
+     "type": "image",
+     "src": "images/ep20261213r69/banner_peak_across_island_pa.jpg",
+     "caption": "Banner Peak lake",
+     "sub": "2010",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/alfred_stieglitz_the_steerag.jpg",
+   "caption": "Darkroom laboratory",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Modern lab",
+   "date": "1984",
+   "narration": "What do you think — is photography an exact science or pure art? Drop your thoughts in the comments below. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261213r69/early_digital.jpg",
+     "caption": "Early digital camera",
+     "sub": "1991",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "next",
+     "type": "image",
+     "src": "images/ep20261213r69/tartan_ribbon.jpg",
+     "caption": "Half Dome",
+     "move": "in",
+     "sub": "1927"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRETS OF MOONLIGHT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/island_pass_lake_banner_melt.jpg",
+   "caption": "Moonrise Hernandez",
+   "move": "in",
+   "sub": "1941",
+   "date": "1941",
+   "narration": "In nineteen-forty-one, Ansel drove through New Mexico at dusk. Suddenly, he spotted a small village bathed in unearthly light. He slammed on the brakes. He had to shoot immediately.",
+   "shots": [
+    {
+     "cue": "dusk",
+     "type": "image",
+     "src": "images/ep20261213r69/looking_across_lake_toward_m.jpg",
+     "caption": "McDonald Lake",
+     "sub": "Montana",
+     "move": "in"
+    },
+    {
+     "cue": "brakes",
+     "type": "image",
+     "src": "images/ep20261213r69/coloseum_mountain_kings_rive.jpg",
+     "caption": "Kings River Canyon",
+     "sub": "1936",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/photograph_of_old_faithful_g.jpg",
+   "caption": "Old Faithful Geyser",
+   "sub": "Yellowstone",
+   "move": "out",
+   "fit": "contain",
+   "date": "1941",
+   "narration": "He couldn't find his exposure meter anywhere in the frantic rush. But his decades of training saved him. He calculated the brightness of the moon from memory alone.",
+   "shots": [
+    {
+     "cue": "rush",
+     "type": "image",
+     "src": "images/ep20261213r69/view_from_the_window_at_le_g.jpg",
+     "caption": "Early digital camera",
+     "move": "in",
+     "sub": "1991"
+    },
+    {
+     "cue": "memory",
+     "type": "image",
+     "src": "images/ep20261213r69/adams_the_tetons_and_the_sna.jpg",
+     "caption": "Snake River and Tetons",
+     "sub": "1942",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/mus_e_de_l_elys_e_3.jpg",
+   "caption": "Darkroom laboratory",
+   "move": "out",
+   "sub": "Lab setup",
+   "date": "1941",
+   "narration": "That single exposure became Moonrise, Hernandez, New Mexico. It turned out to be one of the most famous photographs ever captured on film. But printing it was a nightmare.",
+   "shots": [
+    {
+     "cue": "film",
+     "type": "image",
+     "src": "images/ep20261213r69/baton_practice_manzanar_adam.jpg",
+     "caption": "Glacier National Park",
+     "move": "out",
+     "sub": "Montana"
+    },
+    {
+     "cue": "nightmare",
+     "type": "image",
+     "src": "images/ep20261213r69/chicago_calder_diagonal.jpg",
+     "caption": "Diagonal architectural angles",
+     "sub": "Chicago",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/alfred_stieglitz_the_steerag.jpg",
+   "caption": "",
+   "move": "out",
+   "fit": "contain",
+   "date": "1941",
+   "narration": "The negative had a pitch-black sky and a brightly lit churchyard. Printing the clouds required dodging and burning for hours by hand. Yet millions of people bought the poster version.",
+   "shots": [
+    {
+     "cue": "sky",
+     "type": "image",
+     "src": "images/ep20261213r69/aktikompositsioon_19_j_k_nna.jpg",
+     "caption": "Wilderness trail sign",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Sierra Nevada"
+    },
+    {
+     "cue": "poster",
+     "type": "image",
+     "src": "images/ep20261213r69/president_gerald_r_ford_and.jpg",
+     "caption": "Ford looking at photos",
+     "sub": "Oval Office",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PRICE OF PERFECTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/cheese_and_tomatoes.jpg",
+   "caption": "Manzanar portrait",
+   "move": "out",
+   "sub": "California",
+   "date": "1950",
+   "narration": "Ansel's absolute perfectionism wasn't just limited to his camera work. It bled into every single part of his complicated personal life. His mother had never approved of his photography.",
+   "shots": [
+    {
+     "cue": "camera",
+     "type": "image",
+     "src": "images/ep20261213r69/lodgepole_pines_photo_by_ans.jpg",
+     "caption": "Ansel Adams portrait",
+     "move": "out",
+     "sub": "Yosemite"
+    },
+    {
+     "cue": "photography",
+     "type": "image",
+     "src": "images/ep20261213r69/1838_or_1839_frauenkirche_mu.jpg",
+     "caption": "Yosemite snow trees",
+     "move": "out",
+     "fit": "contain",
+     "sub": "1933"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/tartan_ribbon.jpg",
+   "caption": "Jimmy Carter portrait",
+   "move": "out",
+   "sub": "1979",
+   "date": "1950",
+   "narration": "When she passed away in nineteen-fifty, Ansel walked into the funeral home and picked the absolute cheapest casket available. It cost two hundred sixty dollars.",
+   "shots": [
+    {
+     "cue": "funeral",
+     "type": "image",
+     "src": "images/ep20261213r69/island_pass_lake_banner_melt.jpg",
+     "caption": "Museum archive",
+     "move": "out",
+     "sub": "Lausanne"
+    },
+    {
+     "cue": "casket",
+     "type": "image",
+     "src": "images/ep20261213r69/wootton_bridge.jpg",
+     "caption": "Historic coastal view",
+     "sub": "Early 1900s",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/saturn_s_rings_in_ultraviole.jpg",
+   "caption": "Manzanar farm workers",
+   "move": "out",
+   "sub": "California",
+   "date": "1950",
+   "narration": "The shocked undertaker asked if he had any respect for the dead. Ansel stared him down and threatened to take his mother's body elsewhere immediately.",
+   "shots": [
+    {
+     "cue": "respect",
+     "type": "image",
+     "src": "images/ep20261213r69/m_rlooga_arabidopsis_thalian.jpg",
+     "caption": "Aktikompositsioon art",
+     "move": "out",
+     "fit": "contain",
+     "sub": "1988"
+    },
+    {
+     "cue": "body",
+     "type": "image",
+     "src": "images/ep20261213r69/mute_swans_cygnus_olor_and_c.jpg",
+     "caption": "Close-up still life",
+     "move": "out",
+     "sub": "Food photography"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/view_from_the_window_at_le_g.jpg",
+   "caption": "Darkroom laboratory",
+   "move": "out",
+   "sub": "Modern lab",
+   "date": "1950",
+   "narration": "He lived his life by strict codes, whether fighting for national parks or demanding absolute tonal perfection in the darkroom. How far would you go for your art? Drop your thoughts in the comments below. I'm Maya, this was Polo — subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "art",
+     "type": "image",
+     "src": "images/ep20261213r69/smartphone_photography.jpg",
+     "caption": "Modern phone photo",
+     "sub": "Comparison",
+     "move": "left"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261213r69/photographer_photographing_n.jpg",
+     "caption": "Half Dome",
+     "move": "out",
+     "sub": "1927"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GROUP F SIXTY FOUR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/infrared_hdr_all_saints_chur.jpg",
+   "caption": "The Steerage by Stieglitz",
+   "move": "out",
+   "sub": "1907",
+   "date": "1932",
+   "narration": "Ansel wanted photography to stand completely on its own two feet, free from any fake painting tricks. So in nineteen-thirty-two, he and his closest artist friends made a drastic move.",
+   "shots": [
+    {
+     "cue": "tricks",
+     "type": "image",
+     "src": "images/ep20261213r69/infrared_st_nicholas_church.jpg",
+     "caption": "Ansel Adams portrait",
+     "move": "out",
+     "sub": "Yosemite"
+    },
+    {
+     "cue": "friends",
+     "type": "image",
+     "src": "images/ep20261213r69/infrared_hdr_st_andrew_s_chu.jpg",
+     "caption": "Yosemite snow trees",
+     "move": "out",
+     "sub": "1933"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/ir_hdr_with_polarizing_filte.jpg",
+   "caption": "Diagonal architectural angles",
+   "move": "out",
+   "sub": "Chicago",
+   "date": "1932",
+   "narration": "He helped found Group f/64, an association of photographers advocating \"pure\" photography which favored sharp focus.",
+   "shots": [
+    {
+     "cue": "association",
+     "type": "image",
+     "src": "images/ep20261213r69/infrared_hdr_st_mary_s_churc.jpg",
+     "caption": "Modern phone photo",
+     "move": "out",
+     "sub": "Comparison"
+    },
+    {
+     "cue": "photography",
+     "type": "image",
+     "src": "images/ep20261213r69/poinsettia_infrared_hdr_at_f.jpg",
+     "caption": "Scanning electron micrograph",
+     "move": "out",
+     "sub": "Microscopic view"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/ansel_adams_farm_workers_and.jpg",
+   "caption": "View from Le Gras window",
+   "move": "left",
+   "sub": "Original plate",
+   "date": "1932",
+   "narration": "Their manifesto banned any technique borrowed from other art forms. Photography had to be pure, straight, and brutally honest.",
+   "shots": [
+    {
+     "cue": "forms",
+     "type": "image",
+     "src": "images/ep20261213r69/adams_the_tetons_and_the_sna.jpg",
+     "caption": "Mute swans and cygnets",
+     "move": "left",
+     "sub": "Oxford"
+    },
+    {
+     "cue": "honest",
+     "type": "image",
+     "src": "images/ep20261213r69/ansel_adams_half_dome_apple.jpg",
+     "caption": "Close-up still life",
+     "move": "left",
+     "sub": "Food photography"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/boulevard_du_temple_by_dague.jpg",
+   "caption": "Manzanar portrait",
+   "move": "left",
+   "sub": "California",
+   "date": "1932",
+   "narration": "Yet this hardline realism was about to face its most difficult test inside a dark government relocation camp.",
+   "shots": [
+    {
+     "cue": "realism",
+     "type": "image",
+     "src": "images/ep20261213r69/mus_e_de_l_elys_e_3.jpg",
+     "caption": "Manzanar farm workers",
+     "move": "left",
+     "sub": "California"
+    },
+    {
+     "cue": "camp",
+     "type": "image",
+     "src": "images/ep20261213r69/baton_practice_manzanar_adam.jpg",
+     "caption": "Museum archive",
+     "move": "left",
+     "sub": "Lausanne"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WITNESSING MANZANAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/ansel_adams_and_camera.jpg",
+   "caption": "",
+   "move": "left",
+   "fit": "contain",
+   "date": "1943",
+   "narration": "In nineteen-forty-three, Ansel turned his precise lens toward the Manzanar War Relocation Center in California, where thousands of Japanese Americans were imprisoned.",
+   "shots": [
+    {
+     "cue": "california",
+     "type": "image",
+     "src": "images/ep20261213r69/ansel_adams_wilderness_sign.jpg",
+     "caption": "Manzanar farm workers",
+     "move": "left",
+     "sub": "California"
+    },
+    {
+     "cue": "imprisoned",
+     "type": "image",
+     "src": "images/ep20261213r69/early_digital.jpg",
+     "caption": "Manzanar portrait",
+     "move": "left",
+     "fit": "contain",
+     "sub": "California"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/ansel_adams_national_archive.jpg",
+   "caption": "Kings River Canyon",
+   "move": "left",
+   "sub": "1936",
+   "date": "1943",
+   "narration": "It was a controversial assignment for a proud environmentalist. But he wanted to show the dignity of the people trapped behind barbed wire against the backdrop of Mount Williamson.",
+   "shots": [
+    {
+     "cue": "assignment",
+     "type": "image",
+     "src": "images/ep20261213r69/coloseum_mountain_kings_rive.jpg",
+     "caption": "Wilderness trail sign",
+     "move": "left",
+     "sub": "Sierra Nevada"
+    },
+    {
+     "cue": "wire",
+     "type": "image",
+     "src": "images/ep20261213r69/dark_room.jpg",
+     "caption": "Glacier National Park",
+     "move": "left",
+     "sub": "Montana"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/looking_across_lake_toward_m.jpg",
+   "caption": "Ford looking at photos",
+   "move": "left",
+   "sub": "Oval Office",
+   "date": "1943",
+   "narration": "He published the photos in a book called Born Free and Equal. Critics on both sides attacked him for being either too political or not political enough.",
+   "shots": [
+    {
+     "cue": "book",
+     "type": "image",
+     "src": "images/ep20261213r69/photograph_of_old_faithful_g.jpg",
+     "caption": "Historic coastal view",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Early 1900s"
+    },
+    {
+     "cue": "political",
+     "type": "image",
+     "src": "images/ep20261213r69/alfred_stieglitz_the_steerag.jpg",
+     "caption": "Jimmy Carter portrait",
+     "move": "left",
+     "fit": "contain",
+     "sub": "1979"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r69/aktikompositsioon_19_j_k_nna.jpg",
+   "caption": "Darkroom laboratory",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Modern lab",
+   "date": "1943",
+   "narration": "How can a simple photograph capture both the raw truth of nature and the heavy weight of human history? Drop your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "history",
+     "type": "image",
+     "src": "images/ep20261213r69/cheese_and_tomatoes.jpg",
+     "caption": "Early digital camera",
+     "move": "left",
+     "sub": "1991"
+    },
+    {
+     "cue": "every",
+     "type": "image",
+     "src": "images/ep20261213r69/president_gerald_r_ford_and.jpg",
+     "caption": "Half Dome",
+     "move": "left",
+     "sub": "1927"
+    }
+   ]
+  }
+ ]
+}

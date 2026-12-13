@@ -1,0 +1,44 @@
+{
+ "title": "HALF DOME / ONE LAST PLATE",
+ "shortTitle": [
+  "HALF DOME",
+  "ONE LAST PLATE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r69/ansel_adams_half_dome_apple.jpg",
+   "caption": "Yosemite trees",
+   "sub": "1933",
+   "move": "in",
+   "narration": "In nineteen-twenty-seven, Ansel Adams stood before Half Dome with only one glass plate left in his heavy camera.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r69/ansel_adams_wilderness_sign.jpg",
+   "caption": "Wilderness sign",
+   "sub": "Sierra Nevada",
+   "move": "left",
+   "narration": "He screwed a dark red filter onto his lens to radically darken the sky and heighten contrast.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r69/ansel_adams_monolith_the_fac.jpg",
+   "caption": "Monolith Half Dome",
+   "sub": "1927",
+   "move": "out",
+   "fit": "contain",
+   "narration": "That extreme manipulation created Monolith, launching a whole new era of pure photography.",
+   "shots": []
+  }
+ ]
+}
