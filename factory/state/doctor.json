@@ -182,5 +182,13 @@
   "kind": "quota",
   "summary": "OpenRouter's free daily quota was exhausted ('free-models-per-day' HTTP 429), leaving the script without viable fallback LLMs when Gemini returned malformed JSON.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "49144825232",
+  "date": "2026-12-13 18:39",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The free LLM APIs returned invalid JSON responses and failed multiple repair attempts, causing the episode word count to fall outside acceptable quality gate thresholds during this run.",
+  "action": "re-ran the factory once"
  }
 ]
