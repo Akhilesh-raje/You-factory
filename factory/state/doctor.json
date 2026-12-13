@@ -142,5 +142,13 @@
   "kind": "bug",
   "summary": "The check step failed because the scene assets generated undefined image filenames (`missing image undefined.jpg`), indicating that the pipeline failed to map or assign visual assets to the scene cues correctly before rendering.",
   "action": "couldn't produce a safe fix ('old' text found 0x in scripts/pipeline.mjs (must be exactly once)); opened an issue"
+ },
+ {
+  "run": "49141836140",
+  "date": "2026-12-13 17:56",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The build failed because the quality check detected 93 missing images and malformed filenames like 'undefined.jpg'. This indicates a logic error in the script that generates the episode's visual cues and asset names.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/35 - auto-merged and re-ran"
  }
 ]
