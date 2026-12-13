@@ -1,0 +1,800 @@
+{
+ "title": "How Did Ancient Persians Make ICE in the Scorching Desert?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/yakh_chal_in_yazd_province_i.jpg",
+   "caption": "Ancient ice house in Yazd",
+   "sub": "Iran",
+   "move": "in",
+   "date": "400 BCE",
+   "narration": "Historical accounts trace these buildings all the way back to 400 BCE, with plenty crafted centuries ago still holding up today. Polo here—and honestly, this one blew my mind.",
+   "shots": [
+    {
+     "cue": "hundreds",
+     "type": "map",
+     "focus": [
+      "Iran"
+     ],
+     "highlight": [
+      "Iran"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PERSIAN EMPIRE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/alluvial_fan_in_iran.jpg",
+   "caption": "The harsh Iranian desert",
+   "sub": "Dasht-e Kavir",
+   "move": "out",
+   "date": "400 BCE",
+   "narration": "Imagine standing in the Dasht-e Kavir desert. You'll mostly spot these monuments scattered across the Dasht-e-Kavir and Dasht-e Lut deserts, landscapes where conditions shift between freezing cold and scorching heat.",
+   "shots": [
+    {
+     "cue": "dashtekavir",
+     "type": "info",
+     "kind": "compare",
+     "title": "Summer Temperatures",
+     "items": [
+      {
+       "label": "Desert Air",
+       "value": "40°C",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Inside Yakhchāl",
+       "value": "~0°C",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/yakhchal_of_yazd_province.jpg",
+   "caption": "18-meter tall dome",
+   "sub": "Yazd Province",
+   "move": "in",
+   "date": "400 BCE",
+   "narration": "But right in front of you is a massive mud-brick dome, 18 meters tall, rising out of the sand like a giant beehive. This is a yakhchāl.",
+   "shots": [
+    {
+     "cue": "yakhchāl",
+     "type": "image",
+     "src": "images/ep20261213r38/meybod_ice_house_yakhchal_me.jpg",
+     "caption": "The Meybod Ice House",
+     "sub": "Meybod, Iran",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/iran_d_sert_yakhchal_inside.jpg",
+   "caption": "Inside the ice pit",
+   "sub": "Dasht-e-Kavir",
+   "move": "out",
+   "date": "400 BCE",
+   "narration": "The name literally means 'ice pit'. And inside, despite the blistering heat outside, there are tons of solid ice. But how do you build a freezer when electricity hasn't been invented yet?",
+   "shots": [
+    {
+     "cue": "electricity",
+     "type": "image",
+     "src": "images/ep20261213r38/yakhchal_ice_storer_of_abark.jpg",
+     "caption": "Subterranean storage",
+     "sub": "Abarkooh, Iran",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MAGIC MORTAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/yakhchal_kheshti.jpg",
+   "caption": "Mud-brick construction",
+   "sub": "Iran",
+   "move": "in",
+   "date": "4TH CENTURY BCE",
+   "narration": "The secret to the yakhchāl starts with the walls. They aren't just made of regular mud. Persian engineers used a special mortar called sarooj.",
+   "shots": [
+    {
+     "cue": "sarooj",
+     "type": "image",
+     "src": "images/ep20261213r38/foggara_01.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/iran_desert_yakh_chal_en_per.jpg",
+   "caption": "Goats near a yakhchāl",
+   "sub": "Dasht-e-Kavir",
+   "move": "out",
+   "date": "4TH CENTURY BCE",
+   "narration": "It’s a mix of sand, clay, lime, and ash. But then they added the weird stuff: egg whites and goat hair. Lots of it.",
+   "shots": [
+    {
+     "cue": "hair",
+     "type": "info",
+     "kind": "bars",
+     "title": "Sarooj Ingredients",
+     "sub": "Materials",
+     "items": [
+      {
+       "label": "Sand/Clay",
+       "value": 60.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Egg/Hair/Ash",
+       "value": 40.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/yakhch_l_of_kashmar2021.jpg",
+   "caption": "2-meter thick base",
+   "sub": "Kashmar, Iran",
+   "move": "in",
+   "old": true,
+   "date": "4TH CENTURY BCE",
+   "narration": "This concoction made the walls almost completely waterproof and, more importantly, incredibly resistant to heat. At the base, these walls were about two meters thick.",
+   "shots": [
+    {
+     "cue": "thick",
+     "type": "image",
+     "src": "images/ep20261213r38/yakhchal_agha.jpg",
+     "caption": "Massive insulation",
+     "sub": "Iran",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/ice_house_iran.jpg",
+   "caption": "Conical solar chimney",
+   "sub": "Yazd, Iran",
+   "move": "out",
+   "date": "4TH CENTURY BCE",
+   "narration": "The shape of the dome was also a stroke of genius. It worked like a solar chimney, guiding any rising heat up and out through a small hole at the very top. But even the best insulation is useless if you don't have water.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261213r38/aabanbarvayakhchal.jpg",
+     "caption": "Water storage system",
+     "sub": "Iran",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE UNDERGROUND HIGHWAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "QANAT NETWORK",
+   "date": "3,000 YEARS AGO",
+   "narration": "To get water into the middle of the desert without it evaporating instantly, the Persians built qanats. These are underground aqueducts that stretch for miles.",
+   "shots": [
+    {
+     "cue": "aqueducts",
+     "type": "image",
+     "src": "images/ep20261213r38/qanat_kashan.jpg",
+     "caption": "Underground qanat",
+     "sub": "Kashan, Iran",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/alluvial_fan_iran_aster.jpg",
+   "caption": "Mountain water source",
+   "sub": "Zagros Mountains",
+   "move": "out",
+   "fit": "contain",
+   "date": "3,000 YEARS AGO",
+   "narration": "They would dig a mother well high up in the mountains where the water table was reachable. Then, they’d tunnel a gently sloping path all the way to the city.",
+   "shots": [
+    {
+     "cue": "city",
+     "type": "image",
+     "src": "images/ep20261213r38/shafiabad_shahdad_kerman_pro.jpg",
+     "caption": "Qanat access points",
+     "sub": "Kerman Province",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/adrar_7.jpg",
+   "caption": "Shafts from above",
+   "sub": "Timimoun, Algeria",
+   "move": "in",
+   "date": "3,000 YEARS AGO",
+   "narration": "Because the water was underground, the sun couldn't touch it. It stayed cool and fresh. Some of these tunnels were so deep you can see the maintenance shafts from space.",
+   "shots": [
+    {
+     "cue": "space",
+     "type": "image",
+     "src": "images/ep20261213r38/puits_de_creusement_et_de_ma.jpg",
+     "caption": "Vertical maintenance shafts",
+     "sub": "Iran",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/ghasabe_qanats_of_gonabad2.jpg",
+   "caption": "Gravity-fed tunnel",
+   "sub": "Gonabad, Iran",
+   "move": "out",
+   "fit": "contain",
+   "date": "3,000 YEARS AGO",
+   "narration": "Gravity did all the work. No pumps, no electricity. Just perfect math. But getting water to the building is only half the battle.",
+   "shots": [
+    {
+     "cue": "battle",
+     "type": "image",
+     "src": "images/ep20261213r38/qanatfiraun_jpg.jpg",
+     "caption": "Flooded qanat section",
+     "sub": "Ancient aqueduct",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WIND CATCHERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/meybod_ab_anbar_badgir.jpg",
+   "caption": "Bâdgir windcatcher",
+   "sub": "Meybod, Iran",
+   "move": "in",
+   "date": "1000 BCE",
+   "narration": "To keep the yakhchāl freezing, they used 'bâdgirs' or wind towers. These are tall, square chimneys with vents at the top.",
+   "shots": [
+    {
+     "cue": "vents",
+     "type": "image",
+     "src": "images/ep20261213r38/sadri_namir_garden_and_build.jpg",
+     "caption": "Windcatcher vents",
+     "sub": "Yazd Province",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/qanat_niavaran.jpg",
+   "caption": "Cold qanat water",
+   "sub": "Niavaran, Iran",
+   "move": "out",
+   "date": "1000 BCE",
+   "narration": "The tower catches even the slightest desert breeze and funnels it down. But here’s the clever part: the air passes over the cold water from the qanat.",
+   "shots": [
+    {
+     "cue": "qanat",
+     "type": "image",
+     "src": "images/ep20261213r38/molino_de_agua_de_koushk_e_n.jpg",
+     "caption": "Water mill in Yazd",
+     "sub": "Iran",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/turpan_karez_museo_d02.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1000 BCE",
+   "narration": "This creates evaporative cooling, which drops the temperature significantly. It’s the same way your skin feels cold when you step out of a pool.",
+   "shots": [
+    {
+     "cue": "pool",
+     "type": "image",
+     "src": "images/ep20261213r38/irrigation_alhambra_gardens.jpg",
+     "caption": "Water cooling system",
+     "sub": "Spain",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/irnl121_meybod_lod_wka.jpg",
+   "caption": "Dry desert climate",
+   "sub": "Meybod, Iran",
+   "move": "out",
+   "date": "1000 BCE",
+   "narration": "In the dry desert air, this effect is incredibly powerful. But there's a trick to making the ice itself that seems to defy the laws of the desert.",
+   "shots": [
+    {
+     "cue": "ice",
+     "type": "image",
+     "src": "images/ep20261213r38/yakh_chal_in_yazd_province_i.jpg",
+     "caption": "Ice production site",
+     "sub": "Iran",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FREEZING THE NIGHT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/cropped.jpg",
+   "caption": "Massive shade wall",
+   "sub": "Iran",
+   "move": "in",
+   "date": "400 BCE",
+   "narration": "Persians didn't just wait for winter to get ice. They made it. Builders typically aligned a massive wall east-to-west beside the yakhchāl, stretching 10 or even up to 15 meters tall to cut down heat loss from convection.",
+   "shots": [
+    {
+     "cue": "high",
+     "type": "info",
+     "kind": "compare",
+     "title": "Wall Height",
+     "items": [
+      {
+       "label": "Shade Wall",
+       "value": "15m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "5-Story Building",
+       "value": "15m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/basa_3k_7_350_39_water.jpg",
+   "caption": "Night cooling in Sahara",
+   "sub": "Africa",
+   "move": "out",
+   "fit": "contain",
+   "date": "400 BCE",
+   "narration": "These walls kept the sun off the water all day. At night, something called radiative cooling took over.",
+   "shots": [
+    {
+     "cue": "cooling",
+     "type": "image",
+     "src": "images/ep20261213r38/perspolis.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/alluvial_fan_in_iran.jpg",
+   "caption": "Clear desert skies",
+   "sub": "Iran",
+   "move": "in",
+   "date": "400 BCE",
+   "narration": "Because the desert air is so dry, heat from the water radiates directly out into the cold of space. The water could freeze even if the air temperature was slightly above zero.",
+   "shots": [
+    {
+     "cue": "zero",
+     "type": "image",
+     "src": "images/ep20261213r38/x.jpg",
+     "caption": "Ice production channel",
+     "sub": "Iran",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/karizzibad.jpg",
+   "caption": "Harvesting water",
+   "sub": "Gonabad, Iran",
+   "move": "out",
+   "date": "400 BCE",
+   "narration": "Workers would harvest this thin ice at dawn and pack it into the yakhchāl, layering it with straw to keep it from sticking. But this wasn't just about survival; it was about the world's first frozen treats.",
+   "shots": [
+    {
+     "cue": "treats",
+     "type": "image",
+     "src": "images/ep20261213r38/ancient_water_clock_used_in.jpg",
+     "caption": "Timing the water",
+     "sub": "Iran",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LEGACY OF COLD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Pakistan",
+    "Afghanistan"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MUGHAL EMPIRE",
+   "date": "17TH CENTURY",
+   "narration": "By the time of the Mughal Empire, this technology had spread to India. Emperors used a relay system to bring ice from the mountains in just two days.",
+   "shots": [
+    {
+     "cue": "india",
+     "type": "image",
+     "src": "images/ep20261213r38/turpan_karez_museo_d02.jpg",
+     "caption": "Karez irrigation",
+     "sub": "Central Asia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/perspolis.jpg",
+   "caption": "Imperial luxury",
+   "sub": "Persepolis, Iran",
+   "move": "out",
+   "fit": "contain",
+   "date": "17TH CENTURY",
+   "narration": "It was whipped up into kulfi, a chilled dairy treat infused with fragrant saffron and pistachios. It was the ultimate symbol of luxury.",
+   "shots": [
+    {
+     "cue": "luxury",
+     "type": "image",
+     "src": "images/ep20261213r38/palace_of_darius_tachara_per.jpg",
+     "caption": "Palace of Darius",
+     "sub": "Persepolis",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/yakhch_l_of_kashmar2021.jpg",
+   "caption": "Standing for centuries",
+   "sub": "Kashmar",
+   "move": "in",
+   "old": true,
+   "date": "17TH CENTURY",
+   "narration": "Today, most yakhchāls have been replaced by electric fridges. Modern electric fridges led to the decay of numerous sites over time, yet eco-friendly housing design has sparked fresh curiosity in their energy-efficient blueprints.",
+   "shots": [
+    {
+     "cue": "commercial",
+     "type": "image",
+     "src": "images/ep20261213r38/apadana_tachara_in_persepoli.jpg",
+     "caption": "Persian ruins",
+     "sub": "Iran",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/ruins_and_wildflowers_persep.jpg",
+   "caption": "The legacy of Persia",
+   "sub": "Persepolis",
+   "move": "out",
+   "fit": "contain",
+   "date": "17TH CENTURY",
+   "narration": "They prove that with the right physics, you can keep things cool using nothing but mud, wind, and the stars. If you could build one ancient invention in your backyard, what would it be? I’m Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "backyard",
+     "type": "image",
+     "src": "images/ep20261213r38/water_clock_zibad_jpg.jpg",
+     "caption": "Ancient water clock",
+     "sub": "Zibad, Iran",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE EMPEROR'S ICE RELAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Pakistan"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MUGHAL EMPIRE",
+   "date": "16TH CENTURY",
+   "narration": "While the Persians perfected the tech, the Mughal emperors in India turned it into a high-speed race. Emperor Akbar didn't just want ice; he wanted it fresh from the mountains. By setting up a rapid 14-stage relay network, Akbar hauled chilled cargo from Kashmir into Lahore, Agra, and Delhi in just two days.",
+   "shots": [
+    {
+     "cue": "fresh",
+     "type": "image",
+     "src": "images/ep20261213r38/palace_of_darius_tachara_per.jpg",
+     "caption": "Imperial architecture",
+     "sub": "Persepolis",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/palacio_del_marqu_s_de_villa.jpg",
+   "caption": "Central Asian irrigation",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Turpan",
+   "date": "16TH CENTURY",
+   "narration": "Each station had fresh horses and runners ready to go. They moved ice from the cold peaks of Kashmir all the way to Delhi and Agra in just two days. To keep it from vanishing into thin air, they used a Persian trick.",
+   "shots": [
+    {
+     "cue": "days",
+     "type": "info",
+     "kind": "compare",
+     "title": "Transport Speed",
+     "items": [
+      {
+       "label": "Mughal Relay",
+       "value": "2 Days",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Standard Caravan",
+       "value": "14 Days",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/ancient_water_clock_used_in.jpg",
+   "caption": "Ancient timing technology",
+   "sub": "Iran",
+   "move": "in",
+   "date": "16TH CENTURY",
+   "narration": "They packed the blocks in thick straw and treated them with saltpetre. This chemical helped keep the temperature low enough to survive the trek. Once it arrived, it wasn't just used for cooling rooms.",
+   "shots": [
+    {
+     "cue": "trek",
+     "type": "image",
+     "src": "images/ep20261213r38/at_sfax_showing_how_the_rain.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/pages_from_1897_maybe_loc_lo.jpg",
+   "caption": "Persian influence",
+   "move": "in",
+   "sub": "Persepolis",
+   "date": "16TH CENTURY",
+   "narration": "It was the key ingredient for kulfi. This was a frozen treat made with milk, pistachios, and saffron. Frozen close by and locked away inside yakhchāls, this ice served all kinds of needs year-round, proving especially vital through blistering summer days. It was the ultimate display of power.",
+   "shots": [
+    {
+     "cue": "power",
+     "type": "image",
+     "src": "images/ep20261213r38/apadana_tachara_in_persepoli.jpg",
+     "caption": "Royal ruins",
+     "sub": "Iran",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Iran"
+   ],
+   "highlight": [
+    "Spain",
+    "Algeria",
+    "Iran"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SPREAD OF QANAT TECH",
+   "date": "16TH CENTURY",
+   "narration": "But this wasn't just an Indian or Persian secret. The technology was so effective that it began to travel across the entire globe. From the deserts of North Africa to the mountains of Spain, everyone wanted a piece of the Persian cold.",
+   "shots": [
+    {
+     "cue": "cold",
+     "type": "image",
+     "src": "images/ep20261213r38/foggara_01.jpg",
+     "caption": "Foggara system",
+     "sub": "North Africa",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SCIENCE OF SURVIVAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/yakhchal_of_yazd_province.jpg",
+   "caption": "Massive dome scale",
+   "sub": "Yazd",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Here's the thing: the secret to the yakhchāl wasn't just one invention. It was a perfect system of physics. Think about the scale. Some of these domes protected underground pits with a volume of 5,000 cubic meters. That is about 180,000 cubic feet of storage, enough to change an entire city's diet.",
+   "shots": [
+    {
+     "cue": "diet",
+     "type": "image",
+     "src": "images/ep20261213r38/yakhchal_agha.jpg",
+     "caption": "Vast storage capacity",
+     "sub": "Iran",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/iran_d_sert_yakhchal_inside.jpg",
+   "caption": "Interior cooling",
+   "sub": "Dasht-e-Kavir",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Persian engineers knew that the desert air was their best friend and their worst enemy. They used the low humidity to their advantage. In the dry air, water evaporates faster, which pulls heat away from the surface. This is why the bâdgirs worked so well.",
+   "shots": [
+    {
+     "cue": "well",
+     "type": "image",
+     "src": "images/ep20261213r38/meybod_ab_anbar_badgir.jpg",
+     "caption": "Wind tower cooling",
+     "sub": "Meybod",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/at_sfax_showing_how_the_rain.jpg",
+   "caption": "Water gathering",
+   "sub": "Sfax",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "They also knew about radiative cooling. On a clear desert night, heat doesn't stay near the ground. It escapes into the vacuum of space. By building those massive shade walls, they ensured the water was already pre-chilled before the night even began.",
+   "shots": [
+    {
+     "cue": "began",
+     "type": "image",
+     "src": "images/ep20261213r38/basa_3k_7_350_39_water.jpg",
+     "caption": "Desert water source",
+     "sub": "Sahara",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/palacio_del_marqu_s_de_villa.jpg",
+   "caption": "Qanat in Spain",
+   "sub": "Madrid",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "This technology eventually spread through the Roman Empire and into Muslim-ruled Spain. It even shows up in the Nazca region of Peru, where they are called puquios. While the majority of archaeologists place the native origins of puquios around 500 CE, a handful argue that the Spanish introduced them.",
+   "shots": [
+    {
+     "cue": "called",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Iran"
+     ],
+     "highlight": [
+      "Peru"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUQUIOS OF NAZCA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r38/water_clock_zibad_jpg.jpg",
+   "caption": "The science of water",
+   "sub": "Zibad",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Whether in Iran or South America, the answer was the same. You don't need electricity to freeze water. You just need to understand the stars and the wind. If you had to live without a modern fridge, which of these ancient tricks would you use first? I'm Maya, and this was Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261213r38/ruins_and_wildflowers_persep.jpg",
+     "caption": "Legacy of the desert",
+     "sub": "Persepolis",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  }
+ ]
+}
