@@ -22,7 +22,7 @@ def _req(url, body=None, timeout=180, headers=None):
 class ImageGen:
     def __init__(self):
         self.key = os.environ.get("GEMINI_API_KEY", "")
-        self.order = (["gemini"] if self.key else []) + ["pollinations", "horde"]
+        self.order = (["gemini"] if self.key else []) + ["pollinations", "hf", "horde"]
         self.gem_model = None
         self.log = []; self.fails = {}
 
@@ -53,9 +53,9 @@ class ImageGen:
     def _pollinations(self, prompt, out, seed):
         q = urllib.parse.quote(prompt[:900])
         last = None
-        for attempt in range(5):
-            model = "flux" if attempt % 2 == 0 else "turbo"
-            url = f"https://image.pollinations.ai/prompt/{q}?width=832&height=1472&model={model}&nologo=true&seed={seed + attempt}"
+        for attempt in range(9):
+            model = "flux" if attempt % 3 != 2 else "turbo"
+            url = f"https://image.pollinations.ai/prompt/{q}?width=720&height=1280&model={model}&nologo=true&seed={seed + attempt}"
             try:
                 b = _req(url, timeout=240)
                 if len(b) > 20000 and (b[:3] == b"\xff\xd8\xff" or b[:4] == b"\x89PNG"):
@@ -65,8 +65,21 @@ class ImageGen:
                 last = f"{model}: HTTP {e.code} {e.read()[:100]!r}"
             except Exception as e:  # noqa: BLE001
                 last = f"{model}: {e}"
-            time.sleep(20 + 10 * attempt)
+            time.sleep(min(90, 15 + 12 * attempt))
         raise RuntimeError(last or "pollinations failed")
+
+    def _hf(self, prompt, out, seed):
+        """FLUX.1-schnell on a public Hugging Face Space (free anonymous quota; used when Pollinations is busy)."""
+        base = "https://black-forest-labs-flux-1-schnell.hf.space/gradio_api"
+        r = json.loads(_req(f"{base}/call/infer", {"data": [prompt[:900], int(seed), False, 768, 1344, 4]}, timeout=60))
+        ev = r["event_id"]
+        txt = _req(f"{base}/call/infer/{ev}", timeout=240).decode("utf-8", "replace")
+        if "event: error" in txt or "event: complete" not in txt:
+            raise RuntimeError("hf: " + txt[:160].replace("\n", " "))
+        data = json.loads(txt.split("event: complete")[1].split("data:", 1)[1].strip().split("\n")[0])
+        url = data[0]["url"] if isinstance(data[0], dict) else data[0]
+        open(out, "wb").write(_req(url, timeout=120))
+        return "hf:flux-schnell"
 
     def _horde(self, prompt, out, seed):
         """Stable Horde, anonymous: free community GPUs, slower (queue), a last resort."""

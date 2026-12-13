@@ -59,7 +59,17 @@ for bi, b in enumerate(spec["beats"]):
     n = len(b["shots"]); L = (t1 - t0) / n
     for j, p in enumerate(b["shots"]):
         path = f"{OUT}/img_{bi}_{j}.jpg"
-        used = gen.make(f"{p}. {style}", path, seed=100 + bi * 7 + j)
+        if os.path.exists(path) and os.path.getsize(path) > 20000:
+            used = "cached"
+        else:
+            try:
+                used = gen.make(f"{p}. {style}", path, seed=100 + bi * 7 + j)
+            except Exception as e:  # noqa: BLE001
+                prev = shots[-1][0] if shots else None
+                if not prev:
+                    raise
+                shutil.copy(prev, path); used = "REUSED previous picture (all generators busy)"
+                gen.log.append(f"REUSED for beat {bi} shot {j}: {str(e)[:160]}")
         print("image", bi, j, used, flush=True)
         shots.append((path, L))
 open(f"{OUT}/imggen.log", "w").write("\n".join(gen.log))

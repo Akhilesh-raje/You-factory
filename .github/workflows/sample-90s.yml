@@ -23,8 +23,22 @@ jobs:
           .venv-tts/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy scipy \
             'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
+      - name: Pictures from earlier tries (so a busy generator never costs finished work)
+        uses: actions/cache/restore@v4
+        with:
+          path: out/short
+          key: moneyimgs-${{ hashFiles(inputs.spec) }}-${{ github.run_id }}
+          restore-keys: moneyimgs-${{ hashFiles(inputs.spec) }}-
       - name: Make the short
-        run: .venv-tts/bin/python scripts/tv90.py "${{ inputs.spec }}" out/short 2>&1 | tail -40
+        run: |
+          set -o pipefail
+          .venv-tts/bin/python scripts/tv90.py "${{ inputs.spec }}" out/short 2>&1 | grep -v -i "warn" | tail -40
+      - name: Keep the pictures
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: out/short
+          key: moneyimgs-${{ hashFiles(inputs.spec) }}-${{ github.run_id }}
       - name: Push to previews
         if: always()
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
