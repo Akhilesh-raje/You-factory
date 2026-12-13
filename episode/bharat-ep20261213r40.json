@@ -1,0 +1,766 @@
+{
+ "title": "Tripura Sundari Mandir KACHHUE jaisa kyun hai? | Tripura's Mystery",
+ "localVoice": "sarvam:priya",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/tripura_sundari_temple_jpg.jpg",
+   "caption": "त्रिपुरा सुंदरी मंदिर",
+   "sub": "उदयपुर, त्रिपुरा",
+   "move": "in",
+   "date": "1501 CE",
+   "narration": "सोचिए एक ऐसा मंदिर जो किसी समतल ज़मीन पर नहीं, बल्कि एक विशाल कछुए की पीठ जैसी पहाड़ी पर टिका है। ये कोई कोरी कल्पना नहीं, बल्कि त्रिपुरा के उदयपुर शहर की 'कूर्म-पृष्ठाकृति' वास्तुकला की हकीकत है।",
+   "shots": [
+    {
+     "cue": "कछुए",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/kalyan_sagar_jpg.jpg",
+     "caption": "कल्याण सागर झील",
+     "sub": "मंदिर के पास",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/tripureshwari_temple.jpg",
+   "caption": "त्रिपुरेश्वरी मंदिर का मुख्य द्वार",
+   "sub": "2014",
+   "move": "out",
+   "fit": "contain",
+   "date": "1501 CE",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—सच कहूँ तो, इस मंदिर की बनावट और इसके पीछे की इंजीनियरिंग ने मुझे हैरान कर दिया। आज हम बात कर रहे हैं 'माताबाड़ी' की, जिसे दुनिया त्रिपुरा सुंदरी मंदिर के नाम से जानती है।",
+   "shots": [
+    {
+     "cue": "मुझे",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/tripura_sundari_temple_in_ud.jpg",
+     "caption": "मंदिर परिसर",
+     "sub": "उदयपुर",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "त्रिपुरा की लोकेशन",
+   "date": "1501 CE",
+   "narration": "1501 में बना ये मंदिर भारत के 51 शक्ति पीठों में से एक है, लेकिन क्या आपने कभी सोचा है कि इसे कछुए की पीठ जैसी पहाड़ी पर ही क्यों बनाया गया? इसे 'कूर्म पीठ' कहने के पीछे एक गहरा आध्यात्मिक कारण छिपा है।",
+   "shots": [
+    {
+     "cue": "शक्ति",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/dakshayani.jpg",
+     "caption": "सती और शिव की कथा",
+     "sub": "प्राचीन कला",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/ancient_indian_stone_sculptu.jpg",
+   "caption": "प्राचीन पत्थर की नक्काशी",
+   "sub": "कोलकाता म्यूजियम",
+   "move": "out",
+   "fit": "contain",
+   "date": "1501 CE",
+   "narration": "पौराणिक कथाओं के अनुसार, यहाँ सती का 'दक्षिण चरण' यानी दायां पैर और उसका अंगूठा गिरा था। पर इस पवित्र जगह पर मंदिर बनने की असली शुरुआत एक राजा के उस सपने से हुई, जिसने सदियों पुरानी एक दुविधा को सुलझा दिया।",
+   "shots": [
+    {
+     "cue": "सपने",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/shamsher_gazi_kingdom_tripur.jpg",
+     "caption": "त्रिपुरा का पुराना मैप",
+     "sub": "ऐतिहासिक रिकॉर्ड",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "राजा का दुविधा भरा सपना",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Bangladesh"
+   ],
+   "highlight": [
+    "Bangladesh"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "माणिक्य राजवंश का साम्राज्य",
+   "date": "15TH CENTURY",
+   "narration": "बात 15वीं सदी के आखिर की है, जब महाराजा धन्य माणिक्य त्रिपुरा पर राज करते थे। उन्हें सपने में देवी त्रिपुरा सुंदरी ने आदेश दिया कि उदयपुर की एक खास पहाड़ी पर उनकी पूजा शुरू की जाए, लेकिन राजा के सामने एक बड़ी चुनौती थी।",
+   "shots": [
+    {
+     "cue": "माणिक्य",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/neer_mahal_the_water_palace.jpg",
+     "caption": "त्रिपुरा का शाही महल",
+     "sub": "नीरमहल",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/old_siva_temple_dr_murali_mo.jpg",
+   "caption": "पुराना मंदिर ढांचा",
+   "sub": "ऐतिहासिक स्मारक",
+   "move": "out",
+   "date": "15TH CENTURY",
+   "narration": "जिस पहाड़ी का इशारा देवी ने किया था, वहां पहले से ही भगवान विष्णु का एक मंदिर बन रहा था। राजा इस बात को लेकर गहरे असमंजस में थे कि एक वैष्णव स्थल पर शक्ति की मूर्ति कैसे स्थापित की जा सकती है?",
+   "shots": [
+    {
+     "cue": "विष्णु",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/vittala_temple_19.jpg",
+     "caption": "विष्णु मंदिर की वास्तुकला",
+     "sub": "संदर्भ चित्र",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/brindaban_hindu_temple_mathu.jpg",
+   "caption": "धार्मिक एकता का प्रतीक",
+   "sub": "प्राचीन मंदिर",
+   "move": "in",
+   "fit": "contain",
+   "date": "15TH CENTURY",
+   "narration": "अगली रात देवी ने फिर दर्शन दिए और समझाया कि विष्णु और शक्ति असल में एक ही 'ब्रह्म' के दो रूप हैं। इसी बोध के साथ महाराजा ने साल 1501 में इस मंदिर का निर्माण करवाया, जो आज उत्तर-पूर्व का दूसरा सबसे बड़ा तीर्थ है।",
+   "shots": [
+    {
+     "cue": "महाराजा",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/basaveshwara_gayathri_temple.jpg",
+     "caption": "मंदिर का शांत वातावरण",
+     "sub": "रात का दृश्य",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/tripura_sundari_temple_or_tr.jpg",
+   "caption": "मंदिर की अनूठी बनावट",
+   "sub": "1501 CE",
+   "move": "out",
+   "fit": "contain",
+   "date": "15TH CENTURY",
+   "narration": "त्रिपुरा सुंदरी मंदिर का ढांचा उस वक्त के बाकी मंदिरों से एकदम अलग था क्योंकि इसे बंगाली 'एक-रत्न' स्टाइल में बनाया गया था। ये एक चौकोर इमारत है जिसका आधार 24 square feet है और ऊंचाई करीब 75 feet है।",
+   "shots": [
+    {
+     "cue": "ढांचा",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/kirtinarayana_hindu_temple_t.jpg",
+     "caption": "मंदिर का आर्किटेक्चर प्लान",
+     "sub": "रेखाचित्र",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "कूर्म पीठ का रहस्य",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/tripura_sundari_temple_jpg.jpg",
+   "caption": "कछुए की पीठ जैसी पहाड़ी",
+   "sub": "कूर्म पीठ",
+   "move": "in",
+   "date": "16TH CENTURY",
+   "narration": "इसकी सबसे बड़ी खासियत है इसका 'कूर्म पीठ' होना। संस्कृत में 'कूर्म' का मतलब कछुआ होता है, और ये मंदिर जिस पहाड़ी पर है, उसकी ढलान बिल्कुल कछुए के कूबड़ जैसी दिखती है, जिसे शक्ति साधना के लिए सबसे पवित्र माना जाता है।",
+   "shots": [
+    {
+     "cue": "कछुआ",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/kalyan_sagar_jpg.jpg",
+     "caption": "मंदिर के पास का तालाब",
+     "sub": "कल्याण सागर",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "मंदिर का आकार",
+   "items": [
+    {
+     "label": "आधार",
+     "value": "24 sq ft",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "ऊंचाई",
+     "value": "75 ft",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "16TH CENTURY",
+   "narration": "मंदिर की छत तीन परतों वाली है और ऊपर एक कलश है। लेकिन असली रहस्य तो मंदिर के गर्भगृह के अंदर छिपा है, जहाँ एक नहीं बल्कि काले पत्थर की दो अलग-अलग आकार की मूर्तियाँ मौजूद हैं।",
+   "shots": [
+    {
+     "cue": "छत",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/a_handbook_of_indian_art_pla.jpg",
+     "caption": "प्राचीन मंदिर की छत का डिज़ाइन",
+     "sub": "1920 का स्केच",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/ancient_indian_stone_sculptu.jpg",
+   "caption": "देवी की पत्थर की मूर्ति",
+   "sub": "म्यूजियम रिकॉर्ड",
+   "move": "in",
+   "fit": "contain",
+   "date": "16TH CENTURY",
+   "narration": "बड़ी मूर्ति 5 feet की है जिन्हें त्रिपुरा सुंदरी कहा जाता है, लेकिन उनके बगल में 2 feet की एक छोटी मूर्ति है जिन्हें 'छोटो-मा' यानी देवी चंडी कहा जाता है। ये छोटी मूर्ति सिर्फ मंदिर तक सीमित नहीं थी।",
+   "shots": [
+    {
+     "cue": "छोटी",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/shamsher_gazi_kingdom_tripur.jpg",
+     "caption": "त्रिपुरा के योद्धाओं का क्षेत्र",
+     "sub": "ऐतिहासिक मैप",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "दो माताएं और युद्ध का मैदान",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "मूर्तियों की ऊंचाई",
+   "sub": "फीट में",
+   "items": [
+    {
+     "label": "त्रिपुरा सुंदरी",
+     "value": 5.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "छोटो-मा",
+     "value": 2.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1515 CE",
+   "narration": "त्रिपुरा के राजा जब भी शिकार पर या युद्ध के मैदान में जाते थे, तो वो 'छोटो-मा' की इसी मूर्ति को अपने साथ ले जाते थे। महाराजा धन्य माणिक्य ने इन्हीं के आशीर्वाद से अपने साम्राज्य को चटगांव और सिलहट तक फैलाया था।",
+   "shots": [
+    {
+     "cue": "महाराजा",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/cituudaipur_35_jpg.jpg",
+     "caption": "देवी चंडी की मूर्ति",
+     "move": "in",
+     "sub": "छोटो-मा"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/udaipur188.jpg",
+   "caption": "त्रिपुरा का सैन्य इतिहास",
+   "move": "in",
+   "sub": "माणिक्य वंश",
+   "date": "1515 CE",
+   "narration": "लेकिन क्या आप जानते हैं कि मंदिर के ठीक पीछे एक ऐसा तालाब है जहाँ आज भी 'बोस्तमी' प्रजाति के दुर्लभ कछुए रहते हैं? कल्याण सागर नाम की ये 6.4 एकड़ की झील इन जीवों का आखिरी ठिकाना मानी जाती है।",
+   "shots": [
+    {
+     "cue": "कछुए",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/tripura_young_boy_and_girl.jpg",
+     "caption": "त्रिपुरा के मूल निवासी",
+     "sub": "सांस्कृतिक झलक",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/udaipur_railway_station_of_t.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1515 CE",
+   "narration": "ये कछुए जंगलों से पूरी तरह विलुप्त हो चुके हैं, लेकिन यहाँ इन्हें 'वैष्णव' मानकर पूजा जाता है। 'बोस्तमी' शब्द असल में बंगाली के 'बोस्तम' से आया है, जिसका अर्थ है विष्णु के भक्त—जो इस मंदिर के वैष्णव इतिहास की याद दिलाता है।",
+   "shots": [
+    {
+     "cue": "बंगाली",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/vittala_temple_03.jpg",
+     "caption": "कल्याण सागर का दृश्य",
+     "move": "in",
+     "sub": "उदयपुर"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "कल्याण सागर के पवित्र कछुए",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/vittala_temple_14.jpg",
+   "caption": "पवित्र झील कल्याण सागर",
+   "move": "in",
+   "sub": "6.4 एकड़ क्षेत्र",
+   "date": "MODERN ERA",
+   "narration": "श्रद्धालु इन कछुओं को 'मुड़ी' यानी फूला हुआ चावल खिलाते हैं, लेकिन कुछ साल पहले एक छोटी सी गलती इन बेज़ुबान जीवों के लिए मौत का फरमान बन गई थी। मंदिर कमेटी ने झील के किनारों को सीमेंट से पक्का कर दिया था।",
+   "shots": [
+    {
+     "cue": "फरमान",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/beautiful_lake_at_udaipur_to.jpg",
+     "caption": "उदयपुर की सुंदर झीलें",
+     "sub": "त्रिपुरा",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/pond_in_udaipur_town_of_goma.jpg",
+   "caption": "झील के किनारे श्रद्धालु",
+   "sub": "धार्मिक परंपरा",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "कछुए उभयचर होते हैं और उन्हें अंडे देने के लिए रेतीली ज़मीन चाहिए होती है। सीमेंट की दीवारों की वजह से उन्हें जगह नहीं मिली और झील का पानी एसिडिक होने लगा, जिससे सिर्फ 6 महीनों में 7 दुर्लभ कछुओं की मौत हो गई।",
+   "shots": [
+    {
+     "cue": "नहीं",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/vittala_temple_03.jpg",
+     "caption": "विष्णु भक्ति का प्रतीक",
+     "sub": "प्राचीन कला",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/gomati_river_jpg.jpg",
+   "caption": "गोमती नदी का पानी",
+   "sub": "त्रिपुरा",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "वैज्ञानिकों की जांच के बाद, आज ये कछुए इस 'कूर्म पीठ' की जीवंत पहचान हैं और इनके संरक्षण के लिए 1998 से ही यहाँ प्लास्टिक बैन है।",
+   "shots": [
+    {
+     "cue": "इनके",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/cituudaipur_35_jpg.jpg",
+     "caption": "उदयपुर का शहरी इलाका",
+     "sub": "आधुनिक बदलाव",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "जब कछुओं पर संकट आया",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/vittala_temple_26.jpg",
+   "caption": "झील के पक्के घाट",
+   "move": "in",
+   "sub": "निर्माण कार्य",
+   "date": "2003",
+   "narration": "दिलचस्प बात ये है कि त्रिपुरा राज्य का नाम इसी मंदिर के नाम पर पड़ा है। हर साल दिवाली के मेले में यहाँ 2 लाख से ज़्यादा श्रद्धालु आते हैं, जो कामाख्या मंदिर के बाद उत्तर-पूर्व में सबसे बड़ी संख्या है।",
+   "shots": [
+    {
+     "cue": "यहाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/udaipur188.jpg",
+     "caption": "उदयपुर का ऐतिहासिक दृश्य",
+     "sub": "2006",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/gomati_river_of_gomati_distr.jpg",
+   "caption": "प्राकृतिक जल स्रोत",
+   "sub": "गोमती जिला",
+   "move": "in",
+   "date": "2003",
+   "narration": "ये मंदिर सिर्फ ईंट और पत्थर की इमारत नहीं, बल्कि त्रिपुरा के लोगों की आस्था का केंद्र है। क्या आप जानते हैं कि त्रिपुरा में एक ऐसा 'नीरमहल' भी है जो पानी के बीचों-बीच बना है? वो कहानी हम अगली बार देखेंगे।",
+   "shots": [
+    {
+     "cue": "'नीरमहल'",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/gomati_river_01.jpg",
+     "caption": "नदी का बहाव",
+     "sub": "पर्यावरण",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/beautiful_lake_at_udaipur_to.jpg",
+   "caption": "पुनर्जीवित झील",
+   "sub": "संरक्षण प्रयास",
+   "move": "out",
+   "date": "2003",
+   "narration": "वैसे, क्या आपको लगता है कि धार्मिक स्थलों पर आधुनिक निर्माण करते समय वहां के पर्यावरण का ध्यान रखा जाता है? कमेंट्स में अपनी राय ज़रूर दें। मैं हूँ मीरा, ये था Polo Hindi—सब्सक्राइब करना मत भूलना।",
+   "shots": [
+    {
+     "cue": "जाता",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/tripura_young_boy_and_girl.jpg",
+     "caption": "जागरूक युवा पीढ़ी",
+     "sub": "त्रिपुरा",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "त्रिपुरा का असली नाम",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/vittala_temple_complex.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "मंदिर की रोज़ाना की रस्मों को समझना किसी आध्यात्मिक अनुभव से कम नहीं है। मुख्य पुजारी श्री चंदन चक्रवर्ती बताते हैं कि यहाँ की पूजा का समय मौसम के हिसाब से 30 मिनट आगे-पीछे होता है, ताकि प्रकृति के साथ तालमेल बना रहे।",
+   "shots": [
+    {
+     "cue": "यहाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/tripura_sundari_temple_or_tr.jpg",
+     "caption": "सजा हुआ मंदिर",
+     "sub": "दिवाली मेला",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/neer_mahal_the_water_palace.jpg",
+   "caption": "नीरमहल",
+   "sub": "पानी का महल",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "सुबह 4 बजे मंदिर के कपाट खुलते हैं और 4:30 बजे मंगल आरती होती है। इसके बाद 'बालभोग' और माता का अभिषेक किया जाता है। सुबह 9:30 बजे 'नित्य पूजा' शुरू होती है, जिसमें पुष्पांजलि और पारंपरिक बलि की रस्में निभाई जाती हैं।",
+   "shots": [
+    {
+     "cue": "किया",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/udaipur_railway_station_of_t.jpg",
+     "caption": "उदयपुर रेलवे स्टेशन",
+     "sub": "आधुनिक त्रिपुरा",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/vittala_temple_complex2.jpg",
+   "caption": "त्रिपुरा सुंदरी मंदिर",
+   "move": "in",
+   "sub": "जय माता दी",
+   "date": "PRESENT DAY",
+   "narration": "दोपहर 2 से 3 बजे के बीच देवी विश्राम करती हैं, जिसके बाद शाम 6 बजे संध्या आरती होती है। यहाँ का 'पेड़ा' प्रसाद और लाल गुड़हल के फूल माता को सबसे ज़्यादा प्रिय माने जाते हैं, जो भक्त बड़ी श्रद्धा से चढ़ाते हैं।",
+   "shots": [
+    {
+     "cue": "'पेड़ा'",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/vittala_temple_complex5.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सुबह की आरती से रात की शयन तक",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/tripura_sundari_temple_in_ud.jpg",
+   "caption": "मंदिर का शांत प्रांगण",
+   "sub": "उदयपुर, त्रिपुरा",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "साल 2019 इस मंदिर के लिए ऐतिहासिक रहा। अक्टूबर में हाई कोर्ट ने पशु बलि पर रोक लगा दी थी, लेकिन 57 दिनों के बाद दिसंबर 2019 में सुप्रीम कोर्ट के आदेश से इस सदियों पुरानी परंपरा को फिर से बहाल किया गया।",
+   "shots": [
+    {
+     "cue": "लेकिन",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/tripureshwari_temple.jpg",
+     "caption": "मुख्य मंदिर का द्वार",
+     "sub": "2014",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "आदेश",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/basaveshwara_gayathri_temple.jpg",
+     "caption": "रात के समय मंदिर",
+     "sub": "धार्मिक वातावरण",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/vittala_temple_complex4.jpg",
+   "caption": "प्राचीन पत्थर की नक्काशी",
+   "move": "in",
+   "sub": "म्यूजियम रिकॉर्ड",
+   "date": "MODERN ERA",
+   "narration": "अब उस सवाल पर आते हैं जो इस जगह को सबसे खास बनाता है। पौराणिक मान्यता है कि सती के शरीर का अंगूठा आज भी मंदिर के गर्भगृह के नीचे सुरक्षित है, जो इसे 51 शक्ति पीठों की श्रृंखला में एक अहम स्थान देता है।",
+   "shots": [
+    {
+     "cue": "मान्यता",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/vittala_temple_complex6.jpg",
+     "caption": "सजा हुआ मंदिर",
+     "move": "in",
+     "sub": "2020"
+    },
+    {
+     "cue": "सुरक्षित",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/vittala_temple_complex.jpg",
+     "caption": "मंदिर परिसर का दृश्य",
+     "sub": "ऐतिहासिक संरचना",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/pond_in_udaipur_town_of_goma.jpg",
+   "caption": "उदयपुर का एक तालाब",
+   "sub": "गोमती जिला",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "इन 51 पीठों का संबंध संस्कृत के 51 अक्षरों से है। यहाँ शक्ति 'त्रिपुर सुंदरी' हैं और उनके भैरव 'त्रिपुरेश'। यही वजह है कि महाराजा धन्य माणिक्य ने विष्णु मंदिर की जगह देवी की स्थापना को सही माना था।",
+   "shots": [
+    {
+     "cue": "'त्रिपुर",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/gomati_river_03.jpg",
+     "caption": "श्रद्धालुओं के लिए विश्राम स्थल",
+     "move": "in",
+     "sub": "माताबाड़ी"
+    },
+    {
+     "cue": "माणिक्य",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/gomati_chalkidiki.jpg",
+     "caption": "रात की रोशनी में मंदिर",
+     "move": "in",
+     "sub": "त्रिपुरा"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/pataleshwar_caves_panchalesv.jpg",
+   "caption": "उदयपुर का शहरी इलाका",
+   "move": "in",
+   "fit": "contain",
+   "sub": "आधुनिक त्रिपुरा",
+   "date": "MODERN ERA",
+   "narration": "उदयपुर शहर, जिसे पहले 'रांगामाटी' कहा जाता था, आज 94.84% साक्षरता के साथ त्रिपुरा की पर्यटन राजधानी है। गोमती नदी के किनारे बसा ये शहर अपनी झीलों जैसे जगन्नाथ दिघी और अमर सागर के लिए मशहूर है।",
+   "shots": [
+    {
+     "cue": "त्रिपुरा",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/bhaktavatsala_hindu_temple_m.jpg",
+     "caption": "ऐतिहासिक रिकॉर्ड",
+     "move": "in",
+     "fit": "contain",
+     "sub": "माणिक्य वंश"
+    },
+    {
+     "cue": "अपनी",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/dakshayani.jpg",
+     "caption": "शिव और सती",
+     "sub": "प्राचीन कथा",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सती का अंश और शक्ति का केंद्र",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/10th_century_nilakantha_maha.jpg",
+   "caption": "पवित्र शक्ति पीठ",
+   "move": "in",
+   "sub": "उदयपुर",
+   "date": "1501 CE TO PRESENT",
+   "narration": "यहाँ का रेलवे स्टेशन भी अपनी मंदिर जैसी वास्तुकला के लिए पूरे भारत में चर्चा का विषय रहता है। क्या आप कभी उदयपुर की इन झीलों के किनारे बैठे हैं? अपनी यादें कमेंट्स में ज़रूर शेयर करें।",
+   "shots": [
+    {
+     "cue": "चर्चा",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/harihareswara_temple_and_hin.jpg",
+     "caption": "प्राचीन मूर्ति कला",
+     "move": "in",
+     "fit": "contain",
+     "sub": "म्यूजियम"
+    },
+    {
+     "cue": "झीलों",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/robert_home_1752_1834_a_sout.jpg",
+     "caption": "मंदिर का मुख्य द्वार",
+     "move": "in",
+     "sub": "त्रिपुरा"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/vittala_temple_19.jpg",
+   "caption": "विष्णु मंदिर की वास्तुकला",
+   "sub": "संदर्भ चित्र",
+   "move": "left",
+   "date": "1501 CE TO PRESENT",
+   "narration": "मैं हूँ मीरा, और आप देख रहे थे Polo Hindi। अगर आपको त्रिपुरा के इस 'कूर्म पीठ' का इतिहास पसंद आया, तो इस वीडियो को शेयर ज़रूर करें। मिलते हैं अगले मैप पर एक नई कहानी के साथ।",
+   "shots": [
+    {
+     "cue": "'कूर्म",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/vittala_temple_complex2.jpg",
+     "caption": "प्राचीन मंदिर परिसर",
+     "sub": "ऐतिहासिक धरोहर",
+     "move": "out"
+    },
+    {
+     "cue": "ज़रूर",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/brindaban_hindu_temple_mathu.jpg",
+     "caption": "धार्मिक एकता",
+     "sub": "प्राचीन मंदिर",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/temple_art_town_creek_indian.jpg",
+   "caption": "झीलों का शहर उदयपुर",
+   "move": "in",
+   "sub": "त्रिपुरा",
+   "date": "1501 CE TO PRESENT",
+   "narration": "त्रिपुरा की ये यात्रा अभी खत्म नहीं हुई है, हम जल्द ही यहाँ के और भी अनसुने रहस्यों से पर्दा उठाएंगे। तब तक के लिए जुड़े रहिए हमारे साथ। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "अनसुने",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/gomati_river_01.jpg",
+     "caption": "गोमती नदी का दृश्य",
+     "sub": "त्रिपुरा",
+     "move": "left"
+    },
+    {
+     "cue": "हमारे",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/old_siva_temple_dr_murali_mo.jpg",
+     "caption": "त्रिपुरा की जागरूक जनता",
+     "move": "out",
+     "sub": "सांस्कृतिक झलक"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r40/vittala_temple_14.jpg",
+   "caption": "खूबसूरत उदयपुर रेलवे स्टेशन",
+   "move": "out",
+   "sub": "2017",
+   "date": "1501 CE TO PRESENT",
+   "narration": "याद रखिए, इतिहास सिर्फ तारीखों में नहीं, बल्कि उन कहानियों में होता है जो हमें अपनी जड़ों से जोड़ती हैं। जय माँ त्रिपुरेश्वरी।",
+   "shots": [
+    {
+     "cue": "कहानियों",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/vittala_temple_26.jpg",
+     "caption": "कल्याण सागर झील",
+     "move": "out",
+     "sub": "माताबाड़ी"
+    },
+    {
+     "cue": "जड़ों",
+     "type": "image",
+     "src": "images/bharat-ep20261213r40/gomati_river_jpg.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  }
+ ]
+}
