@@ -86,5 +86,13 @@
   "kind": "bug",
   "summary": "The validation check failed because visual assets were missing, resulting in 'missing image undefined.jpg' errors during the pipeline execution.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/28 - auto-merged and re-ran"
+ },
+ {
+  "run": "49133553398",
+  "date": "2026-12-13 16:31",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The episode generation logic failed to assign valid image filenames, resulting in 'undefined.jpg' references across all scenes. This indicates a systematic failure in the visual selection or image fetching logic.",
+  "action": "couldn't produce a safe fix ('old' text found 0x in scripts/check.ts (must be exactly once)); opened an issue"
  }
 ]
