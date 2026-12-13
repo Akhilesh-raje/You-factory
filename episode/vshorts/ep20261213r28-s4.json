@@ -1,0 +1,42 @@
+{
+ "title": "THE MYSTERIOUS / ROBBER KING",
+ "shortTitle": [
+  "THE MYSTERIOUS",
+  "ROBBER KING"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r28/mauryan_head_from_sarnath.jpg",
+   "caption": "Chandragupta?",
+   "sub": "Mauryan Period",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Greek historians once called Chandragupta Maurya a 'robber' who seized the throne. But this 'robber' ended up creating an empire bigger than the modern European Union.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "MAURYAN EMPIRE",
+   "narration": "He defeated the powerful Nanda dynasty and outlasted Alexander the Great’s generals. How did he hold it all together? Find out on Polo.",
+   "shots": [],
+   "bg": "images/ep20261213r28/the_first_south_asian_coins_.jpg"
+  }
+ ]
+}
