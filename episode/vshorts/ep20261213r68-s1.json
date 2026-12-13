@@ -1,0 +1,43 @@
+{
+ "title": "ANSEL ADAMS / INTERNMENT CAMP PHOTOS",
+ "shortTitle": [
+  "ANSEL ADAMS",
+  "INTERNMENT CAMP PHOTOS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r68/ansel_adams_and_camera.jpg",
+   "caption": "Ansel Adams",
+   "sub": "California",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Why did America's top wilderness photographer spend time documenting a desert prison camp?",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r68/manz_entrance_adams_jpg.jpg",
+   "caption": "Manzanar entrance",
+   "sub": "1943",
+   "move": "left",
+   "narration": "The US Department of the Interior hired Ansel Adams to photograph the Manzanar War Relocation Center.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "10,000+",
+   "label": "Internees at Manzanar",
+   "narration": "Japanese-Americans lived behind barbed wire while Adams captured their daily lives.",
+   "shots": [],
+   "bg": "images/ep20261213r68/baton_practice_manzanar_adam.jpg"
+  }
+ ]
+}
