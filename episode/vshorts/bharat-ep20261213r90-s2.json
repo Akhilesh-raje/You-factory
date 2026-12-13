@@ -1,0 +1,52 @@
+{
+ "title": "HYDER ALI / KA GIFT",
+ "shortTitle": [
+  "HYDER ALI",
+  "KA GIFT"
+ ],
+ "localVoice": "sarvam:priya",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r90/paintings_by_a_french_artist.jpg",
+   "caption": "Mysore painting",
+   "sub": "Archive",
+   "move": "in",
+   "old": true,
+   "narration": "In the 1760s, the ruler of Mysore, Hyder Ali, gifted four villages of Naluthara to the French!",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "MYSORE",
+   "narration": "This was his thank-you gift for French military assistance during the war.",
+   "shots": [],
+   "bg": "images/bharat-ep20261213r90/peninsula_indiae_malabar_cor.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r90/vue_du_palais_du_gouverneur.jpg",
+   "caption": "Governor's Palace",
+   "sub": "1850",
+   "move": "out",
+   "old": true,
+   "narration": "Follow Polo Hindi to uncover more hidden history on our map.",
+   "shots": []
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "title": "KERALA MEIN / FRANCE KYUN?",
+ "shortTitle": [
+  "KERALA MEIN",
+  "FRANCE KYUN?"
+ ],
+ "localVoice": "sarvam:priya",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Did you know there is a tiny pocket of France right in the middle of Kerala? It is called Mahé!",
+   "type": "photo",
+   "src": "images/bharat-ep20261213r90/peninsula_indiae_malabar_cor.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r90/1954_french_id_issued_at_the.jpg",
+   "caption": "French ID card",
+   "sub": "1954",
+   "move": "left",
+   "fit": "contain",
+   "narration": "While British India gained independence in 1947, Mahé remained under French rule until 1954!",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r90/mahe_light_house.jpg",
+   "caption": "Mahe Lighthouse",
+   "sub": "Puducherry",
+   "move": "out",
+   "narration": "Subscribe to Polo Hindi for more untold stories from our Puducherry series!",
+   "shots": []
+  }
+ ]
+}
