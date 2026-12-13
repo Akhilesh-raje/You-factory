@@ -1,0 +1,42 @@
+{
+ "title": "ANSEL ADAMS / IN THE DESERT",
+ "shortTitle": [
+  "ANSEL ADAMS",
+  "IN THE DESERT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r71/manz_entrance_adams_jpg.jpg",
+   "caption": "Manzanar entrance",
+   "sub": "1943",
+   "move": "in",
+   "narration": "America's landscape photographer left Yosemite in about 1943 to document the Manzanar concentration camp.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "120k",
+   "label": "DETEINEES",
+   "narration": "Over 100,000 Japanese Americans were forcibly confined behind barbed wire in the Owens Valley.",
+   "shots": [],
+   "bg": "images/ep20261213r71/baton_practice_manzanar_adam.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r71/ansel_adams_farm_workers_and.jpg",
+   "caption": "Farm workers",
+   "sub": "Manzanar",
+   "move": "out",
+   "narration": "Adams published Born Free and Equal to protest the camps and show the resilience of the incarcerees.",
+   "shots": []
+  }
+ ]
+}
