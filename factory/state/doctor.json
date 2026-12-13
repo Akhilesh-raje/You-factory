@@ -22,5 +22,13 @@
   "kind": "bug",
   "summary": "The video render failed because it could not find a specific image file (south_india_medieval_period_.jpg). This happened because the 'images' generation step was missing from the pipeline command, or the filename was incorrectly formatted with a trailing underscore.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/19 - auto-merged and re-ran"
+ },
+ {
+  "run": "49122915549",
+  "date": "2026-12-13 15:03",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The video renderer failed because it could not find an image file named 'x.jpg' in the episode folder. This indicates that the episode metadata contains a malformed or placeholder image reference that was never actually generated or downloaded.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/21 - auto-merged and re-ran"
  }
 ]
