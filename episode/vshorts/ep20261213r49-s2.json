@@ -1,0 +1,42 @@
+{
+ "title": "THE RED FILTER / TRICK",
+ "shortTitle": [
+  "THE RED FILTER",
+  "TRICK"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r49/ansel_adams_monolith_the_fac.jpg",
+   "caption": "Black Sky",
+   "sub": "1927",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Ansel Adams didn't wait for a dark sky—he used math to create one.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "RED FILTER MAGIC",
+   "narration": "In 1927, he used a deep red filter on his lens to block blue light, turning a bright California sky into a haunting black void.",
+   "shots": [],
+   "bg": "images/ep20261213r49/baton_practice_manzanar_adam.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r49/ansel_adams_half_dome_apple.jpg",
+   "caption": "Half Dome",
+   "sub": "1933",
+   "move": "out",
+   "narration": "It was the first time he 'visualized' a photo before taking it. See how he mastered the light on Polo.",
+   "shots": []
+  }
+ ]
+}
