@@ -1,0 +1,40 @@
+{
+ "title": "ICE AGE HIGHWAY / WALKED BY EARLY HUMANS",
+ "shortTitle": [
+  "ICE AGE HIGHWAY",
+  "WALKED BY EARLY HUMANS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Twenty thousand years ago, you didn't need a boat to cross to Sri Lanka — you could simply walk.",
+   "type": "photo",
+   "src": "images/ep20261213r42/the_marriage_ceremony_of_ram.jpg",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "-120 m",
+   "label": "ice age sea level",
+   "narration": "During the Ice Age, global sea levels dropped by one hundred and twenty meters, completely draining the shallow Palk Strait.",
+   "shots": [],
+   "bg": "images/ep20261213r42/iss_58_south_india_and_sri_l.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r42/palk_bay_bathymetry.jpg",
+   "caption": "Bathymetry of Palk Bay",
+   "sub": "Hydrographic chart",
+   "move": "out",
+   "fit": "contain",
+   "narration": "When the ice melted, only the limestone ridges survived. Explore the science on Polo!",
+   "shots": []
+  }
+ ]
+}

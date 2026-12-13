@@ -1,0 +1,44 @@
+{
+ "title": "ANCIENT SEA BRIDGE / BUILT BY ICE OR GODS?",
+ "shortTitle": [
+  "ANCIENT SEA BRIDGE",
+  "BUILT BY ICE OR GODS?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r42/adamsbridge02_nasa.jpg",
+   "caption": "Adam's Bridge from space",
+   "sub": "NASA STS-59",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Between India and Sri Lanka lies a forty-eight kilometer chain of rocks submerged under just three feet of water.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "400 km",
+   "label": "shipping detour",
+   "narration": "Because cargo ships can't cross it, they must sail completely around Sri Lanka, adding four hundred extra kilometers.",
+   "shots": [],
+   "bg": "images/ep20261213r42/the_marriage_ceremony_of_ram.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r42/battle_at_lanka_ramayana_uda.jpg",
+   "caption": "Rama's army at Lanka",
+   "sub": "Sahib Din, 1649",
+   "move": "out",
+   "old": true,
+   "narration": "Hindu tradition calls it Rama Setu, built to rescue Queen Sita. Hear the whole mystery on Polo!",
+   "shots": []
+  }
+ ]
+}
