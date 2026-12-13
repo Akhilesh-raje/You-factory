@@ -102,7 +102,7 @@ try {
   if (fs.existsSync(TL) && !DRY) fs.copyFileSync(TL, "src/timeline.json");
 
   await stage("maps", () => { if (!fresh("public/maps/views.json", TL)) run(NPM, ["run", "-s", "maps"]); });
-  await stage("check", () => run(NPM, ["run", "-s", "check"], { allowFail: true }));
+  await stage("check", () => run(NPM, ["run", "-s", "check"], { env: { TOPIC: name } }));
 
   await stage("mix", () => { if (!fresh(AUDIO, TL)) run(PY, ["scripts/mix_audio.py"], { env: { MIX_OUT: AUDIO } }); });
 
