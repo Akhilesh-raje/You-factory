@@ -1,0 +1,49 @@
+{
+ "title": "ROMAN TRADE / ARIKAMEDU KA ITIHAS",
+ "shortTitle": [
+  "ROMAN TRADE",
+  "ARIKAMEDU KA ITIHAS"
+ ],
+ "localVoice": "sarvam:priya",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r45/sillapathikaram_art_gallery.jpg",
+   "caption": "Art Gallery",
+   "sub": "Tamil Nadu",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Puducherry ke paas Arikamedu mein 1st century AD mein Roman trade hota tha!",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ARIKAMEDU TRADE",
+   "narration": "Yahan ki khudaai mein Roman pottery mili thi jo is purane trade ki gawah hai.",
+   "shots": [],
+   "bg": "images/bharat-ep20261213r45/1856_french_map_of_puducherr.jpg"
+  },
+  {
+   "type": "text",
+   "text": "Polo Hindi - State by State",
+   "narration": "Aise hi ankahe raaz janne ke liye Polo Hindi dekhte rahein.",
+   "shots": [],
+   "bg": "images/bharat-ep20261213r45/horses_grazing_at_trunkol_me.jpg"
+  }
+ ]
+}

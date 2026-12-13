@@ -1,0 +1,1065 @@
+{
+ "title": "Puducherry Ko Ek JANG Ke Maidan Ki Tarah Kyun Banaya Gaya?",
+ "localVoice": "sarvam:priya",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/1856_french_map_of_puducherr.jpg",
+   "caption": "1856 French map",
+   "sub": "Puducherry",
+   "move": "in",
+   "old": true,
+   "date": "1674",
+   "narration": "Puducherry ki sadakon ko dekhkar kabhi socha hai ki ye itni seedhi aur grid jaisi kyun hain? Main hoon Meera, aur Polo Hindi par aaj hum dekhenge ek aisa raaz jo is colonial core ke piche chupa hai. Wait... iske piche sirf design nahi, balki ek poori military strategy thi!",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUDUCHERRY MAP"
+    },
+    {
+     "cue": "strategy",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/magasins_de_la_compagnie_des.jpg",
+     "caption": "Compagnie des Indes",
+     "sub": "18th Century",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/drapeau_du_r_giment_de_la_co.jpg",
+   "caption": "Company flag",
+   "sub": "1756",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "1674",
+   "narration": "1674 mein French East India Company ne yahan ek chota sa trading centre banaya tha jo aage chalkar 19th century tak unka chief settlement banne wala tha. Lekin European powers ke beech trade ke liye ladaaiyan chal rahi thi, aur ye factory outpost jaldi hi ek mukhy sthan ban gaya.",
+   "shots": [
+    {
+     "cue": "trading",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1674 FACTORY"
+    },
+    {
+     "cue": "sthan",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/carnaticregion.jpg",
+     "caption": "Carnatic Region",
+     "sub": "South India",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/india_during_the_second_carn.jpg",
+   "caption": "Carnatic War map",
+   "sub": "18th Century",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "1674",
+   "narration": "Dutch aur British dono ko Bharat ke sath trade chahiye tha. Iska natija kya hua? European wars seedhe Indian subcontinent tak pahunch gaye, jiske chalte 1693 mein Dutch ne Puducherry par kabza bhi kar liya tha.",
+   "shots": [
+    {
+     "cue": "trade",
+     "type": "info",
+     "kind": "compare",
+     "title": "Trading Outpost",
+     "items": [
+      {
+       "label": "Dutch",
+       "value": "1693 Capture",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "French",
+       "value": "1674 Setup",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "kabza",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DUTCH CAPTURE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/mont_louis_fortifications.jpg",
+   "caption": "Fortifications",
+   "sub": "17th Century",
+   "move": "left",
+   "date": "1674",
+   "narration": "Lekin ruko... ye kahani yahan khatam nahi hoti. Treaty of Ryswick ke baad 1699 mein ye wapas France ko mil gaya, aur tabhi yahan ke settlement ki sthiti fir se sthapit ho gayi thi.",
+   "shots": [
+    {
+     "cue": "wapas",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/urrugne_redoute_louis_xiv.jpg",
+     "caption": "Redoute Louis XIV",
+     "sub": "France",
+     "move": "out"
+    },
+    {
+     "cue": "settlement",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUDUCHERRY CORE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "JANG KE BADLAV",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/death_of_nasir_jung_in_1750.jpg",
+   "caption": "First Carnatic War",
+   "sub": "1750",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "18TH CENTURY",
+   "narration": "Sochiye zara... jab ek shehar baar baar dushman ke haath mein jaye, toh wahan ke log aur rulers kya karenge? Wo use ek fort ya jang ke maidan ki tarah design karenge! Anglo-French wars (1742-1763) ke dauran Puducherry kitni hi baar haath badla.",
+   "shots": [
+    {
+     "cue": "maidan",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANGLO-FRENCH WARS"
+    },
+    {
+     "cue": "badla",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/lord_clive_meeting_with_mir.jpg",
+     "caption": "Lord Clive meeting",
+     "sub": "circa 1760",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/thomas_daniell_1749_1840_the.jpg",
+   "caption": "Fort of Vellore",
+   "sub": "Carnatic",
+   "move": "right",
+   "old": true,
+   "date": "18TH CENTURY",
+   "narration": "16 January 1761 ko British ne French se Puducherry jeet liya tha. Lekin Seven Years' War ke baad Treaty of Paris ne ise wapas kar diya. Is constant kashmakash ki wajah se military engineers ko shehar ki fortification aur town planning par bahut dhyan dena pada.",
+   "shots": [
+    {
+     "cue": "british",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1761 BRITISH CAPTURE"
+    },
+    {
+     "cue": "planning",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/real_cuerpo_de_ingenieros_cr.jpg",
+     "caption": "Engineers archive",
+     "sub": "18th Century",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/pag_167_artegleria_artilleri.jpg",
+   "caption": "Artillery records",
+   "sub": "18th Century",
+   "move": "out",
+   "fit": "contain",
+   "date": "18TH CENTURY",
+   "narration": "French governor François Martin aur baad ke governors jaise Dupleix ke samay mein is area ko protect karne ke liye pakke raste banaye gaye. Har rasta is tarah design kiya gaya ki agar dushman aaye toh army jaldi se move kar sake.",
+   "shots": [
+    {
+     "cue": "dupleix",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/rtilleros_de_reale_guardia_e.jpg",
+     "caption": "Artilleros",
+     "sub": "18th Century",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "move",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MILITARY GRID"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/a_home_garden_in_puducherry.jpg",
+   "caption": "Puducherry garden",
+   "sub": "Modern Era",
+   "move": "left",
+   "date": "18TH CENTURY",
+   "narration": "Aur yehi wo planning thi jismein ek taraf canal ne shehar ko do hisson mein baant diya - White Town aur Black Town. Lekin is division ke piche bhi ek gehra tactical reason tha jo shayed aapko hairan kar de!",
+   "shots": [
+    {
+     "cue": "canal",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/a_tree_on_the_footpath_infro.jpg",
+     "caption": "Puducherry beach road",
+     "sub": "2025",
+     "move": "out"
+    },
+    {
+     "cue": "hairan",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TOWN DIVISION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GUERRE KA MASTERPLAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/1798_cavalry_carbine_2657091.jpg",
+   "caption": "Cavalry carbine",
+   "sub": "18th Century",
+   "move": "in",
+   "fit": "contain",
+   "date": "18TH - 19TH CENTURY",
+   "narration": "Military engineers jaise Louis Guerre ne is poori planning mein apna dimaag lagaya tha. Grid pattern isliye rakha gaya taaki agar kisi bhi corner par attack ho, toh cannons aur troops bina kisi rukawat ke dusre kone tak pahunch sakein.",
+   "shots": [
+    {
+     "cue": "grid",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/nt_trail_talks_18th_century.jpg",
+     "caption": "18th Century Trail",
+     "sub": "Archives",
+     "move": "left"
+    },
+    {
+     "cue": "attack",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GRID STRATEGY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/colonial_facade_old_cochin_k.jpg",
+   "caption": "Colonial facade",
+   "sub": "Kochi",
+   "move": "right",
+   "date": "18TH - 19TH CENTURY",
+   "narration": "Soch kar dekhiye... 18th century ke dauran Anglo-French wars ke chalte Puducherry mein kai badlav aaye aur ye kayi baar haath badla. Ye koi aam aesthetic choice nahi thi, ye ek defensive fortress ka design tha!",
+   "shots": [
+    {
+     "cue": "mein",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/dutch_colonial_architecture.jpg",
+     "caption": "Colonial architecture",
+     "sub": "Architecture",
+     "move": "in"
+    },
+    {
+     "cue": "design",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PERPENDICULAR ROADS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/mughal_weaponry_circa_18th_t.jpg",
+   "caption": "Mughal weaponry",
+   "sub": "Museum",
+   "move": "out",
+   "fit": "contain",
+   "date": "18TH - 19TH CENTURY",
+   "narration": "Lekin jaise-jaise waqt badla, war ke tarike bhi badle. British ne 1793 mein Wars of the French Revolution ke dauran phir se siege kiya aur 1814 mein wapas France ko diya. Is dauran governors badalte rahe, jaise Venant of Durfort jo 1792 mein aaye the aur revolutionary ideals ko dabane ki koshish ki.",
+   "shots": [
+    {
+     "cue": "siege",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/cuirass_of_a_char_aina_armou.jpg",
+     "caption": "Armour set",
+     "sub": "18th Century",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "governors",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1814 RETURN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/mah_india_1867.jpg",
+   "caption": "Mahe wharf view",
+   "sub": "1863 print",
+   "move": "left",
+   "old": true,
+   "date": "18TH - 19TH CENTURY",
+   "narration": "Aur phir, jab 19th century ke aakhir mein British ne poore India par control pa liya, tab bhi unhone French ko ye enclaves rakhne diye. Pondicherry, Mahe, Yanam, Karaikal aur Chandernagar 1954 tak French India ka hissa bane rahe.",
+   "shots": [
+    {
+     "cue": "british",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/french_india_postage_stamps.jpg",
+     "caption": "French India stamps",
+     "sub": "Currency",
+     "move": "out"
+    },
+    {
+     "cue": "hissa",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FRENCH SETTLEMENTS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AZAADI AUR PARIVARTAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/43rd_chennai_book_fair_2020.jpg",
+   "caption": "Book fair display",
+   "sub": "Chennai",
+   "move": "in",
+   "fit": "contain",
+   "date": "1947 - 1963",
+   "narration": "Lekin azaadi ke baad halaat badalne lage. 1947 ke baad Bharat sarkar ne French settlements ko integrate karne ki maang ki. Mahajana sabhas aur trade unions ne non-cooperation movement shuru kar diya.",
+   "shots": [
+    {
+     "cue": "sarkar",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1947 MOVEMENT"
+    },
+    {
+     "cue": "movement",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/a_board_of_french_and_east_i.jpg",
+     "caption": "TamilWiki board",
+     "sub": "Tamil Nadu",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/puducherry_2021_nda.jpg",
+   "caption": "Constituency map",
+   "sub": "Puducherry",
+   "move": "right",
+   "date": "1947 - 1963",
+   "narration": "18 March 1954 ko ek aitihasik kadam uthaya gaya. Mayors aur executive council ne bina referendum ke Bharat mein merger ka elaan kiya. Socialist party ke netaon ne Nettapakkam police station par tiranga fahara diya!",
+   "shots": [
+    {
+     "cue": "1954",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NETTAPAKKAM"
+    },
+    {
+     "cue": "tiranga",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/treaty_of_cession_of_french.jpg",
+     "caption": "Treaty of cession",
+     "sub": "May 1956",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/puducherry_frenchwar_memoria.jpg",
+   "caption": "French War Memorial",
+   "sub": "2011",
+   "move": "out",
+   "date": "1947 - 1963",
+   "narration": "Akhirkar, 18 October 1954 ko Kizhur mein referendum hua jahan 178 mein se 170 members ne Bharat ke sath merger ke paksh mein vote diya. 1 July 1963 ko ye official Union Territory ban gaya.",
+   "shots": [
+    {
+     "cue": "kizhur",
+     "type": "info",
+     "kind": "compare",
+     "title": "Referendum Vote",
+     "items": [
+      {
+       "label": "For Merger",
+       "value": "170",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Total Voting",
+       "value": "178",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "territory",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "UNION TERRITORY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/kolam_art_in_front_of_tamil.jpg",
+   "caption": "Kolam art",
+   "sub": "Tamil Nadu",
+   "move": "left",
+   "date": "1947 - 1963",
+   "narration": "Toh aglee baar jab aap Puducherry ki unhi seedhi sadakon par chalein, toh yaad rakhiyega—ye sirf ek shehar nahi, balki ek military blueprint tha jo centuries pehle likha gaya tha. Aur is series mein abhi Puducherry ki aur bhi kitni hi unkahi kahaniyan baaki hain! Main hoon Meera, ye tha Polo Hindi. Comments mein bataiye, aapko ye military planning kaisi lagi, aur milte hain agle map par!",
+   "shots": [
+    {
+     "cue": "sadakon",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/colonial_era_architecture_da.jpg",
+     "caption": "Colonial architecture",
+     "sub": "Darjeeling",
+     "move": "out"
+    },
+    {
+     "cue": "meera",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PAANI AUR TRADE KE RAASTE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/sillapathikaram_art_gallery.jpg",
+   "caption": "Art Gallery",
+   "sub": "Tamil Nadu",
+   "move": "in",
+   "fit": "contain",
+   "date": "18TH CENTURY",
+   "narration": "Sochiye zara... ek military fortification bina paani ke kitne din tik sakti hai? Bilkul nahi! Isliye Louis Guerre aur French planners ne sirf sadakon aur cannons par dhyan nahi diya. Unhone water bodies aur canals ko bhi is defense system ka ek mukhya hissa banaya tha.",
+   "shots": [
+    {
+     "cue": "fortification",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WATER SYSTEMS"
+    },
+    {
+     "cue": "hissa",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/gurudongmar_lake_sikkim_indi.jpg",
+     "caption": "Glacial lake",
+     "sub": "Sikkim",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/tamil_nadu_and_sri_lanka_dur.jpg",
+   "caption": "Tamil Nadu map",
+   "sub": "1780",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "18TH CENTURY",
+   "narration": "Ye canals sirf trade goods ko laane aur le jaane ke liye nahi thi. Ye ek natural moat ki tarah bhi kaam karti thi. Jab dushman aate the, toh ye paani ke raste unki advance speed ko dheema kar dete the. Lekin kya ye plan hamesha kaamyaab raha?",
+   "shots": [
+    {
+     "cue": "natural",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NATURAL MOAT"
+    },
+    {
+     "cue": "dheema",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/horses_grazing_at_trunkol_me.jpg",
+     "caption": "Trunkol meadow",
+     "sub": "Jammu and Kashmir",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/tritchinopoly_during_the_sec.jpg",
+   "caption": "Tritchinopoly map",
+   "sub": "1780",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "18TH CENTURY",
+   "narration": "Bilkul nahi! 16 January 1761 ko British ne Puducherry ko French se capture kiya tha, jiske baad Treaty of Paris ne ise wapas kiya. Lekin French ne har haar ke baad is design ko aur behtar banaya. Har naye governor ne ek naya blueprint joda.",
+   "shots": [
+    {
+     "cue": "capture",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1761 SIEGE"
+    },
+    {
+     "cue": "blueprint",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/india_by_british_information.jpg",
+     "caption": "British map",
+     "sub": "1944",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VIRASAT AUR AAJ KA SHEHAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/portuguese_colonial_facade_o.jpg",
+   "caption": "Colonial facade",
+   "sub": "Goa",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Toh aaj hum jo Puducherry dekhte hain, wo achanak se nahi bana. Uske piche saalon ki planning, ladaaiyan aur ek unique military vision tha. Lekin sawaal ye hai ki kya ye colonial design aaj bhi waisa hi hai jaisa Guerre ne socha tha?",
+   "shots": [
+    {
+     "cue": "puducherry",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MODERN PUDUCHERRY"
+    },
+    {
+     "cue": "guerre",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/portuguese_colonial_architec.jpg",
+     "caption": "Colonial architecture",
+     "sub": "Goa",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/portuguese_colonial_facade_p.jpg",
+   "caption": "Colonial facade",
+   "sub": "Panaji",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Haan! Aaj bhi agar aap White Town ki galiyon mein chalenge, toh aapko wahi parallel grid aur canal lines dikhengi jo ek zamane mein cannons ke liye banayi gayi thi. History sirf kitabon mein nahi, balki is shehar ke har ek kone mein zinda hai.",
+   "shots": [
+    {
+     "cue": "grid",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GRID LAYOUT"
+    },
+    {
+     "cue": "zinda",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/british_colonial_architectur.jpg",
+     "caption": "British architecture",
+     "sub": "Trivandrum",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/colonial_facade_old_cochin_k.jpg",
+   "caption": "Old Cochin facade",
+   "sub": "Kochi",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Comments mein bataiye, kya aapne kabhi in seedhi sadakon par ghumte waqt socha tha ki ye ek military fort ka hi hissa thi? Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "sadakon",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COMMENT BELOW"
+    },
+    {
+     "cue": "hissa",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/dutch_colonial_architecture.jpg",
+     "caption": "Dutch architecture",
+     "sub": "Kochi",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GALIYON KE RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/real_cuerpo_de_ingenieros_cr.jpg",
+   "caption": "Engineers archive",
+   "sub": "18th Century",
+   "move": "out",
+   "fit": "contain",
+   "date": "18TH CENTURY",
+   "narration": "Lekin ruko... kya aapne kabhi socha hai ki in sadakon ke naam aur unke piche bani imaratein sirf design ka hi hissa thi? Louis Guerre ne har ek gali ki chaurai isliye tay ki thi taaki wahan se ek sath do cannon carts nikal sakein. Ye thi asli military engineering!",
+   "shots": [
+    {
+     "cue": "sadakon",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CANNON ROUTES"
+    },
+    {
+     "cue": "engineering",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/nt_trail_talks_18th_century.jpg",
+     "caption": "Military Trail",
+     "sub": "Archives",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/magasins_de_la_compagnie_des.jpg",
+   "caption": "Compagnie des Indes",
+   "sub": "18th Century",
+   "move": "left",
+   "old": true,
+   "date": "18TH CENTURY",
+   "narration": "Jab baaki jagahon par log bina kisi plan ke ghar bana rahe the, tab Puducherry mein har ek plot ka map pehle se approve hota tha. Governor François Martin ke time par shuru hui ye planning aage chalkar French India ki sabse badi taakat bani.",
+   "shots": [
+    {
+     "cue": "plan",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/1856_french_map_of_puducherr.jpg",
+     "caption": "French Map",
+     "sub": "1856",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "taakat",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "APPROVED PLOTS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/a_home_garden_in_puducherry.jpg",
+   "caption": "Puducherry garden",
+   "sub": "Modern Era",
+   "move": "in",
+   "date": "18TH CENTURY",
+   "narration": "Lekin is planning ka ek durlabh pehlu bhi tha. Local mazdooron aur artisans ko is grid structure ke bahar rakha gaya tha, jise 'Black Town' kaha jata tha. Ye sirf ek geographical division nahi tha, balki ek suraksha kawach tha jo Europeans ke liye banaya gaya tha.",
+   "shots": [
+    {
+     "cue": "division",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/a_tree_on_the_footpath_infro.jpg",
+     "caption": "Beach road",
+     "sub": "2025",
+     "move": "left"
+    },
+    {
+     "cue": "kawach",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WHITE VS BLACK TOWN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/thomas_daniell_1749_1840_the.jpg",
+   "caption": "Fort of Vellore",
+   "sub": "Carnatic",
+   "move": "right",
+   "old": true,
+   "date": "18TH CENTURY",
+   "narration": "Aur jab bhi dushman ne attack kiya, sabse pehle yehi bahari boundaries tuti. Par Guerre ka layout itna mazboot tha ki har naye kabze ke baad bhi shehar ka mukhya roop wahi raha. Kya yahi wajah hai ki aaj bhi log yahan ke architecture ke deewane hain?",
+   "shots": [
+    {
+     "cue": "attack",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAYOUT STRENGTH"
+    },
+    {
+     "cue": "deewane",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/lord_clive_meeting_with_mir.jpg",
+     "caption": "Colonial architecture",
+     "move": "out",
+     "sub": "Kochi"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SADIYON KA SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/portuguese_colonial_architec.jpg",
+   "caption": "Colonial architecture",
+   "sub": "Goa",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Toh sawaal ye hai—kya ye military planning sirf ek dushman se bachne ka tarika thi, ya kuch aur? Asal mein, ye French colonial ambition ka ek aisa blueprint tha jo sadiyon baad bhi zinda hai. Yahi wo raaz hai jo Puducherry ko baaki sabhi shehron se alag banata hai!",
+   "shots": [
+    {
+     "cue": "tarika",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COLONIAL AMBITION"
+    },
+    {
+     "cue": "alag",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/portuguese_colonial_facade_o.jpg",
+     "caption": "Colonial facade",
+     "sub": "Goa",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/treaty_of_cession_of_french.jpg",
+   "caption": "Treaty of cession",
+   "sub": "May 1956",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Azaadi ke baad jab ye Bharat ka hissa bana, tab bhi is shehar ne apne purane roop ko sambhal kar rakha. Aaj ke modern Puducherry mein 1954 ke baad se integration aur historical events ki yaadien judi hui hain. History kitni dilchasp ho sakti hai, jab aap use dhyan se dekhein!",
+   "shots": [
+    {
+     "cue": "hissa",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MODERN GEOMETRY"
+    },
+    {
+     "cue": "dekhein",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/puducherry_frenchwar_memoria.jpg",
+     "caption": "French War Memorial",
+     "sub": "2011",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r45/kolam_art_in_front_of_tamil.jpg",
+   "caption": "Kolam art",
+   "sub": "Tamil Nadu",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Toh aapko Louis Guerre ka ye masterplan kaisa laga? Kya aapne kabhi socha tha ki ek shehar ki sadkein aisi kahani bayan kar sakti hain? Comments mein zaroor bataiye. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "masterplan",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COMMENT BELOW"
+    },
+    {
+     "cue": "sakti",
+     "type": "image",
+     "src": "images/bharat-ep20261213r45/british_colonial_architectur.jpg",
+     "caption": "British architecture",
+     "sub": "Trivandrum",
+     "move": "out"
+    }
+   ]
+  }
+ ]
+}
