@@ -1,0 +1,72 @@
+# Mini Polo song lab: (a) chant-on-the-beat with Polo's voice, (b) sung songs by ACE-Step 1.5 on CPU. Nothing published.
+name: song-lab
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  chant:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Polo's voice reference (Kokoro af_sky, natural)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          python -m venv /tmp/vk && /tmp/vk/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vk/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy scipy \
+            'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
+          mkdir -p out episode
+          python -c "import json;json.dump({'title':'ref-sky','localVoice':'af_sky','localSpeed':1.0,'languageCode':'en-US','scenes':[{'narration':'Hi there! I love finding new things every day. Shall we go and explore the garden together? It is going to be so much fun!'}]},open('episode/ref-sky.json','w'))"
+          /tmp/vk/bin/python scripts/tts_local.py episode/ref-sky.json >/dev/null
+          ffmpeg -v error -y -i public/audio/ref-sky/scene-0.mp3 -ar 24000 -ac 1 out/ref-sky.wav
+      - name: Chant song
+        env: { REF_SKY: out/ref-sky.wav }
+        run: |
+          python -m venv /tmp/vc && /tmp/vc/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vc/bin/pip install -q chatterbox-tts soundfile scipy
+          /tmp/vc/bin/python scripts/chant_song.py kids/songs/a_is_for_apple.json "out/song-a-is-for-apple-chant.mp3"
+      - uses: actions/upload-artifact@v4
+        with: { name: chant, path: out/song-*.mp3 }
+
+  ace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk + ACE-Step 1.5
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+          git clone -q --depth 1 https://github.com/ACE-Step/ACE-Step-1.5.git /tmp/ace
+          cd /tmp/ace && ~/.local/bin/uv sync -q 2>&1 | tail -5; free -g; df -h / | tail -1
+      - name: Sing (CPU)
+        continue-on-error: true
+        run: |
+          mkdir -p out
+          cd /tmp/ace
+          for s in a_is_for_apple twinkle; do
+            START=$(date +%s)
+            ACE_ROOT=/tmp/ace timeout 110m ~/.local/bin/uv run python $GITHUB_WORKSPACE/scripts/sing_ace.py $GITHUB_WORKSPACE/kids/songs/$s.json $GITHUB_WORKSPACE/out 60 2>&1 | grep -vE "it/s\]|%\|" | tail -25
+            echo "$s: $(( $(date +%s) - START ))s" | tee -a $GITHUB_WORKSPACE/out/ace-timing.txt
+          done
+          ls -la $GITHUB_WORKSPACE/out
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: ace, path: "out/*", if-no-files-found: ignore }
+
+  publish:
+    needs: [chant, ace]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: got, merge-multiple: true }
+      - name: Push to the previews branch
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv
+          mkdir -p pv/songs; cp got/*.mp3 got/*.txt pv/songs/ 2>/dev/null || true; ls pv/songs
+          cd pv && git config user.name "factory-bot" && git config user.email "factory-bot@users.noreply.github.com"
+          git add -A && git commit -q -m "song lab" && git push -q origin previews || echo "nothing new"
