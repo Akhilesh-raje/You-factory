@@ -431,6 +431,8 @@ def main(name):
             raw = polish(topic, text, raw)
             raw, fixes = fact_check(raw, text)
             episode, shorts = convert(raw, name, photos)
+            if len(shorts) < 4:   # every topic ships as a set: 1 long video + 4 Shorts (+ 4 Reels, 1 carousel post, 1 story)
+                raise RuntimeError(f"only {len(shorts)} Shorts written - every topic needs 4")
             episode, used, notes = repair_episode(episode, name, photos)
             shorts = [repair_short(s, name, photos, used) for s in shorts]
             break

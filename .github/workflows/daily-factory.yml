@@ -180,9 +180,19 @@ jobs:
           fi
           echo "verdict=$V" >> "$GITHUB_OUTPUT"
           if [ "$V" = "hold" ]; then
-            gh issue create --title "Held for your review: ${{ steps.ep.outputs.name }} ($CHANNEL)" --body "The reviewer held this video. It will be uploaded to YouTube as PRIVATE (not public) and not posted to Instagram. Check it in YouTube Studio and publish it yourself if it's fine.
-
-          $(cat out/${{ steps.ep.outputs.name }}-review.json)" || true
+            # a rejected video is NEVER published (not even private): drop its topic for good and make the next topic
+            N=$(.venv-tts/bin/python factory/reject.py ${{ steps.ep.outputs.name }} | tail -1)
+            git config user.name "factory-bot"; git config user.email "factory-bot@users.noreply.github.com"
+            for p in factory/state channels; do [ -e "$p" ] && git add -f "$p" || true; done
+            git commit -q -m "factory: rejected ${{ steps.ep.outputs.name }} ($CHANNEL) - topic dropped" || true
+            for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 5; done
+            if [ "${N:-9}" -le 4 ]; then
+              gh workflow run daily-factory.yml --ref main -f channel="$CHANNEL" -f retry=1 && echo "rejected - the next topic is queued"
+            else
+              gh issue create --title "Reviewer rejected $N topics today ($CHANNEL) - paused for today" --body "Every topic this channel tried today was rejected. Rejections are listed in factory/state/rejections.json." || true
+            fi
+            gh run cancel ${{ github.run_id }} || true
+            sleep 120
           fi
       - name: 3 Thumbnail
         run: .venv-tts/bin/python factory/thumbnail.py ${{ steps.ep.outputs.name }}
