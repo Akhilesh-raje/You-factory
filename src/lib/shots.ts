@@ -15,7 +15,7 @@ export type ResolvedShot = Shot & { start: number; end: number; words: Word[] };
 export function resolveShots(scene: any): ResolvedShot[] {
   const words: Word[] = scene.words ?? [];
   const { shots = [], words: _w, audio: _a, narration: _n, duration, ...first } = scene;
-  const list: Shot[] = [first, ...shots.map((s: Shot) => ({ date: first.date, image: first.image || first.label, label: first.label, ...s }))];
+  const list: Shot[] = [first, ...shots.map((s: Shot) => ({ date: first.date, image: first.image || first.label, label: first.label, ...s }))].map((s) => ({ ...s, image: s.image || s.label, label: s.label || s.image }));
   const starts = list.map((s, i) => (i === 0 ? 0 : s.at ?? cueTime(words, s.cue, NaN)));
   const out: ResolvedShot[] = [];
   list.forEach((s, i) => {
