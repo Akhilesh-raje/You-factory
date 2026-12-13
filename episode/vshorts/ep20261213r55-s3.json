@@ -1,0 +1,35 @@
+{
+ "title": "ONE PLATE LEFT / ON HALF DOME",
+ "shortTitle": [
+  "ONE PLATE LEFT",
+  "ON HALF DOME"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r55/half_dome_from_glacier_point.jpg",
+   "caption": "Half Dome",
+   "sub": "Yosemite",
+   "move": "in",
+   "narration": "When Ansel Adams climbed Half Dome in 1927, he had only one glass plate left in his camera kit.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r55/ansel_adams_monolith_the_fac.jpg",
+   "caption": "Monolith Face of Half Dome",
+   "sub": "1927",
+   "move": "left",
+   "fit": "contain",
+   "narration": "Using a dark red filter to blacken the sky, he captured Monolith—a photo that completely revolutionized landscape photography.",
+   "shots": []
+  }
+ ]
+}
