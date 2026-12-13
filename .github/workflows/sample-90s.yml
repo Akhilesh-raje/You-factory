@@ -1,0 +1,35 @@
+# Makes ONE sample "90s TV series" short for the money channel and pushes it to the previews branch. Nothing is published.
+name: sample-90s
+on:
+  workflow_dispatch:
+    inputs:
+      spec: { description: "story spec", default: "samples/money_amazon.json" }
+permissions: { contents: write }
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe the free image generators
+        run: mkdir -p out && python3 scripts/img_gen.py --probe out/probe || true
+      - name: Install voice (CPU torch + Kokoro) and fonts
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng fonts-liberation fonts-noto-core >/dev/null
+          python3 -m venv .venv-tts
+          .venv-tts/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          .venv-tts/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy scipy \
+            'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
+      - name: Make the short
+        run: .venv-tts/bin/python scripts/tv90.py "${{ inputs.spec }}" out/short 2>&1 | tail -40
+      - name: Push to previews
+        if: always()
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          git config --global user.name "polo-bot"; git config --global user.email "polo-bot@users.noreply.github.com"
+          git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv 2>/dev/null || {
+            mkdir pv && cd pv && git init -q -b previews && git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" && cd ..; }
+          N=$(basename "${{ inputs.spec }}" .json); mkdir -p "pv/samples/$N"
+          cp out/probe/* "pv/samples/$N/" 2>/dev/null; cp out/short/short.mp4 out/short/prev_*.jpg out/short/imggen.log "pv/samples/$N/" 2>/dev/null
+          cd pv && git add -A && git commit -q -m "sample $N" && for i in 1 2 3; do git pull -q --rebase origin previews 2>/dev/null; git push -q origin HEAD:previews && break; sleep 4; done
