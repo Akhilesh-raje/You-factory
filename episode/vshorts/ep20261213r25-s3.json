@@ -1,0 +1,61 @@
+{
+ "title": "WHAT BROKE / ALEXANDER'S ARMY?",
+ "shortTitle": [
+  "WHAT BROKE",
+  "ALEXANDER'S ARMY?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r25/alexander_entering_babylon.jpg",
+   "caption": "Alexander victorious",
+   "sub": "Western conquest",
+   "move": "in",
+   "narration": "Alexander the Great conquered an undefeated empire across three continents, but a rumor stopped him cold.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "6,000",
+   "label": "War elephants reported",
+   "narration": "Alexander the Great would come in contact with the Nanda Empire on the banks of the Beas River and was forced to return due to his army's unwillingness to advance.",
+   "shots": [],
+   "bg": "images/ep20261213r25/hannibal_traverse_le_rh_ne_h.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r25/le_brun_alexander_and_porus.jpg",
+   "caption": "The toll of elephant war",
+   "sub": "Charles Le Brun",
+   "move": "out",
+   "old": true,
+   "narration": "His exhausted soldiers staged an outright mutiny, flatly refusing to march into another wall of spiked tusks.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Pakistan",
+    "India",
+    "Iran"
+   ],
+   "highlight": [
+    "Pakistan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "THE GREAT RETREAT",
+   "narration": "Alexander had no choice but to turn back. Check out the complete history over on Polo.",
+   "shots": [],
+   "bg": "images/ep20261213r25/west_asia_non_political_with.jpg"
+  }
+ ]
+}
