@@ -1,0 +1,47 @@
+{
+ "title": "ROME LOST ITS GOLD / ANCIENT TRADE DRAIN",
+ "shortTitle": [
+  "ROME LOST ITS GOLD",
+  "ANCIENT TRADE DRAIN"
+ ],
+ "localVoice": "sarvam:priya",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Roman historians actually complained that Indian spices and silk were draining Rome of all its gold!",
+   "type": "photo",
+   "src": "images/bharat-ep20261213r92/at_the_ancient_port_of_kechr.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r92/roman_gold_coins_excavated_i.jpg",
+   "caption": "Roman gold coins",
+   "sub": "Excavated in South India",
+   "move": "left",
+   "narration": "Ports like Arikamedu in Puducherry were the buzzing hubs driving this massive global trade.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "narration": "Discover the incredible history on Polo Hindi right now.",
+   "shots": [],
+   "bg": "images/bharat-ep20261213r92/the_port_of_ancient_kechries.jpg"
+  }
+ ]
+}

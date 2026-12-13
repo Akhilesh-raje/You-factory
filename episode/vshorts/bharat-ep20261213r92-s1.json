@@ -1,0 +1,50 @@
+{
+ "title": "ROMAN WINE IN INDI / ARIKAMEDU SECRETS",
+ "shortTitle": [
+  "ROMAN WINE IN INDI",
+  "ARIKAMEDU SECRETS"
+ ],
+ "localVoice": "sarvam:priya",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r92/arikameduromanceramic.jpg",
+   "caption": "Roman pottery in India",
+   "sub": "Arikamedu",
+   "move": "in",
+   "narration": "Roman wine jars were found buried right on a riverbank near Puducherry!",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r92/indo_roman_trade.jpg",
+   "caption": "Indo-Roman trade",
+   "sub": "Ancient routes",
+   "move": "left",
+   "narration": "Two thousand years ago, ancient Roman merchants sailed across the ocean to trade here.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "narration": "Watch the full story on Polo Hindi to uncover Puducherry's hidden past.",
+   "shots": [],
+   "bg": "images/bharat-ep20261213r92/at_the_ancient_port_of_kechr.jpg"
+  }
+ ]
+}

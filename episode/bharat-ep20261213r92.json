@@ -1,0 +1,706 @@
+{
+ "title": "Jab Puducherry Ke Is Village Mein Mile Roman Sikke | Roman Port Mystery",
+ "localVoice": "sarvam:priya",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/site_of_arikemedu_s_ancient.jpg",
+   "caption": "Arikamedu riverbank site",
+   "sub": "Puducherry",
+   "move": "in",
+   "old": true,
+   "date": "1ST CENTURY CE",
+   "narration": "कल्पना कीजिए, पुडुचेरी के पास एक शांत नदी किनारे टहलते हुए आपका पैर अचानक किसी प्राचीन रोमन वाइन जार के टूटे हुए टुकड़े पर पड़ जाए। ज़रा सोचिए... रोमन वाइन, सीधे तमिलनाडु में! मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—और ये कहानी सच में मेरा दिमाग चकरा गई।",
+   "shots": [
+    {
+     "cue": "वाइन",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/puducherry_district_outline.jpg",
+     "caption": "Puducherry outline",
+     "sub": "Southern India",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "मीरा",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTHERN COAST"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/arikamedu_archaeological_sit.jpg",
+   "caption": "Archaeological site sign",
+   "sub": "Arikamedu",
+   "move": "right",
+   "date": "1ST CENTURY CE",
+   "narration": "इस जगह का नाम है अरिकमेडु। ये आधुनिक पुडुचेरी से करीब 4 किलोमीटर दूर, अरियानकुप्पम नदी के तट पर बसी है। वहाँ एक व्यस्त अंतरराष्ट्रीय ट्रेडिंग स्टेशन हुआ करता था।",
+   "shots": [
+    {
+     "cue": "वहाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/south_asia_non_political_wit.jpg",
+     "caption": "Southern river route",
+     "sub": "Bay of Bengal",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/indo_roman_trade.jpg",
+   "caption": "Indo-Roman trade routes",
+   "sub": "Ancient World",
+   "move": "left",
+   "date": "1ST CENTURY CE",
+   "narration": "स्थानीय मछुआरों को क्या पता था किच कीचड़ में दबी ये अजीब चीज़ें क्या हैं? लैंप, कांच के बर्तन, कीमती रत्न और भारी मिट्टी के बर्तन। लेकिन रोमन साम्राज्य के व्यापारियों को इनकी कीमत बखूबी पता थी। वे मानसूनी हवाओं के सहारे समुद्र पार करके सीधे यहीं अपना जहाज लाते थे।",
+   "shots": [
+    {
+     "cue": "लेकिन",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/etched_carnelian_beads_egypt.jpg",
+     "caption": "Beads and gems",
+     "sub": "Trade goods",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BRICKS, POTSHERDS AND ROMAN COINS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/arikamedu_early_historic_sit.jpg",
+   "caption": "ASI monument",
+   "sub": "Arikamedu",
+   "move": "right",
+   "date": "18TH CENTURY DISCOVE",
+   "narration": "आखिर किसी को इसके बारे में कैसे पता चला? बात 1734 की है, जब फ्रेंच ईस्ट इंडिया कंपनी को पुडुचेरी के अपने कंसुल से एक बड़ा ही दिलचस्प पत्र मिला। स्थानीय ग्रामीण नदी के किनारे से भारी-भरकम पुरानी ईंटें निकाल रहे थे।",
+   "shots": [
+    {
+     "cue": "अपने",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/europe_180ad_roman_trade_map.jpg",
+     "caption": "Roman trade map",
+     "sub": "180 AD",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/augustuscoinpudukottaihoardi.jpg",
+   "caption": "Augustus coin found in India",
+   "sub": "Hoard discovery",
+   "move": "left",
+   "fit": "contain",
+   "date": "18TH CENTURY DISCOVE",
+   "narration": "जब फ्रांसीसी यात्री ले जेंटिल ने 1765 में इन खंडहरों का दौरा किया, तो ग्रामीणों ने उन्हें एक दिलचस्प बात बताई। उनका दावा था कि ये ईंटें वीर-रागुएन नाम के एक राजा के पुराने किले की हैं। लेकिन असली धमाका तो बहुत बाद में, 1937 में हुआ।",
+   "shots": [
+    {
+     "cue": "ईंटें",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/roman_gold_coins_excavated_i.jpg",
+     "caption": "Roman gold coins",
+     "sub": "Excavated artifacts",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/gold_coin_of_claudius_50_51c.jpg",
+   "caption": "Coin of Claudius",
+   "sub": "South India",
+   "move": "right",
+   "fit": "contain",
+   "date": "18TH CENTURY DISCOVE",
+   "narration": "जौवू दुब्रूइ नामक एक इंडोलॉजिस्ट ने साइट पर खेल रहे स्थानीय बच्चों से तराशे हुए कीमती रत्न खरीदने शुरू किए। उनमें से एक था ऑगस्टस सीज़र के चेहरे वाला इंटाग्लियो! इस खोज को देखते ही उन्होंने अरिकमेडु को एक असली रोमन शहर घोषित कर दिया।",
+   "shots": [
+    {
+     "cue": "ऑगस्टस",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/augustusindianimitation1stce.jpg",
+     "caption": "Roman coin imitation",
+     "sub": "1st Century AD",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SIR MORTIMER WHEELER AND THE POTSHERDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/arikameduromanceramic.jpg",
+   "caption": "Ancient Roman pottery",
+   "sub": "Arikamedu",
+   "move": "left",
+   "date": "1945 EXCAVATIONS",
+   "narration": "फिर आए वो शख्स — भारतीय पुरातत्व सर्वेक्षण के महानिदेशक, सर मॉर्टिमर व्हीलर। 1940 के दशक में उन्होंने मद्रास के एक संग्रहालय में कुछ टूटे हुए बर्तन देखे थे।",
+   "shots": [
+    {
+     "cue": "उन्होंने",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/periplus_world_map.jpg",
+     "caption": "Periplus world map",
+     "sub": "60 AD",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/ruins_of_the_port_of_ancient.jpg",
+   "caption": "Ancient port ruins",
+   "sub": "Mediterranean style",
+   "move": "right",
+   "date": "1945 EXCAVATIONS",
+   "narration": "उन्होंने तुरंत पहचान लिया। ये कोई स्थानीय बर्तन नहीं थे, बल्कि 'टेरा सिगिलाटा' थे—इटली के अरेज़ो में बनने वाले महंगे एरेटिन वेयर, जो करीब 50 ईस्वी तक बनते थे। व्हीलर समझ गए कि उन्हें शास्त्रीय भूमध्य सागर और प्राचीन भारत के बीच सीधा लिंक मिल गया है।",
+   "shots": [
+    {
+     "cue": "ईस्वी",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/at_the_ancient_port_of_kechr.jpg",
+     "caption": "Port of Kechries",
+     "sub": "Greece",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/walls_of_ancient_port_panora.jpg",
+   "caption": "Ancient port walls",
+   "sub": "Excavations",
+   "move": "left",
+   "date": "1945 EXCAVATIONS",
+   "narration": "1945 में, ठीक दूसरे विश्व युद्ध के अंत के करीब, व्हीलर ने यहां वैज्ञानिक खुदाई शुरू की। उन्होंने ईंटों के बड़े गोदाम, मलमल के कपड़े रंगने के हौज और वाइन वाले ढेरों एंफोरा जार खोज निकाले। लेकिन ठहरिए... कहानी में एक और नया मोड़ है।",
+   "shots": [
+    {
+     "cue": "कपड़े",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/the_tower_at_the_entrance_to.jpg",
+     "caption": "Port tower entrance",
+     "sub": "Ancient harbor",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHEN DID THE TRADERS REALLY ARRIVE?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/south_india_in_sangam_period.jpg",
+   "caption": "South India Sangam period",
+   "sub": "Historical map",
+   "move": "right",
+   "date": "1989-1992 DIGS",
+   "narration": "सालों तक सबने व्हीलर की बात मानी कि व्यापार ऑगस्टस सीज़र के समय शुरू हुआ और करीब 200 साल चला। लेकिन विज्ञान को बहस करना पसंद है! 1989 से 1992 के बीच, पुरातत्वविद् विमला बेगले ने विश्वविद्यालयों के साथ मिलकर और गहराई से खुदाई की।",
+   "shots": [
+    {
+     "cue": "करना",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/ancient_tamilakam_ports.jpg",
+     "caption": "Tamilakam ports",
+     "sub": "Trade network",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/bronze_imitation_of_roman_co.jpg",
+   "caption": "Roman coin imitation",
+   "sub": "South India",
+   "move": "left",
+   "fit": "contain",
+   "date": "1989-1992 DIGS",
+   "narration": "उन्हें क्या मिला? पता चला कि अरिकमेडु में इंसानी बस्तियां और व्यापार व्हीलर के बताए समय से बहुत पहले से था! व्यापारिक संबंध असल में दूसरी शताब्दी ईसा पूर्व से लेकर सातवीं या आठवीं शताब्दी ईस्वी तक फैले हुए थे!",
+   "shots": [
+    {
+     "cue": "व्यापारिक",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/sri_lankan_imitations_of_4th.jpg",
+     "caption": "Sri Lankan imitations",
+     "sub": "4th-8th Century",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/shiva_dansant_guimet.jpg",
+   "caption": "Chola period art",
+   "sub": "Guimet Museum",
+   "move": "right",
+   "fit": "contain",
+   "date": "1989-1992 DIGS",
+   "narration": "और यहां सिर्फ रोमन नहीं थे! खुदाई से पता चला कि यहां इंडो-पैसिफिक बीड्स यानी मनके खुद यहीं बनाए जाते थे, साथ ही 'पांडुकल' नाम के पत्थरों से घिरे स्थानीय महापाषाण कब्रों के प्रमाण भी मिले। कई संस्कृतियों के लोग यहां कंधे से कंधा मिलाकर रहते और व्यापार करते थे।",
+   "shots": [
+    {
+     "cue": "पत्थरों",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/folk_theatre_artist.jpg",
+     "caption": "Traditional folk art",
+     "sub": "Tamil Nadu",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANCIENT EMPORIUM OF PODOUKE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/diadochen1.jpg",
+   "caption": "States of the Diadochi",
+   "sub": "300 BC",
+   "move": "left",
+   "date": "LEGACY OF PUDUCHERRY",
+   "narration": "पेरिप्लस ऑफ द एरिथ्रियन सी जैसे प्राचीन ग्रीक ग्रंथों में 'पोडुके' नाम के एक बड़े बंदरगाह का जिक्र है। इतिहासकार मानते हैं कि ये कोई और नहीं बल्कि अरिकमेडु ही है। इसका नाम तमिल शब्द 'पोटिकई' से भी जुड़ा हो सकता है, जिसका अर्थ है 'मिलने की जगह'।",
+   "shots": [
+    {
+     "cue": "नहीं",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/geographic_localization_of_t.jpg",
+     "caption": "Geographic localization",
+     "sub": "Trade routes",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Roman Trade Drain",
+   "items": [
+    {
+     "label": "Annual Spend",
+     "value": "~100M Sesterces",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Traded Goods",
+     "value": "Silk & Spices",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "LEGACY OF PUDUCHERRY",
+   "narration": "ज़रा इस व्यापार के पैमाने का अंदाज़ा लगाइए! प्लिनी द एल्डर जैसे रोमन इतिहासकार तो खुलेआम शिकायत करते थे कि भारत से विलासिता का रेशम, मसाले और रत्न खरीदने में रोम का हर साल लाखों सोने-चांदी का सिक्का बह रहा है!",
+   "shots": [
+    {
+     "cue": "विलासिता",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/gold_coin_of_justinian_i_527.jpg",
+     "caption": "Gold coin of Justinian",
+     "sub": "Excavated in India",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/arikamedu_archaeological_sit.jpg",
+   "caption": "ASI protection site",
+   "sub": "Arikamedu",
+   "move": "left",
+   "date": "LEGACY OF PUDUCHERRY",
+   "narration": "आज अरिकमेडु भारतीय पुरातत्व सर्वेक्षण की देखरेख में शांत खड़ा है। लेकिन मिट्टी में प्राचीन जहाजों की गूंज आज भी सुनाई देती है। और पुडुचेरी की कहानी यहीं खत्म नहीं होती... पुडुचेरी के अनसुने इतिहास पर हमारी ये सीरीज अगले वीडियो में जारी रहेगी। अगला कौन सा छिपा हुआ प्राचीन स्थल या स्थानीय रहस्य खोजें? कमेंट्स में जरूर बताइए। मैं हूँ मीरा, और ये था Polo Hindi—रोज एक नई कहानी के लिए सब्सक्राइब करें, और मिलते हैं अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "यहीं",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/puducherry_district_outline.jpg",
+     "caption": "Puducherry district",
+     "sub": "Union Territory",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "रहस्य",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GODS AND MERCHANTS AT THE PORT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/temple_of_isis_at_the_southw.jpg",
+   "caption": "Temple of Isis",
+   "sub": "Ancient trade port",
+   "move": "in",
+   "date": "1ST CENTURY CE",
+   "narration": "जब रोमन वाइन व्यापारी और स्थानीय तमिल व्यापारी सदियों तक एक ही नदी किनारे साथ रहें, तो क्या होता है? प्राचीन दुनिया में ऐसा सांस्कृतिक मेल कहीं और नहीं मिलता। यहां तक कि भगवान भी आपस में घुल-मिल गए।",
+   "shots": [
+    {
+     "cue": "प्राचीन",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/remains_of_an_early_christia.jpg",
+     "caption": "Early basilica ruins",
+     "sub": "Harbor site",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/n_v_reddi_naidu.jpg",
+   "caption": "Sculptural artifact",
+   "sub": "Southern India",
+   "move": "out",
+   "date": "1ST CENTURY CE",
+   "narration": "अरिकमेडु की गहरी खुदाई में पुरातत्वविदों को एक हैरान करने वाला सुराग मिला। उन्हें हिंदू धर्म के प्राचीन तमिल अनुयायियों से जुड़ी दुर्लभ धार्मिक मूर्तियां मिलीं—और उनमें सबसे खास थी भगवान ब्रह्मा की एक मूर्ति।",
+   "shots": [
+    {
+     "cue": "तमिल",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/roman_or_possibly_indo_scyth.jpg",
+     "caption": "Copper alloy artifact",
+     "sub": "Excavation find",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/ruins_of_the_port_of_ancient.jpg",
+   "caption": "Port ruins",
+   "sub": "Archaeological dig",
+   "move": "in",
+   "date": "1ST CENTURY CE",
+   "narration": "जाने-माने पुरातत्वविद् एच.डी. सांकलिया ने बताया कि शुरुआती दक्षिणी स्थलों पर धार्मिक मूर्तियां मिलना बहुत दुर्लभ है। फिर भी ब्रह्मा की ये मूर्ति कमल आसन पर बैठी हुई थी, जिसे ठीक वैसे ही डिज़ाइन किया गया था जैसे विष्णु की नाभि से निकलने वाले डंठल पर ब्रह्मा प्रकट होते हैं।",
+   "shots": [
+    {
+     "cue": "बैठी",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/port_antique_d_anthidona_gr.jpg",
+     "caption": "Port antiquities",
+     "sub": "Mediterranean connection",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/the_tower_guarding_the_entra.jpg",
+   "caption": "Ancient tower entrance",
+   "sub": "Harbor defense",
+   "move": "out",
+   "date": "1ST CENTURY CE",
+   "narration": "ज़रा कल्पना कीजिए। रोमन मिस्र के नाविक, ग्रीक जहाज के कप्तान, स्थानीय चोल शासक और मनके बनाने वाले कारीगर—सब एक ही धूलभरी सड़कों पर घूम रहे थे। लेकिन ये विशाल वैश्विक नेटवर्क आखिरकार गायब कैसे हो गया?",
+   "shots": [
+    {
+     "cue": "धूलभरी",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/the_port_of_ancient_kechries.jpg",
+     "caption": "Ancient harbor view",
+     "sub": "Global trade",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "HOW THE GREAT TRADE ENDED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/late_medieval_trade_routes.jpg",
+   "caption": "Late trade routes",
+   "sub": "Global network",
+   "move": "in",
+   "date": "3RD TO 7TH CENTURY C",
+   "narration": "कोई भी साम्राज्य हमेशा के लिए नहीं रहता। तीसरी शताब्दी के मध्य तक रोमन साम्राज्य गहरे संकट में फंस गया। व्यापार घटकर नाममात्र का रह गया। लेकिन हैरानी की बात ये है कि चौथी शताब्दी तक भी अरिकमेडु में व्यापार जारी रहा था।",
+   "shots": [
+    {
+     "cue": "नाममात्र",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/map_of_the_southern_hunas_te.jpg",
+     "caption": "Southern Hunas territory",
+     "sub": "Invasion map",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/coupole_kakrak_bamiyan_mus_e.jpg",
+   "caption": "Painted dome fragment",
+   "sub": "Ancient trade era",
+   "move": "out",
+   "date": "3RD TO 7TH CENTURY C",
+   "narration": "फिर लगे आखिरी झटके। उत्तरी भारत में हूणों के विनाशकारी आक्रमणों ने गुप्त साम्राज्य की अर्थव्यवस्था को हिला कर रख दिया। जिन सुरक्षित रास्तों से व्यापार चलता था, वे अब टूटने लगे थे।",
+   "shots": [
+    {
+     "cue": "हिला",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/15_abu_l_hasan_jahangir_with.jpg",
+     "caption": "Historical portrait",
+     "sub": "Empire era",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/govardhan_jahangir_visiting.jpg",
+   "caption": "Visiting the ascetic",
+   "sub": "Historical archive",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "3RD TO 7TH CENTURY C",
+   "narration": "इसका अंत सातवीं शताब्दी में हुआ। मिस्र में अरबों के विस्तार ने सिकंदरिया पर कब्जा कर लिया और दक्षिणी भारतीय तट के साथ सीधे रोमन व्यापार के लगभग सात सदियों पुराने दौर पर पर्दा डाल दिया।",
+   "shots": [
+    {
+     "cue": "दक्षिणी",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/the_thames_as_a_gateway_to_f.jpg",
+     "caption": "Gateway to trade",
+     "sub": "Global commerce",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/diadochen1.jpg",
+   "caption": "ASI site sign",
+   "move": "out",
+   "sub": "Puducherry",
+   "date": "3RD TO 7TH CENTURY C",
+   "narration": "आज अरिकमेडु की खामोश ईंटें उस दुनिया की इकलौती गवाह हैं जहां रोमन सोने के बदले भारतीय मसाले खरीदे जाते थे। भारत के तटों पर छिपा अगला कौन सा प्राचीन रहस्य हम तलाशें? कमेंट्स में लिखिए। हर दिन एक नई कहानी के लिए Polo Hindi को सब्सक्राइब करें।",
+   "shots": [
+    {
+     "cue": "छिपा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRETS OF THE BEADS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/etched_carnelian_beads_egypt.jpg",
+   "caption": "Etched carnelian beads",
+   "sub": "Ptolemaic Period",
+   "move": "in",
+   "date": "ANCIENT CRAFTSMANSHI",
+   "narration": "हजारों छोटे-छोटे मनके अरिकमेडु के असली इतिहास को खोलने की सबसे बड़ी चाबी कैसे बन गए? पुरातत्वविद् विमला बेगले ने साइट पर बिखरे रंगीन कांच और पत्थर के टुकड़ों में एक बेहद दिलचस्प बात नोटिस की।",
+   "shots": [
+    {
+     "cue": "बेगले",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/arikameduromanceramic.jpg",
+     "caption": "Ceramic artifacts",
+     "sub": "Excavation site",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/south_asia_non_political_wit.jpg",
+   "caption": "Southern river route",
+   "sub": "Bay of Bengal",
+   "move": "out",
+   "fit": "contain",
+   "date": "ANCIENT CRAFTSMANSHI",
+   "narration": "ये मनके रोम से आयात नहीं किए गए थे, बल्कि यहीं बनाए जाते थे! अरिकमेडु इंडो-पैसिफिक बीड्स यानी मनके गढ़ने का एक बहुत बड़ा कारखाना था, जो रोमन जहाजों के आने से बहुत पहले से पूरी दुनिया में इन्हें भेज रहा था।",
+   "shots": [
+    {
+     "cue": "बहुत",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/site_of_arikemedu_s_ancient.jpg",
+     "caption": "Riverbank site",
+     "sub": "Puducherry",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/augustuscoinpudukottaihoardi.jpg",
+   "caption": "Archaeological site sign",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Arikamedu",
+   "date": "ANCIENT CRAFTSMANSHI",
+   "narration": "स्थानीय कारीगर पत्थर और कांच को तराश कर शानदार गहने बनाने की खास तकनीक जानते थे। व्यापारी इन हस्तनिर्मित खजानों को समंदर पार ले जाते थे, जो साबित करता है कि प्राचीन भारतीय उद्योग ने भी वैश्विक व्यापार को उतना ही बढ़ावा दिया जितनी विदेशी मांग थी।",
+   "shots": [
+    {
+     "cue": "जाते",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/indo_roman_trade.jpg",
+     "caption": "Trade routes",
+     "sub": "Ancient World",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/arikamedu_early_historic_sit.jpg",
+   "caption": "ASI monument",
+   "sub": "Arikamedu",
+   "move": "out",
+   "date": "ANCIENT CRAFTSMANSHI",
+   "narration": "तो, इन व्यस्त कार्यशालाओं और दुनिया भर के नाविकों ने सदियों बाद मिट्टी में क्या छोड़ा? इसका जवाब उस खामोश ज़मीन में छिपा है जो अगली खुदाई का इंतजार कर रही है।",
+   "shots": [
+    {
+     "cue": "इसका",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/augustusindianimitation1stce.jpg",
+     "caption": "Puducherry outline",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Southern India"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LEGACIES IN THE MUD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/shiva_dansant_guimet.jpg",
+   "caption": "Chola period art",
+   "sub": "Guimet Museum",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY AND TOMORROW",
+   "narration": "भारतीय पुरातत्व सर्वेक्षण की देखरेख में इन शांत मैदानों पर चलना अपने आप में एक बड़ा अनुभव है। आप वहीं खड़े हैं जहां कभी रोमन सोना, चीनी मिट्टी के बर्तन और स्थानीय तमिल संस्कृति आपस में गुंथे हुए थे।",
+   "shots": [
+    {
+     "cue": "खड़े",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/europe_180ad_roman_trade_map.jpg",
+     "caption": "Roman trade map",
+     "sub": "180 AD",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/south_india_in_sangam_period.jpg",
+   "caption": "South India Sangam period",
+   "sub": "Historical map",
+   "move": "out",
+   "date": "TODAY AND TOMORROW",
+   "narration": "पुडुचेरी सरकार और इटली ने इस अद्भुत विरासत को बचाने के लिए हाथ भी मिलाया है। इसे यूनेस्को विश्व धरोहर का दर्जा दिलाने के प्रयास हमें याद दिलाते हैं कि मानव इतिहास के लिए यह भूली-बिसरी नदी कितनी अहम थी।",
+   "shots": [
+    {
+     "cue": "दर्जा",
+     "type": "image",
+     "src": "images/bharat-ep20261213r92/ancient_tamilakam_ports.jpg",
+     "caption": "Tamilakam ports",
+     "sub": "Trade network",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r92/roman_gold_coins_excavated_i.jpg",
+   "caption": "ASI protection site",
+   "move": "out",
+   "sub": "Arikamedu",
+   "date": "TODAY AND TOMORROW",
+   "narration": "टूटे हुए वाइन जार से लेकर पत्थर पर उकेरे गए सम्राटों के चेहरों तक, अरिकमेडु साबित करता है कि हमारे पूर्वज जितने सोचते थे, उससे कहीं ज्यादा आपस में जुड़े हुए थे। भारत के तटों पर ऐसे और कौन-से भूले-बिसरे प्राचीन बंदरगाह छिपे हैं? कमेंट्स में बताइए। हर दिन एक नई कहानी के लिए Polo Hindi को सब्सक्राइब करें।",
+   "shots": [
+    {
+     "cue": "भारत",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  }
+ ]
+}
