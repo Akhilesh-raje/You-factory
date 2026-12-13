@@ -102,5 +102,13 @@
   "kind": "bug",
   "summary": "The script encountered a KeyError because it tried to access an optional 'shorts' key in the episode dictionary during the fact-checking step, but the key was missing from the generated content structure.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/30 - auto-merged and re-ran"
+ },
+ {
+  "run": "49134502356",
+  "date": "2026-12-13 16:58",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "bug",
+  "summary": "The episode generation script crashed due to a missing 'shorts' key in the episode dictionary when attempting to run the fact-checking step.",
+  "action": "couldn't produce a safe fix ('old' text found 0x in factory/write_episode.py (must be exactly once)); opened an issue"
  }
 ]
