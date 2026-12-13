@@ -166,5 +166,13 @@
   "kind": "quota",
   "summary": "The workflow failed because the free Gemini LLM models exceeded their rate limits and returned quota errors (HTTP 429), resulting in zero generated Shorts.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "49144353468",
+  "date": "2026-12-13 18:13",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The rendering and quality check step failed because scene image assets were not generated or correctly assigned, resulting in missing images (undefined.jpg) throughout the episode.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/36 - auto-merged and re-ran"
  }
 ]
