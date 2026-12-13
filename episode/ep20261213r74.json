@@ -1,0 +1,946 @@
+{
+ "title": "Why Did Ancient Armies Terrorize ELEPHANTS with Pigs?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Greece"
+   ],
+   "highlight": [
+    "Greece"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANCIENT GREECE",
+   "date": "266 BC",
+   "narration": "Picture the terrifying advance of a five-ton war elephant charging your lines. I'm Maya, welcome to Polo—and this one honestly blew my mind. Ancient commanders didn't use ballistas or trenches to stop them. They used pigs.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261213r74/schlacht_bei_zama_gem_lde_h.jpg",
+     "caption": "War elephants charging",
+     "sub": "Antiquity",
+     "move": "left"
+    },
+    {
+     "cue": "pigs",
+     "type": "image",
+     "src": "images/ep20261213r74/cast_bronze_ingot_c_275_bc_r.jpg",
+     "caption": "Ancient bronze art",
+     "sub": "Greece",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Greece"
+   ],
+   "highlight": [
+    "Greece"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SIEGE OF MEGARA",
+   "date": "266 BC",
+   "narration": "Wait... it gets stranger. When Macedonian king Antigonus II Gonatas laid siege to Megara in 266 BC, the defenders pulled off one of the strangest tactics in military history. They didn't just find any pigs. They doused them in pitch, oil, and resin, set them alight, and drove them straight toward the massive war elephants.",
+   "shots": [
+    {
+     "cue": "megara",
+     "type": "image",
+     "src": "images/ep20261213r74/greece_late_hellenistic_peri.jpg",
+     "caption": "Hellenistic artifacts",
+     "sub": "Greece",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "elephants",
+     "type": "image",
+     "src": "images/ep20261213r74/harley4979_f_74_elephants.jpg",
+     "caption": "Medieval manuscript elephants",
+     "sub": "History",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SQUEAL OF TERROR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/room_5_greek_art_of_the_clas.jpg",
+   "caption": "Greek art",
+   "sub": "Antiquity",
+   "move": "out",
+   "date": "275 BC",
+   "narration": "Why pigs? Pliny the Elder, an ancient Roman writer, noted that hogs squealing can terrify giant elephants. Claudius Aelianus confirmed it. The creatures panicked at the noise.",
+   "shots": [
+    {
+     "cue": "pliny",
+     "type": "image",
+     "src": "images/ep20261213r74/hellenistic_gravestone_archm.jpg",
+     "caption": "Hellenistic gravestone",
+     "sub": "Greece",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "squeal",
+     "type": "image",
+     "src": "images/ep20261213r74/greece_myrina_hellenistic_pe.jpg",
+     "caption": "Ancient figurine",
+     "sub": "Greece",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy",
+    "Greece"
+   ],
+   "highlight": [
+    "Italy",
+    "Greece"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MEDITERRANEAN BATTLEFIELDS",
+   "date": "275 BC",
+   "narration": "During the battle in 275 BC, Roman forces used noisy pigs and horned rams to frighten away Pyrrhus's war elephants. The elephants bolted in sheer terror from the flaming, shrieking animals, crushing their own Macedonian soldiers beneath heavy feet.",
+   "shots": [
+    {
+     "cue": "pyrrhus",
+     "type": "image",
+     "src": "images/ep20261213r74/trophies_seized_by_the_greek.jpg",
+     "caption": "Trophies seized",
+     "sub": "Antiquity",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "soldiers",
+     "type": "image",
+     "src": "images/ep20261213r74/ancient_greek_armor_in_metro.jpg",
+     "caption": "Ancient Greek armor",
+     "sub": "Metropolitan Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "UNSTOPPABLE BEASTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/battle_at_lanka_ramayana_uda.jpg",
+   "caption": "Battle scene with elephants",
+   "sub": "Ramayana",
+   "move": "in",
+   "old": true,
+   "date": "ANTIQUITY",
+   "narration": "Before facing pigs, war elephants were the absolute kings of ancient combat. Weighing roughly three to five thousand kilograms, elephant units were trained to charge enemy ranks and instill absolute dread. They saw service in India, Persia, and across the Mediterranean.",
+   "shots": [
+    {
+     "cue": "kilograms",
+     "type": "image",
+     "src": "images/ep20261213r74/the_phalanx_attacking_the_ce.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "persia",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "India"
+     ],
+     "highlight": [
+      "Iran",
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT EMPIRES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/war_over_the_buddha_s_relics.jpg",
+   "caption": "War over Buddha's Relics",
+   "sub": "Sanchi",
+   "move": "right",
+   "date": "ANTIQUITY",
+   "narration": "In India, the Mauryan Empire maintained thousands of war elephants. Chanakya's Arthashastra noted that catching, training, and controlling them was among the most crucial skills taught in military academies. Kings viewed an army without elephants as a forest without a lion.",
+   "shots": [
+    {
+     "cue": "arthashastra",
+     "type": "image",
+     "src": "images/ep20261213r74/conjectural_reconstruction_o.jpg",
+     "caption": "Ancient city gateway",
+     "sub": "Magadha",
+     "move": "in"
+    },
+    {
+     "cue": "lion",
+     "type": "image",
+     "src": "images/ep20261213r74/nubian_elephant_culture_nubi.jpg",
+     "caption": "Elephant culture",
+     "sub": "Aswan Museum",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CONFRONTING ALEXANDER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iraq",
+    "India"
+   ],
+   "highlight": [
+    "Iraq",
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ALEXANDER'S CAMPAIGNS",
+   "date": "331-326 BC",
+   "narration": "When Alexander the Great faced Persian war elephants at Gaugamela in 331 BC, he was so impressed that he sacrificed to the God of Fear the night before. Years later at the Battle of the Hydaspes, King Porus deployed a formidable line of tusked beasts.",
+   "shots": [
+    {
+     "cue": "gaugamela",
+     "type": "image",
+     "src": "images/ep20261213r74/battle_of_gaugamela_arbela_p.jpg",
+     "caption": "Porus at Hydaspes",
+     "sub": "Historical art",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "hydaspes",
+     "type": "image",
+     "src": "images/ep20261213r74/the_phalanx_attacking_the_ce.jpg",
+     "caption": "Phalanx attacking",
+     "sub": "Century Magazine",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/greek_warfare_10451406825.jpg",
+   "caption": "Greek warfare exhibit",
+   "sub": "Carlos Museum",
+   "move": "left",
+   "date": "331-326 BC",
+   "narration": "The Macedonians adapted by loosening their ranks to let the elephants pass through. They hurled javelins at the unarmoured legs, turning the panicked beasts back against their own lines. But facing the massive elephant corps of the Nanda Empire further east helped convince Alexander's men to turn back.",
+   "shots": [
+    {
+     "cue": "legs",
+     "type": "image",
+     "src": "images/ep20261213r74/gold_earrings_hellenistic_mc.jpg",
+     "caption": "Hellenistic gold",
+     "sub": "Athens",
+     "move": "out"
+    },
+    {
+     "cue": "back",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BEAS RIVER"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PIG COUNTERMEASURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/waltersbacchustriumphsarcoph.jpg",
+   "caption": "Triumph of Bacchus",
+   "sub": "Roman sarcophagus",
+   "move": "in",
+   "date": "266 BC - 16TH CENTUR",
+   "narration": "So how did Antigonus deal with the psychological damage of the Megarian pig trick? According to historical accounts, he later made his mahouts keep a swine among the elephants to accustom the animals to pigs.",
+   "shots": [
+    {
+     "cue": "trick",
+     "type": "image",
+     "src": "images/ep20261213r74/terracotta_mould_depicting_a.jpg",
+     "caption": "Terracotta mould",
+     "sub": "Hellenistic",
+     "move": "left"
+    },
+    {
+     "cue": "swine",
+     "type": "image",
+     "src": "images/ep20261213r74/elephant_and_castle_fresco_i.jpg",
+     "caption": "Elephant fresco",
+     "sub": "12th Century",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/lodovico_pogliaghi_self_immo.jpg",
+   "caption": "Historical painting",
+   "sub": "Antiquity",
+   "move": "right",
+   "old": true,
+   "date": "266 BC - 16TH CENTUR",
+   "narration": "Ancient Roman mints commemorated this smart defense strategy by stamping elephants on one face and swine on the reverse. Centuries later in the 1500s, authors such as Reginald Scot continued noting how fearful elephants apparently were of squealing swine. I'm Maya, this was Polo—subscribe for a new story every day, and tell me in the comments: what animal would you least want to face in an ancient battle? See you in the next one.",
+   "shots": [
+    {
+     "cue": "coins",
+     "type": "image",
+     "src": "images/ep20261213r74/elephantparadehue.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261213r74/sarcofago_dio_portonaccio_03.jpg",
+     "caption": "Roman sarcophagus detail",
+     "sub": "Antiquity",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BEYOND THE MEDITERRANEAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANCIENT CHINA",
+   "date": "506 BC - 1071 AD",
+   "narration": "Pigs weren't the only desperate trick used to break a charging beast. Chinese armies faced towering war elephants across centuries of brutal border wars. In 506 BC, the state of Chu tied blazing torches to the tails of their own animals.",
+   "shots": [
+    {
+     "cue": "beast",
+     "type": "image",
+     "src": "images/ep20261213r74/elephantparadehue.jpg",
+     "caption": "Elephant parade",
+     "sub": "Vietnam",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "torches",
+     "type": "image",
+     "src": "images/ep20261213r74/firearms_in_ancient_warfare.jpg",
+     "caption": "Ancient weapons",
+     "sub": "Military Museum",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/ancient_warfare_mural_988460.jpg",
+   "caption": "Ancient warfare mural",
+   "sub": "Military Museum",
+   "move": "left",
+   "date": "506 BC - 1071 AD",
+   "narration": "Did tying torches to animal tails work? Absolutely not. The terrified beasts turned right back around and smashed through their own lines. But Chinese generals quickly learned how to improvise lethal anti-elephant countermeasures.",
+   "shots": [
+    {
+     "cue": "work",
+     "type": "image",
+     "src": "images/ep20261213r74/ancient_warfare_mural_988469.jpg",
+     "caption": "Warfare mural details",
+     "sub": "Military Museum",
+     "move": "out"
+    },
+    {
+     "cue": "countermeasures",
+     "type": "image",
+     "src": "images/ep20261213r74/ancient_warfare_mural_988459.jpg",
+     "caption": "Ancient battle mural",
+     "sub": "Military Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Vietnam",
+    "China"
+   ],
+   "highlight": [
+    "Vietnam"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUI-LÂM ẤP WAR",
+   "date": "506 BC - 1071 AD",
+   "narration": "During the Sui-Lâm Ấp war in 605, invading soldiers dug deep hidden pits along the battlefield. They lured the charging war elephants straight into the traps and rained heavy crossbow bolts down on their thick hides.",
+   "shots": [
+    {
+     "cue": "pits",
+     "type": "image",
+     "src": "images/ep20261213r74/ancient_warfare_mural_988468.jpg",
+     "caption": "Battle scene mural",
+     "sub": "Military Museum",
+     "move": "left"
+    },
+    {
+     "cue": "hides",
+     "type": "image",
+     "src": "images/ep20261213r74/ancient_warfare_mural_988457.jpg",
+     "caption": "Historical weapons",
+     "sub": "Military Museum",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/ancient_warfare_mural_988458.jpg",
+   "caption": "Military museum display",
+   "sub": "Ancient Warfare",
+   "move": "right",
+   "date": "506 BC - 1071 AD",
+   "narration": "Centuries later in 1075, Song dynasty forces deployed custom scythed polearms specifically designed to slice clean through charging elephant trunks. The wounded giants panicked instantly and rampaged directly through their own allied troops.",
+   "shots": [
+    {
+     "cue": "trunks",
+     "type": "image",
+     "src": "images/ep20261213r74/siamese_elephants_in_ancient.jpg",
+     "caption": "Siamese war elephants",
+     "sub": "Historical Reenactment",
+     "move": "in"
+    },
+    {
+     "cue": "troops",
+     "type": "map",
+     "focus": [
+      "China",
+      "Vietnam"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LÝ-SONG WAR"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PIGS AGAINST EMPIRES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/horse_head_excavated_from_th.jpg",
+   "caption": "Excavated horse head",
+   "sub": "Matsuoka Museum",
+   "move": "out",
+   "date": "272 BC - 6TH CENTURY",
+   "narration": "Let's dive deeper into the wild history of military swine. In 272 BC, Roman forces unleashed fierce wild boars directly against the war elephants of the Tarantines. But why did ancient commanders keep returning to farm animals?",
+   "shots": [
+    {
+     "cue": "swine",
+     "type": "image",
+     "src": "images/ep20261213r74/psykter_amphora_chalkidian_b.jpg",
+     "caption": "Lidded belly amphora",
+     "sub": "Chalkis",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "commanders",
+     "type": "image",
+     "src": "images/ep20261213r74/ancient_greece_greek_trainin.jpg",
+     "caption": "Greek daily life gallery",
+     "sub": "Athens",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/death_of_eleazer.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "272 BC - 6TH CENTURY",
+   "narration": "Because against a creature weighing up to five thousand kilograms, traditional foot soldiers stood almost zero chance in a direct collision. Romans learned from Pyrrhus that pigs and horned rams created instant battlefield chaos.",
+   "shots": [
+    {
+     "cue": "collision",
+     "type": "image",
+     "src": "images/ep20261213r74/hannibal_traverse_le_rh_ne_h.jpg",
+     "caption": "Death of Eleazer",
+     "move": "in",
+     "sub": "Gustave Doré"
+    },
+    {
+     "cue": "chaos",
+     "type": "image",
+     "src": "images/ep20261213r74/greek_warfare_10451406825.jpg",
+     "caption": "Greek and Roman gallery",
+     "sub": "Carlos Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkey",
+    "Syria"
+   ],
+   "highlight": [
+    "Turkey"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SIEGE OF EDESSA",
+   "date": "272 BC - 6TH CENTURY",
+   "narration": "Even deep into the medieval era, the trick survived in written accounts. In the sixth century AD, Byzantine scholar Procopius recorded that defenders inside the walled city of Edessa suspended a squealing pig directly from the ramparts.",
+   "shots": [
+    {
+     "cue": "procopius",
+     "type": "image",
+     "src": "images/ep20261213r74/hellenistic_gravestone_archm.jpg",
+     "caption": "Hellenistic gravestone",
+     "sub": "Greece",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "ramparts",
+     "type": "image",
+     "src": "images/ep20261213r74/room_5_greek_art_of_the_clas.jpg",
+     "caption": "Greek art of classical period",
+     "sub": "Prague",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/waltersbacchustriumphsarcoph.jpg",
+   "caption": "Triumph of Bacchus",
+   "sub": "Roman Sarcophagus",
+   "move": "right",
+   "date": "272 BC - 6TH CENTURY",
+   "narration": "Why did they hang a pig over the fortress wall? To terrify and repel a single lonely siege elephant deployed by Persian ruler Khosrau. It worked like a charm every single time. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "khosrau",
+     "type": "image",
+     "src": "images/ep20261213r74/sarcofago_dio_portonaccio_03.jpg",
+     "caption": "Roman sarcophagus detail",
+     "sub": "Antiquity",
+     "move": "in"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261213r74/cast_bronze_ingot_c_275_bc_r.jpg",
+     "caption": "Cast bronze ingot",
+     "sub": "Greece",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHEN PIGS BACKFIRED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy"
+   ],
+   "highlight": [
+    "Italy"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ROMAN ATTEMPTS",
+   "date": "272 BC - 1ST CENTURY",
+   "narration": "But here's the catch. A panicked pig doesn't always run the way you want. In the 1st century BC, Roman writer Lucretius warned that launching wild beasts like lions or savage boars could end in disaster for your own side. So why did Roman commanders try it anyway on a real battlefield?",
+   "shots": [
+    {
+     "cue": "panicked",
+     "type": "image",
+     "src": "images/ep20261213r74/horse_head_excavated_from_th.jpg",
+     "caption": "Excavated horse head",
+     "sub": "Japan museum",
+     "move": "right"
+    },
+    {
+     "cue": "lucretius",
+     "type": "image",
+     "src": "images/ep20261213r74/greece_myrina_hellenistic_pe.jpg",
+     "caption": "Hellenistic figurine",
+     "sub": "Greece",
+     "move": "in"
+    },
+    {
+     "cue": "disaster",
+     "type": "image",
+     "src": "images/ep20261213r74/psykter_amphora_chalkidian_b.jpg",
+     "caption": "Chalkidian amphora",
+     "sub": "About 540 BC",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy",
+    "India"
+   ],
+   "highlight": [
+    "Italy",
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "INDIA TO ITALY",
+   "date": "272 BC - 1ST CENTURY",
+   "narration": "In 272 BC, Romans used wild boars against the Tarantines' war elephants. A later legend even claimed Alexander the Great learned this secret weapon in India from King Porus. Did Alexander actually copy Porus, or did Romans copy someone else?",
+   "shots": [
+    {
+     "cue": "boars",
+     "type": "image",
+     "src": "images/ep20261213r74/death_of_eleazer.jpg",
+     "caption": "Death of Eleazer",
+     "sub": "1866 engraving",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "alexander",
+     "type": "image",
+     "src": "images/ep20261213r74/an_elephant_pulling_a_superm.jpg",
+     "caption": "Phalanx attacking elephants",
+     "move": "in",
+     "sub": "Century Magazine"
+    },
+    {
+     "cue": "porus",
+     "type": "image",
+     "src": "images/ep20261213r74/battle_of_gaugamela_arbela_p.jpg",
+     "caption": "Porus at Hydaspes",
+     "sub": "About 1600s painting",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Elephant forces",
+   "sub": "reported elephants, about 300 BC",
+   "items": [
+    {
+     "label": "Maurya",
+     "value": 9000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Seleucid deal",
+     "value": 500.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "272 BC - 1ST CENTURY",
+   "narration": "Elephants started in India, and everyone wanted them. Chandragupta Maurya reportedly held about 9,000 war elephants. In 305 to 303 BC, the Seleucids gave up vast eastern land for just 500 of them. But owning elephants created a new problem.",
+   "shots": [
+    {
+     "cue": "india",
+     "type": "image",
+     "src": "images/ep20261213r74/battle_at_lanka_ramayana_uda.jpg",
+     "caption": "Battle at Lanka",
+     "sub": "Ramayana painting",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "9,000",
+     "type": "image",
+     "src": "images/ep20261213r74/war_over_the_buddha_s_relics.jpg",
+     "caption": "Sanchi elephant war",
+     "sub": "Sanchi stupa",
+     "move": "in"
+    },
+    {
+     "cue": "500",
+     "type": "image",
+     "src": "images/ep20261213r74/conjectural_reconstruction_o.jpg",
+     "caption": "Magadha city gateway",
+     "sub": "About 500 BC",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/elephant_and_castle_fresco_i.jpg",
+   "caption": "Elephant and castle",
+   "sub": "12th century fresco",
+   "move": "out",
+   "fit": "contain",
+   "date": "272 BC - 1ST CENTURY",
+   "narration": "Antigonus II Gonatas learned the hard way at Megara. Later, he ordered his mahouts to keep a live swine among his elephants every day, just to get them used to pigs. Currency from that era similarly featured an illustration of a pachyderm on one face and a hog on the flip side. Did it work?",
+   "shots": [
+    {
+     "cue": "megara",
+     "type": "image",
+     "src": "images/ep20261213r74/greece_late_hellenistic_peri.jpg",
+     "caption": "Hellenistic artifact",
+     "sub": "Greece",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "swine",
+     "type": "image",
+     "src": "images/ep20261213r74/harley4979_f_74_elephants.jpg",
+     "caption": "Manuscript elephants",
+     "sub": "About 1300s",
+     "move": "in"
+    },
+    {
+     "cue": "coin",
+     "type": "image",
+     "src": "images/ep20261213r74/terracotta_mould_depicting_a.jpg",
+     "caption": "Terracotta mould",
+     "sub": "Hellenistic Greece",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY THE SQUEAL WON",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkey",
+    "Greece"
+   ],
+   "highlight": [
+    "Turkey",
+    "Greece"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MEGARA TO EDESSA",
+   "date": "266 BC - 1944 AD",
+   "narration": "Most elephants never got that training. According to the writer Pliny the Elder, even a tiny grunt from a pig was enough to frighten elephants. At Megara in 266 BC, flaming, squealing pigs made the Macedonian war elephants bolt in terror and trample Macedonian soldiers. So why hang just one pig at Edessa?",
+   "shots": [
+    {
+     "cue": "training",
+     "type": "image",
+     "src": "images/ep20261213r74/ancient_greek_armor_in_metro.jpg",
+     "caption": "Greek bronze armor",
+     "sub": "Metropolitan Museum",
+     "move": "right"
+    },
+    {
+     "cue": "squeal",
+     "type": "image",
+     "src": "images/ep20261213r74/trophies_seized_by_the_greek.jpg",
+     "caption": "Greek battle trophies",
+     "sub": "Asculum, 279 BC",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "edessa",
+     "type": "image",
+     "src": "images/ep20261213r74/king_naresuan_vs_mingyi_swa.jpg",
+     "caption": "Elephants in procession",
+     "move": "in",
+     "sub": "Vietnam"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/hannibal_traverse_le_rh_ne_h.jpg",
+   "caption": "Hannibal crossing Rhone",
+   "sub": "1878 painting",
+   "move": "out",
+   "old": true,
+   "date": "266 BC - 1944 AD",
+   "narration": "In the 6th century AD, Byzantine writer Procopius said Edessa's defenders hung a squealing pig from the walls. Khosrau's single siege elephant heard it and fled. One pig. No fire. That tells you the sound alone was enough for that one terrified elephant, right?",
+   "shots": [
+    {
+     "cue": "procopius",
+     "type": "image",
+     "src": "images/ep20261213r74/gold_earrings_hellenistic_mc.jpg",
+     "caption": "Hellenistic gold earrings",
+     "sub": "Athens museum",
+     "move": "right"
+    },
+    {
+     "cue": "walls",
+     "type": "image",
+     "src": "images/ep20261213r74/ancient_greece_greek_trainin.jpg",
+     "caption": "Greek daily life",
+     "sub": "Athens museum",
+     "move": "in"
+    },
+    {
+     "cue": "fled",
+     "type": "image",
+     "src": "images/ep20261213r74/siamese_elephants_in_ancient.jpg",
+     "caption": "Siamese war elephants",
+     "sub": "1908 reenactment",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/an_elephant_pulling_a_superm.jpg",
+   "caption": "Elephant pulling aircraft",
+   "sub": "India, June 1944",
+   "move": "out",
+   "date": "266 BC - 1944 AD",
+   "narration": "Eventually, pigs didn't end war elephants. Guns did. As firearms spread in early modern warfare, elephants faded from battle. After that, they were kept for engineering, heavy labour, and ceremonies, not charging phalanxes. But did the pig trick really work, or was it just a lucky story?",
+   "shots": [
+    {
+     "cue": "guns",
+     "type": "image",
+     "src": "images/ep20261213r74/firearms_in_ancient_warfare.jpg",
+     "caption": "Ancient weapons display",
+     "sub": "Military Museum",
+     "move": "right"
+    },
+    {
+     "cue": "labour",
+     "type": "image",
+     "src": "images/ep20261213r74/nubian_elephant_culture_nubi.jpg",
+     "caption": "Elephant culture exhibit",
+     "sub": "Aswan Museum",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r74/schlacht_bei_zama_gem_lde_h.jpg",
+   "caption": "Elephants at Zama",
+   "sub": "Battle of Zama",
+   "move": "out",
+   "date": "266 BC - 1944 AD",
+   "narration": "So yes, squealing war pigs were a real countermeasure, not a joke. Untrained elephants bolted at the squeal, trained ones might not, and that gap won battles from Megara to Edessa. Would you rather face a flaming pig or a five-ton elephant? Tell me in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "countermeasure",
+     "type": "image",
+     "src": "images/ep20261213r74/lodovico_pogliaghi_self_immo.jpg",
+     "caption": "Siege of Asculum",
+     "sub": "About 1885 painting",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "edessa",
+     "type": "image",
+     "src": "images/ep20261213r74/ancient_warfare_mural_988460.jpg",
+     "caption": "Warfare mural detail",
+     "sub": "Military Museum",
+     "move": "in"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261213r74/ancient_warfare_mural_988458.jpg",
+     "caption": "Battle mural detail",
+     "sub": "Military Museum",
+     "move": "left"
+    }
+   ]
+  }
+ ]
+}

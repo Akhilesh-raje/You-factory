@@ -1,0 +1,42 @@
+{
+ "title": "PLINY THE ELDER / THE PIG FEAR FACTOR",
+ "shortTitle": [
+  "PLINY THE ELDER",
+  "THE PIG FEAR FACTOR"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r74/hellenistic_gravestone_archm.jpg",
+   "caption": "Hellenistic art",
+   "sub": "Greece",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Roman writer Pliny the Elder reported that elephants are scared by the smallest squeal of a hog.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy"
+   ],
+   "highlight": [
+    "Italy"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ITALY",
+   "narration": "The Romans used squealing pigs and horned rams to repel Pyrrhus's war elephants in 275 BC.",
+   "shots": [],
+   "bg": "images/ep20261213r74/hannibal_traverse_le_rh_ne_h.jpg"
+  }
+ ]
+}

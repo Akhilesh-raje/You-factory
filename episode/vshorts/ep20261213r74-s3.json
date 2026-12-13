@@ -1,0 +1,34 @@
+{
+ "title": "ROMAN BRONZE COINS / PIGS ON THE CURRENCY",
+ "shortTitle": [
+  "ROMAN BRONZE COINS",
+  "PIGS ON THE CURRENCY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r74/cast_bronze_ingot_c_275_bc_r.jpg",
+   "caption": "Bronze ingot",
+   "sub": "Antiquity",
+   "move": "in",
+   "fit": "contain",
+   "narration": "After pig tactics broke his siege, King Antigonus made mahouts keep swine among his elephants.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "266 BC",
+   "label": "SIEGE OF MEGARA",
+   "narration": "This practice was immortalized on a Roman bronze coin showing an elephant on one side and a pig on the other.",
+   "shots": [],
+   "bg": "images/ep20261213r74/hannibal_traverse_le_rh_ne_h.jpg"
+  }
+ ]
+}
