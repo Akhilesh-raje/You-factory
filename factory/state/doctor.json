@@ -206,5 +206,13 @@
   "kind": "transient",
   "summary": "The automated episode generation failed because multiple free LLM endpoints returned malformed JSON or failed to respond during text generation and expansion rounds, causing word counts to fall outside the acceptable range.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49163523650",
+  "date": "2026-12-13 21:32",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated run failed because the free Gemini models and OpenRouter models repeatedly hit rate limits (HTTP 429) and quota exhaustion errors, resulting in zero valid YouTube Shorts generated.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
