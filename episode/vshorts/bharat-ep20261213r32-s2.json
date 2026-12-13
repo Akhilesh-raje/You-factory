@@ -1,0 +1,41 @@
+{
+ "title": "पत्थर कैसे चीरा? / 100 मीटर संकरी घाटी",
+ "shortTitle": [
+  "पत्थर कैसे चीरा?",
+  "100 मीटर संकरी घाटी"
+ ],
+ "localVoice": "sarvam:priya",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r32/a_view_of_gandikota_canyon_f.jpg",
+   "caption": "क्वार्ट्ज़ाइट की घाटी",
+   "sub": "गंडीकोटा",
+   "move": "in",
+   "narration": "पेन्ना नदी ने एर्रामला की पहाड़ियों में मौजूद दुनिया के सबसे सख्त पत्थरों में से एक, गंडीकोटा क्वार्ट्ज़ाइट को चीर दिया!",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "100 मीटर संकरी घाटी",
+   "narration": "नदी की धारा ने कटाई करके इस विशाल घाटी की चौड़ाई को समेटकर महज़ 100 मीटर कर दिया, जिसे आज भारत का ग्रांड कैनियन कहते हैं।",
+   "shots": [],
+   "bg": "images/bharat-ep20261213r32/the_penna_near_gandikota.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r32/the_penna_near_gandikota.jpg",
+   "caption": "पेन्ना नदी गंडीकोटा",
+   "sub": "Polo Hindi",
+   "move": "out",
+   "narration": "इस अनोखी भूगर्भीय घटना की पूरी कहानी देखिए Polo Hindi चैनल पर।",
+   "shots": []
+  }
+ ]
+}

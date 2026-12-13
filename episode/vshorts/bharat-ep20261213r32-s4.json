@@ -1,0 +1,44 @@
+{
+ "title": "चश्मे से फव्वारा? / मध्यकालीन वॉटर इंजीनिय",
+ "shortTitle": [
+  "चश्मे से फव्वारा?",
+  "मध्यकालीन वॉटर इंजीनिय"
+ ],
+ "localVoice": "sarvam:priya",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r32/camping_banks_pennar_river.jpg",
+   "caption": "रायलचेरुवु का स्रोत",
+   "sub": "क़िला परिसर",
+   "move": "in",
+   "narration": "गंडीकोटा क़िले के रायलचेरुवु तालाब में ऐसे कुदरती चश्मे थे जो कभी नहीं सूखते थे, जिनसे नींबू के बाग सींचे जाते थे!",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r32/jamia_masjid_gandhiotha_01.jpg",
+   "caption": "जामा मस्जिद",
+   "sub": "जल पाइपलाइन प्रणाली",
+   "move": "left",
+   "narration": "हैरानी की बात यह है कि ज़मीनदोज़ पाइपों के ज़रिये इसी पानी से जामा मस्जिद के फ़व्वारे को सीधे पानी सप्लाई किया जाता था।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r32/mosque_inside_the_gandikota.jpg",
+   "caption": "गंडीकोटा की मस्जिद",
+   "sub": "Polo Hindi",
+   "move": "out",
+   "fit": "contain",
+   "narration": "मध्यकालीन भारत के ऐसे ही अनूठे अजूबों को जानने के लिए Polo Hindi पर पूरा वीडियो देखिए!",
+   "shots": []
+  }
+ ]
+}
