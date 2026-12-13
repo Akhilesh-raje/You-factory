@@ -279,7 +279,7 @@ def fact_check(ep, text):
     for ch in ep["chapters"]:
         for sc in ch["scenes"]:
             sents += [s for s in re.split(r"(?<=[.!?])\s+", sc.get("narration", "")) if re.search(r"\d", s)]
-    for sh in ep["shorts"]:
+    for sh in ep.get("shorts", []):
         for sc in sh["scenes"]:
             sents += [s for s in re.split(r"(?<=[.!?])\s+", sc.get("narration", "")) if re.search(r"\d", s)]
     if not sents:
