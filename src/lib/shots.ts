@@ -15,11 +15,12 @@ export type ResolvedShot = Shot & { start: number; end: number; words: Word[] };
 export function resolveShots(scene: any): ResolvedShot[] {
   const words: Word[] = scene.words ?? [];
   const { shots = [], words: _w, audio: _a, narration: _n, duration, ...first } = scene;
-  const list: Shot[] = [first, ...shots.map((s: Shot) => ({ date: first.date, image: first.image || first.label, label: first.label, ...s }))].map((s) => ({ ...s, image: s.image || s.label, label: s.label || s.image }));
+  const list: Shot[] = [first, ...shots.map((s: Shot) => ({ date: first.date, ...s }))];
   const starts = list.map((s, i) => (i === 0 ? 0 : s.at ?? cueTime(words, s.cue, NaN)));
   const out: ResolvedShot[] = [];
   list.forEach((s, i) => {
-    const start = isNaN(starts[i]) ? (i === 0 ? 0 : out[i - 1]?.end ?? 0) : starts[i];
+    const start = starts[i];
+    if (isNaN(start)) return; // unknown cue: skipped (the checker reports it)
     const next = starts.slice(i + 1).find((x) => !isNaN(x) && x > start);
     const end = next ?? duration;
     // words re-based to the shot's own clock, so cues inside the shot (bubbles, labels) still line up

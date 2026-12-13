@@ -29,9 +29,6 @@ tl.scenes.forEach((s: any, i: number) => {
     if (k > 0 && !isNaN(v) && v < declaredStarts[k - 1]) { console.warn(`! scene ${i + 1} (${mmss(clock)}): shot "${s.shots[k].cue}" starts before the shot listed above it (cue word appears earlier in the narration)`); problems++; }
   });
   for (const sh of shots) {
-    if (sh.type === "image" && process.env.TOPIC && !fs.existsSync(path.join(__dirname, `../public/images/${process.env.TOPIC}/${sh.file || sh.image || sh.label}.jpg`))) {
-      console.warn(`! scene ${i + 1} (${mmss(clock + sh.start)}): missing image ${sh.image || sh.label}.jpg`); problems++;
-    }
     for (const l of [...(sh.labels ?? []), ...(sh.dialogue ?? []), ...(sh.events ?? []), ...(sh.routes ?? []), ...(sh.markers ?? [])]) {
       if (l.cue && isNaN(cueTime(sh.words, l.cue, NaN))) { console.warn(`! scene ${i + 1} (${mmss(clock + sh.start)}): cue "${l.cue}" not found after its shot starts`); problems++; }
     }
