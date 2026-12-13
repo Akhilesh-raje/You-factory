@@ -1,0 +1,58 @@
+{
+ "title": "WALKED TO SRI LANK / THE 120-METER DROP",
+ "shortTitle": [
+  "WALKED TO SRI LANK",
+  "THE 120-METER DROP"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Twenty thousand years ago, you could walk on dry ground all the way from India to Sri Lanka.",
+   "type": "photo",
+   "src": "images/ep20261213r35/view_little_adam_s_peak_sri.jpg",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "-120 m",
+   "label": "Ice Age Sea Level Drop",
+   "narration": "During the Last Glacial Period, global sea levels dropped by around one hundred and twenty meters.",
+   "shots": [],
+   "bg": "images/ep20261213r35/medieval_copper_alloy_sri_la.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Sri Lanka"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "DRY LAND BRIDGE",
+   "narration": "Because the Palk Strait reaches a maximum depth of only thirty-five meters, the entire strait was completely dry land.",
+   "shots": [],
+   "bg": "images/ep20261213r35/little_adam_s_peak_sri_lanka.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r35/adams_bridge_aerial.jpg",
+   "caption": "Adam's Bridge shoals",
+   "sub": "Aerial view",
+   "move": "right",
+   "fit": "contain",
+   "narration": "When glaciers melted seven thousand years ago, the sea rushed in, leaving behind a mysterious thirty-mile ridge of limestone shoals. Explore the whole story on Polo.",
+   "shots": []
+  }
+ ]
+}

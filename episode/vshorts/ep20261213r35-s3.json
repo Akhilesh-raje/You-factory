@@ -1,0 +1,57 @@
+{
+ "title": "SHIPS BLOCKED / BY 3-FOOT WATER",
+ "shortTitle": [
+  "SHIPS BLOCKED",
+  "BY 3-FOOT WATER"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Giant container ships still have to detour two hundred and fifty miles around Sri Lanka because the water here is only three feet deep.",
+   "type": "photo",
+   "src": "images/ep20261213r35/view_little_adam_s_peak_sri.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r35/rama_s_bridge.jpg",
+   "caption": "Satellite view of shoals",
+   "sub": "Palk Strait",
+   "move": "left",
+   "narration": "Adam's Bridge stretches for thirty miles between India and Sri Lanka, acting like a natural roadblock.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "Sri Lanka"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ROUTE AROUND SRI LANKA",
+   "narration": "Small wooden fishing boats can skim right over it, but massive ocean freighters would immediately run aground.",
+   "shots": [],
+   "bg": "images/ep20261213r35/medieval_copper_alloy_sri_la.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r35/alternative_alignments.jpg",
+   "caption": "Canal alignment sketch",
+   "sub": "Sethusamudram Project",
+   "move": "right",
+   "narration": "In 2005, the government of India approved a multi-million dollar Sethusamudram Shipping Canal Project. Find the full investigation on Polo.",
+   "shots": []
+  }
+ ]
+}

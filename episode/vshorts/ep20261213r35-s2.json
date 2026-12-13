@@ -1,0 +1,61 @@
+{
+ "title": "THE 1480 CYCLONE / THAT BROKE THE LINK",
+ "shortTitle": [
+  "THE 1480 CYCLONE",
+  "THAT BROKE THE LINK"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r35/ruins_of_dhanushkodi_church.jpg",
+   "caption": "Ruined church at Dhanushkodi",
+   "sub": "Pamban Island",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Some Ramanathaswamy Temple records suggest that violent storms broke the link in 1480.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Sri Lanka"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "WALKABLE CAUSEWAY",
+   "narration": "For centuries, pilgrims and travelers crossed the narrow sandbars connecting the mainland to Sri Lanka on foot.",
+   "shots": [],
+   "bg": "images/ep20261213r35/view_little_adam_s_peak_sri.jpg"
+  },
+  {
+   "type": "text",
+   "text": "1480: Violent storms shattered the final exposed connection",
+   "narration": "Some Ramanathaswamy Temple records suggest that violent storms broke the link in 1480.",
+   "shots": [],
+   "bg": "images/ep20261213r35/medieval_copper_alloy_sri_la.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r35/adamsbridge02_nasa.jpg",
+   "caption": "Adam's Bridge from space",
+   "sub": "STS-59",
+   "move": "right",
+   "fit": "contain",
+   "narration": "Today, only shallow limestone shoals remain submerged beneath the waves. Watch our full deep dive on Polo.",
+   "shots": []
+  }
+ ]
+}
