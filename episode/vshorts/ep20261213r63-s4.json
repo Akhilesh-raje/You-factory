@@ -1,0 +1,53 @@
+{
+ "title": "RAMA'S CAUSEWAY / EPIC ORIGINS",
+ "shortTitle": [
+  "RAMA'S CAUSEWAY",
+  "EPIC ORIGINS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r63/vintage_40_s_print_bharat_me.jpg",
+   "caption": "Vintage print",
+   "sub": "Rama legend",
+   "move": "in",
+   "fit": "contain",
+   "narration": "The Ramayana describes a bridge built by the god Rama to reach Lanka.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r63/ramanathaswamy_temple_ramesh.jpg",
+   "caption": "Rameswaram Temple",
+   "sub": "Sacred site",
+   "move": "left",
+   "narration": "Muslim tradition holds that Adam crossed this same bridge after leaving Eden.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Sri Lanka"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "FUTURE BRIDGE",
+   "narration": "Today, new projects propose building a modern road and rail bridge over the shoals.",
+   "shots": [],
+   "bg": "images/ep20261213r63/dhanushkodi_ruins_railway_st.jpg"
+  }
+ ]
+}

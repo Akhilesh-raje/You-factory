@@ -1,0 +1,41 @@
+{
+ "title": "DRY LAND STRAIT / ICE AGE BRIDGE",
+ "shortTitle": [
+  "DRY LAND STRAIT",
+  "ICE AGE BRIDGE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "During the Last Glacial Period sea levels reached a maximum of 120 m below present values.",
+   "type": "photo",
+   "src": "images/ep20261213r63/dhanushkodi_ruins_railway_st.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r63/iss006_e_23697_view_of_india.jpg",
+   "caption": "Subcontinent view",
+   "sub": "Space Station",
+   "move": "left",
+   "narration": "The entire Palk Strait was exposed as dry land connecting India and Sri Lanka.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r63/adamsbridge02_nasa.jpg",
+   "caption": "NASA orbital view",
+   "sub": "Submerged shoals",
+   "move": "out",
+   "fit": "contain",
+   "narration": "By 7,000 years ago, rising waters submerged the bridge.",
+   "shots": []
+  }
+ ]
+}
