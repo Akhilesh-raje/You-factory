@@ -1,0 +1,828 @@
+{
+ "title": "Why Does Afghanistan Have This Strange THIN PANHANDLE?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Afghanistan",
+    "Tajikistan",
+    "Pakistan",
+    "China"
+   ],
+   "highlight": [
+    "Afghanistan"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WAKHAN CORRIDOR",
+   "date": "1895",
+   "narration": "If you look at a map of Afghanistan, you will see a strange, thin ribbon of land stretching eastward to the Wakhjir Pass into the mountains. This strip, about 11 miles wide at its western entrance, wasn't drawn by the people living there; it was created so two massive empires would never have to touch.",
+   "shots": [
+    {
+     "cue": "ribbon",
+     "type": "image",
+     "src": "images/ep20261213r44/wakhan_badakhshan.jpg",
+     "caption": "The Wakhan ribbon",
+     "sub": "Badakhshan Province",
+     "move": "left"
+    },
+    {
+     "cue": "empires",
+     "type": "image",
+     "src": "images/ep20261213r44/map_iran_1900_en.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/wakhan_tajikistan_3018711668.jpg",
+   "caption": "The Pamir River",
+   "sub": "Northern Wakhan",
+   "move": "right",
+   "old": true,
+   "date": "1895",
+   "narration": "I'm Maya, welcome to Polo—and this geopolitical puzzle is honestly wild. This panhandle, known as the Wakhan Corridor, is a high mountain valley that rises up to about 16,000 feet. It’s so remote that it serves as the source of the Panj and Pamir rivers.",
+   "shots": [
+    {
+     "cue": "wild",
+     "type": "image",
+     "src": "images/ep20261213r44/frontlines_environment_photo.jpg",
+     "caption": "Roof of the world",
+     "sub": "Wakhan Landscape",
+     "move": "in"
+    },
+    {
+     "cue": "rivers",
+     "type": "map",
+     "focus": [
+      "Afghanistan"
+     ],
+     "highlight": [
+      "Afghanistan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RIVER SOURCES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/thomas_edward_gordon_lake_vi.jpg",
+   "caption": "The Great Pamir",
+   "sub": "1874 Expedition",
+   "move": "out",
+   "old": true,
+   "date": "1895",
+   "narration": "But why would anyone fight over a strip of rock and ice where oxygen is thin and the winters are brutal? To understand that, we have to look at the two giants that were closing in on this valley from opposite sides. But how do you create a border in a place where no one has ever stood with a compass?",
+   "shots": [
+    {
+     "cue": "giants",
+     "type": "image",
+     "src": "images/ep20261213r44/punch_rhodes_colossus.jpg",
+     "caption": "Imperial Ambition",
+     "sub": "19th Century",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "compass",
+     "type": "image",
+     "src": "images/ep20261213r44/general_map_of_central_asia.jpg",
+     "caption": "Mapping the Unknown",
+     "sub": "1874 Map",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TOURNAMENT OF SHADOWS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/british_indian_empire_1909_i.jpg",
+   "caption": "British India",
+   "sub": "1909 Map",
+   "move": "left",
+   "date": "19TH CENTURY",
+   "narration": "In the 1800s, the British and Russian Empires were locked in a cold war that historians call the 'Great Game.' The British were terrified that Russia’s southward expansion would threaten their 'jewel in the crown'—India. Meanwhile, Russia feared British influence creeping into Central Asia.",
+   "shots": [
+    {
+     "cue": "game",
+     "type": "image",
+     "src": "images/ep20261213r44/xx.jpg",
+     "caption": "Early 20th Century Asia",
+     "sub": "Political Map",
+     "move": "out"
+    },
+    {
+     "cue": "'jewel",
+     "type": "image",
+     "src": "images/ep20261213r44/indienueberblick_3_91.jpg",
+     "caption": "Routes to India",
+     "sub": "British Communications",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/prison_sketches_comprising_p.jpg",
+   "caption": "Sir Alexander Burnes",
+   "sub": "British Intelligence",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "The term 'Great Game' was actually coined by a British officer named Arthur Conolly in 1840. The Russians had their own name for it: the 'Tournament of Shadows.' It was a game of risk, deception, and high-stakes diplomacy where every mountain pass was a potential invasion route.",
+   "shots": [
+    {
+     "cue": "shadows",
+     "type": "image",
+     "src": "images/ep20261213r44/command_of_rigden_djapo.jpg",
+     "caption": "Mystic Central Asia",
+     "sub": "Nicholas Roerich",
+     "move": "left"
+    },
+    {
+     "cue": "diplomacy",
+     "type": "image",
+     "src": "images/ep20261213r44/mortimer_durand.jpg",
+     "caption": "Mortimer Durand",
+     "sub": "The Diplomat",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/russian_empire_mkl_bd_18_189.jpg",
+   "caption": "The Russian Empire",
+   "sub": "1890 Map",
+   "move": "right",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "The British were convinced a Russian army was coming through the mountain passes... but was Russia actually planning an invasion? Well, back in 1801, Tsar Paul I actually ordered his Cossacks to march toward India without even having a map that went past the Oxus River.",
+   "shots": [
+    {
+     "cue": "invasion",
+     "type": "image",
+     "src": "images/ep20261213r44/the_khyber_pass_with_the_for.jpg",
+     "caption": "Khyber Pass",
+     "sub": "Invasion Route",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "map",
+     "type": "image",
+     "src": "images/ep20261213r44/x.jpg",
+     "caption": "Russian Map",
+     "sub": "Central Asia 1886",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TSAR'S WILD ADVENTURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/boukhara_4696a.jpg",
+   "caption": "Bukhara",
+   "sub": "Central Asian Khanate",
+   "move": "out",
+   "date": "1801-1880",
+   "narration": "Tsar Paul’s plan was to conquer Central Asian khanates and then strike where the British were weakest. He told his generals that once they passed the river, it was their job to figure out where the English were. He was assassinated that same year, but the damage was done.",
+   "shots": [
+    {
+     "cue": "english",
+     "type": "image",
+     "src": "images/ep20261213r44/letts_s_bird_s_eye_view_of_t.jpg",
+     "caption": "Empire View",
+     "sub": "Indus River Valley",
+     "move": "right"
+    },
+    {
+     "cue": "assassinated",
+     "type": "image",
+     "src": "images/ep20261213r44/the_encyclop_dia_britannica.jpg",
+     "caption": "Historical Records",
+     "sub": "Britannica",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/persian_rule_overlordship_c.jpg",
+   "caption": "Russian Expansion",
+   "sub": "1855-1895",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "1801-1880",
+   "narration": "The British public was spooked for decades. Even Napoleon tried to talk the next Tsar into invading India. By the mid-1800s, Russia was gobbling up territory in Turkestan—modern-day Uzbekistan and Turkmenistan—at a rate that made London's hair stand on end.",
+   "shots": [
+    {
+     "cue": "turkestan",
+     "type": "image",
+     "src": "images/ep20261213r44/relief_map_of_turkmenistan.jpg",
+     "caption": "Turkmenistan",
+     "sub": "Relief Map",
+     "move": "out"
+    },
+    {
+     "cue": "london",
+     "type": "image",
+     "src": "images/ep20261213r44/h21774bakusimpson.jpg",
+     "caption": "Baku Oil Wells",
+     "sub": "Caspian Sea 1886",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/g_n_ral_mikha_l_annenkov_nad.jpg",
+   "caption": "General Annenkov",
+   "sub": "1891",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1801-1880",
+   "narration": "One Russian general, Mikhail Annenkov, was even building a railroad across the desert to move troops faster. The British felt the noose tightening. One Tsar actually sent his army into the desert without a map... and that's when the British panicked.",
+   "shots": [
+    {
+     "cue": "railroad",
+     "type": "image",
+     "src": "images/ep20261213r44/charles_thomas_marvin_1854_1.jpg",
+     "caption": "Transcaspian Railway",
+     "sub": "Desert Construction",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "panicked",
+     "type": "image",
+     "src": "images/ep20261213r44/stanfords_map_of_western_asi.jpg",
+     "caption": "Western Asia",
+     "sub": "1885 Map",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CREATING THE BUFFER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/central_asia_afghanistan_and.jpg",
+   "caption": "The Buffer Zone",
+   "sub": "Central Asia Map",
+   "move": "right",
+   "old": true,
+   "date": "1893-1895",
+   "narration": "By the 1890s, the two empires were almost touching. This was a nightmare for diplomats. If a Russian soldier and a British soldier got into a bar fight on the border, it could trigger a world war. They needed a neutral zone—a buffer state.",
+   "shots": [
+    {
+     "cue": "nightmare",
+     "type": "image",
+     "src": "images/ep20261213r44/afghanistan_and_persia_in_18.jpg",
+     "caption": "Persia and Afghanistan",
+     "sub": "19th Century",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "war",
+     "type": "image",
+     "src": "images/ep20261213r44/gulistan_treaty.jpg",
+     "caption": "Treaty of Gulistan",
+     "sub": "Diplomatic History",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/mortimer_durand.jpg",
+   "caption": "Sir Mortimer Durand",
+   "sub": "Border Architect",
+   "move": "out",
+   "fit": "contain",
+   "date": "1893-1895",
+   "narration": "They chose Afghanistan. In 1893, Sir Mortimer Durand signed an agreement that defined the border between British India and Afghanistan—the famous Durand Line. But there was still a gap in the northeast where the Russian and British spheres almost met.",
+   "shots": [
+    {
+     "cue": "line",
+     "type": "image",
+     "src": "images/ep20261213r44/afghanistan_pakistan_border.jpg",
+     "caption": "The Durand Line",
+     "sub": "Modern Border",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "gap",
+     "type": "map",
+     "focus": [
+      "Afghanistan",
+      "Tajikistan",
+      "Pakistan"
+     ],
+     "highlight": [
+      "Afghanistan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE WAKHAN GAP"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/indian_celebrities_amir_abd.jpg",
+   "caption": "Amir Abd al-Rahman",
+   "sub": "Ruler of Afghanistan",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "1893-1895",
+   "narration": "To fix this, the 1895 Pamir Boundary Commission protocols were signed. They gave Afghanistan this long, thin strip of land. It was a deliberate move to ensure that Russian Turkestan would not touch the British dominion. They needed a permanent wall, but they didn't want to build one. They wanted a human shield.",
+   "shots": [
+    {
+     "cue": "dominion",
+     "type": "image",
+     "src": "images/ep20261213r44/panoramic_view_of_village_bo.jpg",
+     "caption": "Gateway to Pakistan",
+     "sub": "Durand Line",
+     "move": "out"
+    },
+    {
+     "cue": "shield",
+     "type": "image",
+     "src": "images/ep20261213r44/afghanistan_2_the_ruler_of_a.jpg",
+     "caption": "Afghan Emir",
+     "sub": "Abdur Rahman",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A VALLEY SLICED IN HALF",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/lowari_pass.jpg",
+   "caption": "Chitral Connection",
+   "sub": "Lowari Pass",
+   "move": "in",
+   "date": "1895",
+   "narration": "This ribbon of land was the Wakhan Mirdom. When the empires drew their lines, the local ruler, the Mir of Wakhan, didn't want any part of it. He fled with a quarter of his people to Chitral. Many others were forced to migrate to places like Hunza and Sarikol.",
+   "shots": [
+    {
+     "cue": "mirdom",
+     "type": "image",
+     "src": "images/ep20261213r44/iran_und_turan_persien_afgha.jpg",
+     "caption": "Iran and Turan",
+     "sub": "Historical Atlas",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "migrate",
+     "type": "image",
+     "src": "images/ep20261213r44/tibet_himalayas.jpg",
+     "caption": "High Altitudes",
+     "sub": "Himalayan Peaks",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Afghanistan",
+    "Tajikistan",
+    "Pakistan"
+   ],
+   "highlight": [
+    "Afghanistan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "11 MILES WIDE",
+   "date": "1895",
+   "narration": "The corridor is about 11 miles wide at its narrowest point near Ishkashim. It widens to about 40 miles in the center. To the north are the Pamir Mountains of Tajikistan. To the south are the towering peaks of the Hindu Kush and Karakoram.",
+   "shots": [
+    {
+     "cue": "center",
+     "type": "image",
+     "src": "images/ep20261213r44/wakhan_badakhshan.jpg",
+     "caption": "Central Wakhan",
+     "sub": "Mountain Valley",
+     "move": "in"
+    },
+    {
+     "cue": "peaks",
+     "type": "image",
+     "src": "images/ep20261213r44/tibet_himalayas.jpg",
+     "caption": "Hindu Kush",
+     "sub": "Southern Border",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/inside_the_afghan_customs_an.jpg",
+   "caption": "Afghan Customs",
+   "sub": "Nangarhar Province",
+   "move": "out",
+   "date": "1895",
+   "narration": "The line was drawn, but for the people living in the valley, their world was about to be sliced in half. They were now the gatekeepers of a dead-end road that led straight into the high peaks of China’s Xinjiang region, then claimed by the Qing dynasty.",
+   "shots": [
+    {
+     "cue": "gatekeepers",
+     "type": "image",
+     "src": "images/ep20261213r44/torkham_afghanistan_2007_08.jpg",
+     "caption": "The Border",
+     "sub": "Afghanistan",
+     "move": "right"
+    },
+    {
+     "cue": "china",
+     "type": "map",
+     "focus": [
+      "Afghanistan",
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE CHINESE BORDER"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ROOF OF THE WORLD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/frontlines_environment_photo.jpg",
+   "caption": "Wakhan Life",
+   "sub": "Flood Plain Cultivation",
+   "move": "left",
+   "date": "2024",
+   "narration": "Today, about 18,000 people live in the Wakhan District. These are the Wakhi, Pamiri, and Kyrgyz peoples. They live in a place where the closest major airport is miles away in Fayzabad, and the roads are often just tracks through the gravel.",
+   "shots": [
+    {
+     "cue": "kyrgyz",
+     "type": "image",
+     "src": "images/ep20261213r44/reagan_sitting_with_people_f.jpg",
+     "caption": "Afghan Leaders",
+     "sub": "Historical Meeting",
+     "move": "out"
+    },
+    {
+     "cue": "gravel",
+     "type": "image",
+     "src": "images/ep20261213r44/wakhan_tajikistan_3018711668.jpg",
+     "caption": "Wild Lands",
+     "sub": "Wakhan Valley",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/thomas_edward_gordon_lake_vi.jpg",
+   "caption": "High Passes",
+   "sub": "The Pamirs",
+   "move": "in",
+   "old": true,
+   "date": "2024",
+   "narration": "At the very end of the corridor is the Wakhjir Pass. It’s an ice cave at nearly 16,000 feet that marks the border with China. On the Chinese side, the valley is called Chalachigu, and it’s almost entirely closed to visitors.",
+   "shots": [
+    {
+     "cue": "cave",
+     "type": "image",
+     "src": "images/ep20261213r44/emir_abd_or_rahman_rawalpind.jpg",
+     "caption": "Icy Terrain",
+     "move": "in",
+     "fit": "contain",
+     "sub": "High Wakhan"
+    },
+    {
+     "cue": "visitors",
+     "type": "image",
+     "src": "images/ep20261213r44/senior_frontier_corps_baloch.jpg",
+     "caption": "Border Control",
+     "sub": "Modern Day",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/panoramic_view_of_village_bo.jpg",
+   "caption": "Isolated Gateway",
+   "sub": "Durand Line",
+   "move": "right",
+   "date": "2024",
+   "narration": "Today, it's one of the most isolated places on the planet, but it holds a secret about the world's most powerful nations. It’s a 200-mile long monument to a time when two empires would rather give away a mountain than share a single inch of border.",
+   "shots": [
+    {
+     "cue": "monument",
+     "type": "image",
+     "src": "images/ep20261213r44/xx.jpg",
+     "caption": "Imperial Legacy",
+     "sub": "20th Century Map",
+     "move": "in"
+    },
+    {
+     "cue": "border",
+     "type": "image",
+     "src": "images/ep20261213r44/afghanistan_pakistan_border.jpg",
+     "caption": "The Border Today",
+     "sub": "Geopolitics",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAST MAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/general_map_of_central_asia.jpg",
+   "caption": "The Final Map",
+   "sub": "1874",
+   "move": "out",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "So, the next time you see a weird shape on a map, ask yourself: who drew it, and what were they afraid of? In the case of the Wakhan Corridor, they were afraid of each other. I'm Maya, and this was Polo. If you could visit one of the most remote places on Earth, would you go here? Let me know in the comments, subscribe for a new story every day, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "shape",
+     "type": "map",
+     "focus": [
+      "Afghanistan"
+     ],
+     "highlight": [
+      "Afghanistan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE PANHANDLE"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261213r44/map_iran_1900_en.jpg",
+     "caption": "The Roof of the World",
+     "move": "out",
+     "sub": "Afghanistan"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PRICE OF PEACE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/emir_abd_or_rahman_rawalpind.jpg",
+   "caption": "The Afghan Ruler",
+   "sub": "Kabul",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "1895",
+   "narration": "The empires got their peace, but the Wakhi people lost their home. When the boundaries were finalized in about 1895, the Mir of Wakhan realized his land was now just a fence between giants. He didn't wait to see what happened next.",
+   "shots": [
+    {
+     "cue": "peace",
+     "type": "image",
+     "src": "images/ep20261213r44/indian_celebrities_amir_abd.jpg",
+     "caption": "Imperial Diplomacy",
+     "sub": "Late 19th Century",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "giants",
+     "type": "image",
+     "src": "images/ep20261213r44/lowari_pass.jpg",
+     "caption": "High Frontier",
+     "sub": "Pakistan Border",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/command_of_rigden_djapo.jpg",
+   "caption": "Mountain Crossing",
+   "sub": "Central Asia",
+   "move": "in",
+   "date": "1895",
+   "narration": "He led about a quarter of his people over the mountains into what is now Pakistan. They settled in places like Chitral, leaving behind a valley that was now a geopolitical cul-de-sac. Ancient trade routes were suddenly cut off by imperial ink.",
+   "shots": [
+    {
+     "cue": "mountains",
+     "type": "image",
+     "src": "images/ep20261213r44/the_khyber_pass_with_the_for.jpg",
+     "caption": "Ancient Pass",
+     "sub": "1848",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "routes",
+     "type": "image",
+     "src": "images/ep20261213r44/afghanistan_and_persia_in_18.jpg",
+     "caption": "Trade Networks",
+     "sub": "19th Century Map",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/punch_rhodes_colossus.jpg",
+   "caption": "Regional Isolation",
+   "move": "out",
+   "fit": "contain",
+   "sub": "1900",
+   "date": "1895",
+   "narration": "Even today, the eastern end at the Wakhjir Pass is a ghost crossing. China keeps its side of the border strictly closed. This historical highway is now one of the world's most remote dead ends. But why does this 'wall' still matter?",
+   "shots": [
+    {
+     "cue": "crossing",
+     "type": "image",
+     "src": "images/ep20261213r44/torkham_afghanistan_2007_08.jpg",
+     "caption": "Closed Borders",
+     "sub": "Afghanistan-China",
+     "move": "in"
+    },
+    {
+     "cue": "highway",
+     "type": "image",
+     "src": "images/ep20261213r44/the_encyclop_dia_britannica.jpg",
+     "caption": "Imperial Records",
+     "sub": "Britannica",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE STRATEGIC DEAD END",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/stanfords_map_of_western_asi.jpg",
+   "caption": "Strategic Map",
+   "sub": "1885",
+   "move": "out",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "The Wakhan Corridor exists because it was never meant to be a country—it was meant to be a gap. By giving this strip to Afghanistan, Britain and Russia ensured their soldiers would never meet. It was the ultimate imperial buffer.",
+   "shots": [
+    {
+     "cue": "country",
+     "type": "image",
+     "src": "images/ep20261213r44/russian_empire_mkl_bd_18_189.jpg",
+     "caption": "The Russian North",
+     "sub": "1890",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "meet",
+     "type": "image",
+     "src": "images/ep20261213r44/x.jpg",
+     "caption": "The Buffer Zone",
+     "sub": "1886",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Afghanistan",
+    "Tajikistan",
+    "Pakistan"
+   ],
+   "highlight": [
+    "Afghanistan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IMPERIAL BUFFER",
+   "date": "PRESENT DAY",
+   "narration": "Today, it’s a 200-mile long reminder of the Great Game. You can stand in Afghanistan and see Tajikistan to the north and Pakistan to the south within a single morning’s walk. It is a map-maker's dream born from pure paranoia.",
+   "shots": [
+    {
+     "cue": "game",
+     "type": "image",
+     "src": "images/ep20261213r44/inside_the_afghan_customs_an.jpg",
+     "caption": "Modern Border",
+     "sub": "Wakhan",
+     "move": "out"
+    },
+    {
+     "cue": "walk",
+     "type": "image",
+     "src": "images/ep20261213r44/senior_frontier_corps_baloch.jpg",
+     "caption": "Boundary Control",
+     "sub": "Present Day",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r44/h21774bakusimpson.jpg",
+   "caption": "The High Frontier",
+   "sub": "Central Asia",
+   "move": "in",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "Would you ever dare to trek through this high-altitude buffer zone? Let me know in the comments. I'm Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "trek",
+     "type": "image",
+     "src": "images/ep20261213r44/reagan_sitting_with_people_f.jpg",
+     "caption": "Global Interests",
+     "sub": "Modern Era",
+     "move": "left"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261213r44/letts_s_bird_s_eye_view_of_t.jpg",
+     "caption": "The Final Map",
+     "sub": "Indus Valley",
+     "move": "out"
+    }
+   ]
+  }
+ ]
+}
