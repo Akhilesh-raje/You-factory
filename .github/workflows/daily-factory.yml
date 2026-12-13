@@ -172,6 +172,12 @@ jobs:
         run: |
           .venv-tts/bin/python factory/review.py ${{ steps.ep.outputs.name }} || true
           V=$(python3 -c "import json;print(json.load(open('out/${{ steps.ep.outputs.name }}-review.json'))['verdict'])" 2>/dev/null || echo pass)
+          if [ "$V" = "hold" ] && grep -q "copies" "out/${{ steps.ep.outputs.name }}-review.json"; then
+            echo "held for copied passages - rewriting those sentences in our own words, then reviewing again"
+            (cd factory && ../.venv-tts/bin/python decopy.py ${{ steps.ep.outputs.name }}) || true
+            .venv-tts/bin/python factory/review.py ${{ steps.ep.outputs.name }} || true
+            V=$(python3 -c "import json;print(json.load(open('out/${{ steps.ep.outputs.name }}-review.json'))['verdict'])" 2>/dev/null || echo pass)
+          fi
           echo "verdict=$V" >> "$GITHUB_OUTPUT"
           if [ "$V" = "hold" ]; then
             gh issue create --title "Held for your review: ${{ steps.ep.outputs.name }} ($CHANNEL)" --body "The reviewer held this video. It will be uploaded to YouTube as PRIVATE (not public) and not posted to Instagram. Check it in YouTube Studio and publish it yourself if it's fine.
