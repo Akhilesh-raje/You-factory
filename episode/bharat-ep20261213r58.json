@@ -1,0 +1,837 @@
+{
+ "title": "Pondicherry Ka Grand Canal Do Hisso Mein Kyon Bata Tha?",
+ "localVoice": "sarvam:priya",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/pondicherry_with_tales_from.jpg",
+   "caption": "Pondicherry street view",
+   "sub": "Modern Puducherry",
+   "move": "in",
+   "fit": "contain",
+   "date": "17TH CENTURY",
+   "narration": "Pondicherry ke beechon beech ek aisi line khinchi gayi thi jisne is shehar ko hamesha ke liye do alag hisso mein tod diya. Main hoon Meera, aur aap dekh rahe hain Polo Hindi — aur aaj ki kahani kisi aam shehar ki nahi hai. Sochye zara, ek hi shehar ke andar do alag duniyaan basayi gayi thi...",
+   "shots": [
+    {
+     "cue": "hisso",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUDUCHERRY MAP"
+    },
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/1751_map_of_india_from_histo.jpg",
+     "caption": "Old map of India",
+     "sub": "18th Century",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/street_hierarchy_and_accessi.jpg",
+   "caption": "Street layout plan",
+   "sub": "Urban Planning",
+   "move": "right",
+   "fit": "contain",
+   "date": "17TH CENTURY",
+   "narration": "Ek taraf tha French quarter, jahan sab kuch Europe jaisa dikhta tha. Dusri taraf thi Tamil quarter, jahan ki galiyan aur ghar bilkul alag the. Lekin in dono ke beech mein aakhir kya tha? Ek bada sa canal. Aur yeh koi sadharan canal nahi tha.",
+   "shots": [
+    {
+     "cue": "french",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/pori_asemakaava_1852.jpg",
+     "caption": "European town plan",
+     "sub": "Colonial archive",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "canal",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/map_of_cochin.jpg",
+     "caption": "Coastal settlement map",
+     "sub": "Historical archive",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BUILDING FRENCH INDIA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/european_settlements_in_indi.jpg",
+   "caption": "European settlements map",
+   "sub": "India 17th Century",
+   "move": "out",
+   "old": true,
+   "date": "1674 TO 1750",
+   "narration": "French East India Company established colonies in India's Chandernagore (1673) and Pondichéry in the south east (1674). Us waqt yahan trade aur settlements banana hi unka pehla maqsad tha. Lekin jald hi unhe samajh aa gaya ki ek naya shehar kaise basana hai. Unhone ek aisi planning ki jo us daur ke liye bilkul alag thi.",
+   "shots": [
+    {
+     "cue": "1674",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FRENCH SETTLEMENTS"
+    },
+    {
+     "cue": "planning",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/levittown_houses_loc_gsc_5a2.jpg",
+     "caption": "Colonial housing structure",
+     "sub": "Archive photo",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/empirefrench.jpg",
+   "caption": "French colonial empire map",
+   "sub": "Global reach",
+   "move": "left",
+   "old": true,
+   "date": "1674 TO 1750",
+   "narration": "French colonial empire duniya bhar mein apne expansion ke liye jaana jata tha. India mein bhi, unhone Pondicherry ko apna sabse bada center banaya. Lekin ek samasya thi. Yahan ki zameen ka dhalan aur monsoon ka paani shehar mein bhar jata tha. Iska hal nikalne ke liye ek grand canal ki yojana banayi gayi.",
+   "shots": [
+    {
+     "cue": "empire",
+     "type": "map",
+     "focus": [
+      "India",
+      "Madagascar"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FRENCH EMPIRE"
+    },
+    {
+     "cue": "canal",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/map_of_zgoa.jpg",
+     "caption": "Regional coastal map",
+     "sub": "Historical archive",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GREAT DRAINAGE LINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/street_hierarchy_and_accessi.jpg",
+   "caption": "Drainage and street map",
+   "sub": "Technical archive",
+   "move": "in",
+   "fit": "contain",
+   "date": "18TH CENTURY",
+   "narration": "Yeh grand canal ek drainage system ke roop mein shuru hua tha. Iska kaam tha baarish ke paani ko saaf karke samandar tak pahunchana. Lekin dheere dheere yeh ek physical boundary ban gaya. French log chahte the ki unka ilaqa local abadi se bilkul alag rahe. Sochein zara, ek nali kaise ek poori samajik deewar ban gayi?",
+   "shots": [
+    {
+     "cue": "drainage",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/point_d_eau.jpg",
+     "caption": "Water point archive",
+     "sub": "Colonial era",
+     "move": "left"
+    },
+    {
+     "cue": "boundary",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TOWN DIVISION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/pondicherry_with_tales_from.jpg",
+   "caption": "Colonial architecture",
+   "sub": "White Town Pondicherry",
+   "move": "right",
+   "fit": "contain",
+   "date": "18TH CENTURY",
+   "narration": "Canal ke ek taraf thi 'Ville Blanche', yaani White Town. Yahan wide streets thi, bade bade colonial villas the, aur strict rules the. Dusri taraf thi 'Ville Noire', yaani Black Town. Yahan traditional Tamil architecture thi, ghane ghar the, aur poora alag hi mahaul tha.",
+   "shots": [
+    {
+     "cue": "town",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/pori_asemakaava_1852.jpg",
+     "caption": "Grid town layout",
+     "sub": "Archive",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "architecture",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/levittown_houses_loc_gsc_5a2.jpg",
+     "caption": "Traditional houses",
+     "sub": "Archive",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TWO WORLDS APART",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/colonies_of_the_second_frenc.jpg",
+   "caption": "Colonial administration view",
+   "sub": "19th Century",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "Yeh bhedbhav sirf naqshe par nahi tha. Har cheez mein tha. French authorities ne apne hisse mein saaf safai aur naye infrastructure par zyada dhyan diya. Jabki dusri taraf ke logon ko apne hal par chhod diya gaya. Lekin log chup nahi rahe. Local culture ne apni jagah banayi hi banayi.",
+   "shots": [
+    {
+     "cue": "infrastructure",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/presidential_palace_of_vietn.jpg",
+     "caption": "Colonial building",
+     "sub": "Archive",
+     "move": "right"
+    },
+    {
+     "cue": "culture",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/partizanske4.jpg",
+     "caption": "Old town view",
+     "sub": "Historical photo",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/empirefrench.jpg",
+   "caption": "Global colonial empire",
+   "sub": "Historical map",
+   "move": "left",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "Duniya ke kai deshon mein French empire ne aisi hi policies apnayai thi. Africa se lekar Asia tak, colonial rule ka matlab hi tha alag karna aur control karna. Pondicherry mein yeh grand canal iska sabse bada saboot ban gaya. Lekin samay ke sath sab kuch badalna hi tha.",
+   "shots": [
+    {
+     "cue": "asia",
+     "type": "map",
+     "focus": [
+      "India",
+      "Vietnam"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FRENCH COLONIES"
+    },
+    {
+     "cue": "canal",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/map_of_cochin.jpg",
+     "caption": "Coastal canal area",
+     "sub": "Archive",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LEGACY TODAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/laguerreamadagascar.jpg",
+   "caption": "Puducherry today",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Modern view",
+   "date": "TODAY",
+   "narration": "Aaj jab aap Puducherry ki galiyon mein chalte hain, toh woh canal shayad ab pehle jaisa nahi raha. Lekin uska asar aaj bhi saaf dikhta hai. Ek taraf French cafes hain, toh dusri taraf Tamil temples aur traditional houses. Dono ek doosre ke itne kareeb hain, par unke beech ka itihas aaj bhi zinda hai.",
+   "shots": [
+    {
+     "cue": "puducherry",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUDUCHERRY TODAY"
+    },
+    {
+     "cue": "itihas",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/prise_de_saigon_18_fevrier_1.jpg",
+     "caption": "Modern street plan",
+     "move": "in",
+     "sub": "Archive"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/1751_map_of_india_from_histo.jpg",
+   "caption": "Historical map finale",
+   "sub": "Polo Hindi series",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "TODAY",
+   "narration": "Yahi toh is shehar ki khasiyat hai. Ek aisi kahani jo sirf ek canal par khatam nahi hoti. Aur hamari yeh series abhi shuru hui hai. Agli video mein hum Puducherry ke kuch aur ankahe raaz kholenge. Main hoon Meera, yeh tha Polo Hindi — subscribe kijiye ek nayi kahani ke liye, aur milte hain agle map par!",
+   "shots": [
+    {
+     "cue": "series",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUDUCHERRY SERIES"
+    },
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/european_settlements_in_indi.jpg",
+     "caption": "Map of settlements",
+     "sub": "Polo Hindi",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN ARCHIVES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/french_empire_1919_1939.jpg",
+   "caption": "Colonial archive map",
+   "sub": "French Empire",
+   "move": "out",
+   "date": "19TH CENTURY",
+   "narration": "Lekin rukiye, kahani yahan khatam nahi hoti. Jab hum purane archives kholte hain, toh ek aur sach samne aata hai. French East India Company ka sirf trade par dhyan nahi tha. Unhe ek aisa control chahiye tha jahan har nagrik ka record ho. Sochein zara, ek chote se shehar mein itna bada bureaucracy kaise chalta tha?",
+   "shots": [
+    {
+     "cue": "archives",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COLONIAL ARCHIVES"
+    },
+    {
+     "cue": "control",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/arrival_of_marshal_randon_in.jpg",
+     "caption": "Colonial administration",
+     "sub": "19th Century archive",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/scramble_for_africa_1880_191.jpg",
+   "caption": "Territorial mapping",
+   "sub": "Colonial strategy",
+   "move": "left",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "Pondicherry ke town planning mein har ek gali ki maping ki gayi thi. Kitne log ek ghar mein rahenge, kiska dukan kahan hoga, sab tay tha. White Town mein wide roads thi jisse military movement asan ho sake. Par Black Town ki galiyan sankri thi. Kya yeh sirf planning thi ya koi gehri rantiiti?",
+   "shots": [
+    {
+     "cue": "rahenge",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/prise_de_saigon_18_fevrier_1.jpg",
+     "caption": "Colonial outpost",
+     "sub": "Archive record",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "rantiiti",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STREET LAYOUT"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VOICES FROM THE PAST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/abd_el_kader_and_napoleon_ii.jpg",
+   "caption": "Historical resistance archive",
+   "sub": "Colonial era",
+   "move": "in",
+   "old": true,
+   "date": "EARLY 20TH CENTURY",
+   "narration": "Wahan ke sthaniye logon ne is bhedbhav ke khilaf chupchap baithna pasand nahi kiya. Dheere dheere, local intellectuals aur freedom fighters ne French policies par sawal uthane shuru kiye. Sochye zara, jab ek videshi sarkar aapke ghar ki planning bhi tay kare, toh gussa kitna bada hoga?",
+   "shots": [
+    {
+     "cue": "logon",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/french_colonial_infantry_mar.jpg",
+     "caption": "Colonial troops",
+     "sub": "Historical archive",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "gussa",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LOCAL RESISTANCE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CHANGING TIDES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/dien_bien_phu_1954_french_pr.jpg",
+   "caption": "End of colonial rule",
+   "sub": "1954 archive",
+   "move": "right",
+   "date": "1954 AND BEYOND",
+   "narration": "French rule in Pondicherry ended when it was transferred to India. Pondicherry Bharat ka hissa ban gaya. Lekin woh grand canal aur shehar ki yeh alag-alag tasveer aaj bhi waisi hi hai. Yeh canal sirf paani ka rasta nahi tha, yeh ek poore itihas ki lakeer thi jo aaj bhi dikhti hai.",
+   "shots": [
+    {
+     "cue": "grand",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUDUCHERRY LIBERATION"
+    },
+    {
+     "cue": "lakeer",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/le_prince_de_joinville_sur_l.jpg",
+     "caption": "Colonial era scene",
+     "sub": "Archive photo",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ULTIMATE QUESTION ANSWERED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/hh_neuer_wall_dezember_2012.jpg",
+   "caption": "Modern street view",
+   "sub": "Puducherry today",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "Toh sawal yeh tha — kya yeh grand canal sirf ek drainage system tha ya ek samajik deewar? Jawab saaf hai. Yeh dono tha. Shuruat paani nikalne se hui thi, par isne ek aisi urban boundary bana di jisne sadiyon tak do alag samaj ko alag rakha. Aur aaj yahi shehar apni vividhta ke liye duniya bhar mein jana jata hai.",
+   "shots": [
+    {
+     "cue": "jawab",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FINAL ANSWER"
+    },
+    {
+     "cue": "vividhta",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/vichy_france_map.jpg",
+     "caption": "Historical map context",
+     "sub": "Archive",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL VERDICT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/1767_colonies_fran_ois_12_di.jpg",
+   "caption": "Colonial coin and artifacts",
+   "sub": "Historical archive",
+   "move": "left",
+   "old": true,
+   "date": "TODAY",
+   "narration": "Aapko kya lagta hai? Kya aisi colonial planning ne shehar ko behtar banaya ya unmein dooriyan paida kiin? Humein comments mein zaroor bataiye. Main hoon Meera, aur aap dekh rahe the Polo Hindi. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    },
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/french_expeditionary_corps_l.jpg",
+     "caption": "Final settlement map",
+     "move": "in",
+     "sub": "Polo Hindi Finale"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FORGOTTEN TRADE ROUTES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/martinique_1809.jpg",
+   "caption": "Coastal trade map",
+   "move": "in",
+   "sub": "18th Century",
+   "date": "18TH CENTURY",
+   "narration": "Kewal canal aur ghar hi nahi, is shehar ke piche ek poora economic network tha. French East India Company ka maksad sirf yahan rehna nahi tha, balki Asia aur Europe ke beech trade ko dominate karna tha. Sochein zara, itni door se aakar ek naye ilake mein business chalana kitna mushkil raha hoga?",
+   "shots": [
+    {
+     "cue": "network",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRADE ROUTES"
+    },
+    {
+     "cue": "business",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/martinique_1809.jpg",
+     "caption": "Colonial shipping",
+     "sub": "Archive record",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/attack_on_goree_29_december.jpg",
+   "caption": "Port trade view",
+   "sub": "Colonial archive",
+   "move": "right",
+   "old": true,
+   "date": "18TH CENTURY",
+   "narration": "Pondicherry ke is grand canal ke zariye goods ko harbor tak laya jata tha. Cotton, spices, aur textile ka bada business hota tha. Lekin is vyapar ka fayda kisko milta tha? Zyadatar munafa seedhe France jata tha, jabki local laborers ko bahut kam mazdoori milti thi. Kya yeh trade fair tha?",
+   "shots": [
+    {
+     "cue": "goods",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/reception_of_siamese_ambassa.jpg",
+     "caption": "Trade meeting",
+     "sub": "Archive",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "munafa",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ECONOMIC DRAIN"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ARCHITECTURE OF POWER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/le_petit_journal_au_maroc_la.jpg",
+   "caption": "Colonial architecture style",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Archive view",
+   "date": "19TH CENTURY",
+   "narration": "Shehar ki banawat mein ek gehra sandesh chhupa tha. French quarter ki imaratein badi aur khuli thi, jo unke shasan aur shakti ko dikhati thi. Vahin Tamil quarter ke ghar aapas mein jude hue the, jo samajik ekta ka prateek the. Sochein zara, ek eent aur patthar bhi kya bhasha bol sakte hain?",
+   "shots": [
+    {
+     "cue": "imarat",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/presidential_palace_of_vietn.jpg",
+     "caption": "Administrative building",
+     "sub": "Archive",
+     "move": "right"
+    },
+    {
+     "cue": "ekta",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TOWN PLANNING"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/laguerreamadagascar.jpg",
+   "caption": "Detailed town map",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Colonial archive",
+   "date": "19TH CENTURY",
+   "narration": "Har building ka design is tarah tai kiya gaya tha ki hawa aur roshni ka poora dhyan rahe. Lekin yeh suvidhaen sabhi ke liye barabar nahi thi. White Town mein paani aur safai ki behtar vyavastha thi, jabki Black Town ko apne hal par chhod diya gaya tha. Is bhedbhav ka sach aaj bhi wahan dikhta hai.",
+   "shots": [
+    {
+     "cue": "design",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/colonies_of_the_second_frenc.jpg",
+     "caption": "Urban grid plan",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Archive"
+    },
+    {
+     "cue": "sach",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "URBAN DIVIDE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BLUEPRINT REVEALED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/partizanske4.jpg",
+   "caption": "Puducherry canal view",
+   "move": "out",
+   "sub": "Modern Puducherry",
+   "date": "TODAY",
+   "narration": "Toh asli sach kya hai? Kya yeh grand canal aur planning sirf ek accidental design thi ya ek sochhi-samjhi rantiiti? Jawab bilkul saaf hai. Yeh ek colonial control ka shandar par nirdai namuna tha, jisne ek hi shehar ko hamesha ke liye do hisso mein baant diya.",
+   "shots": [
+    {
+     "cue": "sach",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUDUCHERRY MAP"
+    },
+    {
+     "cue": "namuna",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/arrival_of_marshal_randon_in.jpg",
+     "caption": "Historical map",
+     "move": "out",
+     "sub": "Archive"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL ANSWER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261213r58/hh_neuer_wall_dezember_2012.jpg",
+   "caption": "Modern street view",
+   "sub": "Puducherry today",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "Aaj humne dekha ki kaise ek grand canal ne Pondicherry ki kismat aur shakal dono badal di. Aapko kya lagta hai, kya aisi planning se shehar behtar bante hain ya dooriyan badhti hain? Humein comments mein zaroor batayiyega. Main hoon Meera, aur aap dekh rahe the Polo Hindi. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "aisi",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FINAL THOUGHT"
+    },
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261213r58/abd_el_kader_and_napoleon_ii.jpg",
+     "caption": "Settlement archive",
+     "move": "out",
+     "sub": "Polo Hindi"
+    }
+   ]
+  }
+ ]
+}

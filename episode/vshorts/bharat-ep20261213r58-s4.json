@@ -1,0 +1,45 @@
+{
+ "title": "PUDUCHERRY SECRETS / UNSEEN HISTORY",
+ "shortTitle": [
+  "PUDUCHERRY SECRETS",
+  "UNSEEN HISTORY"
+ ],
+ "localVoice": "sarvam:priya",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r58/1751_map_of_india_from_histo.jpg",
+   "caption": "Historical map",
+   "sub": "",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "Puducherry sirf ek tourist spot nahi hai, yeh colonial history ka ek zinda gawah hai.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261213r58/colonies_of_the_second_frenc.jpg",
+   "caption": "Colonial view",
+   "sub": "",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "narration": "Grand canal ke dono taraf ki sanskriti aaj bhi alag pehchan rakhti hai.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Subscribe Now",
+   "narration": "Agli kahani ke liye subscribe karein!",
+   "shots": [],
+   "bg": "images/bharat-ep20261213r58/levittown_houses_loc_gsc_5a2.jpg"
+  }
+ ]
+}
