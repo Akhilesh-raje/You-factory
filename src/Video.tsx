@@ -58,7 +58,7 @@ const ShotView: React.FC<{ s: ResolvedShot; idx: string; first: boolean }> = ({ 
       {s.type === "map" && <MapScene {...(p as any)} />}
       {s.type === "room" && <RoomScene {...(p as any)} />}
       {s.type === "info" && <InfoScene {...p} />}
-      {s.type === "image" && <ImageScene {...p} />}
+      {s.type === "image" && <ImageScene {...p} onError={() => {}} />}
       {s.type === "questions" && <QuestionsScene {...p} />}
       {s.type === "quote" && <QuoteScene {...p} />}
       {s.type === "title" && <TitleCard text={s.text} />}
