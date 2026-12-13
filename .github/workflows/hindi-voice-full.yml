@@ -47,6 +47,7 @@ jobs:
       - name: Voice the whole episode (production engine)
         run: |
           START=$(date +%s)
+          set -o pipefail
           .venv-tts/bin/python scripts/tts_local.py "${{ inputs.episode }}" --voice chatterbox:hi 2>&1 | grep -vE "Sampling|it/s" | tail -60
           echo "WALL=$(( $(date +%s) - START ))" | tee -a "$GITHUB_ENV"
       - name: Preview (first ~2 min with the santoor score)

@@ -10,7 +10,7 @@ Word timings come straight from Kokoro. Output: public/audio/<name>/scene-N.mp3 
 Voices: bm_lewis, bm_george, bm_fable, bm_daniel (British male), am_michael, am_adam (US male),
 bf_emma, af_heart (female). Pin a choice with "localVoice" / "localSpeed" in the script JSON.
 """
-import argparse, json, os, re, subprocess, pathlib
+import argparse, json, os, re, subprocess, pathlib, zlib
 import numpy as np
 import soundfile as sf
 # espeak-ng (used by Kokoro for unusual words) cannot read its data from a very long folder path (it resolves
@@ -55,7 +55,8 @@ if voice.startswith("sarvam:") and not SARVAM:
 CHATTER = voice.startswith("chatterbox:") and bool(os.environ.get("CHATTERBOX_PY"))
 if voice.startswith("chatterbox:") and not CHATTER:
     print("CHATTERBOX_PY not set - using the free Kokoro fallback voice", flush=True)
-KOKORO_VOICE = script.get("localVoiceFallback", "af_heart") if voice.startswith(("sarvam:", "chatterbox:")) else voice
+_fb_default = "hf_alpha" if str(script.get("languageCode", "")).startswith("hi") or voice.endswith(":hi") else "af_heart"
+KOKORO_VOICE = script.get("localVoiceFallback", _fb_default) if voice.startswith(("sarvam:", "chatterbox:")) else voice
 _pipe = None
 
 
@@ -268,8 +269,10 @@ if CHATTER:
 
 
 def cb_audio(spoken):
+    if not CHATTER:
+        return None
     f = CB_DIR / f"{cb_key(spoken)}.wav"
-    if not (CHATTER and f.exists()):
+    if not f.exists():
         return None
     wav, sr = sf.read(f, dtype="float32")
     if wav.ndim > 1:
