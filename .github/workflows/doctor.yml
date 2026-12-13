@@ -11,13 +11,13 @@ on:
       run_id: { description: "Failed run id to examine", required: true }
 
 permissions: { contents: write, pull-requests: write, issues: write, actions: write }
-concurrency: { group: doctor, cancel-in-progress: false }
+concurrency: { group: "doctor-${{ github.event.workflow_run.id || inputs.run_id }}", cancel-in-progress: false }
 
 jobs:
   doctor:
     if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'failure' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
@@ -30,8 +30,11 @@ jobs:
       - name: Diagnose and act
         run: |
           RUN=${{ github.event.workflow_run.id || inputs.run_id }}
+          # called from inside the failing run: wait until that run has fully finished (logs ready)
+          for i in $(seq 1 40); do [ "$(gh run view "$RUN" --json status --jq .status)" = completed ] && break; sleep 30; done
+          TITLE="${{ github.event.workflow_run.display_title }}"; [ -z "$TITLE" ] && TITLE=$(gh run view "$RUN" --json displayTitle --jq .displayTitle)
           # a run the doctor itself started is never retried again (no loops)
-          NORETRY=""; case "${{ github.event.workflow_run.display_title }}" in *"retry by doctor"*) NORETRY="--no-retry";; esac
+          NORETRY=""; case "$TITLE" in *"retry by doctor"*) NORETRY="--no-retry";; esac
           pip install -q pyyaml
           cd factory && python doctor.py "$RUN" $NORETRY
       - name: Save the doctor's notes

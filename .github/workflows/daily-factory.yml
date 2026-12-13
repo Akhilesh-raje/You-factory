@@ -260,3 +260,8 @@ jobs:
         if: always()
         run: gh workflow run engage.yml --ref main -f channel="$CHANNEL" || true
       # Failures are handled by .github/workflows/doctor.yml (diagnose, retry, fix PR, or an issue for you).
+      # Runs started by the heartbeat are started by GitHub's own token, and GitHub never fires
+      # "workflow_run" events for those - so a failure calls the doctor itself (dispatch is allowed).
+      - name: Call the doctor on failure
+        if: failure()
+        run: gh workflow run doctor.yml --ref main -f run_id="${{ github.run_id }}" || true
