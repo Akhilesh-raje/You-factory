@@ -118,5 +118,13 @@
   "kind": "bug",
   "summary": "The check step failed because visual cues across all scenes referenced 'undefined.jpg' instead of valid image filenames. This indicates a bug in cue generation or episode building where image properties are undefined.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/32 - auto-merged and re-ran"
+ },
+ {
+  "run": "49138297225",
+  "date": "2026-12-13 17:24",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The validation check failed because visual assets are missing, resulting in 'missing image undefined.jpg' errors during the build process.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/33 - auto-merged and re-ran"
  }
 ]
