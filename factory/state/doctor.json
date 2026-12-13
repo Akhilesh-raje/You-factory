@@ -126,5 +126,13 @@
   "kind": "bug",
   "summary": "The validation check failed because visual assets are missing, resulting in 'missing image undefined.jpg' errors during the build process.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/33 - auto-merged and re-ran"
+ },
+ {
+  "run": "49136742334",
+  "date": "2026-12-13 17:37",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The workflow failed because the free-tier daily rate limits and quota limits were exceeded across multiple AI models (Gemini JSON parsing errors and OpenRouter rate limit 'free-models-per-day' errors) during the episode writing step.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
