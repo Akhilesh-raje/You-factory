@@ -19,8 +19,7 @@ export function resolveShots(scene: any): ResolvedShot[] {
   const starts = list.map((s, i) => (i === 0 ? 0 : s.at ?? cueTime(words, s.cue, NaN)));
   const out: ResolvedShot[] = [];
   list.forEach((s, i) => {
-    const start = starts[i];
-    if (isNaN(start)) return; // unknown cue: skipped (the checker reports it)
+    const start = isNaN(starts[i]) ? (i === 0 ? 0 : out[i - 1]?.end ?? 0) : starts[i];
     const next = starts.slice(i + 1).find((x) => !isNaN(x) && x > start);
     const end = next ?? duration;
     // words re-based to the shot's own clock, so cues inside the shot (bubbles, labels) still line up
