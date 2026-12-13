@@ -1,0 +1,60 @@
+{
+ "title": "FLAMING PIGS / VS ELEPHANTS",
+ "shortTitle": [
+  "FLAMING PIGS",
+  "VS ELEPHANTS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r84/death_of_eleazer.jpg",
+   "caption": "Siege engraving",
+   "sub": "266 BC",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "At the siege of Megara in 266 BC, defenders doused pigs in crude oil, set them on fire, and drove them toward war elephants!",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "5,000 kg",
+   "label": "Elephant Weight",
+   "narration": "The massive five-ton elephants bolted in absolute terror from the flaming, squealing animals.",
+   "shots": [],
+   "bg": "images/ep20261213r84/thure_de_thulstrup_l_prang_a.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r84/schlacht_bei_zama_gem_lde_h.jpg",
+   "caption": "Elephant panic",
+   "sub": "Antiquity",
+   "move": "out",
+   "narration": "Panicked by the pigs, the elephants stampeded and trampled great numbers of their own Macedonian soldiers to death.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Greece"
+   ],
+   "highlight": [
+    "Greece"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "MEGARA",
+   "narration": "Want the full story of history's strangest tactical weapons? Check out the main video on Polo!",
+   "shots": [],
+   "bg": "images/ep20261213r84/hannibal_traverse_le_rh_ne_h.jpg"
+  }
+ ]
+}
