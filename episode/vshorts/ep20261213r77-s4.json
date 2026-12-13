@@ -1,0 +1,52 @@
+{
+ "title": "BORN FREE / AND EQUAL",
+ "shortTitle": [
+  "BORN FREE",
+  "AND EQUAL"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r77/letter_from_e_k_burlew_depar.jpg",
+   "caption": "Department letter",
+   "sub": "1941",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Ansel Adams published his Manzanar photographs in a book titled Born Free and Equal.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r77/ansel_adams_manzanar_corpora.jpg",
+   "caption": "Corporal Jimmie Shohara",
+   "sub": "1943",
+   "move": "left",
+   "fit": "contain",
+   "narration": "It was an outspoken defense of the loyal Japanese Americans imprisoned by the government.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "United States of America"
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "WASHINGTON D.C.",
+   "narration": "Not everyone in Washington was happy with his sympathetic portrayal of the internees.",
+   "shots": [],
+   "bg": "images/ep20261213r77/baton_practice_manzanar_adam.jpg"
+  }
+ ]
+}
