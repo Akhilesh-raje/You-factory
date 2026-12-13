@@ -1,0 +1,53 @@
+{
+ "title": "HIS NOSE WAS BROKE / BY AN EARTHQUAKE",
+ "shortTitle": [
+  "HIS NOSE WAS BROKE",
+  "BY AN EARTHQUAKE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r51/ansel_adams_and_camera.jpg",
+   "caption": "Crooked nose profile",
+   "sub": "Lifelong scar",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Ansel Adams carried a crooked, scarred nose his whole life because of the 1906 San Francisco earthquake.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada",
+    "Mexico"
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SAN FRANCISCO 1906",
+   "narration": "He survived the first massive shock without a scratch, but three hours later, a violent aftershock hurled the four-year-old face-first into a brick garden wall.",
+   "shots": [],
+   "bg": "images/ep20261213r51/half_dome_with_eastern_yosem.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r51/ansel_adams_monolith_the_fac.jpg",
+   "caption": "Half Dome",
+   "sub": "Yosemite landmark",
+   "move": "out",
+   "fit": "contain",
+   "narration": "It forced him to mouth-breathe forever, but it didn't stop him from climbing the High Sierra. Catch the full story on Polo.",
+   "shots": []
+  }
+ ]
+}
