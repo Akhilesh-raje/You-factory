@@ -40,9 +40,31 @@ for ln in lines:
         i = best[0]
         placed.append({"text": ln["text"], "start": words[i]["start"], "i": i})
         pos = i + max(1, len(ln["key"]) - 1)
+# lines the ear missed: spread them between the heard neighbours, by word count
+by_text = {}
+for p in placed:
+    by_text.setdefault(p["text"], []).append(p)
+full, j = [], 0
+for ln in lines:
+    if j < len(placed) and placed[j]["text"] == ln["text"]:
+        full.append(dict(placed[j])); j += 1
+    else:
+        full.append({"text": ln["text"], "start": None, "i": None})
+starts = [f["start"] for f in full]
+for k, f in enumerate(full):
+    if f["start"] is None:
+        a = next((q for q in range(k - 1, -1, -1) if starts[q] is not None), None)
+        b = next((q for q in range(k + 1, len(full)) if starts[q] is not None), None)
+        t_a = starts[a] if a is not None else 0.5
+        t_b = starts[b] if b is not None else dur - 2
+        n_a = a if a is not None else -1
+        n_b = b if b is not None else len(full)
+        f["start"] = round(t_a + (t_b - t_a) * (k - n_a) / (n_b - n_a), 2)
+        f["i"] = None
+placed = full
 for k, p in enumerate(placed):
     nxt = placed[k + 1]["start"] if k + 1 < len(placed) else dur
-    last_word_end = words[min(len(words) - 1, p["i"] + 12)]["end"]
+    last_word_end = words[min(len(words) - 1, p["i"] + 12)]["end"] if p["i"] is not None and words else nxt
     p["end"] = round(min(nxt - 0.05, max(p["start"] + 1.2, min(last_word_end, nxt))), 2)
     p.pop("i")
 print(f"{len(placed)}/{len(lines)} lyric lines placed")

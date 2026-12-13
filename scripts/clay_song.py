@@ -58,7 +58,8 @@ def beat_at(t):
 
 
 # ---------------------------------------------------------------- extra clay cast
-ant_root = empty("ant_root", (4.2, 0.6, 0))
+ant_root = empty("ant_root", (3.3, -0.75, 0))
+ant_root.scale = (1.5, 1.5, 1.5)
 for k, (x, r) in enumerate(((-0.22, 0.11), (0, 0.09), (0.2, 0.12))):
     sphere("antb", (x, 0, 0.16), r, (1.1, 0.9, 0.9), "#5a3418", ant_root)
 for k in range(3):
@@ -67,19 +68,19 @@ for k in range(3):
 for s_ in (1, -1):
     sphere("anteye", (0.3, 0.05 * s_, 0.2), 0.03, (1, 1, 1), "#ffffff", ant_root, gloss=True)
     capsule("antenna", (0.27, 0.04 * s_, 0.36), 0.12, 0.012, "#3a2210", ant_root)
-gator = empty("gator_root", (-2.7, 0.9, 0))
-sphere("gbody", (0, 0, 0.2), 0.32, (2.1, 0.8, 0.55), "#4caf50", gator)
+gator = empty("gator_root", (-2.55, -0.25, 0))
+sphere("gbody", (0, 0, 0.28), 0.34, (1.9, 0.95, 0.8), "#4caf50", gator)
 sphere("gtail", (-0.75, 0, 0.14), 0.2, (1.8, 0.6, 0.45), "#46a346", gator)
-jaw_top = empty("jaw_top", (0.6, 0, 0.25), gator)
+jaw_top = empty("jaw_top", (0.6, 0, 0.36), gator)
 sphere("snout", (0.3, 0, 0.02), 0.2, (1.9, 0.75, 0.38), "#5cbf5c", jaw_top)
 for s_ in (1, -1):
     sphere("geye", (0.0, 0.13 * s_, 0.14), 0.07, (1, 1, 1), "#ffffff", jaw_top)
     sphere("gpupil", (0.04, 0.15 * s_, 0.16), 0.035, (1, 1, 1), "#1d1a1a", jaw_top, gloss=True)
-jaw_bot = empty("jaw_bot", (0.6, 0, 0.18), gator)
+jaw_bot = empty("jaw_bot", (0.6, 0, 0.27), gator)
 sphere("jaw", (0.28, 0, -0.03), 0.17, (1.9, 0.7, 0.3), "#3f9a3f", jaw_bot)
 for k in range(5):
-    sphere("bump", (-0.45 + 0.2 * k, 0, 0.36), 0.05, (1, 1, 0.8), "#3c8f3c", gator)
-gator.rotation_euler = (0, 0, 0.25)
+    sphere("bump", (-0.45 + 0.2 * k, 0, 0.53), 0.055, (1, 1, 0.8), "#3c8f3c", gator)
+gator.rotation_euler = (0, 0, -0.35)
 confetti = []
 for k in range(70):
     c = sphere("confetti", (random.uniform(-3.5, 3.5), random.uniform(-0.6, 1.6), 5), random.uniform(0.04, 0.07), (1, 1, 0.35),
@@ -201,7 +202,7 @@ def pose(frame):
         leaf_root.scale = (max(0.001, min(1, ap)),) * 3
         # ant marches in and keeps stepping on the beat
         a_in = min(1, max(0, (t - T_ANT) / 1.6))
-        ant_root.location = (4.4 - 1.2 * a_in, 0.75, 0.03 * abs(math.sin(math.pi * (bi + u))) if t > T_ANT else -5)
+        ant_root.location = (3.3 - 1.45 * a_in, -0.75, 0.03 * abs(math.sin(math.pi * (bi + u))) if t > T_ANT else -5)
         ant_root.rotation_euler = (0, 0, math.pi + 0.08 * math.sin(math.pi * (bi + u)))
         # alligator rises from the ground, snaps on "chomp"
         g_in = min(1, max(0, (t - T_GATOR) / 0.6))
