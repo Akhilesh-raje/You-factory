@@ -1,0 +1,45 @@
+{
+ "title": "WHO NAMED IT? / ADAM'S BRIDGE SECRET",
+ "shortTitle": [
+  "WHO NAMED IT?",
+  "ADAM'S BRIDGE SECRET"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r46/map_of_the_indian_ocean_and.jpg",
+   "caption": "Early marine map",
+   "sub": "Indian Ocean",
+   "move": "in",
+   "old": true,
+   "narration": "Why is an ancient Indian causeway named after a biblical figure?",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r46/iss006_e_43707_view_of_india.jpg",
+   "caption": "Adam's Bridge corridor",
+   "sub": "ISS photography",
+   "move": "left",
+   "narration": "Around the year 1030, Persian scholar Al-Biruni recorded Islamic traditions that Adam landed on a mountain peak in Sri Lanka after his fall from Eden.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r46/adamsbridge02_nasa.jpg",
+   "caption": "NASA astronaut view",
+   "sub": "Adam's Bridge shoals",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Believers held that Adam walked across these very shoals to reach India, prompting cartographers to label it Adam's Bridge. Head to Polo for the full breakdown.",
+   "shots": []
+  }
+ ]
+}

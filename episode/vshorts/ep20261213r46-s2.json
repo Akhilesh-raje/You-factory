@@ -1,0 +1,42 @@
+{
+ "title": "ICE AGE HIGHWAY / DRY OCEAN FLOOR",
+ "shortTitle": [
+  "ICE AGE HIGHWAY",
+  "DRY OCEAN FLOOR"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r46/rama_s_bridge.jpg",
+   "caption": "Palk Strait shoals",
+   "sub": "Satellite image",
+   "move": "in",
+   "narration": "Twenty thousand years ago, the ocean between India and Sri Lanka completely disappeared.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "120 m",
+   "label": "Sea Level Drop",
+   "narration": "During the Last Glacial Period, global sea levels dropped by 120 meters. Because the Palk Strait is only 35 meters deep, it became an open, dry highway.",
+   "shots": [],
+   "bg": "images/ep20261213r46/ancient_temple_naranag_jammu.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r46/iss_58_south_india_and_sri_l.jpg",
+   "caption": "Reefs seen from ISS",
+   "sub": "Orbital view",
+   "move": "out",
+   "narration": "Rising seas swallowed it seven thousand years ago, but 103 coral reefs still remain. Watch the full deep dive on Polo.",
+   "shots": []
+  }
+ ]
+}

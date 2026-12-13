@@ -1,0 +1,54 @@
+{
+ "title": "WALKED TO SRI LANK / THE 1480 CYCLONE",
+ "shortTitle": [
+  "WALKED TO SRI LANK",
+  "THE 1480 CYCLONE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r46/adams_bridge_aerial.jpg",
+   "caption": "Submerged limestone shoals",
+   "sub": "Palk Strait",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Temple records say you could literally walk from India to Sri Lanka until a single storm destroyed the path.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r46/meenakshi_temple_madurai_tam.jpg",
+   "caption": "Temple heritage",
+   "sub": "Tamil Nadu",
+   "move": "left",
+   "fit": "contain",
+   "narration": "Some Ramanathaswamy Temple records suggest that violent storms broke the link that bridged this in the past in 1480.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Sri Lanka"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "THE BROKEN BRIDGE",
+   "narration": "Today, it sits three feet below the surface. Catch the full story of this thirty-mile wonder on Polo.",
+   "shots": [],
+   "bg": "images/ep20261213r46/ancient_temple_naranag_jammu.jpg"
+  }
+ ]
+}

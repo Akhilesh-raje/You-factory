@@ -1,0 +1,1118 @@
+{
+ "title": "Why Can You WALK Between India and Sri Lanka?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/adams_bridge_aerial.jpg",
+   "caption": "Aerial view of shoals",
+   "sub": "Palk Strait",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "Right between the coast of southern India and the island of Sri Lanka, you can step out of a boat into the middle of the sea—and stand in water that only reaches your waist. I'm Maya, welcome to Polo, and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "boat",
+     "type": "image",
+     "src": "images/ep20261213r46/adam_s_bridge_india_sri_lank.jpg",
+     "caption": "Limestone shoals from space",
+     "sub": "India-Sri Lanka divide",
+     "move": "left"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India",
+      "Sri Lanka"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PALK STRAIT CORRIDOR"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/rama_s_bridge.jpg",
+   "caption": "Satellite view of the bridge",
+   "sub": "Landsat composite",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "This underwater ridge spans roughly thirty miles across the Palk Strait. It separates the calm waters of Palk Bay from the Gulf of Mannar. In many places, the water over these limestone shoals is less than three feet deep.",
+   "shots": [
+    {
+     "cue": "separates",
+     "type": "image",
+     "src": "images/ep20261213r46/palk_bay_bathymetry.jpg",
+     "caption": "Bathymetry of Palk Bay",
+     "sub": "Hydrographic chart",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "limestone",
+     "type": "image",
+     "src": "images/ep20261213r46/iss_58_south_india_and_sri_l.jpg",
+     "caption": "Orbital view from ISS",
+     "sub": "Southern India and Sri Lanka",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka",
+    "Maldives"
+   ],
+   "highlight": [
+    "Sri Lanka"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SHIPPING DETOUR ROUTE",
+   "date": "PRESENT DAY",
+   "narration": "Large cargo vessels sailing between India's western and eastern ports cannot pass through here at all. They are forced to take a detour around the entire island of Sri Lanka. But if boats cannot cross, could humans ever just walk across it?",
+   "shots": [
+    {
+     "cue": "detour",
+     "type": "image",
+     "src": "images/ep20261213r46/map_of_the_indian_ocean_and.jpg",
+     "caption": "Historical maritime route",
+     "sub": "1728 Ottoman map",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "walk",
+     "type": "image",
+     "src": "images/ep20261213r46/adamsbridge02_nasa.jpg",
+     "caption": "Space Shuttle Endeavour view",
+     "sub": "NASA STS-59",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE STORM OF 1480",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/meenakshi_temple_madurai_tam.jpg",
+   "caption": "Temple heritage architecture",
+   "sub": "Tamil Nadu, India",
+   "move": "left",
+   "fit": "contain",
+   "date": "1480",
+   "narration": "Old records from the famous Ramanathaswamy Temple claim that up until the late fifteenth century, you actually could walk across. The bridge sat entirely above the waves, connecting India's Pamban Island directly to Mannar Island in Sri Lanka.",
+   "shots": [
+    {
+     "cue": "above",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PAMBAN TO MANNAR"
+    },
+    {
+     "cue": "mannar",
+     "type": "image",
+     "src": "images/ep20261213r46/iss006_e_23697_view_of_india.jpg",
+     "caption": "Strait viewed from orbit",
+     "sub": "ISS Expedition 6",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/waves_in_pacifica_1.jpg",
+   "caption": "Violent storm waters",
+   "sub": "Ocean swell demonstration",
+   "move": "in",
+   "date": "1480",
+   "narration": "Then, according to some Ramanathaswamy Temple records, violent storms broke the link in the year 1480. Violent storm surges breached the exposed land bar, cutting deep channels into the sand. The continuous walking path was broken forever—or was it?",
+   "shots": [
+    {
+     "cue": "breached",
+     "type": "image",
+     "src": "images/ep20261213r46/palk_bay_bathymetry.jpg",
+     "caption": "Shallow break points",
+     "sub": "Palk Strait survey",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "broken",
+     "type": "image",
+     "src": "images/ep20261213r46/adams_bridge_aerial.jpg",
+     "caption": "Broken chain of shoals",
+     "sub": "Aerial view looking west",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/iss006_e_31849_view_of_india.jpg",
+   "caption": "Regional topography from orbit",
+   "sub": "ISS Expedition 6",
+   "move": "right",
+   "date": "1480",
+   "narration": "Geologists wanted hard evidence, so they examined the sea floor beneath the shoals. What they uncovered went back way further than temple chronicles. Millions of years of natural tides had shifted sandbars, but the true story of this crossing began with ice.",
+   "shots": [
+    {
+     "cue": "uncovered",
+     "type": "image",
+     "src": "images/ep20261213r46/rama_s_bridge.jpg",
+     "caption": "Underwater sandstone ledges",
+     "sub": "Landsat 5 composite",
+     "move": "in"
+    },
+    {
+     "cue": "ice",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India",
+      "Sri Lanka"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUBMERGED CONTINENTAL SHELF"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ICE AGE HIGHWAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Sea Level Drop",
+   "items": [
+    {
+     "label": "Modern Depth",
+     "value": "0 m",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Ice Age Drop",
+     "value": "-120 m",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "7,000 BCE",
+   "narration": "During the Last Glacial Period, massive ice sheets locked up enormous volumes of Earth's water. Global sea levels plunged to about 120 meters below where they stand today. And that completely transformed the geography of southern Asia.",
+   "shots": [
+    {
+     "cue": "plunged",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka",
+      "Maldives",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "India",
+      "Sri Lanka"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT EXPOSED LANDMASS"
+    },
+    {
+     "cue": "geography",
+     "type": "image",
+     "src": "images/ep20261213r46/india_relief_location_map.jpg",
+     "caption": "Subcontinent topography",
+     "sub": "Relief mapping",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Sri Lanka"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DRY PALK CORRIDOR",
+   "date": "7,000 BCE",
+   "narration": "Because the Palk Strait only reaches a maximum depth of 35 meters, the entire water gap vanished. The strait was not an ocean—it was dry land. Wildlife and ancient humans could wander back and forth across the subcontinent into Sri Lanka without wetting their ankles.",
+   "shots": [
+    {
+     "cue": "vanished",
+     "type": "image",
+     "src": "images/ep20261213r46/ancient_indian_map.jpg",
+     "caption": "Early regional map",
+     "sub": "Archival cartography",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "wander",
+     "type": "image",
+     "src": "images/ep20261213r46/iss006_e_31850_view_of_india.jpg",
+     "caption": "Land bridge boundary",
+     "sub": "Space view of Palk Strait",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Palk Strait Timeline",
+   "sub": "Years Ago",
+   "items": [
+    {
+     "label": "Dry Land",
+     "value": 11700.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Submerged",
+     "value": 7000.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Re-emerged",
+     "value": 5000.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "7,000 BCE",
+   "narration": "Around seven thousand years ago, rising seas during the Holocene drowned the entire passage. But then, around five thousand years ago, local sea levels dropped again, and natural uplift pushed a chain of 103 coral patch reefs back toward the surface.",
+   "shots": [
+    {
+     "cue": "drowned",
+     "type": "image",
+     "src": "images/ep20261213r46/iss006_e_32345_view_of_india.jpg",
+     "caption": "Ocean flooding the strait",
+     "sub": "Orbital pass over Tamil Nadu",
+     "move": "left"
+    },
+    {
+     "cue": "coral",
+     "type": "image",
+     "src": "images/ep20261213r46/adam_s_bridge_india_sri_lank.jpg",
+     "caption": "Re-emergent reef chain",
+     "sub": "Limestone formations",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TWO NAMES, TWO FAITHS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/map_of_the_indian_ocean_and.jpg",
+   "caption": "Indian Ocean trade routes",
+   "sub": "Engraved in 1728",
+   "move": "right",
+   "old": true,
+   "date": "850–1030",
+   "narration": "Ancient cultures saw these bizarre emergent stones and wondered where they came from. In the ninth century, Persian writer Ibn Khordadbeh called the formation Set Bandhai, or Bridge of the Sea. Then, around 1030, the scholar Al-Biruni recorded a completely different tradition.",
+   "shots": [
+    {
+     "cue": "persian",
+     "type": "image",
+     "src": "images/ep20261213r46/iss006_e_32347_view_of_india.jpg",
+     "caption": "Southern tip of India",
+     "sub": "Expedition 6 imagery",
+     "move": "in"
+    },
+    {
+     "cue": "scholar",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "Sri Lanka"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ADAM'S PEAK TRADITION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/iss006_e_43707_view_of_india.jpg",
+   "caption": "Sri Lanka and the reef",
+   "sub": "Space Station survey",
+   "move": "out",
+   "date": "850–1030",
+   "narration": "According to early Islamic belief, when Adam fell from Paradise, he landed on a mountain peak in Sri Lanka. To cross over to mainland India, he walked across this shallow reef. European mapmakers embraced that legend, dubbing the formation Adam's Bridge.",
+   "shots": [
+    {
+     "cue": "peak",
+     "type": "image",
+     "src": "images/ep20261213r46/ancient_temple_naranag_jammu.jpg",
+     "caption": "Ancient holy sites",
+     "sub": "Historical pilgrimage",
+     "move": "right"
+    },
+    {
+     "cue": "mapmakers",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India",
+      "Sri Lanka"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAMED ADAM'S BRIDGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/battle_at_lanka_ramayana_uda.jpg",
+   "caption": "Battle at Lanka illustration",
+   "sub": "Sahib Din, Udaipur, 1649",
+   "move": "left",
+   "old": true,
+   "date": "850–1030",
+   "narration": "For millions of Hindus, however, the structure has a far more sacred name: Rama Setu. In the ancient Sanskrit epic Ramayana, Prince Rama's army of Vanaras builds a floating stone causeway across the ocean to rescue his kidnapped wife Sita from Ravana.",
+   "shots": [
+    {
+     "cue": "sacred",
+     "type": "image",
+     "src": "images/ep20261213r46/vintage_40_s_print_bharat_me.jpg",
+     "caption": "Bharat meets Rama print",
+     "sub": "1940s devotional art",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "floating",
+     "type": "image",
+     "src": "images/ep20261213r46/abd_al_rahim_the_ramayana_ta.jpg",
+     "caption": "Ramayana manuscript folio",
+     "sub": "Freer Ramayana collection",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/visvamitra_tells_a_story_ram.jpg",
+   "caption": "Rama reciting verses",
+   "sub": "Mughal era Ramayana",
+   "move": "in",
+   "old": true,
+   "date": "850–1030",
+   "narration": "Historians still debate the texts. The earliest verses of the Ramayana did not explicitly identify Ravana's kingdom with modern Sri Lanka, and medieval commentaries from the 1500s still argued they were distinct. But in popular belief, the connection became absolute.",
+   "shots": [
+    {
+     "cue": "verses",
+     "type": "image",
+     "src": "images/ep20261213r46/the_performance_an_abducted.jpg",
+     "caption": "Ramayana theatrical scene",
+     "sub": "Performance archival photo",
+     "move": "left"
+    },
+    {
+     "cue": "popular",
+     "type": "image",
+     "src": "images/ep20261213r46/the_death_of_kumbhakarna_ram.jpg",
+     "caption": "Ramayana epic battle",
+     "sub": "Historical painting",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BLASTING THE REEF",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/alternative_alignments.jpg",
+   "caption": "18th century naval routes",
+   "move": "in",
+   "sub": "British maritime surveys",
+   "date": "1823–1956",
+   "narration": "While believers saw a sacred bridge, colonial naval commanders saw an infuriating obstacle. Ever since the late 1700s, British surveyor James Rennell argued that engineers should dredge a navigation channel straight through the shoals.",
+   "shots": [
+    {
+     "cue": "obstacle",
+     "type": "image",
+     "src": "images/ep20261213r46/adamsbridge02_nasa.jpg",
+     "caption": "Shoals blocking navigation",
+     "sub": "Palk Strait satellite",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "channel",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PROPOSED NAVAL CHANNEL"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/ancient_indian_racetrack_at.jpg",
+   "caption": "Shallow water bathymetry",
+   "move": "in",
+   "sub": "Dangerous reef navigation",
+   "date": "1823–1956",
+   "narration": "In the 1820s, British officers began blasting rocks and dredging sandbars to open the passage. But the shifting sands relentlessly filled back in. Operations in 1837 surveyed every shoal, yet only tiny boats with the shallowest drafts could ever squeeze across.",
+   "shots": [
+    {
+     "cue": "blasting",
+     "type": "image",
+     "src": "images/ep20261213r46/waves_in_pacifica_1.jpg",
+     "caption": "Crashing surf over reefs",
+     "sub": "Palk Strait wave dynamics",
+     "move": "right"
+    },
+    {
+     "cue": "drafts",
+     "type": "image",
+     "src": "images/ep20261213r46/alternative_alignments.jpg",
+     "caption": "Dredging alignment sketches",
+     "sub": "Canal survey proposals",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/akagi_aichi_d3a_indian_ocean.jpg",
+   "caption": "Alternative canal routes",
+   "move": "in",
+   "sub": "Sethusamudram proposals",
+   "date": "1823–1956",
+   "narration": "Independent India established nine committees before independence and five more afterward to figure out a solution. By 1956, experts strongly advised the government not to cut through the shoals, recommending land-based canals across Rameswaram island instead.",
+   "shots": [
+    {
+     "cue": "solution",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAMESWARAM PASSAGE"
+    },
+    {
+     "cue": "canals",
+     "type": "image",
+     "src": "images/ep20261213r46/iss_58_south_india_and_sri_l.jpg",
+     "caption": "Pamban Island from orbit",
+     "sub": "Rameswaram region",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MILLION-DOLLAR STANDOFF",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Shipping Route Saved",
+   "items": [
+    {
+     "label": "Distance Cut",
+     "value": "400+ km",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Time Saved",
+     "value": "~30 hours",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2005–PRESENT",
+   "narration": "In 2005, the Indian government approved the multi-million dollar Sethusamudram Shipping Canal Project. By dredging a deep passage through Adam's Bridge near Dhanushkodi, cargo ships would save over 400 kilometers—and thirty hours of sailing time around Sri Lanka.",
+   "shots": [
+    {
+     "cue": "dredging",
+     "type": "image",
+     "src": "images/ep20261213r46/akagi_indian_ocean_5_april_1.jpg",
+     "caption": "Dredging path through shoals",
+     "move": "in",
+     "sub": "Sethusamudram alignment"
+    },
+    {
+     "cue": "cargo",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "Sri Lanka"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "400 KM DETOUR SAVED"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/shiva_as_the_lord_of_dance_l.jpg",
+   "caption": "Reef threatened by dredging",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Landsat composite",
+   "date": "2005–PRESENT",
+   "narration": "The backlash was immediate and intense. Major political parties and religious groups took to the streets to defend the site as Rama Setu. Opponents warned of environmental ruin, the loss of rare thorium deposits, and an increased risk of tsunami damage.",
+   "shots": [
+    {
+     "cue": "defend",
+     "type": "image",
+     "src": "images/ep20261213r46/vintage_40_s_print_bharat_me.jpg",
+     "caption": "Religious iconography",
+     "sub": "Devotional art of Rama",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "tsunami",
+     "type": "image",
+     "src": "images/ep20261213r46/rama_and_lakshmana_bound_ram.jpg",
+     "caption": "Natural marine barrier",
+     "move": "in",
+     "sub": "Shoals shielding coastlines"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/crossing_the_ganges_ramayana.jpg",
+   "caption": "NASA astronaut photograph",
+   "move": "in",
+   "sub": "STS-59 Earth observations",
+   "date": "2005–PRESENT",
+   "narration": "Then internet conspiracy theories exploded, claiming NASA satellite photos proved the bridge was artificial. NASA issued an official statement shooting the claim down, explaining that orbital photographs cannot date islands or prove human construction.",
+   "shots": [
+    {
+     "cue": "statement",
+     "type": "image",
+     "src": "images/ep20261213r46/nataraja_lord_of_the_dance_c.jpg",
+     "caption": "Orbital observation platform",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Canadarm2 on the ISS"
+    },
+    {
+     "cue": "human",
+     "type": "image",
+     "src": "images/ep20261213r46/clevelandart_1930_331.jpg",
+     "caption": "Natural limestone ridges",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Sandstone and reef beds"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/south_india_tamil_nadu_chola.jpg",
+   "caption": "103 patch reef formations",
+   "move": "in",
+   "fit": "contain",
+   "sub": "ISRO hydrographic data",
+   "date": "2005–PRESENT",
+   "narration": "In 2007, the Archaeological Survey of India stated to the Supreme Court that there was no historical evidence of human construction. India's Space Applications Centre confirmed the formation is composed of 103 natural patch reefs. Nature created this bridge, but humanity refuses to abandon it.",
+   "shots": [
+    {
+     "cue": "court",
+     "type": "image",
+     "src": "images/ep20261213r46/ancient_indian_map.jpg",
+     "caption": "Cartographic heritage",
+     "sub": "Subcontinent archives",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "humanity",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India",
+      "Sri Lanka"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PROPOSED PALK SEA BRIDGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/ramayana_burmese_version.jpg",
+   "caption": "Palk Strait crossing route",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Dhanushkodi to Talaimannar",
+   "date": "2005–PRESENT",
+   "narration": "Instead of blasting it away, leaders are now studying a proposed modern road and rail bridge crossing right over the shoals. If engineers actually build a highway across these waters, would you drive between India and Sri Lanka? Tell me in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "highway",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India",
+      "Sri Lanka"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FUTURE HIGHWAY CORRIDOR"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261213r46/iss006_e_43707_view_of_india.jpg",
+     "caption": "View of the strait from space",
+     "sub": "International Space Station",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE VANARA BUILDERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/abd_al_rahim_the_ramayana_ta.jpg",
+   "caption": "Carrying mountain peaks",
+   "sub": "Freer Ramayana manuscript",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "ANCIENT LEGENDS",
+   "narration": "Let's look closer at how the epic describes those miraculous stones. According to the Ramayana, Rama's army of forest-dwellers didn't just pile up dirt. They brought entire mountain peaks and giant boulders to span the ocean.",
+   "shots": [
+    {
+     "cue": "epic",
+     "type": "image",
+     "src": "images/ep20261213r46/ramayana_burmese_version.jpg",
+     "caption": "Demon king Ravana",
+     "sub": "Burmese Ramayana tradition",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "boulders",
+     "type": "image",
+     "src": "images/ep20261213r46/rama_and_lakshmana_bound_ram.jpg",
+     "caption": "Epic battlefield scene",
+     "sub": "Historical miniature painting",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RAILWAY LINK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/mettupalayam_heritage_railwa.jpg",
+   "caption": "Heritage railway bridge",
+   "sub": "South Indian rail history",
+   "move": "out",
+   "date": "1914–2025",
+   "narration": "Long before anyone planned a massive highway across the shoals, the British built the Pamban Bridge in 1914 to connect mainland India to Pamban Island. Trains ran right to the edge of Dhanushkodi, where passengers caught a ferry to Sri Lanka.",
+   "shots": [
+    {
+     "cue": "island",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PAMBAN ISLAND RAIL LINK"
+    },
+    {
+     "cue": "ferry",
+     "type": "image",
+     "src": "images/ep20261213r46/stone_house_government_museu.jpg",
+     "caption": "Colonial era architecture",
+     "sub": "Hill station heritage",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WALKING THE REEF",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Adam's Bridge Facts",
+   "sub": "Key Measurements",
+   "items": [
+    {
+     "label": "Length (km)",
+     "value": 48.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Patch Reefs",
+     "value": 103.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Max Depth (m)",
+     "value": 3.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "TODAY",
+   "narration": "So how did a 30-mile ridge of limestone shoals become one of the most disputed pieces of water on Earth? Nature forged it during the Ice Age, rising seas hid it, and coral reefs brought it back to the surface.",
+   "shots": [
+    {
+     "cue": "forged",
+     "type": "image",
+     "src": "images/ep20261213r46/ancient_indian_racetrack_at.jpg",
+     "caption": "Natural terrain features",
+     "sub": "Geological landscape",
+     "move": "out"
+    },
+    {
+     "cue": "surface",
+     "type": "image",
+     "src": "images/ep20261213r46/shiva_as_the_lord_of_dance_l.jpg",
+     "caption": "Chola dynasty bronzes",
+     "sub": "Tamil Nadu heritage",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NEXT CROSSING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/trivancore_anchal_post_box_k.jpg",
+   "caption": "Heritage post box",
+   "sub": "Kanyakumari, India",
+   "move": "in",
+   "fit": "contain",
+   "date": "FUTURE",
+   "narration": "Whether you see it as a geological marvel, an ancient divine bridge, or a modern transport bottleneck, the Palk Strait continues to capture our imagination. Would you walk across the middle of the sea if you had the chance? Tell me in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "bottleneck",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India",
+      "Sri Lanka"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PALK STRAIT CORRIDOR"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261213r46/rock_fort_heritage_structure.jpg",
+     "caption": "Rock fort heritage",
+     "sub": "Tiruchirappalli architecture",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CORAL FOUNDATION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Reef Composition",
+   "sub": "Survey Data",
+   "items": [
+    {
+     "label": "Patch Reefs",
+     "value": 103.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Length (km)",
+     "value": 48.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Max Depth (m)",
+     "value": 3.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "GEOLOGICAL ROOTS",
+   "narration": "Let's look closer at those 103 patch reefs that make up the bridge. The Space Applications Centre found they are not random piles of rubble. They grew atop hard sandstone ledges that formed when sea levels were stable.",
+   "shots": [
+    {
+     "cue": "rubble",
+     "type": "image",
+     "src": "images/ep20261213r46/clevelandart_1930_331.jpg",
+     "caption": "Chola period bronze art",
+     "sub": "Tamil Nadu heritage",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "stable",
+     "type": "image",
+     "src": "images/ep20261213r46/nataraja_statue_in_bronze_fr.jpg",
+     "caption": "Bronze Nataraja sculpture",
+     "sub": "Salar Jung Museum",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Sri Lanka"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CORAL FORMATION ZONES",
+   "date": "GEOLOGICAL ROOTS",
+   "narration": "As waves crashed from the north and south, sediment collected over the drowned bedrock. The result is a natural geological bridge born of ice ages and coral growth. But the human story of crossing it never stopped.",
+   "shots": [
+    {
+     "cue": "bedrock",
+     "type": "image",
+     "src": "images/ep20261213r46/south_india_tamil_nadu_chola.jpg",
+     "caption": "Sculptural heritage",
+     "sub": "Southern Indian art",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "stopped",
+     "type": "image",
+     "src": "images/ep20261213r46/nataraja_lord_of_the_dance_c.jpg",
+     "caption": "Lord of the Dance",
+     "sub": "Cleveland Museum of Art",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WALKING BETWEEN WORLDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Palk Strait Scale",
+   "items": [
+    {
+     "label": "Bridge Length",
+     "value": "48 km",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Shallow Water",
+     "value": "1-3 m",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "FINAL THOUGHTS",
+   "narration": "So how did a thirty-mile ridge of limestone shoals become one of the most contested waters on Earth? Nature shaped it during the Ice Age, rising oceans hid it, and millions of years of coral growth brought it back to the surface.",
+   "shots": [
+    {
+     "cue": "oceans",
+     "type": "image",
+     "src": "images/ep20261213r46/crossing_the_ganges_ramayana.jpg",
+     "caption": "Crossing sacred waters",
+     "sub": "Traditional miniature",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "surface",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India",
+      "Sri Lanka"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COMPLETE PALK CORRIDOR"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r46/meenakshi_temple_madurai_tam.jpg",
+   "caption": "Ancient temple gateway",
+   "sub": "Madurai heritage",
+   "move": "in",
+   "fit": "contain",
+   "date": "FINAL THOUGHTS",
+   "narration": "Whether you see it as a natural barrier of reefs, a sacred causeway built by an army of monkeys, or the future path of a modern highway, this narrow corridor links two worlds. Would you walk across the middle of the sea if you had the chance? Tell me in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "corridor",
+     "type": "image",
+     "src": "images/ep20261213r46/rock_fort_heritage_structure.jpg",
+     "caption": "Rock Fort heritage",
+     "sub": "Tiruchirappalli architecture",
+     "move": "left"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261213r46/trivancore_anchal_post_box_k.jpg",
+     "caption": "Heritage post box",
+     "sub": "Kanyakumari, India",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  }
+ ]
+}
