@@ -150,5 +150,13 @@
   "kind": "bug",
   "summary": "The build failed because the quality check detected 93 missing images and malformed filenames like 'undefined.jpg'. This indicates a logic error in the script that generates the episode's visual cues and asset names.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/35 - auto-merged and re-ran"
+ },
+ {
+  "run": "49143554128",
+  "date": "2026-12-13 18:04",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "transient",
+  "summary": "The pipeline failed during the 'check' step because generated image files were missing or undefined for multiple scenes. Retrying the pipeline or re-running asset generation should resolve the issue.",
+  "action": "re-ran the factory once"
  }
 ]
