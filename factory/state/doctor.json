@@ -174,5 +174,13 @@
   "kind": "bug",
   "summary": "The rendering and quality check step failed because scene image assets were not generated or correctly assigned, resulting in missing images (undefined.jpg) throughout the episode.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/36 - auto-merged and re-ran"
+ },
+ {
+  "run": "49144839681",
+  "date": "2026-12-13 18:30",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "OpenRouter's free daily quota was exhausted ('free-models-per-day' HTTP 429), leaving the script without viable fallback LLMs when Gemini returned malformed JSON.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
