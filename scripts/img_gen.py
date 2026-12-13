@@ -8,8 +8,7 @@ Standard library only.
 """
 import base64, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
-GEMINI_MODELS = ["gemini-2.5-flash-image", "gemini-2.5-flash-image-preview", "gemini-3-pro-image-preview",
-                 "gemini-2.0-flash-preview-image-generation", "gemini-2.0-flash-exp-image-generation"]
+GEMINI_MODELS = ["gemini-2.5-flash-image", "gemini-3.1-flash-image", "gemini-3.1-flash-image-preview", "gemini-3.1-flash-lite-image", "gemini-3-pro-image"]
 
 
 def _req(url, body=None, timeout=180, headers=None):
@@ -25,15 +24,15 @@ class ImageGen:
         self.key = os.environ.get("GEMINI_API_KEY", "")
         self.order = (["gemini"] if self.key else []) + ["pollinations"]
         self.gem_model = None
-        self.log = []
+        self.log = []; self.fails = {}
 
     def _gemini(self, prompt, out, seed):
         models = [self.gem_model] if self.gem_model else GEMINI_MODELS
-        last = None
+        last = None; errs = []
         for m in models:
             body = {"contents": [{"parts": [{"text": prompt}]}],
                     "generationConfig": {"responseModalities": ["IMAGE", "TEXT"], "imageConfig": {"aspectRatio": "9:16"}}}
-            for attempt in range(3):
+            for attempt in range(1):
                 try:
                     r = json.loads(_req(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent?key={self.key}", body))
                     for part in r["candidates"][0]["content"].get("parts", []):
@@ -45,13 +44,11 @@ class ImageGen:
                     last = f"{m}: no image in reply ({str(r)[:160]})"; break
                 except urllib.error.HTTPError as e:
                     msg = e.read().decode("utf-8", "replace")[:200]
-                    last = f"{m}: HTTP {e.code} {msg}"
-                    if e.code == 429 and attempt < 2:
-                        time.sleep(25); continue
+                    last = f"{m}: HTTP {e.code} {msg}"; errs.append(last[:110])
                     break
                 except Exception as e:  # noqa: BLE001
                     last = f"{m}: {e}"; break
-        raise RuntimeError(last or "gemini failed")
+        raise RuntimeError(" | ".join(errs) or last or "gemini failed")
 
     def _pollinations(self, prompt, out, seed):
         q = urllib.parse.quote(prompt[:900])
@@ -81,7 +78,10 @@ class ImageGen:
                 return used
             except Exception as e:  # noqa: BLE001
                 errs.append(f"{p}: {e}")
-                self.log.append(f"FAIL {p}: {str(e)[:220]}")
+                self.log.append(f"FAIL {p}: {str(e)[:400]}")
+                self.fails[p] = self.fails.get(p, 0) + 1
+                if self.fails[p] >= 2:
+                    self.order = [x for x in self.order if x != p] + [p]   # stop trying a provider that keeps failing first
         raise RuntimeError("; ".join(errs))
 
 
