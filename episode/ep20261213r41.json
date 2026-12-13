@@ -1,0 +1,985 @@
+{
+ "title": "Why Did 20,000 People HIDE in an Underground City?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/house_in_cappadocia_22.jpg",
+   "caption": "A stone village home",
+   "sub": "Cappadocia, Turkey",
+   "move": "in",
+   "date": "1963",
+   "narration": "In 1963, a resident of the area, while renovating his home, knocked through a basement wall and found a mysterious room behind it. I'm Maya, welcome to Polo—and this discovery honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "through",
+     "type": "map",
+     "focus": [
+      "Turkey",
+      "Syria",
+      "Cyprus"
+     ],
+     "highlight": [
+      "Turkey"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEVŞEHİR PROVINCE"
+    },
+    {
+     "cue": "mind",
+     "type": "image",
+     "src": "images/ep20261213r41/derinkuyu_underground_city_j.jpg",
+     "caption": "The carved rock passages",
+     "sub": "Derinkuyu, Turkey",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/underground_city_of_derinkuy.jpg",
+   "caption": "Subterranean corridor",
+   "sub": "Derinkuyu complex",
+   "move": "right",
+   "fit": "contain",
+   "date": "1963",
+   "narration": "Behind that broken plaster lay a carved rock passage leading down into total darkness. Digging further revealed an entire hidden metropolis stretching down eighty-five metres into the earth, known today as Derinkuyu.",
+   "shots": [
+    {
+     "cue": "plaster",
+     "type": "image",
+     "src": "images/ep20261213r41/derinkuyu_underground_city_2.jpg",
+     "caption": "Carved stone chambers",
+     "sub": "Nevşehir Province",
+     "move": "in"
+    },
+    {
+     "cue": "metropolis",
+     "type": "image",
+     "src": "images/ep20261213r41/derinkuyu_underground_city_9.jpg",
+     "caption": "Multi-level subterranean city",
+     "sub": "Derinkuyu",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/derinkuyu_underground_city_1.jpg",
+   "caption": "Living quarters cut into tuff",
+   "sub": "Derinkuyu",
+   "move": "out",
+   "date": "1963",
+   "narration": "This was no damp cellar. Derinkuyu was large enough to shelter as many as twenty thousand human beings, alongside their livestock and months of grain. More than six hundred separate entrances were eventually found hidden under private houses.",
+   "shots": [
+    {
+     "cue": "livestock",
+     "type": "image",
+     "src": "images/ep20261213r41/derinkuyu_underground_city_4.jpg",
+     "caption": "Stables and store rooms",
+     "sub": "Derinkuyu",
+     "move": "right"
+    },
+    {
+     "cue": "hundred",
+     "type": "map",
+     "focus": [
+      "Turkey",
+      "Greece",
+      "Syria"
+     ],
+     "highlight": [
+      "Turkey"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CAPPADOCIA REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/view_of_cappadocia_edit.jpg",
+   "caption": "The plains of Central Anatolia",
+   "sub": "Nevşehir",
+   "move": "left",
+   "date": "1963",
+   "narration": "Why would an entire population abandon the open Anatolian sky to live in the subterranean dark? The secret wasn't madness... it was survival.",
+   "shots": [
+    {
+     "cue": "dark",
+     "type": "image",
+     "src": "images/ep20261213r41/derinkuyu_underground_city_6.jpg",
+     "caption": "Stairwell deep underground",
+     "sub": "Derinkuyu",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A FORTRESS OF VOLCANIC ASH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/mount_erciyes_from_near_g_re.jpg",
+   "caption": "Mount Erciyes volcano",
+   "sub": "Central Anatolia, Turkey",
+   "move": "right",
+   "date": "GEOLOGICAL ERA",
+   "narration": "The landscape above Derinkuyu looks like another planet. Central Anatolia sits on a high plateau over a thousand metres above sea level, punctured by massive volcanic peaks like Mount Erciyes, which towers at over thirty-nine hundred metres.",
+   "shots": [
+    {
+     "cue": "plateau",
+     "type": "map",
+     "focus": [
+      "Turkey",
+      "Armenia",
+      "Georgia",
+      "Syria",
+      "Iraq"
+     ],
+     "highlight": [
+      "Turkey"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CENTRAL ANATOLIAN PLATEAU"
+    },
+    {
+     "cue": "towers",
+     "type": "image",
+     "src": "images/ep20261213r41/cappadocia_aktepe_panorama_j.jpg",
+     "caption": "Eroded volcanic landscape",
+     "sub": "Göreme region",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/cappadocia_camini_delle_fate.jpg",
+   "caption": "Eroded tuff chimneys",
+   "sub": "Cappadocia",
+   "move": "out",
+   "date": "GEOLOGICAL ERA",
+   "narration": "Ancient eruptions from Erciyes, Mount Hasan, and Göllüdağ smothered this plateau under thick blankets of volcanic ash. Over millions of years, that ash compressed into a rock called tuff.",
+   "shots": [
+    {
+     "cue": "compressed",
+     "type": "image",
+     "src": "images/ep20261213r41/g_zeller_rg_p_5.jpg",
+     "caption": "Fairy chimneys near Ürgüp",
+     "sub": "Nevşehir Province",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/aciksarayfassade.jpg",
+   "caption": "Rock-cut facade in tuff",
+   "sub": "Açiksarray, Cappadocia",
+   "move": "in",
+   "fit": "contain",
+   "date": "GEOLOGICAL ERA",
+   "narration": "To Cappadocian Greek speakers, the town was known as Malakopia, plausibly linked to the word malakos, meaning soft. Tuff is easy to dig with hand tools, yet once exposed to air, it hardens into reliable rock walls.",
+   "shots": [
+    {
+     "cue": "soft",
+     "type": "image",
+     "src": "images/ep20261213r41/uchisar_castle.jpg",
+     "caption": "Uçhisar rock-cut citadel",
+     "sub": "Nevşehir",
+     "move": "left"
+    },
+    {
+     "cue": "hardens",
+     "type": "image",
+     "src": "images/ep20261213r41/monks_valley.jpg",
+     "caption": "Carved pillars in tuff",
+     "sub": "Pasabag Valley",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/derinkuyu_underground_city_5.jpg",
+   "caption": "Carved underground galleries",
+   "sub": "Derinkuyu",
+   "move": "right",
+   "fit": "contain",
+   "date": "GEOLOGICAL ERA",
+   "narration": "Early dwellers discovered they didn't need to haul timber or stones to build a stronghold. They could simply carve one downward—room by room, tunnel by tunnel.",
+   "shots": [
+    {
+     "cue": "downward",
+     "type": "image",
+     "src": "images/ep20261213r41/derinkuyu_underground_city_7.jpg",
+     "caption": "Subterranean tunnels",
+     "sub": "Derinkuyu",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIGHWAY OF EMPIRES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/achaemenid_cappadocia.jpg",
+   "caption": "Persian-era Cappadocian satrapy",
+   "sub": "Achaemenid rule",
+   "move": "left",
+   "date": "8TH C. BC – 4TH C. A",
+   "narration": "Historians suspect the very first tunnels were cut by the Phrygians around the eighth or seventh century BC. Later, local Cappadocians found themselves trapped directly between clashing superpowers.",
+   "shots": [
+    {
+     "cue": "superpowers",
+     "type": "map",
+     "focus": [
+      "Turkey",
+      "Greece",
+      "Iran",
+      "Syria",
+      "Iraq",
+      "Egypt"
+     ],
+     "highlight": [
+      "Turkey"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANATOLIAN BUFFER ZONE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/orophernes_of_cappadocia.jpg",
+   "caption": "Coin of Hellenistic ruler",
+   "sub": "Cappadocian Kingdom",
+   "move": "right",
+   "fit": "contain",
+   "date": "8TH C. BC – 4TH C. A",
+   "narration": "Persians ruled it as a tributary satrapy. Then Alexander the Great marched through, followed by warring Hellenistic kings and Roman legions. Cappadocia formed an imperial frontier zone, bounded by the Taurus Mountains in the south.",
+   "shots": [
+    {
+     "cue": "legions",
+     "type": "image",
+     "src": "images/ep20261213r41/tyana_cappadocia_turkey_2377.jpg",
+     "caption": "Roman-era Tyana ruins",
+     "sub": "Southern Cappadocia",
+     "move": "in"
+    },
+    {
+     "cue": "frontier",
+     "type": "map",
+     "focus": [
+      "Turkey",
+      "Syria",
+      "Cyprus",
+      "Lebanon"
+     ],
+     "highlight": [
+      "Turkey"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TAURUS MOUNTAIN BARRIER"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/g_reme_openair_museum_dunkle.jpg",
+   "caption": "Early Christian rock-cut fresco",
+   "sub": "Göreme Dark Church",
+   "move": "out",
+   "date": "8TH C. BC – 4TH C. A",
+   "narration": "During the Christian period of the Late Roman Empire, local converts expanded their caverns into deep, multiple-level complexes to escape Roman persecution. They added rock-cut chapels and Greek inscriptions deep underground.",
+   "shots": [
+    {
+     "cue": "chapels",
+     "type": "image",
+     "src": "images/ep20261213r41/fresco_agacalti_ihlara_valle.jpg",
+     "caption": "Subterranean religious fresco",
+     "sub": "Ihlara Valley",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkey",
+    "Greece",
+    "Bulgaria",
+    "Syria",
+    "Egypt"
+   ],
+   "highlight": [
+    "Turkey"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ROMAN PROVINCE CAPPADOCIA",
+   "date": "8TH C. BC – 4TH C. A",
+   "narration": "By the fourth century, Cappadocia had become the largest province in the Roman Empire. But the real nightmare for the villagers was only just beginning.",
+   "shots": [
+    {
+     "cue": "nightmare",
+     "type": "image",
+     "src": "images/ep20261213r41/babayan_panaromik_kar.jpg",
+     "caption": "Harsh winter plateau",
+     "sub": "Ibrahimpasa, Nevşehir",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ENGINEERING A BUNKER CITY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkey",
+    "Syria",
+    "Iraq",
+    "Jordan",
+    "Saudi Arabia"
+   ],
+   "highlight": [
+    "Turkey",
+    "Syria",
+    "Iraq"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ARAB-BYZANTINE BORDERLANDS",
+   "date": "780 – 1180 AD",
+   "narration": "Between seven-eighty and eleven-eighty AD, during the brutal Arab-Byzantine wars, raider armies from the Umayyad and Abbasid Caliphates swept across Anatolia every single summer. The local Christians couldn't fight them in the open field.",
+   "shots": [
+    {
+     "cue": "swept",
+     "type": "image",
+     "src": "images/ep20261213r41/ihlaratal.jpg",
+     "caption": "Selime rock monastery fortress",
+     "sub": "Ihlara Valley",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/derinkuyu_underground_city_2.jpg",
+   "caption": "Tiered subterranean galleries",
+   "sub": "Derinkuyu, 85m deep",
+   "move": "left",
+   "date": "780 – 1180 AD",
+   "narration": "So they took the entire town underground. They excavated eighteen distinct levels down to eighty-five metres. Derinkuyu transformed from a simple cave hideout into a fully engineered subterranean city.",
+   "shots": [
+    {
+     "cue": "eighteen",
+     "type": "image",
+     "src": "images/ep20261213r41/derinkuyu_underground_city_6.jpg",
+     "caption": "Passageways between levels",
+     "sub": "Derinkuyu complex",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/derinkuyu_underground_city_j.jpg",
+   "caption": "Vertical air vent system",
+   "sub": "Derinkuyu",
+   "move": "right",
+   "date": "780 – 1180 AD",
+   "narration": "Think about twenty thousand people trapped beneath stone. How do they breathe? Ancient architects cut vertical ventilation shafts throughout the city. The main shaft alone measured three metres by two point eight metres.",
+   "shots": [
+    {
+     "cue": "shafts",
+     "type": "image",
+     "src": "images/ep20261213r41/derinkuyu_underground_city_5.jpg",
+     "caption": "Rock-cut air passages",
+     "sub": "Derinkuyu",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/derinkuyu_underground_city_4.jpg",
+   "caption": "Engineered ventilation design",
+   "sub": "Derinkuyu",
+   "move": "left",
+   "date": "780 – 1180 AD",
+   "narration": "Here's the incredible trick: the openings on different floors never lined up directly over each other. That offset layout was deliberately engineered to maximize airflow while stopping smoke from suffocating lower floors.",
+   "shots": [
+    {
+     "cue": "smoke",
+     "type": "image",
+     "src": "images/ep20261213r41/underground_city_of_derinkuy.jpg",
+     "caption": "Offset ceiling openings",
+     "sub": "Nevşehir",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/derinkuyu_underground_city_7.jpg",
+   "caption": "Central water shaft",
+   "sub": "55 metres deep",
+   "move": "right",
+   "date": "780 – 1180 AD",
+   "narration": "And what about water? The Turkish name Derinkuyu translates literally as 'deep well'. A massive fifty-five-metre vertical shaft reached subterranean groundwater, serving surface villagers during peace and hidden refugees during war.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261213r41/derinkuyu_underground_city_1.jpg",
+     "caption": "Chambers near the water well",
+     "sub": "Derinkuyu",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIFE IN THE DARK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/derinkuyu_underground_city_9.jpg",
+   "caption": "Barrel-vaulted hall",
+   "sub": "Second level school",
+   "move": "left",
+   "date": "10TH CENTURY",
+   "narration": "Down on the second floor, archeologists discovered a spacious room with a barrel-vaulted ceiling. It operated as a religious school, flanked by private study rooms.",
+   "shots": [
+    {
+     "cue": "school",
+     "type": "image",
+     "src": "images/ep20261213r41/cappadoce_avanos.jpg",
+     "caption": "Living and study spaces",
+     "move": "in",
+     "sub": "Derinkuyu"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/turkey_1879_2215894943.jpg",
+   "caption": "Chamber with rock-cut press",
+   "move": "in",
+   "sub": "Level 3 and 4 access",
+   "date": "10TH CENTURY",
+   "narration": "Further down, between the third and fourth levels, narrow rock staircases led down to a church carved on the fifth level. The community carved wine and oil presses, communal refectories, cellars, and stables.",
+   "shots": [
+    {
+     "cue": "staircases",
+     "type": "image",
+     "src": "images/ep20261213r41/kaymakli_underground_city_88.jpg",
+     "caption": "Rock stairs descending",
+     "move": "in",
+     "sub": "Derinkuyu"
+    },
+    {
+     "cue": "stables",
+     "type": "image",
+     "src": "images/ep20261213r41/goreme_banner2.jpg",
+     "caption": "Underground animal pens",
+     "move": "in",
+     "sub": "Nevşehir"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/house_in_cappadocia_22.jpg",
+   "caption": "Traditional village kitchen style",
+   "sub": "Cappadocia",
+   "move": "out",
+   "date": "10TH CENTURY",
+   "narration": "Their subterranean kitchens featured traditional clay ovens known as tandoors, which Anatolian villagers still cook with today. But if an enemy discovered an entrance, cooking smoke wouldn't be their biggest danger.",
+   "shots": [
+    {
+     "cue": "tandoors",
+     "type": "image",
+     "src": "images/ep20261213r41/dere_suites_cappadocia.jpg",
+     "caption": "Kitchen chambers underground",
+     "move": "in",
+     "sub": "Derinkuyu"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/kaymakli_underground_city_88.jpg",
+   "caption": "Rolling stone defense door",
+   "sub": "Underground Cappadocia",
+   "move": "in",
+   "date": "10TH CENTURY",
+   "narration": "To stop armed invaders, defenders rolled massive circular stone doors across the corridors. These millstone-shaped boulders could only be rolled shut from the inside, completely sealing off each floor separately.",
+   "shots": [
+    {
+     "cue": "inside",
+     "type": "image",
+     "src": "images/ep20261213r41/cappadocia_8082255474.jpg",
+     "caption": "Corridor sealed by rolling stone",
+     "move": "in",
+     "sub": "Derinkuyu"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/ihlara_valley_panoramio_31.jpg",
+   "caption": "Connected city of Kaymakli",
+   "move": "in",
+   "sub": "8-9 km tunnel link",
+   "date": "10TH CENTURY",
+   "narration": "If attackers breached one floor, inhabitants isolated that level and staged counterattacks through hidden side passages. Incredibly, an underground tunnel eight to nine kilometres long linked Derinkuyu straight to the neighbouring underground city of Kaymakli.",
+   "shots": [
+    {
+     "cue": "kilometres",
+     "type": "map",
+     "focus": [
+      "Turkey",
+      "Syria",
+      "Cyprus"
+     ],
+     "highlight": [
+      "Turkey"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DERINKUYU-KAYMAKLI TUNNEL"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAST EVACUATION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/cappadocia_balloon_trip_orta.jpg",
+   "caption": "Ortahisar Castle above ground",
+   "sub": "Central Anatolia",
+   "move": "in",
+   "date": "11TH – 20TH CENTURY",
+   "narration": "Generations passed. Peaceful summers were spent farming above ground, but when danger returned, everyone vanished back below. They fled underground during eleventh-century Seljuk invasions, and again in the fourteenth century during the raids of Timur.",
+   "shots": [
+    {
+     "cue": "vanished",
+     "type": "image",
+     "src": "images/ep20261213r41/u_hisar_cappadocia_01.jpg",
+     "caption": "Fortress above the valleys",
+     "sub": "Uçhisar, Cappadocia",
+     "move": "left"
+    },
+    {
+     "cue": "raids",
+     "type": "map",
+     "focus": [
+      "Turkey",
+      "Iran",
+      "Iraq",
+      "Syria"
+     ],
+     "highlight": [
+      "Turkey"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TIMUR'S INVASIONS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/turkey_1879_2215894943.jpg",
+   "caption": "19th century Anatolian town",
+   "sub": "Historical Cappadocia",
+   "move": "right",
+   "old": true,
+   "date": "11TH – 20TH CENTURY",
+   "narration": "Centuries later under Ottoman rule, the local Cappadocian Greek population called these complexes kataphygia, meaning refuges. And wait... this wasn't just ancient history.",
+   "shots": [
+    {
+     "cue": "refuges",
+     "type": "image",
+     "src": "images/ep20261213r41/distribution_of_cappadocian.jpg",
+     "caption": "Cappadocian Greek population map",
+     "sub": "Pre-1924 distribution",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/dere_suites_cappadocia.jpg",
+   "caption": "Stone village settlements",
+   "sub": "Nevşehir",
+   "move": "left",
+   "date": "11TH – 20TH CENTURY",
+   "narration": "In nineteen-o-nine, Cambridge linguist Richard MacGillivray Dawkins was documenting Cappadocian Greek dialects. When news arrived of the Adana massacres, he recorded that the town of Axo fled underground, refusing to sleep above ground for days.",
+   "shots": [
+    {
+     "cue": "dawkins",
+     "type": "map",
+     "focus": [
+      "Turkey",
+      "Greece",
+      "Syria",
+      "Cyprus"
+     ],
+     "highlight": [
+      "Turkey"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AXO & ADANA REGION"
+    },
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261213r41/cappadocia_aerial_view_69987.jpg",
+     "caption": "The deep refuge tunnels",
+     "move": "in",
+     "sub": "Derinkuyu"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Greece",
+    "Turkey",
+    "Bulgaria",
+    "Cyprus"
+   ],
+   "highlight": [
+    "Greece",
+    "Turkey"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1923 POPULATION EXCHANGE",
+   "date": "11TH – 20TH CENTURY",
+   "narration": "Finally, in nineteen-twenty-three, a massive population exchange between Greece and Turkey expelled the Christian inhabitants of Cappadocia. When they left, the memory of the subterranean tunnels faded into silence.",
+   "shots": [
+    {
+     "cue": "silence",
+     "type": "image",
+     "src": "images/ep20261213r41/cappadociasunrise.jpg",
+     "caption": "Sunrise over silent valleys",
+     "sub": "Cappadocia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/g_reme_12.jpg",
+   "caption": "Derinkuyu underground entrance",
+   "move": "in",
+   "sub": "Nevşehir, Turkey",
+   "date": "11TH – 20TH CENTURY",
+   "narration": "Derinkuyu sat hidden in the dark for forty years until a hammer hit that basement wall in nineteen-sixty-three. Could you have spent months locked underground behind a giant stone door? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "hammer",
+     "type": "image",
+     "src": "images/ep20261213r41/cappadociauchisar.jpg",
+     "caption": "Above-ground stone houses",
+     "move": "in",
+     "sub": "Cappadocia"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261213r41/goreme_banner2.jpg",
+     "caption": "Cappadocia valleys today",
+     "sub": "Central Anatolia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PLACE BELOW",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/achaemenid_cappadocia.jpg",
+   "caption": "Achaemenid Cappadocian realm",
+   "sub": "6th century BC",
+   "move": "left",
+   "date": "ANCIENT ETYMOLOGY",
+   "narration": "Here's the thing nobody tells you about the name Cappadocia itself. Long before the Greeks arrived, the region appeared in late sixth-century BC Persian inscriptions by Darius the Great and Xerxes as Katpatuka.",
+   "shots": [
+    {
+     "cue": "greeks",
+     "type": "map",
+     "focus": [
+      "Turkey",
+      "Iran",
+      "Iraq",
+      "Syria",
+      "Greece"
+     ],
+     "highlight": [
+      "Turkey",
+      "Iran"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PERSIAN EMPIRE PROVINCES"
+    },
+    {
+     "cue": "xerxes",
+     "type": "image",
+     "src": "images/ep20261213r41/orophernes_of_cappadocia.jpg",
+     "caption": "Ancient Cappadocian coinage",
+     "sub": "Hellenistic era",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/view_of_cappadocia_edit.jpg",
+   "caption": "Central Anatolian landscape",
+   "sub": "Nevşehir Province",
+   "move": "in",
+   "date": "ANCIENT ETYMOLOGY",
+   "narration": "For years, scholars guessed Katpatuka meant 'land of good horses'. But linguists found a far older Hittite root: katta peda, which literally translates as 'the place below'. Even in the Bronze Age, this plateau was recognized by what lay beneath.",
+   "shots": [
+    {
+     "cue": "hittite",
+     "type": "map",
+     "focus": [
+      "Turkey",
+      "Syria"
+     ],
+     "highlight": [
+      "Turkey"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BRONZE AGE HATTI"
+    },
+    {
+     "cue": "translates",
+     "type": "image",
+     "src": "images/ep20261213r41/monks_valley.jpg",
+     "caption": "Eroded tuff columns",
+     "sub": "Pasabag Valley",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/cappadocia_aerial_view_69987.jpg",
+   "caption": "Aerial view of Cappadocia",
+   "sub": "Central Anatolia",
+   "move": "right",
+   "date": "ANCIENT ETYMOLOGY",
+   "narration": "Geography left the locals nowhere else to run. The plateau sat locked between the Taurus Mountains to the south and the Black Sea to the north. Rivers like the Halys crossed the plains, but none were navigable for escape boats.",
+   "shots": [
+    {
+     "cue": "mountains",
+     "type": "map",
+     "focus": [
+      "Turkey",
+      "Syria",
+      "Cyprus"
+     ],
+     "highlight": [
+      "Turkey"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TAURUS MOUNTAINS"
+    },
+    {
+     "cue": "halys",
+     "type": "image",
+     "src": "images/ep20261213r41/cappadoce_avanos.jpg",
+     "caption": "Avanos on the Halys",
+     "sub": "Nevşehir",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/babayan_panaromik_kar.jpg",
+   "caption": "Harsh winter snows",
+   "sub": "Ibrahimpasa plateau",
+   "move": "out",
+   "date": "ANCIENT ETYMOLOGY",
+   "narration": "With freezing snowy winters and scorching dry summers, living on the surface meant complete exposure. But down in the soft volcanic ash, the temperature stayed stable year-round—and armies marching overhead had no idea anyone was under their boots.",
+   "shots": [
+    {
+     "cue": "surface",
+     "type": "image",
+     "src": "images/ep20261213r41/cappadociauchisar.jpg",
+     "caption": "Barren Anatolian terrain",
+     "sub": "Cappadocia",
+     "move": "right"
+    },
+    {
+     "cue": "boots",
+     "type": "image",
+     "src": "images/ep20261213r41/aciksarayfassade.jpg",
+     "caption": "Carved facade in soft tuff",
+     "sub": "Açiksaray",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SUBTERRANEAN NETWORK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/g_reme_open_air_museum_cropp.jpg",
+   "caption": "Göreme rock monastery complex",
+   "sub": "Nevşehir",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "Derinkuyu was never an isolated shelter. The entire landscape of Cappadocia was hollowed out by generations of people turning geology into defense. Hundreds of churches and monasteries were carved into valleys like Göreme and Ihlara.",
+   "shots": [
+    {
+     "cue": "defense",
+     "type": "image",
+     "src": "images/ep20261213r41/ihlara_valley_panoramio_31.jpg",
+     "caption": "Ihlara canyon sanctuary",
+     "sub": "Cappadocia",
+     "move": "out"
+    },
+    {
+     "cue": "valleys",
+     "type": "image",
+     "src": "images/ep20261213r41/ihlaratal.jpg",
+     "caption": "Rock-cut Selime monastery",
+     "sub": "Ihlara Valley",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/mount_erciyes_from_near_g_re.jpg",
+   "caption": "Eroded volcanic landscape",
+   "sub": "Central Anatolia",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "In twenty-twenty-two, geologists officially listed Cappadocia's ancient volcanic deposits among the world's top geological heritage sites. Yet its greatest achievement wasn't just natural erosion—it was how ordinary farmers transformed deadly volcanic ash into the ultimate defensive fortress.",
+   "shots": [
+    {
+     "cue": "heritage",
+     "type": "image",
+     "src": "images/ep20261213r41/cappadocia_aktepe_panorama_j.jpg",
+     "caption": "Protected tuff formations",
+     "sub": "Aktepe Hill",
+     "move": "left"
+    },
+    {
+     "cue": "fortress",
+     "type": "image",
+     "src": "images/ep20261213r41/uchisar_castle.jpg",
+     "caption": "Uçhisar rock-cut citadel",
+     "sub": "Cappadocia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261213r41/cappadocia_8082255474.jpg",
+   "caption": "Göreme valley before dawn",
+   "sub": "Cappadocia",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "So why did twenty thousand people choose to live underground? Because on an open highway of conquering empires, vanishing into the earth was the only way to survive. Would you have lasted a month inside Derinkuyu? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "highway",
+     "type": "image",
+     "src": "images/ep20261213r41/tyana_cappadocia_turkey_2377.jpg",
+     "caption": "Ruins of ancient Tyana",
+     "sub": "Southern Cappadocia",
+     "move": "in"
+    },
+    {
+     "cue": "vanishing",
+     "type": "image",
+     "src": "images/ep20261213r41/cappadociasunrise.jpg",
+     "caption": "Sunrise over rock cities",
+     "sub": "Central Turkey",
+     "move": "left"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261213r41/g_reme_openair_museum_dunkle.jpg",
+     "caption": "Cappadocia plains today",
+     "move": "out",
+     "sub": "Nevşehir"
+    }
+   ]
+  }
+ ]
+}

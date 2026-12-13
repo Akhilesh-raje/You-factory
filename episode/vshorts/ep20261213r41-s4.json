@@ -1,0 +1,52 @@
+{
+ "title": "AN 8-KILOMETRE / SECRET TUNNEL",
+ "shortTitle": [
+  "AN 8-KILOMETRE",
+  "SECRET TUNNEL"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261213r41/derinkuyu_underground_city_9.jpg",
+   "caption": "Derinkuyu complex",
+   "sub": "Nevşehir",
+   "move": "in",
+   "narration": "Derinkuyu was not an isolated bunker—it was connected to another subterranean city miles away.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkey",
+    "Syria",
+    "Cyprus"
+   ],
+   "highlight": [
+    "Turkey"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "DERINKUYU-KAYMAKLI TUNNEL",
+   "narration": "A secret tunnel between eight and nine kilometres long was carved straight through the volcanic rock to Kaymakli.",
+   "shots": [],
+   "bg": "images/ep20261213r41/cappadocia_aktepe_panorama_j.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261213r41/kaymakli_underground_city_88.jpg",
+   "caption": "Kaymakli underground city",
+   "sub": "Polo",
+   "move": "out",
+   "narration": "It let thousands of refugees evacuate beneath invading armies. Explore the entire lost world on Polo.",
+   "shots": []
+  }
+ ]
+}
