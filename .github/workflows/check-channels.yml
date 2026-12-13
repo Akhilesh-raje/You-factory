@@ -1,0 +1,71 @@
+# Read-only health check of every channel: is the YouTube login alive, what was uploaded lately (and is it public/private),
+# is Instagram connected (which Pages/accounts the token can see) and what was posted there. Prints no secrets.
+name: check-channels
+on: { workflow_dispatch: {} }
+permissions: { contents: read }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: "Polo (main)", yt: "YT_TOKEN_JSON", igt: "IG_ACCESS_TOKEN", igu: "IG_USER_ID" }
+          - { name: "Polo Hindi", yt: "YT_TOKEN_JSON_BHARAT", igt: "IG_ACCESS_TOKEN_BHARAT", igu: "IG_USER_ID_BHARAT" }
+    env:
+      YT_TOKEN_JSON: ${{ matrix.yt == 'YT_TOKEN_JSON' && secrets.YT_TOKEN_JSON || secrets.YT_TOKEN_JSON_BHARAT }}
+      IG_ACCESS_TOKEN: ${{ matrix.igt == 'IG_ACCESS_TOKEN' && secrets.IG_ACCESS_TOKEN || secrets.IG_ACCESS_TOKEN_BHARAT }}
+      IG_USER_ID: ${{ matrix.igu == 'IG_USER_ID' && secrets.IG_USER_ID || secrets.IG_USER_ID_BHARAT }}
+      NAME: ${{ matrix.name }}
+    steps:
+      - run: pip install -q google-api-python-client google-auth
+      - shell: python
+        run: |
+          import json, os, urllib.request, urllib.error, datetime as dt
+          print("=====", os.environ["NAME"], "=====")
+          try:
+              from google.oauth2.credentials import Credentials
+              from google.auth.transport.requests import Request
+              from googleapiclient.discovery import build
+              raw = os.environ.get("YT_TOKEN_JSON", "")
+              if not raw: raise RuntimeError("secret is empty / not set")
+              c = Credentials.from_authorized_user_info(json.loads(raw)); c.refresh(Request())
+              yt = build("youtube", "v3", credentials=c)
+              ch = yt.channels().list(part="snippet,contentDetails,statistics", mine=True).execute()["items"][0]
+              print(f"YouTube OK: {ch['snippet']['title']} | {ch['statistics'].get('videoCount')} videos | {ch['statistics'].get('subscriberCount')} subscribers")
+              up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+              ids = [i["contentDetails"]["videoId"] for i in yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=12).execute()["items"]]
+              vs = yt.videos().list(part="snippet,status,contentDetails", id=",".join(ids)).execute()["items"] if ids else []
+              now = dt.datetime.now(dt.timezone.utc); last24 = 0
+              for v in vs:
+                  when = v["snippet"]["publishedAt"]; t = dt.datetime.fromisoformat(when.replace("Z", "+00:00"))
+                  if now - t < dt.timedelta(hours=24): last24 += 1
+                  ist = (t + dt.timedelta(hours=5, minutes=30)).strftime("%d %b %H:%M IST")
+                  pa = v["status"].get("publishAt", "")
+                  print(f"  {ist} | {v['status']['privacyStatus']:8}{' (goes public '+pa[:16]+'Z)' if pa else ''} | {v['snippet']['title'][:70]}")
+              print(f"  uploads in the last 24 h: {last24}")
+          except Exception as e:
+              print(f"YouTube BROKEN: {str(e)[:300]}")
+          t, a = os.environ.get("IG_ACCESS_TOKEN", "").strip(), os.environ.get("IG_USER_ID", "").strip()
+          if not (t and a):
+              print("Instagram: not connected (secrets empty)")
+          else:
+              G = "https://graph.facebook.com/v21.0"
+              def get(path):
+                  try: return json.loads(urllib.request.urlopen(f"{G}/{path}{'&' if '?' in path else '?'}access_token={t}", timeout=30).read()), None
+                  except urllib.error.HTTPError as e: return None, json.loads(e.read() or b"{}").get("error", {})
+              r, err = get(f"{a}?fields=username,media_count")
+              if r:
+                  print(f"Instagram OK: @{r.get('username')} | {r.get('media_count')} posts")
+                  m, _ = get(f"{a}/media?fields=timestamp,media_type,permalink&limit=5")
+                  for x in (m or {}).get("data", []): print(f"  {x['timestamp'][:16]} {x['media_type']:15} {x.get('permalink','')}")
+              else:
+                  print(f"Instagram BROKEN: {err.get('message')} (code {err.get('code')})")
+              me, e2 = get("me/accounts?fields=name,instagram_business_account{username}")
+              if me is not None:
+                  pages = me.get("data", [])
+                  print(f"  token can see {len(pages)} Facebook Page(s):")
+                  for pg in pages: print(f"   - {pg.get('name')} -> Instagram @{(pg.get('instagram_business_account') or {}).get('username', '(not linked)')}")
+              dbg, e3 = get("debug_token?input_token=" + t)
+              if dbg: 
+                  d = dbg.get("data", {}); exp = d.get("expires_at"); print("  token valid:", d.get("is_valid"), "| expires:", dt.datetime.fromtimestamp(exp, dt.timezone.utc).strftime("%d %b %Y") if exp else "never/unknown")
