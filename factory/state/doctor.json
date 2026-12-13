@@ -46,5 +46,13 @@
   "kind": "bug",
   "summary": "The render failed because the image 'photocopy_of_original_black.jpg' was missing from the local public directory. The 'check' step passed despite the missing asset, indicating a failure in the validation logic.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/23 - auto-merged and re-ran"
+ },
+ {
+  "run": "49124185844",
+  "date": "2026-12-13 15:41",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "Remotion render aborted because the local image file 'real_cuerpo_de_ingenieros_cr.jpg' was missing or failed to load from localhost:3000, and the video component does not gracefully handle missing image errors.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/24 - auto-merged and re-ran"
  }
 ]
