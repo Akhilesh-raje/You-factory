@@ -30,5 +30,13 @@
   "kind": "bug",
   "summary": "The video renderer failed because it could not find an image file named 'x.jpg' in the episode folder. This indicates that the episode metadata contains a malformed or placeholder image reference that was never actually generated or downloaded.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/21 - auto-merged and re-ran"
+ },
+ {
+  "run": "49125205579",
+  "date": "2026-12-13 15:26",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The render failed because a specific image asset was missing or unreachable on the local server. The pipeline's 'check' step failed to verify that all required images were successfully downloaded before starting the render.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/22 - auto-merged and re-ran"
  }
 ]
