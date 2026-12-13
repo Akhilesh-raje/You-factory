@@ -156,6 +156,12 @@ def record(entry):
 
 def main(run_id, may_retry=True):
     global RUN_CHANNEL
+    try:  # the failing run calls the doctor itself AND GitHub may fire workflow_run: handle each run once
+        hist = json.loads((FACTORY / "state" / "doctor.json").read_text(encoding="utf-8"))
+        if any(str(h.get("run")) == str(run_id) for h in hist):
+            log(f"run {run_id} was already handled - nothing to do"); return
+    except Exception:  # noqa: BLE001
+        pass
     try:  # the run's title ends in "[channel]" (untagged = main)
         t = json.loads(sh("gh", "run", "view", str(run_id), "--json", "displayTitle", "-R", REPO).stdout)["displayTitle"]
         m = re.search(r"\[([\w-]+)\]\s*$", t)
