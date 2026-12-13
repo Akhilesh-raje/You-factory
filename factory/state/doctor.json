@@ -14,5 +14,13 @@
   "kind": "bug",
   "summary": "The script is generating invalid Wikimedia thumbnail URLs that lack the required width suffix, causing the server to reject 37 out of 38 image requests with HTTP 400 errors.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/11 - auto-merged and re-ran"
+ },
+ {
+  "run": "49077183754",
+  "date": "2026-12-13 07:21",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The video render failed because it could not find a specific image file (south_india_medieval_period_.jpg). This happened because the 'images' generation step was missing from the pipeline command, or the filename was incorrectly formatted with a trailing underscore.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/19 - auto-merged and re-ran"
  }
 ]
