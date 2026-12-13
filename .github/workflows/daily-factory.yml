@@ -25,7 +25,7 @@
 #                       default: only the two scheduled runs (plus the doctor's retries)
 
 name: daily-factory
-run-name: ${{ inputs.retry == '1' && 'retry by doctor' || 'daily-factory' }} [${{ inputs.channel || 'main' }}]
+run-name: ${{ inputs.fill == '1' && 'buffer fill' || (inputs.retry == '1' && 'retry by doctor' || 'daily-factory') }} [${{ inputs.channel || 'main' }}]
 on:
   schedule:
     # Timed so the video goes out at US peak hours (render takes ~40-60 min):
@@ -43,8 +43,9 @@ on:
       topic: { description: "Optional: force a topic for this run", required: false }
       retry: { description: "Set by the doctor workflow when it re-runs a failed run", required: false }
       channel: { description: "Which channel: main, or a folder name under channels/", required: false, default: "main" }
+      fill: { description: "1 = make a video for the backup buffer (published later by a slot run), upload nothing now", required: false }
 
-concurrency: { group: "factory-${{ inputs.channel || 'main' }}", cancel-in-progress: false }
+concurrency: { group: "factory-${{ inputs.channel || 'main' }}${{ inputs.fill == '1' && '-fill' || '' }}", cancel-in-progress: false }
 permissions: { contents: write, issues: write, actions: write }
 
 jobs:
@@ -78,6 +79,7 @@ jobs:
           [ "$DONE" -ge "$MAX" ] && { GO=false; echo "daily cap reached - skipping"; }
           [ -n "$LAST" ] && [ "$LAST" \> "$RECENT" ] && [ "${{ inputs.retry }}" != "1" ] && { GO=false; echo "a video went out less than $GAP h ago - skipping (only a doctor retry or a forced topic may post sooner)"; }
           [ -n "${{ inputs.topic }}" ] && GO=true
+          [ "${{ inputs.fill }}" = "1" ] && GO=true   # buffer fills upload nothing, so no daily cap
           echo "go=$GO" >> "$GITHUB_OUTPUT"
   make:
     needs: gate
@@ -148,14 +150,26 @@ jobs:
         # the channel's audience time zone (posting times, US night/Indian night rules) and its fonts
         run: |
           [ "$CHANNEL" != "main" ] && echo "TZ_AUD=$(python3 scripts/slot_open.py "$CHANNEL" --tz)" >> "$GITHUB_ENV" || true
+      - name: 0 Take a finished video from the backup buffer (publishes on time even if making a new one fails)
+        id: buf
+        if: inputs.fill != '1'
+        run: |
+          TAG="buffer-$CHANNEL"
+          A=$(gh release view "$TAG" --json assets --jq '.assets[].name' 2>/dev/null | sort | head -1)
+          [ -z "$A" ] && { echo "buffer empty - making a video now"; exit 0; }
+          gh release download "$TAG" -p "$A" -D /tmp && tar -xf "/tmp/$A" && gh release delete-asset "$TAG" "$A" -y
+          echo "have=true" >> "$GITHUB_OUTPUT"; echo "name=${A%.tar}" >> "$GITHUB_OUTPUT"
+          echo "publishing ${A%.tar} from the buffer"
       - name: Episode name
         id: ep
         # date + run number: unique for every run, so a re-run never collides with (and gets
         # skipped as "already uploaded" by) an earlier episode of the same day
         run: |
           P=""; [ "$CHANNEL" != "main" ] && P="$CHANNEL-"
-          echo "name=${P}ep$(date -u +%Y%m%d)r${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+          if [ -n "${{ steps.buf.outputs.name }}" ]; then echo "name=${{ steps.buf.outputs.name }}" >> "$GITHUB_OUTPUT"
+          else echo "name=${P}ep$(date -u +%Y%m%d)r${{ github.run_number }}" >> "$GITHUB_OUTPUT"; fi
       - name: 1 Find topic
+        if: steps.buf.outputs.have != 'true'
         env:
           FORCED_TOPIC: ${{ github.event.inputs.topic }}
         run: |
@@ -166,9 +180,11 @@ jobs:
           fi
           .venv-tts/bin/python factory/find_topic.py
       - name: 2 Research, write, fact-check, quality gate
+        if: steps.buf.outputs.have != 'true'
         run: .venv-tts/bin/python factory/write_episode.py ${{ steps.ep.outputs.name }}
       - name: 2b Review (rights, copy check, policy, prediction)
         id: review
+        if: steps.buf.outputs.have != 'true'
         run: |
           .venv-tts/bin/python factory/review.py ${{ steps.ep.outputs.name }} || true
           V=$(python3 -c "import json;print(json.load(open('out/${{ steps.ep.outputs.name }}-review.json'))['verdict'])" 2>/dev/null || echo pass)
@@ -195,8 +211,10 @@ jobs:
             sleep 120
           fi
       - name: 3 Thumbnail
+        if: steps.buf.outputs.have != 'true'
         run: .venv-tts/bin/python factory/thumbnail.py ${{ steps.ep.outputs.name }}
       - name: 4 Voice + render (resumable, retries stuck chunks)
+        if: steps.buf.outputs.have != 'true'
         run: |
           # this channel's name/handle on the videos (src/brand.json is read by the Shorts template)
           .venv-tts/bin/python -c "import sys,json;sys.path.insert(0,'factory');import common as c;json.dump({'channel':c.CFG['channel'],'handle':c.CFG.get('handle','')},open('src/brand.json','w'),ensure_ascii=False)"
@@ -206,12 +224,22 @@ jobs:
           node scripts/pipeline.mjs $N --shorts "$SH" --concurrency 4 --only voice,maps,check,mix,render,mux,srt,shorts
       - name: 5 Package metadata
         id: pkg
+        if: steps.buf.outputs.have != 'true'
         run: |
           .venv-tts/bin/python factory/package.py ${{ steps.ep.outputs.name }}
           .venv-tts/bin/python factory/short_covers.py ${{ steps.ep.outputs.name }} || echo "short covers skipped"
           .venv-tts/bin/python factory/ig_assets.py ${{ steps.ep.outputs.name }} || echo "instagram carousel/story images skipped"
+      - name: 5b Store in the backup buffer (fill runs)
+        id: store
+        if: ${{ !cancelled() && inputs.fill == '1' && steps.pkg.outcome == 'success' }}
+        run: |
+          N=${{ steps.ep.outputs.name }}; SD=factory/state; [ "$CHANNEL" != "main" ] && SD="factory/state/$CHANNEL"
+          TAG="buffer-$CHANNEL"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Backup videos ($CHANNEL)" --latest=false --notes "Finished videos waiting for their slot. Taken oldest-first by daily-factory."
+          shopt -s nullglob; tar -cf "/tmp/$N.tar" out/*"$N"* "$SD/$N".* 
+          gh release upload "$TAG" "/tmp/$N.tar" --clobber && echo "stored $N in the buffer"
       - name: Keep the files downloadable for 7 days (Actions run > Artifacts)
-        if: ${{ !cancelled() && steps.pkg.outcome == 'success' }}
+        if: ${{ !cancelled() && (steps.pkg.outcome == 'success' || steps.buf.outputs.have == 'true') }}
         uses: actions/upload-artifact@v4
         with:
           name: ${{ steps.ep.outputs.name }}
@@ -229,17 +257,17 @@ jobs:
       # Each publishing step runs whenever the video exists, even if another platform failed.
       - name: 6 Upload to YouTube
         id: yt
-        if: ${{ !cancelled() && steps.pkg.outcome == 'success' && env.YT_TOKEN_JSON != '' }}
+        if: ${{ !cancelled() && inputs.fill != '1' && (steps.pkg.outcome == 'success' || steps.buf.outputs.have == 'true') && env.YT_TOKEN_JSON != '' }}
         run: |
           FLAG=""; [ "${{ vars.PRIVATE_ONLY || 'false' }}" = "true" ] && FLAG="--private-only"
           [ "${{ steps.review.outputs.verdict }}" = "hold" ] && FLAG="--private-only"  # the reviewer held it
           .venv-tts/bin/python scripts/upload_youtube.py ${{ steps.ep.outputs.name }} --publish now --tz "$TZ_AUD" $FLAG
       - name: 6b Post to Instagram (every Short as a Reel + fact carousel + Story)
         id: ig
-        if: ${{ !cancelled() && steps.pkg.outcome == 'success' && env.IG_ACCESS_TOKEN != '' && steps.review.outputs.verdict != 'hold' }}
+        if: ${{ !cancelled() && inputs.fill != '1' && (steps.pkg.outcome == 'success' || steps.buf.outputs.have == 'true') && env.IG_ACCESS_TOKEN != '' && steps.review.outputs.verdict != 'hold' }}
         run: .venv-tts/bin/python scripts/upload_instagram.py ${{ steps.ep.outputs.name }}
       - name: 7 Archive to Google Drive (one folder per video) and prune
-        if: ${{ !cancelled() && steps.pkg.outcome == 'success' && env.DRIVE_TOKEN_JSON != '' }}
+        if: ${{ !cancelled() && inputs.fill != '1' && (steps.pkg.outcome == 'success' || steps.buf.outputs.have == 'true') && env.DRIVE_TOKEN_JSON != '' }}
         run: cd factory && ../.venv-tts/bin/python archive_drive.py ${{ steps.ep.outputs.name }} --prune  # deletes the runner copy only after Drive confirms it
       - name: Summary (links)
         if: always()
@@ -269,8 +297,17 @@ jobs:
           # src/vshorts.json) that otherwise make `git pull --rebase` refuse with "You have
           # unstaged changes" and silently drop this commit from main every single run.
           for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - name: 9a Keep the backup buffer full
+        if: ${{ !cancelled() && vars.PAUSED != 'true' }}
+        run: |
+          T=${{ vars.BUFFER_TARGET || 4 }}
+          HAVE=$(gh release view "buffer-$CHANNEL" --json assets --jq '.assets|length' 2>/dev/null || echo 0)
+          RUNNING=$(gh run list -w daily-factory.yml -L 30 --json displayTitle,status --jq "[.[]|select(.displayTitle==\"buffer fill [$CHANNEL]\" and .status!=\"completed\")]|length")
+          [ "${{ inputs.fill }}" = "1" ] && RUNNING=$((RUNNING-1))
+          echo "buffer: $HAVE / $T (fills running: $RUNNING)"
+          if [ $((HAVE + RUNNING)) -lt "$T" ]; then gh workflow run daily-factory.yml --ref main -f channel="$CHANNEL" -f fill=1 && echo "queued a buffer fill"; fi
       - name: 9 Start the next video (continuous mode)
-        if: ${{ success() && vars.CONTINUOUS == 'true' && vars.PAUSED != 'true' }}
+        if: ${{ success() && inputs.fill != '1' && vars.CONTINUOUS == 'true' && vars.PAUSED != 'true' }}
         run: gh workflow run daily-factory.yml --ref main -f channel="$CHANNEL" && echo "next video queued (the gate job enforces the daily cap)"
       - name: Kick the comment-reply job (backup for GitHub's unreliable scheduler)
         if: always()
