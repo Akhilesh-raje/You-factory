@@ -85,7 +85,7 @@ JSON: {{"queries":[...]}}""", temperature=0.6, cheap=True)
         log(f"research: second photo round -> {len(info)} candidates")
     photos = {}
     for t, m in info.items():
-        k = slug(re.sub(r"\.[a-z]+$", "", m["file"]), 28)
+        k = slug(re.sub(r"\.[a-z]+$", "", m["file"]), 28).rstrip("_")
         if k not in photos:
             photos[k] = m
         if len(photos) >= 40:
