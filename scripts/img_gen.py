@@ -22,7 +22,7 @@ def _req(url, body=None, timeout=180, headers=None):
 class ImageGen:
     def __init__(self):
         self.key = os.environ.get("GEMINI_API_KEY", "")
-        self.order = (["gemini"] if self.key else []) + ["pollinations"]
+        self.order = (["gemini"] if self.key else []) + ["pollinations", "horde"]
         self.gem_model = None
         self.log = []; self.fails = {}
 
@@ -53,20 +53,41 @@ class ImageGen:
     def _pollinations(self, prompt, out, seed):
         q = urllib.parse.quote(prompt[:900])
         last = None
-        for model in ("flux", "turbo"):
-            url = f"https://image.pollinations.ai/prompt/{q}?width=832&height=1472&model={model}&nologo=true&seed={seed}"
-            for attempt in range(2):
-                try:
-                    b = _req(url, timeout=240)
-                    if len(b) > 20000 and (b[:3] == b"\xff\xd8\xff" or b[:4] == b"\x89PNG"):
-                        open(out, "wb").write(b); return f"pollinations:{model}"
-                    last = f"{model}: not an image ({b[:80]!r})"
-                except urllib.error.HTTPError as e:
-                    last = f"{model}: HTTP {e.code} {e.read()[:120]!r}"
-                    time.sleep(15)
-                except Exception as e:  # noqa: BLE001
-                    last = f"{model}: {e}"; time.sleep(8)
+        for attempt in range(5):
+            model = "flux" if attempt % 2 == 0 else "turbo"
+            url = f"https://image.pollinations.ai/prompt/{q}?width=832&height=1472&model={model}&nologo=true&seed={seed + attempt}"
+            try:
+                b = _req(url, timeout=240)
+                if len(b) > 20000 and (b[:3] == b"\xff\xd8\xff" or b[:4] == b"\x89PNG"):
+                    open(out, "wb").write(b); time.sleep(5); return f"pollinations:{model}"
+                last = f"{model}: not an image ({b[:80]!r})"
+            except urllib.error.HTTPError as e:
+                last = f"{model}: HTTP {e.code} {e.read()[:100]!r}"
+            except Exception as e:  # noqa: BLE001
+                last = f"{model}: {e}"
+            time.sleep(20 + 10 * attempt)
         raise RuntimeError(last or "pollinations failed")
+
+    def _horde(self, prompt, out, seed):
+        """Stable Horde, anonymous: free community GPUs, slower (queue), a last resort."""
+        import subprocess
+        h = {"apikey": "0000000000", "Client-Agent": "polo-factory:1:none"}
+        body = {"prompt": prompt[:900] + " ### cartoon, painting, text, watermark, deformed, ugly", "nsfw": False, "r2": False, "shared": False,
+                "models": ["Realistic Vision V6.0 B1", "Deliberate", "stable_diffusion"],
+                "params": {"sampler_name": "k_euler_a", "cfg_scale": 6, "width": 576, "height": 1024, "steps": 30, "n": 1, "seed": str(seed), "karras": True}}
+        rid = json.loads(_req("https://stablehorde.net/api/v2/generate/async", body, headers=h))["id"]
+        for _ in range(90):
+            time.sleep(8)
+            st = json.loads(_req(f"https://stablehorde.net/api/v2/generate/status/{rid}", headers=h))
+            if st.get("done") and st.get("generations"):
+                img = st["generations"][0]["img"]
+                raw = _req(img) if img.startswith("http") else base64.b64decode(img)
+                open(out + ".webp", "wb").write(raw)
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out + ".webp", "-q:v", "2", out], check=True)
+                return "horde"
+            if st.get("faulted"):
+                break
+        raise RuntimeError("horde: no image in time")
 
     def make(self, prompt, out, seed=1):
         errs = []
@@ -80,7 +101,7 @@ class ImageGen:
                 errs.append(f"{p}: {e}")
                 self.log.append(f"FAIL {p}: {str(e)[:400]}")
                 self.fails[p] = self.fails.get(p, 0) + 1
-                if self.fails[p] >= 2:
+                if self.fails[p] >= (1 if p == "gemini" else 3):
                     self.order = [x for x in self.order if x != p] + [p]   # stop trying a provider that keeps failing first
         raise RuntimeError("; ".join(errs))
 

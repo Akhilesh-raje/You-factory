@@ -1,41 +1,107 @@
 {
-  "title": "The garage that became Amazon",
-  "voice": "bm_george",
-  "speed": 0.95,
-  "style": "1990s TV drama still, shot on 35mm film, warm Kodak Portra tones, soft diffusion glow, fine film grain, golden hour light, shallow depth of field, cinematic, photorealistic, vertical frame, no text, no logos",
-  "sentences": [
-    "Nineteen ninety-four. New York City.",
-    "A young Wall Street star walks away from a high-paying job.",
-    "His friends think he is crazy. His idea? Selling books over the internet.",
-    "He drives west, writing his business plan on the road.",
-    "In the garage of a rented house in Bellevue, Washington, with desks made from old doors, he builds a store with no shelves.",
-    "Why books? Millions of titles, easy to ship, and almost nobody was selling them online.",
-    "In nineteen ninety-seven, the company went public at eighteen dollars a share.",
-    "That garage startup was Amazon.",
-    "Next: why he named it after the biggest river on Earth."
-  ],
-  "keys": ["1994", "Wall", "Street", "crazy", "books", "internet", "west", "garage", "doors", "shelves", "millions", "online", "1997", "eighteen", "dollars", "Amazon", "river", "Earth"],
-  "caption_override": {"0": "1994. New York City.", "6": "In 1997, the company went public at $18 a share."},
-  "beats": [
-    {"s": [0, 1], "shots": [
-      "a tall young man in a camel overcoat walking away from the camera along a snowy Manhattan street at dusk, yellow taxis, warm glowing shop windows, 1994",
-      "interior of a 1990s Wall Street trading office with CRT monitors, a young man in a suit standing at a big window looking out at the city lights at night, seen from behind"]},
-    {"s": [2], "shots": [
-      "three friends in a 1990s diner booth, one young man leaning forward explaining something excitedly while the others look doubtful, warm lamp light, evening",
-      "close-up of a young man's hands resting on a stack of hardcover books on a wooden desk, a beige 1990s computer glowing in the background"]},
-    {"s": [3], "shots": [
-      "an old 1990s car driving west on an empty desert highway at sunrise, long road, lens flare, wide cinematic shot",
-      "inside a car at golden hour, a man in the passenger seat typing on a 1990s laptop, the landscape rushing by the window"]},
-    {"s": [4], "shots": [
-      "a cluttered suburban garage in 1994 turned into an office, desks made from wooden doors, boxes of books, beige computers, a young man packing a book into a box, warm tungsten light",
-      "a Pacific Northwest suburban house in the rain at night, the garage door open with warm light glowing inside, cardboard boxes stacked, 1995"]},
-    {"s": [5], "shots": [
-      "endless shelves of books in a huge old library, warm golden light, rows stretching far into the distance",
-      "a 1990s warehouse with workers stacking cardboard boxes of books, warm tungsten light, dust in the air"]},
-    {"s": [6, 7], "shots": [
-      "a crowded 1997 stock exchange floor, traders cheering and throwing paper, dramatic warm light",
-      "a plain cardboard shipping box on a front doorstep at golden hour, warm sunlight, shallow depth of field"]},
-    {"s": [8], "shots": [
-      "aerial view of a vast rainforest river winding through jungle at sunrise, golden mist, cinematic"]}
-  ]
+ "title": "The garage that became Amazon",
+ "voice": "bm_george",
+ "speed": 1.05,
+ "style": "1990s TV drama still, shot on 35mm film, warm Kodak Portra tones, soft diffusion glow, fine film grain, golden hour light, shallow depth of field, cinematic, photorealistic, vertical frame, no text, no logos",
+ "sentences": [
+  "Nineteen ninety-four. New York City.",
+  "A young Wall Street star walks away from a high-paying job.",
+  "His friends think he is crazy. His idea? Selling books over the internet.",
+  "He drives west, writing his business plan on the road.",
+  "In a rented garage in Bellevue, with desks made from old doors, he builds a store with no shelves.",
+  "Why books? Millions of titles, easy to ship, and almost nobody was selling them online.",
+  "In nineteen ninety-seven, the company went public at eighteen dollars a share.",
+  "That garage startup was Amazon.",
+  "Next: why he named it after the biggest river on Earth."
+ ],
+ "keys": [
+  "1994",
+  "Wall",
+  "Street",
+  "crazy",
+  "books",
+  "internet",
+  "west",
+  "garage",
+  "doors",
+  "shelves",
+  "millions",
+  "online",
+  "1997",
+  "eighteen",
+  "dollars",
+  "Amazon",
+  "river",
+  "Earth"
+ ],
+ "caption_override": {
+  "0": "1994. New York City.",
+  "6": "In 1997, the company went public at $18 a share."
+ },
+ "beats": [
+  {
+   "s": [
+    0,
+    1
+   ],
+   "shots": [
+    "a tall young man in a camel overcoat walking away from the camera along a snowy Manhattan street at dusk, yellow taxis, warm glowing shop windows, 1994",
+    "interior of a 1990s Wall Street trading office with CRT monitors, a young man in a suit standing at a big window looking out at the city lights at night, seen from behind"
+   ]
+  },
+  {
+   "s": [
+    2
+   ],
+   "shots": [
+    "three friends in a 1990s diner booth, one young man leaning forward explaining something excitedly while the others look doubtful, warm lamp light, evening",
+    "close-up of a young man's hands resting on a stack of hardcover books on a wooden desk, a beige 1990s computer glowing in the background"
+   ]
+  },
+  {
+   "s": [
+    3
+   ],
+   "shots": [
+    "an old 1990s car driving west on an empty desert highway at sunrise, long road, lens flare, wide cinematic shot",
+    "inside a car at golden hour, a man in the passenger seat typing on a 1990s laptop, the landscape rushing by the window"
+   ]
+  },
+  {
+   "s": [
+    4
+   ],
+   "shots": [
+    "a cluttered suburban garage in 1994 turned into an office, desks made from wooden doors, boxes of books, beige computers, a young man packing a book into a box, warm tungsten light",
+    "a Pacific Northwest suburban house in the rain at night, the garage door open with warm light glowing inside, cardboard boxes stacked, 1995"
+   ]
+  },
+  {
+   "s": [
+    5
+   ],
+   "shots": [
+    "endless shelves of books in a huge old library, warm golden light, rows stretching far into the distance",
+    "a 1990s warehouse with workers stacking cardboard boxes of books, warm tungsten light, dust in the air"
+   ]
+  },
+  {
+   "s": [
+    6,
+    7
+   ],
+   "shots": [
+    "a crowded 1997 stock exchange floor, traders cheering and throwing paper, dramatic warm light",
+    "a plain cardboard shipping box on a front doorstep at golden hour, warm sunlight, shallow depth of field"
+   ]
+  },
+  {
+   "s": [
+    8
+   ],
+   "shots": [
+    "aerial view of a vast rainforest river winding through jungle at sunrise, golden mist, cinematic"
+   ]
+  }
+ ]
 }

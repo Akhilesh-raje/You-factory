@@ -67,6 +67,7 @@ jobs:
         if: inputs.stills_only == '1' && matrix.part == 0
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |
+          set +e
           git config --global user.name "polo-bot"; git config --global user.email "polo-bot@users.noreply.github.com"
           git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" pv 2>/dev/null || {
             mkdir pv && cd pv && git init -q -b previews && git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" && cd ..; }
