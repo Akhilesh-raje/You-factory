@@ -87,7 +87,7 @@ def ts(t):
     h, r = divmod(max(0, t), 3600); m, sec = divmod(r, 60); return f"{int(h)}:{int(m):02d}:{sec:05.2f}"
 ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "", "[V4+ Styles]",
        "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
-       "Style: Default,Cormorant Garamond,86,&H00E8F0F5,&H00E8F0F5,&H00101010,&H70000000,1,0,0,0,100,100,0.6,0,1,2.4,4,2,100,215,640,1", "",
+       "Style: Default,EB Garamond,92,&H00E8F0F5,&H00E8F0F5,&H00101010,&H70000000,0,0,0,0,100,100,0.6,0,1,2.4,4,2,100,215,640,1", "",
        "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text"]
 words = T["words"]; chunks, cur = [], []
 for w in words:
@@ -100,7 +100,7 @@ for ci, c in enumerate(chunks):
     parts = []
     for w in c:
         core = re.sub(r"[^a-z0-9]", "", w["w"].lower()); txt = w["w"].replace("{", "(").replace("}", ")")
-        parts.append(("{\\i1\\fs96\\c&H5AB3D8&}" + txt + "{\\r}") if core in KEYS else txt)
+        parts.append(("{\\i1\\fs100\\c&H5AB3D8&}" + txt + "{\\r}") if core in KEYS else txt)
     ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},Default,,0,0,0,,{{\\fad(160,120)}}" + " ".join(parts))
 open(f"{WD}/cap.ass", "w", encoding="utf-8").write("\n".join(ass))
 
