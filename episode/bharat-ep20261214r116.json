@@ -1,0 +1,975 @@
+{
+ "title": "Kumbhalgarh: Duniya Ki Doosri Sabse Lambi Deewar Ka Itihas?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/aravalli_range_l_udaipur_l_r.jpg",
+   "caption": "Aravalli Range in Rajasthan",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "15TH CENTURY",
+   "narration": "सोचिए... आप भारत के राजस्थान राज्य के एक ऐसे पहाड़ पर खड़े हैं जहाँ चारों तरफ सिर्फ चट्टानें और गहरी घाटियाँ हैं। मैं हूँ मीरा, और Polo Hindi पर आज हम बात कर रहे हैं एक ऐसी दीवार की जो मीलों तक फैली है।",
+   "shots": [
+    {
+     "cue": "राजस्थान",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAJASTHAN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_jpg.jpg",
+   "caption": "Kumbhalgarh Fort overview",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "15TH CENTURY",
+   "narration": "यहाँ, अरावली हिल्स की पथरीली जमीन पर 1,100 मीटर की ऊंचाई पर एक ऐसा किला बना है जिसे दुनिया की सबसे लंबी दीवारों में गिना जाता है। इस किले का नाम है कुंभलगढ़।",
+   "shots": [
+    {
+     "cue": "कुंभलगढ़",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/aerial_view_of_kumbhalgarh.jpg",
+     "caption": "Aerial view of Kumbhalgarh",
+     "sub": "Rajasthan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_11.jpg",
+   "caption": "Wall of Kumbhalgarh",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "15TH CENTURY",
+   "narration": "लेकिन सवाल ये है कि राजाओं के इस दौर में इतनी बड़ी दीवार बनाने की आखिर क्या जरूरत पड़ी थी, जबकि अरावली की यह पहाड़ी खुद एक प्राकृतिक सुरक्षा थी?",
+   "shots": [
+    {
+     "cue": "दीवार",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/side_view_of_kumbhalgarh_for.jpg",
+     "caption": "Side view of Kumbhalgarh wall",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RANA KUMBHA AUR MANDAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/map_of_mewar_udaipur.jpg",
+   "caption": "Map of Mewar",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "1448 AD",
+   "narration": "इतिहास के दस्तावेज बताते हैं कि इस किले को 15वीं शताब्दी में मेवाड़ के राजा राणा कुंभ ने बनवाया था, जिनका साम्राज्य रणथंभौर से ग्वालियर तक फैला था।",
+   "shots": [
+    {
+     "cue": "मेवाड़",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MEWAR REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_055.jpg",
+   "caption": "Fort structure",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "1448 AD",
+   "narration": "उनके अधिकार वाले कुल 84 किलों में से अकेले 32 किलों को राणा कुंभ ने खुद बनवाया था, और कुंभलगढ़ उनमें सबसे बड़ा और सबसे पेचीदा था।",
+   "shots": [
+    {
+     "cue": "कुंभ",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/kumbhalgarh_008.jpg",
+     "caption": "Fort stonework",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/annals_and_antiquities_of_ra.jpg",
+   "caption": "Historical texts",
+   "sub": "Archive",
+   "move": "out",
+   "date": "1448 AD",
+   "narration": "इस विशाल रचना के पीछे दिमाग था उनके मुख्य वास्तुकार यानी चीफ आर्किटेक्ट मंडन का, जिन्होंने अपनी इस वास्तुकला को राजवल्लभ किताब में दर्ज किया।",
+   "shots": [
+    {
+     "cue": "मंडन",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_top_view.jpg",
+     "caption": "Top view of fort",
+     "sub": "Rajasthan",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "36 KILOMETER LAMBI DEEWAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_overview.jpg",
+   "caption": "Wall spanning the hills",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "15TH CENTURY",
+   "narration": "अब बात करते हैं उस आंकड़े की जो सबको हैरान कर देता है। इस किले के चारों तरफ बनी दीवार की लंबाई लगभग 36 किलोमीटर है!",
+   "shots": [
+    {
+     "cue": "किलोमीटर",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/ram_pol.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_front_view.jpg",
+   "caption": "Front view of ramparts",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "15TH CENTURY",
+   "narration": "यानी इतनी चौड़ी दीवार कि इस पर एक साथ कई घोड़े दौड़ सकते थे। शुरुआती फ्रंटल दीवारें 4.5 मीटर (15 फीट) की हैं।",
+   "shots": [
+    {
+     "cue": "सकते",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/chittorgarh_fort_jpg.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/aravalli_range_guru_shikhar.jpg",
+   "caption": "Aravalli peaks",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "15TH CENTURY",
+   "narration": "समुद्र तल से लगभग 1,100 मीटर की ऊंचाई पर बनी इस दीवार को भेद पाना किसी भी दुश्मन के लिए आसान नहीं था, और न ही यहाँ तक पहुँचना।",
+   "shots": [
+    {
+     "cue": "ऊंचाई",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/temple_in_kumbalgarh_fortres.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SATH DWAR AUR MANDIR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/ram_pol.jpg",
+   "caption": "Ram Pol gate",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "MEDIEVAL ERA",
+   "narration": "किले के अंदर जाने के लिए आपको कुल सात मजबूत फाटकों यानी गेट्स से गुजरना होगा, जो इसकी जटिल सुरक्षा का हिस्सा हैं।",
+   "shots": [
+    {
+     "cue": "गेट",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/gate_of_kumbhalgarh_fort.jpg",
+     "caption": "Gate of Kumbhalgarh",
+     "sub": "Rajasthan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_udaipur_dsc.jpg",
+   "caption": "Fort entrance",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "MEDIEVAL ERA",
+   "narration": "सबसे पहला एंट्री गेट अरेत पोल है, और ढलान पर आगे बढ़ने पर हॉल पोल आता है।",
+   "shots": [
+    {
+     "cue": "पोल",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_front.jpg",
+     "caption": "Fort front",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/temple_in_kumbalgarh_fortres.jpg",
+   "caption": "Temple inside fortress",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "MEDIEVAL ERA",
+   "narration": "और हैरान करने वाली बात ये है कि इस पूरे किले के परिसर के अंदर 360 से ज्यादा प्राचीन मंदिर बने हुए हैं, जिनमें जैन और हिंदू दोनों मंदिर शामिल हैं।",
+   "shots": [
+    {
+     "cue": "मंदिर",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/rajsamand_lake.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "HAMLE AUR MAHARANA PRATAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_viewed_at_s.jpg",
+   "caption": "Fort view",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "1578 AD",
+   "narration": "इतनी रक्षा प्रणाली होने के बावजूद इस पर कई हमले हुए। गुजरात के अहमद शाह द्वितीय ने 1457 में हमला किया, लेकिन मंदिर तोड़ने के बावजूद वह नाकाम रहा।",
+   "shots": [
+    {
+     "cue": "हमला",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GUJARAT TO MEWAR"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_tower_rajas.jpg",
+   "caption": "Fort tower",
+   "sub": "Rajasthan",
+   "move": "out",
+   "fit": "contain",
+   "date": "1578 AD",
+   "narration": "अकबर के जनरल शाहबाज खान ने अक्टूबर 1577 के हमले के बाद छह महीने के लंबे घेराव के बाद अप्रैल 1578 में इस पर कब्जा किया था, जिसे 1583 में महाराणा प्रताप ने फिर जीत लिया।",
+   "shots": [
+    {
+     "cue": "कब्जा",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_badal_mahal.jpg",
+     "caption": "Badal Mahal",
+     "sub": "Rajasthan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_view.jpg",
+   "caption": "Kumbhalgarh view",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "1578 AD",
+   "narration": "यही किला महान योद्धा, राजा और मिलिट्री लीडर महाराणा प्रताप की जन्मभूमि भी है, जो मेवाड़ के इतिहास का अहम हिस्सा हैं।",
+   "shots": [
+    {
+     "cue": "प्रताप",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/chittorgarh_fort_jpg.jpg",
+     "caption": "Chittorgarh fort",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AAJ KA ITIHAS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/bijoliya_parasnath_49.jpg",
+   "caption": "Jain temple structure",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "2013",
+   "narration": "साल 2013 में कंबोडिया के फ्नोम पेन में हुई यूनेस्को की बैठक में इसे हिल फोर्ट्स ऑफ राजस्थान के तहत वर्ल्ड हेरिटेज साइट घोषित किया गया।",
+   "shots": [
+    {
+     "cue": "यूनेस्को",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/20191207_city_palace_udaipur.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/aravalli.jpg",
+   "caption": "Udaipur palace",
+   "move": "in",
+   "sub": "Rajasthan",
+   "date": "2013",
+   "narration": "आज राजस्थान पर्यटन विभाग यहाँ तीन दिन का शानदार उत्सव आयोजित करता है जिसमें राणा कुंभ की कला और वास्तुकला के प्रति जुनून की यादें ताजा होती हैं।",
+   "shots": [
+    {
+     "cue": "उत्सव",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/rajsamand_lake.jpg",
+     "caption": "Rajsamand Lake",
+     "sub": "Rajasthan",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/a_view_of_udaipur_aravalli_h.jpg",
+   "caption": "Udaipur and Aravalli",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "2013",
+   "narration": "तो क्या आप कभी गए हैं इस अद्भुत किले में? हमें कमेंट्स में जरूर बताइए। मैं हूँ मीरा, यह था Polo Hindi - हमारे चैनल को सब्सक्राइब कीजिए, और मैं आपको मिलूँगी राजस्थान की अगली कहानी में!",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAJASTHAN SERIES"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "JAL AUR VAAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_top_view.jpg",
+   "caption": "Top view of fort",
+   "sub": "Rajasthan",
+   "move": "in",
+   "fit": "contain",
+   "date": "1578 AD",
+   "narration": "लेकिन किले के भीतर सिर्फ मंदिर और महल ही नहीं हैं। पानी की जरूरत को पूरा करने के लिए यहाँ खास इंतजाम किए गए थे ताकि लंबे घेराव का सामना हो सके।",
+   "shots": [
+    {
+     "cue": "पानी",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_front.jpg",
+     "caption": "Fort front",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/side_view_of_kumbhalgarh_for.jpg",
+   "caption": "Side view of Kumbhalgarh wall",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "1578 AD",
+   "narration": "मुगल जनरल शाहबाज खान के 1578 के हमले के बाद, ठीक हल्ला पोल के पास बादशाही बावड़ी नाम की एक सीढ़ीदार टंकी बनाई गई थी।",
+   "shots": [
+    {
+     "cue": "बावड़ी",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_tower_rajas.jpg",
+     "caption": "Fort tower",
+     "sub": "Rajasthan",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_badal_mahal.jpg",
+   "caption": "Badal Mahal",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "1578 AD",
+   "narration": "इस बावड़ी का मकसद सैनिकों को पानी देना था ताकि युद्ध के वक्त भी किला अडिग रहे, क्योंकि बिना पानी के इतनी बड़ी सेना को बचाना नामुमकिन था।",
+   "shots": [
+    {
+     "cue": "किला",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_udaipur_dsc.jpg",
+     "caption": "Fort entrance",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MANDIR AUR SHILP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/bijoliya_parasnath_49.jpg",
+   "caption": "Jain temple structure",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "15TH CENTURY",
+   "narration": "अब ज़रा उन मंदिरों के बारे में बात करते हैं जो इस किले को एक अलग ही आध्यात्मिक पहचान देते हैं।",
+   "shots": [
+    {
+     "cue": "मंदिर",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/peter_paul_fortress_in_spb_0.jpg",
+     "caption": "Temple inside fortress",
+     "move": "in",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_008.jpg",
+   "caption": "Fort stonework",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "15TH CENTURY",
+   "narration": "यहाँ बने 360 से ज्यादा मंदिरों में ऊंचे प्लेटफॉर्म पर बने गणेश मंदिर और चारभुजा मंदिर प्रमुख हैं, जो हिंदू वास्तुकला का बेहतरीन नमूना पेश करते हैं।",
+   "shots": [
+    {
+     "cue": "गणेश",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/kumbhalgarh_055.jpg",
+     "caption": "Fort structure",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_viewed_at_s.jpg",
+   "caption": "Fort view",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "15TH CENTURY",
+   "narration": "इसके अलावा, नीलकंठ महादेव मंदिर में काले पत्थर से बनी भगवान शिव की मूर्ति है जिसे 12 हाथों के साथ दर्शाया गया है, जिसे बाद में राणा सांगा ने रेनोवेट कराया था।",
+   "shots": [
+    {
+     "cue": "शिव",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_overview.jpg",
+     "caption": "Fort overview",
+     "sub": "Rajasthan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MEWAR KI BHUGOL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/map_of_mewar_udaipur.jpg",
+   "caption": "Map of Mewar",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "MEDIEVAL ERA",
+   "narration": "कुंभलगढ़ जिस पूरे इलाके में स्थित है, उसे मेवाड़ कहा जाता है। इसका पुराना नाम मेदपाट हुआ करता था, जिसका जिक्र 996-997 ईस्वी के शिलालेखों में मिलता है।",
+   "shots": [
+    {
+     "cue": "मेवाड़",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MEWAR REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/aravalli_range_l_udaipur_l_r.jpg",
+   "caption": "Aravalli Range in Rajasthan",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "MEDIEVAL ERA",
+   "narration": "इतिहासकारों के अनुसार, यहाँ की पथरीली जमीन, संगमरमर जैसे पत्थरों और घने जंगलों ने हमेशा से हमलावरों के खिलाफ एक प्राकृतिक सुरक्षा कवच का काम किया है।",
+   "shots": [
+    {
+     "cue": "जंगल",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/1_aravalli_range_in_rajastha.jpg",
+     "caption": "Aravali mountains",
+     "sub": "Rajasthan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BADAL MAHAL KI UNCHAI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/agriculture_farms_in_aravall.jpg",
+   "caption": "Badal Mahal",
+   "move": "in",
+   "sub": "Rajasthan",
+   "date": "15TH CENTURY",
+   "narration": "किले के सबसे ऊंचे हिस्से पर बादल महल बना है। यहाँ से खड़े होकर देखने पर अरावली रेंज मीलों दूर तक साफ दिखाई देती है।",
+   "shots": [
+    {
+     "cue": "महल",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/aravalli_hills_south_rajasth.jpg",
+     "caption": "Top view of fort",
+     "move": "in",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_front_view.jpg",
+   "caption": "Front view of ramparts",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "15TH CENTURY",
+   "narration": "सोचकर हैरानी होती है कि बिना किसी आधुनिक मशीन के राजाओं ने इतनी ऊंचाई पर इतना विशाल ढांचा कैसे खड़ा कर दिया होगा।",
+   "shots": [
+    {
+     "cue": "ऊंचाई",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/our_lady_of_mount_carmel_and.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_jpg.jpg",
+   "caption": "Kumbhalgarh Fort",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "15TH CENTURY",
+   "narration": "यही वजह है कि कुंभलगढ़ को राजस्थान के सबसे सुरक्षित पहाड़ी किलों में गिना जाता है, जिसे विलियम वेस्टहैड ने 1836 में 'द फोर्ट्रेस ऑफ बावरी' के रूप में चित्रित किया था।",
+   "shots": [
+    {
+     "cue": "जिसे",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/aerial_view_of_kumbhalgarh.jpg",
+     "caption": "Aerial view",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VIRASAT AUR SANYASI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/annals_and_antiquities_of_ra.jpg",
+   "caption": "Historical texts",
+   "sub": "Archive",
+   "move": "out",
+   "date": "1818 AD",
+   "narration": "साल 1818 में एक दिलचस्प घटना घटी जब संन्यासियों का एक armed band इस किले की रक्षा के लिए एक गैरीसन के रूप में सामने आया।",
+   "shots": [
+    {
+     "cue": "किले",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/kumbhalgarh_11.jpg",
+     "caption": "Wall of Kumbhalgarh",
+     "sub": "Rajasthan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/avenue_saint_denis_seen_from.jpg",
+   "caption": "Rajsamand Lake",
+   "move": "in",
+   "sub": "Rajasthan",
+   "date": "1818 AD",
+   "narration": "लेकिन बाद में जेम्स टॉड की समझाइश के बाद इसे अंग्रेजों ने अपने कब्जे में ले लिया, और बाद में यह फिर उदयपुर राज्य को वापस मिल गया।",
+   "shots": [
+    {
+     "cue": "अंग्रेज",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/20191207_city_palace_udaipur.jpg",
+     "caption": "City palace",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAHI SAWAAL AUR ANT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/a_view_of_the_aravalli_mount.jpg",
+   "caption": "Fort overview",
+   "move": "in",
+   "sub": "Rajasthan",
+   "date": "TODAY",
+   "narration": "तो जिस सवाल से हमने शुरुआत की थी कि इतनी बड़ी दीवार क्यों बनाई गई, उसका जवाब है पूर्ण सुरक्षा और रणनीतिक नियंत्रण का वह सपना जो राणा कुंभ ने देखा था।",
+   "shots": [
+    {
+     "cue": "सुरक्षा",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/parc_des_bastions_caloc_dre.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/gate_of_kumbhalgarh_fort.jpg",
+   "caption": "Gate of Kumbhalgarh",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "क्या आपने कभी इतनी लंबी दीवार को अपनी आँखों से देखा है? हमें नीचे कमेंट्स में लिखकर बताइए।",
+   "shots": [
+    {
+     "cue": "कमेंट",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/aerial_image_of_the_marienbe.jpg",
+     "caption": "Ram Pol gate",
+     "move": "in",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/a_view_of_udaipur_aravalli_h.jpg",
+   "caption": "Udaipur and Aravalli",
+   "sub": "Rajasthan",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "story",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "JAIN MANDIR AUR SHILP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/rajasthan_aravalli_range.jpg",
+   "caption": "Jain temple structure",
+   "move": "in",
+   "sub": "Rajasthan",
+   "date": "15TH CENTURY",
+   "narration": "कुंभलगढ़ के इस विशाल किले में सिर्फ हिंदू मंदिर ही नहीं, बल्कि जैन वास्तुकला के भी शानदार नमूने छिपे हैं।",
+   "shots": [
+    {
+     "cue": "मंदिर",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/aravalli.jpg",
+     "caption": "Temple inside fortress",
+     "move": "out",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/peter_paul_fortress_in_spb_0.jpg",
+   "caption": "Fort stonework",
+   "move": "out",
+   "sub": "Rajasthan",
+   "date": "15TH CENTURY",
+   "narration": "यहाँ साल 1513 में बना पार्श्वासनाथ मंदिर और बावन यानी 52 जैन मंदिर इस बात की गवाही देते हैं कि यहाँ अलग-अलग संस्कृतियों का सम्मान था।",
+   "shots": [
+    {
+     "cue": "पार्श्वासनाथ",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/1_aravalli_range_in_rajastha.jpg",
+     "caption": "Fort structure",
+     "move": "out",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/agriculture_farms_in_aravall.jpg",
+   "caption": "Fort view",
+   "move": "out",
+   "sub": "Rajasthan",
+   "date": "15TH CENTURY",
+   "narration": "इन मंदिरों की नक्काशी देखकर आज भी कारीगरों की बारीकी पर यकीन करना मुश्किल हो जाता है, जो राजवल्लभ ग्रंथ में दर्ज नियमों पर बनी थीं।",
+   "shots": [
+    {
+     "cue": "नक्काशी",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/aravalli_hills_south_rajasth.jpg",
+     "caption": "Fort overview",
+     "move": "out",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VEDI MANDIR KI RAHASYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/our_lady_of_mount_carmel_and.jpg",
+   "caption": "Front view of ramparts",
+   "move": "out",
+   "sub": "Rajasthan",
+   "date": "1457 AD",
+   "narration": "इन सभी संरचनाओं के बीच वेदी मंदिर का इतिहास भी कम दिलचस्प नहीं है, जिसे राणा कुंभ ने 1457 में बनवाया था।",
+   "shots": [
+    {
+     "cue": "वेदी",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/aravalli_range_guru_shikhar.jpg",
+     "caption": "Top view of fort",
+     "move": "out",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_view.jpg",
+   "caption": "Side view of Kumbhalgarh wall",
+   "move": "out",
+   "sub": "Rajasthan",
+   "date": "1457 AD",
+   "narration": "यह एक ऐसा जैन मंदिर है जो यज्ञ या अनुष्ठानों के लिए विशेष रूप से तैयार किया गया था और आज भी अच्छी हालत में बचा हुआ है।",
+   "shots": [
+    {
+     "cue": "अनुष्ठान",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/avenue_saint_denis_seen_from.jpg",
+     "caption": "Fort tower",
+     "move": "out",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/a_view_of_the_aravalli_mount.jpg",
+   "caption": "Badal Mahal",
+   "move": "out",
+   "sub": "Rajasthan",
+   "date": "1457 AD",
+   "narration": "लेकिन क्या आप जानते हैं कि इतने कठिन भूगोल में जहाँ बलुआ पत्थर और मार्बल की चट्टानें हैं, इतनी सटीक इंजीनियरिंग कैसे संभव हुई होगी?",
+   "shots": [
+    {
+     "cue": "इंजीनियरिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/parc_des_bastions_caloc_dre.jpg",
+     "caption": "Fort entrance",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ARAVALLI KI PRAKRITIK SURAKSHA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/rajasthan_aravalli_range.jpg",
+   "caption": "Aravalli Range",
+   "sub": "Rajasthan",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "अरावली की इन चट्टानों और पहाड़ियों ने इस किले को वह ढाल दी जो दुनिया में किसी और के पास नहीं थी, और यहीं से मेवाड़ की असली ताकत तय हुई।",
+   "shots": [
+    {
+     "cue": "किसी",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/aerial_image_of_the_marienbe.jpg",
+     "caption": "Aravali mountains",
+     "move": "out",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/ram_pol.jpg",
+   "caption": "Kumbhalgarh Fort",
+   "move": "left",
+   "sub": "Rajasthan",
+   "date": "TODAY",
+   "narration": "यही वजह है कि सदियों और अनगिनत हमलों के बीत जाने के बाद भी यह 36 किलोमीटर लंबी दीवार आज अपनी पूरी शान के साथ अरावली पर खड़ी है।",
+   "shots": [
+    {
+     "cue": "दीवार",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/chittorgarh_fort_jpg.jpg",
+     "caption": "Aerial view",
+     "move": "left",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_fort_jpg.jpg",
+   "caption": "Gate of Kumbhalgarh",
+   "move": "left",
+   "sub": "Rajasthan",
+   "date": "TODAY",
+   "narration": "तो क्या आपको लगता है कि आज की आधुनिक तकनीक भी इस पुरानी दीवार की बराबरी कर सकती है? हमें नीचे कमेंट्स में लिखकर जरूर बताइए।",
+   "shots": [
+    {
+     "cue": "कमेंट",
+     "type": "image",
+     "src": "images/bharat-ep20261214r116/aerial_view_of_kumbhalgarh.jpg",
+     "caption": "Ram Pol gate",
+     "move": "left",
+     "sub": "Rajasthan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r116/kumbhalgarh_11.jpg",
+   "caption": "Udaipur and Aravalli",
+   "move": "left",
+   "sub": "Rajasthan",
+   "date": "TODAY",
+   "narration": "Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "story",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  }
+ ]
+}
