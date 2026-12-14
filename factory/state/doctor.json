@@ -217,10 +217,10 @@
  },
  {
   "run": "49233487694",
-  "date": "2026-12-14 08:33",
+  "date": "2026-12-14 08:37",
   "step": "2 Research, write, fact-check, quality gate",
-  "kind": "bug",
-  "summary": "The LLM fallback handler crashes with an AttributeError when muse-ember returns a null response and sends unsupported response_format parameters to toolcall models, preventing episode extension rounds and causing quality gate word count failures.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/40 - auto-merged and re-ran"
+  "kind": "transient",
+  "summary": "The episode generation failed the quality gate because the free AI models returned responses that were too short across all retry attempts. Rerunning the workflow should succeed when the AI models return complete drafts.",
+  "action": "re-ran the factory once"
  }
 ]
