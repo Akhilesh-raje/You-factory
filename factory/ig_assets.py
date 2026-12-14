@@ -6,11 +6,11 @@
 Records them in the manifest ("carousel": [...], "story_image": ...)."""
 import json, sys, textwrap
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
-from common import CFG, FACTORY, ROOT, STATE, display_font, headline, log
+from common import CFG, FACTORY, ROOT, STATE, card_text, display_font, headline, log
 
 YELLOW, WHITE = (255, 210, 63), (255, 255, 255)
 # On-image labels; a channel can translate them with "labels" in its config.json
-L = {"swipe": "SWIPE  →", "want": "WANT THE WHOLE STORY?", "watch": "WATCH THE FULL VIDEO ON YOUTUBE",
+L = {"swipe": "SWIPE  »", "want": "WANT THE WHOLE STORY?", "watch": "WATCH THE FULL VIDEO ON YOUTUBE",
      "bio": "LINK IN BIO", "new": "NEW VIDEO", "now": "NOW ON YOUTUBE · LINK IN BIO", "full": "Full story on YouTube: ",
      **CFG.get("labels", {})}
 
@@ -32,16 +32,37 @@ def background(photo, w, h, dark=0.45):
     return Image.blend(im, Image.new("RGB", (w, h), (0, 0, 0)), dark)
 
 
-def block(draw, text, w, top, size, color, max_chars):
-    f = font(size)
-    lines = textwrap.wrap(text, max_chars) or [""]
+def wrap(draw, text, f, room, max_chars):
+    lines = []
+    for line in textwrap.wrap(text, max_chars, break_long_words=False) or [""]:
+        cur = ""
+        for word in line.split():
+            if cur and draw.textlength(f"{cur} {word}", font=f) > room:
+                lines.append(cur)
+                cur = word
+            else:
+                cur = f"{cur} {word}".strip()
+        lines.append(cur)
+    return lines
+
+
+def block(draw, text, w, top, size, color, max_chars, bottom=1200):
+    while True:
+        f = font(size)
+        lines = wrap(draw, text, f, w - 100, max_chars)
+        step = int(size * 1.3) + 24
+        fits = top + step * len(lines) <= bottom and max(draw.textlength(x, font=f) for x in lines) <= w - 80
+        if fits or size <= 40:
+            break
+        size -= 4
     y = top
     for line in lines:
         tw = draw.textlength(line, font=f)
         pad = 18
-        draw.rectangle([(w - tw) / 2 - pad, y - 6, (w + tw) / 2 + pad, y + size + 14], fill=(0, 0, 0, 215))
+        box = draw.textbbox(((w - tw) / 2, y), line, font=f)
+        draw.rectangle([box[0] - pad, box[1] - pad, box[2] + pad, box[3] + pad], fill=(0, 0, 0, 215))
         draw.text(((w - tw) / 2, y), line, font=f, fill=color)
-        y += size + 30
+        y += step
     return y
 
 
@@ -63,7 +84,7 @@ def main(name):
     photos = ([thumb] if thumb.exists() else []) + [p for p in imgs if p != thumb]
     pick = lambda k: photos[k % len(photos)] if photos else None
 
-    cards = meta.get("carousel") or [meta["title"]]
+    cards = [card_text(c) for c in meta.get("carousel") or [] if card_text(c)] or [meta["title"]]
     cards = cards[:5] + [L["full"] + CFG["channel"]]
     W, H, out = 1080, 1350, []
     for i, text in enumerate(cards, 1):
@@ -71,7 +92,7 @@ def main(name):
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
         if i == 1:
-            block(d, headline(text), W, 470, 104, WHITE, 16)
+            block(d, headline(text), W, 380, 104, WHITE, 16, bottom=1040)
             block(d, L["swipe"], W, 1080, 56, YELLOW, 30)
         elif i == len(cards):
             block(d, L["want"], W, 420, 92, YELLOW, 18)

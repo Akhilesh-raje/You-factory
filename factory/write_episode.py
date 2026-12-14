@@ -6,7 +6,7 @@ Writes episode/<name>.json, episode/vshorts/<name>-s1..4.json, public/images/<na
 factory/state/<name>.meta.json (title, description, tags, thumbnail text/photo, shorts titles).
 """
 import json, random, re, sys, time
-from common import CFG, FACTORY, ROOT, STATE, add_skipped, brain, learnings, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text
+from common import CFG, FACTORY, ROOT, STATE, add_skipped, brain, learnings, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text, card_text, cut_words
 from quality_gate import repair_episode, repair_short, GateError
 
 PALETTE = ["#d4a843", "#b83227", "#2b8a57", "#2457a6", "#a66d2e", "#7a4ea3"]
@@ -370,7 +370,7 @@ def convert(ep, name, photos):
                 continue
             vis = to_visual(sc.get("visual", {}), name, photos, j, long_form=False) or {"type": "photo"}
             ss.append({**vis, "narration": nar, "shots": []})
-        l1, l2 = sh.get("title_line1", "")[:18].upper(), sh.get("title_line2", "")[:22].upper()
+        l1, l2 = cut_words(sh.get("title_line1", ""), 18).upper(), cut_words(sh.get("title_line2", ""), 22).upper()
         shorts.append({"id": f"{name}-s{k}", "title": f"{l1} / {l2}", "shortTitle": [l1, l2], "localVoice": voice, **vx,
                        "localSpeed": CFG["voice_speed"], "captions": True, "guide": False, "scenes": ss,
                        "yt_title": sh.get("yt_title", f"{l1} {l2}")[:55]})
@@ -478,7 +478,7 @@ def main(name):
             "tags": raw.get("tags", [])[:16], "hashtags": raw.get("hashtags", [])[:5],
             "ig_caption": raw.get("ig_caption", raw["title"])[:2000],
             "ig_hashtags": [re.sub(r"[^a-z0-9]", "", h.lower()) for h in raw.get("ig_hashtags", [])][:28],
-            "carousel": [str(x).strip()[:140] for x in raw.get("carousel", []) if str(x).strip()][:6],
+            "carousel": [card_text(x)[:140] for x in raw.get("carousel", []) if card_text(x)][:6],
             "thumbnail_text": raw.get("thumbnail_text", raw["title"])[:30], "thumbnail_photo": thumb,
             "shorts": [{"id": f"{name}-s{k}", "yt_title": s["yt_title"]} for k, s in enumerate(shorts, 1)],
             "fact_fixes": fixes, "gate_notes": notes}

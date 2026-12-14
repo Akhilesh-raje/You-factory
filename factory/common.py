@@ -1,5 +1,6 @@
 """Shared helpers for the YTT factory: config, state, HTTP, the free LLM (Gemini -> OpenRouter fallback),
 Wikipedia and Wikimedia Commons. Standard library only."""
+import ast
 import json, os, pathlib, re, time, urllib.parse, urllib.request, urllib.error
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent          # the video project (empires-of-africa)
@@ -153,8 +154,49 @@ def display_font():
     """Font for thumbnails, covers and Instagram cards: config "font_file" (e.g. a Devanagari font for
     a Hindi channel), else Anton."""
     f = CFG.get("font_file")
-    p = pathlib.Path(f) if f else ROOT / "src" / "fonts" / "Anton-Regular.ttf"
+    p = ROOT / f if f else ROOT / "src" / "fonts" / "Anton-Regular.ttf"
     return p if p.exists() else ROOT / "src" / "fonts" / "Anton-Regular.ttf"
+
+
+def text_overlay(path, size, lines, box_pad=22):
+    """Transparent PNG with boxed headline lines, drawn with Pillow (it shapes Hindi matras correctly,
+    ffmpeg drawtext does not). lines = [(text, font_size, rgb, x or None to centre, y)]; a line too wide
+    for the picture is shrunk until it fits."""
+    from PIL import Image, ImageDraw, ImageFont
+    im = Image.new("RGBA", size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for text, fs, color, x, y in lines:
+        room = size[0] - 2 * (box_pad + 20) if x is None else size[0] - x - box_pad - 20
+        f = ImageFont.truetype(str(display_font()), fs)
+        while fs > 24 and d.textlength(text, font=f) > room:
+            fs -= 4
+            f = ImageFont.truetype(str(display_font()), fs)
+        left = (size[0] - d.textlength(text, font=f)) / 2 if x is None else x
+        box = d.textbbox((left, y), text, font=f)
+        d.rectangle([box[0] - box_pad, box[1] - box_pad, box[2] + box_pad, box[3] + box_pad], fill=(0, 0, 0, 217))
+        d.text((left, y), text, font=f, fill=color)
+    im.save(path)
+
+
+def cut_words(s, limit):
+    """Shorten to at most `limit` characters without cutting a word in half."""
+    s = " ".join(str(s).split())
+    if len(s) <= limit:
+        return s
+    head = s[:limit + 1]
+    return head.rsplit(" ", 1)[0] if " " in head else s[:limit]
+
+
+def card_text(c):
+    """Carousel card as plain text: the model sometimes returns {"card": "..."} instead of a string."""
+    if isinstance(c, str) and c.strip().startswith("{"):
+        try:
+            c = ast.literal_eval(c.strip())
+        except (ValueError, SyntaxError):
+            pass
+    if isinstance(c, dict):
+        c = next((v for v in c.values() if isinstance(v, str)), "")
+    return str(c).strip()
 
 
 def headline(s, extra=""):

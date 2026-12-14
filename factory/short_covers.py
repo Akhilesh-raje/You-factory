@@ -3,7 +3,7 @@ darkened, with its two title lines in huge type. Used as the Instagram Reel cove
 YouTube Short's thumbnail.
   python factory/short_covers.py <name>   -> out/<short-id>-cover.jpg for each Short in the manifest"""
 import json, re, subprocess, sys
-from common import ROOT, display_font, headline, log
+from common import ROOT, headline, log, text_overlay
 
 
 def dur(path):
@@ -22,7 +22,6 @@ def clean(s):
 def main(name):
     mf = ROOT / "out" / f"{name}-manifest.json"
     man = json.loads(mf.read_text(encoding="utf-8"))
-    font = display_font().as_posix().replace(":", "\\:")
     made = 0
     for s in man.get("shorts", []):
         video = ROOT / s["video"]
@@ -33,18 +32,17 @@ def main(name):
         lines = [clean(l) for l in lines if clean(l)] or [clean(s.get("title", ""))[:22]]
         # a frame ~35% in: past the opening title card, into the first real visual
         at = max(dur(video) * 0.35, 0.5)
-        draw = []
         size0 = 150 if max(len(l) for l in lines) <= 12 else 118
         y0 = 1180
-        for i, line in enumerate(lines[:2]):
-            color = "white" if i == 0 else "0xffd23f"
-            draw.append(f"drawtext=fontfile='{font}':expansion=none:text='{line}':fontsize={size0}:fontcolor={color}:"
-                        f"x=(w-text_w)/2:y={y0 + i * (size0 + 40)}:box=1:boxcolor=black@0.85:boxborderw=26")
-        vf = ("scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,eq=contrast=1.12:saturation=1.25,"
-              "drawbox=x=0:y=1050:w=1080:h=870:color=black@0.35:t=fill," + ",".join(draw))
+        png = ROOT / "out" / f"{s['id']}-cover-text.png"
+        text_overlay(png, (1080, 1920), [(line, size0, (255, 255, 255) if i == 0 else (255, 210, 63), None,
+                                          y0 + i * (size0 + 70)) for i, line in enumerate(lines[:2])], box_pad=26)
+        vf = ("[0:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,eq=contrast=1.12:saturation=1.25,"
+              "drawbox=x=0:y=1050:w=1080:h=870:color=black@0.35:t=fill[bg];[bg][1:v]overlay=0:0")
         out = ROOT / "out" / f"{s['id']}-cover.jpg"
-        r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{at:.2f}", "-i", str(video), "-vf", vf,
+        r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{at:.2f}", "-i", str(video), "-i", str(png), "-filter_complex", vf,
                             "-frames:v", "1", "-q:v", "3", str(out)], capture_output=True, text=True)
+        png.unlink(missing_ok=True)
         if r.returncode != 0 or not out.exists():
             log(f"  ! cover for {s['id']} failed: {r.stderr[:200]}")
             continue
