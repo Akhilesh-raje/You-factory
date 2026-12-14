@@ -230,5 +230,13 @@
   "kind": "bug",
   "summary": "Remotion failed to render chunk 1 because a referenced image file ('nomad_children_doing_homewor.jpg') could not be loaded from the local server. The image component does not gracefully handle missing images or failed loads, causing the entire video render to crash.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/41 - auto-merged and re-ran"
+ },
+ {
+  "run": "49247568763",
+  "date": "2026-12-14 09:03",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The map generation script crashed with a TypeError because the translation parameter ('tx') evaluated to None when processing a map view.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/42 - auto-merged and re-ran"
  }
 ]
