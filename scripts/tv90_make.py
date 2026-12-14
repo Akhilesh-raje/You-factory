@@ -46,7 +46,7 @@ ease = lambda x: x * x * (3 - 2 * x)
 def prep(s):
     im = cv2.imread(s["img"]); im = cv2.resize(im, (SW, SH), interpolation=cv2.INTER_LANCZOS4)
     blur = cv2.GaussianBlur(im, (0, 0), 1.2); im = cv2.addWeighted(im, 1.5, blur, -0.5, 0)       # a little crispness
-    d = cv2.resize(s["depth"], (SW, SH), interpolation=cv2.INTER_CUBIC); d = cv2.GaussianBlur(d, (0, 0), 4)
+    d = cv2.resize(s["depth"], (W, H), interpolation=cv2.INTER_CUBIC); d = cv2.GaussianBlur(d, (0, 0), 3)
     return im, d
 def frame(im, d, mv, t, seed):
     e = ease(t); u = (e - 0.5) * 2                      # u: -1 .. +1 over the shot
