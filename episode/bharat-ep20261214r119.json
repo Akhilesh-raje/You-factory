@@ -1,0 +1,857 @@
+{
+ "title": "Rajasthan ne 2000 saal Pehle ye Kaamal Kaise Kiya?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/slag_retort.jpg",
+   "caption": "ज़वार की प्राचीन खानें",
+   "sub": "Udaipur, Rajasthan",
+   "move": "in",
+   "date": "750 BCE",
+   "narration": "आज से लगभग 2,000 साल पहले, जब दुनिया के बड़े-बड़े साइंटिस्ट ये नहीं जानते थे कि ज़िंक (zinc) को पत्थर से अलग कैसे किया जाता है, राजस्थान के एक छोटे से गाँव में लोग इसे टनों के हिसाब से बना रहे थे।",
+   "shots": [
+    {
+     "cue": "राजस्थान",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAJASTHAN"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "UDAIPUR DISTRICT",
+   "date": "750 BCE",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi - और सच कहूँ तो, इस कहानी ने मेरा दिमाग घुमा दिया है। उदयपुर से करीब 35 किलोमीटर दूर बसा है ज़वार, जहाँ दुनिया का सबसे पुराना इंडस्ट्रियल ज़िंक स्मेल्टिंग सेंटर मिला है।",
+   "shots": [
+    {
+     "cue": "ज़वार",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/a_view_of_the_aravalli_mount.jpg",
+     "caption": "अरावली की पहाड़ियाँ",
+     "sub": "Udaipur",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/ancient_western_india_joppen.jpg",
+   "caption": "प्राचीन धातु विज्ञान",
+   "sub": "Ancient India",
+   "move": "in",
+   "fit": "contain",
+   "date": "750 BCE",
+   "narration": "लेकिन ज़िंक बनाना इतना बड़ा कारनामा क्यों था? असल में, लोहे या ताँबे को पिघलाना आसान है, पर ज़िंक के साथ एक बहुत बड़ी प्रॉब्लम थी... क्या आप अंदाज़ा लगा सकते हैं कि वो मुश्किल क्या थी?",
+   "shots": [
+    {
+     "cue": "प्रॉब्लम",
+     "type": "info",
+     "kind": "compare",
+     "title": "Melting vs Boiling",
+     "items": [
+      {
+       "label": "Iron Melts",
+       "value": "1,538°C",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Zinc Boils",
+       "value": "907°C",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "IMPOSSIBLE DISTILLATION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/dagger_india_louvre_mr13434.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "400 BCE",
+   "narration": "प्रॉब्लम ये थी कि ज़िंक को पत्थर से अलग करने के लिए 1,000–1,150 °C की गर्मी चाहिए। सोचिए, जैसे ही ज़िंक बनता, वो धुँआ बनकर गायब हो जाता।",
+   "shots": [
+    {
+     "cue": "गायब",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/hominid_coprolite_main_cave.jpg",
+     "caption": "भट्टी के अवशेष",
+     "sub": "Zawar Mines",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/slag_retort.jpg",
+   "caption": "मिट्टी के प्राचीन रिटॉर्ट्स",
+   "sub": "750 BCE",
+   "move": "in",
+   "date": "400 BCE",
+   "narration": "यूरोप के लोग 18वीं सदी तक इस पहेली को नहीं सुलझा पाए थे। लेकिन राजस्थान के भील समुदाय के लोगों ने इस क्षेत्र में कम से कम 750 BCE तक इसका तोड़ निकाल लिया था। उन्होंने अनोखे क्ले रिटॉर्ट्स का उपयोग करके डिस्टिलेशन की तकनीक ईजाद की।",
+   "shots": [
+    {
+     "cue": "तकनीक",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/jhoomar_and_domane_from_uppa.jpg",
+     "caption": "प्राचीन राजस्थानी औजार",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/samudraguptacoin.jpg",
+   "caption": "रिटॉर्ट का ढांचा",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Zawar",
+   "date": "400 BCE",
+   "narration": "उन्होंने मिट्टी के खास बेलनाकार बर्तन बनाए, जिन्हें 'रिटॉर्ट' (retort) कहा जाता था। ये करीब 10 सेंटीमीटर चौड़े और 30 सेंटीमीटर लंबे होते थे। लेकिन इन बर्तनों के अंदर एक ऐसी चीज़ लगाई जाती थी जिसे हम आज रसोई में इस्तेमाल करते हैं... क्या आप जानते हैं वो क्या थी?",
+   "shots": [
+    {
+     "cue": "रसोई",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/a_winter_crop_of_maize_near.jpg",
+     "caption": "स्थानीय खेती",
+     "sub": "Udaipur Region",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TURMERIC SECRET",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "The Furnace Recipe",
+   "sub": "Components",
+   "items": [
+    {
+     "label": "Zinc Ore",
+     "value": 50.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Charcoal",
+     "value": 40.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Turmeric",
+     "value": 10.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "10TH CENTURY",
+   "narration": "वो चीज़ थी हल्दी! इन बर्तनों के अंदर हल्दी का लेप लगाया जाता था। ज़िंक के पत्थर यानी ओर (ore) को कोयले के साथ इन बर्तनों में भरकर सील कर दिया जाता था। फिर ऐसे 36 बर्तनों को एक साथ एक भट्टी में रखा जाता।",
+   "shots": [
+    {
+     "cue": "भट्टी",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/iron_pillar_delhi_may_2008.jpg",
+     "caption": "प्राचीन स्मेल्टिंग साइट",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Zawar"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/rocket_warfare.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "10TH CENTURY",
+   "narration": "भट्टी का तापमान लगभग 1,150 डिग्री तक ले जाया जाता। गर्मी से ज़िंक गैस बनता, पर वो उड़ नहीं पाता था। बर्तनों के नीचे एक लंबी पाइप लगी होती थी जो पानी के कुंड में खुलती थी।",
+   "shots": [
+    {
+     "cue": "गैस",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/bhuri_river_a_tributary_of_w.jpg",
+     "caption": "तिरी नदी के पास",
+     "sub": "Udaipur District",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/lingotes_de_plomo.jpg",
+   "caption": "सॉलिड मेटल के ब्लॉक",
+   "sub": "Ancient Metallurgy",
+   "move": "in",
+   "date": "10TH CENTURY",
+   "narration": "जैसे ही ज़िंक की भाप पाइप से गुज़रती, वो ठंडी होकर फिर से सॉलिड बन जाती। ये किसी जादू से कम नहीं था! सवा दो हज़ार साल पहले के लोगों ने गैस को मेटल में बदलना सीख लिया था। लेकिन इस ज़िंक का आख़िर होता क्या था?",
+   "shots": [
+    {
+     "cue": "जादू",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/samudraguptacoin.jpg",
+     "caption": "प्राचीन भारतीय सिक्के",
+     "sub": "Gupta Period",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GLOBAL TRADE AND BRASS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Iran",
+    "China"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EXPORT ROUTES",
+   "date": "13TH CENTURY",
+   "narration": "इस ज़िंक से पीतल यानी 'ब्रास' (brass) बनाया जाता था। पीतल का इस्तेमाल मूर्तियाँ बनाने, सिक्के ढालने और बर्तन बनाने में होता था। ज़वार का ज़िंक इतना मशहूर था कि इसे फारस (Persia) और चीन तक भेजा जाता था।",
+   "shots": [
+    {
+     "cue": "सिक्के",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/details_of_the_top_of_iron_p.jpg",
+     "caption": "सिक्कों का व्यापार",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Trade History"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/jhoomar_and_domane_from_uppa.jpg",
+   "caption": "प्राचीन राजस्थानी गहने",
+   "sub": "Sirohi/Udaipur Style",
+   "move": "in",
+   "date": "13TH CENTURY",
+   "narration": "13वीं सदी के आसपास, ज़वार चाँदी (silver) के गहनों के लिए भी जाना जाने लगा। कहते हैं कि 'ज़वार' नाम उर्दू शब्द 'जवाहरात' से आया है। यहाँ के लोग सिर्फ़ माइनर्स नहीं थे, वो बेहतरीन कलाकार भी थे।",
+   "shots": [
+    {
+     "cue": "उर्दू",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/dagger_india_louvre_mr13434.jpg",
+     "caption": "मेटलवर्क का नमूना",
+     "sub": "Ancient India",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/garh_palace_bundi_protected.jpg",
+   "caption": "ऐतिहासिक रिकॉर्ड",
+   "sub": "Rajasthan",
+   "move": "out",
+   "fit": "contain",
+   "date": "13TH CENTURY",
+   "narration": "मुग़ल शहंशाह अकबर के दौर में भी 'आईन-ए-अकबरी' में ज़वार की खानों का ज़िक्र मिलता है। 1657 में मुँहता नैणसी ने यहाँ के चाँदी के व्यापार का पूरा हिसाब-किताब लिखा था। पर फिर अचानक, 1812 में यहाँ सब कुछ थम गया। क्यों?",
+   "shots": [
+    {
+     "cue": "थम",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/wakal_river_in_wali_village.jpg",
+     "caption": "सुनसान अरावली",
+     "sub": "Udaipur",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE END OF AN ERA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China"
+   ],
+   "highlight": [
+    "China",
+    "United Kingdom"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NEW COMPETITION",
+   "date": "1812",
+   "narration": "19वीं सदी की शुरुआत तक, चीन से ज़िंक का एक्सपोर्ट बढ़ गया था। साथ ही, यूरोप के लोगों ने भारत की इसी तकनीक को कॉपी करके बड़े लेवल पर ज़िंक बनाना शुरू कर दिया था।",
+   "shots": [
+    {
+     "cue": "कॉपी",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/adler_planetarium_n_68_ga_op.jpg",
+     "caption": "यूरोपीय यंत्र",
+     "sub": "18th Century",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Technology Timeline",
+   "items": [
+    {
+     "label": "Zawar, India",
+     "value": "750 BCE",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Bristol, UK",
+     "value": "1738 CE",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1812",
+   "narration": "विलियम चैंपियन नाम के एक अंग्रेज़ ने 1738 में उसी प्रोसेस का पेटेंट लिया, जो ज़वार में सदियों से इस्तेमाल हो रहा था। विदेशी हमलों और अकाल ने राजस्थान की इस इंडस्ट्री की कमर तोड़ दी।",
+   "shots": [
+    {
+     "cue": "अकाल",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/a_view_of_the_aravalli_mount.jpg",
+     "caption": "सूखा इलाका",
+     "sub": "Rajasthan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/archscrew2.jpg",
+   "caption": "माइनिंग की मुश्किलें",
+   "sub": "Deep Mines",
+   "move": "in",
+   "fit": "contain",
+   "date": "1812",
+   "narration": "खदानें इतनी गहरी हो गई थीं कि वहाँ से पत्थर निकालना मुश्किल और खतरनाक हो गया। 1812 में ज़वार की भट्टियाँ ठंडी पड़ गईं। लेकिन क्या ये कहानी हमेशा के लिए खत्म हो गई थी? बिल्कुल नहीं।",
+   "shots": [
+    {
+     "cue": "ठंडी",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/gagron_fort_jhalawar_rajasth.jpg",
+     "caption": "पुराने किले",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MODERN REBIRTH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HINDUSTAN ZINC",
+   "date": "1965",
+   "narration": "आज़ादी के बाद, 1965 में 'हिंदुस्तान ज़िंक लिमिटेड' ने इन खानों को फिर से ज़िंदा किया। आज ज़वार सिर्फ़ एक ऐतिहासिक जगह नहीं, बल्कि माइनिंग का एक बड़ा सेंटर है।",
+   "shots": [
+    {
+     "cue": "सेंटर",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/rivers_of_kotra_tehsil_udaip.jpg",
+     "caption": "आधुनिक उदयपुर",
+     "sub": "Udaipur District",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/garh_palace_bundi_protected.jpg",
+   "caption": "राष्ट्रीय स्मारक",
+   "sub": "ASI Landmark",
+   "move": "in",
+   "fit": "contain",
+   "date": "1965",
+   "narration": "1988 में 'अमेरिकन सोसाइटी ऑफ मेटल्स' ने इसे एक इंटरनेशनल हिस्टोरिकल लैंडमार्क माना। और 2018 में भारत सरकार ने इसे नेशनल जियोलॉजिकल मॉन्यूमेंट घोषित किया।",
+   "shots": [
+    {
+     "cue": "लैंडमार्क",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/celestial_sphere_from_the_mu.jpg",
+     "caption": "इतिहास का सबूत",
+     "move": "in",
+     "sub": "Zawar"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/ancient_western_india_joppen.jpg",
+   "caption": "गौरवशाली इतिहास",
+   "sub": "Western India",
+   "move": "out",
+   "fit": "contain",
+   "date": "1965",
+   "narration": "सोचिए, जिस तकनीक को दुनिया आज 'मॉडर्न साइंस' कहती है, वो हमारे राजस्थान के लोग हज़ारों सालों से जानते थे। ये तो बस राजस्थान की अनगिनत कहानियों में से एक है।",
+   "shots": [
+    {
+     "cue": "कहानियों",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/gagron_fort_jhalawar_rajasth.jpg",
+     "caption": "राजस्थान की विरासत",
+     "sub": "Rajasthan Series",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RAJASTHAN KI SHURUAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/khalili_collection_islamic_a.jpg",
+   "caption": "हल्दी और ज़िंक",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Zawar Secret",
+   "date": "TODAY",
+   "narration": "ज़वार की ये खानें हमें याद दिलाती हैं कि भारत सिर्फ़ कहानियों का नहीं, बल्कि विज्ञान का भी देश रहा है। क्या आपने कभी सोचा था कि हल्दी का इस्तेमाल मेटल बनाने में भी हो सकता है?",
+   "shots": [
+    {
+     "cue": "विज्ञान",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/details_of_the_top_of_iron_p.jpg",
+     "caption": "प्राचीन इंजीनियरिंग",
+     "sub": "India",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/gujarat_chhota_udaipur_distr.jpg",
+   "caption": "अगला पड़ाव",
+   "move": "in",
+   "sub": "Rajasthan Series",
+   "date": "TODAY",
+   "narration": "राजस्थान सीरीज़ के इस पहले वीडियो में हमने सिर्फ़ एक राज देखा है। अगले वीडियो में हम चलेंगे एक ऐसे किले की ओर जिसकी दीवारें आज भी इतिहास के सबसे बड़े हमले की गवाह हैं।",
+   "shots": [
+    {
+     "cue": "दीवारें",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STAY TUNED"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/map_of_ancient_india_as_publ.jpg",
+   "caption": "Polo Hindi",
+   "sub": "Subscribe for more",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "मैं हूँ मीरा, ये था Polo Hindi। अगर आपको ये जानकारी पसंद आई, तो सब्सक्राइब ज़रूर करें। और मुझे कमेंट्स में बताइये—क्या आपको राजस्थान की किसी और रहस्यमयी जगह के बारे में पता है? मिलते हैं अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "सब्सक्राइब",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/iron_pillar_delhi_may_2008.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ARAVALLI KI GEHRAIYAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/rocket_warfare.jpg",
+   "caption": "अरावली की पहाड़ियाँ",
+   "move": "out",
+   "sub": "Udaipur District",
+   "date": "GEOLOGY",
+   "narration": "आइए ज़वार की ज़मीन के नीचे झांककर देखते हैं कि असल में वहाँ क्या छिपा है। अरावली की इन प्राचीन पहाड़ियों में ज़िंक और लेड के भंडार कोई इत्तेफाक नहीं हैं।",
+   "shots": [
+    {
+     "cue": "अरावली",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ARAVALLI RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/archscrew2.jpg",
+   "caption": "प्राचीन माइनिंग सुरंगें",
+   "sub": "Deep Earth",
+   "move": "in",
+   "fit": "contain",
+   "date": "GEOLOGY",
+   "narration": "यहाँ की चट्टानें 'प्रीकैम्ब्रियन' (Precambrian) काल की हैं, यानी अरबों साल पुरानी। इन कार्बोनेट चट्टानों में सल्फ़ाइड के रूप में ज़िंक और लेड दबे हुए हैं। पर सवाल ये है कि हज़ारों साल पहले बिना मॉडर्न मशीनों के इन तक पहुँचा कैसे जाता था?",
+   "shots": [
+    {
+     "cue": "मशीनों",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/hominid_coprolite_main_cave.jpg",
+     "caption": "खान के अवशेष",
+     "sub": "Zawar Mines",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/rivers_of_kotra_tehsil_udaip.jpg",
+   "caption": "तिरी नदी का किनारा",
+   "sub": "Udaipur",
+   "move": "out",
+   "fit": "contain",
+   "date": "GEOLOGY",
+   "narration": "जवाब है—हाथ के औज़ार और गज़ब का हौसला। यहाँ के खनिकों ने सिर्फ़ हाथ के औज़ारों से पहाड़ के सीने में मीलों गहरी सुरंगें खोद डाली थीं। और मज़े की बात ये है कि उसी तिरी नदी के पास ये सब हुआ जो आज भी इस इलाके की प्यास बुझाती है।",
+   "shots": [
+    {
+     "cue": "हौसला",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/wakal_river_in_wali_village.jpg",
+     "caption": "प्रकृति और इतिहास",
+     "sub": "Phulwari ki Naal",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VIGYAN KA SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/celestial_sphere_from_the_mu.jpg",
+   "caption": "प्राचीन भारतीय विज्ञान",
+   "move": "out",
+   "sub": "Delhi Iron Pillar",
+   "date": "SUMMARY",
+   "narration": "तो ज़वार की ये कहानी हमें क्या सिखाती है? यही कि विज्ञान सिर्फ़ किताबों या लैब्स की मोहताज नहीं होती। जब ज़रूरत पड़ने पर देसी दिमाग और प्रकृति का मेल होता है, तब इतिहास बनते हैं।",
+   "shots": [
+    {
+     "cue": "किताबों",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/map_of_ancient_india_as_publ.jpg",
+     "caption": "प्राचीन भारत का मैप",
+     "sub": "Mahan Kosh",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/adler_planetarium_n_68_ga_op.jpg",
+   "caption": "ऐतिहासिक धरोहर",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Rajasthan",
+   "date": "SUMMARY",
+   "narration": "हल्दी से लेकर मिट्टी के बर्तनों तक, हमारे पुरखों ने जो तकनीक विकसित की, उसने दुनिया को रास्ता दिखाया। क्या आपको लगता है कि हमारे पास ऐसे और भी दबे हुए रहस्य हैं जो अभी सामने आने बाकी हैं?",
+   "shots": [
+    {
+     "cue": "रहस्य",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/khalili_collection_islamic_a.jpg",
+     "caption": "प्राचीन खोजें",
+     "move": "out",
+     "fit": "contain",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/lingotes_de_plomo.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "SUMMARY",
+   "narration": "नीचे कमेंट्स में ज़रूर बताइए कि अगली बार हम किस रहस्यमयी जगह की यात्रा करें। मैं हूँ मीरा, और आप देख रहे थे Polo Hindi। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/gujarat_chhota_udaipur_distr.jpg",
+     "caption": "Polo Hindi",
+     "move": "out",
+     "sub": "Daily Stories"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BHIL SAMUDAY KA HUNAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/a_winter_crop_of_maize_near.jpg",
+   "caption": "भील समुदाय की संस्कृति",
+   "move": "out",
+   "sub": "Rajasthan Roots",
+   "date": "TRADITION",
+   "narration": "लेकिन ज़वार की इस पूरी कामयाबी के पीछे आख़िर असली दिमाग़ किसका था? इतिहास की किताबें अक्सर राजाओं की बात करती हैं, पर इस तकनीक को असल में ज़मीन पर उतारने वाले लोग कोई और थे।",
+   "shots": [
+    {
+     "cue": "दिमाग़",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAJASTHAN TRIBES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/bhuri_river_a_tributary_of_w.jpg",
+   "caption": "अरावली के जंगल",
+   "move": "out",
+   "sub": "Bhil Heartland",
+   "date": "TRADITION",
+   "narration": "वो थे अरावली के जंगलों में रहने वाले भील समुदाय के लोग। उनकी मेटलर्जी की समझ इतनी गहरी थी कि उन्होंने बिना किसी मॉडर्न लैबोरेटरी के एक ऐसा केमिकल प्रोसेस ढूंढ निकाला था जो दुनिया के लिए अचंभित करने वाला था।",
+   "shots": [
+    {
+     "cue": "लैबोरेटरी",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/dagger_india_louvre_mr13434.jpg",
+     "caption": "प्राचीन स्मेल्टिंग तकनीक",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Zawar Craft"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Traditional Craft",
+   "sub": "Zawar Secrets",
+   "items": [
+    {
+     "label": "Ore",
+     "value": 50.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Charcoal",
+     "value": 40.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Turmeric",
+     "value": 10.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "TRADITION",
+   "narration": "हल्दी और कोयले का सही मिश्रण, मिट्टी के बर्तनों की मोटाई और भट्टी का तापमान—ये सब कोई इत्तेफाक नहीं था। यह पीढ़ी-दर-पीढ़ी पास किया गया एक ऐसा विज्ञान था जो सिर्फ अनुभव से आ सकता था।",
+   "shots": [
+    {
+     "cue": "अनुभव",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/samudraguptacoin.jpg",
+     "caption": "पारंपरिक धातु कला",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Ancient Skill"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/rocket_warfare.jpg",
+   "caption": "भारतीय मेटलर्जी",
+   "move": "left",
+   "sub": "Global Pride",
+   "date": "TRADITION",
+   "narration": "सोचिए, जब यूरोप के वैज्ञानिक शुरुआती मेटलर्जी में संघर्ष कर रहे थे, तब भारत के आदिवासी कारीगर दुनिया का सबसे शुद्ध ज़िंक तैयार कर रहे थे।",
+   "shots": [
+    {
+     "cue": "कारीगर",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/iron_pillar_delhi_may_2008.jpg",
+     "caption": "शुद्ध धातु के सिक्के",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Ancient India"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SONE SE BHI BANTE SIKE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/details_of_the_top_of_iron_p.jpg",
+   "caption": "ধাতু के ब्लॉक",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Zawar Legacy",
+   "date": "THE ANSWER",
+   "narration": "तो क्या ज़वार का असली रहस्य सिर्फ़ एक माइनिंग साइट होना था? बिलकुल नहीं। इसका असली जवाब है—भारत की वो प्राचीन तकनीकी सोच, जिसने हज़ारों साल पहले असंभव को संभव कर दिखाया था।",
+   "shots": [
+    {
+     "cue": "रहस्य",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ZAWAR MYSTERY SOLVED"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/celestial_sphere_from_the_mu.jpg",
+   "caption": "ऐतिहासिक धरोहर",
+   "move": "left",
+   "sub": "Local Legends",
+   "date": "THE ANSWER",
+   "narration": "ज़िंक को गैस बनने से रोककर उसे वापस मेटल में बदलना ही वो जादू था जिसने भारत को ग्लोबल ट्रेड का किंग बना दिया था। क्या आपके इलाके में भी ऐसी कोई छुपी हुई ऐतिहासिक जगह है जिसके बारे में कम लोग जानते हैं?",
+   "shots": [
+    {
+     "cue": "किंग",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/adler_planetarium_n_68_ga_op.jpg",
+     "caption": "राजस्थान की विरासत",
+     "move": "left",
+     "fit": "contain",
+     "sub": "ASI Monument"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r119/slag_retort.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "THE ANSWER",
+   "narration": "नीचे कमेंट्स में ज़रूर बताइए। मैं हूँ मीरा, और आज हमने खोली है इतिहास की एक और परत। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "परत।",
+     "type": "image",
+     "src": "images/bharat-ep20261214r119/khalili_collection_islamic_a.jpg",
+     "caption": "Polo Hindi",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Daily Stories"
+    }
+   ]
+  }
+ ]
+}
