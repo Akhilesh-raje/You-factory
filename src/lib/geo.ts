@@ -20,7 +20,7 @@ export function projectionFor(focus: string[], margin = 0.18): GeoProjection {
   const feats = find(focus).map((c) => c.f);
   const p = geoMercator();
   const mx = W * margin, my = H * margin;
-  p.fitExtent([[mx, my], [W - mx, H - my]], { type: "FeatureCollection", features: feats } as any);
+  p.fitExtent([[mx, my], [W - mx, H - my]], { type: "FeatureCollection", features: feats.length ? feats : fc.features } as any);
   return p;
 }
 
