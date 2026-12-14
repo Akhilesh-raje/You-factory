@@ -1,0 +1,51 @@
+{
+ "title": "DEJIMA ISLAND / THE TINY GATEWAY",
+ "shortTitle": [
+  "DEJIMA ISLAND",
+  "THE TINY GATEWAY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261214r102/dejima_scale_model.jpg",
+   "caption": "Dejima scale model",
+   "sub": "Nagasaki",
+   "move": "in",
+   "narration": "During Japan's isolation, Dutch traders were restricted to a tiny artificial island called Dejima.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261214r102/first_japanese_treatise_on_w.jpg",
+   "caption": "Western anatomy book",
+   "sub": "1774",
+   "move": "left",
+   "old": true,
+   "narration": "Guards watched them constantly, yet Western science and medicine still flowed in.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "DUTCH LEARNING",
+   "narration": "Head over to Polo for the full history.",
+   "shots": [],
+   "bg": "images/ep20261214r102/plan_of_edo.jpg"
+  }
+ ]
+}
