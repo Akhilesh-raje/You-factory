@@ -1,9 +1,13 @@
 # Tries the better building blocks for the money channel (nothing is published): photoreal CPU stills, voices + word timing, cinematic music.
 name: quality-test
-on: { workflow_dispatch: {} }
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: "images | voice | music (empty = all)", default: "" }
 permissions: { contents: write }
 jobs:
   images:
+    if: inputs.only == '' || inputs.only == 'images'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -16,12 +20,13 @@ jobs:
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
           pip install -q diffusers transformers accelerate safetensors sentencepiece protobuf
       - name: Make 3 pictures
-        run: python scripts/img_sdxl.py samples/quality_test.json out/img 2>&1 | grep -v -i warn | tail -20
+        run: set -o pipefail; python scripts/img_sdxl.py samples/quality_test.json out/img 2>&1 | grep -v -i warn | tail -20
       - name: Push
         if: always()
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: scripts/push_preview.sh out/img tests/sdxl "sdxl test"
   voice:
+    if: inputs.only == '' || inputs.only == 'voice'
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -31,7 +36,7 @@ jobs:
       - name: Voices and word timing
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
-          pip install -q edge-tts faster-whisper
+          pip install -q edge-tts faster-whisper soundfile numpy
           mkdir -p out/voice; T="Nineteen ninety-four. A young Wall Street star walks away from a high-paying job. His friends think he is crazy. His idea? Selling books over the internet."
           for V in en-US-AndrewMultilingualNeural en-GB-RyanNeural en-US-ChristopherNeural; do
             edge-tts --voice $V --rate=-4% --pitch=-3Hz --text "$T" --write-media out/voice/$V.mp3 2>&1 | tail -2 || echo "edge $V failed"
@@ -43,6 +48,7 @@ jobs:
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: scripts/push_preview.sh out/voice tests/voice "voice test"
   music:
+    if: inputs.only == '' || inputs.only == 'music'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:

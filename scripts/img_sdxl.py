@@ -17,7 +17,7 @@ except Exception as e:  # noqa: BLE001
     print("fp16 variant not found:", str(e)[:120], flush=True)
     pipe = StableDiffusionXLPipeline.from_pretrained(MODEL, torch_dtype=torch.float32, use_safetensors=True)
 pipe.scheduler = DPMSolverMultistepScheduler.from_config(pipe.scheduler.config, use_karras_sigmas=True, algorithm_type="sde-dpmsolver++")
-pipe.enable_vae_tiling(); pipe.set_progress_bar_config(disable=True)
+pipe.vae.enable_tiling(); pipe.set_progress_bar_config(disable=True)
 print(f"model ready in {time.time() - t0:.0f}s", flush=True)
 W, H = int(os.environ.get("IMG_W", "768")), int(os.environ.get("IMG_H", "1344"))
 for i in idx:
