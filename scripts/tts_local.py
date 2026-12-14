@@ -306,6 +306,10 @@ for i, s in enumerate(script["scenes"]):
                 print(f"  ! {e} - switching to the free Kokoro voice {KOKORO_VOICE}", flush=True)
                 SARVAM = False
         if not SARVAM and cbw is None:
+            if str(script.get("languageCode", "")).startswith("hi"):
+                # owner's rule (14 Dec): Hindi is only ever spoken by the Hindi voice. The free Kokoro voice
+                # sounds like a foreigner reading Hindi - better no video than that one.
+                sys.exit("Hindi voice unavailable - stopping instead of using the foreign-accented backup voice")
             parts = [r for r in pipe(spoken, speed=sp, split_pattern=None)]
             for k, r in enumerate(parts):
                 seg = r.audio.cpu().numpy() if hasattr(r.audio, "cpu") else np.asarray(r.audio, np.float32)

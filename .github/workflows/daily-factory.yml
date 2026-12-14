@@ -155,7 +155,7 @@ jobs:
         if: inputs.fill != '1'
         run: |
           TAG="buffer-$CHANNEL"
-          A=$(gh release view "$TAG" --json assets --jq '.assets[].name' 2>/dev/null | sort | head -1)
+          A=$(gh release view "$TAG" --json assets --jq '.assets[].name' 2>/dev/null | grep -vxF -f <(cat "factory/state/$CHANNEL/buffer_hold.txt" 2>/dev/null) | sort | head -1)
           [ -z "$A" ] && { echo "buffer empty - making a video now"; exit 0; }
           gh release download "$TAG" -p "$A" -D /tmp && tar -xf "/tmp/$A" && gh release delete-asset "$TAG" "$A" -y
           echo "have=true" >> "$GITHUB_OUTPUT"; echo "name=${A%.tar}" >> "$GITHUB_OUTPUT"
@@ -301,7 +301,7 @@ jobs:
         if: ${{ !cancelled() && vars.PAUSED != 'true' }}
         run: |
           T=${{ vars.BUFFER_TARGET || 4 }}
-          HAVE=$(gh release view "buffer-$CHANNEL" --json assets --jq '.assets|length' 2>/dev/null || echo 0)
+          HAVE=$(gh release view "buffer-$CHANNEL" --json assets --jq '.assets[].name' 2>/dev/null | grep -cvxF -f <(cat "factory/state/$CHANNEL/buffer_hold.txt" 2>/dev/null) || true)
           RUNNING=$(gh run list -w daily-factory.yml -L 30 --json displayTitle,status --jq "[.[]|select(.displayTitle==\"buffer fill [$CHANNEL]\" and .status!=\"completed\")]|length")
           [ "${{ inputs.fill }}" = "1" ] && RUNNING=$((RUNNING-1))
           echo "buffer: $HAVE / $T (fills running: $RUNNING)"
