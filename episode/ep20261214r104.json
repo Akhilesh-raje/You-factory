@@ -1,0 +1,1129 @@
+{
+ "title": "Why Do Tuareg MEN Wear Veils (When Women Don't)?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/tuareg2_jpg.jpg",
+   "caption": "Tuareg indigo turban",
+   "sub": "Hoggar, Algeria",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "In the middle of the Sahara Desert, adult men wrap ten meters of indigo cloth around their heads, hiding their mouth and nose from the world. Women walk beside them completely unveiled. I'm Maya, welcome to Polo — and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "meters",
+     "type": "image",
+     "src": "images/ep20261214r104/homme_toureg.jpg",
+     "caption": "Veiled Tuareg man",
+     "sub": "Sahara region",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "unveiled",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Niger",
+      "Mali",
+      "Libya"
+     ],
+     "highlight": [
+      "Algeria",
+      "Niger",
+      "Mali"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CENTRAL SAHARA"
+    },
+    {
+     "cue": "mind",
+     "type": "image",
+     "src": "images/ep20261214r104/1997_277_31a_tuareg.jpg",
+     "caption": "Tuareg men gathered",
+     "sub": "Niger",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/targui.jpg",
+   "caption": "Tuareg man veiled",
+   "sub": "Southern Algeria",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Most people assume veiling traditions in North Africa follow one strict pattern. Here, the exact opposite happens. The men cover their lower faces day and night. They eat behind the cloth, sleep in it, and even cover their mouths with their hands if the cloth slips.",
+   "shots": [
+    {
+     "cue": "pattern",
+     "type": "image",
+     "src": "images/ep20261214r104/nomad_tuaregs.jpg",
+     "caption": "Nomads in Algeria",
+     "sub": "Ahaggar",
+     "move": "left"
+    },
+    {
+     "cue": "eat",
+     "type": "image",
+     "src": "images/ep20261214r104/tuareg_with_a_sword_in_timbu.jpg",
+     "caption": "Tuareg in Timbuktu",
+     "sub": "Mali",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "hands",
+     "type": "image",
+     "src": "images/ep20261214r104/touaregs_at_the_festival_au.jpg",
+     "caption": "Festival au Desert",
+     "sub": "Timbuktu, Mali",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/tuarick_in_a_shirt_of_leathe.jpg",
+   "caption": "Tuareg warrior 1821",
+   "sub": "Agadez record",
+   "move": "in",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "They call themselves the Kel Tagelmust, which translates literally to the people of the veil. To an outsider, it looks like a strange inversion of familiar customs. But this veil is not just a piece of fabric. It is a full identity — and it started for reasons nobody expects.",
+   "shots": [
+    {
+     "cue": "tagelmust",
+     "type": "map",
+     "focus": [
+      "Mali",
+      "Niger",
+      "Burkina Faso"
+     ],
+     "highlight": [
+      "Mali",
+      "Niger"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SAHEL BORDERLANDS"
+    },
+    {
+     "cue": "outsider",
+     "type": "image",
+     "src": "images/ep20261214r104/sebiba_touareg_exhibition_dj.jpg",
+     "caption": "Sbiba gathering",
+     "sub": "Djanet, Algeria",
+     "move": "out"
+    },
+    {
+     "cue": "identity",
+     "type": "image",
+     "src": "images/ep20261214r104/nomad_children_doing_homewor.jpg",
+     "caption": "Nomad children",
+     "sub": "Oued Samene",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TEN METER CLOTH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/touareg_craftmanship.jpg",
+   "caption": "Crafts in Hoggar",
+   "sub": "Algeria",
+   "move": "in",
+   "date": "THE SAHARA",
+   "narration": "The garment itself is known as the tagelmust, or litham. It is an indigo-dyed cotton strip made from pieces sewn together. A single cloth can measure four yards long, and some exceed ten meters — that is over thirty-three feet of unbroken cotton.",
+   "shots": [
+    {
+     "cue": "litham",
+     "type": "info",
+     "kind": "bars",
+     "title": "Cloth Length",
+     "sub": "meters",
+     "items": [
+      {
+       "label": "Standard strip",
+       "value": 3.7,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Full tagelmust",
+       "value": 10.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "exceed",
+     "type": "image",
+     "src": "images/ep20261214r104/c_r_monie_de_la_f_te_de_bian.jpg",
+     "caption": "Bianou ceremony",
+     "sub": "Agadez, Niger",
+     "move": "out"
+    },
+    {
+     "cue": "over",
+     "type": "image",
+     "src": "images/ep20261214r104/tuareg2_jpg.jpg",
+     "caption": "Indigo layers",
+     "sub": "Hoggar, Algeria",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/dust_storm_in_the_sahara_des.jpg",
+   "caption": "Sahara dust storm",
+   "sub": "Satellite view",
+   "move": "in",
+   "date": "THE SAHARA",
+   "narration": "The wrapping is an art. It builds up into dense layers over the crown of the head, then drops down to drape loosely over the neck, mouth, and nostrils. Only a narrow slit remains open for the eyes. In a desert where wind drives blinding clouds of sand, this sounds purely practical.",
+   "shots": [
+    {
+     "cue": "layers",
+     "type": "image",
+     "src": "images/ep20261214r104/southern_algeria_modis_2018.jpg",
+     "caption": "Southern Algeria sands",
+     "sub": "NASA MODIS",
+     "move": "left"
+    },
+    {
+     "cue": "slit",
+     "type": "image",
+     "src": "images/ep20261214r104/ahaggar_mountains_1981_75.jpg",
+     "caption": "Lava flow pass",
+     "sub": "Hoggar Mountains",
+     "move": "out"
+    },
+    {
+     "cue": "clouds",
+     "type": "image",
+     "src": "images/ep20261214r104/caravan_in_the_desert.jpg",
+     "caption": "Desert caravan",
+     "sub": "Sahara dunes",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/asc_leiden_van_achterberg_co.jpg",
+   "caption": "Barren desert landscape",
+   "sub": "Sahel border",
+   "move": "in",
+   "date": "THE SAHARA",
+   "narration": "And it is! The tagelmust blocks airborne dust and buffers against wild temperature swings. But wait... here is the puzzle. Tuareg women live in the exact same desert. They endure the exact same blinding sandstorms and scorching sun. Yet women never veil their faces. So dust cannot explain it.",
+   "shots": [
+    {
+     "cue": "blocks",
+     "type": "image",
+     "src": "images/ep20261214r104/fmib_36760_aspect_du_sahara.jpg",
+     "caption": "Sahara dunes and camels",
+     "sub": "Algerian desert",
+     "move": "left"
+    },
+    {
+     "cue": "puzzle",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Niger",
+      "Mali",
+      "Libya",
+      "Chad"
+     ],
+     "highlight": [
+      "Algeria",
+      "Niger"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TUAREG HOMELAND"
+    },
+    {
+     "cue": "sandstorms",
+     "type": "image",
+     "src": "images/ep20261214r104/a_family_from_the_chleuh_shi.jpg",
+     "caption": "Berber family",
+     "sub": "North Africa",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANCIENT SPIRITS AND SHAME",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/ahaggar_mountains_1981_59.jpg",
+   "caption": "Hoggar rock plateau",
+   "sub": "Southern Algeria",
+   "move": "in",
+   "date": "PRE-ISLAMIC ORIGINS",
+   "narration": "To understand why, we have to look much deeper into the past. Ancient rock engravings across the Sahara depict human figures with detailed eyes, but no mouth or nose whatsoever. Historians see this as evidence that the litham predates Islam by centuries, reaching deep into prehistory.",
+   "shots": [
+    {
+     "cue": "engravings",
+     "type": "image",
+     "src": "images/ep20261214r104/ahaggar_mountains_1981_69.jpg",
+     "caption": "Narrow mountain pass",
+     "sub": "Hoggar range",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "centuries",
+     "type": "image",
+     "src": "images/ep20261214r104/hocine_ziani_la_reine_tin_hi.jpg",
+     "caption": "Queen Tin Hinan",
+     "sub": "Painting by Ziani",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "prehistory",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Libya",
+      "Niger"
+     ],
+     "highlight": [
+      "Libya",
+      "Algeria"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FEZZAN TO HOGGAR"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/haag_carl_danger_in_the_dese.jpg",
+   "caption": "Danger in the Desert",
+   "sub": "1867 painting",
+   "move": "in",
+   "old": true,
+   "date": "PRE-ISLAMIC ORIGINS",
+   "narration": "In ancient Saharan belief, bodily openings like the mouth and nostrils were vulnerable gateways. Evil forces and malevolent spirits could enter the body through an open breath. The veil acted like a magical barrier against unseen danger in the barren wilderness.",
+   "shots": [
+    {
+     "cue": "openings",
+     "type": "image",
+     "src": "images/ep20261214r104/gheorghe_tattarescu_agar_n_d.jpg",
+     "caption": "Desert exile scene",
+     "sub": "Archival painting",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "forces",
+     "type": "image",
+     "src": "images/ep20261214r104/homme_toureg.jpg",
+     "caption": "Veil concealing mouth",
+     "sub": "Traditional cloth",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "wilderness",
+     "type": "image",
+     "src": "images/ep20261214r104/sahara_and_sudan_the_results.jpg",
+     "caption": "Saharan expedition",
+     "sub": "Historical sketch",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/1997_277_31a_tuareg.jpg",
+   "caption": "Tuareg adult men",
+   "sub": "Sahelian tradition",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRE-ISLAMIC ORIGINS",
+   "narration": "Over generations, that magical protection fused with intense social rules about modesty and respect. Tuareg boys receive their first veil right around puberty. Putting it on marks the official passage from boyhood into manhood. From that day forward, going unveiled is seen as deeply shameful.",
+   "shots": [
+    {
+     "cue": "modesty",
+     "type": "image",
+     "src": "images/ep20261214r104/nomad_tuaregs.jpg",
+     "caption": "Nomad encampment",
+     "sub": "Algerian Sahara",
+     "move": "left"
+    },
+    {
+     "cue": "puberty",
+     "type": "image",
+     "src": "images/ep20261214r104/nomad_children_doing_homewor.jpg",
+     "caption": "Tuareg youth",
+     "sub": "Tanarine",
+     "move": "out"
+    },
+    {
+     "cue": "shameful",
+     "type": "image",
+     "src": "images/ep20261214r104/targui.jpg",
+     "caption": "Concealed features",
+     "sub": "Desert nomad",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/touareg_blacksmith.jpg",
+   "caption": "Draped facial veil",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Ahaggar",
+   "date": "PRE-ISLAMIC ORIGINS",
+   "narration": "A man is forbidden from exposing his mouth or nose before elders or persons of higher social rank. Most strictly of all, he must never uncover his face in front of his wife's parents. Showing your mouth signals a lack of control, raw emotion, and disrespect. Only close family ever see his bare face.",
+   "shots": [
+    {
+     "cue": "elders",
+     "type": "image",
+     "src": "images/ep20261214r104/touareg_craftmanship.jpg",
+     "caption": "Tuareg elder artisan",
+     "sub": "Algeria",
+     "move": "left"
+    },
+    {
+     "cue": "parents",
+     "type": "image",
+     "src": "images/ep20261214r104/sebiba_touareg_exhibition_dj.jpg",
+     "caption": "Community gathering",
+     "sub": "Djanet",
+     "move": "out"
+    },
+    {
+     "cue": "bare",
+     "type": "image",
+     "src": "images/ep20261214r104/mali1974_151_hg.jpg",
+     "caption": "Tuareg nomad life",
+     "sub": "Mali 1974",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RAIDERS AND BLOOD FEUDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/psm_v53_d189_a_caravan_on_it.jpg",
+   "caption": "Marching caravan",
+   "sub": "Sahara trade route",
+   "move": "in",
+   "date": "MEDIEVAL TO 19TH CEN",
+   "narration": "There was another deadly reason to hide your features: desert warfare. In pre-colonial times, Tuareg society relied heavily on swift camel raids known as rezzous. Noble warriors struck rival camps to seize camels and trade goods, relying on total surprise and cunning rather than pitched battles.",
+   "shots": [
+    {
+     "cue": "rezzous",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Mali",
+      "Niger",
+      "Libya"
+     ],
+     "highlight": [
+      "Algeria",
+      "Niger",
+      "Mali"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAID TERRITORIES"
+    },
+    {
+     "cue": "battles",
+     "type": "image",
+     "src": "images/ep20261214r104/jean_leon_gerome_egyptian_re.jpg",
+     "caption": "Desert desert march",
+     "sub": "19th century art",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/tuarick_in_a_shirt_of_leathe.jpg",
+   "caption": "Armed Tuareg warrior",
+   "sub": "Historical portrait",
+   "move": "in",
+   "old": true,
+   "date": "MEDIEVAL TO 19TH CEN",
+   "narration": "Raids triggered counter-raids, sparking bitter blood feuds between clans. In a feud, knowing the face of your killer meant your clan would hunt him down for revenge. The litham solved this. It concealed the warrior's identity so thoroughly that enemies could never identify him later.",
+   "shots": [
+    {
+     "cue": "feuds",
+     "type": "image",
+     "src": "images/ep20261214r104/kel_ajjer_weide_und_siedlung.jpg",
+     "caption": "Kel Ajjer territory",
+     "sub": "Historical map area",
+     "move": "left"
+    },
+    {
+     "cue": "revenge",
+     "type": "image",
+     "src": "images/ep20261214r104/the_gateway_to_the_sahara_ob.jpg",
+     "caption": "Sahara expedition",
+     "sub": "Historical record",
+     "move": "out"
+    },
+    {
+     "cue": "identify",
+     "type": "image",
+     "src": "images/ep20261214r104/le_mali_entame_le_dialogue_a.jpg",
+     "caption": "Unrecognizable face",
+     "move": "in",
+     "sub": "Litham veil"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/lajedo_de_pai_mateus_pedra_d.jpg",
+   "caption": "Veiled warrior face",
+   "move": "in",
+   "sub": "Tuareg adornment",
+   "date": "MEDIEVAL TO 19TH CEN",
+   "narration": "Old legends even claim that when a warrior fell in battle and his litham slipped off, his own comrades could not tell who he was until the veil was placed back over his mouth. Anonymity was armor, camouflage, and survival all at once.",
+   "shots": [
+    {
+     "cue": "slipped",
+     "type": "image",
+     "src": "images/ep20261214r104/ahaggar_mountains_1981_75.jpg",
+     "caption": "Rocky battlegrounds",
+     "sub": "Hoggar",
+     "move": "left"
+    },
+    {
+     "cue": "comrades",
+     "type": "image",
+     "src": "images/ep20261214r104/touaregs_at_the_festival_au.jpg",
+     "caption": "Gathering of men",
+     "sub": "Sahel region",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "armor",
+     "type": "image",
+     "src": "images/ep20261214r104/les_21_croix_du_niger.jpg",
+     "caption": "Camouflaged identity",
+     "move": "in",
+     "sub": "Niger desert"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE EMPIRE OF MUFFLED MEN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Mauritania",
+    "Mali"
+   ],
+   "highlight": [
+    "Morocco",
+    "Algeria",
+    "Mauritania"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ALMORAVID EXPANSION",
+   "date": "11TH TO 12TH CENTURY",
+   "narration": "This practice was so powerful that it shaped major world empires. In the eleventh century, the Sanhaja Berber nomads formed the core of the Almoravid dynasty. Their armies poured out of the Sahara wearing the litham, conquering vast territories across North Africa and Spain.",
+   "shots": [
+    {
+     "cue": "almoravid",
+     "type": "image",
+     "src": "images/ep20261214r104/caravan_in_the_desert.jpg",
+     "caption": "Desert caravan riders",
+     "sub": "Western Sahara",
+     "move": "left"
+    },
+    {
+     "cue": "litham",
+     "type": "image",
+     "src": "images/ep20261214r104/akan_mhnt_eth_2010_25_017.jpg",
+     "caption": "Litham cloth",
+     "move": "in",
+     "sub": "Sahara tradition"
+    },
+    {
+     "cue": "spain",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MAGHREB & AL-ANDALUS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/psm_v53_d189_a_caravan_on_it.jpg",
+   "caption": "Marching desert forces",
+   "sub": "Historical print",
+   "move": "in",
+   "date": "11TH TO 12TH CENTURY",
+   "narration": "Rivals mockingly nicknamed them al-mulaththamun — the muffled ones. When the Almohad dynasty defeated the Almoravids in the twelfth century, they despised the veil. Almohad leaders denounced it, arguing it was completely forbidden for men to wear what they considered women's clothing.",
+   "shots": [
+    {
+     "cue": "muffled",
+     "type": "image",
+     "src": "images/ep20261214r104/akan_mhnt_eth_2010_25_015.jpg",
+     "caption": "Veiled desert chief",
+     "move": "in",
+     "sub": "Sahara records"
+    },
+    {
+     "cue": "defeated",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ALMOHAD DOMAIN"
+    },
+    {
+     "cue": "clothing",
+     "type": "image",
+     "src": "images/ep20261214r104/akan_mhnt_eth_2010_25_010.jpg",
+     "caption": "Enduring face veil",
+     "move": "in",
+     "fit": "contain",
+     "sub": "North Africa"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/fmib_36760_aspect_du_sahara.jpg",
+   "caption": "Sahara trade outpost",
+   "sub": "Caravan track",
+   "move": "in",
+   "date": "11TH TO 12TH CENTURY",
+   "narration": "The Almohads attempted to ban the litham by decree. But they utterly failed. The Saharan nomads refused to abandon their veils, wearing them through every war and imperial collapse. By the fourteenth century, famed traveller Ibn Battuta still documented them simply as the veiled ones.",
+   "shots": [
+    {
+     "cue": "failed",
+     "type": "image",
+     "src": "images/ep20261214r104/my_apingi_kingdom_with_life.jpg",
+     "caption": "Living tradition",
+     "move": "in",
+     "sub": "Mali"
+    },
+    {
+     "cue": "battuta",
+     "type": "image",
+     "src": "images/ep20261214r104/tuareg_with_a_sword_in_timbu.jpg",
+     "caption": "Timbuktu nomad",
+     "sub": "Trade hub",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "veiled",
+     "type": "image",
+     "src": "images/ep20261214r104/serving_tray_swahili_people.jpg",
+     "caption": "Veiled desert dwellers",
+     "move": "in",
+     "sub": "Algeria"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY THEY ARE BLUE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/africa_ethnic_groups_1996.jpg",
+   "caption": "Deep indigo wrap",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Traditional cloth",
+   "date": "PRESENT DAY",
+   "narration": "There is one final detail that turns heads worldwide: their skin. Tuareg men are often called the blue men of the desert. But that blue tint is not paint or makeup. It comes directly from how the tagelmust is manufactured.",
+   "shots": [
+    {
+     "cue": "blue",
+     "type": "image",
+     "src": "images/ep20261214r104/touareg_blacksmith.jpg",
+     "caption": "Indigo skin stain",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Blue men origin"
+    },
+    {
+     "cue": "makeup",
+     "type": "image",
+     "src": "images/ep20261214r104/hocine_ziani_la_reine_tin_hi.jpg",
+     "caption": "Tuareg men in Niger",
+     "move": "out",
+     "sub": "Gathering"
+    },
+    {
+     "cue": "manufactured",
+     "type": "image",
+     "src": "images/ep20261214r104/mali1974_151_hg.jpg",
+     "caption": "Tuareg craftsman",
+     "move": "out",
+     "sub": "Hoggar, Algeria"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/le_mali_entame_le_dialogue_a.jpg",
+   "caption": "Sahara artisans",
+   "move": "out",
+   "sub": "Ahaggar",
+   "date": "PRESENT DAY",
+   "narration": "Water is extraordinarily scarce across the deep Sahara. Dyers cannot waste precious gallons soaking bolts of cloth in liquid vats. Instead, they pound dried indigo powder directly into the cotton using heavy mallets, forcing the powdered pigment between the woven threads.",
+   "shots": [
+    {
+     "cue": "scarce",
+     "type": "image",
+     "src": "images/ep20261214r104/asc_leiden_van_achterberg_co.jpg",
+     "caption": "Dry desert terrain",
+     "sub": "Sahel sands",
+     "move": "left"
+    },
+    {
+     "cue": "indigo",
+     "type": "image",
+     "src": "images/ep20261214r104/les_21_croix_du_niger.jpg",
+     "caption": "Niger artisanal cross",
+     "sub": "Saharan craft",
+     "move": "out"
+    },
+    {
+     "cue": "threads",
+     "type": "image",
+     "src": "images/ep20261214r104/c_r_monie_de_la_f_te_de_bian.jpg",
+     "caption": "Indigo celebration cloth",
+     "sub": "Agadez festival",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/lajedo_de_pai_mateus_pedra_d.jpg",
+   "caption": "Permanent indigo hue",
+   "move": "out",
+   "sub": "Saharan nomad",
+   "date": "PRESENT DAY",
+   "narration": "Under the blistering sun, sweat leaches that dry indigo out of the cloth and presses it directly into the wearer's pores. Over years of daily wear, the pigment stains their skin permanently blue. Far from viewing this as a flaw, Tuareg men consider it healthy, protective, and an unmistakable sign of wealth.",
+   "shots": [
+    {
+     "cue": "blistering",
+     "type": "image",
+     "src": "images/ep20261214r104/dust_storm_in_the_sahara_des.jpg",
+     "caption": "Scorching desert wind",
+     "sub": "Sahara expanse",
+     "move": "left"
+    },
+    {
+     "cue": "permanently",
+     "type": "image",
+     "src": "images/ep20261214r104/ahaggar_mountains_1981_59.jpg",
+     "caption": "Deep blue dye",
+     "move": "out",
+     "sub": "Skin tint"
+    },
+    {
+     "cue": "wealth",
+     "type": "image",
+     "src": "images/ep20261214r104/ahaggar_mountains_1981_69.jpg",
+     "caption": "Prestigious indigo veil",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Djanet celebration"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/southern_algeria_modis_2018.jpg",
+   "caption": "Clan folding styles",
+   "move": "out",
+   "sub": "Tuareg leader",
+   "date": "PRESENT DAY",
+   "narration": "The deeper and darker the indigo, the richer the man. The way the cloth is folded reveals his clan and region, while his uncovered eyes communicate everything words cannot say. So the veil is not about silencing someone — for Tuareg men, it is their ultimate shield.",
+   "shots": [
+    {
+     "cue": "folded",
+     "type": "image",
+     "src": "images/ep20261214r104/kel_ajjer_weide_und_siedlung.jpg",
+     "caption": "Folded cloth wraps",
+     "move": "out",
+     "sub": "Cultural style"
+    },
+    {
+     "cue": "eyes",
+     "type": "map",
+     "focus": [
+      "Niger",
+      "Mali",
+      "Algeria",
+      "Libya",
+      "Burkina Faso"
+     ],
+     "highlight": [
+      "Niger",
+      "Mali"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "2.5+ MILLION TUAREG"
+    },
+    {
+     "cue": "shield",
+     "type": "image",
+     "src": "images/ep20261214r104/jean_leon_gerome_egyptian_re.jpg",
+     "caption": "Shield of cloth",
+     "move": "out",
+     "sub": "Niger nomad men"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/gheorghe_tattarescu_agar_n_d.jpg",
+   "caption": "Nomads across dunes",
+   "move": "out",
+   "sub": "Sahara horizon",
+   "date": "PRESENT DAY",
+   "narration": "If you had to live in the open desert, would you wear a ten-meter veil if it dyed your face blue? Let me know in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "ten-meter",
+     "type": "image",
+     "src": "images/ep20261214r104/haag_carl_danger_in_the_dese.jpg",
+     "caption": "Tagelmust wrap",
+     "move": "out",
+     "sub": "Blue veil"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261214r104/akan_mhnt_eth_2010_25_017.jpg",
+     "caption": "Desert festival gathering",
+     "move": "out",
+     "sub": "Timbuktu"
+    },
+    {
+     "cue": "next",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Niger",
+      "Mali"
+     ],
+     "highlight": [
+      "Algeria",
+      "Niger",
+      "Mali"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO EXPLORES"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE QUEEN OF THE SAHARA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/akan_mhnt_eth_2010_25_015.jpg",
+   "caption": "Queen Tin Hinan",
+   "move": "out",
+   "sub": "Painting by Ziani",
+   "date": "4TH CENTURY TO TODAY",
+   "narration": "To truly understand why women stay unveiled, you have to look at the legendary founder of the Tuareg people. Her name was Queen Tin Hinan. Around fifteen hundred years ago, she led her people south across the scorching desert into the rugged Hoggar Mountains.",
+   "shots": [
+    {
+     "cue": "founder",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Morocco",
+      "Niger",
+      "Mali"
+     ],
+     "highlight": [
+      "Algeria",
+      "Morocco"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TAFILALT TO SAHEL"
+    },
+    {
+     "cue": "hundred",
+     "type": "image",
+     "src": "images/ep20261214r104/akan_mhnt_eth_2010_25_010.jpg",
+     "caption": "Hoggar Mountains",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Southern Algeria"
+    },
+    {
+     "cue": "rugged",
+     "type": "image",
+     "src": "images/ep20261214r104/sahara_and_sudan_the_results.jpg",
+     "caption": "Desert pass",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Hoggar range"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/a_family_from_the_chleuh_shi.jpg",
+   "caption": "Berber family",
+   "sub": "North Africa",
+   "move": "in",
+   "fit": "contain",
+   "date": "4TH CENTURY TO TODAY",
+   "narration": "Her monumental tomb still stands in Abalessa, with ancient Tifinagh inscriptions on its stone walls. In antiquity, the Tuareg moved southward from the Tafilalt region into the Sahel under the Tuareg founding queen Tin Hinan, who is believed to have lived between the 4th and 5th centuries. The veil was simply never required by religion, so women never adopted it. For the Tuareg, veiling had a totally different purpose.",
+   "shots": [
+    {
+     "cue": "tomb",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Niger",
+      "Libya"
+     ],
+     "highlight": [
+      "Algeria"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ABALESSA TOMB"
+    },
+    {
+     "cue": "region",
+     "type": "image",
+     "src": "images/ep20261214r104/my_apingi_kingdom_with_life.jpg",
+     "caption": "Life in the Sahara",
+     "sub": "Archival publication",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "purpose",
+     "type": "image",
+     "src": "images/ep20261214r104/the_gateway_to_the_sahara_ob.jpg",
+     "caption": "Sahara artisan",
+     "move": "out",
+     "sub": "Hoggar, Algeria"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SHIELD OF MANHOOD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/serving_tray_swahili_people.jpg",
+   "caption": "Sahara expeditions",
+   "move": "out",
+   "sub": "Archival sketch",
+   "date": "CONCLUSION",
+   "narration": "So why did the men veil instead? Because the tagelmust was born as practical desert gear and armor. It protected men from wind-borne sand, disguised raiders during lethal blood feuds, and was believed to give magical protection against evil forces in the desert.",
+   "shots": [
+    {
+     "cue": "gear",
+     "type": "image",
+     "src": "images/ep20261214r104/africa_ethnic_groups_1996.jpg",
+     "caption": "Desert marching troops",
+     "move": "out",
+     "fit": "contain",
+     "sub": "19th century art"
+    },
+    {
+     "cue": "feuds",
+     "type": "image",
+     "src": "images/ep20261214r104/targui.jpg",
+     "caption": "Expedition account",
+     "move": "left",
+     "sub": "Sahara and Sudan"
+    },
+    {
+     "cue": "forces",
+     "type": "image",
+     "src": "images/ep20261214r104/1997_277_31a_tuareg.jpg",
+     "caption": "Danger in the Desert",
+     "move": "left",
+     "fit": "contain",
+     "sub": "1867 painting"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/nomad_tuaregs.jpg",
+   "caption": "Tuareg assembly",
+   "move": "left",
+   "sub": "Sahel region",
+   "date": "CONCLUSION",
+   "narration": "At puberty, wearing the veil became a boy's rite of passage into manhood. The Tuareg word for their people means freemen, and hiding the mouth showed dignity before elders and strangers. The veil was never about hiding women. It was the proud, protective mark of Tuareg men.",
+   "shots": [
+    {
+     "cue": "manhood",
+     "type": "image",
+     "src": "images/ep20261214r104/touareg_blacksmith.jpg",
+     "caption": "Ethnic groups map",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Library of Congress"
+    },
+    {
+     "cue": "freemen",
+     "type": "image",
+     "src": "images/ep20261214r104/touareg_craftmanship.jpg",
+     "caption": "Heritage symbol",
+     "move": "left",
+     "sub": "Agadez cross"
+    },
+    {
+     "cue": "protective",
+     "type": "image",
+     "src": "images/ep20261214r104/tuareg2_jpg.jpg",
+     "caption": "Tuareg life",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Mali 1974"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261214r104/hocine_ziani_la_reine_tin_hi.jpg",
+   "caption": "Kel Ajjer territory",
+   "move": "left",
+   "sub": "Historical map",
+   "date": "CONCLUSION",
+   "narration": "Which part of the Tuareg veil surprises you more: the ten-meter wrapping, or the indigo dye that permanently stains the skin blue? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "ten-meter",
+     "type": "image",
+     "src": "images/ep20261214r104/mali1974_151_hg.jpg",
+     "caption": "Sahara from space",
+     "move": "left",
+     "sub": "NASA MODIS"
+    },
+    {
+     "cue": "permanently",
+     "type": "image",
+     "src": "images/ep20261214r104/touaregs_at_the_festival_au.jpg",
+     "caption": "Exile in the desert",
+     "move": "left",
+     "sub": "1870 painting"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Niger",
+      "Mali"
+     ],
+     "highlight": [
+      "Algeria",
+      "Niger",
+      "Mali"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  }
+ ]
+}
