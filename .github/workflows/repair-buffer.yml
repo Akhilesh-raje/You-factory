@@ -1,0 +1,22 @@
+name: repair-buffer
+on:
+  workflow_dispatch:
+    inputs:
+      channel: { description: "channel", default: "bharat" }
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CHANNEL: ${{ inputs.channel }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libfribidi0 >/dev/null
+          pip install -q pillow
+      - name: Redraw the images of queued videos
+        run: python3 factory/repair_buffer.py
