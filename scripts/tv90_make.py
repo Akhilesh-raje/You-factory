@@ -117,8 +117,8 @@ impact(fx, sent[len(sent) - 2][0] - 0.06, 0.8)
 sf.write(f"{WD}/fx.wav", fx * 0.55, SR)
 music = glob.glob(f"{WD}/music.*")[0]
 sh(["ffmpeg", "-v", "error", "-y", "-i", f"{WD}/voice_raw.wav", "-af", "highpass=f=75,equalizer=f=140:t=q:w=1:g=2.5,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-19dB:ratio=3:attack=6:release=140,aresample=48000", f"{WD}/voice.wav"])
-fc = (f"[0:v]split[a][b];[b]lutyuv=y='clip((val-185)*4,0,255)':u=128:v=128,gblur=sigma=26,format=rgb24,colorchannelmixer=rr=1:gg=0.5:bb=0.25[hl];"
-      f"[a]format=rgb24[a2];[a2][hl]blend=all_mode=screen:all_opacity=0.5,"
+fc = (f"[0:v]split[a][b];[b]lutyuv=y='clip((val-185)*4,0,255)':u=128:v=128,gblur=sigma=26,format=gbrp,colorchannelmixer=rr=1:gg=0.5:bb=0.25[hl];"
+      f"[a]format=gbrp[a2];[a2][hl]blend=all_mode=screen:all_opacity=0.5,"
       f"eq=contrast=1.05:saturation=1.08:gamma_r=1.03:gamma_b=0.95,colorbalance=rs=.05:bs=-.06:rm=.04:bm=-.05:rh=.04:bh=-.03,"
       f"curves=all='0/0.045 0.25/0.24 0.75/0.76 1/0.955',noise=alls=16:allf=t+u,vignette=PI/5.2,"
       f"subtitles={WD}/cap.ass:fontsdir={ROOT}/src/fonts,format=yuv420p[v];"
