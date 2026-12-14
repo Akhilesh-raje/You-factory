@@ -214,5 +214,13 @@
   "kind": "quota",
   "summary": "The automated run failed because the free Gemini models and OpenRouter models repeatedly hit rate limits (HTTP 429) and quota exhaustion errors, resulting in zero valid YouTube Shorts generated.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "49233487694",
+  "date": "2026-12-14 08:33",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "bug",
+  "summary": "The LLM fallback handler crashes with an AttributeError when muse-ember returns a null response and sends unsupported response_format parameters to toolcall models, preventing episode extension rounds and causing quality gate word count failures.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/40 - auto-merged and re-ran"
  }
 ]
