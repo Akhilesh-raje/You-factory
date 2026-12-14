@@ -1,0 +1,41 @@
+{
+ "title": "THE LION GATE / GIANT RUINS",
+ "shortTitle": [
+  "THE LION GATE",
+  "GIANT RUINS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261214r110/sigiriya_lion_gate_04_jpg.jpg",
+   "caption": "The Lion Gate",
+   "sub": "",
+   "move": "in",
+   "narration": "To reach this palace, you had to walk through the mouth of a massive brick lion.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261214r110/lions_paw_sigirya.jpg",
+   "caption": "Giant Paws",
+   "sub": "",
+   "move": "left",
+   "narration": "The head collapsed centuries ago, but the giant paws still guard the stairs to the summit.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "POLO",
+   "narration": "Explore the ruins of Sigiriya on Polo.",
+   "shots": [],
+   "bg": "images/ep20261214r110/fresco_s_te_sigiriya_frescoe.jpg"
+  }
+ ]
+}
