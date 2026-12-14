@@ -238,5 +238,13 @@
   "kind": "bug",
   "summary": "The map generation script crashed with a TypeError because the translation parameter ('tx') evaluated to None when processing a map view.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/42 - auto-merged and re-ran"
+ },
+ {
+  "run": "49254204365",
+  "date": "2026-12-14 09:52",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The Wikimedia search API was overloaded ('too busy'), which prevented the research phase from acquiring visual context. This lack of data caused the subsequent AI generation steps to fail the requirement of producing 4 short-form video segments.",
+  "action": "re-ran the factory once"
  }
 ]
