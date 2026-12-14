@@ -426,12 +426,16 @@ def llm_json(prompt, system="", max_tokens=16000, temperature=0.7, cheap=False):
     for model in _openrouter_models() if okey else []:
         try:
             msgs = ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}]
-            r = http("https://openrouter.ai/api/v1/chat/completions",
-                     {"model": model, "messages": msgs, "temperature": temperature, "max_tokens": max_tokens,
-                      "response_format": {"type": "json_object"}},
+            body = {"model": model, "messages": msgs, "temperature": temperature, "max_tokens": max_tokens}
+            if "toolcall" not in model:
+                body["response_format"] = {"type": "json_object"}
+            r = http("https://openrouter.ai/api/v1/chat/completions", body,
                      headers={"Authorization": f"Bearer {okey}", "X-Title": "YTT Factory"}, timeout=300, tries=5)
+            content = (r["choices"][0]["message"].get("content") or "").strip()
+            if not content:
+                raise ValueError("empty response")
             log(f"LLM ok: openrouter/{model}")
-            return _parse_json(r["choices"][0]["message"]["content"])
+            return _parse_json(content)
         except Exception as e:  # noqa: BLE001
             errors.append(f"openrouter/{model}: {str(e)[:200]}")
     if not errors and _DEAD_MODELS:
