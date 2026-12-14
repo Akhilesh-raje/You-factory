@@ -246,5 +246,13 @@
   "kind": "transient",
   "summary": "The Wikimedia search API was overloaded ('too busy'), which prevented the research phase from acquiring visual context. This lack of data caused the subsequent AI generation steps to fail the requirement of producing 4 short-form video segments.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49265723821",
+  "date": "2026-12-14 11:07",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "Gemini experienced temporary service issues (HTTP 503) and generated malformed JSON responses, causing the free LLM retry fallback to fail.",
+  "action": "re-ran the factory once"
  }
 ]
