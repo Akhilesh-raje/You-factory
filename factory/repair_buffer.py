@@ -1,6 +1,6 @@
 """One-off: redraw the thumbnail, Short covers, carousel and story of videos already waiting in the
 backup buffer (the videos themselves are untouched).   CHANNEL=bharat python factory/repair_buffer.py"""
-import json, os, pathlib, re, subprocess, sys, tarfile
+import json, pathlib, re, shutil, subprocess, sys, tarfile, time, urllib.parse
 from common import CHANNEL, ROOT, STATE, commons_info, http, log, slug
 
 
@@ -18,7 +18,13 @@ def photos(name):
     for m in commons_info(["File:" + f for f in files]).values():
         try:
             key = slug(re.sub(r"\.[a-z]+$", "", m["file"]), 28).rstrip("_")
-            (out / f"{key}.jpg").write_bytes(http(m["url"], raw=True, timeout=180, tries=4))
+            try:
+                data = http(m["url"], raw=True, timeout=180, tries=3)
+            except Exception:  # noqa: BLE001  same fallback as write_episode: the plain file path
+                data = http("https://commons.wikimedia.org/wiki/Special:FilePath/" + urllib.parse.quote(m["file"]),
+                            raw=True, timeout=180, tries=3)
+            (out / f"{key}.jpg").write_bytes(data)
+            time.sleep(2)
             got += 1
         except Exception as e:  # noqa: BLE001
             log(f"  ! photo {m['file']} failed: {str(e)[:150]}")
@@ -36,6 +42,11 @@ for asset in gh("release", "view", tag, "--json", "assets", "--jq", ".assets[].n
             t.extractall(ROOT)
         if not photos(name):
             raise RuntimeError("no photos, left as it was")
+        meta = json.loads((STATE / f"{name}.meta.json").read_text(encoding="utf-8"))
+        img = ROOT / "public" / "images" / name
+        want = img / f"{meta['thumbnail_photo']}.jpg"
+        if not want.exists():  # that one photo would not download: use another from the same episode
+            shutil.copy(sorted(img.glob("*.jpg"))[0], want)
         for script in ("thumbnail", "short_covers", "ig_assets"):
             subprocess.run([sys.executable, str(ROOT / "factory" / f"{script}.py"), name], check=True)
         fresh = {str(p.relative_to(ROOT)) for p in (ROOT / "out").glob(f"*{name}*")}
