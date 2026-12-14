@@ -1,0 +1,86 @@
+# Money & Business short, v2: photoreal CPU stills + depth camera moves + neural voice (word-timed) + AI score. Nothing is published.
+name: money-short
+on:
+  workflow_dispatch:
+    inputs:
+      spec: { description: "story spec", default: "samples/money_amazon_v2.json" }
+      music_from: { description: "optional: path in the previews branch of an already made score (skips the music job)", default: "" }
+permissions: { contents: write }
+env: { SPEC: "${{ inputs.spec }}" }
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Voice-over with word timings
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q edge-tts faster-whisper soundfile numpy
+          set -o pipefail; python scripts/tv90_voice.py "$SPEC" work/voice 2>&1 | tail -5
+      - uses: actions/upload-artifact@v4
+        with: { name: voice, path: "work/voice/voice_raw.wav\nwork/voice/timing.json", retention-days: 3 }
+  music:
+    if: inputs.music_from == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - name: Score with ACE-Step
+        env: { CORE: "${{ github.workspace }}" }
+        run: |
+          scripts/ace_setup.sh 2>&1 | tail -3
+          ACESTEP_GENERATION_TIMEOUT=3600 ACESTEP_SERVICE_TIMEOUT=3600 ACE_SEED=5 ACE_ROOT=/tmp/ace bash -c 'cd /tmp/ace && ~/.local/bin/uv run python "$CORE/scripts/sing_ace.py" "$CORE/samples/money_music.json" "$CORE/out/music" 60' 2>&1 | grep -v -E "it/s\]|%\|" | tail -8
+          mkdir -p score && cp out/music/*.mp3 score/music.mp3
+      - uses: actions/upload-artifact@v4
+        with: { name: score, path: score, retention-days: 3 }
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: { shard: [0, 1, 2, 3] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Photoreal stills (this shard)
+        run: |
+          sudo swapoff -a || true; sudo fallocate -l 10G /mnt/swapfile && sudo chmod 600 /mnt/swapfile && sudo mkswap /mnt/swapfile >/dev/null && sudo swapon /mnt/swapfile
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers transformers accelerate safetensors sentencepiece protobuf
+          python scripts/tv90_prompts.py "$SPEC" prompts.json
+          N=$(python -c "import json;print(len(json.load(open('prompts.json'))['prompts']))")
+          IDX=$(seq ${{ matrix.shard }} 4 $((N-1)) | tr '\n' ' '); echo "shard ${{ matrix.shard }} makes: $IDX"
+          set -o pipefail; python scripts/img_sdxl.py prompts.json out/img $IDX 2>&1 | grep -v -i warn | tail -12
+      - uses: actions/upload-artifact@v4
+        with: { name: "img-${{ matrix.shard }}", path: out/img, retention-days: 3 }
+  assemble:
+    needs: [voice, music, images]
+    if: always() && needs.voice.result == 'success' && needs.images.result == 'success' && (needs.music.result == 'success' || inputs.music_from != '')
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { name: voice, path: work }
+      - uses: actions/download-artifact@v4
+        if: inputs.music_from == ''
+        with: { name: score, path: work }
+      - uses: actions/download-artifact@v4
+        with: { path: work, pattern: "img-*", merge-multiple: true }
+      - name: Assemble
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-cormorant fonts-liberation >/dev/null
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers opencv-python-headless soundfile numpy pillow
+          if [ -n "${{ inputs.music_from }}" ]; then git clone -q --depth 1 --branch previews "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/pvm && cp "/tmp/pvm/${{ inputs.music_from }}" work/music.mp3; fi
+          ls work | head -30; fc-list | grep -i cormorant | head -2
+          mkdir -p out/final && set -o pipefail
+          python scripts/tv90_make.py "$SPEC" work out/final/short.mp4 2>&1 | grep -v -i warn | tail -25
+          N=$(basename "$SPEC" .json); cp work/cap.ass out/final/ 2>/dev/null; scripts/push_preview.sh out/final "samples/$N" "money short $N"
