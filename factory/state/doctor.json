@@ -222,5 +222,13 @@
   "kind": "transient",
   "summary": "The episode generation failed the quality gate because the free AI models returned responses that were too short across all retry attempts. Rerunning the workflow should succeed when the AI models return complete drafts.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49243647990",
+  "date": "2026-12-14 08:48",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "Remotion failed to render chunk 1 because a referenced image file ('nomad_children_doing_homewor.jpg') could not be loaded from the local server. The image component does not gracefully handle missing images or failed loads, causing the entire video render to crash.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/41 - auto-merged and re-ran"
  }
 ]
