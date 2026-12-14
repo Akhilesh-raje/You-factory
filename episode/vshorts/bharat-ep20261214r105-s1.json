@@ -1,0 +1,39 @@
+{
+ "title": "4,000 KM LAMBI / KAANTON KI DEEWAR",
+ "shortTitle": [
+  "4,000 KM LAMBI",
+  "KAANTON KI DEEWAR"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "अंग्रेजों ने भारत के सीने पर 4,000 किलोमीटर लंबी कांटों की जीती-जागती दीवार उगाई थी!",
+   "type": "photo",
+   "src": "images/bharat-ep20261214r105/b26055943a_a_map_of_the_east.jpg",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "12 Feet High",
+   "label": "Impenetrable Living Thorn Hedg",
+   "narration": "यह पंजाब से उड़ीसा तक फैली थी और कहीं-कहीं 12 फीट ऊंची और 14 फीट चौड़ी थी।",
+   "shots": [],
+   "bg": "images/bharat-ep20261214r105/rajput_architecture_at_jaiga.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261214r105/administrative_map_of_rajast.jpg",
+   "caption": "Rajasthan Salt Border",
+   "sub": "Polo Hindi Special",
+   "move": "out",
+   "narration": "मक्सद सिर्फ एक था—राजस्थान के सस्ते नमक को बंगाल में स्मगल होने से रोकना। पूरी कहानी देखिए Polo Hindi पर!",
+   "shots": []
+  }
+ ]
+}

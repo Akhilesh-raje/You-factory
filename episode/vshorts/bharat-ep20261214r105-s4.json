@@ -1,0 +1,40 @@
+{
+ "title": "SAMBHAR LAKE PAR / ANGREZON KA QABZA",
+ "shortTitle": [
+  "SAMBHAR LAKE PAR",
+  "ANGREZON KA QABZA"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "1879 में 4,000 किलोमीटर लंबी कांटों की दीवार को अंग्रेजों ने अचानक लावारिस क्यों छोड़ दिया?",
+   "type": "photo",
+   "src": "images/bharat-ep20261214r105/b26055943a_a_map_of_the_east.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261214r105/map_of_rajputana_or_rajastha.jpg",
+   "caption": "Sambhar Lake Control",
+   "sub": "Rajasthan Geography",
+   "move": "left",
+   "narration": "क्योंकि अंग्रेजों ने राजस्थान की सांभर साल्ट लेक पर कब्जा कर लिया और नमक बनते ही टैक्स वसूलना शुरू कर दिया।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261214r105/marche_sel.jpg",
+   "caption": "Dandi Salt Satyagraha",
+   "sub": "Polo Hindi",
+   "move": "out",
+   "narration": "दीवार खत्म हुई लेकिन टैक्स 1946 तक चला।",
+   "shots": []
+  }
+ ]
+}

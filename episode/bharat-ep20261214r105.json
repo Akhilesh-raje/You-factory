@@ -1,0 +1,927 @@
+{
+ "title": "Angrezon Ne 4000 KM Lambi Kaanton Ki Deewar Kyun Banayi?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Pakistan",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "4,000 KM INLAND CUSTOMS LINE",
+   "date": "1869",
+   "narration": "कल्पना कीजिए 4,000 किलोमीटर लंबी एक ऐसी कंटीली दीवार की, जिसे पार करना किसी इंसान या जानवर के लिए नामुमकिन था। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi की राजस्थान सीरीज़ का पहला एपिसोड। यकीन मानिए, इस कहानी ने मेरे भी होश उड़ा दिए थे।",
+   "shots": [
+    {
+     "cue": "राजस्थान",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/administrative_map_of_rajast.jpg",
+     "caption": "Rajasthan Border Zone",
+     "sub": "Modern Rajasthan Map",
+     "move": "left"
+    },
+    {
+     "cue": "कहानी",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/british_india.jpg",
+     "caption": "British Colonial Rule",
+     "sub": "19th Century India",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/great_bougainvillea_31268955.jpg",
+   "caption": "Thorny Dense Flora",
+   "sub": "Indian Shrub Species",
+   "move": "right",
+   "date": "1869",
+   "narration": "यह कोई ईंट या पत्थरों की दीवार नहीं थी। यह बेर, बबूल और कैक्टस जैसी भयानक झाड़ियों की 12 फीट ऊंची जीती-जागती बाड़ थी। उस दौर के ब्रिटिश अफसर इसकी तुलना सीधे चीन की महान दीवार से करते थे।",
+   "shots": [
+    {
+     "cue": "बाड़",
+     "type": "info",
+     "kind": "compare",
+     "title": "Hedge Dimensions",
+     "items": [
+      {
+       "label": "Maximum Height",
+       "value": "3.7 m (12 ft)",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Maximum Width",
+       "value": "4.3 m (14 ft)",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "अफसर",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/a_o_hume.jpg",
+     "caption": "Allan Octavian Hume",
+     "sub": "Customs Commissioner 1867-1870",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Pakistan"
+   ],
+   "highlight": [
+    "India",
+    "Pakistan"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PUNJAB TO ORISSA BARRIER",
+   "date": "1869",
+   "narration": "यह दीवार पश्चिमोत्तर में पंजाब से शुरू होती थी, राजस्थान की रियासतों के बॉर्डर्स को घेरती थी, और बंगाल की खाड़ी के पास उड़ीसा तक जाती थी। यह दूरी लंदन से इस्तांबुल जितनी लंबी थी! लेकिन सवाल यह है कि अंग्रेजों ने इतनी मेहनत किसी दुश्मन सेना को रोकने के लिए नहीं, बल्कि किस चीज़ के लिए की थी?",
+   "shots": [
+    {
+     "cue": "राजस्थान",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/map_of_rajputana_or_rajastha.jpg",
+     "caption": "Rajputana Territories",
+     "sub": "Historic Rajasthan Map",
+     "move": "right"
+    },
+    {
+     "cue": "दुश्मन",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/marche_sel.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NAMAK KA KHONI MUNAFA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/east_india_company_1601_wool.jpg",
+   "caption": "East India Company Fleet",
+   "sub": "Early Merchant Monopoly",
+   "move": "left",
+   "old": true,
+   "date": "1780-1788",
+   "narration": "इसका जवाब छुपा था हर हिंदुस्तानी की थाली में मौजूद एक चुटकी नमक में। 1780 में ईस्ट इंडिया कंपनी के गवर्नर-जनरल वॉरेन हेस्टिंग्स ने बंगाल में नमक बनाने पर पूरा सरकारी कब्ज़ा कर लिया। वजह सीधी थी... बेहिसाब पैसा।",
+   "shots": [
+    {
+     "cue": "वॉरेन",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/b26055943a_a_map_of_the_east.jpg",
+     "caption": "East Indies Map",
+     "sub": "Herman Moll Cartography",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "पैसा",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/india_1835_2_mohurs.jpg",
+     "caption": "Company Gold Coinage",
+     "sub": "British India Two Mohurs",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Bengal Salt Tax Surge",
+   "items": [
+    {
+     "label": "Ancient Rate (Per Maund)",
+     "value": "0.3 Rs",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Company Rate by 1788",
+     "value": "3.25 Rs",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1780-1788",
+   "narration": "1788 तक बंगाल में नमक टैक्स 0.3 रुपये से बढ़कर सीधे 3.25 रुपये प्रति मन यानी 37 किलोग्राम पर पहुंच गया। ज़रा सोचिए, एक गरीब मजदूर के लिए साल भर का नमक खरीदने का मतलब था अपनी पूरी दो महीने की कमाई अंग्रेजों को सौंप देना!",
+   "shots": [
+    {
+     "cue": "मजदूर",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/copper_coin_british_east_ind.jpg",
+     "caption": "East India Company Coin",
+     "sub": "Quarter Anna Denomination",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "अंग्रेजों",
+     "type": "info",
+     "kind": "bars",
+     "title": "Salt Tax In 1784-85",
+     "sub": "Rupees Collected",
+     "items": [
+      {
+       "label": "Annual Tax Revenue",
+       "value": 6.25,
+       "color": "#d4a843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/british_india_salt_revenue_1.jpg",
+   "caption": "Salt Revenue Records",
+   "sub": "British Colonial Archives",
+   "move": "right",
+   "old": true,
+   "date": "1780-1788",
+   "narration": "सिर्फ 1784 से 1785 के एक साल में कंपनी ने बंगाल से 62 लाख रुपये से ज्यादा का नमक टैक्स वसूला। लेकिन इस खूनी टैक्स में एक बहुत बड़ा छेद था। बंगाल के ठीक पश्चिम में राजस्थान की आज़ाद रियासतें थीं, जहां नमक बेहद सस्ता था।",
+   "shots": [
+    {
+     "cue": "छेद",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BENGAL PRESIDENCY VS PRINCELY STATES"
+    },
+    {
+     "cue": "राजस्थान",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/historic_heritage_sites_of_r.jpg",
+     "caption": "Independent Princely Forts",
+     "sub": "Rajasthan Heritage",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CUSTOMS LINE KI SHURUAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/income_tax_colony_salt_lake.jpg",
+   "caption": "Old Bengal Salt Route",
+   "sub": "Salt Lake Kolkata Region",
+   "move": "out",
+   "date": "1803-1843",
+   "narration": "कंपनी के इलाके के बाहर मौजूद रियासतों से लोग सस्ता नमक चोरी-छिपे बंगाल लाने लगे। यह स्मगलिंग अंग्रेजों के मुनाफे पर सीधा हमला थी। इसे रोकने के लिए 1803 में बंगाल की प्रमुख सड़कों और नदियों पर कस्टम्स चौकियां बनाई गईं।",
+   "shots": [
+    {
+     "cue": "स्मगलिंग",
+     "type": "map",
+     "focus": [
+      "India",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EARLY 1803 CUSTOMS STATIONS"
+    },
+    {
+     "cue": "चौकियां",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/late_medieval_indian_art_vic.jpg",
+     "caption": "Indian Trade Artifacts",
+     "sub": "National Museum New Delhi",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/1922_map_of_india_by_barthol.jpg",
+   "caption": "Agra-Allahabad River Corridor",
+   "sub": "Imperial Gazetteer Map",
+   "move": "left",
+   "fit": "contain",
+   "date": "1803-1843",
+   "narration": "लेकिन बिखरी हुई चौकियों में भारी रिश्वतखोरी थी और स्मगलर्स आसानी से बच निकलते थे। फिर 1823 में आगरा के कस्टम्स कमिश्नर जॉर्ज सॉन्डर्स ने गंगा और यमुना के किनारे मिर्ज़ापुर से इलाहाबाद तक एक लगातार लाइन खींच दी।",
+   "shots": [
+    {
+     "cue": "जॉर्ज",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/miniature_painting_of_raja_d.jpg",
+     "caption": "Era of Regional Rulers",
+     "sub": "19th Century Painting",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "इलाहाबाद",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GANGES-YAMUNA CUSTOMS CORRIDOR"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/painting_of_the_signing_of_t.jpg",
+   "caption": "British Colonial Expansion",
+   "sub": "1840s Administrative Treaties",
+   "move": "in",
+   "old": true,
+   "date": "1803-1843",
+   "narration": "1834 में कमिश्नर बने जी. एच. स्मिथ ने लोहे और तंबाकू जैसे सामानों से ध्यान हटाकर सारा जोर सिर्फ नमक पर लगा दिया। 1843 में इसे औपचारिक नाम मिला—द इनलैंड कस्टम्स लाइन। हर एक मील पर एक चौकी और हर चार मील पर गेट बनाए गए।",
+   "shots": [
+    {
+     "cue": "स्मिथ",
+     "type": "info",
+     "kind": "bars",
+     "title": "Line Expansion Under Smith",
+     "sub": "Rupees and Men",
+     "items": [
+      {
+       "label": "Annual Budget (Rs)",
+       "value": 790000.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Customs Staff",
+       "value": 6600.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "गेट",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/dig_fort_in_rajasthan_in_the.jpg",
+     "caption": "Fortified Gateway Patterns",
+     "sub": "Curzon Collection Dig Fort",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "HUME KA KAANTEDAR MONSTER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/a_o_hume.jpg",
+   "caption": "A. O. Hume",
+   "sub": "Architect of the Live Hedge",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "1867-1878",
+   "narration": "शुरुआत में यह बाड़ सूखी कंटीली लकड़ियों की थी। लेकिन दीमक, चूहे, आंधी और आग इसे बर्बाद कर देते थे। कमिश्नर एलन ऑक्टेवियन ह्यूम ने हिसाब लगाया कि सूखी बाड़ के सिर्फ एक मील के लिए 250 टन कंटीली लकड़ी ढोनी पड़ती थी!",
+   "shots": [
+    {
+     "cue": "दीमक",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/university_of_glasgow_old_an.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "लकड़ी",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/great_bougainvillea_31268955.jpg",
+     "caption": "Thorn Bush Obstacles",
+     "sub": "Botanical Thicket",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/dialect_map_of_rajasthan.jpg",
+   "caption": "Arid Belt of Rajasthan",
+   "sub": "Regional Survey Map",
+   "move": "out",
+   "date": "1867-1878",
+   "narration": "तभी ह्यूम ने एक खौफनाक फैसला लिया—बाड़ को सूखी लकड़ियों की जगह एक ज़िंदा कंटीले जंगल में बदल दिया जाए। उन्होंने भारतीय बेर, बबूल, करौंदा और नागफनी के कैक्टस उगाए। जहां ज़मीन बंजर थी, वहां मीलों तक मिट्टी खोदकर बदली गई और कुओं से पानी दिया गया।",
+   "shots": [
+    {
+     "cue": "कैक्टस",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/peinture_murale_haveli_manda.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "कुओं",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/historic_pavilion_in_chittor.jpg",
+     "caption": "Water Structures in Arid Land",
+     "sub": "Chittorgarh Enclosure",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/population_density_map_of_br.jpg",
+   "caption": "Divided Territories",
+   "sub": "Imperial Atlas Survey",
+   "move": "left",
+   "old": true,
+   "date": "1867-1878",
+   "narration": "ह्यूम के बाद कमिश्नर बैटन और फिर हॉल्सी ने इसे और मजबूत किया। 1878 तक यह जीती-जागती कंटीली दीवार 1,300 किलोमीटर से ज्यादा लंबी हो चुकी थी। कहीं-कहीं यह 12 फीट ऊंची और 14 फीट चौड़ी थी। खुद ह्यूम ने गर्व से लिखा था कि इसे कोई इंसान या जानवर कभी पार नहीं कर सकता!",
+   "shots": [
+    {
+     "cue": "बैटन",
+     "type": "info",
+     "kind": "bars",
+     "title": "Hedge Network By 1878",
+     "sub": "Kilometres",
+     "items": [
+      {
+       "label": "Live Hedge (Min)",
+       "value": 1300.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Perfect Live Hedge",
+       "value": 662.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "जानवर",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/kumbhalgarh_fort_kumbhalgarh.jpg",
+     "caption": "Impassable Fortress Lines",
+     "sub": "Kumbhalgarh Ramparts",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PEHRA, KHOON AUR SMUGGLING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/racial_categorization_map_of.jpg",
+   "caption": "Colonial Staff Distribution",
+   "sub": "Survey Records",
+   "move": "in",
+   "date": "1869-1877",
+   "narration": "इस दीवार पर पहरा देने के लिए अंग्रेजों ने एक विशाल फौज तैनात की थी। 1872 में इस इनलैंड कस्टम्स लाइन पर 14,000 से ज्यादा अफसर और सिपाही तैनात थे। अकेले 1869 में इन जवानों ने 1 करोड़ 80 लाख मील की गश्त लगाई थी!",
+   "shots": [
+    {
+     "cue": "14,000",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/sindhu_ragaputra_son_of_shri.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "गश्त",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/map_of_punjab_from_the_imper.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/sindhu_ragaputra_son_of_shri.jpg",
+   "caption": "Rajasthan Caravans & Camel Routes",
+   "sub": "Marwar Historic Painting",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "1869-1877",
+   "narration": "सिपाहियों को उनके गृह नगरों से दूर रखा जाता था और वे स्थानीय लोगों से लकड़ियां छीनते थे, जिससे जनता उनसे नफरत करती थी। लेकिन भूख और गरीबी से मजबूर तस्कर अपनी जान जोखिम में डालकर नमक लाते रहे। वे ऊंटों और बैलों के झुंड लेकर कांटों की बाड़ पर हमला बोल देते थे।",
+   "shots": [
+    {
+     "cue": "गरीबी",
+     "type": "info",
+     "kind": "compare",
+     "title": "Smuggling Convictions",
+     "items": [
+      {
+       "label": "Convicted in 1868",
+       "value": "2,340",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Convicted in 1877-78",
+       "value": "6,077",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "बाड़",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/peinture_murale_haveli_manda.jpg",
+     "caption": "Village Life in Shekhawati",
+     "sub": "Mandawa Wall Painting",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/equestrian_miniature_paintin.jpg",
+   "caption": "Armed Border Clashes",
+   "sub": "Pahari Miniature",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "1869-1877",
+   "narration": "पकड़े जाने पर 8 रुपये का जुर्माना या छह हफ्ते की जेल होती थी। झड़पें इतनी हिंसक थीं कि सितंबर 1877 में दो कस्टम्स मेन ने 112 तस्करों को रोकने की कोशिश की, और दोनों मारे गए। लेकिन सवाल उठता है कि इतनी भयानक दीवार अचानक गायब कैसे हो गई?",
+   "shots": [
+    {
+     "cue": "जुर्माना",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/amer_fort_architecture_india.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "गायब",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/university_of_glasgow_old_an.jpg",
+     "caption": "Lord Lytton",
+     "sub": "Viceroy of India 1876-1880",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAMBHAR LAKE AUR DEEWAR KA ANT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Annual Salt Consumption",
+   "items": [
+    {
+     "label": "Inside Customs Line (Bengal)",
+     "value": "3.6 kg (8 lb)",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Outside the Line",
+     "value": "7.3 kg (16 lb)",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1879-1946",
+   "narration": "इस दीवार की वजह से बंगाल में भारतीयों की नमक की खपत घटकर आधी रह गई थी, जो अंग्रेजी जेल के कैदियों से भी कम थी। खुद ब्रिटिश वित्त मंत्री सर जॉन स्ट्रैची ने इसे दुनिया का सबसे घिनौना सिस्टम कहा था। 1876 से 1878 के भीषण अकाल ने 65 लाख भारतीयों की जान ले ली।",
+   "shots": [
+    {
+     "cue": "स्ट्रैची",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/mehrangarh_fort_jodhpur_raja.jpg",
+     "caption": "Colonial Administration",
+     "move": "in",
+     "sub": "Viceroy Lytton Era"
+    },
+    {
+     "cue": "अकाल",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/mughal_architecture_amer_for.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SAMBHAR SALT LAKE CONTROL",
+   "date": "1879-1946",
+   "narration": "लेकिन अंग्रेजों ने यह दीवार दया खाकर नहीं हटाई। उन्होंने राजस्थान के राजाओं पर दबाव बनाकर सांभर नमक झील पर सीधा कब्जा कर लिया! जब नमक बनने की जगह पर ही टैक्स वसूलना शुरू हो गया, तो 1 अप्रैल 1879 को इस 4,000 किलोमीटर लंबी कंटीली दीवार को लावारिस छोड़ दिया गया।",
+   "shots": [
+    {
+     "cue": "सांभर",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/map_of_rajputana_or_rajastha.jpg",
+     "caption": "Rajasthan Salt Lakes",
+     "sub": "Historic Rajputana Cartography",
+     "move": "left"
+    },
+    {
+     "cue": "लावारिस",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/british_india_salt_revenue_1.jpg",
+     "caption": "Revenue Restructuring 1879",
+     "sub": "Imperial Records",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/marche_sel.jpg",
+   "caption": "Mahatma Gandhi Salt March",
+   "sub": "Dandi Satyagraha 1930",
+   "move": "right",
+   "date": "1879-1946",
+   "narration": "नमक का यह क्रूर टैक्स 1946 में जाकर खत्म हुआ, जिसके खिलाफ 1930 में गांधीजी ने दांडी मार्च भी किया था। आज राजस्थान और भारत के नक्शे से यह दीवार लगभग पूरी तरह गायब हो चुकी है। क्या आपने इस विशाल कांटों की दीवार के बारे में पहले कभी सुना था? कमेंट्स में जरूर बताइए। राजस्थान की ऐसी ही अनसुनी कहानियों की इस सीरीज़ के अगले एपिसोड में मिलते हैं।",
+   "shots": [
+    {
+     "cue": "गायब",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/amber_fort_jaipur_rajasthan.jpg",
+     "caption": "Rajasthan Living History",
+     "sub": "Amber Fort Jaipur",
+     "move": "in"
+    },
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/administrative_map_of_rajast.jpg",
+     "caption": "Polo Hindi Rajasthan Series",
+     "sub": "Upcoming Untold Chapters",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ETAWAH MEIN AAKHRI NISHAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/map_of_punjab_from_the_imper.jpg",
+   "caption": "Colonial Survey Maps",
+   "sub": "Imperial Records",
+   "move": "out",
+   "date": "1995-1998",
+   "narration": "1879 में इस लाइन के बंद होने के बाद इतिहास ने इसे पूरी तरह भुला दिया। न तो भारत की स्कूली किताबों में इसका ज़िक्र बचा, और न ही ब्रिटेन के सामान्य इतिहास में। फिर 1995 में यूनिवर्सिटी ऑफ लंदन के एक लाइब्रेरियन रॉय मॉक्सहैम की नज़र मेजर जनरल विलियम स्लीमैन की पुरानी किताब पर पड़ी।",
+   "shots": [
+    {
+     "cue": "किताबों",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/guru_angad_miniature_paintin.jpg",
+     "caption": "Archival Texts",
+     "sub": "Lahore Museum Records",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "मॉक्सहैम",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/indian_miniature_painting_of.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/rajput_architecture_at_jaiga.jpg",
+   "caption": "Historic Indian Records",
+   "move": "in",
+   "sub": "Subcontinent Archives",
+   "date": "1995-1998",
+   "narration": "उस किताब में भारत के बीचों-बीच खड़ी कांटों की एक विशाल बाड़ का हल्का सा ज़िक्र था। मॉक्सहैम यह पढ़कर दंग रह गए। उन्होंने लंदन में इंडिया ऑफिस रिकॉर्ड्स की धूल फांकी और तय किया कि वे इस रहस्य को सुलझाकर ही दम लेंगे। लेकिन कागज़ों में दर्ज यह दीवार ज़मीन पर कहां थी?",
+   "shots": [
+    {
+     "cue": "दंग",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/east_india_company_1601_wool.jpg",
+     "caption": "East India Company Era",
+     "sub": "Old Colonial Documents",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "कागज़ों",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India",
+      "United Kingdom"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LONDON TO INDIA INVESTIGATION"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ETAWAH UTTAR PRADESH FIND",
+   "date": "1995-1998",
+   "narration": "मॉक्सहैम इस जीती-जागती बाड़ के बचे हुए अवशेष ढूंढने के लिए तीन बार भारत के लंबे दौरों पर आए। गांवों की धूल और बीहड़ों की खाक छानते हुए आखिरकार 1998 में उत्तर प्रदेश के इटावा ज़िले में उन्हें ज़मीन पर उठा हुआ एक मिट्टी का तटबंध मिल ही गया।",
+   "shots": [
+    {
+     "cue": "दौरों",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/mughal_architecture_amer_for.jpg",
+     "caption": "Historic Survey Trails",
+     "sub": "Northern Indian Plains",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "इटावा",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/arches_at_jaigarh_fort_in_ja.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/mehrangarh_fort_jodhpur_raja.jpg",
+   "caption": "Vanished Footprints",
+   "sub": "Historic Border Landscapes",
+   "move": "right",
+   "date": "1995-1998",
+   "narration": "यही मिट्टी का टीला शायद उस 4,000 किलोमीटर लंबी कंटीली दीवार का आखिरी ज़िंदा गवाह था। आजादी के बाद इंदिरा गांधी की सरकार ने इस पुरानी लाइन के बड़े हिस्से पर डामर की पक्की सड़कें बिछा दी थीं। लेकिन यह बाड़ सिर्फ ज़मीन से ही नहीं, बल्कि दुनिया की याददाश्त से भी मिट चुकी थी।",
+   "shots": [
+    {
+     "cue": "सड़कें",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/arches_at_jaigarh_fort_in_ja.jpg",
+     "caption": "Preserved Enclosures",
+     "sub": "Jaigarh Fort Jaipur",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "याददाश्त",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/historic_hindu_temple_in_chi.jpg",
+     "caption": "Centuries of Memory",
+     "sub": "Chittorgarh Fort",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ITIHAAS KA SABSE BADA SABAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/amer_fort_architecture_india.jpg",
+   "caption": "Forgotten Historic Feats",
+   "sub": "Amber Fort Architecture",
+   "move": "out",
+   "date": "2001-AAJ TAK",
+   "narration": "2001 में रॉय मॉक्सहैम ने अपनी किताब छापी, जिसने पूरी दुनिया के इतिहासकारों को चौंका दिया। बाद में इसका मराठी और तमिल में अनुवाद हुआ, और बीबीसी के हॉरिबल हिस्ट्रीज़ शो पर दो लाख से ज़्यादा दर्शकों ने इसे देखा। फिर इस दीवार की दास्तान ने एक बेहद चौंकाने वाला मोड़ लिया।",
+   "shots": [
+    {
+     "cue": "किताब",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/british_india.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "दर्शकों",
+     "type": "info",
+     "kind": "bars",
+     "title": "Horrible Histories Viewership",
+     "sub": "BBC Broadcast July 2015",
+     "items": [
+      {
+       "label": "Viewers",
+       "value": 207000.0,
+       "color": "#d4a843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/rajput_architecture_at_jaiga.jpg",
+   "caption": "Monumental Engineering",
+   "sub": "Jaigarh Fort Ramparts",
+   "move": "left",
+   "date": "2001-AAJ TAK",
+   "narration": "फ्रांस के वरदुन में न्यूक्लियर एनर्जी पर एक अंतरराष्ट्रीय सम्मेलन हुआ, जहां वैज्ञानिकों ने मॉक्सहैम को खास भाषण के लिए बुलाया। वैज्ञानिक यह समझना चाहते थे कि इंसान इतनी विशालकाय परियोजना को इतनी जल्दी कैसे भूल सकता है! अगर 4,000 किलोमीटर की दीवार भुलाई जा सकती है, तो रेडियोएक्टिव कचरे का खतरा भी लोग भूल सकते हैं।",
+   "shots": [
+    {
+     "cue": "सम्मेलन",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/income_tax_colony_salt_lake.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "दीवार",
+     "type": "info",
+     "kind": "compare",
+     "title": "The Forgotten Scale",
+     "items": [
+      {
+       "label": "Customs Line Length",
+       "value": "4,030 km",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "London to Istanbul",
+       "value": "~2,500 miles",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SALT TRADE ENCLOSURE",
+   "date": "2001-AAJ TAK",
+   "narration": "तो इस पूरी कहानी का मूल जवाब क्या है? अंग्रेजों ने यह विशाल दीवार किसी जंग या सरहद की रक्षा के लिए नहीं बनाई थी। यह सिर्फ और सिर्फ नमक पर 1000 प्रतिशत तक का बेहिसाब मुनाफा कमाने और राजस्थान की रियासतों से होने वाले सस्ते व्यापार का गला घोंटने के लिए खड़ी की गई थी।",
+   "shots": [
+    {
+     "cue": "मुनाफा",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/copper_coin_british_east_ind.jpg",
+     "caption": "Colonial Fiscal Dominance",
+     "sub": "Monopoly Revenue Coins",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261214r105/1922_map_of_india_by_barthol.jpg",
+   "caption": "Colonial Legacy in India",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Historical Perspectives",
+   "date": "2001-AAJ TAK",
+   "narration": "यह इतिहास का एक ऐसा क्रूर सच है जो कांटों के नीचे हमेशा के लिए दबा दिया गया। क्या आपको लगता है कि हमारे स्कूलों की किताबों में इस द ग्रेट हेज ऑफ इंडिया के बारे में पढ़ाया जाना चाहिए? अपनी राय कमेंट्स में जरूर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कांटों",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/dig_fort_in_rajasthan_in_the.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261214r105/india_1835_2_mohurs.jpg",
+     "caption": "Defiance Against Salt Monopoly",
+     "move": "out",
+     "sub": "Historic Salt March 1930"
+    }
+   ]
+  }
+ ]
+}

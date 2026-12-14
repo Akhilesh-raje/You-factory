@@ -1,0 +1,42 @@
+{
+ "title": "2 MAHINE KI KAMAI / SIRF NAMAK KE LIYE",
+ "shortTitle": [
+  "2 MAHINE KI KAMAI",
+  "SIRF NAMAK KE LIYE"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "narration": "1788 में अंग्रेजों ने बंगाल में नमक टैक्स इतना बढ़ा दिया कि एक मजदूर की दो महीने की कमाई सिर्फ नमक खरीदने में चली जाती थी!",
+   "shots": [],
+   "src": "images/bharat-ep20261214r105/b26055943a_a_map_of_the_east.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261214r105/copper_coin_british_east_ind.jpg",
+   "caption": "Colonial Exploitation",
+   "sub": "One Quarter Anna",
+   "move": "left",
+   "fit": "contain",
+   "narration": "इस टैक्स की वजह से भारतीयों में नमक की खपत आधी रह गई, जो ब्रिटिश जेल के कैदियों से भी कम थी।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261214r105/british_india_salt_revenue_1.jpg",
+   "caption": "Colonial Salt Records",
+   "sub": "Polo Hindi",
+   "move": "out",
+   "old": true,
+   "narration": "जानिए ईस्ट इंडिया कंपनी के इस क्रूर सच को Polo Hindi के पूरे वीडियो में!",
+   "shots": []
+  }
+ ]
+}
