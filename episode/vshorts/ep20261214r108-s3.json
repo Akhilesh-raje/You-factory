@@ -1,0 +1,44 @@
+{
+ "title": "PHEASANT / ISLAND",
+ "shortTitle": [
+  "PHEASANT",
+  "ISLAND"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261214r108/traite_pyrenees.jpg",
+   "caption": "The treaty island",
+   "sub": "Bidasoa River",
+   "move": "in",
+   "old": true,
+   "narration": "Every six months, this island changes its nationality. Pheasant Island is where the Treaty of the Pyrenees was signed in 1659.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "France",
+    "Spain"
+   ],
+   "highlight": [
+    "France",
+    "Spain"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "PHEASANT ISLAND",
+   "narration": "It's a shared territory: six months French, six months Spanish. It’s the world’s smallest condominium. See the maps on Polo.",
+   "shots": [],
+   "bg": "images/ep20261214r108/primer_mapa_impr_s_de_catalu.jpg"
+  }
+ ]
+}
