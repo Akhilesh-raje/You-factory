@@ -262,5 +262,13 @@
   "kind": "transient",
   "summary": "The automated run failed because the free LLM APIs returned rate-limit errors (HTTP 429), malformed JSON responses, and Wikimedia Commons encountered temporary search overloads.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49543548020",
+  "date": "2026-12-15 14:09",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The render failed because a specific image asset (kitlv_88204_unknown_entrance.jpg) was missing from the local public directory, causing a 404 error during the Remotion rendering process.",
+  "action": "couldn't produce a safe fix ('list' object has no attribute 'get'); opened an issue"
  }
 ]
