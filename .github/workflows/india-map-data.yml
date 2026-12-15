@@ -11,21 +11,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm install --no-audit --no-fund && npm install --no-save --no-audit --no-fund topojson-server@3
-      - name: find Natural Earth India-view files
-        env: { GH_TOKEN: "${{ github.token }}" }
+      - name: download (India view exists only at 1:10m) and simplify to 50m / 110m detail
         run: |
-          gh api "repos/nvkelso/natural-earth-vector/git/trees/master?recursive=1" --jq '.tree[] | select(.path|test("countries_ind|_ind\\.|ind/")) | "\(.size) \(.path)"' | tee /tmp/ind.txt
-      - name: download
-        run: |
-          raw=https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master
-          for s in 50m 110m; do
-            p=$(grep -E "admin_0_countries_ind\.geojson$" /tmp/ind.txt | awk '{print $2}' | grep "ne_${s}_" | head -1)
-            if [ -n "$p" ]; then curl -fsSL -o /tmp/ind$s.geojson "$raw/$p"; continue; fi
-            p=$(grep -E "admin_0_countries_ind\.shp$" /tmp/ind.txt | awk '{print $2}' | grep "ne_${s}_" | head -1)
-            [ -n "$p" ] || { echo "no India-view file for $s"; exit 1; }
-            for e in shp shx dbf prj cpg; do curl -fsSL -o /tmp/ind$s.$e "$raw/${p%.shp}.$e" || true; done
-            ogr2ogr -f GeoJSON /tmp/ind$s.geojson /tmp/ind$s.shp
-          done
+          curl -fsSL -o /tmp/ind10m.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries_ind.geojson
+          npx -y mapshaper@0.6 /tmp/ind10m.geojson -simplify 10% keep-shapes -filter-islands min-area=20km2 -o /tmp/ind50m.geojson precision=0.001
+          npx -y mapshaper@0.6 /tmp/ind10m.geojson -simplify 2% keep-shapes -filter-islands min-area=400km2 -o /tmp/ind110m.geojson precision=0.001
           ls -la /tmp/ind*
       - run: node scripts/build-india-atlas.mjs /tmp/ind50m.geojson /tmp/ind110m.geojson
       - name: commit
