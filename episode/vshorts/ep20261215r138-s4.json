@@ -1,0 +1,44 @@
+{
+ "title": "THE SECRET / BLUEPRINT",
+ "shortTitle": [
+  "THE SECRET",
+  "BLUEPRINT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261215r138/1_dancing_shiva_cave_21_at_e.jpg",
+   "caption": "Deccan sculpture",
+   "sub": "Ellora",
+   "move": "in",
+   "fit": "contain",
+   "narration": "The massive Kailasa Temple at Ellora didn't start from an improvised sketch. Its creators brought a literal prototype.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "5.5 Yrs",
+   "label": "Estimated build time",
+   "narration": "The main shrine was modeled directly after the Virupaksha Temple, saving the builders years of guesswork.",
+   "shots": [],
+   "bg": "images/ep20261215r138/ellora_caves_86.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261215r138/brahma_at_kailasha_temple_of.jpg",
+   "caption": "Sanctuary carvings",
+   "sub": "Cave 16",
+   "move": "out",
+   "fit": "contain",
+   "narration": "See how ancient artists built a wonder of the world on Polo.",
+   "shots": []
+  }
+ ]
+}

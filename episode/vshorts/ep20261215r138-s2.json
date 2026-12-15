@@ -1,0 +1,43 @@
+{
+ "title": "THE EMPEROR / WHO SAVED IT",
+ "shortTitle": [
+  "THE EMPEROR",
+  "WHO SAVED IT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261215r138/ellora_caves_india_the_vishv.jpg",
+   "caption": "Ellora Cave complex",
+   "sub": "Maharashtra",
+   "move": "in",
+   "old": true,
+   "narration": "Mughal Emperor Aurangzeb destroyed countless temples across India, but he actually protected the Kailasa Temple at Ellora.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "1 Wonder",
+   "label": "Mughal view",
+   "narration": "He wrote in his memoirs that the rock-cut marvel was a wonderful place for strolling and a masterpiece of artisan work.",
+   "shots": [],
+   "bg": "images/ep20261215r138/ellora_caves_86.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261215r138/ellora_aurangabad_maharashtr.jpg",
+   "caption": "Single rock mountain",
+   "sub": "Kailasa",
+   "move": "out",
+   "narration": "Discover how laborers carved a multi-story temple out of a single rock at Ellora.",
+   "shots": []
+  }
+ ]
+}
