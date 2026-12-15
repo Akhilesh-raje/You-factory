@@ -294,5 +294,13 @@
   "kind": "transient",
   "summary": "The primary AI service (Gemini) is experiencing a temporary outage (503 error) and the Wikimedia search API is overloaded, causing all research and writing attempts to fail.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49618173682",
+  "date": "2026-12-15 20:51",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "transient",
+  "summary": "The video rendering step failed because Remotion could not load a specific image asset from the local server during chunk 2 rendering (HTTP or network timeout loading `kitlv_88204_unknown_entrance.jpg`).",
+  "action": "re-ran the factory once"
  }
 ]
