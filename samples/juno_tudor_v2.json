@@ -54,9 +54,15 @@
    "shots": [
     "a young woman in her mid-twenties with a long dark-brown braid, olive-green utility jacket, white sneakers, small gold hoop earrings, seen from behind in a thick fog, standing very still, the background a soft featureless blur of fog and dark timber, extreme shallow depth of field, no modern objects",
     {
-     "archive": "Wyngaerde panorama of London 1543",
+     "archive": [
+      "Wyngaerde panorama of London 1543",
+      "Panorama of London 1543 Wyngaerde"
+     ],
      "source": "commons",
-     "tag": "LONDON - 1536"
+     "tag": "LONDON - 1536",
+     "must": [
+      "wyngaerde"
+     ]
     }
    ]
   },
@@ -75,10 +81,17 @@
    ],
    "shots": [
     {
-     "archive": "Wyngaerde Thames Southwark Westminster 1543 panorama",
+     "archive": [
+      "Wyngaerde panorama of London 1543",
+      "Panorama of London 1543 Wyngaerde"
+     ],
      "source": "commons",
      "tag": "THE RIVER THAMES",
-     "focus": 0.5
+     "focus": 0.5,
+     "must": [
+      "wyngaerde"
+     ],
+     "pick": 1
     },
     "a young woman in her mid-twenties with a long dark-brown braid, olive-green utility jacket, white sneakers, small gold hoop earrings, seen from behind sitting in a small wooden rowing boat low on the brown river water, a waterman's oars dipping, far background a soft blur of timber wharves and a church spire, no modern objects"
    ]
@@ -90,15 +103,28 @@
    ],
    "shots": [
     {
-     "archive": "Old London Bridge Claude de Jongh painting",
+     "archive": [
+      "Old London Bridge painting",
+      "Claude de Jongh London Bridge",
+      "London Bridge 17th century"
+     ],
      "source": "commons",
-     "tag": "LONDON BRIDGE"
+     "tag": "LONDON BRIDGE",
+     "must": [
+      "bridge"
+     ]
     },
     {
-     "archive": "Visscher Panorama of London 1616 London Bridge",
+     "archive": [
+      "Visscher London Bridge 1616",
+      "Visscher panorama of London 1616"
+     ],
      "source": "commons",
      "tag": "HOUSES ON THE BRIDGE",
-     "pick": 1
+     "pick": 0,
+     "must": [
+      "visscher"
+     ]
     }
    ]
   },
@@ -118,9 +144,15 @@
    "shots": [
     "close-up of white modern sneakers standing on wet dark cobblestones next to a worn brown leather Tudor shoe, background very blurred, daylight, no other details",
     {
-     "archive": "Anne Boleyn portrait",
+     "archive": [
+      "Anne Boleyn portrait",
+      "Anne Boleyn"
+     ],
      "source": "commons",
-     "tag": "ANNE BOLEYN - 1536"
+     "tag": "ANNE BOLEYN - 1536",
+     "must": [
+      "boleyn"
+     ]
     }
    ]
   },

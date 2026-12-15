@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw
 UA = {"User-Agent": "StoryFactory/1.0 (https://github.com/Akhilesh-raje/You-factory; open-data reader)"}
 OW, OH = 1080, 1920
 PD = re.compile(r"public domain|^pd\b|^pd-|cc0|pdm|no known copyright", re.I)
-strip = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
+strip = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s or ""))).strip()
 
 def http(url, tries=4):
     for i in range(tries):
@@ -30,8 +30,10 @@ def commons(q):
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata") or {}
         lic = strip((md.get("LicenseShortName") or {}).get("value"))
-        if not PD.search(lic) or ii.get("mime") not in ("image/jpeg", "image/png"): continue
-        yield {"url": ii.get("thumburl") or ii.get("url"), "title": re.sub(r"^File:|\.\w+$", "", p["title"]),
+        if not PD.search(lic) or ii.get("mime") not in ("image/jpeg", "image/png"):
+            print("   not usable (licence/type):", p["title"][:60], "|", lic[:25]); continue
+        hay = " ".join(strip((md.get(x) or {}).get("value")) for x in ("ImageDescription", "ObjectName", "Categories", "Artist")) + " " + p["title"]
+        yield {"hay": hay.lower(), "url": ii.get("thumburl") or ii.get("url"), "title": re.sub(r"^File:|\.\w+$", "", p["title"]),
                "artist": strip((md.get("Artist") or {}).get("value"))[:60], "lic": lic, "page": ii.get("descriptionurl", "")}
 
 def met(q):
@@ -39,7 +41,7 @@ def met(q):
     for oid in (d.get("objectIDs") or [])[:14]:
         o = jget(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{oid}") or {}
         if o.get("isPublicDomain") and o.get("primaryImage"):
-            yield {"url": o["primaryImage"], "title": (o.get("title") or "")[:70], "artist": o.get("artistDisplayName") or o.get("culture") or "",
+            yield {"hay": " ".join(str(o.get(x) or "") for x in ("title", "artistDisplayName", "objectName", "culture", "period", "tags")).lower(), "url": o["primaryImage"], "title": (o.get("title") or "")[:70], "artist": o.get("artistDisplayName") or o.get("culture") or "",
                    "lic": "CC0 (The Met Open Access)", "page": o.get("objectURL", "")}
 
 def crop(im, focus=None):
@@ -63,8 +65,16 @@ credits, missing = [], []
 for k, s in enumerate(flat):
     if not isinstance(s, dict) or not s.get("archive"): continue
     src = {"commons": commons, "met": met}[s.get("source", "commons")]; want = int(s.get("pick", 0)); got = 0
-    print(f"shot {k}: {s['archive']!r} via {s.get('source', 'commons')}", flush=True)
-    for cand in src(s["archive"]):
+    qs = s["archive"] if isinstance(s["archive"], list) else [s["archive"]]
+    print(f"shot {k}: {qs!r} via {s.get('source', 'commons')}", flush=True)
+    def cands():
+        for q in qs:
+            toks = re.findall(r"[a-z]{4,}", q.lower()); must = [m.lower() for m in s.get("must", [])]
+            for c in src(q):          # the picture's own text must really be about the subject (a search hit alone is not enough)
+                ok = all(m in c["hay"] for m in must) if must else sum(t in c["hay"] for t in toks) >= max(1, (len(toks) + 1) // 2)
+                if ok: yield c
+                else: print("   off-topic:", c["title"][:60])
+    for cand in cands():
         b = http(cand["url"])
         if not b: continue
         try: im = Image.open(io.BytesIO(b)).convert("RGB")
