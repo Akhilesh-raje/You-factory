@@ -51,13 +51,16 @@ def fix_era(v):
         feats = _HIST[str(year)]
         names = {f"{f['n']} {f['s']}".lower(): f for f in feats}
         r = realm.lower()
-        if not (-500 <= era <= 1994) or not r:
+        if not (-500 <= era <= 1994) or not r or abs(era - year) > 60:
             raise ValueError
         if not any(r in k for k in names):
             close = difflib.get_close_matches(r, [f["n"].lower() for f in feats if f["n"]], n=1, cutoff=0.8)
             if not close:
                 raise ValueError
             realm = next(f["n"] for f in feats if f["n"].lower() == close[0])
+        ok = json.loads((pathlib.Path(__file__).resolve().parent.parent / "src/data/era_ok.json").read_text()).get(str(year), [])
+        if not any(a.lower() in realm.lower() or realm.lower() in a.lower() for a in ok):
+            raise ValueError  # only realms whose outline in the data looks right (src/data/era_ok.json)
         v["era"], v["realm"] = era, realm
     except Exception:
         v.pop("era", None); v.pop("realm", None); v.pop("date", None) if str(v.get("date", "")).endswith(("CE", "BCE")) else None
