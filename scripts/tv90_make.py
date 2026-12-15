@@ -143,7 +143,7 @@ if spec.get("ambience"):  # a quiet bed of air/wind so the picture is never in a
     rng = np.random.default_rng(5); br = np.cumsum(rng.standard_normal(len(fx))).astype(np.float64); cs = np.cumsum(br); nn = 4800
     br = br[nn:] - (cs[nn:] - cs[:-nn]) / nn; br = np.concatenate([np.zeros(nn), br]); br /= np.abs(br).max() + 1e-9
     gust = 0.55 + 0.45 * np.sin(np.arange(len(fx)) / SR * 2 * np.pi / 7.3 + 1.0) ** 2
-    fx += (br * gust * 0.5).astype(np.float32)
+    fx += (br * gust * 0.2).astype(np.float32)
 sf.write(f"{WD}/fx.wav", fx * 0.55, SR)
 music = glob.glob(f"{WD}/music.*")[0]
 sh(["ffmpeg", "-v", "error", "-y", "-i", f"{WD}/voice_raw.wav", "-af", "highpass=f=75,equalizer=f=140:t=q:w=1:g=2.5,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-19dB:ratio=3:attack=6:release=140,aresample=48000", f"{WD}/voice.wav"])

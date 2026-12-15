@@ -84,6 +84,9 @@ for k, s in enumerate(flat):
         res = crop(im, s.get("focus"))
         if res is None: print("  skip (too small):", cand["title"][:60]); continue
         if got < want: got += 1; print("  skipped (pick):", cand["title"][:60]); continue
+        if np.asarray(res.convert("HSV"))[..., 1].mean() < 30:   # black-and-white engraving: tint it like aged paper so it sits with the colour shots
+            from PIL import ImageOps
+            res = ImageOps.colorize(ImageOps.autocontrast(res.convert("L"), cutoff=1), black="#2b1c10", white="#f3e7cb", mid="#a58f6c").convert("RGB")
         res.save(f"{out}/img_{k}.jpg", quality=95)
         line = (cand["artist"] + " - " if cand["artist"] and cand["artist"].lower()[:12] not in cand["title"].lower() else "") + cand["title"]
         credits.append({"k": k, "line": line[:80], "lic": cand["lic"], "page": cand["page"], "tag": s.get("tag", "")})
