@@ -270,5 +270,13 @@
   "kind": "bug",
   "summary": "The render failed because a specific image asset (kitlv_88204_unknown_entrance.jpg) was missing from the local public directory, causing a 404 error during the Remotion rendering process.",
   "action": "couldn't produce a safe fix ('list' object has no attribute 'get'); opened an issue"
+ },
+ {
+  "run": "49559051642",
+  "date": "2026-12-15 14:45",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The episode generation failed because free LLM endpoints intermittently timed out and failed (HTTP 503 errors and empty responses), resulting in a truncated script length (424 words instead of the required 937–2392 range) during the quality gate check.",
+  "action": "re-ran the factory once"
  }
 ]
