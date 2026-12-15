@@ -305,6 +305,11 @@
      "fallback": "a huge medieval cathedral with a very tall spire",
      "must": [
       "paul"
+     ],
+     "avoid": [
+      "burning",
+      "fire of london",
+      "fire"
      ]
     },
     "a very tall cathedral spire struck by lightning in a violent storm over a medieval city",
@@ -427,9 +432,10 @@
      "tag": "THE TOWER OF LONDON",
      "fallback": "a medieval stone fortress with a white keep beside a river",
      "must": [
-      "tower"
+      "tower of london"
      ],
      "avoid": [
+      "babel",
       "bridge"
      ]
     },
