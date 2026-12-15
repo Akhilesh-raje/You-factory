@@ -34,6 +34,35 @@ def _countries():
 NAMES = _countries()
 
 
+_HIST = None
+def fix_era(v):
+    """Keep the optional era/realm on a map only if it is a real year and a state that exists in the borders data;
+    otherwise drop both so the map silently falls back to today's borders."""
+    global _HIST
+    era, realm = v.get("era"), str(v.get("realm") or "").strip()
+    if era is None and not realm:
+        return
+    try:
+        import json, difflib, pathlib
+        if _HIST is None:
+            _HIST = json.loads((pathlib.Path(__file__).resolve().parent.parent / "src/data/history.json").read_text())
+        era = int(era)
+        year = min((int(y) for y in _HIST), key=lambda y: abs(y - era))
+        feats = _HIST[str(year)]
+        names = {f"{f['n']} {f['s']}".lower(): f for f in feats}
+        r = realm.lower()
+        if not (-500 <= era <= 1994) or not r:
+            raise ValueError
+        if not any(r in k for k in names):
+            close = difflib.get_close_matches(r, [f["n"].lower() for f in feats if f["n"]], n=1, cutoff=0.8)
+            if not close:
+                raise ValueError
+            realm = next(f["n"] for f in feats if f["n"].lower() == close[0])
+        v["era"], v["realm"] = era, realm
+    except Exception:
+        v.pop("era", None); v.pop("realm", None); v.pop("date", None) if str(v.get("date", "")).endswith(("CE", "BCE")) else None
+
+
 def fix_names(names):
     out = []
     for n in names or []:
@@ -117,6 +146,7 @@ def repair_episode(ep, name, photos):
                 notes.append("map with no usable countries -> photo")
                 return photo(prev_key)
             v["focus"], v["highlight"] = focus, hl or focus[:1]
+            fix_era(v)
             return v
         if v.get("type") == "image":
             k = key_of(v)
@@ -178,6 +208,7 @@ def repair_short(s, name, photos, used):
         elif t == "map":
             sc["focus"] = [n for n in fix_names(sc.get("focus")) if n.lower() not in BAD_FOCUS] or fix_names(sc.get("highlight"))
             sc["highlight"] = fix_names(sc.get("highlight")) or sc["focus"][:1]
+            fix_era(sc)
             if not sc["focus"]:
                 sc.clear(); sc.update({"type": "photo", "src": f"images/{name}/{next(bgs)}.jpg"})
             else:

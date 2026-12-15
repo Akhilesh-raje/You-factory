@@ -1,6 +1,7 @@
 import React, { useMemo } from "react";
 import { useCurrentFrame, useVideoConfig, Img, staticFile } from "remotion";
-import { COUNTRIES, find, pathFor, projectionFor } from "../lib/geo";
+import { geoMercator } from "d3-geo";
+import { COUNTRIES, find, pathFor, projectionFor, eraMatch, asFeature } from "../lib/geo";
 import { viewKey } from "../lib/mapkey";
 import readyMaps from "../mapviews.json";
 import { W, H, INK, HAND, ease, prog, backOut, cueTime, Word } from "../lib/anim";
@@ -19,6 +20,8 @@ export type MapSceneProps = {
   label?: string; sublabel?: string; focus: string[]; highlight?: string[]; flag?: Flag; color?: string;
   routes?: Route[]; markers?: Marker[]; style?: "terrain" | "flat"; margin?: number;
   duration: number; idx: number | string; words?: Word[]; date?: string;
+  /** optional: draw the borders of a past year, with this historical state (e.g. "Mughal Empire") coloured. Falls back to today's map if not found. */
+  era?: number; realm?: string;
 };
 
 const FlagFill: React.FC<{ flag: Flag; box: [[number, number], [number, number]]; grow: number }> = ({ flag, box, grow }) => {
@@ -38,20 +41,30 @@ const FlagFill: React.FC<{ flag: Flag; box: [[number, number], [number, number]]
 
 export const MapScene: React.FC<MapSceneProps> = ({
   label, sublabel, focus, highlight = focus, flag, color = "#e8352b", routes = [], markers = [],
-  style = "terrain", margin = 0.2, duration, idx, words = [], date,
+  style = "terrain", margin = 0.2, duration, idx, words = [], date, era, realm,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
 
-  const { others, hl, proj } = useMemo(() => {
+  const { others, hl, proj, past } = useMemo(() => {
+    const m = era != null && realm ? eraMatch(era, realm) : null;
+    if (m && m.hit.length) {
+      const p = geoMercator();
+      p.fitExtent([[W * margin, H * margin], [W * (1 - margin), H * (1 - margin)]],
+        { type: "FeatureCollection", features: m.hit.map((f) => asFeature(f.g)) } as any);
+      const gen = pathFor(p), set = new Set(m.hit);
+      const others = m.all.filter((f) => !set.has(f)).map((f) => gen(asFeature(f.g)) ?? "").join("");
+      const hl = m.hit.map((f) => ({ d: gen(asFeature(f.g)) ?? "", box: gen.bounds(asFeature(f.g)) as [[number, number], [number, number]] }));
+      return { others, hl, proj: p, past: true };
+    }
     const p = projectionFor(focus, margin);
     const gen = pathFor(p);
     const hlNames = new Set(highlight.map((n) => n.toLowerCase()));
     const others = COUNTRIES.filter((c) => !hlNames.has(c.name.toLowerCase())).map((c) => gen(c.f) ?? "").join("");
     const hl = find(highlight).map((c) => ({ d: gen(c.f) ?? "", box: gen.bounds(c.f) as [[number, number], [number, number]] }));
-    return { others, hl, proj: p };
-  }, [focus.join(), highlight.join(), margin]);
+    return { others, hl, proj: p, past: false };
+  }, [focus.join(), highlight.join(), margin, era, realm]);
 
   const z = 1 + 0.12 * ease(t / duration);
   const red = ease(prog(t, 0.6, 1.4));
@@ -62,7 +75,7 @@ export const MapScene: React.FC<MapSceneProps> = ({
   const land = terrain ? "#7da23c" : "#cdbf8e";
   // real satellite background (NASA Blue Marble) when one has been generated for this view (npm run maps)
   const key = viewKey(focus, margin);
-  const sat = terrain && (readyMaps as string[]).includes(key);
+  const sat = terrain && !past && (readyMaps as string[]).includes(key);
   const zoomT = `translate(${W / 2},${H / 2}) scale(${z}) translate(${-W / 2},${-H / 2})`;
 
   return (

@@ -1,0 +1,27 @@
+# Renders 4 test frames of the historical-borders map layer and pushes them to the previews branch.
+name: era-test
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm install --no-audit --no-fund --loglevel=error
+      - name: Render test frames
+        run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          mkdir -p /tmp/e
+          r() { npx remotion still EraTest /tmp/e/$1.png --frame=75 --log=error --props="$2"; }
+          r a '{"era":1600,"realm":"Mughal Empire","focus":["India"],"label":"MUGHALS 1600","date":"1600 CE"}'
+          r b '{"era":100,"realm":"Roman Empire","focus":["Italy"],"label":"ROME AD 100","date":"100 CE"}'
+          r c '{"era":1200,"realm":"Mongol","focus":["Mongolia"],"label":"MONGOLS","date":"1200 CE"}'
+          r d '{"era":1600,"realm":"Not A Real State","focus":["India"],"label":"FALLBACK"}'
+          ffmpeg -v error -y -i /tmp/e/a.png -i /tmp/e/b.png -i /tmp/e/c.png -i /tmp/e/d.png -filter_complex "[0]scale=640:-2[a];[1]scale=640:-2[b];[2]scale=640:-2[c];[3]scale=640:-2[d];[a][b]hstack[x];[c][d]hstack[y];[x][y]vstack" /tmp/e/sheet.jpg
+          rm /tmp/e/?.png
+      - name: Push
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: bash scripts/push_preview.sh /tmp/e samples/era_test "era test"

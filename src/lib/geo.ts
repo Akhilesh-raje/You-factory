@@ -5,6 +5,8 @@ import { feature } from "topojson-client";
 // @ts-ignore json import
 import topo from "../geo/countries-ind-50m.json";
 import { W, H } from "./anim";
+// @ts-ignore json import (historical borders, see data/HISTORY_LICENSE.md)
+import history from "../data/history.json";
 
 const fc: any = feature(topo as any, (topo as any).objects.countries);
 export const COUNTRIES: { name: string; f: any }[] = fc.features.map((f: any) => ({ name: f.properties.name, f }));
@@ -29,3 +31,17 @@ export function projectionFor(focus: string[], margin = 0.18): GeoProjection {
 export function pathFor(p: GeoProjection) {
   return geoPath(p);
 }
+
+/* ---- historical borders: optional era layer (src/data/history.json, built by scripts/build_history.py) ---- */
+export type HFeat = { n: string; s: string; g: any };
+const HIST = history as unknown as Record<string, HFeat[]>;
+const HYEARS = Object.keys(HIST).map(Number).sort((a, b) => a - b);
+export const nearestEra = (y: number) => HYEARS.reduce((b, c) => (Math.abs(c - y) < Math.abs(b - y) ? c : b));
+/** Same rule as factory/quality_gate.py: a state matches when its name (or ruler) contains the realm text. */
+export function eraMatch(year: number, realm: string) {
+  const all = HIST[String(nearestEra(year))] ?? [];
+  const r = realm.trim().toLowerCase();
+  const hit = r ? all.filter((f) => `${f.n} ${f.s}`.toLowerCase().includes(r)) : [];
+  return { all, hit };
+}
+export const asFeature = (g: any) => ({ type: "Feature", properties: {}, geometry: g }) as any;

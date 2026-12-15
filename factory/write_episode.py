@@ -51,7 +51,7 @@ if _P.exists():  # the creator's voice: SYSTEM gets the channel-voice part only
 def visual_schema(photo_keys):
     return f"""A visual is one of:
  {{"type":"photo","key":<one of the PHOTO keys>,"caption":"2-5 words","sub":"date or place"}}
- {{"type":"map","focus":["modern country names that frame the area"],"highlight":["countries to colour"],"label":"2-5 WORDS"}}
+ {{"type":"map","focus":["modern country names that frame the area"],"highlight":["countries to colour"],"label":"2-5 WORDS","era":1600,"realm":"Mughal Empire"}} (era+realm OPTIONAL: only when the scene is set in the past, a year from 500 BC to 1994 and the name of the state of that time, e.g. Ottoman Empire, Roman Empire, Song Empire, Mongol Empire; focus/highlight stay modern names as fallback)
  {{"type":"compare","title":"short","a":{{"label":"..","value":"~$1,700"}},"b":{{"label":"..","value":"~$11,000"}}}}
  {{"type":"bars","title":"short","sub":"unit, year","items":[{{"label":"..","value":12.5}}, ...2-4 items]}}
 PHOTO keys you may use (each at most twice in the whole video, never twice in a row): {json.dumps(photo_keys)}"""
@@ -318,6 +318,9 @@ def to_visual(v, name, photos, i, long_form=True):
              "color": PALETTE[i % len(PALETTE)], "guide": False, "margin": 0.25}
         if v.get("label"):
             d["label" if long_form else "caption"] = v["label"][:40].upper()
+        if v.get("era") is not None and v.get("realm"):
+            d["era"], d["realm"] = v["era"], v["realm"]
+            d.setdefault("date", f"{abs(int(v['era']))} {'BCE' if int(v['era']) < 0 else 'CE'}")
         return d
     if t == "compare" and long_form:
         a, b = v.get("a", {}), v.get("b", {})
