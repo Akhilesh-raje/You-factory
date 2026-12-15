@@ -1,7 +1,9 @@
 import { geoMercator, geoPath, GeoProjection } from "d3-geo";
 import { feature } from "topojson-client";
+// India's official borders (all of J&K and Ladakh incl. PoK, Gilgit-Baltistan, Aksai Chin; Arunachal), Natural Earth
+// "India point of view", 1:50m. Built by scripts/build-india-atlas.mjs; same names as world-atlas.
 // @ts-ignore json import
-import topo from "world-atlas/countries-110m.json";
+import topo from "../geo/countries-ind-50m.json";
 import { W, H } from "./anim";
 
 const fc: any = feature(topo as any, (topo as any).objects.countries);
@@ -11,7 +13,7 @@ export function find(names: string[]) {
   const set = new Set(names.map((n) => n.toLowerCase()));
   const hits = COUNTRIES.filter((c) => set.has(c.name.toLowerCase()));
   const missing = names.filter((n) => !hits.some((h) => h.name.toLowerCase() === n.toLowerCase()));
-  if (missing.length) console.warn("Unknown country names:", missing, "— see world-atlas names");
+  if (missing.length) console.warn("Unknown country names:", missing, "— see src/geo/countries-ind-50m.json names");
   return hits;
 }
 

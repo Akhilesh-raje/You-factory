@@ -1,0 +1,37 @@
+name: map-test
+on: { workflow_dispatch: {}, push: { branches: [map-test] } }
+permissions: { contents: write }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund
+      - name: map-views still runs with the new data
+        run: npx tsx -e 'import {projectionFor, find} from "./src/lib/geo"; const p = projectionFor(["India"], 0.2); console.log("India view", p.scale(), p.translate()); console.log(find(["India","Pakistan","China","Bangladesh","Nepal","Bhutan","Maldives"]).map(c=>c.name).join(","))'
+      - name: render stills through Remotion
+        run: |
+          cat > src/maptest.tsx <<'X'
+          import React from "react";
+          import { registerRoot, Composition } from "remotion";
+          import { MapScene } from "./scenes/MapScene";
+          import { W, H } from "./lib/anim";
+          const views: Record<string, any> = {
+            india: { focus: ["India"], label: "India" },
+            kashmir: { focus: ["India", "Pakistan"], highlight: ["India"], label: "Jammu & Kashmir", margin: 0.05 },
+            siliguri: { focus: ["Bhutan", "Bangladesh", "Nepal"], highlight: ["India"], label: "Siliguri Corridor", markers: [{ pos: [88.43, 26.73], label: "Siliguri", at: 0 }] },
+            flat: { focus: ["India", "China"], highlight: ["India"], style: "flat", label: "India & China" },
+          };
+          const Root = () => <>{Object.entries(views).map(([id, v]) => (
+            <Composition key={id} id={id} component={MapScene as any} durationInFrames={120} fps={30} width={W} height={H}
+              defaultProps={{ duration: 4, idx: id, words: [], ...v }} />))}</>;
+          registerRoot(Root);
+          X
+          mkdir -p maptest
+          for v in india kashmir siliguri flat; do npx remotion still src/maptest.tsx $v maptest/$v.png --frame=100 --scale=0.5 --log=error; done
+      - name: push stills
+        run: |
+          git config user.name map-test; git config user.email actions@github.com
+          git add -f maptest && git commit -qm "map test stills" && git push origin HEAD:map-test

@@ -22,7 +22,9 @@ class GateError(Exception):
 
 
 def _countries():
-    f = ROOT / "node_modules" / "world-atlas" / "countries-50m.json"
+    f = ROOT / "src" / "geo" / "countries-ind-50m.json"  # the map data the renderer uses (India's official borders)
+    if not f.exists():
+        f = ROOT / "node_modules" / "world-atlas" / "countries-50m.json"
     if not f.exists():
         return None
     g = json.loads(f.read_text(encoding="utf-8"))["objects"]["countries"]["geometries"]
