@@ -94,7 +94,7 @@ jobs:
         with: { name: voice, path: work, run-id: "${{ inputs.reuse_run || inputs.reuse_audio || github.run_id }}", github-token: "${{ github.token }}" }
       - uses: actions/download-artifact@v4
         if: inputs.music_from == ''
-        with: { name: score, path: work, run-id: "${{ inputs.reuse_run || inputs.reuse_score || inputs.reuse_audio || github.run_id }}", github-token: "${{ github.token }}" }
+        with: { name: score, path: work, run-id: "${{ inputs.reuse_score || inputs.reuse_run || inputs.reuse_audio || github.run_id }}", github-token: "${{ github.token }}" }
       - uses: actions/download-artifact@v4
         with: { path: work, pattern: "img-*", merge-multiple: true, run-id: "${{ inputs.reuse_run || github.run_id }}", github-token: "${{ github.token }}" }
       - name: Assemble
@@ -107,4 +107,12 @@ jobs:
           ls work | head -30; fc-list | grep -i garamond | head -2
           mkdir -p out/final && set -o pipefail
           python scripts/tv90_make.py "$SPEC" work out/final/short.mp4 2>&1 | grep -v -i warn | tail -25
+          # the previews branch refuses files over 100 MB: a long video goes there as a 720p copy; the full-quality file is kept as a workflow artifact
+          if [ "$(stat -c%s out/final/short.mp4)" -gt 90000000 ]; then
+            ffmpeg -v error -y -i out/final/short.mp4 -vf scale=-2:720 -c:v libx264 -preset veryfast -crf 25 -maxrate 2500k -bufsize 5M -c:a copy -movflags +faststart out/final/short_web.mp4
+            mkdir -p out/full && mv out/final/short.mp4 out/full/full_quality.mp4
+          fi
           N=$(basename "$SPEC" .json); cp work/cap.ass work/credits.json work/sheet.jpg out/final/ 2>/dev/null; scripts/push_preview.sh out/final "samples/$N" "money short $N"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: final-video, path: out/full, retention-days: 3, if-no-files-found: ignore }
