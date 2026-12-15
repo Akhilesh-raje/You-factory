@@ -9,7 +9,8 @@ import numpy as np, cv2, soundfile as sf
 spec = json.load(open(sys.argv[1], encoding="utf-8")); WD = sys.argv[2]; OUTF = sys.argv[3]
 T = json.load(open(f"{WD}/timing.json")); sent = T["sent"]; TOTAL = T["total"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-W, H, FPS = 1080, 1920, 24
+LAND = spec.get("format") == "landscape"          # 16:9 long video; default is the 9:16 short
+W, H, FPS = (1920, 1080, 24) if LAND else (1080, 1920, 24)
 sh = lambda *a, **k: subprocess.run(*a, check=True, **k)
 
 # ---------------------------------------------------------------- shot list with exact cut times (on the words)
@@ -29,26 +30,32 @@ for bi, b in enumerate(spec["beats"]):
         shots.append({"img": f"{WD}/img_{k}.jpg", "t0": a, "t1": e, "beat": bi, "first": j == 0,
                       "tag": it.get("tag") if isinstance(it, dict) else None, "cred": (CRED.get(k) or {}).get("line")}); k += 1
 
-# ---------------------------------------------------------------- depth maps
+# ---------------------------------------------------------------- pictures (optionally all in one tint, like engravings on aged paper)
 import torch
-from PIL import Image
+from PIL import Image, ImageOps
+def load(p):
+    im = Image.open(p).convert("RGB")
+    if spec.get("tint"):
+        im = ImageOps.colorize(ImageOps.autocontrast(im.convert("L"), cutoff=1), black="#2b1c10", white="#f3e7cb", mid="#a58f6c").convert("RGB")
+    return im
+# ---------------------------------------------------------------- depth maps
 from transformers import pipeline
 dp = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf", device=-1)
 for s in shots:
     if not os.path.exists(s["img"]): raise SystemExit("missing picture " + s["img"])
-    im = Image.open(s["img"]).convert("RGB")
+    im = load(s["img"])
     d = np.array(dp(im)["depth"], np.float32)
     lo, hi = np.percentile(d, 2), np.percentile(d, 98)
     s["depth"] = np.clip((d - lo) / max(1e-6, hi - lo), 0, 1)
 print("depth ok", flush=True)
 
 # ---------------------------------------------------------------- parallax renderer
-SW, SH = 1296, 2304              # source is upscaled a little so the camera can move without leaving the picture
+SW, SH = int(W * 1.2), int(H * 1.2)   # source is upscaled a little so the camera can move without leaving the picture
 Xo, Yo = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
 MOVES = ["push", "pan_r", "pull", "pan_l", "push_up", "pan_r"]
 ease = lambda x: x * x * (3 - 2 * x)
 def prep(s):
-    im = cv2.imread(s["img"]); im = cv2.resize(im, (SW, SH), interpolation=cv2.INTER_LANCZOS4)
+    im = cv2.cvtColor(np.array(load(s["img"])), cv2.COLOR_RGB2BGR); im = cv2.resize(im, (SW, SH), interpolation=cv2.INTER_LANCZOS4)
     blur = cv2.GaussianBlur(im, (0, 0), 1.2); im = cv2.addWeighted(im, 1.5, blur, -0.5, 0)       # a little crispness
     d = cv2.resize(s["depth"], (W, H), interpolation=cv2.INTER_CUBIC); d = cv2.GaussianBlur(d, (0, 0), 3)
     return im, d
@@ -93,7 +100,7 @@ def ts(t):
     h, r = divmod(max(0, t), 3600); m, sec = divmod(r, 60); return f"{int(h)}:{int(m):02d}:{sec:05.2f}"
 ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "", "[V4+ Styles]",
        "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
-       f"Style: Default,{CAP.get('font','EB Garamond')},{CAP.get('size',92)},&H00E8F0F5,&H00E8F0F5,&H00101010,&H70000000,0,0,0,0,100,100,{CAP.get('spacing',0.6)},0,1,{CAP.get('outline',2.4)},{CAP.get('shadow',4)},2,100,215,{CAP.get('mv',640)},1", "",
+       f"Style: Default,{CAP.get('font','EB Garamond')},{CAP.get('size',92)},&H00E8F0F5,&H00E8F0F5,&H00101010,&H70000000,0,0,0,0,100,100,{CAP.get('spacing',0.6)},0,1,{CAP.get('outline',2.4)},{CAP.get('shadow',4)},2,{CAP.get('ml',100)},{CAP.get('mr',215)},{CAP.get('mv',640)},1", "",
        f"Style: Tag,{CAP.get('font','EB Garamond')},{CAP.get('tagsize',56)},&H00FFFFFF,&H00FFFFFF,&H00101010,&H70000000,0,0,0,0,100,100,1.5,0,1,3,3,7,70,70,{CAP.get('tagmv',330)},1", "",
        "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text"]
 for s in shots:      # documentary lower-third: place and year, plus who made the picture
@@ -146,6 +153,12 @@ if spec.get("ambience"):  # a quiet bed of air/wind so the picture is never in a
     fx += (br * gust * 0.2).astype(np.float32)
 sf.write(f"{WD}/fx.wav", fx * 0.55, SR)
 music = glob.glob(f"{WD}/music.*")[0]
+dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", music], capture_output=True, text=True).stdout)
+if dur < TOTAL:    # a long video: loop the score with soft crossfades
+    XF = 4.0; reps = int(math.ceil((TOTAL - XF) / (dur - XF))) + 1
+    chain = "".join(f"[{'x' + str(i - 1) if i > 1 else '0'}][{i}]acrossfade=d={XF}:c1=tri:c2=tri[x{i}];" for i in range(1, reps)).rstrip(";")
+    sh(["ffmpeg", "-v", "error", "-y"] + sum([["-i", music] for _ in range(reps)], []) + ["-filter_complex", chain, "-map", f"[x{reps - 1}]", f"{WD}/music_long.wav"])
+    music = f"{WD}/music_long.wav"
 sh(["ffmpeg", "-v", "error", "-y", "-i", f"{WD}/voice_raw.wav", "-af", "highpass=f=75,equalizer=f=140:t=q:w=1:g=2.5,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-19dB:ratio=3:attack=6:release=140,aresample=48000", f"{WD}/voice.wav"])
 fc = (f"[0:v]split[a][b];[b]lutyuv=y='clip((val-185)*4,0,255)':u=128:v=128,gblur=sigma=26,format=gbrp,colorchannelmixer=rr=1:gg=0.5:bb=0.25[hl];"
       f"[a]format=gbrp[a2];[a2][hl]blend=all_mode=screen:all_opacity=0.5,"
@@ -159,7 +172,7 @@ if spec.get("grade") == "vlog":   # bright natural look for the history vlog cha
 sh(["ffmpeg", "-v", "error", "-y", "-i", f"{WD}/plain.mp4", "-i", f"{WD}/voice.wav", "-i", music, "-i", f"{WD}/fx.wav", "-filter_complex", fc,
     "-map", "[v]", "-map", "[a]", "-t", f"{TOTAL:.2f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "10M", "-bufsize", "20M",
     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUTF])
-for n, sec in enumerate([1.5, 6, 11, 17, 24, 31, 37]):
+for n, sec in enumerate(np.linspace(1.5, max(2.0, TOTAL - 2), 8)):
     if sec < TOTAL - 0.5:
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(sec), "-i", OUTF, "-frames:v", "1", "-q:v", "3", os.path.join(os.path.dirname(OUTF) or ".", f"prev_{n}.jpg")])
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{sec:.2f}", "-i", OUTF, "-frames:v", "1", "-q:v", "3", os.path.join(os.path.dirname(OUTF) or ".", f"prev_{n}.jpg")])
 print("done", TOTAL)

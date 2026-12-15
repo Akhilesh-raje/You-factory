@@ -8,7 +8,7 @@ import html, json, os, re, sys, time, urllib.parse, urllib.request, io
 import numpy as np
 from PIL import Image, ImageDraw
 UA = {"User-Agent": "StoryFactory/1.0 (https://github.com/Akhilesh-raje/You-factory; open-data reader)"}
-OW, OH = 1080, 1920
+OW, OH = 1080, 1920   # set to 1920 x 1080 below for a "landscape" spec
 PD = re.compile(r"public domain|^pd\b|^pd-|cc0|pdm|no known copyright", re.I)
 strip = lambda s: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s or ""))).strip()
 
@@ -47,7 +47,7 @@ def met(q):
 def crop(im, focus=None):
     w, h = im.size; tgt = OW / OH
     cw, ch = (int(round(h * tgt)), h) if w / h > tgt else (w, int(round(w / tgt)))
-    if ch < 700 or cw < 400: return None                      # too small to fill a vertical frame sharply
+    if ch < 0.36 * OH or cw < 0.37 * OW: return None          # too small to fill the frame sharply
     g = np.asarray(im.convert("L").resize((max(1, w // 4), max(1, h // 4))), np.float32)
     gy, gx = np.gradient(g); e = np.hypot(gx, gy)
     horiz = cw < w
@@ -60,6 +60,7 @@ def crop(im, focus=None):
     return im.crop((x0, y0, x0 + cw, y0 + ch)).resize((OW, OH), Image.LANCZOS)
 
 spec = json.load(open(sys.argv[1], encoding="utf-8")); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
+if spec.get("format") == "landscape": OW, OH = 1920, 1080
 flat = [s for b in spec["beats"] for s in b["shots"]]
 credits, missing = [], []
 for k, s in enumerate(flat):
@@ -102,4 +103,7 @@ if credits:                                                        # contact she
         sheet.paste(t, (x, y + 16)); d.text((x + 3, y + 2), f"{c['k']}: {c['line'][:34]}", fill="white")
     sheet.save(f"{out}/sheet.jpg", quality=85)
 print("archive shots found:", len(credits), "missing:", missing)
-sys.exit(1 if missing else 0)
+json.dump(missing, open(f"{out}/missing.json", "w"))
+nofb = [k for k in missing if not (isinstance(flat[k], dict) and flat[k].get("fallback"))]
+print("shots that will be made by AI instead (fallback):", [k for k in missing if k not in nofb])
+sys.exit(1 if nofb else 0)
