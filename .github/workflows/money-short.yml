@@ -5,13 +5,14 @@ on:
     inputs:
       spec: { description: "story spec", default: "samples/money_amazon_v2.json" }
       music_spec: { description: "ACE-Step caption file", default: "samples/money_music.json" }
+      reuse_audio: { description: "optional: id of an earlier run whose voice and score are reused (pictures are made again)", default: "" }
       reuse_run: { description: "optional: id of an earlier money-short run whose voice, music and pictures are reused (assemble only)", default: "" }
       music_from: { description: "optional: path in the previews branch of an already made score (skips the music job)", default: "" }
 permissions: { contents: write }
 env: { SPEC: "${{ inputs.spec }}" }
 jobs:
   voice:
-    if: inputs.reuse_run == ''
+    if: inputs.reuse_run == '' && inputs.reuse_audio == ''
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -26,7 +27,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: voice, path: "work/voice/voice_raw.wav\nwork/voice/timing.json", retention-days: 3 }
   music:
-    if: inputs.music_from == '' && inputs.reuse_run == ''
+    if: inputs.music_from == '' && inputs.reuse_run == '' && inputs.reuse_audio == ''
     runs-on: ubuntu-latest
     timeout-minutes: 170
     steps:
@@ -77,7 +78,7 @@ jobs:
         with: { name: "img-${{ matrix.shard }}", path: out/img, retention-days: 3 }
   assemble:
     needs: [voice, music, images, archive]
-    if: always() && (inputs.reuse_run != '' || (needs.voice.result == 'success' && needs.images.result == 'success' && needs.archive.result == 'success' && (needs.music.result == 'success' || inputs.music_from != '')))
+    if: always() && (inputs.reuse_run != '' || (needs.images.result == 'success' && needs.archive.result == 'success' && (inputs.reuse_audio != '' || (needs.voice.result == 'success' && (needs.music.result == 'success' || inputs.music_from != '')))))
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -85,10 +86,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - uses: actions/download-artifact@v4
-        with: { name: voice, path: work, run-id: "${{ inputs.reuse_run || github.run_id }}", github-token: "${{ github.token }}" }
+        with: { name: voice, path: work, run-id: "${{ inputs.reuse_run || inputs.reuse_audio || github.run_id }}", github-token: "${{ github.token }}" }
       - uses: actions/download-artifact@v4
         if: inputs.music_from == ''
-        with: { name: score, path: work, run-id: "${{ inputs.reuse_run || github.run_id }}", github-token: "${{ github.token }}" }
+        with: { name: score, path: work, run-id: "${{ inputs.reuse_run || inputs.reuse_audio || github.run_id }}", github-token: "${{ github.token }}" }
       - uses: actions/download-artifact@v4
         with: { path: work, pattern: "img-*", merge-multiple: true, run-id: "${{ inputs.reuse_run || github.run_id }}", github-token: "${{ github.token }}" }
       - name: Assemble

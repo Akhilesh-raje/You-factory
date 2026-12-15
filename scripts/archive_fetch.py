@@ -88,7 +88,7 @@ for k, s in enumerate(flat):
             from PIL import ImageOps
             res = ImageOps.colorize(ImageOps.autocontrast(res.convert("L"), cutoff=1), black="#2b1c10", white="#f3e7cb", mid="#a58f6c").convert("RGB")
         res.save(f"{out}/img_{k}.jpg", quality=95)
-        line = (cand["artist"] + " - " if cand["artist"] and cand["artist"].lower()[:12] not in cand["title"].lower() else "") + cand["title"]
+        line = cand["title"].replace("_", " ") if s.get("source", "commons") == "commons" else ((cand["artist"] + " - " if cand["artist"] else "") + cand["title"])   # commons "artist" is often an uploader name
         credits.append({"k": k, "line": line[:80], "lic": cand["lic"], "page": cand["page"], "tag": s.get("tag", "")})
         print("  USED:", line[:80], "|", cand["lic"], f"| source {im.size}", flush=True); break
     else:
