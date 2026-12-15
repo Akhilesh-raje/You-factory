@@ -4,7 +4,7 @@
  "handle": "@JunoOutOfTime",
  "ig_handle": "@juno.out.of.time",
  "format": "photoreal_story",
- "niche": "Global English channel. An original, openly AI-generated young time traveller, Juno, 'arrives' in a pivotal moment in history and walks viewers through it like a travel vlog: what it looked, sounded and smelled like, three verified facts, one funny modern-vs-then moment, and a closing question. Short vertical videos for Shorts and Reels, plus a longer episode per big era. Curious, accurate and respectful, for people who want history to feel alive.",
+ "niche": "Global English history channel with two kinds of videos. About 30%: 'Juno' episodes, where an original, openly AI-generated time traveller arrives in one real moment and walks viewers through it like a travel vlog. About 70%: era and place shorts with no host on screen, a voice-over over photoreal reconstructions, maps and public-domain art, answering one curious question about a place and year. Accurate, respectful, varied; for people who want history to feel alive.",
  "seed_ideas": [
   "What would you smell first walking into Tudor London in 1536?",
   "A normal morning in Pompeii, the day before Vesuvius",
@@ -15,8 +15,29 @@
   "A night in Victorian London when the fog came down",
   "What a Viking trading town really looked like"
  ],
- "host": {"name": "Juno", "voice": "af_bella", "personality": "warm, quick, curious, a little cheeky; talks to the camera like a friend on a trip; genuinely amazed, never mocks the people of the past"},
- "voices": ["af_bella"],
+ "host": {
+  "name": "Juno",
+  "voice": "af_bella",
+  "personality": "warm, quick, curious, a little cheeky; talks to the camera like a friend on a trip; genuinely amazed, never mocks the people of the past"
+ },
+ "voices": [
+  "af_bella"
+ ],
  "voice": "af_bella",
- "disclosure": "Juno and every scene are AI-generated. Mark every upload as synthetic media and say so in the bio."
+ "disclosure": "Juno and every scene are AI-generated. Mark every upload as synthetic media and say so in the bio.",
+ "mix": {
+  "juno_episode": 0.3,
+  "era_short": 0.7,
+  "rule": "never two Juno videos in a row; at most 3 of any 10"
+ },
+ "era_seed_ideas": [
+  "Why was Venice built on water?",
+  "What did a Roman street look like at 8 a.m.?",
+  "How did Baghdad become the world's biggest city around 900?",
+  "What was inside a Viking longhouse?",
+  "Why did Angkor vanish into the jungle?",
+  "What did Mughal Agra look like in Akbar's day?",
+  "How did Edo Japan feed a million people?",
+  "What was the busiest street in medieval Cairo?"
+ ]
 }
