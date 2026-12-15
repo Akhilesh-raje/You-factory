@@ -24,7 +24,7 @@
   "tagmv": 55
  },
  "style": "antique copperplate engraving print, fine pen-and-ink cross-hatching and etched lines, monochrome sepia ink on aged cream paper, detailed 17th century book illustration, wide composition",
- "negative": "photo, photograph, photorealistic, colour, color, 3d render, smooth gradient, blurry, text, letters, words, watermark, signature, frame, border, modern buildings, street lamp, lantern, lamp post",
+ "negative": "photo, photograph, photorealistic, colour, color, 3d render, smooth gradient, blurry, text, letters, words, watermark, signature, frame, border, modern buildings, street lamp, lantern, lamp post, telegraph pole, power line, wire, cable, utility pole, crossbar",
  "keys": [
   "1536",
   "Anne",
@@ -273,7 +273,7 @@
     25
    ],
    "shots": [
-    "a row of tall weathered wooden poles silhouetted against a stormy sky, crows circling, no people, no gore",
+    "the silhouette of a medieval stone gatehouse tower with a row of small iron spikes along its top against stormy clouds, crows circling, no people, no wires",
     {
      "archive": [
       "Holbein Sir Thomas More portrait Frick",
@@ -436,7 +436,10 @@
      ],
      "avoid": [
       "babel",
-      "bridge"
+      "bridge",
+      "raleigh",
+      "portrait",
+      "walter"
      ]
     },
     "the White Tower fortress seen across a river at dusk with soldiers on the walls",

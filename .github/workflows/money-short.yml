@@ -5,6 +5,7 @@ on:
     inputs:
       spec: { description: "story spec", default: "samples/money_amazon_v2.json" }
       music_spec: { description: "ACE-Step caption file", default: "samples/money_music.json" }
+      redo: { description: "optional, with reuse_run: shot numbers to make again (AI pictures); archive pictures are fetched again too", default: "" }
       reuse_score: { description: "optional: id of an earlier run whose score (music) is reused", default: "" }
       reuse_audio: { description: "optional: id of an earlier run whose voice and score are reused (pictures are made again)", default: "" }
       reuse_run: { description: "optional: id of an earlier money-short run whose voice, music and pictures are reused (assemble only)", default: "" }
@@ -81,9 +82,30 @@ jobs:
           set -o pipefail; python scripts/img_sdxl.py prompts.json out/img $IDX 2>&1 | grep -v -i warn | tail -12
       - uses: actions/upload-artifact@v4
         with: { name: "img-${{ matrix.shard }}", path: out/img, retention-days: 3 }
+  fix:
+    if: inputs.redo != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Fetch archive pictures again, redo the listed AI shots
+        run: |
+          pip install -q pillow numpy
+          mkdir -p out/fix; python scripts/archive_fetch.py "$SPEC" out/fix || true
+          sudo swapoff -a || true; sudo fallocate -l 10G /mnt/swapfile && sudo chmod 600 /mnt/swapfile && sudo mkswap /mnt/swapfile >/dev/null && sudo swapon /mnt/swapfile
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers transformers accelerate safetensors sentencepiece protobuf
+          python scripts/tv90_prompts.py "$SPEC" prompts.json out/fix/missing.json
+          IDX="$(echo '${{ inputs.redo }}' | tr ',' ' ') $(python -c "import json;print(' '.join(map(str,json.load(open('out/fix/missing.json')))))")"; echo "making: $IDX"
+          if [ "$(python -c "import json,os;print(json.load(open(os.environ['SPEC'])).get('format',''))")" = "landscape" ]; then export IMG_W=1344 IMG_H=768; fi
+          set -o pipefail; python scripts/img_sdxl.py prompts.json out/fix $IDX 2>&1 | grep -v -i warn | tail -8
+      - uses: actions/upload-artifact@v4
+        with: { name: fix-img, path: out/fix, retention-days: 3 }
   assemble:
-    needs: [voice, music, images, archive]
-    if: always() && (inputs.reuse_run != '' || (needs.images.result == 'success' && needs.archive.result == 'success' && (inputs.reuse_audio != '' || (needs.voice.result == 'success' && (needs.music.result == 'success' || inputs.music_from != '' || inputs.reuse_score != '')))))
+    needs: [voice, music, images, archive, fix]
+    if: always() && needs.fix.result != 'failure' && needs.fix.result != 'cancelled' && (inputs.reuse_run != '' || (needs.images.result == 'success' && needs.archive.result == 'success' && (inputs.reuse_audio != '' || (needs.voice.result == 'success' && (needs.music.result == 'success' || inputs.music_from != '' || inputs.reuse_score != '')))))
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
@@ -97,6 +119,9 @@ jobs:
         with: { name: score, path: work, run-id: "${{ inputs.reuse_score || inputs.reuse_run || inputs.reuse_audio || github.run_id }}", github-token: "${{ github.token }}" }
       - uses: actions/download-artifact@v4
         with: { path: work, pattern: "img-*", merge-multiple: true, run-id: "${{ inputs.reuse_run || github.run_id }}", github-token: "${{ github.token }}" }
+      - uses: actions/download-artifact@v4
+        if: inputs.redo != ''
+        with: { name: fix-img, path: work, run-id: "${{ github.run_id }}", github-token: "${{ github.token }}" }
       - name: Assemble
         env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: |

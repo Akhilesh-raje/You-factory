@@ -48,8 +48,17 @@ def met(q):
             yield {"hay": " ".join(str(o.get(x) or "") for x in ("title", "artistDisplayName", "objectName", "culture", "period", "tags")).lower(), "url": o["primaryImage"], "title": (o.get("title") or "")[:70], "artist": o.get("artistDisplayName") or o.get("culture") or "",
                    "lic": "CC0 (The Met Open Access)", "page": o.get("objectURL", "")}
 
+def compose(im):
+    from PIL import ImageFilter, ImageEnhance
+    w, h = im.size; k = max(OW / w, OH / h)
+    bg = im.resize((int(w * k) + 1, int(h * k) + 1)); x0 = (bg.width - OW) // 2; y0 = int((bg.height - OH) * 0.15)
+    bg = ImageEnhance.Brightness(bg.crop((x0, y0, x0 + OW, y0 + OH)).filter(ImageFilter.GaussianBlur(38))).enhance(0.45)
+    fh = int(OH * 0.94); fw = int(w * fh / h); fg = im.resize((fw, fh), Image.LANCZOS)
+    bg.paste(fg, ((OW - fw) // 2, (OH - fh) // 2)); return bg
+
 def crop(im, focus=None):
     w, h = im.size; tgt = OW / OH
+    if OW > OH and w / h < 1.2 and h >= 0.5 * OH: return compose(im)   # a portrait in a landscape frame
     cw, ch = (int(round(h * tgt)), h) if w / h > tgt else (w, int(round(w / tgt)))
     if ch < 0.36 * OH or cw < 0.37 * OW: return None          # too small to fill the frame sharply
     g = np.asarray(im.convert("L").resize((max(1, w // 4), max(1, h // 4))), np.float32)
