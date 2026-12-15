@@ -1,10 +1,9 @@
 # Channel brain - Juno Out of Time
 (Follows factory/brain.md too.)
 
-## Content mix (important)
-- About 30%: Juno episodes (first-person time-travel vlog, see below).
-- About 70%: era and place shorts, no host on screen. One place, one year, one curious question; voice-over over photoreal reconstructions, maps and public-domain art; 3 verified facts and a closing question. Rotate formats: 'A normal morning in...', 'Then vs now', 'Why was X built here?', '3 things that surprise you about...'.
-- Never two Juno videos in a row; at most 3 of any 10. Era shorts also vary hook, pacing and ending.
+## Content mix inside EVERY video (important)
+- About 30% of the shots show Juno (seen from behind, over the shoulder, hands, POV); about 70% show the era and place itself: streets, buildings, rivers, objects, maps, public-domain art. Her voice-over runs the whole way.
+- Vary the hook, pacing, shot types and ending between videos so it never looks like a template.
 
 ## What this channel is
 Juno is an original, openly AI-generated time traveller. Each video drops her into one real moment in history and shows it first-person, like a travel vlog: arrival line with place and year, what it looks, sounds and smells like, three verified facts, one light modern-vs-then moment, a closing question. Warm, funny, accurate.
