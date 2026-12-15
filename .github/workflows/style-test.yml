@@ -1,0 +1,29 @@
+# Tries the engraving/sketch picture style on 4 scenes (free CPU, nothing published). Raw + aged-paper tinted versions -> previews/samples/style_test
+name: style-test
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: { fail-fast: false, matrix: { n: [0, 1, 2, 3] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Make one picture
+        run: |
+          sudo swapoff -a || true; sudo fallocate -l 10G /mnt/swapfile && sudo chmod 600 /mnt/swapfile && sudo mkswap /mnt/swapfile >/dev/null && sudo swapon /mnt/swapfile
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers transformers accelerate safetensors sentencepiece protobuf pillow
+          IMG_W=1344 IMG_H=768 python scripts/img_sdxl.py samples/style_test.json out/raw ${{ matrix.n }} 2>&1 | grep -v -i warn | tail -3
+          mkdir -p out/pub && python - <<'PY'
+          from PIL import Image, ImageOps
+          n = ${{ matrix.n }}
+          im = Image.open(f"out/raw/img_{n}.jpg").convert("L")
+          t = ImageOps.colorize(ImageOps.autocontrast(im, cutoff=1), black="#2b1c10", white="#f3e7cb", mid="#a58f6c")
+          t.save(f"out/pub/tint_{n}.jpg", quality=90); Image.open(f"out/raw/img_{n}.jpg").save(f"out/pub/raw_{n}.jpg", quality=85)
+          PY
+      - name: Push
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: bash scripts/push_preview.sh out/pub samples/style_test "style test ${{ matrix.n }}"
