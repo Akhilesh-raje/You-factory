@@ -286,5 +286,13 @@
   "kind": "transient",
   "summary": "The Remotion render failed because a local image asset failed to load within chunk 2, but this is typically a transient file server or server-side browser loading glitch that resolves upon resume or re-running the workflow step.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49610900087",
+  "date": "2026-12-15 18:42",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The primary AI service (Gemini) is experiencing a temporary outage (503 error) and the Wikimedia search API is overloaded, causing all research and writing attempts to fail.",
+  "action": "re-ran the factory once"
  }
 ]
