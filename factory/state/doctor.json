@@ -254,5 +254,13 @@
   "kind": "transient",
   "summary": "Gemini experienced temporary service issues (HTTP 503) and generated malformed JSON responses, causing the free LLM retry fallback to fail.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49488309781",
+  "date": "2026-12-15 07:48",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The automated run failed because the free LLM APIs returned rate-limit errors (HTTP 429), malformed JSON responses, and Wikimedia Commons encountered temporary search overloads.",
+  "action": "re-ran the factory once"
  }
 ]
