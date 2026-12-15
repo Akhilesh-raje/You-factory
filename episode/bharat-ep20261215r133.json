@@ -1,0 +1,659 @@
+{
+ "title": "Subarnarekha: Nadi ki Ret mein SONA kahan se aata hai? | Jharkhand",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/subarnarekha_river_in_ghatsh.jpg",
+   "caption": "सुवर्णरेखा नदी, झारखंड",
+   "sub": "Ghatshila",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "इमेजिन कीजिए एक ऐसी नदी, जिसकी रेत में आप हाथ डालें और आपको सोने के टुकड़े मिलें। ये कोई फिल्म की कहानी नहीं है, बल्कि भारत के झारखंड में बहने वाली सुवर्णरेखा नदी की हकीकत है।",
+   "shots": [
+    {
+     "cue": "कहानी",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/gold_in_the_pan.jpg",
+     "caption": "रेत में सोने के कण",
+     "sub": "Gold particles in sand",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/panning_out_nara_517433.jpg",
+   "caption": "सोना ढूंढने का पुराना तरीका",
+   "sub": "1871",
+   "move": "out",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—और सुवर्णरेखा का ये सच जानकर मेरा दिमाग चकरा गया। सदियों से लोग इस नदी के किनारे बैठकर बस एक ही काम कर रहे हैं... सोना ढूंढना।",
+   "shots": [
+    {
+     "cue": "ढूंढना",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/gold_panning_at_bonanza_cree.jpg",
+     "caption": "गोल्ड पैनिंग की प्रोसेस",
+     "sub": "Traditional Panning",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "झारखंड की लोकेशन",
+   "date": "PRESENT DAY",
+   "narration": "लेकिन सबसे बड़ा सवाल ये है कि ये सोना आता कहाँ से है? क्या नदी के नीचे कोई गुप्त खजाना है, या पहाड़ों के अंदर सोने का कोई बहुत बड़ा पहाड़ छिपा है?",
+   "shots": [
+    {
+     "cue": "पहाड़",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/dassam_fall_ranchi.jpg",
+     "caption": "दशम फॉल्स, रांची",
+     "sub": "Ranchi Hills",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सोने की रेखा का सफर",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/getalsud_dam.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "सुवर्णरेखा का नाम दो शब्दों से बना है—'सुवर्ण' यानी सोना और 'रेखा' यानी लकीर। पुराने रिकॉर्ड्स कहते हैं कि रांची के पास पिस्का नाम के गांव में इस नदी के पास कभी सोने की माइनिंग होती थी।",
+   "shots": [
+    {
+     "cue": "पिस्का",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/subarnarekha_jpg.jpg",
+     "caption": "नदी का शांत बहाव",
+     "sub": "West Bengal border",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "नदी की लंबाई",
+   "sub": "किमी में",
+   "items": [
+    {
+     "label": "सुवर्णरेखा",
+     "value": 395.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "पश्चिम बंगाल हिस्सा",
+     "value": 83.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "ओडिशा हिस्सा",
+     "value": 79.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "ये नदी झारखंड की राजधानी रांची से निकलती है और करीब 395 किलोमीटर का सफर तय करती है। ये सरायकेला खरसावां और पूर्वी सिंहभूम जिलों से गुजरते हुए पश्चिम बंगाल और फिर ओडिशा तक जाती है।",
+   "shots": [
+    {
+     "cue": "ओडिशा",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/india_relief_location_map.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/subarnarekha_river_in_ghatsh.jpg",
+   "caption": "घाटशिला के पास नदी",
+   "sub": "Jharkhand",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "रास्ते में इसके साथ कई छोटी नदियाँ मिलती हैं, जैसे खरकई और कांची। खरकई नदी जमशेदपुर के पास दोमुहानी में इससे हाथ मिलाती है। लेकिन क्या ये नदियाँ भी अपने साथ सोना लाती हैं?",
+   "shots": [
+    {
+     "cue": "सोना",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/gold_in_the_pan.jpg",
+     "caption": "सोने के बारीक कण",
+     "sub": "Gold dust",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "गोल्ड पैनिंग: रेत से सोना कैसे निकलता है",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/pans_et_bat_e_de_diverses_or.jpg",
+   "caption": "पैनिंग के लिए इस्तेमाल होने वाले बर्तन",
+   "sub": "Panning tools",
+   "move": "in",
+   "date": "TRADITIONAL TECHNIQU",
+   "narration": "नदी से सोना निकालना कोई आसान काम नहीं है। इसे 'गोल्ड पैनिंग' कहते हैं, जो प्लेसर माइनिंग का सबसे पुराना और सिंपल तरीका है। इसमें बस एक चौड़े बर्तन की जरूरत होती है।",
+   "shots": [
+    {
+     "cue": "बर्तन",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/panning_gold_in_the_early_co.jpg",
+     "caption": "पुराने समय में पैनिंग",
+     "sub": "Colonial period",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/gold_panning_at_bonanza_cree.jpg",
+   "caption": "रेत को हिलाने की प्रोसेस",
+   "sub": "Stratification",
+   "move": "out",
+   "date": "TRADITIONAL TECHNIQU",
+   "narration": "प्रोसेस एकदम बेसिक साइंस पर टिकी है। लोग नदी की रेत को एक पैन में लेते हैं और उसमें पानी डालकर उसे जोर-जोर से हिलाते हैं। इसे 'स्ट्रेटिफिकेशन' कहते हैं।",
+   "shots": [
+    {
+     "cue": "हिलाते",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/postcard_of_unidentified_man.jpg",
+     "caption": "एक पन्नेर काम करते हुए",
+     "sub": "Early 1900s",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "डेंसिटी का फर्क",
+   "items": [
+    {
+     "label": "रेत",
+     "value": "हल्की",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "सोना",
+     "value": "भारी",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "TRADITIONAL TECHNIQU",
+   "narration": "सोना रेत से बहुत ज्यादा भारी होता है। जब पैन को हिलाया जाता है, तो भारी सोना नीचे बैठ जाता है और हल्की रेत पानी के साथ ऊपर तैरने लगती है। धीरे-धीरे रेत को बाहर निकाल दिया जाता है।",
+   "shots": [
+    {
+     "cue": "निकाल",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/chandil_dam_jpg.jpg",
+     "caption": "पैन के नीचे बचा सोना",
+     "move": "in",
+     "sub": "The final gold"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/panning_out_nara_517433.jpg",
+   "caption": "बारीक सोने की तलाश",
+   "sub": "Manual Labor",
+   "move": "out",
+   "old": true,
+   "date": "TRADITIONAL TECHNIQU",
+   "narration": "आखिर में पैन के नीचे बचती है काली रेत और सोने के चमकते हुए छोटे-छोटे कण। लेकिन ये कण इतने छोटे होते हैं कि दिन भर की मेहनत के बाद भी शायद ही एक-दो रत्ती सोना हाथ लगे।",
+   "shots": [
+    {
+     "cue": "मेहनत",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/women_in_tribal_village_umar.jpg",
+     "caption": "स्थानीय आदिवासी समुदाय",
+     "sub": "Livelihood",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "असली खजाना कहाँ है?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/x.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "GEOLOGICAL MYSTERY",
+   "narration": "जियोलॉजिस्ट्स कहते हैं कि नदी में मिलने वाला ये सोना दरअसल 'प्लेसर डिपॉजिट' है। इसका मतलब है कि ये सोना नदी के साथ कहीं दूर से बहकर आया है। पर कहाँ से?",
+   "shots": [
+    {
+     "cue": "बहकर",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/dassam_fall_ranchi.jpg",
+     "caption": "पहाड़ों से गिरता पानी",
+     "sub": "Source of erosion",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/x.jpg",
+   "caption": "चट्टानी किनारा",
+   "sub": "Rock formations",
+   "move": "out",
+   "date": "GEOLOGICAL MYSTERY",
+   "narration": "जब पहाड़ों की चट्टानों में सोने की नसें यानी 'पैरेंट वेन्स' होती हैं, तो बारिश और नदी का पानी उन्हें धीरे-धीरे काटता रहता है। लाखों सालों तक चलने वाली इस घिसाई से सोना चट्टानों से अलग हो जाता है।",
+   "shots": [
+    {
+     "cue": "नसें",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/nishi_tribal_lightened.jpg",
+     "caption": "नदी का कटाव",
+     "move": "in",
+     "sub": "Natural erosion"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/blowing_from_guns_in_british.jpg",
+   "caption": "रांची के पास झरने",
+   "move": "in",
+   "sub": "Erosion process",
+   "date": "GEOLOGICAL MYSTERY",
+   "narration": "हुंडरू फॉल्स जैसे झरनों पर जब पानी 98 मीटर की ऊंचाई से गिरता है, तो कटाव से विभिन्न प्रकार की चट्टानें बनती हैं।",
+   "shots": [
+    {
+     "cue": "98",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/getalsud_dam.jpg",
+     "caption": "हुंडरू के पास का नज़ारा",
+     "sub": "Getalsud area",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/apatani_tribal_women.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "GEOLOGICAL MYSTERY",
+   "narration": "वैज्ञानिकों का मानना है कि सुवर्णरेखा का ये सोना छोटानागपुर पठार की पुरानी चट्टानों में छिपा है। लेकिन हैरानी की बात ये है कि आज तक कोई भी उस 'मदर लोड' या मुख्य खदान तक नहीं पहुँच पाया है।",
+   "shots": [
+    {
+     "cue": "खदान",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/bindrabun_india_novr_2d_1878.jpg",
+     "caption": "अनसुलझा रहस्य",
+     "move": "in",
+     "sub": "Hidden wealth"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "खतरे में सोने वाली नदी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/chandil_dam_jpg.jpg",
+   "caption": "चांडिल डैम",
+   "sub": "Jharkhand",
+   "move": "in",
+   "date": "21ST CENTURY",
+   "narration": "आज सुवर्णरेखा सिर्फ सोने के लिए नहीं, बल्कि अपनी मुश्किलों के लिए भी जानी जाती है। ये नदी उन इलाकों से गुजरती है जहाँ कॉपर और यूरेनियम की बड़ी-बड़ी खदानें हैं।",
+   "shots": [
+    {
+     "cue": "यूरेनियम",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/sanat_yadav_tribal_1.jpg",
+     "caption": "प्रदूषण का साया",
+     "move": "in",
+     "sub": "Industrial impact"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/subarnarekha_jpg.jpg",
+   "caption": "नदी की बदलती सूरत",
+   "sub": "Pollution issues",
+   "move": "out",
+   "date": "21ST CENTURY",
+   "narration": "माइनिंग की वजह से नदी का पानी प्रदूषित हो रहा है। मुरी के एल्युमीनियम कारखाने से निकलने वाले कचरे ने भी इस 'गोल्डन रिवर' की चमक को फीका कर दिया है।",
+   "shots": [
+    {
+     "cue": "एल्युमीनियम",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/bison_horn_maria_tribal_bast.jpg",
+     "caption": "नदी और उद्योग",
+     "move": "in",
+     "sub": "Environmental cost"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "बाढ़ का जलस्तर",
+   "sub": "मीटर में (ओडिशा)",
+   "items": [
+    {
+     "label": "2007 बाढ़",
+     "value": 12.2,
+     "color": "#d4a843"
+    },
+    {
+     "label": "पुराना रिकॉर्ड",
+     "value": 11.5,
+     "color": "#b83227"
+    }
+   ],
+   "date": "21ST CENTURY",
+   "narration": "बाढ़ भी एक बड़ी समस्या है। 2007 में ओडिशा में सुवर्णरेखा का जलस्तर 12.2 मीटर के अपने पिछले उच्चतम स्तर तक पहुँच गया था, जिसने 1997 के रिकॉर्ड को पीछे छोड़ दिया था।",
+   "shots": [
+    {
+     "cue": "12.2",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/india_relief_location_map.jpg",
+     "caption": "ओडिशा का तटीय इलाका",
+     "sub": "Flood zone",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "झारखंड का नया अध्याय",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/street_scene_in_india_painti.jpg",
+   "caption": "चांडिल डैम और म्यूजियम",
+   "move": "in",
+   "fit": "contain",
+   "sub": "History on rocks",
+   "date": "FUTURE LOOK",
+   "narration": "सुवर्णरेखा सिर्फ एक नदी नहीं, बल्कि झारखंड की लाइफलाइन है। चांडिल डैम के पास बने म्यूजियम में 2,000 साल पुरानी चट्टानें रखी हैं, जिन पर प्राचीन लिपियाँ लिखी हैं।",
+   "shots": [
+    {
+     "cue": "2,000",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/bindrabun_india_novr_2d_1878.jpg",
+     "caption": "भारत का पुराना वैभव",
+     "sub": "Heritage",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/santhali_tribal_women_at_sri.jpg",
+   "caption": "झारखंड की संस्कृति",
+   "sub": "The people",
+   "move": "in",
+   "fit": "contain",
+   "date": "FUTURE LOOK",
+   "narration": "तो अगली बार जब आप झारखंड के बारे में सोचें, तो याद रखिएगा—यहाँ की मिट्टी और पानी में सचमुच सोना छिपा है। ये तो बस हमारी झारखंड सीरीज की शुरुआत है।",
+   "shots": [
+    {
+     "cue": "शुरुआत",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/painting_of_the_signing_of_t.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/tribal_woman_in_south_india.jpg",
+   "caption": "सोने का रहस्य",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Polo Hindi",
+   "date": "FUTURE LOOK",
+   "narration": "क्या आपको लगता है कि सुवर्णरेखा की मुख्य सोने की खदान कभी मिल पाएगी? कमेंट्स में बताइए। मैं हूँ मीरा, ये था Polo Hindi। सब्सक्राइब कीजिए और मिलते हैं झारखंड की एक और अनसुनी कहानी के साथ।",
+   "shots": [
+    {
+     "cue": "कहानी",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/delhi_recollections_of_india.jpg",
+     "caption": "अगले वीडियो में मिलते हैं",
+     "move": "in",
+     "sub": "Subscribe for more"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "आदिवासियों की सुनहरी विरासत",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/gond_tribal_people_worshippi.jpg",
+   "caption": "नदी की पूजा करते लोग",
+   "sub": "Jharkhand",
+   "move": "in",
+   "date": "GENERATIONS",
+   "narration": "सुवर्णरेखा के किनारे रहने वाले आदिवासी परिवारों के लिए ये नदी सिर्फ पानी का जरिया नहीं है। ये उनके लिए एक बैंक की तरह है, जहाँ से वो हर रोज अपनी किस्मत निकालते हैं। पीढ़ियों से, दादा-परदादा से लेकर आज के बच्चों तक, सब जानते हैं कि रेत के किस कोने में चमक छिपी हो सकती है। ये हुनर किताबों से नहीं, बल्कि नदी की लहरों को देखकर सीखा जाता है।",
+   "shots": [
+    {
+     "cue": "बच्चों",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/gond_tribal_children.jpg",
+     "caption": "अगली पीढ़ी",
+     "sub": "Traditional knowledge",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/pans_et_bat_e_de_diverses_or.jpg",
+   "caption": "पैनिंग के पुराने औजार",
+   "sub": "Tools",
+   "move": "out",
+   "date": "GENERATIONS",
+   "narration": "सोचिए, चिलचिलाती धूप में घंटों घुटनों तक पानी में खड़े रहना। हाथों में वही पुराना लकड़ी का बर्तन या लोहे की परात। एक-एक मुट्ठी रेत को छानना और फिर उसे पानी के बहाव के साथ धीरे-धीरे हिलाना। ये काम सिर्फ मेहनत का नहीं, बल्कि बहुत बड़े सब्र का है। क्योंकि कई बार पूरे दिन की मशक्कत के बाद भी हाथ सिर्फ खाली रेत ही लगती है।",
+   "shots": [
+    {
+     "cue": "हिलाना",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/panning_gold_in_the_early_co.jpg",
+     "caption": "पारंपरिक तरीका",
+     "sub": "Manual panning",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/bison_horn_maria_tribal_bast.jpg",
+   "caption": "सांस्कृतिक उत्सव",
+   "sub": "Tribal life",
+   "move": "in",
+   "date": "GENERATIONS",
+   "narration": "जब किस्मत साथ देती है, तो रेत की तह में सोने की एक बारीक लकीर दिखती है। ये दाने इतने छोटे होते हैं कि इन्हें संभालना भी एक कला है। इन बारीक कणों को इकट्ठा करके ये लोग स्थानीय व्यापारियों को बेचते हैं। इससे मिलने वाला पैसा बहुत ज्यादा तो नहीं होता, लेकिन ये उनके घर का चूल्हा जलाने के लिए काफी होता है। ये एक ऐसी इकोनॉमी है जो सदियों से बिना किसी मशीन के चल रही है।",
+   "shots": [
+    {
+     "cue": "व्यापारियों",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/sanat_yadav_tribal_1.jpg",
+     "caption": "स्थानीय बाजार",
+     "sub": "Local trade",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/india_by_british_information.jpg",
+   "caption": "नदी का मैप",
+   "sub": "1944 records",
+   "move": "out",
+   "fit": "contain",
+   "date": "GENERATIONS",
+   "narration": "लेकिन प्रदूषण और बड़े बांधों ने इस पुराने तरीके को खतरे में डाल दिया है। जब नदी का रास्ता बदला जाता है या उसमें फैक्ट्रियों का कचरा मिलता है, तो सोने के ये प्लेसर डिपॉजिट्स भी कहीं दब जाते हैं। क्या ये आदिवासी समुदाय अपनी इस अनोखी विरासत को बचा पाएंगे? या फिर मशीनों की दौड़ में सुवर्णरेखा की ये सुनहरी पहचान हमेशा के लिए खो जाएगी?",
+   "shots": [
+    {
+     "cue": "विरासत",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/apatani_tribal_women.jpg",
+     "caption": "परंपरा को बचाते लोग",
+     "sub": "Identity",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "क्यों नहीं बनी बड़ी खदान?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ग्लोबल कंपेरिजन",
+   "date": "THE FINAL ANSWER",
+   "narration": "अब आप सोच रहे होंगे कि अगर यहाँ सच में सोना है, तो सरकार या बड़ी कंपनियाँ यहाँ बड़ी-बड़ी मशीनें क्यों नहीं लगातीं? क्यों नहीं यहाँ ऑस्ट्रेलिया की सुपर पिट जैसी कोई विशाल खदान बनाई जाती? जवाब छिपा है सोने की बनावट में। सुवर्णरेखा का सोना 'नगेट्स' या बड़े टुकड़ों के रूप में नहीं, बल्कि बेहद बारीक धूल की तरह बिखरा हुआ है।",
+   "shots": [
+    {
+     "cue": "धूल",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/delhi_recollections_of_india.jpg",
+     "caption": "पुराना वैभव",
+     "sub": "Ancient wealth",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "माइनिंग का खर्च",
+   "items": [
+    {
+     "label": "मशीन",
+     "value": "महंगी",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "पैनिंग",
+     "value": "सस्ती",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "THE FINAL ANSWER",
+   "narration": "बड़ी मशीनों को चलाने का खर्च इतना ज्यादा होता है कि इतने बारीक सोने को निकालना उनके लिए घाटे का सौदा बन जाता है। एक टन रेत छानने पर शायद कुछ मिलीग्राम सोना ही मिले। जहाँ बड़ी मशीनें फेल हो जाती हैं, वहाँ इंसान का हाथ और उसका पुराना तरीका ही काम आता है। ये दुनिया की उन चंद जगहों में से एक है जहाँ आज भी ट्रेडिशनल माइनिंग ही सबसे बेस्ट तरीका मानी जाती है।",
+   "shots": [
+    {
+     "cue": "इंसान",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/street_scene_in_india_painti.jpg",
+     "caption": "बाजार का दृश्य",
+     "sub": "Daily struggle",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/gangabal_lake_india_by_georg.jpg",
+   "caption": "पहाड़ों का रहस्य",
+   "sub": "Geology",
+   "move": "in",
+   "date": "THE FINAL ANSWER",
+   "narration": "तो सुवर्णरेखा का असली राज क्या है? सच ये है कि ये सोना छोटानागपुर के पठार की चट्टानों से घिसकर आता है। ये सोना इतना बारीक है कि इसे कोई बड़ी कंपनी नहीं लूट सकती, ये सिर्फ उन लोगों का है जिनके पास सब्र है। जियोलॉजिस्ट्स को आज भी उम्मीद है कि किसी दिन वो 'मदर लोड' मिल जाएगा जहाँ से ये सोना निकल रहा है। पर तब तक, ये नदी ऐसे ही रहस्य बनी रहेगी।",
+   "shots": [
+    {
+     "cue": "रहस्य",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/painting_of_the_signing_of_t.jpg",
+     "caption": "पुराने रिकॉर्ड्स",
+     "sub": "History",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r133/nishi_tribal_lightened.jpg",
+   "caption": "झारखंड की पहचान",
+   "sub": "Culture",
+   "move": "out",
+   "date": "THE FINAL ANSWER",
+   "narration": "सुवर्णरेखा की कहानी हमें याद दिलाती है कि कुदरत के पास हर किसी के लिए कुछ न कुछ है। बस उसे ढूंढने की नजर और सब्र चाहिए। क्या आप कभी इस नदी के किनारे जाकर अपनी किस्मत आजमाना चाहेंगे? कमेंट्स में हमें जरूर बताइए। मैं हूँ मीरा, ये था Polo Hindi। सब्सक्राइब कीजिए Polo Hindi को हर रोज एक नई कहानी के लिए।",
+   "shots": [
+    {
+     "cue": "सब्सक्राइब",
+     "type": "image",
+     "src": "images/bharat-ep20261215r133/gond_tribal_community_at_jan.jpg",
+     "caption": "सुवर्णरेखा पर सूर्यास्त",
+     "move": "in",
+     "sub": "Getalsud"
+    }
+   ]
+  }
+ ]
+}

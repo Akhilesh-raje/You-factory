@@ -1,0 +1,43 @@
+{
+ "title": "खतरे में नदी / सोना या जहर?",
+ "shortTitle": [
+  "खतरे में नदी",
+  "सोना या जहर?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r133/chandil_dam_jpg.jpg",
+   "caption": "प्रदूषण का खतरा",
+   "sub": "Mining area",
+   "move": "in",
+   "narration": "सुवर्णरेखा नदी सोना तो देती है, लेकिन आज ये यूरेनियम और कॉपर माइनिंग की वजह से ज़हरीली हो रही है।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r133/subarnarekha_jpg.jpg",
+   "caption": "मैला पानी",
+   "sub": "Industrial waste",
+   "move": "left",
+   "narration": "मुरी की एल्युमीनियम फैक्ट्रियों ने भी इसके पानी को काफी नुकसान पहुँचाया है।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r133/subarnarekha_river_in_ghatsh.jpg",
+   "caption": "बचाना ज़रूरी है",
+   "sub": "Save the river",
+   "move": "out",
+   "narration": "क्या हम अपने लालच में भारत की इस 'गोल्डन रिवर' को खो देंगे? सोचिए और पूरी कहानी Polo Hindi पर देखिए।",
+   "shots": []
+  }
+ ]
+}
