@@ -11,13 +11,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm install --no-audit --no-fund && npm install --no-save --no-audit --no-fund topojson-server@3
-      - name: download (India view exists only at 1:10m) and simplify to 50m / 110m detail
+      - name: download (India view exists only at 1:10m) and simplify to 1:50m detail
         run: |
           curl -fsSL -o /tmp/ind10m.geojson https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_0_countries_ind.geojson
-          npx -y mapshaper@0.6 /tmp/ind10m.geojson -simplify 10% keep-shapes -filter-islands min-area=20km2 -o /tmp/ind50m.geojson precision=0.001
-          npx -y mapshaper@0.6 /tmp/ind10m.geojson -simplify 2% keep-shapes -filter-islands min-area=400km2 -o /tmp/ind110m.geojson precision=0.001
+          npx -y mapshaper@0.6 /tmp/ind10m.geojson -simplify 10% keep-shapes -o /tmp/ind50m.geojson precision=0.001
           ls -la /tmp/ind*
-      - run: node scripts/build-india-atlas.mjs /tmp/ind50m.geojson /tmp/ind110m.geojson
+      - run: node scripts/build-india-atlas.mjs /tmp/ind50m.geojson
       - name: commit
         run: |
           git config user.name "india-map-data"; git config user.email "actions@github.com"

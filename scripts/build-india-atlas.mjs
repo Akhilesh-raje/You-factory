@@ -1,9 +1,9 @@
 /**
- * Builds src/geo/countries-ind-{50m,110m}.json: world country borders as India officially shows them
+ * Builds src/geo/countries-ind-50m.json: world country borders as India officially shows them
  * (Natural Earth "India point of view" data: all of Jammu & Kashmir and Ladakh incl. PoK, Gilgit-Baltistan and
  * Aksai Chin, and Arunachal Pradesh, are India). Same TopoJSON shape and country names as world-atlas, so
  * src/lib/geo.ts can swap it in. Run by .github/workflows/india-map-data.yml (needs network), output is committed.
- *   node scripts/build-india-atlas.mjs <ne_50m_ind.geojson> <ne_110m_ind.geojson>
+ *   node scripts/build-india-atlas.mjs <india-view.geojson>   (Natural Earth 1:10m India view, simplified to ~1:50m)
  */
 import fs from "node:fs";
 import { topology } from "topojson-server";
@@ -67,4 +67,3 @@ function build(src, out) {
 
 fs.mkdirSync("src/geo", { recursive: true });
 build(process.argv[2], "src/geo/countries-ind-50m.json");
-build(process.argv[3], "src/geo/countries-ind-110m.json");
