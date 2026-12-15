@@ -1,0 +1,40 @@
+{
+ "title": "झारखंड का सबसे / ऊंचा जलप्रपात कौन?",
+ "shortTitle": [
+  "झारखंड का सबसे",
+  "ऊंचा जलप्रपात कौन?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r152/lodh_fall.jpg",
+   "caption": "Lodh Falls",
+   "sub": "Highest in Jharkhand",
+   "move": "in",
+   "narration": "झारखंड का सबसे ऊंचा और भारत का 21वां सबसे ऊंचा झरना लोध फॉल्स है, जो नेतरहाट से 70 किलोमीटर दूर साल के जंगलों में गिरता है!",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "narration": "लातेहार ज़िले की इस घाटी में लोध फॉल्स के साथ अपर और लोअर घाघरी जैसे दर्जनों झरने बहते हैं।",
+   "shots": [],
+   "src": "images/bharat-ep20261215r152/king_chulalongkorn_with_vaji.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r152/sunset_in_netarhatt_jharkhan.jpg",
+   "caption": "Netarhat Plateau",
+   "sub": "Polo Hindi",
+   "move": "out",
+   "narration": "पठारों के इस अनूठे भूगोल की पूरी कहानी देखिए Polo Hindi के मुख्य वीडियो में!",
+   "shots": []
+  }
+ ]
+}

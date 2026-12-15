@@ -1,0 +1,43 @@
+{
+ "title": "जंगल में छुपा / चेरो राजाओं का किला!",
+ "shortTitle": [
+  "जंगल में छुपा",
+  "चेरो राजाओं का किला!"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r152/palamu_quila_1.jpg",
+   "caption": "Palamu Fort",
+   "sub": "Betla National Park",
+   "move": "in",
+   "narration": "बेतला नेशनल पार्क के घने जंगलों के अंदर चेरो राजाओं के दो प्राचीन पलामू किले आज भी खड़े हैं!",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "1973",
+   "label": "Project Tiger Reserve",
+   "narration": "Betla National Park is situated at 94 km away from the place and known among the first national parks in India to become a tiger reserve under Project Tiger.",
+   "shots": [],
+   "bg": "images/bharat-ep20261215r152/king_chulalongkorn_with_vaji.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r152/historic_heritage_sites_of_j.jpg",
+   "caption": "Heritage of Jharkhand",
+   "sub": "Full video on Polo Hindi",
+   "move": "out",
+   "fit": "contain",
+   "narration": "छोटा नागपुर के राजाओं और ब्रिटिश छावनियों का सच जानिए Polo Hindi के इस नए एपिसोड में!",
+   "shots": []
+  }
+ ]
+}
