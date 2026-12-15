@@ -1,7 +1,7 @@
 import React, { useMemo } from "react";
 import { useCurrentFrame, useVideoConfig, Img, staticFile } from "remotion";
 import { geoMercator } from "d3-geo";
-import { COUNTRIES, find, pathFor, projectionFor, eraMatch, asFeature } from "../lib/geo";
+import { COUNTRIES, find, pathFor, projectionFor, eraMatch, asFeature, fitPieces } from "../lib/geo";
 import { viewKey } from "../lib/mapkey";
 import readyMaps from "../mapviews.json";
 import { W, H, INK, HAND, ease, prog, backOut, cueTime, Word } from "../lib/anim";
@@ -52,7 +52,7 @@ export const MapScene: React.FC<MapSceneProps> = ({
     if (m && m.hit.length) {
       const p = geoMercator();
       p.fitExtent([[W * margin, H * margin], [W * (1 - margin), H * (1 - margin)]],
-        { type: "FeatureCollection", features: m.hit.map((f) => asFeature(f.g)) } as any);
+        { type: "FeatureCollection", features: fitPieces(m.hit) } as any);
       const gen = pathFor(p), set = new Set(m.hit);
       const others = m.all.filter((f) => !set.has(f)).map((f) => gen(asFeature(f.g)) ?? "").join("");
       const hl = m.hit.map((f) => ({ d: gen(asFeature(f.g)) ?? "", box: gen.bounds(asFeature(f.g)) as [[number, number], [number, number]] }));

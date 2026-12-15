@@ -41,7 +41,17 @@ export const nearestEra = (y: number) => HYEARS.reduce((b, c) => (Math.abs(c - y
 export function eraMatch(year: number, realm: string) {
   const all = HIST[String(nearestEra(year))] ?? [];
   const r = realm.trim().toLowerCase();
-  const hit = r ? all.filter((f) => `${f.n} ${f.s}`.toLowerCase().includes(r)) : [];
+  const re = new RegExp(`\\b${r.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`);  // whole words: "han" must not match "Kushan"
+  const hit = r ? all.filter((f) => re.test(`${f.n} ${f.s}`.toLowerCase())) : [];
   return { all, hit };
 }
 export const asFeature = (g: any) => ({ type: "Feature", properties: {}, geometry: g }) as any;
+/** Pieces to frame: if a realm also has far-away bits across the antimeridian (Russia's Chukotka), frame only the main side. */
+export function fitPieces(hit: HFeat[]) {
+  const polys = hit.flatMap((f) => f.g.coordinates.map((c: any) => ({ type: "Polygon", coordinates: c })));
+  const lon = (pg: any) => pg.coordinates[0].reduce((s: number, q: number[]) => s + q[0], 0) / pg.coordinates[0].length;
+  const east = polys.filter((pg) => lon(pg) >= 0), west = polys.filter((pg) => lon(pg) < 0);
+  const lons = polys.map(lon);
+  if (east.length && west.length && Math.max(...lons) - Math.min(...lons) > 200) return (east.length >= west.length ? east : west).map(asFeature);
+  return hit.map((f) => asFeature(f.g));
+}

@@ -61,7 +61,7 @@ ERA_HINT = _era_hint()
 def visual_schema(photo_keys):
     return f"""A visual is one of:
  {{"type":"photo","key":<one of the PHOTO keys>,"caption":"2-5 words","sub":"date or place"}}
- {{"type":"map","focus":["modern country names that frame the area"],"highlight":["countries to colour"],"label":"2-5 WORDS","era":1600,"realm":"Mughal Empire"}} (era+realm OPTIONAL: only when the scene is set within ~60 years of one of these snapshot years, with that exact realm name - {ERA_HINT}; focus/highlight stay modern names as fallback)
+ {{"type":"map","focus":["modern country names that frame the area"],"highlight":["countries to colour"],"label":"2-5 WORDS","era":1530,"realm":"Ottoman Empire"}} (era+realm OPTIONAL: only when the scene is set within ~60 years of one of these snapshot years, with that exact realm name - {ERA_HINT}; focus/highlight stay modern names as fallback)
  {{"type":"compare","title":"short","a":{{"label":"..","value":"~$1,700"}},"b":{{"label":"..","value":"~$11,000"}}}}
  {{"type":"bars","title":"short","sub":"unit, year","items":[{{"label":"..","value":12.5}}, ...2-4 items]}}
 PHOTO keys you may use (each at most twice in the whole video, never twice in a row): {json.dumps(photo_keys)}"""
