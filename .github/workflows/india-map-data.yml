@@ -1,0 +1,27 @@
+name: india-map-data
+# One-off: downloads Natural Earth's "India point of view" borders and rebuilds src/geo/countries-ind-*.json.
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install --no-audit --no-fund && npm install --no-save --no-audit --no-fund topojson-server@3
+      - name: download Natural Earth (India view)
+        run: |
+          base=https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson
+          curl -fsSL -o /tmp/ind50.geojson  $base/ne_50m_admin_0_countries_ind.geojson
+          curl -fsSL -o /tmp/ind110.geojson $base/ne_110m_admin_0_countries_ind.geojson
+          ls -la /tmp/*.geojson
+      - run: node scripts/build-india-atlas.mjs /tmp/ind50.geojson /tmp/ind110.geojson
+      - name: commit
+        run: |
+          git config user.name "india-map-data"; git config user.email "actions@github.com"
+          git add src/geo
+          git diff --cached --quiet && { echo "no change"; exit 0; }
+          git commit -m "maps: India official borders (Natural Earth India view)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
