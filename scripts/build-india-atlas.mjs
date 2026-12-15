@@ -65,5 +65,6 @@ function build(src, out) {
   if (bad) { console.error(`${bad} border checks failed for ${src}`); process.exit(1); }
 }
 
+fs.mkdirSync("src/geo", { recursive: true });
 build(process.argv[2], "src/geo/countries-ind-50m.json");
 build(process.argv[3], "src/geo/countries-ind-110m.json");
