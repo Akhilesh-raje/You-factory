@@ -26,7 +26,11 @@ def commons(q):
     u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 25, "gsrsearch": q + " filetype:bitmap",
         "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 4500})
-    pages = sorted(((jget(u) or {}).get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    for attempt in range(4):                 # the search sometimes answers empty or "rate limited": wait and ask again
+        d = jget(u) or {}
+        pages = sorted((d.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        if pages: break
+        print("   empty answer, retrying:", str(d)[:140], flush=True); time.sleep(5 + 6 * attempt)
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata") or {}
         lic = strip((md.get("LicenseShortName") or {}).get("value"))
