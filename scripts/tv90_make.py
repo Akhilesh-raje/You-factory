@@ -83,11 +83,13 @@ ff.stdin.close(); ff.wait()
 
 # ---------------------------------------------------------------- captions on the real words
 KEYS = {re.sub(r"[^a-z0-9]", "", k.lower()) for k in spec.get("keys", [])}
+CAP = spec.get("caption", {})
+UP = lambda t: t.upper() if CAP.get("upper") else t
 def ts(t):
     h, r = divmod(max(0, t), 3600); m, sec = divmod(r, 60); return f"{int(h)}:{int(m):02d}:{sec:05.2f}"
 ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "", "[V4+ Styles]",
        "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
-       "Style: Default,EB Garamond,92,&H00E8F0F5,&H00E8F0F5,&H00101010,&H70000000,0,0,0,0,100,100,0.6,0,1,2.4,4,2,100,215,640,1", "",
+       f"Style: Default,{CAP.get('font','EB Garamond')},{CAP.get('size',92)},&H00E8F0F5,&H00E8F0F5,&H00101010,&H70000000,0,0,0,0,100,100,{CAP.get('spacing',0.6)},0,1,{CAP.get('outline',2.4)},{CAP.get('shadow',4)},2,100,215,{CAP.get('mv',640)},1", "",
        "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text"]
 words = T["words"]; chunks, cur = [], []
 for w in words:
@@ -100,7 +102,7 @@ for ci, c in enumerate(chunks):
     parts = []
     for w in c:
         core = re.sub(r"[^a-z0-9]", "", w["w"].lower()); txt = w["w"].replace("{", "(").replace("}", ")")
-        parts.append(("{\\i1\\fs100\\c&H5AB3D8&}" + txt + "{\\r}") if core in KEYS else txt)
+        parts.append((CAP.get("key", "{\\i1\\fs100\\c&H5AB3D8&}") + UP(txt) + "{\\r}") if core in KEYS else UP(txt))
     ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},Default,,0,0,0,,{{\\fad(160,120)}}" + " ".join(parts))
 open(f"{WD}/cap.ass", "w", encoding="utf-8").write("\n".join(ass))
 
@@ -112,8 +114,10 @@ def impact(n, t0, amp=0.9):
     rng = np.random.default_rng(3); nz = rng.standard_normal(len(t)) * np.exp(-t * 9); nz = np.convolve(nz, np.ones(24) / 24, "same")
     s = (boom + 0.35 * nz) * amp; i0 = int(t0 * SR); n[i0:i0 + len(s)] += s[:max(0, len(n) - i0)]
 fx = np.zeros(int((TOTAL + 2) * SR), np.float32)
-impact(fx, 0.02); last = [i for i, st in enumerate(sent)][-3]
-impact(fx, sent[len(sent) - 2][0] - 0.06, 0.8)
+IMP = spec.get("impacts", True)
+if IMP: impact(fx, 0.02)
+last = [i for i, st in enumerate(sent)][-3]
+if IMP: impact(fx, sent[len(sent) - 2][0] - 0.06, 0.8)
 sf.write(f"{WD}/fx.wav", fx * 0.55, SR)
 music = glob.glob(f"{WD}/music.*")[0]
 sh(["ffmpeg", "-v", "error", "-y", "-i", f"{WD}/voice_raw.wav", "-af", "highpass=f=75,equalizer=f=140:t=q:w=1:g=2.5,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-19dB:ratio=3:attack=6:release=140,aresample=48000", f"{WD}/voice.wav"])
@@ -124,6 +128,8 @@ fc = (f"[0:v]split[a][b];[b]lutyuv=y='clip((val-185)*4,0,255)':u=128:v=128,gblur
       f"subtitles={WD}/cap.ass:fontsdir={ROOT}/src/fonts,format=yuv420p[v];"
       f"[1:a]asplit[v1][v2];[2:a]aresample=48000,volume=0.62,afade=t=in:st=0:d=1.2[m];[m][v1]sidechaincompress=threshold=0.02:ratio=10:attack=12:release=500[md];"
       f"[3:a]volume=1[fx];[md][v2][fx]amix=inputs=3:duration=first:normalize=0,afade=t=out:st={TOTAL - 1.8:.2f}:d=1.8,loudnorm=I=-14:TP=-1.5:LRA=9[a]")
+if spec.get("grade") == "vlog":   # bright natural look for the history vlog channel
+    fc = "[0:v]eq=contrast=1.06:saturation=1.1,noise=alls=6:allf=t,vignette=PI/8," + fc[fc.index("subtitles="):]
 sh(["ffmpeg", "-v", "error", "-y", "-i", f"{WD}/plain.mp4", "-i", f"{WD}/voice.wav", "-i", music, "-i", f"{WD}/fx.wav", "-filter_complex", fc,
     "-map", "[v]", "-map", "[a]", "-t", f"{TOTAL:.2f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "10M", "-bufsize", "20M",
     "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", OUTF])

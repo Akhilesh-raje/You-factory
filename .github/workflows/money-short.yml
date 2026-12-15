@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       spec: { description: "story spec", default: "samples/money_amazon_v2.json" }
+      music_spec: { description: "ACE-Step caption file", default: "samples/money_music.json" }
       reuse_run: { description: "optional: id of an earlier money-short run whose voice, music and pictures are reused (assemble only)", default: "" }
       music_from: { description: "optional: path in the previews branch of an already made score (skips the music job)", default: "" }
 permissions: { contents: write }
@@ -34,7 +35,7 @@ jobs:
         env: { CORE: "${{ github.workspace }}" }
         run: |
           scripts/ace_setup.sh 2>&1 | tail -3
-          ACESTEP_GENERATION_TIMEOUT=3600 ACESTEP_SERVICE_TIMEOUT=3600 ACE_SEED=5 ACE_ROOT=/tmp/ace bash -c 'cd /tmp/ace && ~/.local/bin/uv run python "$CORE/scripts/sing_ace.py" "$CORE/samples/money_music.json" "$CORE/out/music" 60' 2>&1 | grep -v -E "it/s\]|%\|" | tail -8
+          ACESTEP_GENERATION_TIMEOUT=3600 ACESTEP_SERVICE_TIMEOUT=3600 ACE_SEED=5 ACE_ROOT=/tmp/ace bash -c 'cd /tmp/ace && ~/.local/bin/uv run python "$CORE/scripts/sing_ace.py" "$CORE/${{ inputs.music_spec }}" "$CORE/out/music" 60' 2>&1 | grep -v -E "it/s\]|%\|" | tail -8
           mkdir -p score && cp out/music/*.mp3 score/music.mp3
       - uses: actions/upload-artifact@v4
         with: { name: score, path: score, retention-days: 3 }
@@ -44,7 +45,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      matrix: { shard: [0, 1, 2, 3, 4, 5] }
+      matrix: { shard: [0, 1, 2, 3, 4, 5, 6] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -56,7 +57,7 @@ jobs:
           pip install -q diffusers transformers accelerate safetensors sentencepiece protobuf
           python scripts/tv90_prompts.py "$SPEC" prompts.json
           N=$(python -c "import json;print(len(json.load(open('prompts.json'))['prompts']))")
-          IDX=$(seq ${{ matrix.shard }} 6 $((N-1)) | tr '\n' ' '); echo "shard ${{ matrix.shard }} makes: $IDX"
+          IDX=$(seq ${{ matrix.shard }} 7 $((N-1)) | tr '\n' ' '); echo "shard ${{ matrix.shard }} makes: $IDX"
           set -o pipefail; python scripts/img_sdxl.py prompts.json out/img $IDX 2>&1 | grep -v -i warn | tail -12
       - uses: actions/upload-artifact@v4
         with: { name: "img-${{ matrix.shard }}", path: out/img, retention-days: 3 }
