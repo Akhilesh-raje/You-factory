@@ -1,0 +1,885 @@
+{
+ "title": "Jharia Ki Zameen Mein 100 Saal Se AAG Kyun Lagi Hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/coal_mine.jpg",
+   "caption": "Jharia coal mine",
+   "sub": "Jharkhand",
+   "move": "in",
+   "date": "1916 SE AAJ TAK",
+   "narration": "झारखंड के धनबाद में ज़मीन के ठीक नीचे एक ऐसी आग जल रही है, जो 1916 से, यानी पिछले 100 से ज़्यादा सालों से कभी नहीं बुझी। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi... और आज की कहानी एक ऐसे जलते हुए शहर की है जिसने मुझे अंदर तक हिला दिया।",
+   "shots": [
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JHARKHAND INDIA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/damodar_valley_1.jpg",
+   "caption": "Damodar River Valley",
+   "sub": "Jharkhand",
+   "move": "out",
+   "date": "1916 SE AAJ TAK",
+   "narration": "झरिया का यह इलाक़ा करीब 280 स्क्वायर किलोमीटर में फैला है, जहाँ भारत का सबसे बड़ा 'प्राइम कोकिंग कोल' रिज़र्व है—लगभग 19.4 बिलियन टन। लेकिन विडंबना देखिए, जिस कोयले से देश रोशन होना था, वही यहाँ पैरों के नीचे अंगारे उगल रहा है।",
+   "shots": [
+    {
+     "cue": "कोकिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/open_visible_coal_mines.jpg",
+     "caption": "Active coal field",
+     "sub": "Damodar basin",
+     "move": "right"
+    },
+    {
+     "cue": "अंगारे",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/brandspalte_mit_ausbluehunge.jpg",
+     "caption": "Hot cracked ground",
+     "sub": "Subterranean heat",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Coal Consumed by Fire",
+   "sub": "Million tons, Jharia 2007",
+   "items": [
+    {
+     "label": "Coal Lost",
+     "value": 37.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "1916 SE AAJ TAK",
+   "narration": "यहाँ की खदानों से लगातार कार्बन मोनोऑक्साइड और सल्फर डाइऑक्साइड जैसी ज़हरीली गैसें रिसती हैं। 2007 तक के आंकड़ों के मुताबिक, इस आग में 37 मिलियन टन बेशकीमती कोयला जलकर राख हो चुका है... पर सवाल यह है कि यह पाताल की आग सुलगी कैसे?",
+   "shots": [
+    {
+     "cue": "गैसें",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/kohlebrand_in_xinjiang_jpg.jpg",
+     "caption": "Fumes from coal seam",
+     "sub": "Toxic ground vent",
+     "move": "out"
+    },
+    {
+     "cue": "कोयला",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/burning_mine_near_denniston.jpg",
+     "caption": "Underground fire vent",
+     "sub": "Smoldering seam",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "1916 KA PEHLA SHOLA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/flag_map_of_british_raj_indi.jpg",
+   "caption": "British India era",
+   "sub": "Early 20th century",
+   "move": "in",
+   "date": "1916",
+   "narration": "इसकी शुरुआत हुई साल 1916 में, जब भौरा कोलियरी (Bhowrah Colliery) में पहली बार भूमिगत आग का पता चला। उस वक्त किसी ने नहीं सोचा था कि एक छोटी सी चिंगारी आने वाली एक सदी तक पूरे शहर का चैन छीन लेगी।",
+   "shots": [
+    {
+     "cue": "भौरा",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/underground_coal_mining_mode.jpg",
+     "caption": "Underground mine model",
+     "sub": "Shafts and tunnels",
+     "move": "left"
+    },
+    {
+     "cue": "सोचा",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/tilakmine.jpg",
+     "caption": "Early coal mining",
+     "sub": "British period",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/clinker_in_roadcut.jpg",
+   "caption": "Burned rock layers",
+   "sub": "Subsurface combustion",
+   "move": "right",
+   "date": "1916",
+   "narration": "कोयले की आग कोई आम आग नहीं होती; इसे वैज्ञानिक 'स्मॉल्डरिंग कम्बशन' (smoldering combustion) कहते हैं, जहाँ कोयला बिना लपटों के धीरे-धीरे सुलगता है। झरिया में यही हुआ, क्योंकि उस दौर की माइनिंग में सुरक्षा से ज़्यादा मुनाफ़े पर ज़ोर था।",
+   "shots": [
+    {
+     "cue": "लपटों",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/fused_rock.jpg",
+     "caption": "Heat fused rock",
+     "sub": "Thermal effect",
+     "move": "in"
+    },
+    {
+     "cue": "माइनिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/strip_mining_on_indian_buria.jpg",
+     "caption": "Open seam excavation",
+     "sub": "Mining layout",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DAMODAR BASIN",
+   "date": "1916",
+   "narration": "उस समय बिना किसी वैज्ञानिक योजना के सुरंगें खोदी गईं, जिससे ऑक्सीजन ज़मीन की गहराई तक पहुँच गई। नतीजा यह हुआ कि भौरा की वह आग धीरे-धीरे दूसरी खदानों की तरफ रेंगने लगी... लेकिन असली तबाही का मंज़र तो 1930 में सामने आया।",
+   "shots": [
+    {
+     "cue": "ऑक्सीजन",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/chota_nagpur_plateau_igi.jpg",
+     "caption": "Chota Nagpur survey",
+     "sub": "1909 map",
+     "move": "right"
+    },
+    {
+     "cue": "तबाही",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/brandspalte_mit_ausbluehunge.jpg",
+     "caption": "Cracked earth surface",
+     "sub": "Spreading heat",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SETH KHORA RAMJI AUR MONOPOLY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/1922_index_of_great_trigonom.jpg",
+   "caption": "Survey of India 1922",
+   "sub": "Trigonometrical survey",
+   "move": "left",
+   "date": "1894 - 1930",
+   "narration": "झरिया में माइनिंग 1894 में शुरू हुई थी, जहाँ पहले सिर्फ ब्रिटिश कंपनियों का राज था। फिर कच्छ और गुजरात के कुछ साहसी रेलवे ठेकेदार यहाँ पहुँचे, जिन्होंने गोरों का एकाधिकार (monopoly) तोड़कर भारतीय माइनिंग की नींव रखी।",
+   "shots": [
+    {
+     "cue": "कच्छ",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/british_india_orthographic_p.jpg",
+     "caption": "British India boundary",
+     "sub": "Colonial territory",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "एकाधिकार",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/chota_nagpur_area_igi.jpg",
+     "caption": "Chota Nagpur divisions",
+     "sub": "1909 gazetteer",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/historic_heritage_sites_of_j.jpg",
+   "caption": "Heritage sites map",
+   "sub": "Jharkhand region",
+   "move": "in",
+   "fit": "contain",
+   "date": "1894 - 1930",
+   "narration": "इनमें सबसे बड़ा नाम था सेठ खोरा रामजी का, जिन्होंने राजा ऑफ़ झरिया से ज़मीन लीज़ पर लेकर 'ख़ास झरिया' जैसी कई कोलियरीज़ खड़ी कीं। 1920 के ब्रिटिश गज़ेटियर ने उन्हें एक 'मल्टी-मिलियनेयर पायनियर' के रूप में सम्मान के साथ दर्ज किया था।",
+   "shots": [
+    {
+     "cue": "लीज़",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/parasnath_katras_area_bccl.jpg",
+     "caption": "Mining belt site",
+     "sub": "Katras Jharia area",
+     "move": "left"
+    },
+    {
+     "cue": "गज़ेटियर",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/chota_nagpur_states_a.jpg",
+     "caption": "Chota Nagpur agency",
+     "sub": "Historical record",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/underground_coal_mining_mode.jpg",
+   "caption": "Deep shaft mining",
+   "sub": "260 foot depths",
+   "move": "right",
+   "date": "1894 - 1930",
+   "narration": "खोरा रामजी की खदानें 260 फीट गहरे शाफ्ट पर काम कर रही थीं, लेकिन ज़मीन के नीचे आग चुपचाप उनकी खदानों की दीवारों तक पहुँच चुकी थी। फिर आया 8 नवंबर 1930 का वो काला दिन, जब पूरी ज़मीन अचानक फटने लगी।",
+   "shots": [
+    {
+     "cue": "ज़मीन",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/burning_mine_near_denniston.jpg",
+     "caption": "Burning mine shaft",
+     "sub": "Hidden flame path",
+     "move": "in"
+    },
+    {
+     "cue": "फटने",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/clinker_2.jpg",
+     "caption": "Fractured coal wall",
+     "sub": "Subsurface stress",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/fema_7515_photograph_by_brya.jpg",
+   "caption": "Ground subsidence crack",
+   "move": "in",
+   "sub": "18 foot cave in",
+   "date": "1894 - 1930",
+   "narration": "उस दिन ख़ास झरिया और गोल्डन झरिया की ज़मीन 18 फीट नीचे धँस गई, जिसमें सेठ रामजी का आलीशान बंगला और पूरी खदान ज़मीनदोज़ हो गए। कोयले के पिलर जलने की वजह से छत गिर गई थी... और अब आग सतह के बिल्कुल करीब आ चुकी थी।",
+   "shots": [
+    {
+     "cue": "बंगला",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/coal_mine.jpg",
+     "caption": "Collapsed mining surface",
+     "sub": "Jharia ruins",
+     "move": "right"
+    },
+    {
+     "cue": "सतह",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/kohlebrand_in_xinjiang_jpg.jpg",
+     "caption": "Surface heat vent",
+     "sub": "Crater fire",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "1934 KA BHUKAMP AUR 70 AAG",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/fema_7515_photograph_by_brya.jpg",
+   "caption": "Exodus of residents",
+   "sub": "Fleeing disaster",
+   "move": "left",
+   "date": "1933 - 1972",
+   "narration": "1933 आते-आते सड़कों पर जलती हुई दरारें (flaming crevasses) दिखने लगीं, जिससे डरकर लोग शहर छोड़कर भागने लगे। रेलवे और माइनिंग विभाग ने इसे रोकने की बहुत कोशिश की, लेकिन तभी कुदरत ने एक और खौफनाक करवट ली।",
+   "shots": [
+    {
+     "cue": "दरारें",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/outcrops_of_pyrometamorphic.jpg",
+     "caption": "Fissures emitting smoke",
+     "move": "in",
+     "sub": "Jharia terrain"
+    },
+    {
+     "cue": "कुदरत",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/akbarimosqueoverlookinggange.jpg",
+     "caption": "Pyrometamorphic rock",
+     "move": "in",
+     "sub": "Heat alteration"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/iss054_e_7853_view_of_nepal.jpg",
+   "caption": "Himalayan fault zone",
+   "sub": "Nepal Bihar region",
+   "move": "in",
+   "date": "1933 - 1972",
+   "narration": "1934 में आए भयानक नेपाल-बिहार भूकंप ने पूरे इलाके की ज़मीन को हिलाकर नई दरारें खोल दीं। इन दरारों से ऑक्सीजन सीधे उन गहरी परतों में समा गई, जहाँ कोयला सालों से घुटन में सुलग रहा था।",
+   "shots": [
+    {
+     "cue": "भूकंप",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/iss064_e_12591_view_of_nepal.jpg",
+     "caption": "Regional terrain",
+     "sub": "Seismic boundary",
+     "move": "left"
+    },
+    {
+     "cue": "ऑक्सीजन",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/clinker_in_roadcut.jpg",
+     "caption": "Deep air vent cracks",
+     "sub": "Exposed rock",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Mines on Fire (1938)",
+   "sub": "Out of 133 collieries",
+   "items": [
+    {
+     "label": "Burning Mines",
+     "value": 42.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Total Mines",
+     "value": 133.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1933 - 1972",
+   "narration": "इस ताज़ा हवा ने सोई हुई आग को नया जीवन दे दिया और 1938 तक ब्रितानी अधिकारियों ने मान लिया कि झरिया के नीचे एक भीषण आग धधक रही है। उस समय 133 में से 42 खदानें आग की चपेट में आ चुकी थीं।",
+   "shots": [
+    {
+     "cue": "ब्रितानी",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/india_by_british_information.jpg",
+     "caption": "British India map 1944",
+     "sub": "Official surveys",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "धधक",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/kitlv_88204_unknown_entrance.jpg",
+     "caption": "Raging subterranean fire",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Active seam"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/kitlv_88205_unknown_sculptur.jpg",
+   "caption": "Jharia coal basin",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Widespread fire zones",
+   "date": "1933 - 1972",
+   "narration": "यह सिलसिला थमा नहीं और 1972 तक यहाँ 70 से ज़्यादा सक्रिय भूमिगत आग दर्ज की गईं। भारत का सबसे बड़ा स्टील-ग्रेड कोकिंग कोल भंडार खुद अपनी ही आग में भस्म हो रहा था... पर क्या आप जानते हैं कि इसे पानी से क्यों नहीं बुझाया जा सकता?",
+   "shots": [
+    {
+     "cue": "सक्रिय",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "70 MINE FIRES 1972"
+    },
+    {
+     "cue": "पानी",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/damodar_valley_2.jpg",
+     "caption": "Damodar river water",
+     "sub": "Jharkhand basin",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AAG BUJHTI KYUN NAHI?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/fused_rock.jpg",
+   "caption": "Extreme heat effect",
+   "sub": "Over 540 degrees C",
+   "move": "left",
+   "date": "SCIENCE",
+   "narration": "भूमिगत आग को बुझाना नामुमकिन जैसा है क्योंकि यहाँ तापमान 540 डिग्री सेल्सियस तक पहुँच जाता है। ऊपर की मोटी चट्टानें एक 'थर्मल इंसुलेटर' का काम करती हैं, जो गर्मी को अंदर ही कैद रखती हैं और आग को बुझने नहीं देतीं।",
+   "shots": [
+    {
+     "cue": "डिग्री",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/view_from_the_top_of_the_par.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "इंसुलेटर",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/clinker_2.jpg",
+     "caption": "Insulating rock matrix",
+     "sub": "Heat trap layers",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/udall_chairs_indian_affairs.jpg",
+   "caption": "Steam and toxic smoke",
+   "move": "in",
+   "sub": "Water injection issue",
+   "date": "SCIENCE",
+   "narration": "अगर ऊपर से पानी डालें, तो वह आग तक पहुँचने से पहले ही भाप बन जाता है। कई बार तो सूखा कोयला जब पानी सोखता है, तो 'हीट ऑफ़ एब्जॉर्प्शन' की वजह से और ज़्यादा गर्मी पैदा होती है, जिससे आग दोबारा भड़क उठती है।",
+   "shots": [
+    {
+     "cue": "भाप",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/damodar_valley_3.jpg",
+     "caption": "River near coal zone",
+     "sub": "Damodar valley",
+     "move": "left"
+    },
+    {
+     "cue": "भड़क",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/damodar_valley_4.jpg",
+     "caption": "Reignited fissure",
+     "move": "in",
+     "sub": "Oxygen seepage"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/outcrops_of_pyrometamorphic.jpg",
+   "caption": "Ancient burnt geology",
+   "sub": "Long burning seam",
+   "move": "right",
+   "date": "SCIENCE",
+   "narration": "कोयला तो सिर्फ 40 डिग्री सेल्सियस पर भी अपने आप सुलग सकता है, जिसे 'स्पॉन्टेनियस कम्बशन' कहते हैं। ऑस्ट्रेलिया का 'बर्निंग माउंटेन' तो 6,000 सालों से जल रहा है, लेकिन झरिया में समस्या सिर्फ पत्थरों की नहीं, बल्कि वहाँ रहने वाले इंसानों की है।",
+   "shots": [
+    {
+     "cue": "कम्बशन'",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BURNING MOUNTAIN"
+    },
+    {
+     "cue": "समस्या",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/the_west_indian_gold_mining.jpg",
+     "caption": "Inhabited coalfield",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Dhanbad district"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "400,000 ZINDAGIYAN AUR EK RAAKH KA SHAHA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/diagram_of_the_white_mountai.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "AAJ KA SACH",
+   "narration": "2010 के रिकॉर्ड्स बताते हैं कि झरिया के 150 स्क्वायर किलोमीटर इलाके के नीचे 68 अलग-अलग आग धधक रही हैं। इस खतरनाक ज़मीन पर 400,000 से ज़्यादा लोग रह रहे हैं, जो ज़मीन धँसने के खतरे में जी रहे हैं।",
+   "shots": [
+    {
+     "cue": "रिकॉर्ड",
+     "type": "info",
+     "kind": "bars",
+     "title": "Jharia Fire Zone (2010)",
+     "sub": "Area and fire count",
+     "items": [
+      {
+       "label": "Active Fires",
+       "value": 68.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Area (sq km)",
+       "value": 150.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "धँस",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/the_wooded_rajmahal_hills_wi.jpg",
+     "caption": "Subsidence danger zone",
+     "move": "in",
+     "sub": "Shifting ground"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/the_moti_jharna_waterfall_in.jpg",
+   "caption": "Sulfur and gas emission",
+   "move": "in",
+   "sub": "Health hazards",
+   "date": "AAJ KA SACH",
+   "narration": "हवा में ज़हरीली गैसों की वजह से यहाँ फेफड़ों और त्वचा की बीमारियाँ घर-घर की कहानी बन चुकी हैं। सरकार ने लोगों को बसाने के लिए झरिया रिहैबिलिटेशन अथॉरिटी तो बनाई, लेकिन विस्थापन (relocation) का काम दशकों से कछुए की रफ्तार से चल रहा है।",
+   "shots": [
+    {
+     "cue": "बीमारियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/open_visible_coal_mines.jpg",
+     "caption": "Working in coal basin",
+     "sub": "Environmental toll",
+     "move": "out"
+    },
+    {
+     "cue": "अथॉरिटी",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/the_daniells_pinnace_budgero.jpg",
+     "caption": "Jharia township today",
+     "move": "in",
+     "sub": "Living on fire"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/damodar_valley_4.jpg",
+   "caption": "Damodar valley landscape",
+   "sub": "Jharkhand series",
+   "move": "in",
+   "date": "AAJ KA SACH",
+   "narration": "1916 की एक छोटी सी लापरवाही ने भारत के सबसे अमीर कोयला क्षेत्र को 100 साल से सुलगती भट्टी बना दिया। यह थी हमारे झारखंड सीरीज़ की पहली कड़ी—आगे हम इस राज्य के उन अनसुने इतिहास को टटोलेंगे जो किताबों में नहीं मिलते।",
+   "shots": [
+    {
+     "cue": "लापरवाही",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/the_wooded_rajmahal_hills_wi.jpg",
+     "caption": "Jharkhand hills history",
+     "sub": "Bengal Bihar border",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "झारखंड",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JHARKHAND SERIES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/kitlv_88204_unknown_entrance.jpg",
+   "caption": "Ancient Jharkhand heritage",
+   "sub": "Next episode teaser",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "AAJ KA SACH",
+   "narration": "क्या आपको लगता है कि झरिया जैसे ऐतिहासिक शहर को पूरी तरह खाली कराकर बचाना अब मुमकिन है? अपने विचार कमेंट्स में ज़रूर बताइए। मैं हूँ मीरा, यह था Polo Hindi—चैनल को सब्सक्राइब कीजिए, और मिलते हैं झारखंड के अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/parasnath_katras_area_bccl.jpg",
+     "caption": "Jharkhand landscape",
+     "sub": "Polo Hindi",
+     "move": "in"
+    },
+    {
+     "cue": "सब्सक्राइब",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DUNIYA PAR MANDRATA KHATRA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/damodar_valley_1.jpg",
+   "caption": "Global coal fire impact",
+   "sub": "Environmental toll",
+   "move": "out",
+   "date": "GLOBAL IMPACT",
+   "narration": "झरिया की यह आग सिर्फ भारत की नहीं, पूरी दुनिया की समस्या है क्योंकि ऐसी कोयला आग से हर साल 40 टन मरकरी और ग्लोबल CO2 एमिशन का 3% हिस्सा निकलता है। अकेले चीन में तो सालाना 200 मिलियन टन तक कोयला ऐसे ही जल जाता है।",
+   "shots": [
+    {
+     "cue": "समस्या",
+     "type": "info",
+     "kind": "bars",
+     "title": "Global Emissions",
+     "sub": "Annual contribution",
+     "items": [
+      {
+       "label": "Coal Fires CO2",
+       "value": 3.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Mercury (tons)",
+       "value": 40.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "मरकरी",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/genoa_indian_school_awards_j.jpg",
+     "caption": "Toxic fumes release",
+     "move": "in",
+     "sub": "Mercury pollution"
+    },
+    {
+     "cue": "चीन",
+     "type": "map",
+     "focus": [
+      "China",
+      "India"
+     ],
+     "highlight": [
+      "China",
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLOBAL COAL FIRES"
+    },
+    {
+     "cue": "जाता",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/chota_nagpur_states_b.jpg",
+     "caption": "Landscape changes",
+     "move": "in",
+     "sub": "Erosion and heat"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/view_from_the_top_of_the_par.jpg",
+   "caption": "Human-made disaster",
+   "sub": "Mining landscape",
+   "move": "right",
+   "date": "GLOBAL IMPACT",
+   "narration": "जर्मनी के 'बर्निंग माउंटेन' को देखने तो खुद मशहूर लेखक गेटे (Goethe) भी गए थे, जहाँ आग सदियों से जल रही है। लेकिन झरिया में यह आग कुदरती नहीं, बल्कि इंसानी लालच और गलत माइनिंग का नतीजा है, जिसने यहाँ की चट्टानों का रंग तक बदल दिया है।",
+   "shots": [
+    {
+     "cue": "गेटे",
+     "type": "map",
+     "focus": [
+      "Germany",
+      "Australia"
+     ],
+     "highlight": [
+      "Germany",
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT COAL FIRES"
+    },
+    {
+     "cue": "लेकिन",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/flag_map_of_british_raj_indi.jpg",
+     "caption": "Historical records",
+     "sub": "Colonial era mining",
+     "move": "left"
+    },
+    {
+     "cue": "माइनिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/strip_mining_on_indian_buria.jpg",
+     "caption": "Open cast excavation",
+     "sub": "Exposing coal seams",
+     "move": "out"
+    },
+    {
+     "cue": "चट्टानों",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/damodar_valley_2.jpg",
+     "caption": "Altered terrain",
+     "sub": "Heat damage",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KYA YE AAG KABHI BUJHEGI?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/tilakmine.jpg",
+   "caption": "Extinguishing attempts",
+   "sub": "Mining technology",
+   "move": "in",
+   "old": true,
+   "date": "THE SOLUTION?",
+   "narration": "तो क्या इसे बुझाने का कोई रास्ता नहीं है? पोलैंड में एक खास जेट इंजन (GAG) बनाया गया है जो नाइट्रोजन गैस भरकर आग का दम घोंट देता है। लेकिन झरिया की आग इतनी गहरी और फैली हुई है कि यहाँ हर कदम पर मौत का गड्ढा इंतज़ार कर रहा है।",
+   "shots": [
+    {
+     "cue": "नाइट्रोजन",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/1922_index_of_great_trigonom.jpg",
+     "caption": "Mapping the underground",
+     "sub": "Fire control grid",
+     "move": "left"
+    },
+    {
+     "cue": "झरिया",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/damodar_valley_3.jpg",
+     "caption": "Water and fire",
+     "sub": "Ineffective cooling",
+     "move": "out"
+    },
+    {
+     "cue": "गड्ढा",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/akbarimosqueoverlookinggange.jpg",
+     "caption": "Subsidence risk",
+     "move": "out",
+     "sub": "Unstable ground"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261215r136/historic_heritage_sites_of_j.jpg",
+   "caption": "The future of Jharia",
+   "sub": "Relocation challenge",
+   "move": "in",
+   "fit": "contain",
+   "date": "THE SOLUTION?",
+   "narration": "झरिया को बचाने का इकलौता रास्ता है—पूरी आबादी को सुरक्षित जगह ले जाना और ज़मीन को पूरी तरह सील करना। लेकिन क्या हम अपनी ऊर्जा की ज़रूरतों के लिए हज़ारों परिवारों की यादों को कुर्बान कर सकते हैं? आपकी क्या राय है, हमें ज़रूर बताएं।",
+   "shots": [
+    {
+     "cue": "रास्ता",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/kitlv_88205_unknown_sculptur.jpg",
+     "caption": "Jharkhand's coal heart",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Economic vs Human cost"
+    },
+    {
+     "cue": "कुर्बान",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/udall_chairs_indian_affairs.jpg",
+     "caption": "Abandoned heritage",
+     "move": "out",
+     "sub": "Lost history"
+    },
+    {
+     "cue": "राय",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/the_west_indian_gold_mining.jpg",
+     "caption": "Community at risk",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Dhanbad district"
+    },
+    {
+     "cue": "बताएं।",
+     "type": "image",
+     "src": "images/bharat-ep20261215r136/british_india_orthographic_p.jpg",
+     "caption": "Polo Hindi Jharkhand Series",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Stay curious"
+    }
+   ]
+  }
+ ]
+}

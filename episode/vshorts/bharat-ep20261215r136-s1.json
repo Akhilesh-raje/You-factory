@@ -1,0 +1,42 @@
+{
+ "title": "100 SAAL SE AAG? / झरिया का खौफनाक सच",
+ "shortTitle": [
+  "100 SAAL SE AAG?",
+  "झरिया का खौफनाक सच"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r136/coal_mine.jpg",
+   "caption": "Jharia coal fire",
+   "sub": "Since 1916",
+   "move": "in",
+   "narration": "झारखंड के झरिया में ज़मीन के नीचे 1916 से लगातार आग जल रही है।",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "37M Tons",
+   "label": "Coal Consumed",
+   "narration": "ईस्टर्न कोल कंपनी की भौरा खदान से शुरू हुई इन आगों ने अब तक करीब 37 मिलियन टन कोयला राख कर दिया है।",
+   "shots": [],
+   "bg": "images/bharat-ep20261215r136/clinker_in_roadcut.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r136/brandspalte_mit_ausbluehunge.jpg",
+   "caption": "Cracked earth",
+   "sub": "Watch full video",
+   "move": "out",
+   "narration": "चार लाख लोग आज भी इस धधकती ज़मीन पर रहते हैं। पूरी कहानी देखिए Polo Hindi पर।",
+   "shots": []
+  }
+ ]
+}
