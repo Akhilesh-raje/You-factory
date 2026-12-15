@@ -15,6 +15,7 @@ sh = lambda *a, **k: subprocess.run(*a, check=True, **k)
 # ---------------------------------------------------------------- shot list with exact cut times (on the words)
 shots = []   # dict(img, t0, t1)
 k = 0
+CRED = {c["k"]: c for c in json.load(open(f"{WD}/credits.json"))} if os.path.exists(f"{WD}/credits.json") else {}
 for bi, b in enumerate(spec["beats"]):
     t0 = 0.0 if bi == 0 else sent[b["s"][0]][0] - 0.18
     t1 = TOTAL if bi == len(spec["beats"]) - 1 else sent[b["s"][-1]][1] + 0.24
@@ -24,7 +25,9 @@ for bi, b in enumerate(spec["beats"]):
     for j in range(n):
         a = t0 if j == 0 else (ws[len(ws) * j // n]["start"] - 0.06 if ws else t0 + (t1 - t0) * j / n)
         e = t1 if j == n - 1 else (ws[len(ws) * (j + 1) // n]["start"] - 0.06 if ws else t0 + (t1 - t0) * (j + 1) / n)
-        shots.append({"img": f"{WD}/img_{k}.jpg", "t0": a, "t1": e, "beat": bi, "first": j == 0}); k += 1
+        it = b["shots"][j]
+        shots.append({"img": f"{WD}/img_{k}.jpg", "t0": a, "t1": e, "beat": bi, "first": j == 0,
+                      "tag": it.get("tag") if isinstance(it, dict) else None, "cred": (CRED.get(k) or {}).get("line")}); k += 1
 
 # ---------------------------------------------------------------- depth maps
 import torch
@@ -32,6 +35,7 @@ from PIL import Image
 from transformers import pipeline
 dp = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf", device=-1)
 for s in shots:
+    if not os.path.exists(s["img"]): raise SystemExit("missing picture " + s["img"])
     im = Image.open(s["img"]).convert("RGB")
     d = np.array(dp(im)["depth"], np.float32)
     lo, hi = np.percentile(d, 2), np.percentile(d, 98)
@@ -90,7 +94,12 @@ def ts(t):
 ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "", "[V4+ Styles]",
        "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding",
        f"Style: Default,{CAP.get('font','EB Garamond')},{CAP.get('size',92)},&H00E8F0F5,&H00E8F0F5,&H00101010,&H70000000,0,0,0,0,100,100,{CAP.get('spacing',0.6)},0,1,{CAP.get('outline',2.4)},{CAP.get('shadow',4)},2,100,215,{CAP.get('mv',640)},1", "",
+       f"Style: Tag,{CAP.get('font','EB Garamond')},{CAP.get('tagsize',56)},&H00FFFFFF,&H00FFFFFF,&H00101010,&H70000000,0,0,0,0,100,100,1.5,0,1,3,3,7,70,70,{CAP.get('tagmv',330)},1", "",
        "[Events]", "Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text"]
+for s in shots:      # documentary lower-third: place and year, plus who made the picture
+    if s.get("tag") or s.get("cred"):
+        txt = (UP(s["tag"]) if s.get("tag") else "") + (r"\N{\fs30\i1\c&HDDDDDD&}" + s["cred"].replace("{", "(").replace("}", ")") if s.get("cred") else "")
+        ass.append(f"Dialogue: 1,{ts(s['t0'] + 0.2)},{ts(min(s['t1'] - 0.1, s['t0'] + 3.6))},Tag,,0,0,0,,{{\fad(250,250)}}{txt}")
 words = T["words"]; chunks, cur = [], []
 for w in words:
     cur.append(w)
@@ -118,6 +127,23 @@ IMP = spec.get("impacts", True)
 if IMP: impact(fx, 0.02)
 last = [i for i, st in enumerate(sent)][-3]
 if IMP: impact(fx, sent[len(sent) - 2][0] - 0.06, 0.8)
+def lp(x, a):   # one-pole low-pass (a = 0..1, bigger = brighter)
+    y = np.empty_like(x); acc = 0.0
+    for i in range(len(x)): acc += a * (x[i] - acc); y[i] = acc
+    return y
+if spec.get("whoosh"):    # a soft swell into every cut (bigger into a new scene) - noise that brightens as it arrives
+    rng = np.random.default_rng(11); n0 = rng.standard_normal(int(0.9 * SR)).astype(np.float32); tt = np.arange(len(n0)) / len(n0)
+    lo, hi = lp(n0, 0.05), n0 - lp(n0, 0.45); p = tt ** 1.5
+    wh = (lo * (1 - p) * 2.2 + hi * p * 0.9) * np.sin(np.pi * np.clip(tt * 1.05, 0, 1)) ** 2.2
+    wh = (wh / np.abs(wh).max()).astype(np.float32)
+    for s in shots[1:]:
+        i0 = int((s["t0"] - 0.62) * SR); g = 0.5 if s["first"] else 0.28
+        if i0 > 0: fx[i0:i0 + len(wh)] += wh[:max(0, len(fx) - i0)] * g
+if spec.get("ambience"):  # a quiet bed of air/wind so the picture is never in a vacuum
+    rng = np.random.default_rng(5); br = np.cumsum(rng.standard_normal(len(fx))).astype(np.float64); cs = np.cumsum(br); nn = 4800
+    br = br[nn:] - (cs[nn:] - cs[:-nn]) / nn; br = np.concatenate([np.zeros(nn), br]); br /= np.abs(br).max() + 1e-9
+    gust = 0.55 + 0.45 * np.sin(np.arange(len(fx)) / SR * 2 * np.pi / 7.3 + 1.0) ** 2
+    fx += (br * gust * 0.5).astype(np.float32)
 sf.write(f"{WD}/fx.wav", fx * 0.55, SR)
 music = glob.glob(f"{WD}/music.*")[0]
 sh(["ffmpeg", "-v", "error", "-y", "-i", f"{WD}/voice_raw.wav", "-af", "highpass=f=75,equalizer=f=140:t=q:w=1:g=2.5,equalizer=f=3200:t=q:w=1.2:g=1.5,acompressor=threshold=-19dB:ratio=3:attack=6:release=140,aresample=48000", f"{WD}/voice.wav"])

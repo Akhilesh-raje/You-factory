@@ -1,0 +1,90 @@
+"""Real public-domain pictures for story shots (museum art, old engravings, portraits) - accurate, and no AI look.
+  python scripts/archive_fetch.py spec.json out_dir
+A shot in the spec's beats may be a dict instead of an AI prompt:
+  {"archive": "search words", "source": "commons" | "met", "pick": 0, "focus": 0.5, "tag": "LONDON - 1536"}
+Writes out_dir/img_<k>.jpg (1080x1920, cropped on the busiest part of the picture), credits.json and sheet.jpg (a contact sheet to check them).
+Only public-domain / CC0 pictures are used (Wikimedia Commons, The Met Open Access)."""
+import html, json, os, re, sys, time, urllib.parse, urllib.request, io
+import numpy as np
+from PIL import Image, ImageDraw
+UA = {"User-Agent": "StoryFactory/1.0 (https://github.com/Akhilesh-raje/You-factory; open-data reader)"}
+OW, OH = 1080, 1920
+PD = re.compile(r"public domain|^pd\b|^pd-|cc0|pdm|no known copyright", re.I)
+strip = lambda s: html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
+
+def http(url, tries=4):
+    for i in range(tries):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
+        except Exception as e:  # noqa: BLE001
+            print("  retry:", str(e)[:90], flush=True); time.sleep(2 + 3 * i)
+    return None
+def jget(url):
+    b = http(url); return json.loads(b) if b else None
+
+def commons(q):
+    u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 25, "gsrsearch": q + " filetype:bitmap",
+        "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 3000})
+    pages = sorted(((jget(u) or {}).get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    for p in pages:
+        ii = (p.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata") or {}
+        lic = strip((md.get("LicenseShortName") or {}).get("value"))
+        if not PD.search(lic) or ii.get("mime") not in ("image/jpeg", "image/png"): continue
+        yield {"url": ii.get("thumburl") or ii.get("url"), "title": re.sub(r"^File:|\.\w+$", "", p["title"]),
+               "artist": strip((md.get("Artist") or {}).get("value"))[:60], "lic": lic, "page": ii.get("descriptionurl", "")}
+
+def met(q):
+    d = jget("https://collectionapi.metmuseum.org/public/collection/v1/search?" + urllib.parse.urlencode({"hasImages": "true", "isPublicDomain": "true", "q": q})) or {}
+    for oid in (d.get("objectIDs") or [])[:14]:
+        o = jget(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{oid}") or {}
+        if o.get("isPublicDomain") and o.get("primaryImage"):
+            yield {"url": o["primaryImage"], "title": (o.get("title") or "")[:70], "artist": o.get("artistDisplayName") or o.get("culture") or "",
+                   "lic": "CC0 (The Met Open Access)", "page": o.get("objectURL", "")}
+
+def crop(im, focus=None):
+    w, h = im.size; tgt = OW / OH
+    cw, ch = (int(round(h * tgt)), h) if w / h > tgt else (w, int(round(w / tgt)))
+    if ch < 700 or cw < 400: return None                      # too small to fill a vertical frame sharply
+    g = np.asarray(im.convert("L").resize((max(1, w // 4), max(1, h // 4))), np.float32)
+    gy, gx = np.gradient(g); e = np.hypot(gx, gy)
+    horiz = cw < w
+    prof = e.sum(0) if horiz else e.sum(1)
+    win = max(1, (cw if horiz else ch) // 4)
+    c = np.convolve(prof, np.ones(win), "valid"); mid = (len(c) - 1) / 2
+    score = c * (1 - 0.25 * np.abs(np.arange(len(c)) - mid) / max(1, mid))   # the busiest part, a little biased to the middle
+    i = int(np.argmax(score)) if focus is None else int(round(float(focus) * (len(c) - 1)))
+    x0, y0 = (min(i * 4, w - cw), 0) if horiz else (0, min(i * 4, h - ch))
+    return im.crop((x0, y0, x0 + cw, y0 + ch)).resize((OW, OH), Image.LANCZOS)
+
+spec = json.load(open(sys.argv[1], encoding="utf-8")); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
+flat = [s for b in spec["beats"] for s in b["shots"]]
+credits, missing = [], []
+for k, s in enumerate(flat):
+    if not isinstance(s, dict) or not s.get("archive"): continue
+    src = {"commons": commons, "met": met}[s.get("source", "commons")]; want = int(s.get("pick", 0)); got = 0
+    print(f"shot {k}: {s['archive']!r} via {s.get('source', 'commons')}", flush=True)
+    for cand in src(s["archive"]):
+        b = http(cand["url"])
+        if not b: continue
+        try: im = Image.open(io.BytesIO(b)).convert("RGB")
+        except Exception: continue
+        res = crop(im, s.get("focus"))
+        if res is None: print("  skip (too small):", cand["title"][:60]); continue
+        if got < want: got += 1; print("  skipped (pick):", cand["title"][:60]); continue
+        res.save(f"{out}/img_{k}.jpg", quality=95)
+        line = (cand["artist"] + " - " if cand["artist"] and cand["artist"].lower()[:12] not in cand["title"].lower() else "") + cand["title"]
+        credits.append({"k": k, "line": line[:80], "lic": cand["lic"], "page": cand["page"], "tag": s.get("tag", "")})
+        print("  USED:", line[:80], "|", cand["lic"], f"| source {im.size}", flush=True); break
+    else:
+        missing.append(k); print("  NOTHING usable for shot", k, flush=True)
+json.dump(credits, open(f"{out}/credits.json", "w"), indent=1, ensure_ascii=False)
+if credits:                                                        # contact sheet to check the picks by eye
+    tw, th = 216, 384; cols = min(6, len(credits)); rows = (len(credits) + cols - 1) // cols
+    sheet = Image.new("RGB", (cols * tw, rows * (th + 16)), "black"); d = ImageDraw.Draw(sheet)
+    for n, c in enumerate(credits):
+        t = Image.open(f"{out}/img_{c['k']}.jpg").resize((tw, th)); x, y = (n % cols) * tw, (n // cols) * (th + 16)
+        sheet.paste(t, (x, y + 16)); d.text((x + 3, y + 2), f"{c['k']}: {c['line'][:34]}", fill="white")
+    sheet.save(f"{out}/sheet.jpg", quality=85)
+print("archive shots found:", len(credits), "missing:", missing)
+sys.exit(1 if missing else 0)

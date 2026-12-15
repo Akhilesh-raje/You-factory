@@ -1,0 +1,23 @@
+# Fetches the real public-domain pictures a story spec asks for and pushes a contact sheet (fast, no AI, nothing published).
+name: archive-test
+on:
+  workflow_dispatch:
+    inputs:
+      spec: { description: "story spec", default: "samples/juno_tudor_v2.json" }
+permissions: { contents: write }
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pillow numpy
+      - name: Fetch
+        run: python scripts/archive_fetch.py "${{ inputs.spec }}" out/arch || echo "some shots had nothing usable"
+      - name: Push
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          mkdir -p out/pub && cp out/arch/sheet.jpg out/arch/credits.json out/pub/ 2>/dev/null || true
+          bash scripts/push_preview.sh out/pub samples/archive_test "archive test"

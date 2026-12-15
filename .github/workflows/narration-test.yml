@@ -1,0 +1,56 @@
+# Narration audition for the Money and Juno channels: the same opening lines through free voices (edge neural, Kokoro, Chatterbox).
+# Writes two numbered audio files to the previews branch (samples/narration/). Nothing is published.
+name: narration-test
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          pip install -q edge-tts soundfile numpy
+          mkdir -p nv
+          for g in "money samples/money_amazon_v2.json" "juno samples/juno_tudor.json"; do set -- $g; python scripts/narr_test.py edge $2 $1 nv; done
+      - name: Kokoro
+        continue-on-error: true
+        run: |
+          python -m venv /tmp/vk && /tmp/vk/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vk/bin/pip install -q 'kokoro>=0.9.4' soundfile numpy \
+            'en_core_web_sm@https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl'
+          for g in "money samples/money_amazon_v2.json" "juno samples/juno_tudor.json"; do set -- $g; /tmp/vk/bin/python scripts/narr_test.py kokoro $2 $1 nv 2>&1 | grep -v -i warn | tail -6; done
+      - name: Chatterbox
+        continue-on-error: true
+        run: |
+          python -m venv /tmp/vc && /tmp/vc/bin/pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          /tmp/vc/bin/pip install -q chatterbox-tts soundfile
+          for g in "money samples/money_amazon_v2.json" "juno samples/juno_tudor.json"; do set -- $g; timeout 35m /tmp/vc/bin/python scripts/narr_test.py chatterbox $2 $1 nv 2>&1 | grep -v -i warn | tail -6; done
+      - name: Numbered audition files
+        if: always()
+        run: |
+          ls nv
+          python - <<'PY'
+          import glob, os, subprocess, asyncio, numpy as np, soundfile as sf, edge_tts
+          SR = 24000; os.makedirs("pub", exist_ok=True)
+          async def lab(i):
+              await edge_tts.Communicate(f"Voice {i}.", "en-GB-SoniaNeural").save("nv/lab.mp3")
+          for g in ("money", "juno"):
+              files = sorted(glob.glob(f"nv/{g}__*.wav"), key=lambda f: (["edge", "kokoro", "chatterbox"].index(f.split("__")[1]), f)); parts = []; order = []
+              for i, f in enumerate(files, 1):
+                  asyncio.run(lab(i)); subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "nv/lab.mp3", "-ar", str(SR), "-ac", "1", "nv/lab.wav"], check=True)
+                  subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=6:release=140,loudnorm=I=-18:TP=-2", "-ar", str(SR), "nv/n.wav"], check=True)
+                  a, _ = sf.read("nv/n.wav", dtype="float32"); l, _ = sf.read("nv/lab.wav", dtype="float32")
+                  parts += [l, np.zeros(int(0.4 * SR), np.float32), a, np.zeros(int(1.2 * SR), np.float32)]; order.append(f"{i}. " + os.path.basename(f)[len(g) + 2:-4].replace("__", " / "))
+              sf.write("nv/all.wav", np.concatenate(parts), SR)
+              subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "nv/all.wav", "-b:a", "96k", f"pub/narration_{g}.mp3"], check=True)
+              open(f"pub/narration_{g}.txt", "w").write("\n".join(order)); print(g, order)
+          PY
+      - name: Push
+        if: always()
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: bash scripts/push_preview.sh pub samples/narration "narration test"

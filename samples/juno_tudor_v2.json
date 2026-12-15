@@ -1,0 +1,138 @@
+{
+ "title": "Juno Out of Time: Tudor London 1536 (sample v2: real period art + AI Juno)",
+ "edge_voice": "en-US-AriaNeural",
+ "edge_rate": "+4%",
+ "edge_pitch": "+0Hz",
+ "grade": "vlog",
+ "impacts": false,
+ "caption": {
+  "font": "Anton",
+  "size": 92,
+  "spacing": 1,
+  "outline": 3.5,
+  "shadow": 5,
+  "mv": 560,
+  "upper": true,
+  "key": "{\\fs104\\c&H33DDFF&}",
+  "tagsize": 60
+ },
+ "style": "vertical smartphone travel-vlog photo, photorealistic, historically accurate Tudor London 1536 with period-correct clothing, buildings and boats, natural daylight, vivid but natural colours, sharp detail, shallow depth of field, no text, no logos",
+ "negative": "cartoon, illustration, painting, 3d render, deformed face, distorted hands, extra fingers, plastic skin, blurry, low quality, text, letters, watermark, logo, modern buildings, streetlights, power lines, cars, sunglasses, oversaturated",
+ "keys": [
+  "1536",
+  "thirty-six",
+  "smell",
+  "Thames",
+  "taxis",
+  "bridge",
+  "heads",
+  "traitors",
+  "Anne",
+  "Boleyn",
+  "boat",
+  "sneakers"
+ ],
+ "sentences": [
+  "Okay, do not panic. I just landed in London, fifteen thirty-six.",
+  "And the first thing that hits me is the smell.",
+  "Woodsmoke, mud, and something I am choosing not to identify.",
+  "The river Thames is the main road here, and the boats are the taxis.",
+  "Everyone gets rowed across for a few pennies.",
+  "Then I look up, and there are real houses and shops built on London Bridge.",
+  "People live on a bridge. Rent, but make it terrifying.",
+  "Up at the gate, spikes line the top, where the heads of traitors were displayed as a warning.",
+  "Meanwhile, my sneakers are getting a lot of looks.",
+  "This is the same year Anne Boleyn is executed, and you can feel the whole city holding its breath.",
+  "Ten minutes in, and I want more. So tell me: would you take the bridge, or the boat?"
+ ],
+ "beats": [
+  {
+   "s": [
+    0,
+    1
+   ],
+   "shots": [
+    "a young woman in her mid-twenties with a long dark-brown braid, olive-green utility jacket, white sneakers, small gold hoop earrings, seen from behind in a thick fog, standing very still, the background a soft featureless blur of fog and dark timber, extreme shallow depth of field, no modern objects",
+    {
+     "archive": "Wyngaerde panorama of London 1543",
+     "source": "commons",
+     "tag": "LONDON - 1536"
+    }
+   ]
+  },
+  {
+   "s": [
+    2
+   ],
+   "shots": [
+    "thick woodsmoke rising from clay-tile and thatched rooftops and tall brick chimneys, hazy dawn, close view of smoke and roofs, no modern objects, no people"
+   ]
+  },
+  {
+   "s": [
+    3,
+    4
+   ],
+   "shots": [
+    {
+     "archive": "Wyngaerde Thames Southwark Westminster 1543 panorama",
+     "source": "commons",
+     "tag": "THE RIVER THAMES",
+     "focus": 0.5
+    },
+    "a young woman in her mid-twenties with a long dark-brown braid, olive-green utility jacket, white sneakers, small gold hoop earrings, seen from behind sitting in a small wooden rowing boat low on the brown river water, a waterman's oars dipping, far background a soft blur of timber wharves and a church spire, no modern objects"
+   ]
+  },
+  {
+   "s": [
+    5,
+    6
+   ],
+   "shots": [
+    {
+     "archive": "Old London Bridge Claude de Jongh painting",
+     "source": "commons",
+     "tag": "LONDON BRIDGE"
+    },
+    {
+     "archive": "Visscher Panorama of London 1616 London Bridge",
+     "source": "commons",
+     "tag": "HOUSES ON THE BRIDGE",
+     "pick": 1
+    }
+   ]
+  },
+  {
+   "s": [
+    7
+   ],
+   "shots": [
+    "stone gatehouse tower of a medieval bridge, a row of iron spikes along the top silhouetted against a stormy orange sky, no people, moody, no gore, no modern objects"
+   ]
+  },
+  {
+   "s": [
+    8,
+    9
+   ],
+   "shots": [
+    "close-up of white modern sneakers standing on wet dark cobblestones next to a worn brown leather Tudor shoe, background very blurred, daylight, no other details",
+    {
+     "archive": "Anne Boleyn portrait",
+     "source": "commons",
+     "tag": "ANNE BOLEYN - 1536"
+    }
+   ]
+  },
+  {
+   "s": [
+    10
+   ],
+   "shots": [
+    "a young woman in her mid-twenties with a long dark-brown braid, olive-green utility jacket, white sneakers, small gold hoop earrings, seen from behind, sitting on a low stone wall at sunset looking out over a wide river, the far bank a soft golden blur, no modern objects"
+   ]
+  }
+ ],
+ "whoosh": true,
+ "ambience": "air"
+}

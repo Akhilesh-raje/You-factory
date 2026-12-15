@@ -39,6 +39,20 @@ jobs:
           mkdir -p score && cp out/music/*.mp3 score/music.mp3
       - uses: actions/upload-artifact@v4
         with: { name: score, path: score, retention-days: 3 }
+  archive:
+    if: inputs.reuse_run == ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Real archive pictures (public domain)
+        run: |
+          pip install -q pillow numpy
+          python scripts/archive_fetch.py "$SPEC" out/arch
+      - uses: actions/upload-artifact@v4
+        with: { name: img-archive, path: out/arch, retention-days: 3 }
   images:
     if: inputs.reuse_run == ''
     runs-on: ubuntu-latest
@@ -57,13 +71,13 @@ jobs:
           pip install -q diffusers transformers accelerate safetensors sentencepiece protobuf
           python scripts/tv90_prompts.py "$SPEC" prompts.json
           N=$(python -c "import json;print(len(json.load(open('prompts.json'))['prompts']))")
-          IDX=$(seq ${{ matrix.shard }} 7 $((N-1)) | tr '\n' ' '); echo "shard ${{ matrix.shard }} makes: $IDX"
+          IDX=$(seq ${{ matrix.shard }} 7 $((N-1)) | tr '\n' ' '); echo "shard ${{ matrix.shard }} makes: $IDX"; [ -z "$IDX" ] && exit 0
           set -o pipefail; python scripts/img_sdxl.py prompts.json out/img $IDX 2>&1 | grep -v -i warn | tail -12
       - uses: actions/upload-artifact@v4
         with: { name: "img-${{ matrix.shard }}", path: out/img, retention-days: 3 }
   assemble:
-    needs: [voice, music, images]
-    if: always() && (inputs.reuse_run != '' || (needs.voice.result == 'success' && needs.images.result == 'success' && (needs.music.result == 'success' || inputs.music_from != '')))
+    needs: [voice, music, images, archive]
+    if: always() && (inputs.reuse_run != '' || (needs.voice.result == 'success' && needs.images.result == 'success' && needs.archive.result == 'success' && (needs.music.result == 'success' || inputs.music_from != '')))
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -87,4 +101,4 @@ jobs:
           ls work | head -30; fc-list | grep -i garamond | head -2
           mkdir -p out/final && set -o pipefail
           python scripts/tv90_make.py "$SPEC" work out/final/short.mp4 2>&1 | grep -v -i warn | tail -25
-          N=$(basename "$SPEC" .json); cp work/cap.ass out/final/ 2>/dev/null; scripts/push_preview.sh out/final "samples/$N" "money short $N"
+          N=$(basename "$SPEC" .json); cp work/cap.ass work/credits.json work/sheet.jpg out/final/ 2>/dev/null; scripts/push_preview.sh out/final "samples/$N" "money short $N"

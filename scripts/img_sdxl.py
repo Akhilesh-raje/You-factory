@@ -21,6 +21,7 @@ pipe.vae.enable_tiling(); pipe.set_progress_bar_config(disable=True)
 print(f"model ready in {time.time() - t0:.0f}s", flush=True)
 W, H = int(os.environ.get("IMG_W", "768")), int(os.environ.get("IMG_H", "1344"))
 for i in idx:
+    if not spec["prompts"][i].strip(): continue          # an archive picture, made by archive_fetch.py
     t = time.time()
     p = f'{spec["prompts"][i]}. {spec.get("style", "")}'
     im = pipe(prompt=p, negative_prompt=spec.get("negative", ""), num_inference_steps=int(os.environ.get("IMG_STEPS", "5")), guidance_scale=1.5,
