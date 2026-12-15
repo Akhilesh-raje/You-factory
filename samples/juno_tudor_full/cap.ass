@@ -1,0 +1,260 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Anton,62,&H00E8F0F5,&H00E8F0F5,&H00101010,&H70000000,0,0,0,0,100,100,1,0,1,3,3,2,200,200,80,1
+
+Style: Tag,Anton,40,&H00FFFFFF,&H00FFFFFF,&H00101010,&H70000000,0,0,0,0,100,100,1.5,0,1,3,3,7,70,70,55,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 1,0:00:04.68,0:00:08.08,Tag,,0,0,0,,{ad(250,250)}LONDON - APRIL 1536\N{\fs30\i1\c&HDDDDDD&}Panorama of London in 1543 Wyngaerde Section 2
+Dialogue: 1,0:00:08.96,0:00:10.90,Tag,,0,0,0,,{ad(250,250)}HENRY VIII\N{\fs30\i1\c&HDDDDDD&}After Hans Holbein the Younger - Portrait of Henry VIII - Google Art Project
+Dialogue: 1,0:00:11.20,0:00:14.60,Tag,,0,0,0,,{ad(250,250)}LONDON - MAP OF 1561\N{\fs30\i1\c&HDDDDDD&}Smithfield as shown on the Agas map of 1561
+Dialogue: 1,0:00:29.42,0:00:32.82,Tag,,0,0,0,,{ad(250,250)}INSIDE THE WALLS\N{\fs30\i1\c&HDDDDDD&}Panorama of London in 1543 Wyngaerde Section 1
+Dialogue: 1,0:00:57.41,0:01:00.81,Tag,,0,0,0,,{ad(250,250)}THE RIVER THAMES\N{\fs30\i1\c&HDDDDDD&}1647 Long view of London From Bankside - Wenceslaus Hollar
+Dialogue: 1,0:01:18.07,0:01:21.47,Tag,,0,0,0,,{ad(250,250)}LONDON BRIDGE\N{\fs30\i1\c&HDDDDDD&}London Bridge (1616) by Claes Van Visscher
+Dialogue: 1,0:01:31.08,0:01:34.48,Tag,,0,0,0,,{ad(250,250)}HOUSES ON THE BRIDGE\N{\fs30\i1\c&HDDDDDD&}London Bridge (1616) by Claes Van Visscher
+Dialogue: 1,0:01:47.70,0:01:51.10,Tag,,0,0,0,,{ad(250,250)}THOMAS MORE\N{\fs30\i1\c&HDDDDDD&}Hans Holbein, the Younger - Sir Thomas More - Google Art Project
+Dialogue: 1,0:01:57.60,0:02:00.50,Tag,,0,0,0,,{ad(250,250)}OLD ST PAUL'S\N{\fs30\i1\c&HDDDDDD&}Wenceslas Hollar Old St Paul's Cathedral with spire
+Dialogue: 1,0:02:13.14,0:02:16.54,Tag,,0,0,0,,{ad(250,250)}A LONDON MERCHANT, 1532\N{\fs30\i1\c&HDDDDDD&}Hans Holbein der Jüngere - Der Kaufmann Georg Gisze - Google Art Project
+Dialogue: 1,0:02:24.38,0:02:26.14,Tag,,0,0,0,,{ad(250,250)}THOMAS CROMWELL\N{\fs30\i1\c&HDDDDDD&}Cromwell,Thomas(1EEssex)01
+Dialogue: 1,0:02:33.11,0:02:35.90,Tag,,0,0,0,,{ad(250,250)}ANNE BOLEYN\N{\fs30\i1\c&HDDDDDD&}Anne boleyn
+Dialogue: 1,0:02:36.20,0:02:39.60,Tag,,0,0,0,,{ad(250,250)}ELIZABETH I - LATER LIFE\N{\fs30\i1\c&HDDDDDD&}Darnley stage 3
+Dialogue: 1,0:02:40.48,0:02:43.88,Tag,,0,0,0,,{ad(250,250)}JANE SEYMOUR\N{\fs30\i1\c&HDDDDDD&}Hans Holbein the Younger - Jane Seymour, Queen of England - Google Art Project
+Dialogue: 1,0:02:45.50,0:02:48.91,Tag,,0,0,0,,{ad(250,250)}THE TOWER OF LONDON\N{\fs30\i1\c&HDDDDDD&}Sir Walter Raleigh by Simon van de Passe (1617)
+Dialogue: 0,0:00:00.00,0:00:01.08,Default,,0,0,0,,{\fad(160,120)}OKAY,
+Dialogue: 0,0:00:01.06,0:00:01.99,Default,,0,0,0,,{\fad(160,120)}DO NOT PANIC.
+Dialogue: 0,0:00:02.62,0:00:03.54,Default,,0,0,0,,{\fad(160,120)}I JUST LANDED
+Dialogue: 0,0:00:03.52,0:00:04.44,Default,,0,0,0,,{\fad(160,120)}IN LONDON,
+Dialogue: 0,0:00:04.42,0:00:05.24,Default,,0,0,0,,{\fad(160,120)}IN APRIL,
+Dialogue: 0,0:00:05.22,0:00:06.17,Default,,0,0,0,,{\fad(160,120)}FIFTEEN THIRTY-SIX.
+Dialogue: 0,0:00:06.96,0:00:07.50,Default,,0,0,0,,{\fad(160,120)}THE KING IS
+Dialogue: 0,0:00:07.48,0:00:08.50,Default,,0,0,0,,{\fad(160,120)}HENRY THE EIGHTH,
+Dialogue: 0,0:00:08.48,0:00:09.04,Default,,0,0,0,,{\fad(160,120)}THE QUEEN IS
+Dialogue: 0,0:00:09.02,0:00:09.80,Default,,0,0,0,,{\fad(160,120)}{\fs70\c&H33DDFF&}ANNE{\r} {\fs70\c&H33DDFF&}BOLEYN,{\r}
+Dialogue: 0,0:00:09.78,0:00:10.26,Default,,0,0,0,,{\fad(160,120)}AND IN ABOUT
+Dialogue: 0,0:00:10.24,0:00:10.80,Default,,0,0,0,,{\fad(160,120)}A MONTH SHE
+Dialogue: 0,0:00:10.78,0:00:11.61,Default,,0,0,0,,{\fad(160,120)}WILL BE {\fs70\c&H33DDFF&}EXECUTED.{\r}
+Dialogue: 0,0:00:12.34,0:00:13.14,Default,,0,0,0,,{\fad(160,120)}NOBODY HERE KNOWS
+Dialogue: 0,0:00:13.12,0:00:13.96,Default,,0,0,0,,{\fad(160,120)}THAT YET,
+Dialogue: 0,0:00:13.94,0:00:14.75,Default,,0,0,0,,{\fad(160,120)}EXCEPT ME.
+Dialogue: 0,0:00:15.10,0:00:15.60,Default,,0,0,0,,{\fad(160,120)}SO LET ME
+Dialogue: 0,0:00:15.58,0:00:16.16,Default,,0,0,0,,{\fad(160,120)}SHOW YOU WHAT
+Dialogue: 0,0:00:16.14,0:00:16.56,Default,,0,0,0,,{\fad(160,120)}A DAY IN
+Dialogue: 0,0:00:16.54,0:00:17.34,Default,,0,0,0,,{\fad(160,120)}THIS CITY ACTUALLY
+Dialogue: 0,0:00:17.32,0:00:18.35,Default,,0,0,0,,{\fad(160,120)}FEELS LIKE.
+Dialogue: 0,0:00:18.70,0:00:19.16,Default,,0,0,0,,{\fad(160,120)}AND THE FIRST
+Dialogue: 0,0:00:19.14,0:00:19.84,Default,,0,0,0,,{\fad(160,120)}THING THAT HITS
+Dialogue: 0,0:00:19.82,0:00:20.36,Default,,0,0,0,,{\fad(160,120)}ME IS THE
+Dialogue: 0,0:00:20.34,0:00:20.81,Default,,0,0,0,,{\fad(160,120)}{\fs70\c&H33DDFF&}SMELL.{\r}
+Dialogue: 0,0:00:21.46,0:00:22.08,Default,,0,0,0,,{\fad(160,120)}WOODSMOKE,
+Dialogue: 0,0:00:22.06,0:00:22.56,Default,,0,0,0,,{\fad(160,120)}MUD,
+Dialogue: 0,0:00:22.54,0:00:23.24,Default,,0,0,0,,{\fad(160,120)}AND SOMETHING I
+Dialogue: 0,0:00:23.22,0:00:23.92,Default,,0,0,0,,{\fad(160,120)}AM CHOOSING NOT
+Dialogue: 0,0:00:23.90,0:00:24.73,Default,,0,0,0,,{\fad(160,120)}TO IDENTIFY.
+Dialogue: 0,0:00:24.98,0:00:25.78,Default,,0,0,0,,{\fad(160,120)}THERE IS AN
+Dialogue: 0,0:00:25.76,0:00:26.68,Default,,0,0,0,,{\fad(160,120)}OPEN GUTTER RUNNING
+Dialogue: 0,0:00:26.66,0:00:27.32,Default,,0,0,0,,{\fad(160,120)}DOWN THE MIDDLE
+Dialogue: 0,0:00:27.30,0:00:28.24,Default,,0,0,0,,{\fad(160,120)}OF THE STREET,
+Dialogue: 0,0:00:28.22,0:00:29.02,Default,,0,0,0,,{\fad(160,120)}AND EVERYTHING GOES
+Dialogue: 0,0:00:29.00,0:00:29.67,Default,,0,0,0,,{\fad(160,120)}IN IT.
+Dialogue: 0,0:00:29.96,0:00:31.06,Default,,0,0,0,,{\fad(160,120)}AROUND {\fs70\c&H33DDFF&}SIXTY{\r} THOUSAND
+Dialogue: 0,0:00:31.04,0:00:32.24,Default,,0,0,0,,{\fad(160,120)}PEOPLE LIVE HERE,
+Dialogue: 0,0:00:32.22,0:00:33.20,Default,,0,0,0,,{\fad(160,120)}SQUEEZED INSIDE THE
+Dialogue: 0,0:00:33.18,0:00:34.17,Default,,0,0,0,,{\fad(160,120)}OLD CITY WALLS.
+Dialogue: 0,0:00:34.64,0:00:35.32,Default,,0,0,0,,{\fad(160,120)}THE UPPER FLOORS
+Dialogue: 0,0:00:35.30,0:00:35.96,Default,,0,0,0,,{\fad(160,120)}OF THE HOUSES
+Dialogue: 0,0:00:35.94,0:00:36.76,Default,,0,0,0,,{\fad(160,120)}LEAN OUT SO
+Dialogue: 0,0:00:36.74,0:00:37.54,Default,,0,0,0,,{\fad(160,120)}FAR THAT NEIGHBOURS
+Dialogue: 0,0:00:37.52,0:00:38.38,Default,,0,0,0,,{\fad(160,120)}COULD ALMOST SHAKE
+Dialogue: 0,0:00:38.36,0:00:39.30,Default,,0,0,0,,{\fad(160,120)}HANDS ACROSS THE
+Dialogue: 0,0:00:39.28,0:00:39.83,Default,,0,0,0,,{\fad(160,120)}STREET.
+Dialogue: 0,0:00:40.20,0:00:40.78,Default,,0,0,0,,{\fad(160,120)}MOST OF THESE
+Dialogue: 0,0:00:40.76,0:00:41.58,Default,,0,0,0,,{\fad(160,120)}HOUSES ARE BUILT
+Dialogue: 0,0:00:41.56,0:00:42.44,Default,,0,0,0,,{\fad(160,120)}OF TIMBER,
+Dialogue: 0,0:00:42.42,0:00:42.96,Default,,0,0,0,,{\fad(160,120)}SO A SINGLE
+Dialogue: 0,0:00:42.94,0:00:43.76,Default,,0,0,0,,{\fad(160,120)}SPARK CAN BE
+Dialogue: 0,0:00:43.74,0:00:44.39,Default,,0,0,0,,{\fad(160,120)}A DISASTER.
+Dialogue: 0,0:00:45.04,0:00:45.66,Default,,0,0,0,,{\fad(160,120)}I ASK FOR
+Dialogue: 0,0:00:45.64,0:00:46.19,Default,,0,0,0,,{\fad(160,120)}WATER.
+Dialogue: 0,0:00:46.98,0:00:47.62,Default,,0,0,0,,{\fad(160,120)}THEY HAND ME
+Dialogue: 0,0:00:47.60,0:00:48.09,Default,,0,0,0,,{\fad(160,120)}{\fs70\c&H33DDFF&}ALE.{\r}
+Dialogue: 0,0:00:48.68,0:00:49.22,Default,,0,0,0,,{\fad(160,120)}WEAK {\fs70\c&H33DDFF&}ALE{\r} IS
+Dialogue: 0,0:00:49.20,0:00:49.90,Default,,0,0,0,,{\fad(160,120)}WHAT MOST PEOPLE
+Dialogue: 0,0:00:49.88,0:00:50.56,Default,,0,0,0,,{\fad(160,120)}DRINK,
+Dialogue: 0,0:00:50.54,0:00:51.14,Default,,0,0,0,,{\fad(160,120)}BECAUSE THE RIVER
+Dialogue: 0,0:00:51.12,0:00:51.92,Default,,0,0,0,,{\fad(160,120)}IS ALSO THE
+Dialogue: 0,0:00:51.90,0:00:52.39,Default,,0,0,0,,{\fad(160,120)}SEWER.
+Dialogue: 0,0:00:52.60,0:00:53.62,Default,,0,0,0,,{\fad(160,120)}BREAKFAST IS BREAD
+Dialogue: 0,0:00:53.60,0:00:54.64,Default,,0,0,0,,{\fad(160,120)}AND {\fs70\c&H33DDFF&}MORE{\r} {\fs70\c&H33DDFF&}ALE,{\r}
+Dialogue: 0,0:00:54.62,0:00:54.94,Default,,0,0,0,,{\fad(160,120)}AND I AM
+Dialogue: 0,0:00:54.92,0:00:55.58,Default,,0,0,0,,{\fad(160,120)}FINE WITH THIS
+Dialogue: 0,0:00:55.56,0:00:56.44,Default,,0,0,0,,{\fad(160,120)}FOR EXACTLY ONE
+Dialogue: 0,0:00:56.42,0:00:56.99,Default,,0,0,0,,{\fad(160,120)}DAY.
+Dialogue: 0,0:00:57.30,0:00:57.86,Default,,0,0,0,,{\fad(160,120)}THEN I HEAD
+Dialogue: 0,0:00:57.84,0:00:58.74,Default,,0,0,0,,{\fad(160,120)}FOR THE RIVER,
+Dialogue: 0,0:00:58.72,0:00:59.42,Default,,0,0,0,,{\fad(160,120)}BECAUSE THE {\fs70\c&H33DDFF&}THAMES{\r}
+Dialogue: 0,0:00:59.40,0:01:00.02,Default,,0,0,0,,{\fad(160,120)}IS THE REAL
+Dialogue: 0,0:01:00.00,0:01:01.11,Default,,0,0,0,,{\fad(160,120)}MAIN ROAD HERE.
+Dialogue: 0,0:01:01.40,0:01:01.96,Default,,0,0,0,,{\fad(160,120)}THERE IS ONLY
+Dialogue: 0,0:01:01.94,0:01:02.86,Default,,0,0,0,,{\fad(160,120)}ONE {\fs70\c&H33DDFF&}BRIDGE{\r} ACROSS
+Dialogue: 0,0:01:02.84,0:01:03.44,Default,,0,0,0,,{\fad(160,120)}IT IN ALL
+Dialogue: 0,0:01:03.42,0:01:04.24,Default,,0,0,0,,{\fad(160,120)}OF LONDON,
+Dialogue: 0,0:01:04.22,0:01:04.70,Default,,0,0,0,,{\fad(160,120)}AND IT WILL
+Dialogue: 0,0:01:04.68,0:01:05.30,Default,,0,0,0,,{\fad(160,120)}STAY THAT WAY
+Dialogue: 0,0:01:05.28,0:01:05.88,Default,,0,0,0,,{\fad(160,120)}FOR {\fs70\c&H33DDFF&}MORE{\r} THAN
+Dialogue: 0,0:01:05.86,0:01:06.89,Default,,0,0,0,,{\fad(160,120)}TWO HUNDRED YEARS.
+Dialogue: 0,0:01:07.30,0:01:08.24,Default,,0,0,0,,{\fad(160,120)}SO EVERYONE ELSE
+Dialogue: 0,0:01:08.22,0:01:09.22,Default,,0,0,0,,{\fad(160,120)}TAKES A {\fs70\c&H33DDFF&}BOAT,{\r}
+Dialogue: 0,0:01:09.20,0:01:09.88,Default,,0,0,0,,{\fad(160,120)}AND THE WATERMEN
+Dialogue: 0,0:01:09.86,0:01:10.80,Default,,0,0,0,,{\fad(160,120)}SHOUT FOR PASSENGERS
+Dialogue: 0,0:01:10.78,0:01:12.09,Default,,0,0,0,,{\fad(160,120)}LIKE TAXI DRIVERS.
+Dialogue: 0,0:01:12.62,0:01:13.10,Default,,0,0,0,,{\fad(160,120)}FOR A FEW
+Dialogue: 0,0:01:13.08,0:01:13.82,Default,,0,0,0,,{\fad(160,120)}PENNIES I GET
+Dialogue: 0,0:01:13.80,0:01:14.47,Default,,0,0,0,,{\fad(160,120)}ROWED ACROSS,
+Dialogue: 0,0:01:14.80,0:01:15.40,Default,,0,0,0,,{\fad(160,120)}AND MY PHONE
+Dialogue: 0,0:01:15.38,0:01:16.44,Default,,0,0,0,,{\fad(160,120)}BATTERY IS ALREADY
+Dialogue: 0,0:01:16.42,0:01:17.52,Default,,0,0,0,,{\fad(160,120)}AT TWELVE PERCENT.
+Dialogue: 0,0:01:17.50,0:01:18.50,Default,,0,0,0,,{\fad(160,120)}THEN I LOOK
+Dialogue: 0,0:01:18.48,0:01:19.02,Default,,0,0,0,,{\fad(160,120)}UP AT LONDON
+Dialogue: 0,0:01:19.00,0:01:19.72,Default,,0,0,0,,{\fad(160,120)}{\fs70\c&H33DDFF&}BRIDGE,{\r}
+Dialogue: 0,0:01:19.70,0:01:20.34,Default,,0,0,0,,{\fad(160,120)}AND MY BRAIN
+Dialogue: 0,0:01:20.32,0:01:21.28,Default,,0,0,0,,{\fad(160,120)}REFUSES TO ACCEPT
+Dialogue: 0,0:01:21.26,0:01:21.89,Default,,0,0,0,,{\fad(160,120)}IT.
+Dialogue: 0,0:01:22.25,0:01:22.84,Default,,0,0,0,,{\fad(160,120)}THERE ARE HOUSES
+Dialogue: 0,0:01:22.82,0:01:23.66,Default,,0,0,0,,{\fad(160,120)}AND SHOPS BUILT
+Dialogue: 0,0:01:23.64,0:01:24.26,Default,,0,0,0,,{\fad(160,120)}RIGHT ON TOP
+Dialogue: 0,0:01:24.24,0:01:24.88,Default,,0,0,0,,{\fad(160,120)}OF IT,
+Dialogue: 0,0:01:24.86,0:01:25.36,Default,,0,0,0,,{\fad(160,120)}WITH A ROAD
+Dialogue: 0,0:01:25.34,0:01:26.53,Default,,0,0,0,,{\fad(160,120)}SQUEEZED IN BETWEEN.
+Dialogue: 0,0:01:27.04,0:01:27.48,Default,,0,0,0,,{\fad(160,120)}IT IS ABOUT
+Dialogue: 0,0:01:27.46,0:01:28.34,Default,,0,0,0,,{\fad(160,120)}NINE HUNDRED FEET
+Dialogue: 0,0:01:28.32,0:01:29.10,Default,,0,0,0,,{\fad(160,120)}LONG,
+Dialogue: 0,0:01:29.08,0:01:29.68,Default,,0,0,0,,{\fad(160,120)}AND ITS NARROW
+Dialogue: 0,0:01:29.66,0:01:30.72,Default,,0,0,0,,{\fad(160,120)}STONE ARCHES MAKE
+Dialogue: 0,0:01:30.70,0:01:31.46,Default,,0,0,0,,{\fad(160,120)}THE WATER RUSH
+Dialogue: 0,0:01:31.44,0:01:32.79,Default,,0,0,0,,{\fad(160,120)}THROUGH LIKE RAPIDS.
+Dialogue: 0,0:01:33.00,0:01:34.06,Default,,0,0,0,,{\fad(160,120)}BOATMEN OFTEN REFUSE
+Dialogue: 0,0:01:34.04,0:01:34.76,Default,,0,0,0,,{\fad(160,120)}TO GO UNDER
+Dialogue: 0,0:01:34.74,0:01:35.24,Default,,0,0,0,,{\fad(160,120)}IT,
+Dialogue: 0,0:01:35.22,0:01:36.20,Default,,0,0,0,,{\fad(160,120)}SO PASSENGERS CLIMB
+Dialogue: 0,0:01:36.18,0:01:36.88,Default,,0,0,0,,{\fad(160,120)}OUT AND WALK
+Dialogue: 0,0:01:36.86,0:01:37.41,Default,,0,0,0,,{\fad(160,120)}AROUND.
+Dialogue: 0,0:01:37.94,0:01:38.74,Default,,0,0,0,,{\fad(160,120)}PEOPLE LIVE AND
+Dialogue: 0,0:01:38.72,0:01:39.22,Default,,0,0,0,,{\fad(160,120)}WORK ON A
+Dialogue: 0,0:01:39.20,0:01:39.71,Default,,0,0,0,,{\fad(160,120)}{\fs70\c&H33DDFF&}BRIDGE.{\r}
+Dialogue: 0,0:01:40.58,0:01:41.22,Default,,0,0,0,,{\fad(160,120)}RENT,
+Dialogue: 0,0:01:41.20,0:01:41.72,Default,,0,0,0,,{\fad(160,120)}BUT MAKE IT
+Dialogue: 0,0:01:41.70,0:01:42.25,Default,,0,0,0,,{\fad(160,120)}TERRIFYING.
+Dialogue: 0,0:01:43.00,0:01:43.44,Default,,0,0,0,,{\fad(160,120)}AT THE SOUTHWARK
+Dialogue: 0,0:01:43.42,0:01:43.76,Default,,0,0,0,,{\fad(160,120)}END,
+Dialogue: 0,0:01:43.74,0:01:44.46,Default,,0,0,0,,{\fad(160,120)}THERE IS A
+Dialogue: 0,0:01:44.44,0:01:45.36,Default,,0,0,0,,{\fad(160,120)}GATEHOUSE WITH {\fs70\c&H33DDFF&}SPIKES{\r}
+Dialogue: 0,0:01:45.34,0:01:46.43,Default,,0,0,0,,{\fad(160,120)}ALONG THE TOP.
+Dialogue: 0,0:01:46.78,0:01:47.36,Default,,0,0,0,,{\fad(160,120)}THAT IS WHERE
+Dialogue: 0,0:01:47.34,0:01:47.90,Default,,0,0,0,,{\fad(160,120)}THE {\fs70\c&H33DDFF&}HEADS{\r} OF
+Dialogue: 0,0:01:47.88,0:01:48.72,Default,,0,0,0,,{\fad(160,120)}TRAITORS ARE DISPLAYED
+Dialogue: 0,0:01:48.70,0:01:49.63,Default,,0,0,0,,{\fad(160,120)}AS A WARNING.
+Dialogue: 0,0:01:50.12,0:01:51.28,Default,,0,0,0,,{\fad(160,120)}JUST LAST YEAR,
+Dialogue: 0,0:01:51.26,0:01:51.66,Default,,0,0,0,,{\fad(160,120)}THE HEAD OF
+Dialogue: 0,0:01:51.64,0:01:52.44,Default,,0,0,0,,{\fad(160,120)}{\fs70\c&H33DDFF&}THOMAS{\r} {\fs70\c&H33DDFF&}MORE{\r} WAS
+Dialogue: 0,0:01:52.42,0:01:53.27,Default,,0,0,0,,{\fad(160,120)}PUT UP THERE.
+Dialogue: 0,0:01:53.62,0:01:54.32,Default,,0,0,0,,{\fad(160,120)}HE REFUSED TO
+Dialogue: 0,0:01:54.30,0:01:55.13,Default,,0,0,0,,{\fad(160,120)}ACCEPT HENRY THE
+Dialogue: 0,0:01:55.11,0:01:55.76,Default,,0,0,0,,{\fad(160,120)}EIGHTH AS THE
+Dialogue: 0,0:01:55.74,0:01:56.16,Default,,0,0,0,,{\fad(160,120)}HEAD OF THE
+Dialogue: 0,0:01:56.14,0:01:56.97,Default,,0,0,0,,{\fad(160,120)}CHURCH OF ENGLAND.
+Dialogue: 0,0:01:57.46,0:01:58.50,Default,,0,0,0,,{\fad(160,120)}LOOKING WEST,
+Dialogue: 0,0:01:58.48,0:01:58.92,Default,,0,0,0,,{\fad(160,120)}I CAN SEE
+Dialogue: 0,0:01:58.90,0:02:00.07,Default,,0,0,0,,{\fad(160,120)}ST PAUL'S CATHEDRAL,
+Dialogue: 0,0:02:00.36,0:02:00.98,Default,,0,0,0,,{\fad(160,120)}WITH A SPIRE
+Dialogue: 0,0:02:00.96,0:02:01.84,Default,,0,0,0,,{\fad(160,120)}TALLER THAN ANYTHING
+Dialogue: 0,0:02:01.82,0:02:02.44,Default,,0,0,0,,{\fad(160,120)}ELSE IN THE
+Dialogue: 0,0:02:02.42,0:02:02.95,Default,,0,0,0,,{\fad(160,120)}CITY.
+Dialogue: 0,0:02:03.28,0:02:04.70,Default,,0,0,0,,{\fad(160,120)}IN TWENTY-FIVE YEARS,
+Dialogue: 0,0:02:04.68,0:02:05.52,Default,,0,0,0,,{\fad(160,120)}{\fs70\c&H33DDFF&}LIGHTNING{\r} WILL DESTROY
+Dialogue: 0,0:02:05.50,0:02:06.10,Default,,0,0,0,,{\fad(160,120)}IT,
+Dialogue: 0,0:02:06.08,0:02:06.78,Default,,0,0,0,,{\fad(160,120)}BUT TODAY IT
+Dialogue: 0,0:02:06.76,0:02:07.99,Default,,0,0,0,,{\fad(160,120)}DOMINATES THE SKYLINE.
+Dialogue: 0,0:02:08.54,0:02:09.78,Default,,0,0,0,,{\fad(160,120)}INSIDE THE WALLS,
+Dialogue: 0,0:02:09.76,0:02:10.52,Default,,0,0,0,,{\fad(160,120)}CHEAPSIDE IS THE
+Dialogue: 0,0:02:10.50,0:02:11.78,Default,,0,0,0,,{\fad(160,120)}GREAT MARKET STREET,
+Dialogue: 0,0:02:11.76,0:02:12.17,Default,,0,0,0,,{\fad(160,120)}LOUD,
+Dialogue: 0,0:02:12.68,0:02:12.98,Default,,0,0,0,,{\fad(160,120)}CROWDED,
+Dialogue: 0,0:02:12.96,0:02:13.50,Default,,0,0,0,,{\fad(160,120)}AND FULL OF
+Dialogue: 0,0:02:13.48,0:02:14.22,Default,,0,0,0,,{\fad(160,120)}GOLDSMITHS.
+Dialogue: 0,0:02:14.20,0:02:15.56,Default,,0,0,0,,{\fad(160,120)}RICH PEOPLE WEAR
+Dialogue: 0,0:02:15.54,0:02:16.43,Default,,0,0,0,,{\fad(160,120)}SILK AND VELVET,
+Dialogue: 0,0:02:16.68,0:02:17.10,Default,,0,0,0,,{\fad(160,120)}AND THE LAW
+Dialogue: 0,0:02:17.08,0:02:17.90,Default,,0,0,0,,{\fad(160,120)}ACTUALLY DECIDES
+Dialogue: 0,0:02:17.88,0:02:18.60,Default,,0,0,0,,{\fad(160,120)}WHO IS ALLOWED
+Dialogue: 0,0:02:18.58,0:02:19.74,Default,,0,0,0,,{\fad(160,120)}TO WEAR WHAT.
+Dialogue: 0,0:02:19.72,0:02:20.49,Default,,0,0,0,,{\fad(160,120)}MEANWHILE,
+Dialogue: 0,0:02:20.74,0:02:21.50,Default,,0,0,0,,{\fad(160,120)}MY OLIVE JACKET
+Dialogue: 0,0:02:21.48,0:02:22.30,Default,,0,0,0,,{\fad(160,120)}AND WHITE {\fs70\c&H33DDFF&}SNEAKERS{\r}
+Dialogue: 0,0:02:22.28,0:02:23.02,Default,,0,0,0,,{\fad(160,120)}ARE GETTING A
+Dialogue: 0,0:02:23.00,0:02:23.85,Default,,0,0,0,,{\fad(160,120)}LOT OF LOOKS.
+Dialogue: 0,0:02:24.20,0:02:25.02,Default,,0,0,0,,{\fad(160,120)}KING HENRY HAS
+Dialogue: 0,0:02:25.00,0:02:25.70,Default,,0,0,0,,{\fad(160,120)}BROKEN WITH THE
+Dialogue: 0,0:02:25.68,0:02:26.28,Default,,0,0,0,,{\fad(160,120)}POPE AND MADE
+Dialogue: 0,0:02:26.26,0:02:27.02,Default,,0,0,0,,{\fad(160,120)}HIMSELF HEAD OF
+Dialogue: 0,0:02:27.00,0:02:27.57,Default,,0,0,0,,{\fad(160,120)}THE CHURCH.
+Dialogue: 0,0:02:28.08,0:02:28.66,Default,,0,0,0,,{\fad(160,120)}AND NOW HE
+Dialogue: 0,0:02:28.64,0:02:29.86,Default,,0,0,0,,{\fad(160,120)}IS CLOSING MONASTERIES
+Dialogue: 0,0:02:29.84,0:02:30.94,Default,,0,0,0,,{\fad(160,120)}ACROSS ENGLAND,
+Dialogue: 0,0:02:30.92,0:02:31.52,Default,,0,0,0,,{\fad(160,120)}WHICH IS CHANGING
+Dialogue: 0,0:02:31.50,0:02:32.65,Default,,0,0,0,,{\fad(160,120)}THE WHOLE COUNTRY.
+Dialogue: 0,0:02:33.04,0:02:33.50,Default,,0,0,0,,{\fad(160,120)}AT THE CENTRE
+Dialogue: 0,0:02:33.48,0:02:34.12,Default,,0,0,0,,{\fad(160,120)}OF ALL THIS
+Dialogue: 0,0:02:34.10,0:02:34.98,Default,,0,0,0,,{\fad(160,120)}IS {\fs70\c&H33DDFF&}ANNE{\r} {\fs70\c&H33DDFF&}BOLEYN,{\r}
+Dialogue: 0,0:02:34.96,0:02:35.54,Default,,0,0,0,,{\fad(160,120)}THE WOMAN HE
+Dialogue: 0,0:02:35.52,0:02:36.28,Default,,0,0,0,,{\fad(160,120)}WAITED YEARS TO
+Dialogue: 0,0:02:36.26,0:02:36.73,Default,,0,0,0,,{\fad(160,120)}MARRY.
+Dialogue: 0,0:02:37.14,0:02:37.68,Default,,0,0,0,,{\fad(160,120)}SHE HAS GIVEN
+Dialogue: 0,0:02:37.66,0:02:38.64,Default,,0,0,0,,{\fad(160,120)}HIM A DAUGHTER,
+Dialogue: 0,0:02:38.62,0:02:39.09,Default,,0,0,0,,{\fad(160,120)}ELIZABETH,
+Dialogue: 0,0:02:39.38,0:02:39.86,Default,,0,0,0,,{\fad(160,120)}WHO WILL ONE
+Dialogue: 0,0:02:39.84,0:02:40.60,Default,,0,0,0,,{\fad(160,120)}DAY RULE FOR
+Dialogue: 0,0:02:40.58,0:02:41.84,Default,,0,0,0,,{\fad(160,120)}FORTY-FOUR YEARS.
+Dialogue: 0,0:02:41.82,0:02:42.54,Default,,0,0,0,,{\fad(160,120)}BUT THE KING
+Dialogue: 0,0:02:42.52,0:02:43.56,Default,,0,0,0,,{\fad(160,120)}WANTS A SON,
+Dialogue: 0,0:02:43.54,0:02:43.92,Default,,0,0,0,,{\fad(160,120)}AND HE IS
+Dialogue: 0,0:02:43.90,0:02:44.79,Default,,0,0,0,,{\fad(160,120)}LOSING PATIENCE.
+Dialogue: 0,0:02:45.40,0:02:46.08,Default,,0,0,0,,{\fad(160,120)}ON THE SECOND
+Dialogue: 0,0:02:46.06,0:02:46.70,Default,,0,0,0,,{\fad(160,120)}OF MAY,
+Dialogue: 0,0:02:46.68,0:02:47.06,Default,,0,0,0,,{\fad(160,120)}{\fs70\c&H33DDFF&}ANNE{\r} WILL BE
+Dialogue: 0,0:02:47.04,0:02:47.57,Default,,0,0,0,,{\fad(160,120)}{\fs70\c&H33DDFF&}ARRESTED.{\r}
+Dialogue: 0,0:02:48.14,0:02:49.58,Default,,0,0,0,,{\fad(160,120)}SEVENTEEN DAYS LATER,
+Dialogue: 0,0:02:49.56,0:02:49.92,Default,,0,0,0,,{\fad(160,120)}SHE WILL BE
+Dialogue: 0,0:02:49.90,0:02:50.80,Default,,0,0,0,,{\fad(160,120)}{\fs70\c&H33DDFF&}EXECUTED{\r} AT THE
+Dialogue: 0,0:02:50.78,0:02:51.75,Default,,0,0,0,,{\fad(160,120)}TOWER OF LONDON.
+Dialogue: 0,0:02:52.18,0:02:52.62,Default,,0,0,0,,{\fad(160,120)}AND THEY WILL
+Dialogue: 0,0:02:52.60,0:02:53.22,Default,,0,0,0,,{\fad(160,120)}NOT USE AN
+Dialogue: 0,0:02:53.20,0:02:53.71,Default,,0,0,0,,{\fad(160,120)}AXE.
+Dialogue: 0,0:02:54.52,0:02:55.12,Default,,0,0,0,,{\fad(160,120)}THE KING WILL
+Dialogue: 0,0:02:55.10,0:02:55.52,Default,,0,0,0,,{\fad(160,120)}BRING IN A
+Dialogue: 0,0:02:55.50,0:02:56.34,Default,,0,0,0,,{\fad(160,120)}SKILLED {\fs70\c&H33DDFF&}SWORDSMAN{\r}
+Dialogue: 0,0:02:56.32,0:02:57.05,Default,,0,0,0,,{\fad(160,120)}FROM FRANCE.
+Dialogue: 0,0:02:57.60,0:02:58.10,Default,,0,0,0,,{\fad(160,120)}THAT IS THE
+Dialogue: 0,0:02:58.08,0:02:58.66,Default,,0,0,0,,{\fad(160,120)}KIND OF YEAR
+Dialogue: 0,0:02:58.64,0:02:59.30,Default,,0,0,0,,{\fad(160,120)}I JUST WALKED
+Dialogue: 0,0:02:59.28,0:02:59.89,Default,,0,0,0,,{\fad(160,120)}INTO.
+Dialogue: 0,0:03:00.22,0:03:00.76,Default,,0,0,0,,{\fad(160,120)}I HAVE BEEN
+Dialogue: 0,0:03:00.74,0:03:01.34,Default,,0,0,0,,{\fad(160,120)}HERE FOR ONE
+Dialogue: 0,0:03:01.32,0:03:01.60,Default,,0,0,0,,{\fad(160,120)}DAY,
+Dialogue: 0,0:03:01.58,0:03:02.46,Default,,0,0,0,,{\fad(160,120)}AND I ALREADY
+Dialogue: 0,0:03:02.44,0:03:03.12,Default,,0,0,0,,{\fad(160,120)}WANT TO KNOW
+Dialogue: 0,0:03:03.10,0:03:03.65,Default,,0,0,0,,{\fad(160,120)}{\fs70\c&H33DDFF&}MORE.{\r}
+Dialogue: 0,0:03:04.04,0:03:04.80,Default,,0,0,0,,{\fad(160,120)}SO TELL ME:
+Dialogue: 0,0:03:04.78,0:03:05.28,Default,,0,0,0,,{\fad(160,120)}WOULD YOU TAKE
+Dialogue: 0,0:03:05.26,0:03:05.96,Default,,0,0,0,,{\fad(160,120)}THE {\fs70\c&H33DDFF&}BRIDGE,{\r}
+Dialogue: 0,0:03:05.94,0:03:06.63,Default,,0,0,0,,{\fad(160,120)}OR THE {\fs70\c&H33DDFF&}BOAT?{\r}
+Dialogue: 0,0:03:07.02,0:03:07.66,Default,,0,0,0,,{\fad(160,120)}FOLLOW,
+Dialogue: 0,0:03:07.64,0:03:08.34,Default,,0,0,0,,{\fad(160,120)}AND NEXT TIME,
+Dialogue: 0,0:03:08.32,0:03:08.96,Default,,0,0,0,,{\fad(160,120)}I AM GOING
+Dialogue: 0,0:03:08.94,0:03:10.03,Default,,0,0,0,,{\fad(160,120)}TO ANCIENT {\fs70\c&H33DDFF&}EGYPT.{\r}
