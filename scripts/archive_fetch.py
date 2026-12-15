@@ -25,7 +25,7 @@ def jget(url):
 def commons(q):
     u = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
         "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": 25, "gsrsearch": q + " filetype:bitmap",
-        "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 3000})
+        "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 4500})
     pages = sorted(((jget(u) or {}).get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata") or {}
@@ -72,13 +72,15 @@ for k, s in enumerate(flat):
             toks = re.findall(r"[a-z]{4,}", q.lower()); must = [m.lower() for m in s.get("must", [])]
             for c in src(q):          # the picture's own text must really be about the subject (a search hit alone is not enough)
                 ok = all(m in c["hay"] for m in must) if must else sum(t in c["hay"] for t in toks) >= max(1, (len(toks) + 1) // 2)
-                if ok: yield c
+                if ok and not any(a.lower() in c["hay"] for a in s.get("avoid", [])): yield c
                 else: print("   off-topic:", c["title"][:60])
     for cand in cands():
         b = http(cand["url"])
         if not b: continue
         try: im = Image.open(io.BytesIO(b)).convert("RGB")
         except Exception: continue
+        if s.get("box"):                                   # [x0, y0, x1, y1] as fractions: leave out margins / captions printed on the picture
+            bw, bh = im.size; x0, y0, x1, y1 = s["box"]; im = im.crop((int(x0 * bw), int(y0 * bh), int(x1 * bw), int(y1 * bh)))
         res = crop(im, s.get("focus"))
         if res is None: print("  skip (too small):", cand["title"][:60]); continue
         if got < want: got += 1; print("  skipped (pick):", cand["title"][:60]); continue

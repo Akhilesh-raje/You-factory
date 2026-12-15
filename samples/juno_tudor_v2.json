@@ -62,6 +62,12 @@
      "tag": "LONDON - 1536",
      "must": [
       "wyngaerde"
+     ],
+     "box": [
+      0,
+      0.02,
+      1,
+      0.8
      ]
     }
    ]
@@ -91,7 +97,13 @@
      "must": [
       "wyngaerde"
      ],
-     "pick": 1
+     "pick": 1,
+     "box": [
+      0,
+      0.02,
+      1,
+      0.8
+     ]
     },
     "a young woman in her mid-twenties with a long dark-brown braid, olive-green utility jacket, white sneakers, small gold hoop earrings, seen from behind sitting in a small wooden rowing boat low on the brown river water, a waterman's oars dipping, far background a soft blur of timber wharves and a church spire, no modern objects"
    ]
@@ -104,26 +116,28 @@
    "shots": [
     {
      "archive": [
-      "Old London Bridge painting",
-      "Claude de Jongh London Bridge",
-      "London Bridge 17th century"
+      "London Bridge (1616) by Claes Van Visscher",
+      "Visscher London Bridge 1616"
      ],
      "source": "commons",
      "tag": "LONDON BRIDGE",
      "must": [
-      "bridge"
+      "visscher"
      ]
     },
     {
      "archive": [
-      "Visscher London Bridge 1616",
-      "Visscher panorama of London 1616"
+      "Hollar Long view of London from Bankside 1647",
+      "Old London Bridge engraving"
      ],
      "source": "commons",
      "tag": "HOUSES ON THE BRIDGE",
-     "pick": 0,
      "must": [
-      "visscher"
+      "london"
+     ],
+     "avoid": [
+      "joli",
+      "capriccio"
      ]
     }
    ]
@@ -145,13 +159,18 @@
     "close-up of white modern sneakers standing on wet dark cobblestones next to a worn brown leather Tudor shoe, background very blurred, daylight, no other details",
     {
      "archive": [
-      "Anne Boleyn portrait",
+      "Anne Boleyn NPG 668",
+      "Anne Boleyn c.1533 portrait National Portrait Gallery",
       "Anne Boleyn"
      ],
      "source": "commons",
      "tag": "ANNE BOLEYN - 1536",
      "must": [
       "boleyn"
+     ],
+     "avoid": [
+      "17th-century unknown",
+      "wga"
      ]
     }
    ]
