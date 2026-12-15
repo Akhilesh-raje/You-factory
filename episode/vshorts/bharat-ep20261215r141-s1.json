@@ -1,0 +1,51 @@
+{
+ "title": "100 साल से जलती / JHARIA की अनबुझी आग",
+ "shortTitle": [
+  "100 साल से जलती",
+  "JHARIA की अनबुझी आग"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r141/burning_mine_near_denniston.jpg",
+   "caption": "100 SAAL KI AAG",
+   "sub": "Denniston, NZ, 2005",
+   "move": "in",
+   "narration": "India mein ek aag hai jo 100 saal se nahi bujhi. Paani bekaar, mitti bekaar. Isne 37 million ton koyla kha liya hai. Aaj bhi 68 fires zameen ke niche jal rahi hain. Poora sach — Polo Hindi par.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "JHARIA, JHARKHAND",
+   "narration": "Ye shehar hai Jharia, Dhanbad, Jharkhand — India ka sabse bada coking coal khazana.",
+   "shots": [],
+   "bg": "images/bharat-ep20261215r141/clinker_in_roadcut.jpg"
+  },
+  {
+   "type": "stat",
+   "value": "400,000",
+   "label": "khatre mein log",
+   "narration": "Aag 1916 mein shuru hui... aur 400,000 log aaj bhi wahi hain.",
+   "shots": [],
+   "bg": "images/bharat-ep20261215r141/dhanbad.jpg"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "title": "पानी से आग लगती / JHARIA का TWIST",
+ "shortTitle": [
+  "पानी से आग लगती",
+  "JHARIA का TWIST"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r141/brandspalte_mit_ausbluehunge.jpg",
+   "caption": "GARAM ZAMEEN",
+   "sub": "Coal fire research",
+   "move": "in",
+   "narration": "Jharia ki aag bujhwane ke liye paani daala? Twist ye hai — bachi hui sookhi coal paani soak karti hai, aur uski garmi se aag dobara jag jaati hai. Re-ignition. Isliye experts kehte hain — utni energy nikaalni padegi jitni aag banati hai. China ne 2004 mein dawa kiya ki 1874 wali aag bujha di... 2008 mein researcher gaya — ab bhi jal rahi thi. Poora video — Polo Hindi par.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261215r141/damodar_dhanbad_bokaro.jpg",
+   "caption": "PAANI PAAS HAI",
+   "sub": "Damodar river, 2011",
+   "move": "left",
+   "narration": "Paani bujhata hai... phir wapas jala deta hai.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China",
+    "Mongolia",
+    "Kazakhstan"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "XINJIANG, 1874 SE",
+   "narration": "China ka dawa... aur asliyat.",
+   "shots": [],
+   "bg": "images/bharat-ep20261215r141/clinker_in_roadcut.jpg"
+  }
+ ]
+}
