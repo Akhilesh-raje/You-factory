@@ -2,8 +2,8 @@
 # GitHub's cron scheduler barely fired on this repo (1 of ~6 factory runs and 1 of ~14 engage runs
 # in 43 h on 11-12 Dec), so this job stays awake for ~5.5 h, checks every 10 minutes what is due,
 # starts it, then starts the next heartbeat before it ends. Public repo = free runner minutes.
-#   - daily-factory: during each video slot (11:00-14:00 and 19:00-22:00 New York) if no factory run
-#     started in the last 2 h. The factory's own gate still enforces the daily cap and slot gap.
+#   - daily-factory: during each video slot (the channel's own windows, config "slots": Polo 07-10 and 19-22 New York,
+#     Polo Hindi 09-12 and 21-24 IST: 12 hours apart) if no slot run (buffer fills don't count) started in the last 2 h. The factory's own gate still enforces the daily cap and slot gap.
 #   - engage: when its last run started more than 3 h ago.
 #   Both for every channel: "main" plus each channels/<name>/config.json with "enabled": true.
 # The cron lines below only (re)start the heartbeat if the chain ever breaks; a second heartbeat
@@ -32,7 +32,7 @@ jobs:
         run: |
           set +e
           last_started() {  # minutes since this channel's newest run of a workflow (9999 if none)
-            t=$(gh run list -R "$R" -w "$1" -L 40 --json createdAt,displayTitle --jq "[.[] | select((.displayTitle | endswith(\"[$2]\")) or (\"$2\" == \"main\" and (.displayTitle | test(\"\\\\[\") | not)))][0].createdAt // empty")
+            t=$(gh run list -R "$R" -w "$1" -L 40 --json createdAt,displayTitle --jq "[.[] | select(.displayTitle | startswith(\"buffer fill\") | not) | select((.displayTitle | endswith(\"[$2]\")) or (\"$2\" == \"main\" and (.displayTitle | test(\"\\\\[\") | not)))][0].createdAt // empty")
             [ -z "$t" ] && { echo 9999; return; }
             echo $(( ( $(date -u +%s) - $(date -u -d "$t" +%s) ) / 60 ))
           }
