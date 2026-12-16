@@ -302,5 +302,13 @@
   "kind": "transient",
   "summary": "The video rendering step failed because Remotion could not load a specific image asset from the local server during chunk 2 rendering (HTTP or network timeout loading `kitlv_88204_unknown_entrance.jpg`).",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49725527665",
+  "date": "2026-12-16 05:39",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "transient",
+  "summary": "Remotion failed to load the image 'xu_ben_streams_and_mountains.jpg' because the local development server could not reach or serve the asset during rendering. Re-running the workflow will resume and resolve the temporary asset loading hiccup.",
+  "action": "re-ran the factory once"
  }
 ]
