@@ -305,10 +305,10 @@
  },
  {
   "run": "49725527665",
-  "date": "2026-12-16 05:39",
+  "date": "2026-12-16 05:40",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
   "kind": "transient",
-  "summary": "Remotion failed to load the image 'xu_ben_streams_and_mountains.jpg' because the local development server could not reach or serve the asset during rendering. Re-running the workflow will resume and resolve the temporary asset loading hiccup.",
+  "summary": "The Remotion render failed because it could not load the image 'xu_ben_streams_and_mountains.jpg' from the local development server during chunk rendering. Re-running the workflow will resume from the failed chunk and typically succeed once the server/asset resolves correctly.",
   "action": "re-ran the factory once"
  }
 ]
