@@ -1,0 +1,48 @@
+{
+ "title": "THE 2013 QUAKE / SHATTERED THE HILLS",
+ "shortTitle": [
+  "THE 2013 QUAKE",
+  "SHATTERED THE HILLS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "At 8:12 a.m. on October 15, 2013, a violent magnitude 7.2 earthquake struck Bohol.",
+   "type": "photo",
+   "src": "images/ep20261216r176/philippine_island_bohol_nara.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261216r176/chocolate_hills_historical_m.jpg",
+   "caption": "Carmen viewing complex",
+   "sub": "National monument",
+   "move": "left",
+   "narration": "The shaking tore right through the Chocolate Hills, collapsing part of a mound and shattering the main viewing deck in Carmen.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "₱200M",
+   "label": "Restoration Funding",
+   "narration": "The Provincial Development Council's Executive Committee proposed 200 million pesos in funding for the repair work to restore the viewing deck and surrounding facilities.",
+   "shots": [],
+   "bg": "images/ep20261216r176/zadar_hr_krupa_canyon_2022_0.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261216r176/chocolate_hills_from_sagbaya.jpg",
+   "caption": "Bohol hill ranges",
+   "sub": "Sagbayan view",
+   "move": "right",
+   "narration": "Discover the wild geology of these fragile mounds on Polo!",
+   "shots": []
+  }
+ ]
+}

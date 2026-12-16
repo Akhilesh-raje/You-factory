@@ -1,0 +1,851 @@
+{
+ "title": "Why Are There 1,776 SYMMETRICAL Hills on Bohol?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/chocolate_hills_bohol_jpg.jpg",
+   "caption": "Bohol Chocolate Hills",
+   "sub": "Bohol, Philippines",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Across Bohol in the Philippines, an area spanning over 50 square kilometers is filled with at least 1,260—and potentially more than 1,776—mounds that jut upward like colossal haystacks. I'm Maya, welcome to Polo—and looking at this landscape honestly feels like staring at an ancient alien construction site.",
+   "shots": [
+    {
+     "cue": "hills",
+     "type": "map",
+     "focus": [
+      "Philippines",
+      "Malaysia",
+      "Indonesia"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BOHOL, PHILIPPINES"
+    },
+    {
+     "cue": "landscape",
+     "type": "image",
+     "src": "images/ep20261216r176/bohol_hills_3_carmen_philipp.jpg",
+     "caption": "Rolling conical mounds",
+     "sub": "Carmen, Bohol",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/chocolate_hills_from_sagbaya.jpg",
+   "caption": "Hills from Sagbayan Peak",
+   "sub": "Sagbayan, Bohol",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "They are so symmetrical that visitors constantly mistake them for man-made monuments. Most stand between 30 and 50 meters tall, though the largest reaches about 120 meters above the flat plains below. They stretch across three main towns: Carmen, Batuan, and Sagbayan.",
+   "shots": [
+    {
+     "cue": "largest",
+     "type": "info",
+     "kind": "bars",
+     "title": "Hill Heights",
+     "sub": "meters",
+     "items": [
+      {
+       "label": "Typical Mounds",
+       "value": 50.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Tallest Mound",
+       "value": 120.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "carmen",
+     "type": "image",
+     "src": "images/ep20261216r176/chocolate_hills_and_tourists.jpg",
+     "caption": "Viewing deck complex",
+     "sub": "Carmen, Bohol",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/bohol_bohol1917.jpg",
+   "caption": "Archival view of mounds",
+   "sub": "Bohol, early 20th century",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Locals call them Mga Bungtod sa Tsokolate in Cebuano. For generations, people wondered how hundreds of identical domes could possibly form without human hands. But when geologists cracked open the rock beneath the grass, they found something that made no sense at all.",
+   "shots": [
+    {
+     "cue": "hundreds",
+     "type": "map",
+     "focus": [
+      "Philippines"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CENTRAL VISAYAS"
+    },
+    {
+     "cue": "cracked",
+     "type": "image",
+     "src": "images/ep20261216r176/geological_exhibit_of_rocks.jpg",
+     "caption": "Sedimentary bedrock",
+     "sub": "Visayas geological survey",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CORAL CEMETERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/diverse_geological_samples_f.jpg",
+   "caption": "Marine limestone rock",
+   "sub": "Geological survey collection",
+   "move": "left",
+   "date": "2 MILLION YEARS AGO",
+   "narration": "Here is the thing nobody tells you: every single one of these hills is an ancient coral reef. The rock inside is marine limestone from the Late Pliocene to Early Pleistocene epochs. That means millions of years ago, this entire inland region was submerged deep under shallow tropical seawater.",
+   "shots": [
+    {
+     "cue": "limestone",
+     "type": "image",
+     "src": "images/ep20261216r176/geological_exhibit_of_earth.jpg",
+     "caption": "Prehistoric seabed strata",
+     "sub": "Earth history archive",
+     "move": "out"
+    },
+    {
+     "cue": "submerged",
+     "type": "map",
+     "focus": [
+      "Philippines",
+      "Indonesia",
+      "Papua New Guinea"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT SHALLOW SEAS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/limestone_eocene_deposit_at.jpg",
+   "caption": "Fossiliferous marine layers",
+   "sub": "Carbonate limestone outcrop",
+   "move": "in",
+   "date": "2 MILLION YEARS AGO",
+   "narration": "Look closely at the exposed rock layers, and you find them packed with marine fossils. Prehistoric corals, sea mollusks, algae, and microscopic single-celled organisms called foraminifera make up the stone. Over countless centuries, their calcium-rich shells settled onto beds of hardened clay.",
+   "shots": [
+    {
+     "cue": "mollusks",
+     "type": "image",
+     "src": "images/ep20261216r176/geological_geode_display_roc.jpg",
+     "caption": "Mineralized fossil structures",
+     "sub": "Rock archive display",
+     "move": "left"
+    },
+    {
+     "cue": "hardened",
+     "type": "image",
+     "src": "images/ep20261216r176/chocolate_hills_historical_m.jpg",
+     "caption": "Carmen bronze plaque",
+     "sub": "Carmen observation complex",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/karst_dent_de_crolle_8.jpg",
+   "caption": "Official Carmen plaque",
+   "move": "in",
+   "sub": "National geological marker",
+   "date": "2 MILLION YEARS AGO",
+   "narration": "A bronze plaque right at the viewing deck in Carmen confirms this exact sequence. It describes the mounds as eroded formations of marine limestone resting on top of impermeable clay. But how does a flat, submerged coral bed turn into thousands of individual mountain cones?",
+   "shots": [
+    {
+     "cue": "marine",
+     "type": "map",
+     "focus": [
+      "Philippines"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BOHOL CORAL UPLIFT"
+    },
+    {
+     "cue": "thousands",
+     "type": "image",
+     "src": "images/ep20261216r176/bohol_hills_3_carmen_philipp.jpg",
+     "caption": "Limestone cone clusters",
+     "sub": "Bohol province",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CARVED BY ACID RAIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Philippines",
+    "Taiwan",
+    "Japan"
+   ],
+   "highlight": [
+    "Philippines"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TECTONIC UPLIFT ZONE",
+   "date": "EARLY PLEISTOCENE",
+   "narration": "The transformation started when massive tectonic forces shoved the ocean floor upward. As the limestone rose out of the Pacific, the brittle rock fractured into a dense grid of vertical cracks. That uplift exposed the fresh limestone to the most relentless sculptor on Earth: tropical rainwater.",
+   "shots": [
+    {
+     "cue": "fractured",
+     "type": "image",
+     "src": "images/ep20261216r176/karstterrainusgs.jpg",
+     "caption": "Fractured karst block diagram",
+     "sub": "USGS geological model",
+     "move": "right"
+    },
+    {
+     "cue": "sculptor",
+     "type": "image",
+     "src": "images/ep20261216r176/karst_dent_de_crolle_8.jpg",
+     "caption": "Dissolving limestone joints",
+     "sub": "Surface karst weathering",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/causse_de_sauveterre_doline.jpg",
+   "caption": "Acid dissolution sinkhole",
+   "sub": "Limestone terrain",
+   "move": "left",
+   "date": "EARLY PLEISTOCENE",
+   "narration": "Normal rain is not just pure water. As raindrops fall through the atmosphere, they absorb carbon dioxide. Then, when the water filters through topsoil, it absorbs even more carbon dioxide produced by soil respiration. This simple chemical reaction creates a weak bath of carbonic acid.",
+   "shots": [
+    {
+     "cue": "respiration",
+     "type": "image",
+     "src": "images/ep20261216r176/source_de_la_loue3_jpg.jpg",
+     "caption": "Subterranean drainage outlet",
+     "sub": "Karst water system",
+     "move": "out"
+    },
+    {
+     "cue": "carbonic",
+     "type": "image",
+     "src": "images/ep20261216r176/carbonate_outcrops_world.jpg",
+     "caption": "Global carbonate deposits",
+     "sub": "Karst distribution map",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/87340_li_river_29881879337.jpg",
+   "caption": "Cockpit karst towers",
+   "sub": "River valley karst system",
+   "move": "in",
+   "date": "EARLY PLEISTOCENE",
+   "narration": "Dense, fractured limestone dissolves rapidly when acidic water washes over it. Rain poured straight down the tectonic fracture lines, widening them into deep channels. Geologists call this cockpit karst. Streams carried away the dissolved calcium carbonate, carving steep bowl-shaped depressions and leaving isolated pillars behind.",
+   "shots": [
+    {
+     "cue": "tectonic",
+     "type": "image",
+     "src": "images/ep20261216r176/karst_landscape_with_irregul.jpg",
+     "caption": "Weathered limestone hills",
+     "sub": "Tropical karst landscape",
+     "move": "left"
+    },
+    {
+     "cue": "pillars",
+     "type": "image",
+     "src": "images/ep20261216r176/puerto_princesa_underground.jpg",
+     "caption": "Limestone cave drainage",
+     "sub": "Palawan karst system",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/chocolate_hills_bohol_jpg.jpg",
+   "caption": "Flat plains between hills",
+   "sub": "Carmen valley floor",
+   "move": "right",
+   "date": "EARLY PLEISTOCENE",
+   "narration": "Once the erosion ate down to the hardened clay bed below, downward dissolution slowed down, and water began flowing horizontally. That created flat plains between the hills, dotted with underground caves and natural springs. But long before scientists proved this, people invented much wilder explanations.",
+   "shots": [
+    {
+     "cue": "plains",
+     "type": "map",
+     "focus": [
+      "Philippines"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BOHOL KARST VALLEY"
+    },
+    {
+     "cue": "wilder",
+     "type": "image",
+     "src": "images/ep20261216r176/butuan_1521.jpg",
+     "caption": "Early regional map",
+     "sub": "Visayas, 1521",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GIANTS AND VOLCANIC MYTHS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/philippine_island_bohol_nara.jpg",
+   "caption": "Bohol landscape survey",
+   "sub": "Archival expedition record",
+   "move": "out",
+   "date": "FOLKLORE TO MODERN S",
+   "narration": "Local folklore explained these bizarre mounds with fantastic legends of giants. One story tells of two giants from the north and south edges of Bohol who got into a hostile, muddy fistfight. They hurled giant lumps of mud at each other until both collapsed and died, leaving the dried mud heaps.",
+   "shots": [
+    {
+     "cue": "hostile",
+     "type": "map",
+     "focus": [
+      "Philippines"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ISLAND OF BOHOL"
+    },
+    {
+     "cue": "collapsed",
+     "type": "image",
+     "src": "images/ep20261216r176/bohol_bohol1917.jpg",
+     "caption": "Distant cone horizon",
+     "sub": "Central Bohol",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/chocolate_hills_from_sagbaya.jpg",
+   "caption": "Conical dome silhouettes",
+   "sub": "Sagbayan municipality",
+   "move": "left",
+   "date": "FOLKLORE TO MODERN S",
+   "narration": "Another tale claims a young, powerful giant named Arogo fell in love with a mortal woman named Aloya. When Aloya grew sick and died, Arogo wept bitterly, and his giant tears dried on the earth to form the conical hills. Children also told tales of giant kids baking mud cakes under coconut shells.",
+   "shots": [
+    {
+     "cue": "wept",
+     "type": "image",
+     "src": "images/ep20261216r176/paisatge_c_rstic_2.jpg",
+     "caption": "Uniform rounded mounds",
+     "move": "in",
+     "sub": "Bohol interior"
+    },
+    {
+     "cue": "baking",
+     "type": "image",
+     "src": "images/ep20261216r176/rubaksa_tufa_plug.jpg",
+     "caption": "Symmetrical cluster",
+     "move": "in",
+     "sub": "Bohol province"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/understanding_negros_island.jpg",
+   "caption": "Geological rock sequences",
+   "sub": "Regional rock exhibit",
+   "move": "in",
+   "date": "FOLKLORE TO MODERN S",
+   "narration": "Even among early travellers, pseudoscientific theories persisted for decades. Some claimed an active volcano exploded cataclysmically, showering the island with limestone blocks, while others blamed sub-oceanic volcanism or massive tidal shifts. But geologists debunked every single one of those claims. There are zero exposed volcanic rocks anywhere in the formation.",
+   "shots": [
+    {
+     "cue": "exploded",
+     "type": "image",
+     "src": "images/ep20261216r176/geological_diversity_of_negr.jpg",
+     "caption": "Sedimentary vs igneous rock",
+     "sub": "Visayas geological survey",
+     "move": "left"
+    },
+    {
+     "cue": "zero",
+     "type": "image",
+     "src": "images/ep20261216r176/geological_exhibit_displayin.jpg",
+     "caption": "Sedimentary limestone specimens",
+     "sub": "Geological display",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CHOCOLATE SEASON",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/zadar_hr_krupa_canyon_2022_0.jpg",
+   "caption": "Green vegetation season",
+   "move": "in",
+   "sub": "Carmen, Bohol",
+   "date": "1988 TO 2024",
+   "narration": "So why are they called the Chocolate Hills? During the wet months, the slopes are covered in thick green vegetation. The hills are blanketed by hardy grass species like Imperata cylindrica and Saccharum spontaneum, alongside wild ferns and flowering plants from the Asteraceae family.",
+   "shots": [
+    {
+     "cue": "blanketed",
+     "type": "image",
+     "src": "images/ep20261216r176/kostivere_karst_area.jpg",
+     "caption": "Grassy hill profiles",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Sagbayan peak view"
+    },
+    {
+     "cue": "asteraceae",
+     "type": "image",
+     "src": "images/ep20261216r176/chocolate_hills_and_tourists.jpg",
+     "caption": "Tourists on viewing deck",
+     "sub": "Government complex, Carmen",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/insurgency_map_of_the_philip.jpg",
+   "caption": "Browning grassy cones",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Central Bohol",
+   "date": "1988 TO 2024",
+   "narration": "When the dry season arrives, that dense carpet of grass dries out completely under the blazing tropical sun. The entire landscape bakes into a uniform, rich chocolate-brown. That sudden seasonal shift turned the hills into Bohol's most famous attraction, featured proudly on the official provincial flag and seal.",
+   "shots": [
+    {
+     "cue": "carpet",
+     "type": "image",
+     "src": "images/ep20261216r176/ph_fil_central_visayas.jpg",
+     "caption": "Dry grass coverage",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Bohol archival photograph"
+    },
+    {
+     "cue": "seal",
+     "type": "map",
+     "focus": [
+      "Philippines"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PROVINCE OF BOHOL"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/chocolate_hills_historical_m.jpg",
+   "caption": "1988 Geological Monument marker",
+   "sub": "Carmen, Bohol",
+   "move": "left",
+   "date": "1988 TO 2024",
+   "narration": "Recognizing their global value, the National Committee on Geological Sciences declared the hills a National Geological Monument on June 18, 1988. In July 1997, President Fidel Ramos signed Proclamation 1037, establishing a natural monument across six municipalities, including Carmen, Batuan, Sagbayan, Bilar, Valencia, and Sierra Bullones.",
+   "shots": [
+    {
+     "cue": "monument",
+     "type": "map",
+     "focus": [
+      "Philippines"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PROTECTED MUNICIPALITIES"
+    },
+    {
+     "cue": "municipalities",
+     "type": "image",
+     "src": "images/ep20261216r176/ph_fil_central_visayas.jpg",
+     "caption": "Central Visayas territory",
+     "sub": "Bohol province location",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/insurgency_map_of_the_philip.jpg",
+   "caption": "Insurgency conflict zones",
+   "sub": "Philippine internal conflict",
+   "move": "in",
+   "fit": "contain",
+   "date": "1988 TO 2024",
+   "narration": "Protection triggered fierce legal and social clashes. Prior to earning recognition as national geological monuments, around 310,455 hectares of these formations were deemed alienable, disposable, or private property, enabling local families to hold actual deeds to the land. When land-use restrictions were imposed, angry farmers felt their ownership rights were being suppressed, sparking armed uprisings by Maoist guerrillas known as the Chocolate Hills Command.",
+   "shots": [
+    {
+     "cue": "restrictions",
+     "type": "image",
+     "src": "images/ep20261216r176/philippines_historical_kkk.jpg",
+     "caption": "Historical conflict marker",
+     "sub": "Philippine national heritage",
+     "move": "left"
+    },
+    {
+     "cue": "guerrillas",
+     "type": "image",
+     "src": "images/ep20261216r176/map_of_the_visayas_islands.jpg",
+     "caption": "Visayas regional map",
+     "sub": "Central archipelago",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FRAGILE GROUND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/central_visayas_region_deleg.jpg",
+   "caption": "Resort development area",
+   "move": "in",
+   "sub": "Bohol tourism site",
+   "date": "2013 TO PRESENT",
+   "narration": "The tension between preservation and profit never disappeared. Small-scale miners continue quarrying the limestone hills for construction materials, while illegal tourism developments ignite national outrage. In March 2024, a controversial resort built right between the hills led to the six-month suspension of 68 local officials.",
+   "shots": [
+    {
+     "cue": "quarrying",
+     "type": "image",
+     "src": "images/ep20261216r176/geological_exhibit_of_rocks.jpg",
+     "caption": "Limestone quarrying material",
+     "sub": "Visayas mineral survey",
+     "move": "in"
+    },
+    {
+     "cue": "suspension",
+     "type": "image",
+     "src": "images/ep20261216r176/supreme_court_of_the_philipp.jpg",
+     "caption": "Legal inquiry oversight",
+     "sub": "Philippine government review",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/augustinians_in_the_philippi.jpg",
+   "caption": "Epicenter near Sagbayan",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Magnitude 7.2 earthquake zone",
+   "date": "2013 TO PRESENT",
+   "narration": "Nature can be equally destructive. At 8:12 in the morning on October 15, 2013, a magnitude 7.2 earthquake struck Bohol, centered near Sagbayan. A massive chunk of one hill collapsed in a landslide, and the government viewing deck in Carmen was totally shattered.",
+   "shots": [
+    {
+     "cue": "earthquake",
+     "type": "map",
+     "focus": [
+      "Philippines"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "2013 M7.2 EPICENTER"
+    },
+    {
+     "cue": "viewing",
+     "type": "image",
+     "src": "images/ep20261216r176/the_most_worshipful_grand_lo.jpg",
+     "caption": "Reconstructed viewing grounds",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Carmen complex"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/embassy_of_the_philippines_t.jpg",
+   "caption": "Heat-scorched terrain",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Carmen municipality",
+   "date": "2013 TO PRESENT",
+   "narration": "Back in October 2018, the executive committee of the Provincial Development Council sought a 200-million-peso budget to overhaul the observation terrace and renovate its surrounding features—including walkways, parking lots, fountains, trellises, stairs, ramps, a dining plaza, museum, event venue, lighting, markers, and gardens. A Carmen brushfire swept across two of these peaks on April 30, 2024, after temperatures in Bohol drove the local heat index up to 41 degrees Celsius. These limestone cones are far more fragile than they look.",
+   "shots": [
+    {
+     "cue": "including",
+     "type": "image",
+     "src": "images/ep20261216r176/ang_chamber_of_commerce_of_t.jpg",
+     "caption": "Restored observation deck",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Carmen, Bohol"
+    },
+    {
+     "cue": "hills",
+     "type": "map",
+     "focus": [
+      "Philippines"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CARMEN GRASS FIRES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/polytechnic_university_of_th.jpg",
+   "caption": "Bohol's 1,776 conical hills",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Central Visayas, Philippines",
+   "date": "2013 TO PRESENT",
+   "narration": "You can spot comparable karst formations scattered throughout the Philippines, including central Cebu and Siquijor, southeastern Leyte, the west shore of Guimaras, Masbate's northwestern point, and across the Bicol region. Would you hike to the top of an uplifted coral cone? I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "ranges",
+     "type": "map",
+     "focus": [
+      "Philippines",
+      "Malaysia",
+      "Indonesia"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PHILIPPINE KARST SYSTEMS"
+    },
+    {
+     "cue": "bicol",
+     "type": "image",
+     "src": "images/ep20261216r176/girl_scouts_of_the_philippin.jpg",
+     "caption": "Cockpit karst formation",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Bohol, Philippines"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE KARST CODE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/zadar_hr_krupa_canyon_2022_0.jpg",
+   "caption": "Dinaric karst terrain",
+   "sub": "Balkan karst region",
+   "move": "right",
+   "date": "1893 TO PRESENT",
+   "narration": "Geologists actually spent centuries figuring out why limestone dissolves into shapes like this. The word karst comes from the Dinaric Alps near Trieste, where rocky plateaus are riddled with caves. Pioneer Jovan Cvijić, known as the father of karst geomorphology, published his work discussing karst regions including his 1893 publication Das Karstphänomen.",
+   "shots": [
+    {
+     "cue": "trieste",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Slovenia",
+      "Croatia"
+     ],
+     "highlight": [
+      "Slovenia",
+      "Croatia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DINARIC ALPS KARST"
+    },
+    {
+     "cue": "cvijić",
+     "type": "image",
+     "src": "images/ep20261216r176/paisatge_c_rstic_2.jpg",
+     "caption": "Limestone karst surface",
+     "sub": "Mediterranean karst study",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/kostivere_karst_area.jpg",
+   "caption": "Thin-bedded carbonate bedrock",
+   "sub": "Dissolving limestone field",
+   "move": "out",
+   "fit": "contain",
+   "date": "1893 TO PRESENT",
+   "narration": "Cvijić discovered that rock composition dictates the final landscape. If bedrock is made of porous chalk, water seeps through everywhere without focusing into fractures, washing away evenly. But dense, thinly bedded marine limestone forces acidic water directly through vertical joints, carving dramatic cockpit hollows.",
+   "shots": [
+    {
+     "cue": "chalk",
+     "type": "image",
+     "src": "images/ep20261216r176/limestone_eocene_deposit_at.jpg",
+     "caption": "Dense marine limestone",
+     "sub": "Carbonate rock stratum",
+     "move": "right"
+    },
+    {
+     "cue": "limestone",
+     "type": "image",
+     "src": "images/ep20261216r176/karstterrainusgs.jpg",
+     "caption": "Fractured dissolution model",
+     "sub": "USGS karst diagram",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PERFECT RECIPE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/source_de_la_loue3_jpg.jpg",
+   "caption": "Subterranean drainage resurgence",
+   "sub": "Karst aquifer system",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "That explains Bohol's bizarre uniformity. The island has moderate to heavy tropical rainfall and an entrenched drainage network. In areas where groundwater sits stagnant, it quickly becomes saturated with dissolved minerals and stops dissolving stone. But Bohol's low water table kept acid water flushing downward.",
+   "shots": [
+    {
+     "cue": "stagnant",
+     "type": "image",
+     "src": "images/ep20261216r176/causse_de_sauveterre_doline.jpg",
+     "caption": "Dissolution sinkhole depression",
+     "sub": "Karst doline formation",
+     "move": "out"
+    },
+    {
+     "cue": "table",
+     "type": "image",
+     "src": "images/ep20261216r176/87340_li_river_29881879337.jpg",
+     "caption": "Entrenched drainage plain",
+     "sub": "Tropical karst valley",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r176/karst_landscape_with_irregul.jpg",
+   "caption": "Weathered cone hills",
+   "sub": "Tropical cockpit karst",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "So how exactly did nature end up shaping at least 1,260—and perhaps more than 1,776—of these striking conical mounds? Because tectonic uplifting fractured the marine limestone into an evenly spaced grid resting on impermeable clay. Every single block dissolved at the exact same pace. Would you visit Bohol during the dry season or the green months? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "impermeable",
+     "type": "image",
+     "src": "images/ep20261216r176/puerto_princesa_underground.jpg",
+     "caption": "Basal cave drainage",
+     "sub": "Philippine karst limestone",
+     "move": "left"
+    },
+    {
+     "cue": "season",
+     "type": "map",
+     "focus": [
+      "Philippines",
+      "Malaysia",
+      "Indonesia"
+     ],
+     "highlight": [
+      "Philippines"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BOHOL CHOCOLATE HILLS"
+    }
+   ]
+  }
+ ]
+}

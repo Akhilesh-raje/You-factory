@@ -1,0 +1,51 @@
+{
+ "title": "TURNING TO / THE 41°C SCORCH",
+ "shortTitle": [
+  "TURNING TO",
+  "THE 41°C SCORCH"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261216r176/bohol_hills_3_carmen_philipp.jpg",
+   "caption": "Green rainy season",
+   "sub": "Carmen, Bohol",
+   "move": "in",
+   "narration": "These bizarre mounds are covered in vibrant green grass for most of the year.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261216r176/chocolate_hills_bohol_jpg.jpg",
+   "caption": "Brown dry season",
+   "sub": "Bohol province",
+   "move": "left",
+   "narration": "When the dry season arrives, species like Imperata cylindrica bake under the sun until the hills turn chocolate-brown.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "41°C",
+   "label": "Peak Heat Index",
+   "narration": "On April 30, 2024, heat indexes reached 41 degrees Celsius, triggering grass fires that burned two of the hills in Carmen.",
+   "shots": [],
+   "bg": "images/ep20261216r176/philippine_island_bohol_nara.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261216r176/chocolate_hills_and_tourists.jpg",
+   "caption": "Viewing deck visitors",
+   "sub": "Carmen, Bohol",
+   "move": "right",
+   "narration": "Head over to Sagbayan to see how nature sculpted the mounds!",
+   "shots": []
+  }
+ ]
+}
