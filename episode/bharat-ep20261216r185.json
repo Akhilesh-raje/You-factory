@@ -1,0 +1,871 @@
+{
+ "title": "Runway Ke Aage PAHAD? Duniya Ka Sabse Khatarnak Airport",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/a_view_of_lukla_airport.jpg",
+   "caption": "लुकला एयरपोर्ट का रनवे",
+   "sub": "लुकला, नेपाल",
+   "move": "in",
+   "date": "2010",
+   "narration": "इमेजिन कीजिए, आप एक छोटे से प्लेन में बैठे हैं और खिड़की से बाहर देखते हैं। सामने कोई खुला आसमान नहीं, बल्कि एक विशाल पहाड़ की दीवार है—जो आपके रनवे के ठीक अंत में खड़ी है।",
+   "shots": [
+    {
+     "cue": "दीवार",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/lukla_airport_2024.jpg",
+     "caption": "रनवे के अंत में पहाड़",
+     "sub": "2024",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Nepal",
+    "India",
+    "China"
+   ],
+   "highlight": [
+    "Nepal"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "नेपाल का दिल",
+   "date": "2010",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—और ये कहानी सुनकर आज मेरे रोंगटे खड़े हो गए। हम बात कर रहे हैं नेपाल के तेनजिंग-हिलेरी एयरपोर्ट की, जिसे दुनिया का सबसे खतरनाक एयरपोर्ट कहा जाता है।",
+   "shots": [
+    {
+     "cue": "खतरनाक",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/do_228_tara_air.jpg",
+     "caption": "तारा एयर का प्लेन",
+     "sub": "लुकला",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/aviacionavion.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "2010",
+   "narration": "20 साल से ज्यादा समय तक इसे 'मोस्ट डेंजरस एयरपोर्ट' का खिताब मिला रहा। लेकिन सवाल ये है कि किसी ने इसे ऐसी जगह बनाया ही क्यों, जहाँ मौत और लैंडिंग के बीच सिर्फ कुछ मीटर का फासला है?",
+   "shots": [
+    {
+     "cue": "सवाल",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/solukhumbu_nepal_panoramio_5.jpg",
+     "caption": "ऊँचे पहाड़ों के बीच",
+     "sub": "सोलुखुम्बु",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FARMER'S NO",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/sherpa.jpg",
+   "caption": "शेरपा परिवार",
+   "sub": "1964",
+   "move": "out",
+   "date": "1964",
+   "narration": "कहानी शुरू होती है 1964 में, माउंट एवरेस्ट फतह करने वाले सर एडमंड हिलेरी के साथ। हिलेरी यहाँ के शेरपाओं की मदद करना चाहते थे और इसके लिए उन्हें एक एयरपोर्ट की जरूरत थी।",
+   "shots": [
+    {
+     "cue": "हिलेरी",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/everest_nuptse_khumbu_glacie.jpg",
+     "caption": "माउंट एवरेस्ट",
+     "sub": "नेपाल",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/dole_terraces_khumbu_nepal.jpg",
+   "caption": "नेपाल के खेत",
+   "sub": "खुम्बू वैली",
+   "move": "in",
+   "date": "1964",
+   "narration": "शुरुआत में हिलेरी इसे पास की समतल उपजाऊ जमीन पर बनाना चाहते थे। लेकिन वहाँ एक बड़ी समस्या आ गई—स्थानीय किसानों ने अपनी उपजाऊ जमीन देने से साफ मना कर दिया।",
+   "shots": [
+    {
+     "cue": "मना",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/namche_bazaar_nepal.jpg",
+     "caption": "नामचे बाज़ार",
+     "sub": "3,440 मीटर",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Land Purchase Cost",
+   "items": [
+    {
+     "label": "1964 Price",
+     "value": "$2,650",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Modern Value",
+     "value": "Priceless",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1964",
+   "narration": "अब हिलेरी के पास कोई और रास्ता नहीं था। उन्होंने शेरपाओं से करीब 2,650 डॉलर में वो जमीन खरीदी जो आज का लुकला एयरपोर्ट है। लेकिन एक छोटी सी दिक्कत थी।",
+   "shots": [
+    {
+     "cue": "दिक्कत",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/solukhumbu_nepal_panoramio_2.jpg",
+     "caption": "पहाड़ी इलाका",
+     "sub": "सोलुखुम्बु",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/solukhumbu_nepal_panoramio_4.jpg",
+   "caption": "ढलान वाली जमीन",
+   "sub": "नेपाल",
+   "move": "in",
+   "date": "1964",
+   "narration": "ये जमीन बिल्कुल भी समतल नहीं थी, बल्कि एक तेज ढलान पर थी। और इस ढलान को रनवे में बदलने का तरीका इतना अजीब था कि आप यकीन नहीं करेंगे।",
+   "shots": [
+    {
+     "cue": "अजीब",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/solukhumbu_nepal_panoramio_3.jpg",
+     "caption": "पहाड़ों का नज़ारा",
+     "sub": "सोलुखुम्बु",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIQUOR DANCE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/dole_boulders_in_the_mountai.jpg",
+   "caption": "पहाड़ी पत्थर",
+   "sub": "लुकला के पास",
+   "move": "out",
+   "date": "1964",
+   "narration": "उस वक्त यहाँ कोई बड़ी मशीनें या बुलडोजर नहीं पहुँच सकते थे। हिलेरी रनवे की मिट्टी की मजबूती से खुश नहीं थे, उन्हें डर था कि प्लेन धंस जाएगा।",
+   "shots": [
+    {
+     "cue": "मशीनें",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/terrain_weight_and_size_does.jpg",
+     "caption": "सामान ले जाते शेरपा",
+     "sub": "डिंगबोचे",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/younger_generations_of_sherp.jpg",
+   "caption": "शेरपा संस्कृति",
+   "sub": "परंपरागत वेशभूषा",
+   "move": "in",
+   "date": "1964",
+   "narration": "तब उन्होंने एक कमाल का आइडिया निकाला। उन्होंने स्थानीय शेरपाओं के लिए खूब सारी शराब खरीदी और उनसे कहा कि वे इस जमीन पर एक खास डांस करें।",
+   "shots": [
+    {
+     "cue": "डांस",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/luza_machhermo_sherpa_boy_ne.jpg",
+     "caption": "शेरपा लड़का",
+     "sub": "नेपाल",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/weight_and_size_doesn_t_matt.jpg",
+   "caption": "शेरपाओं की मेहनत",
+   "sub": "हिमालय",
+   "move": "out",
+   "date": "1964",
+   "narration": "सैकड़ों शेरपाओं ने घंटों तक अपने पैरों से उस जमीन को कूटा और दबाया। उनके इस 'फुट-स्टॉम्पिंग' डांस ने मिट्टी को इतना सख्त बना दिया कि उस पर प्लेन उतर सकें।",
+   "shots": [
+    {
+     "cue": "सख्त",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/tengboche_sherpa_family_nepa.jpg",
+     "caption": "शेरपा परिवार",
+     "sub": "तेंगबोचे",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/namche_bazaar_stove_in_the_k.jpg",
+   "caption": "शेरपा किचन",
+   "sub": "नामचे बाज़ार",
+   "move": "in",
+   "date": "1964",
+   "narration": "सोचिए, दुनिया के सबसे मशहूर एयरपोर्ट्स में से एक की नींव शराब और डांस पर टिकी है। लेकिन असली चुनौती तो अब शुरू होने वाली थी—फिजिक्स और मैथ की चुनौती।",
+   "shots": [
+    {
+     "cue": "मैथ",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/namche_bazaar_from_above_nep.jpg",
+     "caption": "ऊँचाई से नज़ारा",
+     "sub": "नेपाल",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE 11.7% GRADIENT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Runway Length Comparison",
+   "sub": "Meters",
+   "items": [
+    {
+     "label": "Lukla",
+     "value": 527.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Major Airport",
+     "value": 3500.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2001",
+   "narration": "2001 में इस रनवे को पक्का किया गया। इसकी लंबाई सिर्फ 527 मीटर है। अगर तुलना करें, तो दिल्ली या मुंबई जैसे एयरपोर्ट्स के रनवे 3,000 से 4,000 मीटर लंबे होते हैं।",
+   "shots": [
+    {
+     "cue": "लंबाई",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/a_view_of_lukla_airport.jpg",
+     "caption": "छोटा रनवे",
+     "sub": "लुकला",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/lukla_tenzing_hillary_airpor.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2001",
+   "narration": "लेकिन सबसे अजीब बात है इसका 11.7% का ढलान। ये ढलान कोई गलती नहीं थी, बल्कि जानबूझकर बनाई गई थी। क्यों? ताकि उतरते समय प्लेन को जल्दी रुकने में मदद मिले।",
+   "shots": [
+    {
+     "cue": "मदद",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/do_228_tara_air.jpg",
+     "caption": "लैंडिंग की तैयारी",
+     "sub": "तारा एयर",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/lukla_airport_2024.jpg",
+   "caption": "ढलान वाला रनवे",
+   "sub": "2024",
+   "move": "out",
+   "fit": "contain",
+   "date": "2001",
+   "narration": "जब प्लेन ऊपर की तरफ चढ़ते हुए लैंड करता है, तो ग्रेविटी उसे रोकने में मदद करती है। और टेक-ऑफ के समय, प्लेन नीचे की तरफ दौड़ता है ताकि उसे जल्दी स्पीड मिल सके।",
+   "shots": [
+    {
+     "cue": "स्पीड",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/simrik_air_beech1900_flight.jpg",
+     "caption": "ऊँचाई से उड़ान",
+     "sub": "21,000 फीट",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/sagarmatha_national_park_gor.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2001",
+   "narration": "पर यहाँ एक बहुत ही डरावना नियम है—'No Go-Around'। आम तौर पर अगर पायलट को लगे कि लैंडिंग सही नहीं हो रही, तो वो प्लेन को फिर से ऊपर उड़ा लेता है। यहाँ वो मुमकिन नहीं है।",
+   "shots": [
+    {
+     "cue": "मुमकिन",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/hunku_nup_panoramio.jpg",
+     "caption": "चारों तरफ पहाड़",
+     "sub": "नेपाल",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/amphu_lapsta_pass_mt_barunse.jpg",
+   "caption": "खतरनाक इलाके",
+   "sub": "अम्फु लापस्ता",
+   "move": "out",
+   "date": "2001",
+   "narration": "रनवे के एक तरफ गहरी खाई है और दूसरी तरफ ऊँचा पहाड़। एक बार आपने लैंडिंग शुरू कर दी, तो आपको उतरना ही होगा। पीछे मुड़ने का कोई चांस नहीं है।",
+   "shots": [
+    {
+     "cue": "चांस",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/amphu_lapsta_pass_everest_lh.jpg",
+     "caption": "बर्फ और पहाड़",
+     "sub": "एवरेस्ट रीजन",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WEATHER TRAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/rammechap_airport_everest_ba.jpg",
+   "caption": "रामेछाप एयरपोर्ट",
+   "sub": "नेपाल",
+   "move": "in",
+   "date": "2024",
+   "narration": "अगर रनवे काफी नहीं था, तो यहाँ का मौसम किसी विलेन से कम नहीं है। काठमांडू में धूप खिली हो सकती है, लेकिन लुकला में अचानक बादल और कोहरा छा जाता है।",
+   "shots": [
+    {
+     "cue": "कोहरा",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/machermo_kyajo_ri_mountains.jpg",
+     "caption": "बादलों में घिरे पहाड़",
+     "sub": "माछेरमो",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/pink_salt_150723_z_md562_004.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2024",
+   "narration": "विजिबिलिटी इतनी जल्दी गिरती है कि एयरपोर्ट को तुरंत बंद करना पड़ता है। मानसून के दौरान तो आधे से ज्यादा फ्लाइट्स कैंसिल हो जाती हैं।",
+   "shots": [
+    {
+     "cue": "कैंसिल",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/solukhumbu_nepal_panoramio_5.jpg",
+     "caption": "खराब मौसम",
+     "sub": "सोलुखुम्बु",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/dole_khumbu_kangtega_and_tha.jpg",
+   "caption": "कांगतेगा पीक",
+   "sub": "हवाओं का रास्ता",
+   "move": "in",
+   "date": "2024",
+   "narration": "हवा का रुख भी यहाँ अजीब है। सुबह हवा उत्तर-पूर्व से चलती है, लेकिन सूरज चढ़ते ही वो दक्षिण-पश्चिम से आने लगती है। ये 'क्रॉसविंड्स' छोटे जहाजों को खिलौने की तरह हिला देती हैं।",
+   "shots": [
+    {
+     "cue": "हिला",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/khumbu_valley_mountains_of_n.jpg",
+     "caption": "खुम्बू वैली",
+     "sub": "बर्फबारी",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/sagarmatha_national_park_gor.jpg",
+   "caption": "सगरमाथा नेशनल पार्क",
+   "sub": "नेपाल",
+   "move": "out",
+   "date": "2024",
+   "narration": "यही वजह है कि नेपाल की सिविल एविएशन अथॉरिटी ने यहाँ लैंड करने के लिए बहुत सख्त नियम रखे हैं। हर कोई यहाँ प्लेन नहीं ला सकता।",
+   "shots": [
+    {
+     "cue": "नियम",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/namche_bazaar_facing_kongde.jpg",
+     "caption": "नामचे बाज़ार का नज़ारा",
+     "sub": "2021",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ELITE PILOTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Pilot Requirements",
+   "sub": "Minimums",
+   "items": [
+    {
+     "label": "STOL Missions",
+     "value": 100.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Lukla Training",
+     "value": 10.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "यहाँ लैंड करने के लिए एक पायलट को कम से कम 100 शॉर्ट-टेकऑफ मिशन पूरे करने होते हैं। साथ ही, नेपाल के पहाड़ों में एक साल का अनुभव और एक सर्टिफाइड इंस्ट्रक्टर के साथ 10 लैंडिंग जरूरी हैं।",
+   "shots": [
+    {
+     "cue": "जरूरी",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/aviacionavion.jpg",
+     "caption": "पायलट की ट्रेनिंग",
+     "sub": "सांकेतिक चित्र",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/lukla_tenzing_hillary_airpor.jpg",
+   "caption": "हादसे की याद",
+   "sub": "मेमोरियल",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "लेकिन इतनी सावधानी के बाद भी एक्सीडेंट्स हुए हैं। 2008 में येति एयरलाइंस का एक प्लेन लैंडिंग के वक्त क्रैश हो गया था, जिसमें 18 लोगों की जान चली गई थी।",
+   "shots": [
+    {
+     "cue": "लैंडिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/douglas_c_47_pan_am_1944_482.jpg",
+     "caption": "पुराना एयरक्राफ्ट",
+     "sub": "1944 मॉडल",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/dole_khumbu_nepal.jpg",
+   "caption": "खतरनाक रनवे",
+   "move": "in",
+   "sub": "नेपाल",
+   "date": "MODERN DAY",
+   "narration": "2019 में एक और भयानक हादसा हुआ जब एक प्लेन टेक-ऑफ के वक्त रनवे से फिसल गया और पास खड़े हेलिकॉप्टर्स से जा टकराया। इसमें तीन लोगों की मौत हो गई।",
+   "shots": [
+    {
+     "cue": "मौत",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/pangboche_sherpa_senior_woma.jpg",
+     "caption": "स्थानीय निवासी",
+     "sub": "पांगबोचे",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY IT STAYS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/terrain_weight_and_size_does.jpg",
+   "caption": "सड़क विहीन इलाका",
+   "sub": "नेपाल",
+   "move": "out",
+   "date": "2024",
+   "narration": "इतने खतरों के बाद भी ये एयरपोर्ट बंद क्यों नहीं होता? क्योंकि इस पूरे इलाके में कोई सड़क नहीं है। सारा सामान, यहाँ तक कि घर बनाने का सीमेंट भी, इन्हीं छोटे जहाजों से आता है।",
+   "shots": [
+    {
+     "cue": "सड़क",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/namche_bazaar_shopping_stree.jpg",
+     "caption": "नामचे की गलियाँ",
+     "sub": "नेपाल",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Nepal"
+   ],
+   "highlight": [
+    "Nepal"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "लुकला: एवरेस्ट का द्वार",
+   "date": "2024",
+   "narration": "ये एयरपोर्ट माउंट एवरेस्ट जाने वालों के लिए 'गेटवे' है। हिलेरी और तेनजिंग नोर्गे के सम्मान में 2008 में इसका नाम बदला गया था।",
+   "shots": [
+    {
+     "cue": "तेनजिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/everest_nuptse_khumbu_glacie.jpg",
+     "caption": "हिमालय की चोटियाँ",
+     "sub": "एवरेस्ट",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/dole_khumbu_autumn_flora_nep.jpg",
+   "caption": "पहाड़ी रास्ते",
+   "sub": "नेपाल",
+   "move": "out",
+   "date": "2024",
+   "narration": "तो क्या आप कभी इस लगभग 11.7% ढलान वाले रनवे पर उतरना चाहेंगे? या फिर पैदल चलने का लंबा रास्ता चुनेंगे? मुझे कमेंट्स में बताइए।",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/dole_khumbu_nepal.jpg",
+     "caption": "डोले विलेज",
+     "sub": "नेपाल",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/dole_kitchen_khumbu_nepal.jpg",
+   "caption": "लुकला एयरपोर्ट",
+   "move": "in",
+   "sub": "नेपाल",
+   "date": "2024",
+   "narration": "मैं हूँ मीरा, ये था Polo Hindi। ऐसी ही और कहानियों के लिए सब्सक्राइब करें, और मिलते हैं अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "मैप",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/luza_machhermo_sherpa_nepal.jpg",
+     "caption": "फिर मिलेंगे",
+     "move": "in",
+     "sub": "Polo Hindi"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MOUNTAIN'S PULSE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/weight_and_size_doesn_t_matt.jpg",
+   "caption": "सामान ढोते शेरपा",
+   "sub": "हिमालय",
+   "move": "out",
+   "date": "2024",
+   "narration": "लुकला का ये छोटा सा रनवे सिर्फ एक रास्ता नहीं, बल्कि इस पूरे हिमालयी इलाके की धड़कन है। सोचिए, यहाँ रहने वाले लोगों के लिए बिस्किट के छोटे पैकेट से लेकर घर बनाने का भारी सीमेंट और कंस्ट्रक्शन का सामान, सब कुछ आसमान से ही उतरता है।",
+   "shots": [
+    {
+     "cue": "आसमान",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/simrik_air_beech1900_flight.jpg",
+     "caption": "हवाई रसद",
+     "sub": "21,000 फीट",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/luza_machhermo_sherpa_nepal.jpg",
+   "caption": "सड़क विहीन गाँव",
+   "sub": "लुज़ा, नेपाल",
+   "move": "in",
+   "date": "2024",
+   "narration": "क्योंकि इस पूरे रीजन में आज भी कोई पक्की सड़क मौजूद ही नहीं है। सुबह के वक्त यहाँ का नज़ारा किसी बिज़ी बस स्टैंड जैसा होता है, जहाँ वक्त की बहुत कीमत है। उत्तर-पूर्व से आने वाली ठंडी हवाओं के बीच, छोटे जहाजों की लाइन लगी होती है।",
+   "shots": [
+    {
+     "cue": "लाइन",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/rammechap_airport_everest_ba.jpg",
+     "caption": "व्यस्त एयरपोर्ट",
+     "sub": "नेपाल",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/namche_bazaar_mountains_nepa.jpg",
+   "caption": "पायलट की ट्रेनिंग",
+   "move": "in",
+   "sub": "STOL मिशन",
+   "date": "2024",
+   "narration": "यहाँ 'ट्विन ऑटर', 'डोर्नियर 228' और 'लेट एल-410' जैसे जहाज़ एक के बाद एक लैंड करते हैं। पायलटों की पूरी कोशिश होती है कि वे 'टर्नअराउंड टाइम' को कम से कम रखें, यानी सामान उतारें और तुरंत वापस उड़ान भरें।",
+   "shots": [
+    {
+     "cue": "उड़ान",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/sherpa.jpg",
+     "caption": "डोर्नियर 228",
+     "move": "out",
+     "sub": "लुकला"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/dole_khumbu_kangtega_and_tha.jpg",
+   "caption": "हवाओं का रास्ता",
+   "sub": "कांगतेगा पीक",
+   "move": "in",
+   "date": "2024",
+   "narration": "उन्हें पता है कि पहाड़ों में सूरज की रोशनी के साथ ही खतरा भी तेज़ी से बढ़ता है। जैसे-जैसे दोपहर करीब आती है, पहाड़ों की गर्मी हवा का रुख पूरी तरह बदल देती है। ये तेज़ दक्षिण-पश्चिमी हवाएँ छोटे जहाजों के लिए खतरनाक 'क्रॉसविंड्स' पैदा करती हैं।",
+   "shots": [
+    {
+     "cue": "गर्मी",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/machermo_kyajo_ri_mountains.jpg",
+     "caption": "बदलते बादल",
+     "sub": "माछेरमो",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/namche_bazaar_nepal.jpg",
+   "caption": "",
+   "move": "out",
+   "fit": "contain",
+   "date": "2024",
+   "narration": "अगर विज़िबिलिटी ज़रा भी कम हुई, तो एयरपोर्ट को 'विज़ुअल फ़्लाइट रूल्स' के तहत तुरंत बंद कर दिया जाता है। मानसून के दौरान तो नज़ारा और भी अनिश्चित होता है, जब कोहरे की वजह से 50% फ़्लाइट्स कैंसिल करनी पड़ती हैं।",
+   "shots": [
+    {
+     "cue": "कोहरे",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/khumbu_valley_mountains_of_n.jpg",
+     "caption": "धुंध में डूबी घाटी",
+     "sub": "खुम्बू वैली",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/namche_bazaar_mountains_nepa.jpg",
+   "caption": "बादलों का इंतज़ार",
+   "sub": "नामचे बाज़ार",
+   "move": "in",
+   "date": "2024",
+   "narration": "हज़ारों टूरिस्ट यहाँ दिनों-दिन फंसे रह जाते हैं, इंतज़ार करते हुए कि कब मौसम खुलेगा। लेकिन क्या इतनी पाबंदियों और सुरक्षा के घेरे के बाद भी ये जगह वाकई सुरक्षित है?",
+   "shots": [
+    {
+     "cue": "सुरक्षित",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/pink_salt_150723_z_md562_004.jpg",
+     "caption": "खतरनाक लैंडिंग",
+     "move": "out",
+     "sub": "सोलुखुम्बु"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PRICE OF THE PEAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/solukhumbu_nepal_panoramio_2.jpg",
+   "caption": "सुरक्षित फेंसिंग",
+   "sub": "लुकला एयरपोर्ट",
+   "move": "out",
+   "date": "2008-2024",
+   "narration": "खतरे को देखते हुए, यहाँ की सुरक्षा का जिम्मा नेपाल की आर्म्ड पुलिस फ़ोर्स, सिविल पुलिस और नेपाली आर्मी संभालती है। वे 24 घंटे इस फेंस के अंदर पहरा देते हैं ताकि सुरक्षा में कोई चूक न हो।",
+   "shots": [
+    {
+     "cue": "आर्मी",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/solukhumbu_nepal_panoramio_4.jpg",
+     "caption": "पहाड़ी निगरानी",
+     "sub": "नेपाल",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/younger_generations_of_sherp.jpg",
+   "caption": "एयरपोर्ट का विस्तार",
+   "move": "out",
+   "sub": "2024",
+   "date": "2008-2024",
+   "narration": "2018 में यहाँ के टर्मिनल और रनवे को बड़ा करने की एक बड़ी योजना पब्लिश की गई थी। जुलाई 2021 तक यहाँ पाँच नए हेलीपैड्स बनाने का काम भी पूरा करने का लक्ष्य था ताकि बढ़ते ट्रैफिक को संभाला जा सके।",
+   "shots": [
+    {
+     "cue": "लक्ष्य",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/hunku_nup_panoramio.jpg",
+     "caption": "नया टर्मिनल एरिया",
+     "move": "out",
+     "sub": "लुकला"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/amphu_lapsta_pass_mt_barunse.jpg",
+   "caption": "हिलेरी और शेरपा",
+   "move": "out",
+   "sub": "1964",
+   "date": "2008-2024",
+   "narration": "एडमंड हिलेरी ने जब 1964 में स्थानीय शेरपाओं की मदद से इसे बनाया था, तब उन्होंने शायद ही सोचा था कि ये दुनिया का सबसे चर्चित एयरपोर्ट बन जाएगा। जनवरी 2008 में नेपाल सरकार ने इसे एक नया नाम देने का फैसला किया।",
+   "shots": [
+    {
+     "cue": "फैसला",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/dole_kitchen_khumbu_nepal.jpg",
+     "caption": "स्थानीय जीवन",
+     "sub": "नेपाल",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/solukhumbu_nepal_panoramio_3.jpg",
+   "caption": "तेनजिंग-हिलेरी मेमोरियल",
+   "move": "out",
+   "sub": "2008",
+   "date": "2008-2024",
+   "narration": "मंत्री पृथ्वी सुब्बा गुरुंग के प्रस्ताव और कोइराला कैबिनेट की मंज़ूरी के बाद, 10 फरवरी 2008 को इसे 'तेनजिंग-हिलेरी एयरपोर्ट' का आधिकारिक नाम मिला। ये नाम उन दो महानायकों के सम्मान में है जिन्होंने एवरेस्ट की चोटी को पहली बार छुआ था।",
+   "shots": [
+    {
+     "cue": "सम्मान",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/amphu_lapsta_pass_everest_lh.jpg",
+     "caption": "माउंट एवरेस्ट",
+     "move": "out",
+     "sub": "8,848 मीटर"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/namche_bazaar_facing_kongde.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "2008-2024",
+   "narration": "यहाँ का 11.7% ढलान और रनवे के अंत में खड़ी वो विशाल दीवार आज भी दुनिया के सबसे मंझे हुए पायलटों की सबसे बड़ी परीक्षा लेती है। ये एयरपोर्ट हमें याद दिलाता है कि कुदरत के अपने नियम होते हैं जिन्हें इंसान की तकनीक भी नहीं बदल सकती।",
+   "shots": [
+    {
+     "cue": "दीवार",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/douglas_c_47_pan_am_1944_482.jpg",
+     "caption": "रनवे का अंत",
+     "move": "out",
+     "sub": "सोलुखुम्बु"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/dole_khumbu_autumn_flora_nep.jpg",
+   "caption": "पैदल रास्ते",
+   "move": "out",
+   "sub": "डोले विलेज",
+   "date": "2008-2024",
+   "narration": "तो, क्या आप इस 'मोस्ट एक्सट्रीम' रनवे पर लैंड करने का रिस्क लेंगे? या फिर आप हफ़्तों तक पहाड़ों में पैदल चलना पसंद करेंगे? कमेंट्स में हमें अपनी राय ज़रूर बताइए।",
+   "shots": [
+    {
+     "cue": "पसंद",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/dole_terraces_khumbu_nepal.jpg",
+     "caption": "हिमालयी ट्रेक",
+     "move": "out",
+     "sub": "नेपाल"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r185/dole_boulders_in_the_mountai.jpg",
+   "caption": "सगरमाथा नेशनल पार्क",
+   "move": "out",
+   "sub": "नेपाल",
+   "date": "2008-2024",
+   "narration": "मैं हूँ मीरा, ये था Polo Hindi। ऐसी ही और कहानियों के लिए सब्सक्राइब करें। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "सब्सक्राइब",
+     "type": "image",
+     "src": "images/bharat-ep20261216r185/luza_machhermo_sherpa_boy_ne.jpg",
+     "caption": "Polo Hindi",
+     "move": "out",
+     "sub": "फिर मिलेंगे"
+    }
+   ]
+  }
+ ]
+}

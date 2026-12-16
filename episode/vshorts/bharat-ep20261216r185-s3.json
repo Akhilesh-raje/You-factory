@@ -1,0 +1,41 @@
+{
+ "title": "12% KA SLOPE / DHALAN WALA AIRPORT",
+ "shortTitle": [
+  "12% KA SLOPE",
+  "DHALAN WALA AIRPORT"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "लुकला एयरपोर्ट का रनवे बिल्कुल सीधा नहीं है, इसमें 11.7% की ढलान है।",
+   "type": "photo",
+   "src": "images/bharat-ep20261216r185/douglas_c_47_pan_am_1944_482.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261216r185/a_view_of_lukla_airport.jpg",
+   "caption": "ढलान वाला रनवे",
+   "sub": "नेपाल",
+   "move": "left",
+   "narration": "ये ढलान जानबूझकर बनाई गई है ताकि उतरते समय प्लेन को जल्दी रुकने में मदद मिले और टेक-ऑफ के वक्त स्पीड मिल सके।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261216r185/simrik_air_beech1900_flight.jpg",
+   "caption": "पहाड़ों के बीच",
+   "sub": "नेपाल",
+   "move": "out",
+   "old": true,
+   "narration": "इतने छोटे रनवे पर ग्रेविटी ही पायलट की सबसे बड़ी दोस्त है। और कहानियों के लिए Polo Hindi देखें।",
+   "shots": []
+  }
+ ]
+}
