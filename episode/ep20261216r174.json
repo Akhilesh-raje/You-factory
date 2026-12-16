@@ -1,0 +1,1078 @@
+{
+ "title": "Why Did Costa Rica's CAPITAL Move 4 Times in One Year?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica"
+   ],
+   "highlight": [
+    "Costa Rica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COSTA RICA 1823",
+   "date": "1823",
+   "narration": "Political figure Gregorio José Ramírez shifted the seat of government to larger San José back in 1823. Four moves. One new country. I'm Maya, welcome to Polo — and honestly, this one blew my mind. Imagine the government packing its desks, then unpacking, then packing again. Why would it keep leaving?",
+   "shots": [
+    {
+     "cue": "capital",
+     "type": "image",
+     "src": "images/ep20261216r174/downtown_san_jos_city_costa.jpg",
+     "caption": "Downtown San José today",
+     "sub": "Costa Rica",
+     "move": "left"
+    },
+    {
+     "cue": "government",
+     "type": "image",
+     "src": "images/ep20261216r174/girls_with_costa_rica_flags.jpg",
+     "caption": "Flag march celebration",
+     "sub": "Independence Day",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica",
+    "Mexico"
+   ],
+   "highlight": [
+    "Mexico",
+    "Costa Rica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EMPIRE OR REPUBLIC",
+   "date": "1823",
+   "narration": "The answer is not one decision. It is a fight between cities that hated each other's future. One city wanted an empire. The other wanted a republic. Because Cartago wanted to join the Mexican Empire under Iturbide while San José and Alajuela favored republicanism, Republican leader Gregorio José Ramírez relocated the capital to the larger city of San José in 1823. So who moved first — and why?",
+   "shots": [
+    {
+     "cue": "empire",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MEXICAN EMPIRE PATH"
+    },
+    {
+     "cue": "republic",
+     "type": "image",
+     "src": "images/ep20261216r174/d_a_de_la_independencia_1_aa.jpg",
+     "caption": "Independence Day march",
+     "sub": "Costa Rica",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/oldchurchcartagocostarica.jpg",
+   "caption": "Old cathedral in Cartago",
+   "sub": "Cartago, Costa Rica",
+   "move": "out",
+   "date": "1823",
+   "narration": "Start with the old capital, Cartago. Between 1574 and 1824, it functioned as the main administrative hub for Costa Rica. Then look at its rival, San José. Younger. San José became the capital of Costa Rica in 1823. And suddenly richer. How did a place with no city government at first steal the crown?",
+   "shots": [
+    {
+     "cue": "cartago",
+     "type": "image",
+     "src": "images/ep20261216r174/bas_lica_de_nuestra_se_ora_d.jpg",
+     "caption": "Basilica in Cartago",
+     "sub": "Cartago",
+     "move": "right"
+    },
+    {
+     "cue": "josé",
+     "type": "image",
+     "src": "images/ep20261216r174/san_jose_costa_rica_nissan.jpg",
+     "caption": "San José street scene",
+     "sub": "San José",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica",
+    "Mexico"
+   ],
+   "highlight": [
+    "Costa Rica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TWO FUTURES CLASH",
+   "date": "1823",
+   "narration": "Here is the thing nobody tells you. This was not about buildings. It was about which future Costa Rica would join after independence. Stay with old Cartago and its empire idea? Or jump to San José and its republic idea? The map explains both.",
+   "shots": [
+    {
+     "cue": "independence",
+     "type": "image",
+     "src": "images/ep20261216r174/independence_day_costa_rica.jpg",
+     "caption": "Independence Day flags",
+     "sub": "Costa Rica",
+     "move": "out"
+    },
+    {
+     "cue": "empire",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EMPIRE IDEA"
+    },
+    {
+     "cue": "republic",
+     "type": "image",
+     "src": "images/ep20261216r174/girls_with_costa_rica_flags.jpg",
+     "caption": "Girls with flags",
+     "sub": "Costa Rica",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE OLD NOBLE CITY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/oldchurchcartagocostarica.jpg",
+   "caption": "Historic Cartago church",
+   "sub": "Cartago",
+   "move": "left",
+   "date": "1563",
+   "narration": "Cartago was first. Really first. Spanish founder Juan Vasquez de Coronado established it in 1563. That made it Costa Rica's first successful settlement. Not a rough camp that vanished. A real city that stuck. But how did one city dominate for so long?",
+   "shots": [
+    {
+     "cue": "coronado",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FOUNDED 1563"
+    },
+    {
+     "cue": "successful",
+     "type": "image",
+     "src": "images/ep20261216r174/basilica_virgen_de_los_angel.jpg",
+     "caption": "Our Lady of Angels Basilica",
+     "sub": "Cartago",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/interior_of_the_cathedral_in.jpg",
+   "caption": "Cathedral interior Cartago",
+   "sub": "Cartago",
+   "move": "in",
+   "date": "1563",
+   "narration": "In 1565, King Philip II of Spain granted Cartago a coat of arms. That was only two years after founding. Think about that speed. Spain was officially stamping this place as important. So what title came almost 250 years later?",
+   "shots": [
+    {
+     "cue": "philip",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SPANISH CROWN"
+    },
+    {
+     "cue": "arms",
+     "type": "image",
+     "src": "images/ep20261216r174/techo_de_la_bas_lica_de_nues.jpg",
+     "caption": "Basilica dome interior",
+     "sub": "Cartago",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/bas_lica_de_nuestra_se_ora_d.jpg",
+   "caption": "Basilica of Los Ángeles",
+   "sub": "Cartago",
+   "move": "right",
+   "date": "1563",
+   "narration": "In 1814, Spain's Cortes gave Cartago the title Muy Noble y Muy Leal. Very Noble and Very Loyal. That is not just decoration. That is a city branding itself as faithful. Loyal to whom, though — and loyal to what future?",
+   "shots": [
+    {
+     "cue": "cortes",
+     "type": "image",
+     "src": "images/ep20261216r174/federal_republic_of_central.jpg",
+     "caption": "Central America coin",
+     "sub": "1835",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "loyal",
+     "type": "image",
+     "src": "images/ep20261216r174/basilica_of_our_lady_of_the.jpg",
+     "caption": "Our Lady Basilica Cartago",
+     "sub": "Cartago",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica"
+   ],
+   "highlight": [
+    "Costa Rica"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IRAZÚ VOLCANO BASE",
+   "date": "1563",
+   "narration": "Cartago also sat high. About 1,435 meters above sea level. At the base of the Irazú Volcano. Beautiful place to live, yes. Dangerous place to build a capital, also yes. And in 1822, that danger stopped being theory. What happened?",
+   "shots": [
+    {
+     "cue": "volcano",
+     "type": "image",
+     "src": "images/ep20261216r174/bas_lica_de_los_ngeles_area.jpg",
+     "caption": "Basilica from helicopter",
+     "sub": "Cartago aerial",
+     "move": "right"
+    },
+    {
+     "cue": "1822",
+     "type": "image",
+     "src": "images/ep20261216r174/dec2023_nuestra_se_ora_de_la.jpg",
+     "caption": "Historic church building",
+     "sub": "Costa Rica",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE UPSTART CITY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/downtown_san_jos_city_costa.jpg",
+   "caption": "Downtown San José skyscrapers",
+   "sub": "San José",
+   "move": "left",
+   "date": "1736",
+   "narration": "Now meet San José. It did not even exist when Cartago got its coat of arms. San José was founded in 1736. Established via Cabildo de León instructions in 1736, San José saw its resident count grow across the 1700s via organized colonial layout. And it started humbly, with a chapel ordered near a place called La Boca del Monte.",
+   "shots": [
+    {
+     "cue": "1736",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FOUNDED 1736"
+    },
+    {
+     "cue": "chapel",
+     "type": "image",
+     "src": "images/ep20261216r174/iglesia_de_san_jos_de_orosi.jpg",
+     "caption": "Church of San José Orosi",
+     "sub": "Costa Rica",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/alhambrasjo.jpg",
+   "caption": "Historic Alhambra building",
+   "sub": "San José",
+   "move": "in",
+   "fit": "contain",
+   "date": "1736",
+   "narration": "That chapel was finished a year later. That year St. Because Saint Joseph was selected as the local church protector, the settlement took on that title. Joseph was chosen as the parish patron. That is where the name San José comes from. Saint Joseph. Simple, right? But here is the twist. San José still had no city government.",
+   "shots": [
+    {
+     "cue": "patron",
+     "type": "image",
+     "src": "images/ep20261216r174/dec2023_nuestra_se_ora_de_la.jpg",
+     "caption": "Old colonial church",
+     "sub": "Costa Rica",
+     "move": "left"
+    },
+    {
+     "cue": "government",
+     "type": "image",
+     "src": "images/ep20261216r174/cuartel_bellavista_este.jpg",
+     "caption": "National Museum building",
+     "sub": "San José",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica"
+   ],
+   "highlight": [
+    "Costa Rica"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NO CITY GOVERNMENT",
+   "date": "1736",
+   "narration": "San José lacked an official establishment decree, setting it apart from Cartago. So it lacked a city government. Imagine being a growing town with no official city government at all. How long did that strange situation last? Longer than you would guess.",
+   "shots": [
+    {
+     "cue": "decree",
+     "type": "image",
+     "src": "images/ep20261216r174/san_jose_costa_rica_nissan.jpg",
+     "caption": "San José city street",
+     "sub": "San José",
+     "move": "in"
+    },
+    {
+     "cue": "government",
+     "type": "image",
+     "src": "images/ep20261216r174/museo_nacional_de_costa_rica.jpg",
+     "caption": "National Museum San José",
+     "sub": "San José",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/national_theatre_of_costa_ri.jpg",
+   "caption": "National Theatre San José",
+   "sub": "San José",
+   "move": "out",
+   "date": "1736",
+   "narration": "Finally, in 1812, the Constitution of Cádiz gave San José its first city government. Then on 18 October 1813, it was first defined as a city. Progress, right? Wait. In 1814, Ferdinand VII of Spain annulled it all. The title vanished. Gone.",
+   "shots": [
+    {
+     "cue": "cádiz",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CONSTITUTION 1812"
+    },
+    {
+     "cue": "annulled",
+     "type": "image",
+     "src": "images/ep20261216r174/d_a_de_la_independencia_3_aa.jpg",
+     "caption": "Independence Day celebration",
+     "sub": "Costa Rica",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TOBACCO MONEY CHANGES EVERYTHING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/san_jose_costa_rica_soda_lib.jpg",
+   "caption": "San José sweet shop",
+   "sub": "San José",
+   "move": "left",
+   "date": "1782",
+   "narration": "So how did this late, government-less town overtake Cartago? Money. In 1782, San José got a Tobacco Factory. Tobacco plantations brought in capital. Better access to water helped too. Slowly, San José stopped looking like the smaller rival. It started looking bigger.",
+   "shots": [
+    {
+     "cue": "money",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TOBACCO FACTORY 1782"
+    },
+    {
+     "cue": "tobacco",
+     "type": "image",
+     "src": "images/ep20261216r174/milestone_in_costa_rica.jpg",
+     "caption": "Milestone San José road",
+     "sub": "Costa Rica",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica"
+   ],
+   "highlight": [
+    "Costa Rica"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ECONOMICALLY SURPASS RIVALS",
+   "date": "1782",
+   "narration": "The research puts it plainly. The accumulation of capital from tobacco allowed San José to economically surpass neighboring provinces. Read that again. Surpass. The upstart was now out-earning the old noble city. Wealth generated by tobacco farming enabled the area to outpace nearby regions financially.",
+   "shots": [
+    {
+     "cue": "surpass",
+     "type": "image",
+     "src": "images/ep20261216r174/san_jose_costa_rica_soda_lib.jpg",
+     "caption": "Local San José shop",
+     "sub": "San José",
+     "move": "left"
+    },
+    {
+     "cue": "brought",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MONEY BECOMES POWER"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica"
+   ],
+   "highlight": [
+    "Costa Rica"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CENTRAL VALLEY CITIES",
+   "date": "1782",
+   "narration": "Geography helped both cities stay rivals. Geographically, San José occupies the middle of the nation within the western portion of the Central Valley. Cartago, Alajuela and Heredia are close neighbors there. Close enough to trade. Close enough to argue. Close enough to fight over the capital.",
+   "shots": [
+    {
+     "cue": "central",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CENTRAL VALLEY"
+    },
+    {
+     "cue": "heredia",
+     "type": "image",
+     "src": "images/ep20261216r174/milestone_in_costa_rica.jpg",
+     "caption": "Road milestone Costa Rica",
+     "sub": "San José to La Fortuna",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/alhambrasjo.jpg",
+   "caption": "Historic building San José",
+   "sub": "San José",
+   "move": "out",
+   "fit": "contain",
+   "date": "1782",
+   "narration": "Until Republican boss Gregorio José Ramírez transferred government headquarters to larger San José in 1823, it functioned as the initial capital. Cartago had been capital since 1574. San José had only just got its city title back in 1820. One city had centuries of status. The other had size, money, and momentum. Which one would win?",
+   "shots": [
+    {
+     "cue": "1574",
+     "type": "image",
+     "src": "images/ep20261216r174/interior_of_the_cathedral_in.jpg",
+     "caption": "Cartago cathedral interior",
+     "sub": "Cartago",
+     "move": "right"
+    },
+    {
+     "cue": "1820",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TITLE RESTORED 1820"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EMPIRE OR REPUBLIC",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica",
+    "Mexico"
+   ],
+   "highlight": [
+    "Costa Rica",
+    "Mexico"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NEWLY INDEPENDENT",
+   "date": "1823",
+   "narration": "Then independence changed everything. Costa Rica was newly independent. And suddenly the big question was not just who ruled. It was where Costa Rica belonged. Join a nearby empire? Or stay a republic? Cartago and San José picked opposite answers.",
+   "shots": [
+    {
+     "cue": "suddenly",
+     "type": "image",
+     "src": "images/ep20261216r174/independence_day_costa_rica.jpg",
+     "caption": "Independence Day Costa Rica",
+     "sub": "Costa Rica",
+     "move": "out"
+    },
+    {
+     "cue": "empire",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ITURBIDE'S EMPIRE"
+    },
+    {
+     "cue": "republic",
+     "type": "image",
+     "src": "images/ep20261216r174/d_a_de_la_independencia_1_aa.jpg",
+     "caption": "September independence march",
+     "sub": "Costa Rica",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mexico",
+    "Costa Rica"
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CARTAGO CHOSE EMPIRE",
+   "date": "1823",
+   "narration": "Cartago wanted to unite the newly independent province to Iturbide's Mexican Empire. That is the research wording, and it is clear. Cartago chose empire. San José chose the opposite. With Alajuela, San José supported a Republican system. Two cities. Two futures.",
+   "shots": [
+    {
+     "cue": "mexican",
+     "type": "map",
+     "focus": [
+      "Mexico"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MEXICAN EMPIRE"
+    },
+    {
+     "cue": "republican",
+     "type": "image",
+     "src": "images/ep20261216r174/d_a_de_la_independencia_3_aa.jpg",
+     "caption": "Independence Day flags march",
+     "sub": "Costa Rica",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/cuartel_bellavista_este.jpg",
+   "caption": "Bellavista barracks museum",
+   "sub": "San José",
+   "move": "in",
+   "date": "1823",
+   "narration": "Wait — that means the capital fight was really a country fight. If Cartago won, Costa Rica leans toward Iturbide's Mexican Empire. If San José and Alajuela won, Costa Rica stays Republican. Same small Central Valley. Completely different destiny. And both sides claimed they were right.",
+   "shots": [
+    {
+     "cue": "mexican",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EMPIRE PATH"
+    },
+    {
+     "cue": "republican",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "REPUBLIC PATH"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/iglesia_de_san_jos_de_orosi.jpg",
+   "caption": "San José de Orosi church",
+   "sub": "Costa Rica",
+   "move": "right",
+   "fit": "contain",
+   "date": "1823",
+   "narration": "Major seismic events in 1822, 1841, and 1910 caused heavy destruction throughout the urban area. Cartago had been severely damaged in 1822. So the old capital was weakened physically, just as the political fight peaked. A damaged capital. A richer rival. A republic versus an empire. Something had to move. Who moved it?",
+   "shots": [
+    {
+     "cue": "earthquake",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EARTHQUAKE 1822"
+    },
+    {
+     "cue": "political",
+     "type": "image",
+     "src": "images/ep20261216r174/techo_de_la_bas_lica_de_nues.jpg",
+     "caption": "Basilica dome detail",
+     "sub": "Cartago",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RAMÍREZ MAKES THE MOVE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/museo_nacional_de_costa_rica.jpg",
+   "caption": "Museum in San José",
+   "sub": "Costa Rica",
+   "move": "out",
+   "date": "1823",
+   "narration": "Republican figurehead Gregorio José Ramírez relocated the seat of government to expansive San José during 1823. Read that carefully. Bigger city. Not Cartago. San José. The republican side did not just win an argument. It moved the seat of power itself. And that move is why the capital kept bouncing.",
+   "shots": [
+    {
+     "cue": "ramírez",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAMÍREZ MOVES CAPITAL"
+    },
+    {
+     "cue": "bigger",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BIGGER CITY SAN JOSÉ"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica"
+   ],
+   "highlight": [
+    "Costa Rica"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FOUR MOVES 1823",
+   "date": "1823",
+   "narration": "But moving once did not settle it. That is how you get four moves in a single year. The title of capital became a prize both futures wanted. Empire supporters in Cartago. Republican supporters in San José and Alajuela. Neither side accepted losing quietly. The government kept relocating because control kept flipping.",
+   "shots": [
+    {
+     "cue": "capital",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CAPITAL AS PRIZE"
+    },
+    {
+     "cue": "empire",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EMPIRE SUPPORTERS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/national_theatre_of_costa_ri.jpg",
+   "caption": "National Theatre Costa Rica",
+   "sub": "San José",
+   "move": "in",
+   "date": "1823",
+   "narration": "San José officially assumed the role of Costa Rican capital during the year 1823. It meant the government physically left one rival city and showed up in another. In a tiny Central Valley, that was a public signal. We are in charge here now. Or are we? Every move told the other city it had lost — for now.",
+   "shots": [
+    {
+     "cue": "government",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GOVERNMENT RELOCATES"
+    },
+    {
+     "cue": "signal",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUBLIC SIGNAL SENT"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica",
+    "Mexico"
+   ],
+   "highlight": [
+    "Costa Rica"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1823 TURNING POINT",
+   "date": "1823",
+   "narration": "Historians still argue about the exact back-and-forth, because sources differ on the order. But the core fact is clear in the research. Cartago wanted empire. San José and Alajuela wanted republic. And in 1823, San José became the capital. That is the real payoff. So why did it stick this time?",
+   "shots": [
+    {
+     "cue": "clear",
+     "type": "image",
+     "src": "images/ep20261216r174/federal_republic_of_central.jpg",
+     "caption": "Old Central American coin",
+     "sub": "1835",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "empire",
+     "type": "map",
+     "focus": [
+      "Mexico"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EMPIRE IDEA LOSES"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY SAN JOSÉ STAYED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica"
+   ],
+   "highlight": [
+    "Costa Rica"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SAN JOSÉ GROWS",
+   "date": "TODAY",
+   "narration": "San José stuck for reasons built over decades. It was bigger. Its tobacco money had let it economically surpass neighboring provinces. Its water access had improved. And it had finally regained its city title in 1820, just three years before 1823. Cartago had the history. San José had the momentum.",
+   "shots": [
+    {
+     "cue": "tobacco",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TOBACCO CAPITAL GROWS"
+    },
+    {
+     "cue": "surpass",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SURPASSING OLD RIVALS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/bas_lica_de_los_ngeles_area.jpg",
+   "caption": "Basilica aerial view",
+   "sub": "Cartago",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "Today San José is Costa Rica's capital and largest city. It is located right in the nation's heart, specifically inside the western section of the Central Valley. Together with Alajuela, Heredia and Cartago, it forms a Greater Metropolitan Area of over 2 million people. The old rivals now share one giant metro area.",
+   "shots": [
+    {
+     "cue": "largest",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LARGEST CITY TODAY"
+    },
+    {
+     "cue": "central",
+     "type": "image",
+     "src": "images/ep20261216r174/basilica_of_our_lady_of_the.jpg",
+     "caption": "Basilica of Our Lady",
+     "sub": "Cartago",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/embassy_of_costa_rica.jpg",
+   "caption": "Costa Rica embassy building",
+   "sub": "Washington DC",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "San José has been Costa Rica's capital three times in its history. Three times. During 1823, San José officially took over as the capital of Costa Rica. When looking at founding dates, San José ranks among the newest capital cities across Latin America. Young city, huge job. Founded in 1736, it beat a city founded in 1563.",
+   "shots": [
+    {
+     "cue": "three",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CAPITAL THREE TIMES"
+    },
+    {
+     "cue": "youngest",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "YOUNGEST CAPITAL CITY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r174/independence_centenary_games.jpg",
+   "caption": "Independence centenary games",
+   "sub": "Costa Rica",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "So why four moves in one year? Because two neighboring cities chose opposite futures — empire for Cartago, republic for San José and Alajuela — and neither would quit. I'm Maya, this was Polo. Functioning as the original Costa Rican capital until 1823, it lost that status when Gregorio José Ramírez shifted the government seat to the larger city of San José. Tell me in the comments, subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "empire",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Mexico",
+      "Costa Rica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EMPIRE VS REPUBLIC"
+    }
+   ]
+  }
+ ]
+}
