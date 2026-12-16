@@ -2,24 +2,22 @@
  "channel": "Polo",
  "handle": "@PoloHistory",
  "contact_email": "CHANGE-ME@example.com",
- "niche": "The odd, specific questions curious people end up googling at 2 a.m. about history, geography, peoples and beliefs - answered with animated maps and real archival photos. Not generic 'history of X' overviews: every video is ONE surprising question with a satisfying answer (how were camels trained for war? what did Alexander's men think when they first saw elephants? why does a tribe still refuse all contact? why did a religion split the way it did?). Every continent and era, for a global English-speaking audience.",
+ "niche": "The questions curious people around the world actually search for, answered with animated maps and real photos: strange and little-known animals, wild places and natural wonders, living traditions and why they exist, odd borders and tiny countries, the story behind this week's headline in wildlife, science, culture or exploration - and, now and then, history. ONE specific, surprising question per video with a satisfying answer, never a generic overview. Every continent; every video a different kind of video from the one before.",
  "seed_ideas": [
-  "How were camels trained to fight in ancient wars?",
-  "What did Alexander's soldiers think the first time they saw war elephants?",
-  "Why were ancient Indian kingdoms so powerful - and why didn't it last?",
-  "Why does the Sentinelese tribe still refuse all contact with the world?",
-  "Why did Christianity split into Catholic and Orthodox?",
-  "Why do the Amish still reject modern technology?",
-  "Why did the Romans never conquer Germany?",
-  "How did Vikings navigate without a compass?",
+  "What animal is the saola, and why have scientists almost never seen one?",
+  "Why do bar-headed geese fly over Mount Everest?",
+  "Why is the Dead Sea so salty that nobody sinks?",
+  "How do the Bajau people dive 60 metres on a single breath?",
   "Why is there a country inside another country (Lesotho)?",
-  "Why did the Maya abandon their greatest cities?",
-  "How did a few hundred Spaniards topple the Inca Empire?",
+  "Why does Iceland have no mosquitoes?",
+  "What is the Svalbard seed vault actually protecting?",
   "Why do Parsis leave their dead to vultures?",
-  "Why did Japan close itself off for 200 years?",
+  "Why does the Sentinelese tribe refuse all contact with the world?",
+  "How did Vikings navigate without a compass?",
   "Why is Bolivia's capital split between two cities?",
-  "How did ancient Egyptians move 2-ton blocks without wheels?",
-  "Why did the Mongols turn back from Europe?"
+  "Why do flamingos stand on one leg - and why are they pink?",
+  "What is the Great Green Wall that Africa is planting across the Sahara?",
+  "Why did Japan close itself off for 200 years?"
  ],
  "audience_tz": "America/New_York",
  "publish_hour_local": 10,
@@ -65,5 +63,143 @@
   "voice": "af_heart",
   "personality": "warm, curious and a little playful; genuinely amazed by history and shows it; talks to the viewer like a smart friend, never like a textbook"
  },
- "ig_handle": "@polo.geo"
+ "ig_handle": "@polo.geo",
+ "slots": [
+  [
+   7,
+   10
+  ],
+  [
+   19,
+   22
+  ]
+ ],
+ "news_feeds": [
+  "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
+  "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en",
+  "https://news.google.com/rss/search?q=wildlife+OR+species+OR+expedition+OR+discovery+OR+heritage+OR+festival&hl=en-US&gl=US&ceid=US:en"
+ ],
+ "lanes": {
+  "min_gap": 2,
+  "list": [
+   {
+    "id": "animal",
+    "label": "Animals",
+    "weight": 2.2,
+    "scope": "world",
+    "brief": "A specific ANIMAL question people really search: 'what animal is this?', how it survives, why it behaves so oddly, how it got somewhere, a famous animal in history or culture. One animal or animal group, a surprising answer. Use a range map plus real photos."
+   },
+   {
+    "id": "curiosity",
+    "label": "Curiosity",
+    "weight": 1.6,
+    "scope": "world",
+    "trending": true,
+    "brief": "The 'I always wondered' questions the world googles: why is a place the way it is, why is something the colour/size/temperature it is, what is the biggest/oldest/deepest/only..., why do some places have no night or no rain. A concrete, surprising question with a clear answer."
+   },
+   {
+    "id": "nature",
+    "label": "Nature & Earth",
+    "weight": 1.6,
+    "scope": "world",
+    "brief": "A natural wonder or phenomenon: a volcano, desert, river, lake, glacier, cave, island, reef, storm or earthquake - and the odd thing that makes it special (a lake that turns pink, a river that flows backwards, a forest that is one organism)."
+   },
+   {
+    "id": "people",
+    "label": "People & traditions",
+    "weight": 1.6,
+    "scope": "world",
+    "brief": "A living tradition, festival, food, craft, language or way of life, and WHY it exists - told with respect and curiosity, never mocking. Not ruins or battles: people as they live today."
+   },
+   {
+    "id": "places",
+    "label": "Odd places",
+    "weight": 1.0,
+    "scope": "world",
+    "brief": "Odd borders, enclaves, tiny countries, strange capitals, islands, cities built in impossible spots, towns that vanished - the geography puzzle behind a place on the map. Not castles or forts."
+   },
+   {
+    "id": "history",
+    "label": "History question",
+    "weight": 1.0,
+    "scope": "world",
+    "brief": "One history question with a hook: a first encounter between cultures, an invention, a trade route, a disaster, a mystery that was solved. NOT about castles, forts, palaces, temples or ruins."
+   },
+   {
+    "id": "news",
+    "label": "Behind the headline",
+    "weight": 1.4,
+    "scope": null,
+    "news": true,
+    "trending": true,
+    "brief": "The story behind something in the news right now, anywhere in the world, in wildlife, environment, science, exploration, culture, heritage or a major opening/discovery. Explain the background, not the breaking event."
+   }
+  ],
+  "scopes": {
+   "world": [
+    "Sub-Saharan Africa",
+    "North Africa & the Sahara",
+    "Western Europe",
+    "Eastern Europe & the Balkans",
+    "Northern Europe & the Arctic",
+    "the Middle East",
+    "Central Asia & Siberia",
+    "East Asia",
+    "Southeast Asia",
+    "South Asia",
+    "North America",
+    "Central America & the Caribbean",
+    "South America",
+    "Australia & the Pacific islands",
+    "Antarctica & the open ocean"
+   ]
+  },
+  "avoid": [
+   {
+    "words": [
+     "castle",
+     "fort",
+     "fortress",
+     "citadel",
+     "stronghold"
+    ],
+    "cooldown": 12
+   },
+   {
+    "words": [
+     "temple",
+     "palace",
+     "monastery",
+     "ruins",
+     "cathedral"
+    ],
+    "cooldown": 8
+   },
+   {
+    "words": [
+     "sri lanka",
+     "sigiriya",
+     "lanka",
+     "ram setu",
+     "adam's bridge"
+    ],
+    "cooldown": 60
+   },
+   {
+    "words": [
+     "empire",
+     "dynasty",
+     "kingdom"
+    ],
+    "cooldown": 5
+   },
+   {
+    "words": [
+     "pyramid",
+     "pharaoh"
+    ],
+    "cooldown": 15
+   }
+  ]
+ }
 }

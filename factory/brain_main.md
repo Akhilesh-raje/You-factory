@@ -19,3 +19,11 @@ Animated satellite maps + real archival photos; Polo's own soundtrack; captions 
 
 ## Never on Polo
 Generic overviews; listicles ("Top 10..."); modern politics; anything that mocks a group.
+
+## Variety (owner's standing instruction - always)
+- Every video is a different KIND from the one before: animals, curiosities, natural wonders, living traditions, odd places,
+  a history question, the story behind a headline. The picker chooses the kind and the part of the world; follow it.
+- All continents. The same country or region never twice in a row, and no single region takes over the channel.
+- Castles, forts, palaces, temples and ruins: at most one in twelve videos. Sri Lanka and the Ram Setu story: paused.
+- Animals and nature get as much space as history. People's living traditions get as much space as battles.
+- Prefer questions people actually search ('what animal is this?', 'why is ... so ...?') over textbook subjects.

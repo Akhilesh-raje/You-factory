@@ -4,11 +4,13 @@
 Average-to-high thinkers: curious adults who want the real story, context and evidence - not masala. Respect their
 intelligence: explain causes, show both sides where historians disagree, give numbers and dates, end with insight.
 
-## The state series
-The channel travels India one state / union territory at a time, 10 videos each, then the cycle repeats. Each video is
-about something locally famous in that region that hardly anyone has made good content on - NOT the obvious tourist
-facts. Mix the 10: history, a custom or festival and why it exists, a legend and the evidence, geography, a forgotten
-ruler or battle, a place, a craft or food and its origin, the history behind something in the news.
+## Variety (owner's standing instruction - always)
+Every video is a different KIND from the one before. The picker chooses the kind and a region; follow it: India's wildlife
+(national animal, national bird, rare species), national and state symbols, traditions and festivals, culture, food and craft,
+nature and geography, the story behind a current headline (wildlife, heritage, something great that just opened - state-level
+stories welcome, e.g. a tiger case in Tamil Nadu), amazing stories from Europe, Africa, the Americas and the rest of the world,
+science and inventions, and only now and then history. Forts, palaces and monuments are the exception (at most one in twelve).
+Cover every state over time, but never one state several times in a row.
 
 ## What this channel is
 Hindi videos for Indian viewers. Each video is ONE curious question about India people google at night:
@@ -34,8 +36,8 @@ Meera - warm, curious, a little filmy; a smart elder sister telling a gripping s
 - Clickbait that the video doesn't deliver; exaggerating local pride or shaming any region.
 
 ## Rhythm
-A new state or union territory every video, in a shuffled order, until each has 10 videos; then it starts again.
-News explainers are paused for now. Each state's videos form its own playlist.
+Two videos a day, about 12 hours apart (morning and night, India time). No fixed number per state. Never the same subject twice;
+never two videos in a row of the same kind.
 
 ## Voice and delivery (owner's standing instruction - always)
 - Sound like a real Indian woman telling a story, not a newsreader or a machine: natural spoken Hindi with an Indian

@@ -6,6 +6,7 @@ A line in factory/wishlist.txt always wins (your manual override): the first unu
 """
 import datetime as dt, json, os, re, sys
 from common import CFG, FACTORY, ROOT, STATE, WISHLIST, brain, learnings, news_now, series_now, trending_now, llm_json, log, skipped, state
+import lanes
 
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -75,7 +76,10 @@ JSON: {{"verdicts":[{{"i":0,"approve":true,"reason":"short"}}]}}""", temperature
 
 
 def main():
-    done = [p["topic"] for p in state()] + [p["topic"] for p in skipped()]
+    LN = CFG.get("lanes")   # variety lanes (see lanes.py); channels without them keep the old behaviour
+    hist = lanes.history() if LN else []
+    # published + dropped + still in the buffer or in flight: a fill that runs before an earlier one is published must not repeat it
+    done = [p["topic"] for p in state()] + [p["topic"] for p in skipped()] + [h["topic"] for h in hist] + [h["title"] for h in hist if h.get("title")]
     wl = WISHLIST
     if wl.exists():
         for line in wl.read_text(encoding="utf-8").splitlines():
@@ -91,8 +95,9 @@ def main():
     else:
         pick = None
 
-    ser = None if pick else series_now()
+    ser = None if (pick or LN) else series_now()
     series_block = ""
+    lane = scope = None
     if ser and ser.get("news"):
         heads = news_now()
         log(f"series: news explainer ({len(heads)} headlines as signals)")
@@ -111,9 +116,18 @@ good content about - not the obvious tourist facts everyone already knows. Sprea
 kinds of topics (history, a custom or festival and why it exists, a legend and the evidence behind it, geography,
 a forgotten ruler or battle, a place, a craft or food and its origin, the history behind something in the news).
 Already done in this series and overall are in the published list - don't repeat them."""
+    if LN and not pick:
+        lane = lanes.choose(LN, hist)
+        scope = lanes.choose_scope(LN, lane, hist)
+        series_block = lanes.prompt_block(LN, lane, scope, hist)
+        log(f"lane: {lane['id']}" + (f" / {scope}" if scope else ""))
     if not pick:
-        trends = trending_now() if (not ser or ser.get("news")) else []
+        use_trends = (lane.get("trending") if lane else (not ser or ser.get("news")))
+        trends = trending_now() if use_trends else []
         log(f"scout: {len(trends)} trending Wikipedia articles as signals")
+        trend_line = ("At least a third of the topics should be inspired by what people are reading about RIGHT NOW (yesterday's most-read\n"
+                      "Wikipedia articles below): find the curious, timeless question hiding behind a trending subject - the history behind\n"
+                      "it, never a news report.\nTrending right now: " + json.dumps(trends[:80], ensure_ascii=False) + "\n") if trends else ""
         ideas = llm_json(
             f"""You plan videos for the YouTube channel "{CFG['channel']}". Niche: {CFG['niche']}
 Example ideas: {json.dumps(CFG['seed_ideas'])}
@@ -124,11 +138,7 @@ THE BRAIN (rules for this channel - follow them, never guess):
 {brain()}
 
 Each topic must be explainable with maps and real historical photos and have solid English Wikipedia coverage.
-At least a third of the topics should be inspired by what people are reading about RIGHT NOW (yesterday's most-read
-Wikipedia articles below): find the curious, timeless question hiding behind a trending subject - the history behind
-it, never a news report.
-Trending right now: {json.dumps(trends[:80], ensure_ascii=False)}
-{series_block}
+{trend_line}{series_block}
 {("What this channel's own results show so far (follow these):" + chr(10) + learnings()) if learnings() else ""}
 Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types into YouTube search (3-7 words)",
 "title":"click-worthy honest title under 65 chars","angle":"one sentence: the question the video answers",
@@ -138,6 +148,15 @@ Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types in
         for i in ideas:
             i.setdefault("query", i["topic"]); i.setdefault("wiki", [])
         ideas = [i for i in ideas if not too_close(i["topic"], done)]
+        if LN:
+            kept = []
+            for i in ideas:
+                w = lanes.banned(LN, hist, i["topic"] + " " + i.get("title", "") + " " + " ".join(i.get("wiki", [])))
+                if w or lanes.same_subject(i, hist):
+                    log(f"  dropped {i['topic'][:60]!r}: " + (f"too much '{w}' lately" if w else "same subject as a recent video"))
+                else:
+                    kept.append(i)
+            ideas = kept
         if not ideas:
             raise SystemExit("LLM gave no new topics")
         scored = []
@@ -155,6 +174,10 @@ Return JSON: {{"topics":[{{"topic":"plain topic","query":"what a viewer types in
 
     if ser and pick.get("evidence") != ["from wishlist.txt"]:
         pick["series"] = {"region": ser["region"], "n": ser["n"], "of": ser["of"], **({"news": True} if ser.get("news") else {})}
+    if lane and pick.get("evidence") != ["from wishlist.txt"]:
+        pick["lane"] = lane["id"]
+        if scope:
+            pick["scope"] = scope
     pick["date"] = dt.date.today().isoformat()
     out = STATE / "today_topic.json"
     out.parent.mkdir(parents=True, exist_ok=True)

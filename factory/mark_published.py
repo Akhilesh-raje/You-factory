@@ -31,7 +31,7 @@ if mf.exists() and (ROOT / "out" / f"{name}-manifest.json").exists() and (
     if meta["topic"].get("series") and not meta["topic"]["series"].get("news"):
         series_advance(meta["topic"]["series"]["region"])
     s.append({"name": name, "date": dt.date.today().isoformat(), "topic": meta["topic"].get("topic", meta["title"]),
-              "series": meta["topic"].get("series"), "review": _review(name),
+              "series": meta["topic"].get("series"), "lane": meta["topic"].get("lane"), "scope": meta["topic"].get("scope"), "review": _review(name),
               "title": meta["title"], "youtube": json.loads(up.read_text()) if up.exists() else {},
               "instagram": json.loads(ig.read_text()) if ig.exists() else {}})
     save_state(s)

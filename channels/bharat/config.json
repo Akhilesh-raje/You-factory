@@ -9,26 +9,28 @@
  "audience_tz": "Asia/Kolkata",
  "slots": [
   [
-   12,
-   15
+   9,
+   12
   ],
   [
-   18,
-   22
+   21,
+   24
   ]
  ],
- "niche": "Hindi channel for thoughtful Indian viewers (average to high thinkers). It travels India state by state and union territory by union territory, 10 videos each: the locally famous stories, customs, places, legends, rulers, geography and the history behind today's news that almost nobody has made good content about. Researched, nuanced, never sensational - told with animated maps and real archival photos.",
+ "niche": "Hindi channel for thoughtful Indian viewers (average to high thinkers). One curious question per video, told with animated maps and real photos: India's wildlife and national symbols (why the tiger, why the peacock), traditions and festivals and why they exist, regional culture, food and craft, nature and geography, the story behind a current headline (a tiger case in one state, a great new bridge or museum that just opened), amazing stories from Europe, Africa, the Americas and the rest of the world, and now and then history. Researched, nuanced, never sensational. Every video a different kind of video from the one before - monuments and forts are the exception, not the rule.",
  "seed_ideas": [
-  "Kuldhara gaon raaton-raat khali kyun ho gaya?",
-  "Rajasthan mein registan kaise bana?",
-  "Bharat aur Pakistan ki border itni tedhi kyun hai?",
-  "Nalanda ki library mahino tak kyun jalti rahi?",
-  "Chola samrajya ne samundar paar kaise raj kiya?",
-  "Roopkund jheel mein sainkdon kankaal kahan se aaye?",
-  "Goa 450 saal Portugal ke paas kyun raha?",
-  "Lakshadweep mein log kaise base?",
-  "Mughal itne ameer kaise the?",
-  "Sundarbans ke baagh insaanon par hamla kyun karte hain?"
+  "Bharat ka rashtriya pakshi mor hi kyun chuna gaya?",
+  "Sher ki jagah baagh Bharat ka rashtriya pashu kaise bana?",
+  "Pongal aur Makar Sankranti ek hi din kyun aate hain?",
+  "Bishnoi samaj ne ped bachane ke liye jaan kyun di?",
+  "Great Indian Bustard ab sirf kuch sau kyun bache hain?",
+  "Sundarbans ke baagh insaanon par hamla kyun karte hain?",
+  "Meghalaya ke jinda jadon ke pul kaise bante hain?",
+  "Africa ka Serengeti ka migration duniya ka sabse bada kyun hai?",
+  "Iceland mein machhar kyon nahi hote?",
+  "Kanjeevaram saree ka rang kaise itna pakka rehta hai?",
+  "Bharat ka sabse lamba samundri pul kaise bana?",
+  "Roopkund jheel mein sainkdon kankaal kahan se aaye?"
  ],
  "host": {
   "name": "Meera",
@@ -50,54 +52,12 @@
   "now": "अब YouTube पर · लिंक बायो में",
   "full": "पूरी कहानी YouTube पर: "
  },
- "series": {
-  "per_region": 10,
-  "playlist_name": "{region} Ke Anokhe Raaz",
-  "regions": [
-   "Rajasthan",
-   "Uttar Pradesh",
-   "Maharashtra",
-   "Bihar",
-   "Tamil Nadu",
-   "West Bengal",
-   "Gujarat",
-   "Punjab",
-   "Kerala",
-   "Karnataka",
-   "Madhya Pradesh",
-   "Odisha",
-   "Assam",
-   "Andhra Pradesh",
-   "Telangana",
-   "Himachal Pradesh",
-   "Uttarakhand",
-   "Jharkhand",
-   "Chhattisgarh",
-   "Haryana",
-   "Goa",
-   "Sikkim",
-   "Arunachal Pradesh",
-   "Nagaland",
-   "Manipur",
-   "Mizoram",
-   "Meghalaya",
-   "Tripura",
-   "Jammu and Kashmir",
-   "Ladakh",
-   "Delhi",
-   "Puducherry",
-   "Chandigarh",
-   "Andaman and Nicobar Islands",
-   "Lakshadweep",
-   "Dadra and Nagar Haveli and Daman and Diu"
-  ],
-  "shuffle": true,
-  "news_every": 0,
-  "news_playlist": "India News Explained | Polo Hindi"
- },
  "news_feeds": [
   "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",
-  "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi"
+  "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi",
+  "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN:en",
+  "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-IN&gl=IN&ceid=IN:en",
+  "https://news.google.com/rss/search?q=tiger+OR+wildlife+OR+heritage+OR+festival+OR+inaugurated+OR+museum&hl=en-IN&gl=IN&ceid=IN:en"
  ],
  "trending_wiki": [
   "en",
@@ -114,5 +74,178 @@
  "voice_fallback": "hf_alpha",
  "language_code": "hi-IN",
  "sarvam_budget_chars": 30000,
- "voice_note": "Chatterbox Multilingual (free, MIT), approved by the owner 2026-12-13: calm 0.55 for explanation, 0.8 for hooks/questions/reveals. Previous: sarvam:priya on Shorts (paid_voice_for: shorts). Kokoro hf_alpha is the automatic fallback."
+ "voice_note": "Chatterbox Multilingual (free, MIT), approved by the owner 2026-12-13: calm 0.55 for explanation, 0.8 for hooks/questions/reveals. Previous: sarvam:priya on Shorts (paid_voice_for: shorts). Kokoro hf_alpha is the automatic fallback.",
+ "lanes": {
+  "min_gap": 2,
+  "list": [
+   {
+    "id": "jeev",
+    "label": "Wildlife of India",
+    "weight": 2.2,
+    "scope": "india",
+    "brief": "India's animals and birds: a species, a famous animal, a conservation story, why an animal behaves oddly, 'which animal is this?'. Examples: snow leopard, Ganges dolphin, Great Indian Bustard, one-horned rhino, hornbills, vultures, Nilgiri tahr. Real photos plus a range map."
+   },
+   {
+    "id": "pratik",
+    "label": "National & state symbols",
+    "weight": 1.3,
+    "scope": "india",
+    "brief": "National and state symbols and 'firsts': why the peacock is the national bird, why the tiger replaced the lion as national animal, state animals, birds, trees and flowers and the story of how each was chosen, the national emblem, the tricolour's journey. Factual, not political."
+   },
+   {
+    "id": "parampara",
+    "label": "Traditions & festivals",
+    "weight": 2.0,
+    "scope": "india",
+    "brief": "A tradition, festival, ritual or custom and WHY it exists and how it differs across regions: harvest festivals, boat races, folk rituals, wedding customs, tribal festivals. Respectful of every community; never take sides between religions or castes."
+   },
+   {
+    "id": "sanskriti",
+    "label": "Culture, food & craft",
+    "weight": 1.5,
+    "scope": "india",
+    "brief": "Regional culture: a craft, weave, dance, instrument, dish, spice, dress or art form and its origin - how Kanjeevaram silk, Warli painting, dhokra metalwork, a street food or a folk instrument came to be."
+   },
+   {
+    "id": "khabar",
+    "label": "Khabar ke peeche",
+    "weight": 1.6,
+    "scope": null,
+    "news": true,
+    "trending": true,
+    "brief": "The story behind a current Indian headline - especially wildlife, environment, heritage, culture, science, or something great that just opened or launched (a bridge, museum, rail line, mission). State-level stories welcome: for example a tiger case in Tamil Nadu becomes an explainer on tigers and conservation in Tamil Nadu. Never party politics or elections."
+   },
+   {
+    "id": "duniya",
+    "label": "Duniya ki kahaani",
+    "weight": 2.0,
+    "scope": "world",
+    "brief": "An amazing story from OUTSIDE India, told for Indian viewers: an animal, tradition, natural wonder, odd place or event from Europe, Africa, the Americas, Oceania or East Asia. Draw a connection to India only if it is natural."
+   },
+   {
+    "id": "prakriti",
+    "label": "Nature & geography",
+    "weight": 1.2,
+    "scope": "india",
+    "brief": "India's natural wonders: rivers, islands, deserts, caves, glaciers, monsoon, living root bridges, a lake that changes colour, a forest, a coral reef - and the odd thing that makes them special."
+   },
+   {
+    "id": "itihaas",
+    "label": "History",
+    "weight": 0.9,
+    "scope": "india",
+    "brief": "A history question with a real hook - a forgotten person, an object, a trade route, a discovery, a battle's hidden story. Forts, palaces and monuments are rare exceptions, only with a genuinely new angle."
+   },
+   {
+    "id": "vigyan",
+    "label": "Science & inventions",
+    "weight": 1.0,
+    "scope": null,
+    "brief": "Science, engineering and inventions with an Indian link or Indian curiosity: how ancient zinc smelting worked, how a bridge or rocket was built, why the Iron Pillar does not rust, how the monsoon forms."
+   }
+  ],
+  "scopes": {
+   "india": [
+    "Rajasthan",
+    "Uttar Pradesh",
+    "Maharashtra",
+    "Bihar",
+    "Tamil Nadu",
+    "West Bengal",
+    "Gujarat",
+    "Punjab",
+    "Kerala",
+    "Karnataka",
+    "Madhya Pradesh",
+    "Odisha",
+    "Assam",
+    "Andhra Pradesh",
+    "Telangana",
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Jharkhand",
+    "Chhattisgarh",
+    "Haryana",
+    "Goa",
+    "Sikkim",
+    "Arunachal Pradesh",
+    "Nagaland",
+    "Manipur",
+    "Mizoram",
+    "Meghalaya",
+    "Tripura",
+    "Jammu and Kashmir",
+    "Ladakh",
+    "Delhi",
+    "Puducherry",
+    "Chandigarh",
+    "Andaman and Nicobar Islands",
+    "Lakshadweep",
+    "Dadra and Nagar Haveli and Daman and Diu"
+   ],
+   "world": [
+    "Sub-Saharan Africa",
+    "North Africa & the Sahara",
+    "Western Europe",
+    "Eastern Europe & the Balkans",
+    "Northern Europe & the Arctic",
+    "the Middle East",
+    "Central Asia & Siberia",
+    "East Asia",
+    "Southeast Asia",
+    "South Asia",
+    "North America",
+    "Central America & the Caribbean",
+    "South America",
+    "Australia & the Pacific islands",
+    "Antarctica & the open ocean"
+   ]
+  },
+  "avoid": [
+   {
+    "words": [
+     "fort",
+     "fortress",
+     "qila",
+     "kila",
+     "palace",
+     "mahal"
+    ],
+    "cooldown": 12
+   },
+   {
+    "words": [
+     "temple",
+     "mandir"
+    ],
+    "cooldown": 6
+   },
+   {
+    "words": [
+     "abandoned",
+     "haunted",
+     "ghost",
+     "ruins"
+    ],
+    "cooldown": 15
+   },
+   {
+    "words": [
+     "empire",
+     "dynasty",
+     "kingdom",
+     "emperor"
+    ],
+    "cooldown": 5
+   },
+   {
+    "words": [
+     "mughal",
+     "british",
+     "colonial"
+    ],
+    "cooldown": 6
+   }
+  ]
+ }
 }
