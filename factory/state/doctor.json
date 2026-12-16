@@ -326,5 +326,13 @@
   "kind": "transient",
   "summary": "The workflow encountered temporary API rate-limits and network errors (HTTP 429 and Wikimedia search busy errors) when communicating with free LLM providers and external services, which will typically resolve on a subsequent rerun.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49734384900",
+  "date": "2026-12-16 06:42",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The Gemini API hit its free tier usage limit (429 error) and Wikimedia search was temporarily overloaded. While the system tried to use fallback models, they failed to generate the required YouTube Shorts content, triggering a safety check.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
