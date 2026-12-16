@@ -1,0 +1,927 @@
+{
+ "title": "Why Does NO COUNTRY Want This 2,060 km² Territory?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt",
+    "Sudan"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BIR TAWIL",
+   "date": "2024",
+   "narration": "There is a patch of desert in North Africa about the size of Luxembourg that technically doesn't belong to anyone. I'm Maya, and this is Polo—and this specific border mystery is one of the weirdest things I've ever found.",
+   "shots": [
+    {
+     "cue": "luxembourg",
+     "type": "info",
+     "kind": "compare",
+     "title": "Land Area",
+     "items": [
+      {
+       "label": "Bir Tawil",
+       "value": "2,060 km²",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Luxembourg",
+       "value": "2,586 km²",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261216r182/satellite_image_of_bir_tawil.jpg",
+     "caption": "The Unclaimed Wedge",
+     "sub": "Bir Tawil",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EGYPTIAN VIEW",
+   "date": "2024",
+   "narration": "It’s called Bir Tawil. It sits right between Egypt and Sudan, but if you look at an official map from either country, you'll see a strange gap. Both nations insist the land belongs to the other.",
+   "shots": [
+    {
+     "cue": "sudan",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Sudan"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUDANESE VIEW"
+    },
+    {
+     "cue": "gap",
+     "type": "image",
+     "src": "images/ep20261216r182/topographic_map_of_bir_tawil.jpg",
+     "caption": "No Man's Land",
+     "sub": "Border Region",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/nubian_desert_nasa.jpg",
+   "caption": "The Nubian Desert",
+   "sub": "North Africa",
+   "move": "out",
+   "date": "2024",
+   "narration": "In a world where countries usually go to war over every inch of dirt, this is almost unheard of. It is one of the last places on Earth that is habitable but unclaimed by any recognized government. But why?",
+   "shots": [
+    {
+     "cue": "government",
+     "type": "image",
+     "src": "images/ep20261216r182/british_colonial_law_courts.jpg",
+     "caption": "Legacy of Law",
+     "sub": "Colonial Era",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GHOST OF 1899",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/british_empire_map_the_india.jpg",
+   "caption": "British Empire Influence",
+   "sub": "Late 19th Century",
+   "move": "left",
+   "old": true,
+   "date": "1899",
+   "narration": "To understand this mess, we have to go back to 1899. At the time, the United Kingdom was the big power in the region. They sat down with the Egyptian government to decide exactly where Egypt ended and Sudan began.",
+   "shots": [
+    {
+     "cue": "united",
+     "type": "image",
+     "src": "images/ep20261216r182/punch_rhodes_colossus.jpg",
+     "caption": "The Scramble",
+     "sub": "Africa 1890s",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "began",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1899 AGREEMENT",
+     "era": 1880,
+     "realm": "Ottoman Empire",
+     "date": "1880 CE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "22ND PARALLEL",
+   "era": 1880,
+   "realm": "Ottoman Empire",
+   "date": "1899",
+   "narration": "They chose the simplest line possible: the 22nd parallel. It was a perfectly straight political boundary. If you were north of that line, you were in Egypt. South of it? Sudan. Simple, right?",
+   "shots": [
+    {
+     "cue": "straight",
+     "type": "image",
+     "src": "images/ep20261216r182/israel_egypt_border_fence_1.jpg",
+     "caption": "Geometric Borders",
+     "sub": "Modern Example",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "sudan",
+     "type": "image",
+     "src": "images/ep20261216r182/sudan_juba_from_air_1936.jpg",
+     "caption": "Sudanese Landscape",
+     "sub": "Early 20th Century",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/old_colonial_house_typical_m.jpg",
+   "caption": "Administrative Hubs",
+   "sub": "Colonial Period",
+   "move": "right",
+   "date": "1899",
+   "narration": "But there was a problem. Straight lines drawn by people in offices rarely match how people actually live on the ground. And just three years later, the British realized they had made a huge mistake.",
+   "shots": [
+    {
+     "cue": "mistake",
+     "type": "image",
+     "src": "images/ep20261216r182/scramble_for_africa_1880_191.jpg",
+     "caption": "Mapping Africa",
+     "sub": "1880 vs 1913",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECOND MAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/portrait_of_shaigiya_woman_b.jpg",
+   "caption": "Regional Tribes",
+   "sub": "Historical Archive",
+   "move": "left",
+   "date": "1902",
+   "narration": "In 1902, the UK drew a second line. This one was called the 'administrative boundary.' They noticed that the Ababda tribe, who lived mostly in Egypt, used a small patch of grazing land south of the parallel.",
+   "shots": [
+    {
+     "cue": "ababda",
+     "type": "image",
+     "src": "images/ep20261216r182/camels_in_nubian_desert_aswa.jpg",
+     "caption": "Ababda Grazing Land",
+     "sub": "Near Aswan",
+     "move": "out"
+    },
+    {
+     "cue": "parallel",
+     "type": "image",
+     "src": "images/ep20261216r182/nubian_desert_34248925520.jpg",
+     "caption": "The High Desert",
+     "sub": "Sudan-Egypt Border",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ADMINISTERED BY EGYPT",
+   "date": "1902",
+   "narration": "That patch was Bir Tawil. To make things easier, the British said: 'Okay, Egypt, you manage this little wedge since your people use it.' But they also did the opposite further east.",
+   "shots": [
+    {
+     "cue": "east",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HALAIB TRIANGLE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/relief_of_jebel_sheikh_sulei.jpg",
+   "caption": "Cultural Roots",
+   "sub": "Nubian Region",
+   "move": "out",
+   "date": "1902",
+   "narration": "To the northeast, there was a much larger area called the Halaib Triangle. Its people, the Bishari tribe, were culturally closer to the people in Sudan. So, the British placed Halaib under the British governor of Sudan, even though it was north of the 1899 line.",
+   "shots": [
+    {
+     "cue": "sudan",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Sudan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUDANESE ADMIN"
+    },
+    {
+     "cue": "line",
+     "type": "image",
+     "src": "images/ep20261216r182/cut_map_of_the_hala_ib_trian.jpg",
+     "caption": "The Disputed Triangle",
+     "sub": "1954 Map",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/french_british_colonial_twil.jpg",
+   "caption": "Decolonization Era",
+   "sub": "Post-WWII",
+   "move": "left",
+   "date": "1902",
+   "narration": "Now there were two different maps for the same border. For a while, it didn't matter because the British ran both countries anyway. But then, in 1956, Sudan became independent.",
+   "shots": [
+    {
+     "cue": "independent",
+     "type": "image",
+     "src": "images/ep20261216r182/oral_history_and_wiki_names.jpg",
+     "caption": "Sudanese Identity",
+     "sub": "Modern Era",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BILLION DOLLAR CHOICE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EGYPT'S GOAL",
+   "date": "1956-1990S",
+   "narration": "Suddenly, both countries had to pick a map. And this is where the trap snaps shut. Egypt wants the Halaib Triangle. It’s huge—about 20,000 square kilometers. It has a coastline on the Red Sea and probably has oil.",
+   "shots": [
+    {
+     "cue": "huge",
+     "type": "info",
+     "kind": "bars",
+     "title": "Size Comparison",
+     "sub": "Square Kilometers",
+     "items": [
+      {
+       "label": "Halaib",
+       "value": 20580.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Bir Tawil",
+       "value": 2060.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "sea",
+     "type": "image",
+     "src": "images/ep20261216r182/map_of_halaib_triangle_en.jpg",
+     "caption": "Coastal Access",
+     "sub": "Halaib Region",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1899 MAP LOGIC",
+   "date": "1956-1990S",
+   "narration": "To get Halaib, Egypt has to point at the 1899 map—the straight line. But if they use that map, then Bir Tawil is south of the line. That means Bir Tawil belongs to Sudan.",
+   "shots": [
+    {
+     "cue": "sudan",
+     "type": "image",
+     "src": "images/ep20261216r182/nubian_desert_8651154432.jpg",
+     "caption": "Northern Sudan",
+     "sub": "Desert Border",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1902 MAP LOGIC",
+   "date": "1956-1990S",
+   "narration": "Sudan has the exact opposite problem. They also want the valuable Halaib Triangle. To get it, they point at the 1902 map. But according to that map, Bir Tawil belongs to Egypt.",
+   "shots": [
+    {
+     "cue": "egypt",
+     "type": "image",
+     "src": "images/ep20261216r182/african_nubian_desert_near_a.jpg",
+     "caption": "Egyptian Desert",
+     "sub": "Near Aswan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/israel_egypt_border_4.jpg",
+   "caption": "Border Tensions",
+   "sub": "Sinai Region",
+   "move": "out",
+   "date": "1956-1990S",
+   "narration": "Neither country can claim both. Under international law, you have to pick a border and stick to it. If you claim Bir Tawil, you are effectively saying you don't want the much bigger, richer Halaib Triangle.",
+   "shots": [
+    {
+     "cue": "law",
+     "type": "image",
+     "src": "images/ep20261216r182/british_colonial_law_courts.jpg",
+     "caption": "Legal Precedents",
+     "sub": "Nicosia",
+     "move": "right"
+    },
+    {
+     "cue": "triangle",
+     "type": "image",
+     "src": "images/ep20261216r182/map_of_halaib_triangle_en.jpg",
+     "caption": "The Big Prize",
+     "sub": "Red Sea Coast",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/nubian_desert_wadi_halfa.jpg",
+   "caption": "Empty but Not Deserted",
+   "sub": "Wadi Halfa",
+   "move": "left",
+   "date": "1956-1990S",
+   "narration": "So, both countries just... stopped claiming it. They both pretend it's the other person's problem. And that leaves Bir Tawil as a legal ghost. But don't think for a second that it's empty.",
+   "shots": [
+    {
+     "cue": "empty",
+     "type": "image",
+     "src": "images/ep20261216r182/nubian_desert_14_33513321924.jpg",
+     "caption": "The Void",
+     "sub": "Bir Tawil",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GOLD AND MERCENARIES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/nubian_desert_9_33513400874.jpg",
+   "caption": "Extreme Heat",
+   "sub": "45°C Peaks",
+   "move": "right",
+   "date": "2024",
+   "narration": "Bir Tawil is a harsh place. It is a hot desert where temperatures in the three hottest months can be as high as 45 degrees Celsius. There is no surface water. No roads. No permanent towns. But there is gold.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261216r182/medemia_argun_aspect_g_n_ral.jpg",
+     "caption": "Rare Flora",
+     "sub": "Desert Life",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "gold",
+     "type": "image",
+     "src": "images/ep20261216r182/nubian_desert_8651154432.jpg",
+     "caption": "Mining Country",
+     "sub": "Northern Sudan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/israel_egypt_border_fence_3.jpg",
+   "caption": "Unpatrolled Land",
+   "sub": "Border Zone",
+   "move": "out",
+   "old": true,
+   "date": "2024",
+   "narration": "Unregulated mining camps have popped up all over the territory. Thousands of people move through here looking for a lucky strike. Because there’s no police and no government, it’s a bit like the Wild West.",
+   "shots": [
+    {
+     "cue": "strike",
+     "type": "image",
+     "src": "images/ep20261216r182/nubian_desert_nasa.jpg",
+     "caption": "Aerial View",
+     "sub": "Mining Areas",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/israel_egypt_border_5.jpg",
+   "caption": "Regional Conflict",
+   "sub": "Border Security",
+   "move": "in",
+   "date": "2024",
+   "narration": "Recently, things have taken a darker turn. Reports suggest that mercenaries and weapons dealers linked to the Sudanese Civil War are using Bir Tawil as a base. It's the perfect place to hide because nobody has the legal right to kick you out.",
+   "shots": [
+    {
+     "cue": "base",
+     "type": "image",
+     "src": "images/ep20261216r182/israel_egypt_border_fence_4.jpg",
+     "caption": "Hard Borders",
+     "sub": "Regional Security",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/satellite_image_of_bir_tawil.jpg",
+   "caption": "The Kingdom of Nowhere",
+   "sub": "Bir Tawil",
+   "move": "out",
+   "date": "2024",
+   "narration": "Wait—what about the internet? You might have seen stories of people traveling there to plant a flag and 'claim' Bir Tawil as their own kingdom. One man even tried to make his daughter a princess.",
+   "shots": [
+    {
+     "cue": "princess",
+     "type": "image",
+     "src": "images/ep20261216r182/portrait_of_shaigiya_woman_b.jpg",
+     "caption": "Local Realities",
+     "sub": "Sudanese Region",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/relief_of_jebel_sheikh_sulei.jpg",
+   "caption": "Ancient Presence",
+   "sub": "Nubian History",
+   "move": "in",
+   "date": "2024",
+   "narration": "But the locals—the Ababda and Bishari tribes—don't find it very funny. They’ve lived here for centuries. They say they are armed well enough to repel anyone who actually tries to take over their land.",
+   "shots": [
+    {
+     "cue": "armed",
+     "type": "image",
+     "src": "images/ep20261216r182/israel_egypt_border_3.jpg",
+     "caption": "Defending the Sand",
+     "sub": "Borderlands",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE STALEMATE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/guillaume_sanson_estats_de_l.jpg",
+   "caption": "Current Control",
+   "move": "in",
+   "sub": "Egypt Administered",
+   "date": "PRESENT DAY",
+   "narration": "So, as of 2024, the situation is a total stalemate. Egypt effectively controls the Halaib Triangle now, but Sudan hasn't given up its claim. They still complain to the UN every year.",
+   "shots": [
+    {
+     "cue": "claim",
+     "type": "image",
+     "src": "images/ep20261216r182/oral_history_and_wiki_names.jpg",
+     "caption": "Diplomatic Tensions",
+     "sub": "South Sudan Event",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/nubian_desert_34248925520.jpg",
+   "caption": "The Lawless Sand",
+   "sub": "Bir Tawil",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "And because neither side will back down on the big prize, Bir Tawil stays in legal limbo. It is a piece of Earth where the law of the desert is the only law that matters.",
+   "shots": [
+    {
+     "cue": "matters",
+     "type": "image",
+     "src": "images/ep20261216r182/topographic_map_of_bir_tawil.jpg",
+     "caption": "End of the Line",
+     "sub": "The Final Gap",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/typical_colonial_house_from.jpg",
+   "caption": "Your Own Country?",
+   "move": "in",
+   "sub": "Bir Tawil",
+   "date": "PRESENT DAY",
+   "narration": "If you could claim a piece of land and start your own country, what’s the first law you’d pass? I’m Maya, this was Polo—subscribe for a new story every day, and I’ll see you on the next map.",
+   "shots": [
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261216r182/colonial_metropole_hotel_vic.jpg",
+     "caption": "Thanks for Watching",
+     "move": "in",
+     "sub": "North Africa"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE OIL TRIGGER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Sudan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "OIL RIGHTS",
+   "date": "1992-2000",
+   "narration": "For decades, both countries mostly ignored the map error. But in 1992, the stakes changed. Sudan granted oil exploration rights to a Canadian company in the waters off the Halaib coast. Egypt immediately blocked the move, claiming the sea was theirs.",
+   "shots": [
+    {
+     "cue": "ignored",
+     "type": "image",
+     "src": "images/ep20261216r182/cut_map_of_the_hala_ib_trian.jpg",
+     "caption": "The Old Lines",
+     "sub": "1954 Map",
+     "move": "left"
+    },
+    {
+     "cue": "stakes",
+     "type": "image",
+     "src": "images/ep20261216r182/map_of_africa_in_1880.jpg",
+     "caption": "Changing Borders",
+     "sub": "Historical Context",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "exploration",
+     "type": "image",
+     "src": "images/ep20261216r182/israel_egypt_border_2.jpg",
+     "caption": "Strategic Waters",
+     "sub": "Red Sea Coast",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/israel_egypt_border_5.jpg",
+   "caption": "Military Incursion",
+   "sub": "1995 Standoff",
+   "move": "in",
+   "date": "1992-2000",
+   "narration": "The tension turned into a military crisis in 1995. After an assassination attempt on the Egyptian president in Ethiopia, Egypt accused Sudan of being involved. They moved their army into the triangle and forced the Sudanese police out.",
+   "shots": [
+    {
+     "cue": "crisis",
+     "type": "image",
+     "src": "images/ep20261216r182/medemia_argun_fruits_immatur.jpg",
+     "caption": "Legal Breakdown",
+     "move": "in",
+     "sub": "Regional Conflict"
+    },
+    {
+     "cue": "involved",
+     "type": "image",
+     "src": "images/ep20261216r182/israel_egypt_border_fence_4.jpg",
+     "caption": "Hardening Borders",
+     "sub": "Sudan-Egypt Line",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EGYPTIAN CONTROL",
+   "date": "1992-2000",
+   "narration": "Egypt began pouring money into the area to cement their control. They built power lines from the Egyptian grid and paved new roads to Port Sudan. They even turned the village of Halaib into a city. Sudan suggested international arbitration, but Egypt categorically rejected the idea.",
+   "shots": [
+    {
+     "cue": "money",
+     "type": "image",
+     "src": "images/ep20261216r182/israel_egypt_border_3.jpg",
+     "caption": "New Infrastructure",
+     "sub": "Halaib City",
+     "move": "in"
+    },
+    {
+     "cue": "roads",
+     "type": "image",
+     "src": "images/ep20261216r182/israel_egypt_border_fence_3.jpg",
+     "caption": "Strategic Paving",
+     "sub": "Red Sea Road",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "city",
+     "type": "image",
+     "src": "images/ep20261216r182/afrika_1880.jpg",
+     "caption": "The New Map",
+     "sub": "Modern Era",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HUMAN COST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/israel_egypt_border_4.jpg",
+   "caption": "Local Residents",
+   "sub": "Halaib Triangle",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "The 27,000 people living in the triangle are the ones paying the price. Most are from the Bishari tribe. They are culturally and linguistically tied to Sudan, but they now live under Egyptian administration.",
+   "shots": [
+    {
+     "cue": "price",
+     "type": "image",
+     "src": "images/ep20261216r182/anachronous_latter_scramble.jpg",
+     "caption": "Tribal Lands",
+     "sub": "Beja People",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "administration",
+     "type": "image",
+     "src": "images/ep20261216r182/italian_somaliland_horn_of_a.jpg",
+     "caption": "Divided Identity",
+     "sub": "North Africa",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/israel_egypt_border_fence_1.jpg",
+   "caption": "The Border Wall",
+   "sub": "Restricted Access",
+   "move": "out",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "Some tribal chiefs support Egypt, claiming they have full rights as citizens. But others describe a siege. They say inhabitants live within barbed wire and are blocked from moving their camels to ancestral grazing lands. For them, the border isn't a map—it's a wall.",
+   "shots": [
+    {
+     "cue": "citizens",
+     "type": "image",
+     "src": "images/ep20261216r182/camels_in_nubian_desert_aswa.jpg",
+     "caption": "Restricted Grazing",
+     "sub": "Ancestral Lands",
+     "move": "right"
+    },
+    {
+     "cue": "wall",
+     "type": "image",
+     "src": "images/ep20261216r182/the_daily_mail_commercial_ma.jpg",
+     "caption": "Physical Barriers",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Border Zone"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "The Legal Trap",
+   "items": [
+    {
+     "label": "Claim Bir Tawil",
+     "value": "Lose Halaib",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Claim Halaib",
+     "value": "Lose Bir Tawil",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "So, why is Bir Tawil still unclaimed? It’s a legal trap. If Egypt claims Bir Tawil, they would accept a map that means the triangle will not belong to its claimant. If Sudan claims Bir Tawil, they would accept a map that means the triangle will not belong to its claimant. Neither will sacrifice the bigger prize for a patch of sand.",
+   "shots": [
+    {
+     "cue": "trap",
+     "type": "image",
+     "src": "images/ep20261216r182/nubian_desert_14_33513321924.jpg",
+     "caption": "The Legal Void",
+     "sub": "Bir Tawil",
+     "move": "out"
+    },
+    {
+     "cue": "belong",
+     "type": "image",
+     "src": "images/ep20261216r182/nubian_desert_9_33513400874.jpg",
+     "caption": "The Price of Sand",
+     "sub": "Unclaimed Land",
+     "move": "right"
+    },
+    {
+     "cue": "sand",
+     "type": "image",
+     "src": "images/ep20261216r182/african_nubian_desert_near_a.jpg",
+     "caption": "The Great Standoff",
+     "sub": "Nubian Desert",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261216r182/nubian_desert_wadi_halfa.jpg",
+   "caption": "The Ghost Land",
+   "sub": "Bir Tawil",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Bir Tawil remains the only place on Earth where being 'wanted' is a curse. It is the cost of a century-old argument that nobody is willing to lose. If you could claim any place on Earth, where would it be? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "lose",
+     "type": "image",
+     "src": "images/ep20261216r182/guillaume_sanson_estats_de_l.jpg",
+     "caption": "Old Empires",
+     "sub": "Historical Maps",
+     "move": "out"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261216r182/british_india_orthographic_p.jpg",
+     "caption": "The Next Map",
+     "sub": "Polo Channel",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  }
+ ]
+}

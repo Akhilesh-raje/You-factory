@@ -1,0 +1,52 @@
+{
+ "title": "COLONIAL / MAPPING FAIL",
+ "shortTitle": [
+  "COLONIAL",
+  "MAPPING FAIL"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261216r182/scramble_for_africa_1880_191.jpg",
+   "caption": "Mapping Fail",
+   "sub": "",
+   "move": "in",
+   "old": true,
+   "narration": "In 1899, the British drew a straight line between Egypt and Sudan. But in 1902, they drew a second, wiggly line to match where local tribes actually lived.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "THE TWO LINES",
+   "narration": "These two maps conflicted, creating a wedge called Bir Tawil. Today, claiming the wedge means you have to accept the map that gives away the coastline.",
+   "shots": [],
+   "bg": "images/ep20261216r182/guillaume_sanson_estats_de_l.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261216r182/topographic_map_of_bir_tawil.jpg",
+   "caption": "The Gap",
+   "sub": "",
+   "move": "out",
+   "narration": "It’s a geopolitical game of chicken where the only way to win is to refuse to own the land. See the full map on Polo.",
+   "shots": []
+  }
+ ]
+}
