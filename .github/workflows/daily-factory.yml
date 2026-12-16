@@ -25,7 +25,7 @@
 #                       default: only the two scheduled runs (plus the doctor's retries)
 
 name: daily-factory
-run-name: ${{ inputs.fill == '1' && 'buffer fill' || (inputs.retry == '1' && 'retry by doctor' || 'daily-factory') }} [${{ inputs.channel || 'main' }}]
+run-name: ${{ inputs.fill == '1' && (inputs.retry == '1' && 'buffer fill retry' || 'buffer fill') || (inputs.retry == '1' && 'retry by doctor' || 'daily-factory') }} [${{ inputs.channel || 'main' }}]
 on:
   schedule:
     # Two slots 12 hours apart (the heartbeat is the main clock; these lines are the backup):
@@ -58,7 +58,7 @@ jobs:
     steps:
       - id: c
         run: |
-          MAX=${{ vars.MAX_VIDEOS_PER_DAY || 2 }}
+          MAX=${{ vars.MAX_VIDEOS_PER_DAY || 3 }}   # 2 slots 12 h apart + 1 spare for a late retry (SLOT_GAP_HOURS still stops back-to-back posts)
           SINCE=$(python3 -c "import datetime as d,zoneinfo as z;print(d.datetime.now(z.ZoneInfo('${{ vars.AUDIENCE_TZ || 'America/New_York' }}')).replace(hour=0,minute=0,second=0,microsecond=0).astimezone(d.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'))")
           # count runs whose "6 Upload to YouTube" step actually succeeded (a run skipped by this gate,
           # or one that finished without uploading, doesn't use up a slot)

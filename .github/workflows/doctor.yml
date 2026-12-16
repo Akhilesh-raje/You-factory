@@ -34,7 +34,7 @@ jobs:
           for i in $(seq 1 40); do [ "$(gh run view "$RUN" --json status --jq .status)" = completed ] && break; sleep 30; done
           TITLE="${{ github.event.workflow_run.display_title }}"; [ -z "$TITLE" ] && TITLE=$(gh run view "$RUN" --json displayTitle --jq .displayTitle)
           # a run the doctor itself started is never retried again (no loops)
-          NORETRY=""; case "$TITLE" in *"retry by doctor"*) NORETRY="--no-retry";; esac
+          NORETRY=""; case "$TITLE" in *"retry by doctor"*|*"buffer fill retry"*) NORETRY="--no-retry";; esac
           pip install -q pyyaml
           cd factory && python doctor.py "$RUN" $NORETRY
       - name: Save the doctor's notes

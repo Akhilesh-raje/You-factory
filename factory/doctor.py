@@ -138,10 +138,12 @@ def issue(title, body):
 
 
 RUN_CHANNEL = "main"  # set in main(): which channel the failed run belonged to
+IS_FILL = False       # the failed run was a buffer fill: its retry must be a fill too (a plain retry would PUBLISH a video at once)
 
 
 def rerun():
-    r = sh("gh", "workflow", "run", "daily-factory.yml", "-R", REPO, "-f", "retry=1", "-f", f"channel={RUN_CHANNEL}", check=False)
+    extra = ["-f", "fill=1"] if IS_FILL else []
+    r = sh("gh", "workflow", "run", "daily-factory.yml", "-R", REPO, "-f", "retry=1", *extra, "-f", f"channel={RUN_CHANNEL}", check=False)
     log("re-run requested" if r.returncode == 0 else f"re-run failed: {r.stderr[:200]}")
 
 
@@ -155,7 +157,7 @@ def record(entry):
 
 
 def main(run_id, may_retry=True):
-    global RUN_CHANNEL
+    global RUN_CHANNEL, IS_FILL
     try:  # the failing run calls the doctor itself AND GitHub may fire workflow_run: handle each run once
         hist = json.loads((FACTORY / "state" / "doctor.json").read_text(encoding="utf-8"))
         if any(str(h.get("run")) == str(run_id) for h in hist):
@@ -166,6 +168,7 @@ def main(run_id, may_retry=True):
         t = json.loads(sh("gh", "run", "view", str(run_id), "--json", "displayTitle", "-R", REPO).stdout)["displayTitle"]
         m = re.search(r"\[([\w-]+)\]\s*$", t)
         RUN_CHANNEL = m.group(1) if m else "main"
+        IS_FILL = t.startswith("buffer fill")
     except Exception:  # noqa: BLE001
         RUN_CHANNEL = "main"
     url = f"https://github.com/{REPO}/actions/runs/{run_id}"
