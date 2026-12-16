@@ -318,5 +318,13 @@
   "kind": "transient",
   "summary": "The episode generation failed because free LLM endpoints returned rate limits (HTTP 429) and bad JSON responses during retry attempts, combined with a Wikimedia Commons search interruption. Re-running the workflow should succeed once rate limits reset.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49731029644",
+  "date": "2026-12-16 06:23",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow encountered temporary API rate-limits and network errors (HTTP 429 and Wikimedia search busy errors) when communicating with free LLM providers and external services, which will typically resolve on a subsequent rerun.",
+  "action": "re-ran the factory once"
  }
 ]
