@@ -342,5 +342,13 @@
   "kind": "transient",
   "summary": "The Wikimedia search API was overloaded and the AI models returned malformed or missing responses, causing the script to fall just 3 words short of the minimum word count requirement after multiple attempts.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49739179982",
+  "date": "2026-12-16 07:14",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "transient",
+  "summary": "The Remotion video render failed because the local development server failed to load an image asset (a_herd_of_reindeer_on_the_ro.jpg) over HTTP, triggering a CancelledError.",
+  "action": "re-ran the factory once"
  }
 ]
