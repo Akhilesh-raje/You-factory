@@ -5,6 +5,7 @@
 Writes episode/<name>.json, episode/vshorts/<name>-s1..4.json, public/images/<name>/*.jpg + credits.json,
 factory/state/<name>.meta.json (title, description, tags, thumbnail text/photo, shorts titles).
 """
+import io
 import json, random, re, sys, time
 from common import CFG, FACTORY, ROOT, STATE, add_skipped, brain, learnings, commons_info, commons_search, http, llm_json, log, slug, wiki_images, wiki_text, card_text, cut_words
 from quality_gate import repair_episode, repair_short, GateError
@@ -390,6 +391,20 @@ def convert(ep, name, photos):
     return {**meta, "scenes": scenes}, shorts
 
 
+def save_jpeg(data, p):
+    """Always write a real, renderable JPEG. The fallback URL returns the original file (often a huge
+    TIFF) and Chrome can't show that, which killed renders. Raises on anything that isn't an image,
+    so download() skips the photo and swaps in another."""
+    from PIL import Image
+    Image.MAX_IMAGE_PIXELS = 300_000_000  # archive scans are big; we shrink them right away
+    with Image.open(io.BytesIO(data)) as im:
+        im = im.convert("RGB")
+        im.thumbnail((2560, 2560))
+        tmp = p.with_suffix(".part")
+        im.save(tmp, "JPEG", quality=92)
+    tmp.replace(p)
+
+
 def download(name, photos, used):
     """One photo failing to download (Wikimedia's CDN occasionally blocks even after our
     retries) must not sink the whole episode: skip it and keep going. quality_gate's repair
@@ -409,7 +424,7 @@ def download(name, photos, used):
                     data = http(m["url"], raw=True, timeout=180, tries=4)
                 except Exception:  # noqa: BLE001  one fallback: the plain file path (original size)
                     data = http(f"https://commons.wikimedia.org/wiki/Special:FilePath/{__import__('urllib.parse').parse.quote(m['file'])}", raw=True, timeout=180, tries=2)
-                p.write_bytes(data)
+                save_jpeg(data, p)
                 time.sleep(2)
             credits[k] = {"file": m["file"], "artist": m["artist"], "license": m["license"]}
         except Exception as e:  # noqa: BLE001
