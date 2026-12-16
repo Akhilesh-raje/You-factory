@@ -1,0 +1,14 @@
+{
+ "_comment": "Main channel (Polo) posting windows, read by scripts/slot_open.py. Lives under channels/ because the heartbeat only checks out channels/ and scripts/. 07-10 and 19-22 New York = 12:00 and 00:00 UTC = every 12 hours.",
+ "audience_tz": "America/New_York",
+ "slots": [
+  [
+   7,
+   10
+  ],
+  [
+   19,
+   22
+  ]
+ ]
+}

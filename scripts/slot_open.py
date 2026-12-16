@@ -9,8 +9,8 @@ from zoneinfo import ZoneInfo
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ch = sys.argv[1] if len(sys.argv) > 1 else "main"
 cfg = {}
-try:   # the main channel's own times live in factory/config.json
-    cfg = json.loads(((ROOT / "factory" / "config.json") if ch == "main" else (ROOT / "channels" / ch / "config.json")).read_text(encoding="utf-8"))
+try:   # the main channel's own times live in channels/_main.json (the heartbeat only checks out channels/ and scripts/)
+    cfg = json.loads(((ROOT / "channels" / "_main.json") if ch == "main" else (ROOT / "channels" / ch / "config.json")).read_text(encoding="utf-8"))
 except Exception:  # noqa: BLE001
     pass
 tz = cfg.get("audience_tz", "America/New_York")
