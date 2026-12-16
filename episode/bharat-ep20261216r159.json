@@ -1,0 +1,977 @@
+{
+ "title": "Manipur Ka Wo Hiran Jo Pani Par KYUN Nachta Hai? | The Sangai Secret",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/loktak_lake_manipur.jpg",
+   "caption": "लोकटक झील, मणिपुर",
+   "sub": "2015",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "इमेजिन करिए एक ऐसा जंगल जो ज़मीन पर नहीं, बल्कि पानी पर तैर रहा है। और उससे भी अजीब बात—वहां एक ऐसा हिरन रहता है जो इस हिलती हुई ज़मीन पर नाचता है।",
+   "shots": [
+    {
+     "cue": "अजीब",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/sangai_brow_antlered_deer_ru.jpg",
+     "caption": "संगाई: नाचने वाला हिरन",
+     "sub": "इंफाल, मणिपुर",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "भारत का नक्शा",
+   "date": "PRESENT DAY",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi... आज हम मणिपुर के उस रहस्य की बात करेंगे जिसे दुनिया 'डांसिंग डियर' कहती है। ये हिरन पानी पर डूबता क्यों नहीं?",
+   "shots": [
+    {
+     "cue": "दुनिया",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/keibul_lamjao_nat_park_banne.jpg",
+     "caption": "केइबुल लामजाओ नेशनल पार्क",
+     "sub": "बिष्णुपुर, मणिपुर",
+     "move": "right"
+    },
+    {
+     "cue": "डूबता",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/sangai_deer_male_with_newbor.jpg",
+     "caption": "संगाई और उसका बच्चा",
+     "sub": "2018",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Myanmar",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "पूर्वोत्तर भारत",
+   "date": "PRESENT DAY",
+   "narration": "ये कहानी शुरू होती है मणिपुर की लोकटक झील से, जो उत्तर-पूर्वी भारत की ताज़े पानी की सबसे बड़ी झील है। लेकिन इसके दक्षिणी हिस्से में कुछ ऐसा है जो पूरी दुनिया में और कहीं नहीं मिलता।",
+   "shots": [
+    {
+     "cue": "लोकटक",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/pia22369_loktak_lake_india.jpg",
+     "caption": "लोकटक झील का सैटेलाइट व्यू",
+     "sub": "नासा द्वारा",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "हिस्से",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/loktak_lake_01.jpg",
+     "caption": "झील का खूबसूरत नज़ारा",
+     "sub": "मणिपुर",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/cervus_eldii4.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "यहाँ करीब 40 square kilometer का एक नेशनल पार्क है, जिसका नाम है केइबुल लामजाओ। ये दुनिया का इकलौता 'तैरता हुआ' नेशनल पार्क है। पर क्या कोई जंगल वाकई तैर सकता है?",
+   "shots": [
+    {
+     "cue": "इकलौता",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/etymology_of_a_classical_mei.jpg",
+     "caption": "केइबुल लामजाओ का नाम",
+     "sub": "मैतेई भाषा",
+     "move": "left"
+    },
+    {
+     "cue": "तैर",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/the_karang_island_in_the_lok.jpg",
+     "caption": "झील के बीच द्वीप",
+     "sub": "2021",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "तैरती हुई ज़मीन: फुमडी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/lost_identity_keibul_lamjao.jpg",
+   "caption": "फुमडी की परत",
+   "sub": "2014",
+   "move": "right",
+   "date": "GEOGRAPHY",
+   "narration": "इस तैरते हुए जंगल का राज़ छुपा है एक चीज़ में, जिसे स्थानीय लोग 'फुमडी' (Phumdi) कहते हैं। ये कोई ठोस ज़मीन नहीं है, बल्कि सड़ी-गली वनस्पतियों और मिट्टी का एक ढेर है।",
+   "shots": [
+    {
+     "cue": "ठोस",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/green_paddy.jpg",
+     "caption": "झील के पास के खेत",
+     "sub": "मणिपुर",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "फुमडी की मोटाई",
+   "items": [
+    {
+     "label": "न्यूनतम",
+     "value": "कुछ CM",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "अधिकतम",
+     "value": "2 मीटर",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "GEOGRAPHY",
+   "narration": "सोचिए, घास और पौधों की जड़ें आपस में इस कदर गुंथ जाती हैं कि वो एक स्पंज जैसा गद्दा बना लेती हैं। इसकी मोटाई कुछ सेंटीमीटर से लेकर करीब 2 मीटर तक हो सकती है।",
+   "shots": [
+    {
+     "cue": "स्पंज",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/loktak_lake_manipur.jpg",
+     "caption": "तैरती हुई वनस्पतियां",
+     "sub": "लोकटक",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "फुमडी का ढांचा",
+   "sub": "प्रतिशत",
+   "items": [
+    {
+     "label": "पानी के नीचे",
+     "value": 80.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "सतह के ऊपर",
+     "value": 20.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "GEOGRAPHY",
+   "narration": "इसका 4/5 हिस्सा पानी के नीचे रहता है और सिर्फ 20% हिस्सा ही ऊपर दिखाई देता है। लेकिन ये 20% हिस्सा इतना मज़बूत होता है कि हिरन जैसे बड़े जानवरों का वजन झेल लेता है।",
+   "shots": [
+    {
+     "cue": "वजन",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/sangai_brow_antlered_deer_ru.jpg",
+     "caption": "फुमडी पर खड़ा हिरन",
+     "sub": "मणिपुर ज़ू",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/sendra.jpg",
+   "caption": "झील का विस्तार",
+   "sub": "सेंद्रा हिल",
+   "move": "left",
+   "fit": "contain",
+   "date": "GEOGRAPHY",
+   "narration": "पर ज़रा सोचिए, अगर आप एक ऐसी ज़मीन पर चलें जो हर कदम के साथ नीचे दबती हो और हिलती हो, तो आप कैसे चलेंगे? संगाई ने इसका एक बहुत चालाक तरीका निकाला है।",
+   "shots": [
+    {
+     "cue": "चालाक",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/an_artwork_showing_a_sangai.jpg",
+     "caption": "संगाई का चित्रण",
+     "sub": "मैतेई कला",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "डांसिंग डियर का राज़",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/cervus_eldii4.jpg",
+   "caption": "संगाई की खास चाल",
+   "sub": "केइबुल लामजाओ",
+   "move": "right",
+   "date": "BIOLOGY",
+   "narration": "संगाई जब इन फुमडियों पर चलता है, तो वो बहुत संभलकर और रुक-रुक कर कदम रखता है। उसकी ये चाल ऐसी लगती है जैसे वो कोई डांस कर रहा हो। इसीलिए इसे 'डांसिंग डियर' कहा गया।",
+   "shots": [
+    {
+     "cue": "डांस",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/a_manipuri_dancer_in_traditi.jpg",
+     "caption": "मणिपुरी नृत्य",
+     "sub": "सांस्कृतिक संबंध",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "खुरों का आकार",
+   "items": [
+    {
+     "label": "आम हिरन",
+     "value": "छोटे/नुकीले",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "संगाई",
+     "value": "चौड़े/फैले हुए",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "BIOLOGY",
+   "narration": "लेकिन असली जादू उसके खुरों (hooves) में है। आम हिरनों के मुकाबले, संगाई के खुर काफी चौड़े और फैले हुए होते हैं। ये उसके शरीर के वजन को फुमडी की सतह पर बराबर बांट देते हैं।",
+   "shots": [
+    {
+     "cue": "बराबर",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/sangai_deer_replica_in_manip.jpg",
+     "caption": "संगाई का मॉडल",
+     "sub": "संगाई फेस्टिवल",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/india_relief_location_map.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "BIOLOGY",
+   "narration": "एक वयस्क नर हिरन का वजन करीब 110 किलो तक हो सकता है। इतने वजन के साथ स्पंज जैसी ज़मीन पर दौड़ना किसी चमत्कार से कम नहीं है। पर क्या आप जानते हैं इसे 'संगाई' ही क्यों कहते हैं?",
+   "shots": [
+    {
+     "cue": "दौड़ना",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/landscape_at_dawn.jpg",
+     "caption": "बिष्णुपुर का नज़ारा",
+     "sub": "मणिपुर",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/etymology_of_a_classical_mei.jpg",
+   "caption": "नाम का अर्थ",
+   "sub": "सा + गाई",
+   "move": "left",
+   "date": "BIOLOGY",
+   "narration": "मैतेई भाषा में 'सा' का मतलब है जानवर और 'गाई' का मतलब है इंतज़ार करना। ये हिरन भागते समय अचानक रुक कर पीछे मुड़कर देखता है, जैसे किसी का इंतज़ार कर रहा हो।",
+   "shots": [
+    {
+     "cue": "इंतज़ार",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/a_meitei_popular_cultural_il.jpg",
+     "caption": "लोकप्रिय चित्रण",
+     "sub": "मणिपुर",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "मौत के मुंह से वापसी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/calotes_mystaceus_manipur_jp.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1950-1975",
+   "narration": "एक वक्त ऐसा था जब दुनिया ने मान लिया था कि संगाई हमेशा के लिए खत्म हो चुके हैं। The sangai was believed to be almost extinct by 1950. लेकिन किस्मत को कुछ और ही मंज़ूर था।",
+   "shots": [
+    {
+     "cue": "किस्मत",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/landscape_with_flower.jpg",
+     "caption": "मणिपुर की प्रकृति",
+     "sub": "खोइजुमान",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/indian_classical_dance_forms.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1950-1975",
+   "narration": "1953 में लोकटक झील के पास अचानक 6 हिरन दिखाई दिए। ये किसी चमत्कार जैसा था! सरकार तुरंत हरकत में आई और 1966 में इसे वाइल्डलाइफ सैन्चुरी बना दिया गया।",
+   "shots": [
+    {
+     "cue": "हरकत",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/lost_identity_keibul_lamjao.jpg",
+     "caption": "पार्क की सुरक्षा",
+     "sub": "मणिपुर",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "संगाई की संख्या",
+   "sub": "वर्षों में",
+   "items": [
+    {
+     "label": "1975",
+     "value": 14.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "2016",
+     "value": 260.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1950-1975",
+   "narration": "लेकिन 1975 तक आते-आते हालात फिर बिगड़ गए। रेड डेटा बुक के मुताबिक, तब पूरी दुनिया में सिर्फ 14 संगाई बचे थे। सिर्फ 14! ये प्रजाति एक धागे से लटकी हुई थी।",
+   "shots": [
+    {
+     "cue": "धागे",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/sangai_deer_male_with_newbor.jpg",
+     "caption": "नई उम्मीद",
+     "sub": "संगाई शावक",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/keibul_lamjao_nat_park_banne.jpg",
+   "caption": "पार्क का प्रवेश द्वार",
+   "sub": "2018",
+   "move": "left",
+   "date": "1950-1975",
+   "narration": "आज कड़ी सुरक्षा के बाद इनकी संख्या करीब 260 तक पहुँच गई है। लेकिन जैसे ही ये खतरा टला, एक नया और बहुत बड़ा खतरा सामने आ गया। एक ऐसा खतरा जो ज़मीन ही छीन रहा है।",
+   "shots": [
+    {
+     "cue": "छीन",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/a_classical_meitei_colorful.jpg",
+     "caption": "बदलता इकोसिस्टम",
+     "move": "in",
+     "fit": "contain",
+     "sub": "लोकटक"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सिंक होता हुआ घर",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/pia22369_loktak_lake_india.jpg",
+   "caption": "लोकटक हाइड्रो प्रोजेक्ट",
+   "sub": "सैटेलाइट इमेज",
+   "move": "right",
+   "fit": "contain",
+   "date": "1983 - PRESENT",
+   "narration": "1983 में लोकटक झील पर 'इथाई बैराज' (Ithai Barrage) नाम का एक हाइड्रोइलेक्ट्रिक प्रोजेक्ट शुरू हुआ। बिजली बनाने के लिए झील के पानी का लेवल हमेशा ऊंचा रखा जाने लगा।",
+   "shots": [
+    {
+     "cue": "ऊंचा",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/sendra.jpg",
+     "caption": "झील का जलस्तर",
+     "sub": "मणिपुर",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/the_enchanting_manipuri_raas.jpg",
+   "caption": "कमज़ोर होती फुमडी",
+   "move": "in",
+   "sub": "2014",
+   "date": "1983 - PRESENT",
+   "narration": "पहले क्या होता था? सूखी ऋतु में पानी कम होता था और फुमडी झील की तलहटी से लग जाती थी। वहां से वो मिट्टी के पोषक तत्व सोखती थी। लेकिन अब ऐसा नहीं होता।",
+   "shots": [
+    {
+     "cue": "मिट्टी",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/green_paddy.jpg",
+     "caption": "मिट्टी का कटाव",
+     "sub": "मणिपुर",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "फुमडी की सेहत",
+   "items": [
+    {
+     "label": "पहले",
+     "value": "मोटी/मज़बूत",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "अब",
+     "value": "पतली/भुरभुरी",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1983 - PRESENT",
+   "narration": "अब फुमडी साल भर तैरती रहती है। उसे पोषण नहीं मिल रहा, जिससे वो पतली और कमज़ोर होती जा रही है। 1999 में तो फुमडी का एक बहुत बड़ा हिस्सा टूटकर बह गया था।",
+   "shots": [
+    {
+     "cue": "बह",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/the_karang_island_in_the_lok.jpg",
+     "caption": "टूटते हुए द्वीप",
+     "sub": "लोकटक",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/view_of_senapati.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1983 - PRESENT",
+   "narration": "अगर ये फुमडी खत्म हो गई, तो संगाई के पास रहने के लिए कोई जगह नहीं बचेगी। ये हिरन सिर्फ इसी 15-20 square kilometer के इलाके में सीमित रह गए हैं।",
+   "shots": [
+    {
+     "cue": "सीमित",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/view_of_new_karong.jpg",
+     "caption": "अंतिम ठिकाना",
+     "move": "in",
+     "sub": "मणिपुर"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "मणिपुर की आत्मा",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/a_meitei_popular_cultural_il.jpg",
+   "caption": "सांस्कृतिक महत्व",
+   "sub": "लोक कथा",
+   "move": "right",
+   "fit": "contain",
+   "date": "CULTURE",
+   "narration": "मैतेई समाज के लिए संगाई सिर्फ एक जानवर नहीं है। लोक कथाओं के मुताबिक, संगाई इंसान और प्रकृति के बीच की एक कड़ी है। इसे मारना एक बहुत बड़ा पाप माना जाता है।",
+   "shots": [
+    {
+     "cue": "प्रकृति",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/the_enchanting_manipuri_raas.jpg",
+     "caption": "रास पूर्णिमा",
+     "sub": "मणिपुरी संस्कृति",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/a_classical_meitei_colorful.jpg",
+   "caption": "खूमन खंबा की कथा",
+   "sub": "मणिपुरी कला",
+   "move": "left",
+   "fit": "contain",
+   "date": "CULTURE",
+   "narration": "एक मशहूर कहानी है कि राजकुमार पुडांगकोइ ने खुद को एक हिरन में बदल लिया था, जो बाद में संगाई कहलाया। इसीलिए आज भी मणिपुर की शाही नावों पर संगाई के सिर की आकृति बनी होती है।",
+   "shots": [
+    {
+     "cue": "आकृति",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/classical_meitei_sculptures.jpg",
+     "caption": "मैतेई मूर्तियां",
+     "sub": "इंफाल",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/loktak_lake_01.jpg",
+   "caption": "झील का भविष्य?",
+   "sub": "मणिपुर",
+   "move": "right",
+   "date": "CULTURE",
+   "narration": "संगाई आज मणिपुर की पहचान है। लेकिन सवाल ये है कि क्या हम विकास की दौड़ में उस इकलौते घर को बचा पाएंगे, जिसे प्रकृति ने हज़ारों सालों में बनाया है?",
+   "shots": [
+    {
+     "cue": "प्रकृति",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/breathtaking_beauty_of_dzuko.jpg",
+     "caption": "मणिपुर की खूबसूरती",
+     "sub": "ज़ुको घाटी",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/sangai_deer_replica_in_manip.jpg",
+   "caption": "संगाई को बचाएं",
+   "sub": "मणिपुर",
+   "move": "left",
+   "date": "CULTURE",
+   "narration": "क्या आपने कभी सोचा है कि अगर ये तैरता हुआ पार्क डूब गया, तो संगाई कहाँ जाएंगे? कमेंट्स में बताइए। मैं हूँ मीरा, ये था Polo Hindi—सब्सक्राइब करिए और मिलते हैं अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "अगले",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "JHEEL KE DUSRE RAHASYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/calotes_mystaceus_manipur_jp.jpg",
+   "caption": "ब्लू-क्रेस्टेड छिपकली",
+   "sub": "केइबुल लामजाओ",
+   "move": "right",
+   "date": "ECOSYSTEM",
+   "narration": "केइबुल लामजाओ नेशनल पार्क सिर्फ संगाई का घर नहीं है। ये एक पूरी दुनिया है, जहाँ पानी के नीचे और हवा में अजीबोगरीब जीव छुप कर रहते हैं।",
+   "shots": [
+    {
+     "cue": "दुनिया",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/olive_backed_pipit_anthus_ho.jpg",
+     "caption": "जैतून की पीठ वाला पिपिट",
+     "sub": "पार्क का पक्षी",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/a_manipuri_dancer_in_traditi.jpg",
+   "caption": "",
+   "move": "out",
+   "fit": "contain",
+   "date": "ECOSYSTEM",
+   "narration": "यहाँ के दलदली जंगलों में हॉग डियर, जंगली सूअर, और एशिया के सुनहरे बिल्ली जैसे जानवर भी घूमते हैं। पर उनकी नज़र बचाकर चलना आसान नहीं है।",
+   "shots": [
+    {
+     "cue": "जानवर",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/india_relief_location_map.jpg",
+     "caption": "झील का आर्द्रक्षेत्र",
+     "move": "out",
+     "fit": "contain",
+     "sub": "मणिपुर"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/indian_classical_dance_forms.jpg",
+   "caption": "पानी के नीचे का जीवन",
+   "move": "out",
+   "sub": "लोकटक झील",
+   "date": "ECOSYSTEM",
+   "narration": "और ज़रा पानी के अंदर देखिए। वहाँ अजगर, वाइपर, और कई तरह के सांप भी तैरते रहते हैं। ये पूरा इकोसिस्टम एक नाज़ुक संतुलन पर टिका हुआ है।",
+   "shots": [
+    {
+     "cue": "संतुलन",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/view_of_senapati.jpg",
+     "caption": "पूर्वोत्तर का रिलीफ मैप",
+     "move": "out",
+     "sub": "भौगोलिक स्थिति"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/view_of_new_karong.jpg",
+   "caption": "बदलता हुआ पर्यावरण",
+   "move": "out",
+   "sub": "2014",
+   "date": "ECOSYSTEM",
+   "narration": "लेकिन जब पानी का स्तर कृत्रिम रूप से बढ़ाया जाता है, तो इन सभी जीवों का घर खतरे में पड़ जाता है। क्या इंसानी ज़रूरतें इस नाज़ुक दुनिया को मिटा देंगी?",
+   "shots": [
+    {
+     "cue": "मिटा",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/olive_backed_pipit_anthus_ho.jpg",
+     "caption": "सेंद्रा से झील का नज़ारा",
+     "move": "out",
+     "sub": "मणिपुर"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BHAVISHYA KI CHUNAUTI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/landscape_at_dawn.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "CONSERVATION",
+   "narration": "आज सरकार और स्थानीय लोग मिलकर इस अनोखे पार्क को बचाने के लिए नए रास्ते तलाश रहे हैं। पेरीमीटर फेंसिंग बनाई गई है और सुरक्षा चौकियां भी लगाई गई हैं।",
+   "shots": [
+    {
+     "cue": "सुरक्षा",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/landscape_with_flower.jpg",
+     "caption": "पार्क का प्रवेश द्वार",
+     "move": "out",
+     "sub": "मणिपुर"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/an_artwork_showing_a_sangai.jpg",
+   "caption": "सुरक्षित माहौल में संगाई",
+   "move": "out",
+   "sub": "कनन पेंडारी",
+   "date": "CONSERVATION",
+   "narration": "यहाँ तक कि सेना के हेलिकॉप्टरों की मदद से हिरणों की गिनती की जाती है। ताकि एक-एक संगाई पर नज़र रखी जा सके और शिकारियों को रोका जा सके।",
+   "shots": [
+    {
+     "cue": "शिकारियों",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/breathtaking_beauty_of_dzuko.jpg",
+     "caption": "मणिपुर ज़ू में संगाई",
+     "move": "out",
+     "sub": "इंफाल"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/classical_meitei_sculptures.jpg",
+   "caption": "सांस्कृतिक प्रतीक",
+   "move": "out",
+   "fit": "contain",
+   "sub": "मणिपुरी नृत्य",
+   "date": "CONSERVATION",
+   "narration": "संगाई सिर्फ एक हिरन नहीं है, वो मणिपुर की धड़कन है। अगर लोकटक की फुमडी बची रही, तभी ये डांसिंग डियर भी पानी पर नाचते रहेंगे।",
+   "shots": [
+    {
+     "cue": "नाचते",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/cervus_eldii4.jpg",
+     "caption": "संगाई का कलात्मक रूप",
+     "move": "left",
+     "sub": "लोक कला"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/a_manipuri_dancer_in_traditi.jpg",
+   "caption": "संगाई फेस्टिवल",
+   "move": "left",
+   "fit": "contain",
+   "sub": "मणिपुर",
+   "date": "CONSERVATION",
+   "narration": "क्या आपको लगता है कि इंसान और प्रकृति साथ रह सकते हैं? नीचे कमेंट्स में ज़रूर लिखिए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "INSANO AUR KUDRAT KA SANGHARSH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/india_relief_location_map.jpg",
+   "caption": "लोकटक झील पर जीवन",
+   "move": "left",
+   "fit": "contain",
+   "sub": "मणिपुर",
+   "date": "MODERN CRISIS",
+   "narration": "बात सिर्फ पानी के स्तर की नहीं है। स्थानीय लोग भी अपनी आजीविका के लिए इसी झील पर निर्भर हैं। मछली पकड़ना और तैरती घास को काटना यहाँ आम बात है।",
+   "shots": [
+    {
+     "cue": "मछली",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/calotes_mystaceus_manipur_jp.jpg",
+     "caption": "झील के संसाधन",
+     "move": "left",
+     "sub": "लोकटक"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/sangai_deer_male_with_newbor.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "MODERN CRISIS",
+   "narration": "कई बार लोग फुमडी को टुकड़ों में काटकर नावों से खींचकर ले जाते हैं ताकि मछली पालन में उसका इस्तेमाल कर सकें। इससे यह नाज़ुक घर और भी तेजी से टूट रहा है।",
+   "shots": [
+    {
+     "cue": "टूट",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/sendra.jpg",
+     "caption": "घटता दायरा",
+     "move": "left",
+     "fit": "contain",
+     "sub": "2014"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "पार्क का क्षेत्रफल",
+   "items": [
+    {
+     "label": "1997",
+     "value": "4,000 हेक्टेयर",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "1998",
+     "value": "2,160 हेक्टेयर",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN CRISIS",
+   "narration": "दबाव इतना बढ़ा कि 1998 में पार्क के रिजर्व क्षेत्र को 4,000 हेक्टेयर से घटाकर सिर्फ 2,160 हेक्टेयर कर दिया गया। क्या इंसान अपनी भूख के लिए एक पूरी प्रजाति को मिटा देगा?",
+   "shots": [
+    {
+     "cue": "मिटा",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/lost_identity_keibul_lamjao.jpg",
+     "caption": "संकट में संगाई",
+     "move": "left",
+     "sub": "इंफाल"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/indian_classical_dance_forms.jpg",
+   "caption": "सेंद्रा हिल से दृश्य",
+   "move": "left",
+   "sub": "मणिपुर",
+   "date": "MODERN CRISIS",
+   "narration": "यही सबसे बड़ा सवाल है। अगर लोकटक के पानी को कुदरती तरीके से बहने नहीं दिया गया, तो वह दिन दूर नहीं जब ये नाचता हुआ हिरन सिर्फ किताबों में रह जाएगा।",
+   "shots": [
+    {
+     "cue": "किताबों",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/a_meitei_popular_cultural_il.jpg",
+     "caption": "संगाई की कला",
+     "move": "left",
+     "fit": "contain",
+     "sub": "मैतेई संस्कृति"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "UMEED KI EK NAYI KIRAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "संगाई की आबादी में सुधार",
+   "sub": "वर्ष और संख्या",
+   "items": [
+    {
+     "label": "1975",
+     "value": 14.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "2016",
+     "value": 260.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "FUTURE HOPE",
+   "narration": "लेकिन उम्मीद अभी बाकी है। जब पूरी दुनिया को लगा कि संगाई खत्म हो चुके हैं, तब वे वापस आए थे। आज भी वैज्ञानिक और स्थानीय लोग मिलकर इन्हें बचाने में जुटे हैं।",
+   "shots": [
+    {
+     "cue": "वापस",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/a_classical_meitei_colorful.jpg",
+     "caption": "नई उम्मीद का जन्म",
+     "move": "left",
+     "fit": "contain",
+     "sub": "संगाई शावक"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/the_enchanting_manipuri_raas.jpg",
+   "caption": "विश्व धरोहर का प्रयास",
+   "move": "left",
+   "sub": "केइबुल लामजाओ",
+   "date": "FUTURE HOPE",
+   "narration": "यूनेस्को (UNESCO) की संभावित सूची में इस पार्क को शामिल करने की कोशिशें चल रही हैं ताकि इसे वैश्विक सुरक्षा मिल सके। फुमडी और संगाई का यह रिश्ता बहुत अनमोल है।",
+   "shots": [
+    {
+     "cue": "अनमोल",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/view_of_senapati.jpg",
+     "caption": "लोकटक का सौंदर्य",
+     "move": "left",
+     "sub": "मणिपुर"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/view_of_new_karong.jpg",
+   "caption": "मणिपुरी विरासत",
+   "move": "left",
+   "sub": "पोलो और कला",
+   "date": "FUTURE HOPE",
+   "narration": "तो अगली बार जब आप मणिपुर का नाम सुनें, तो सिर्फ पोलो या नृत्य ही नहीं, बल्कि उस बेकसूर हिरन को भी याद रखिएगा जो पानी पर तैरती ज़मीन पर नाचता है।",
+   "shots": [
+    {
+     "cue": "हिरन",
+     "type": "image",
+     "src": "images/bharat-ep20261216r159/sangai_brow_antlered_deer_ru.jpg",
+     "caption": "सांस्कृतिक पहचान",
+     "move": "left",
+     "fit": "contain",
+     "sub": "मणिपुर"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261216r159/olive_backed_pipit_anthus_ho.jpg",
+   "caption": "संगाई महोत्सव",
+   "move": "left",
+   "sub": "मणिपुर",
+   "date": "FUTURE HOPE",
+   "narration": "क्या आपको लगता है कि हम इस तैरते हुए अजूबे को बचा पाएंगे? नीचे कमेंट्स में ज़रूर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  }
+ ]
+}

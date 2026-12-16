@@ -1,0 +1,44 @@
+{
+ "title": "KYUN NACHTA HAI / YE HIRAN?",
+ "shortTitle": [
+  "KYUN NACHTA HAI",
+  "YE HIRAN?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261216r159/sangai_brow_antlered_deer_ru.jpg",
+   "caption": "डांसिंग डियर",
+   "sub": "",
+   "move": "in",
+   "fit": "contain",
+   "narration": "मणिपुर के संगाई को 'डांसिंग डियर' कहा जाता है, लेकिन ये कोई शौक नहीं बल्कि मजबूरी है।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261216r159/cervus_eldii4.jpg",
+   "caption": "संतुलन का कमाल",
+   "sub": "",
+   "move": "left",
+   "narration": "तैरती हुई दलदली ज़मीन पर संतुलन बनाने के लिए ये हिरन रुक-रुक कर और संभलकर चलता है, जो नाचने जैसा लगता है।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261216r159/sangai_deer_replica_in_manip.jpg",
+   "caption": "संगाई के खुर",
+   "sub": "",
+   "move": "out",
+   "narration": "इनके खुर भी खास तौर पर चौड़े होते हैं ताकि ये पानी में न धंसें। और जानने के लिए Polo Hindi पर आएं!",
+   "shots": []
+  }
+ ]
+}
