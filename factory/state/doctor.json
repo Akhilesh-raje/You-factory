@@ -334,5 +334,13 @@
   "kind": "quota",
   "summary": "The Gemini API hit its free tier usage limit (429 error) and Wikimedia search was temporarily overloaded. While the system tried to use fallback models, they failed to generate the required YouTube Shorts content, triggering a safety check.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "49737064864",
+  "date": "2026-12-16 06:56",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The Wikimedia search API was overloaded and the AI models returned malformed or missing responses, causing the script to fall just 3 words short of the minimum word count requirement after multiple attempts.",
+  "action": "re-ran the factory once"
  }
 ]
