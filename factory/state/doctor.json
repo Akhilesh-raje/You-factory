@@ -310,5 +310,13 @@
   "kind": "transient",
   "summary": "The Remotion render failed because it could not load the image 'xu_ben_streams_and_mountains.jpg' from the local development server during chunk rendering. Re-running the workflow will resume from the failed chunk and typically succeed once the server/asset resolves correctly.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "49728239414",
+  "date": "2026-12-16 06:00",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The episode generation failed because free LLM endpoints returned rate limits (HTTP 429) and bad JSON responses during retry attempts, combined with a Wikimedia Commons search interruption. Re-running the workflow should succeed once rate limits reset.",
+  "action": "re-ran the factory once"
  }
 ]
