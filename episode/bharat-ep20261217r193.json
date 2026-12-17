@@ -1,0 +1,972 @@
+{
+ "title": "Har Saal Brahmaputra Ka Paani LAAL Kyun Ho Jata Hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/kamakhya_temple_on_the_ambub.jpg",
+   "caption": "नीलाचल पहाड़ी पर कामाख्या",
+   "sub": "Guwahati, Assam",
+   "move": "in",
+   "date": "MID-JUNE",
+   "narration": "हर साल जून के महीने में, जब मानसून की पहली बारिश असम की वादियों से टकराती है, तो ब्रह्मपुत्र नदी का पानी अचानक तीन दिनों के लिए सुर्ख लाल माना जाता है। इसी दौरान गुवाहाटी की नीलाचल पहाड़ी पर देश का सबसे अनोखा मेला शुरू होता है।",
+   "shots": [
+    {
+     "cue": "बारिश",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/bank_of_brahmaputra_river_gu.jpg",
+     "caption": "उफान पर ब्रह्मपुत्र",
+     "sub": "Guwahati",
+     "move": "left"
+    },
+    {
+     "cue": "मेला",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/ambubachi_mela_at_kamakhya_t.jpg",
+     "caption": "अंबुवाची का महापर्व",
+     "sub": "Kamakhya Temple",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/kamakhya_temple_guwahati.jpg",
+   "caption": "रहस्यमयी कामाख्या धाम",
+   "sub": "Nilachal Hill",
+   "move": "right",
+   "date": "MID-JUNE",
+   "narration": "मैं हूँ मीरा, Polo Hindi में आपका स्वागत है—और यकीन मानिए, जब मैंने इस घटना के पीछे का इतिहास और भूगोल पढ़ा, तो मेरे रोंगटे खड़े हो गए। क्या नदी वाकई खून की तरह लाल हो जाती है, या यह सिर्फ एक सदियों पुराना विश्वास है?",
+   "shots": [
+    {
+     "cue": "इतिहास",
+     "type": "map",
+     "focus": [
+      "India",
+      "Bangladesh",
+      "China"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ASSAM REGION"
+    },
+    {
+     "cue": "विश्वास",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/ambubachi_at_kamakhya_temple.jpg",
+     "caption": "श्रद्धालुओं का तांता",
+     "sub": "Ambubachi Gathering",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/ambubachi_mela_by_vikramjit.jpg",
+   "caption": "अंबुवाची महायोग",
+   "sub": "Annual Festival",
+   "move": "out",
+   "date": "MID-JUNE",
+   "narration": "इस उत्सव को कहा जाता है अंबुवाची मेला। इसे तांत्रिक शक्ति संप्रदाय का सबसे बड़ा पर्व माना जाता है। लेकिन मंदिर के भीतर क्या होता है, यह जानकर कोई भी हैरान रह जाएगा... क्योंकि यहाँ कोई साधारण मूर्ति है ही नहीं।",
+   "shots": [
+    {
+     "cue": "तांत्रिक",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/idol_at_kamakhya_temple_guwa.jpg",
+     "caption": "दीवारों पर उकेरी मूर्तियां",
+     "sub": "Temple Relief",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "मूर्ति",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/kamakhya1_jpg.jpg",
+     "caption": "मुख्य मंदिर का शिखर",
+     "sub": "Guwahati",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GARBHAGRIHA KA SACH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/kamakhya_temple_dev_8829.jpg",
+   "caption": "पत्थरों की प्राचीन नींव",
+   "sub": "Nilachal Hill",
+   "move": "left",
+   "date": "8TH CENTURY",
+   "narration": "नीलाचल की इस चोटी पर बना कामाख्या मंदिर भारत के 51 शक्तिपीठों में सबसे प्राचीन माना जाता है। गर्भगृह जमीन के नीचे एक अंधेरी, ठंडी गुफा में है, जहाँ पहुँचने के लिए बेहद संकरी और ढलान वाली सीढ़ियों से उतरना पड़ता है।",
+   "shots": [
+    {
+     "cue": "अंधेरी",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/kamakhya_adhisthana.jpg",
+     "caption": "प्राचीन अधिष्टान",
+     "sub": "Kamakhya Complex",
+     "move": "out"
+    },
+    {
+     "cue": "सीढ़ियों",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/the_kamakhya_temple_guwahati.jpg",
+     "caption": "गर्भगृह की ओर मार्ग",
+     "sub": "Guwahati, Assam",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/maa_kamakhya_temple_guwahati.jpg",
+   "caption": "प्राकृतिक जलस्रोत का धाम",
+   "sub": "Nilachal",
+   "move": "in",
+   "fit": "contain",
+   "date": "8TH CENTURY",
+   "narration": "वहाँ अंदर कोई प्रतिमा नहीं है। वहाँ सिर्फ एक प्राकृतिक पत्थर की दरार है, जो लगभग 10 इंच गहरी है। इस दरार के बीच से साल भर लगातार एक प्राकृतिक भूमिगत झरना बहता रहता है।",
+   "shots": [
+    {
+     "cue": "पत्थर",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/kamakhya_temple_guwahati_ass.jpg",
+     "caption": "नीलाचल शैली का मंदिर",
+     "sub": "Kamakhya",
+     "move": "left"
+    },
+    {
+     "cue": "झरना",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/pegions_at_the_kamakhya_temp.jpg",
+     "caption": "मंदिर प्रांगण",
+     "sub": "Guwahati",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/ambubachi_mela_at_kamakhya_t.jpg",
+   "caption": "कपाट बंद होने का समय",
+   "sub": "Ritual Seclusion",
+   "move": "right",
+   "date": "8TH CENTURY",
+   "narration": "मान्यता है कि आषाढ़ महीने में, जब सूर्य मिथुन राशि में प्रवेश करता है, देवी कामाख्या अपने वार्षिक रजस्वला चक्र से गुजरती हैं। इसी वजह से लगातार तीन दिनों तक मंदिर के कपाट पूरी तरह बंद कर दिए जाते हैं।",
+   "shots": [
+    {
+     "cue": "चक्र",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/singers_performing_bhajan_in.jpg",
+     "caption": "असमिया भजन कीर्तन",
+     "sub": "Guwahati",
+     "move": "in"
+    },
+    {
+     "cue": "कपाट",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/ambubachi_mela_by_vikramjit.jpg",
+     "caption": "भक्तों की भीड़",
+     "sub": "Nilachal Hill",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/ambubachi_at_kamakhya_temple.jpg",
+   "caption": "चौथे दिन दर्शन की प्रतीक्षा",
+   "sub": "Ambubachi Mela",
+   "move": "out",
+   "date": "8TH CENTURY",
+   "narration": "इन तीन दिनों में न कोई पूजा होती है, न पवित्र ग्रंथ पढ़े जाते हैं, और न ही जमीन पर हल चलाकर खेती की जाती है। माना जाता है कि धरती माता को विश्राम दिया जा रहा है। पर चौथे दिन जब मंदिर खुलता है, तो प्रसाद के रूप में क्या मिलता है?",
+   "shots": [
+    {
+     "cue": "खेती",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/brahmaputra_plains_in_goalpa.jpg",
+     "caption": "ब्रह्मपुत्र के मैदानी इलाके",
+     "sub": "Assam Plains",
+     "move": "right"
+    },
+    {
+     "cue": "प्रसाद",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/kamakhya_temple_on_the_ambub.jpg",
+     "caption": "अंगोदक और अंगवस्त्र",
+     "sub": "Sacred Offerings",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANGODAK AUR TANTRIK SADHNA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/debi_durga_sculpture_by_sand.jpg",
+   "caption": "शक्ति की उपासना",
+   "sub": "Historical Iconography",
+   "move": "left",
+   "fit": "contain",
+   "date": "10TH CENTURY",
+   "narration": "चौथे दिन देवी को स्नान कराकर दो तरह का प्रसाद बांटा जाता है: 'अंगोदक', यानी उस पवित्र भूमिगत झरने का जल, और 'अंगवस्त्र'—वो लाल कपड़ा जो उन तीन दिनों तक उस प्राकृतिक शिला पर ढका गया था।",
+   "shots": [
+    {
+     "cue": "कपड़ा",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/kamakhya_temple_dev_8829.jpg",
+     "caption": "लाल वस्त्रों से सजा परिसर",
+     "sub": "Nilachal Hill",
+     "move": "out"
+    },
+    {
+     "cue": "शिला",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/kamakhya_adhisthana.jpg",
+     "caption": "गर्भगृह की आधारशिला",
+     "sub": "Temple Foundation",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/bangladesh_loc_1996_map.jpg",
+   "caption": "अघोरी और साधुओं का संगम",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Guwahati",
+   "date": "10TH CENTURY",
+   "narration": "पूरे भारत से लाखों साधु यहाँ खिंचे चले आते हैं। काले वस्त्र पहने अघोरी, बंगाल के बाउल गायक, और वो तांत्रिक बाबा जो साल के बाकी दिन seclusion में रहते हैं और सिर्फ इन चार दिनों के लिए बाहर निकलते हैं।",
+   "shots": [
+    {
+     "cue": "गायक",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/singers_performing_bhajan_in.jpg",
+     "caption": "बाउल और लोक गायक",
+     "sub": "Assam",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/yarlong_tsangpo.jpg",
+   "caption": "हठयोग और कठिन साधनाएं",
+   "move": "in",
+   "sub": "Kamakhya Mela",
+   "date": "10TH CENTURY",
+   "narration": "कोई साधु ज़मीन में गड्ढा खोदकर घंटों सिर के बल खड़ा रहता है, तो कोई 'खड़े-बाबा' लगातार एक पैर पर दिन-रात बिता देता है। लेकिन इतिहासकार बताते हैं कि यह कोई अचानक पैदा हुआ रिवाज़ नहीं है।",
+   "shots": [
+    {
+     "cue": "पैर",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/idol_at_kamakhya_temple_guwa.jpg",
+     "caption": "प्राचीन योग मुद्राएं",
+     "sub": "Temple Sculptures",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "इतिहासकार",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/kamakhya_temple_guwahati.jpg",
+     "caption": "सदियों पुराना तांत्रिक केंद्र",
+     "sub": "Guwahati",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/eastern_bengal_assam_burmah.jpg",
+   "caption": "असम का ऐतिहासिक मानचित्र",
+   "sub": "1870 Survey",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "10TH CENTURY",
+   "narration": "कालिका पुराण और योगिनी तंत्र के मुताबिक, यहाँ की पूजा कामाख्या राज्य बनने से भी पहले किरात, कोच और राभा जनजातियों के बीच शुरू हुई थी। खासी भाषा में 'का मेइखा' का अर्थ बुजुर्ग-मौसी-माँ होता है। लेकिन फिर सवाल उठता है... ब्रह्मपुत्र का क्या?",
+   "shots": [
+    {
+     "cue": "जनजातियों",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/1814_thomson_map_of_northern.jpg",
+     "caption": "उत्तरी भारत और असम घाटी",
+     "sub": "1814 Thomson Map",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "सवाल",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/brahmaputra_from_hatisila_gu.jpg",
+     "caption": "विशाल ब्रह्मपुत्र का तट",
+     "sub": "Guwahati",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PAHADON KA LAL TOOFAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/sunset_in_dibrugarh.jpg",
+   "caption": "दिब्रूगढ़ में विशाल ब्रह्मपुत्र",
+   "sub": "Upper Assam",
+   "move": "left",
+   "fit": "contain",
+   "date": "GEOGRAPHY",
+   "narration": "क्या सचमुच पूरी नदी का पानी लाल हो जाता है? ज़रा इस नदी के पैमाने को देखिए। ब्रह्मपुत्र भारत की अकेली ऐसी बड़ी नदी है जिसका नाम पुल्लिंग है—ब्रह्मा का पुत्र। और यह दुनिया की 9वीं सबसे विशाल नदी है।",
+   "shots": [
+    {
+     "cue": "पुल्लिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/river_ferry_828301_1920.jpg",
+     "caption": "ब्रह्मपुत्र पर नाविक",
+     "sub": "Assam River Life",
+     "move": "out"
+    },
+    {
+     "cue": "विशाल",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/brahmaputra_system.jpg",
+     "caption": "ब्रह्मपुत्र नदी प्रणाली",
+     "sub": "Relief Map",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/yarlong_tsangpo.jpg",
+   "caption": "तिब्बत में यारलुंग त्सांगपो",
+   "sub": "Tibet Autonomous Region",
+   "move": "in",
+   "date": "GEOGRAPHY",
+   "narration": "यह नदी तिब्बत में कैलाश पर्वत के पास आंग्सी ग्लेशियर से निकलती है, जहाँ इसे यारलुंग त्सांगपो कहते हैं। वहाँ यह 5,000 मीटर गहरे गॉर्ज से होकर अरुणाचल प्रदेश में सियांग के रूप में दाखिल होती है।",
+   "shots": [
+    {
+     "cue": "ग्लेशियर",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/brahmaputra_from_ganden3.jpg",
+     "caption": "तिब्बती पठार से दृश्य",
+     "sub": "Tibet",
+     "move": "left"
+    },
+    {
+     "cue": "अरुणाचल",
+     "type": "map",
+     "focus": [
+      "India",
+      "China",
+      "Bhutan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "YARLUNG TO SIANG"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/brahmaputra_river_basin.jpg",
+   "caption": "ब्रह्मपुत्र बेसिन का विस्तार",
+   "sub": "Basin Map",
+   "move": "right",
+   "date": "GEOGRAPHY",
+   "narration": "असम में लोहित और दिबांग नदियाँ मिलने के बाद जब यह ब्रह्मपुत्र बनती है, तो बारिश के दिनों में इसके दोनों किनारे 8 किलोमीटर से भी ज़्यादा चौड़े हो जाते हैं! 3,000 किलोमीटर लंबी यह नदी किसी समंदर जैसी दिखती है।",
+   "shots": [
+    {
+     "cue": "किनारे",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/bank_of_brahmaputra_river_gu.jpg",
+     "caption": "गुवाहाटी में नदी का विस्तार",
+     "sub": "Assam",
+     "move": "in"
+    },
+    {
+     "cue": "समंदर",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/silhouette_of_a_fisherman_on.jpg",
+     "caption": "असम की जीवनरेखा",
+     "sub": "Fisherman on River",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/ganges_brahmaputra_meghna_ba.jpg",
+   "caption": "गंगा-ब्रह्मपुत्र-मेघना बेसिन",
+   "sub": "Drainage Basin",
+   "move": "out",
+   "date": "GEOGRAPHY",
+   "narration": "और ठीक इसी जगह विज्ञान और प्रकृति का खेल शुरू होता है। गंगा और ब्रह्मपुत्र मिलकर हर साल लगभग 1.87 बिलियन टन गाद और मिट्टी बहाकर ले जाती हैं—जो पूरी दुनिया में सबसे अधिक है!",
+   "shots": [
+    {
+     "cue": "मिट्टी",
+     "type": "info",
+     "kind": "bars",
+     "title": "Duniya Ka Sabse Bada Sediment Load",
+     "sub": "Billion tonnes per year",
+     "items": [
+      {
+       "label": "Ganga-Brahmaputra",
+       "value": 1.87,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Other Major Basins",
+       "value": 0.95,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "दुनिया",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/brahmaputra_plains_in_goalpa.jpg",
+     "caption": "बाढ़ और गाद का बहाव",
+     "sub": "Goalpara Plains",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MITTI YA CHAMATKAR?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/brahmaputra_from_hatisila_gu.jpg",
+   "caption": "पहाड़ियों से बहता जल",
+   "sub": "Hatisila Guwahati",
+   "move": "left",
+   "date": "THE PHENOMENON",
+   "narration": "जून के महीने में जब भीषण मानसूनी बारिश शुरू होती है, तो असम और मेघालय की पहाड़ियों की लाल लेटराइट मिट्टी कट-कटकर इन सैकड़ों पहाड़ी झरनों के ज़रिए ब्रह्मपुत्र में समाने लगती है।",
+   "shots": [
+    {
+     "cue": "लाल",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/1776_rennell_dury_wall_map_o.jpg",
+     "caption": "1776 का बंगाल-असम नक्शा",
+     "sub": "Rennell Map",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "झरनों",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/hinter_indien_karte_siam_bir.jpg",
+     "caption": "गाद से भरा पानी",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Guwahati Ghats"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/bangladesh_loc_1996_map.jpg",
+   "caption": "डाउनस्ट्रीम का भूगोल",
+   "sub": "Bangladesh LOC Map",
+   "move": "in",
+   "fit": "contain",
+   "date": "THE PHENOMENON",
+   "narration": "गुवाहाटी के पास ब्रह्मपुत्र शिलांग के पठार से टकराकर बेहद संकरी हो जाती है—सिर्फ 1 किलोमीटर चौड़ी।",
+   "shots": [
+    {
+     "cue": "पठार",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/brahmaputra_system.jpg",
+     "caption": "शिलांग पठार और गुवाहाटी",
+     "sub": "Relief Map",
+     "move": "left"
+    },
+    {
+     "cue": "जाती",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/sunset_in_dibrugarh.jpg",
+     "caption": "लाल रंग का गहरा बहाव",
+     "sub": "Assam Waters",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/brahmaputra_from_ganden3.jpg",
+   "caption": "सिंदूर और लाल रंग की परंपरा",
+   "move": "out",
+   "sub": "Ambubachi Festivities",
+   "date": "THE PHENOMENON",
+   "narration": "यही वजह है कि इस पूरे नदी तंत्र को प्राचीन काल से भारत की 'रेड रिवर' भी कहा जाता रहा है। लेकिन इसके साथ एक इंसानी परंपरा भी जुड़ी है—मंदिर के पुरोहित गर्भगृह की शिला पर सिंदूर और लाल कपड़े चढ़ाते हैं।",
+   "shots": [
+    {
+     "cue": "परंपरा",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/1776_rennell_dury_wall_map_o.jpg",
+     "caption": "शक्ति की लाल ध्वजा",
+     "move": "out",
+     "sub": "Nilachal"
+    },
+    {
+     "cue": "सिंदूर",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/the_kamakhya_temple_guwahati.jpg",
+     "caption": "कामाख्या का शिखर",
+     "sub": "Guwahati",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/maa_kamakhya_temple_guwahati.jpg",
+   "caption": "नीलाचल की वास्तुकला",
+   "sub": "Assam Architecture",
+   "move": "out",
+   "fit": "contain",
+   "date": "THE PHENOMENON",
+   "narration": "पहाड़ों की लाल मिट्टी, मानसून का प्रचंड उफान और सदियों पुरानी आस्था—तीनों मिलकर इस तीन दिन के दृश्य को अलौकिक बना देते हैं। पर क्या आप जानते हैं कि इस मंदिर को दोबारा किसने खड़ा किया था?",
+   "shots": [
+    {
+     "cue": "उफान",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/1814_thomson_map_of_northern.jpg",
+     "caption": "उफनती ब्रह्मपुत्र",
+     "move": "out",
+     "sub": "Flooded Basin"
+    },
+    {
+     "cue": "मंदिर",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/kamakhya_temple_guwahati_ass.jpg",
+     "caption": "कामाख्या का ऐतिहासिक ढांचा",
+     "sub": "Nilachal Type Dome",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AASTHA AUR VIGYAN KA MEL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/kamakhya1_jpg.jpg",
+   "caption": "मेघमुकदम का बनाया गुंबद",
+   "sub": "1565 Reconstruction",
+   "move": "left",
+   "date": "1565 TO PRESENT",
+   "narration": "1498 में हुसैन शाह के हमले के बाद यह मंदिर खंडहर बन गया था। फिर 1565 में कोच राजा नर नारायण और उनके सेनापति चिलाराई ने इसे फिर बनवाया। पत्थर का शिखर बार-बार गिर रहा था, तो मेघमुकदम नाम के एक कारीगर ने अनोखी तरकीब निकाली।",
+   "shots": [
+    {
+     "cue": "कारीगर",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/ganges_brahmaputra_meghna_ba.jpg",
+     "caption": "पत्थर और ईंट का संगम",
+     "move": "out",
+     "sub": "Temple Base"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/hinter_indien_karte_siam_bir.jpg",
+   "caption": "पूर्वोत्तर भारत का मानचित्र",
+   "sub": "1844 German Map",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1565 TO PRESENT",
+   "narration": "उसने ईंटों की चुनाई से मधुमक्खी के छत्ते जैसा गोल गुंबद तैयार किया, जिसे आज 'नीलाचल शैली' कहा जाता है। बाद में अहोम राजाओं ने इसे और भव्य रूप दिया।",
+   "shots": [
+    {
+     "cue": "गुंबद",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/pegions_at_the_kamakhya_temp.jpg",
+     "caption": "ईंटों का गोलाकार शिखर",
+     "move": "out",
+     "sub": "Kamrup Architecture"
+    },
+    {
+     "cue": "राजाओं",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/river_ferry_828301_1920.jpg",
+     "caption": "अहोम कालीन नक्काशी",
+     "move": "out",
+     "sub": "Temple Wall"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/brahmaputra_river_basin.jpg",
+   "caption": "अंबुवाची का अमर प्रवाह",
+   "move": "out",
+   "sub": "Guwahati, Assam",
+   "date": "1565 TO PRESENT",
+   "narration": "आज भी जब आईआईटी गुवाहाटी और राष्ट्रीय जलविज्ञान संस्थान ने यहाँ के भूमिगत झरनों का वैज्ञानिक अध्ययन किया, तो पाया कि यह प्राकृतिक जल प्रणाली सैकड़ों सालों से बिना रुके वैसे ही बह रही है।",
+   "shots": [
+    {
+     "cue": "वैज्ञानिक",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/debi_durga_sculpture_by_sand.jpg",
+     "caption": "प्राचीन जल प्रणाली का संरक्षण",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Hydrological Site"
+    },
+    {
+     "cue": "प्रणाली",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/silhouette_of_a_fisherman_on.jpg",
+     "caption": "नीलाचल की जीवंत परंपरा",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Nilachal Hill"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/eastern_bengal_assam_burmah.jpg",
+   "caption": "प्रकृति और आस्था का संगम",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Kamakhya, Guwahati",
+   "date": "1565 TO PRESENT",
+   "narration": "अंबुवाची सिर्फ एक धार्मिक मेला नहीं है—यह हिमालय की मिट्टी, मानसूनी भूगोल और जीवन देने वाली प्रकृति की शक्ति का सबसे गहरा उत्सव है। आपको क्या लगता है, क्या ऐसी परंपराएं प्रकृति को समझने का हमारा प्राचीन तरीका थीं? मुझे कमेंट्स में जरूर बताइए। मैं हूँ मीरा, यह था Polo Hindi—रोज़ एक नई कहानी के लिए सब्सक्राइब करें, और मिलते हैं अगले मैप पर!",
+   "shots": [
+    {
+     "cue": "उत्सव",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/bangladesh_loc_1996_map.jpg",
+     "caption": "ब्रह्मपुत्र की जीवनधारा",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Assam"
+    },
+    {
+     "cue": "सब्सक्राइब",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/yarlong_tsangpo.jpg",
+     "caption": "Polo Hindi के साथ यात्रा",
+     "move": "left",
+     "sub": "Brahmaputra Sunset"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PATAL SE BEHTI DHARA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/brahmaputra_from_ganden3.jpg",
+   "caption": "नीलाचल की गहराई",
+   "move": "left",
+   "sub": "Geological Survey",
+   "date": "GEOLOGY",
+   "narration": "लेकिन क्या आपने कभी सोचा है कि उस 10 इंच गहरी दरार में पानी आता कहाँ से है? नीलाचल पहाड़ी के नीचे एक रहस्यमयी जल प्रणाली है जो सदियों से कभी नहीं सूखी।",
+   "shots": [
+    {
+     "cue": "दरार",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/brahmaputra_system.jpg",
+     "caption": "प्राकृतिक जल का स्रोत",
+     "move": "left",
+     "sub": "Hydrology"
+    },
+    {
+     "cue": "प्रणाली",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/brahmaputra_plains_in_goalpa.jpg",
+     "caption": "नीलाचल के नीचे का जल",
+     "move": "left",
+     "sub": "Assam"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/1776_rennell_dury_wall_map_o.jpg",
+   "caption": "जल स्तर का प्रभाव",
+   "move": "left",
+   "sub": "Basin Pressure",
+   "date": "GEOLOGY",
+   "narration": "वैज्ञानिकों ने पाया कि मानसून के दौरान जब ब्रह्मपुत्र का स्तर बढ़ता है, तो ज़मीन के नीचे दबाव भी बदलता है। इसी दबाव की वजह से पहाड़ों की गहराई से वो लाल मिट्टी वाला पानी ऊपर की ओर रिसता है।",
+   "shots": [
+    {
+     "cue": "दबाव",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/1814_thomson_map_of_northern.jpg",
+     "caption": "हिमालयी जल का वेग",
+     "move": "left",
+     "sub": "Tibet to Assam"
+    },
+    {
+     "cue": "मिट्टी",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/ganges_brahmaputra_meghna_ba.jpg",
+     "caption": "मिट्टी और जल का संगम",
+     "move": "left",
+     "sub": "Historical Map"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/sunset_in_dibrugarh.jpg",
+   "caption": "शक्ति का प्रतीक",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Sacred Ritual",
+   "date": "GEOLOGY",
+   "narration": "मंदिर के कपाट बंद रहने के दौरान, इसी पानी को सोखने के लिए शिला पर सफेद कपड़े रखे जाते हैं। जब तीन दिन बाद ये कपड़े निकाले जाते हैं, तो वे पूरी तरह सुर्ख लाल हो चुके होते हैं। इसे ही 'अंगवस्त्र' कहा जाता है।",
+   "shots": [
+    {
+     "cue": "कपड़े",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/kamakhya1_jpg.jpg",
+     "caption": "लाल वस्त्रों की महिमा",
+     "move": "left",
+     "sub": "Kamakhya"
+    },
+    {
+     "cue": "पूरी",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/pegions_at_the_kamakhya_temp.jpg",
+     "caption": "आस्था का केंद्र",
+     "move": "left",
+     "sub": "1870 Survey"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/ambubachi_mela_by_vikramjit.jpg",
+   "caption": "आस्था बनाम विज्ञान",
+   "move": "left",
+   "sub": "Nilachal",
+   "date": "GEOLOGY",
+   "narration": "आस्था कहती है कि यह देवी का रक्त है, जबकि भूगोल कहता है कि यह पहाड़ों का हृदय है जो पानी के रूप में बह रहा है। क्या विज्ञान और चमत्कार एक ही सिक्के के दो पहलू हो सकते हैं?",
+   "shots": [
+    {
+     "cue": "भूगोल",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/ambubachi_mela_at_kamakhya_t.jpg",
+     "caption": "प्रकृति की पुकार",
+     "move": "left",
+     "sub": "Brahmaputra"
+    },
+    {
+     "cue": "पहलू",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/kamakhya_temple_guwahati.jpg",
+     "caption": "कामाख्या का रहस्य",
+     "move": "left",
+     "sub": "Guwahati"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NILACHAL KA NAYA ROOP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/singers_performing_bhajan_in.jpg",
+   "caption": "कोच कालीन निर्माण",
+   "move": "left",
+   "sub": "1565 Architecture",
+   "date": "2024 TO FUTURE",
+   "narration": "कामाख्या का यह मंदिर सिर्फ एक धार्मिक स्थल नहीं, बल्कि इंजीनियरिंग का एक अद्भुत नमूना भी है। 1565 में जब कोच कारीगरों ने इसे बनाया, तो उन्होंने इस्लामी वास्तुकला से प्रेरणा लेकर यह गुंबद बनाया था।",
+   "shots": [
+    {
+     "cue": "इंजीनियरिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/idol_at_kamakhya_temple_guwa.jpg",
+     "caption": "पत्थरों की कलाकारी",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Nilachal Style"
+    },
+    {
+     "cue": "गुंबद",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/river_ferry_828301_1920.jpg",
+     "caption": "ईंटों का प्राचीन काम",
+     "move": "left",
+     "sub": "Guwahati"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GUWAHATI PROJECT",
+   "date": "2024 TO FUTURE",
+   "narration": "आज भारत सरकार यहाँ 498 करोड़ रुपये की लागत से 'माँ कामाख्या एक्सेस कॉरिडोर' बना रही है। इसका मकसद मंदिर के आसपास की जगह को 3,000 से बढ़ाकर 1 लाख स्क्वायर फीट करना है।",
+   "shots": [
+    {
+     "cue": "करोड़",
+     "type": "info",
+     "kind": "bars",
+     "title": "Corridor Expansion",
+     "sub": "Square Feet",
+     "items": [
+      {
+       "label": "Old Space",
+       "value": 3000.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "New Space",
+       "value": 100000.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "मकसद",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/brahmaputra_river_basin.jpg",
+     "caption": "आधुनिक बदलाव",
+     "move": "left",
+     "sub": "Nilachal Hill"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/debi_durga_sculpture_by_sand.jpg",
+   "caption": "विकास की नई राह",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Future Corridor",
+   "date": "2024 TO FUTURE",
+   "narration": "यह बिल्कुल काशी विश्वनाथ कॉरिडोर जैसा भव्य होगा। लेकिन इस विकास के बीच वैज्ञानिकों के सामने एक बड़ी चुनौती थी—क्या खुदाई से वो प्राचीन जल स्रोत सूख तो नहीं जाएगा? आईआईटी गुवाहाटी की रिसर्च के बाद ही काम आगे बढ़ा।",
+   "shots": [
+    {
+     "cue": "चुनौती",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/silhouette_of_a_fisherman_on.jpg",
+     "caption": "संरक्षण और आस्था",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Guwahati"
+    },
+    {
+     "cue": "रिसर्च",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/kamakhya_temple_dev_8829.jpg",
+     "caption": "प्राकृतिक संतुलन",
+     "move": "left",
+     "sub": "Hydrological Study"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/kamakhya_adhisthana.jpg",
+   "caption": "ब्रह्मपुत्र का असली रंग",
+   "move": "left",
+   "sub": "Assam Waters",
+   "date": "2024 TO FUTURE",
+   "narration": "तो आखिर ब्रह्मपुत्र के लाल होने का असली सच क्या है? यह असम की वो लाल मिट्टी है जो मानसून की पहली बारिश में घुलकर नदी को नया रंग देती है, और कामाख्या की वो अटूट परंपरा जो प्रकृति के इस बदलाव को एक महान उत्सव में बदल देती है।",
+   "shots": [
+    {
+     "cue": "मिट्टी",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/ambubachi_at_kamakhya_temple.jpg",
+     "caption": "गाद और बारिश",
+     "move": "left",
+     "sub": "Goalpara"
+    },
+    {
+     "cue": "परंपरा",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/eastern_bengal_assam_burmah.jpg",
+     "caption": "अंबुवाची का समापन",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Nilachal"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r193/kamakhya_temple_on_the_ambub.jpg",
+   "caption": "असम की जीवनधारा",
+   "move": "left",
+   "sub": "Brahmaputra River",
+   "date": "2024 TO FUTURE",
+   "narration": "क्या आपने कभी ब्रह्मपुत्र का यह रौद्र रूप अपनी आँखों से देखा है? कमेंट्स में हमें ज़रूर बताएं। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "रौद्र",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/bank_of_brahmaputra_river_gu.jpg",
+     "caption": "विशाल ब्रह्मपुत्र",
+     "move": "left",
+     "sub": "Assam"
+    },
+    {
+     "cue": "बताएं।",
+     "type": "image",
+     "src": "images/bharat-ep20261217r193/brahmaputra_from_hatisila_gu.jpg",
+     "caption": "Polo Hindi",
+     "move": "left",
+     "sub": "See you on the next map"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "title": "दुनिया का सबसे / मिट्टी का सैलाब?",
+ "shortTitle": [
+  "दुनिया का सबसे",
+  "मिट्टी का सैलाब?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261217r193/ganges_brahmaputra_meghna_ba.jpg",
+   "caption": "गंगा-ब्रह्मपुत्र तंत्र",
+   "sub": "Drainage Map",
+   "move": "in",
+   "narration": "पूरी दुनिया में सबसे ज़्यादा गाद और मिट्टी बहाने वाली नदी प्रणाली कौन सी है?",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "1.87B",
+   "label": "टन मिट्टी प्रति वर्ष",
+   "narration": "यह कोई अमेज़न या मिसिसिपी नहीं, बल्कि गंगा और ब्रह्मपुत्र हैं, जो हर साल 1.87 बिलियन टन मिट्टी बहाकर ले जाती हैं!",
+   "shots": [],
+   "bg": "images/bharat-ep20261217r193/eastern_bengal_assam_burmah.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261217r193/brahmaputra_river_basin.jpg",
+   "caption": "ब्रह्मपुत्र का विशाल बेसिन",
+   "sub": "Assam Basin",
+   "move": "out",
+   "narration": "इसी भारी हिमालयी गाद से दुनिया का सबसे बड़ा डेल्टा बना है। इस नदी का पूरा भूगोल देखिए Polo Hindi पर!",
+   "shots": []
+  }
+ ]
+}
