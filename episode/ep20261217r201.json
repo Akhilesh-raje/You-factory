@@ -1,0 +1,993 @@
+{
+ "title": "Why Did This Ancient Crater Lake Turn PINK Overnight?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/lonar_crater_lake_nasa.jpg",
+   "caption": "Lonar Crater Lake",
+   "sub": "Buldhana, India",
+   "move": "in",
+   "date": "JUNE 2020",
+   "narration": "In the first week of June 2020, people living near a massive circular crater in western India woke up to an eerie sight. An emerald-green body of water had turned vivid, glowing pink practically overnight.",
+   "shots": [
+    {
+     "cue": "crater",
+     "type": "image",
+     "src": "images/ep20261217r201/lonar_crater_panorama.jpg",
+     "caption": "Crater basin panorama",
+     "sub": "Maharashtra",
+     "move": "left"
+    },
+    {
+     "cue": "overnight",
+     "type": "image",
+     "src": "images/ep20261217r201/san_francisco_bay_salt_ponds.jpg",
+     "caption": "Hypersaline pink water",
+     "sub": "Microbial bloom",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MAHARASHTRA, INDIA",
+   "date": "JUNE 2020",
+   "narration": "I'm Maya, welcome to Polo — and this sudden makeover baffled researchers across the world. The transformation happened in just two to three days, leaving local villagers and scientists asking what on earth had invaded the water.",
+   "shots": [
+    {
+     "cue": "scientists",
+     "type": "image",
+     "src": "images/ep20261217r201/india_lonar_crater_meteorite.jpg",
+     "caption": "Crater lake edge",
+     "sub": "Survey site",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/buldhana_road_by_hrushikesh.jpg",
+   "caption": "Buldhana district",
+   "sub": "Western India",
+   "move": "left",
+   "date": "JUNE 2020",
+   "narration": "This was not a manufactured chemicals spill or an industrial accident. The water sits inside Lonar Lake, tucked away in the Buldhana district of Maharashtra.",
+   "shots": [
+    {
+     "cue": "maharashtra",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BULDHANA DISTRICT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/temple_complex_at_lonar_crat.jpg",
+   "caption": "Ancient temples on rim",
+   "sub": "Lonar crater",
+   "move": "right",
+   "date": "JUNE 2020",
+   "narration": "For centuries, travelers and pilgrims had known this body of water for its constant, deep green tint. But when the color swapped to bright reddish-pink, panic began spreading through surrounding towns.",
+   "shots": [
+    {
+     "cue": "swapped",
+     "type": "image",
+     "src": "images/ep20261217r201/lonar_crater_seen_from_above.jpg",
+     "caption": "View from above rim",
+     "sub": "Lonar basin",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/crab_nebula.jpg",
+   "caption": "Deep space origin",
+   "sub": "Cosmic impact",
+   "move": "left",
+   "fit": "contain",
+   "date": "JUNE 2020",
+   "narration": "Was the lake poisoned, or was something prehistoric waking up inside the mud? To understand what happened, you have to go back to how this bizarre bowl arrived on Earth in the first place.",
+   "shots": [
+    {
+     "cue": "prehistoric",
+     "type": "image",
+     "src": "images/ep20261217r201/deccan_traps.jpg",
+     "caption": "Deccan volcanic province",
+     "sub": "Basalt bedrock",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A COSMIC HAMMER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/india_lonar_crater_meteorite.jpg",
+   "caption": "Crater identified 1823",
+   "sub": "Historic documentation",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "50,000 YEARS AGO",
+   "narration": "Lonar is not an ordinary volcanic crater, even though geologists spent decades arguing that it was. In 1823, a British officer named C.J.E. Alexander first brought it to modern scientific attention.",
+   "shots": [
+    {
+     "cue": "alexander",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LONAR BASIN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/deccan_trap_quarry_at_rajana.jpg",
+   "caption": "Basalt rock core",
+   "sub": "Deccan volcanic flows",
+   "move": "left",
+   "date": "50,000 YEARS AGO",
+   "narration": "For generations, experts assumed it was the vent of an extinct volcano. But beneath the crater floor, drill cores pulled up shattered rock containing telltale shatter cones and a mineral called maskelynite.",
+   "shots": [
+    {
+     "cue": "maskelynite",
+     "type": "image",
+     "src": "images/ep20261217r201/deccan_trap_infratrappean_fo.jpg",
+     "caption": "Shocked rock layers",
+     "sub": "Subsurface strata",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/crab_nebula.jpg",
+   "caption": "Hypervelocity collision",
+   "sub": "Meteor impact origin",
+   "move": "right",
+   "fit": "contain",
+   "date": "50,000 YEARS AGO",
+   "narration": "Maskelynite only forms under unimaginable pressure, the kind created by a hypervelocity collision. A massive space rock weighing about two million tonnes slammed directly into western India at blinding speed.",
+   "shots": [
+    {
+     "cue": "slammed",
+     "type": "info",
+     "kind": "compare",
+     "title": "Impact Energy",
+     "items": [
+      {
+       "label": "Meteorite Mass",
+       "value": "~2,000,000 t",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Crater Depth",
+       "value": "150 m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/lonar_crater_panorama.jpg",
+   "caption": "1.83 km wide crater",
+   "sub": "150 m deep",
+   "move": "left",
+   "date": "50,000 YEARS AGO",
+   "narration": "The impact carved out a bowl measuring 1.83 kilometers across and 150 meters deep. It hurled volcanic debris outward, creating a continuous blanket of ejecta that stretches two kilometers from the center.",
+   "shots": [
+    {
+     "cue": "blanket",
+     "type": "image",
+     "src": "images/ep20261217r201/lonar_crater_seen_from_above.jpg",
+     "caption": "Ejecta rim",
+     "sub": "Debris field",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Estimated Impact Age",
+   "sub": "thousand years ago (ka)",
+   "items": [
+    {
+     "label": "Thermoluminescence",
+     "value": 52.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Argon Dating (Disputed)",
+     "value": 570.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "50,000 YEARS AGO",
+   "narration": "Historians and geologists still debate its exact age. Earlier thermoluminescence dating placed the strike around 52,000 years ago, while newer argon dating suggested 570,000 years — though inherited argon likely inflated that number.",
+   "shots": [
+    {
+     "cue": "inflated",
+     "type": "image",
+     "src": "images/ep20261217r201/basalts_of_deccan_traps_geod.jpg",
+     "caption": "Ancient Deccan basalt",
+     "sub": "66 million years old",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/deccan_traps_from_the_sky_pa.jpg",
+   "caption": "Deccan Traps aerial view",
+   "sub": "Western India",
+   "move": "left",
+   "fit": "contain",
+   "date": "50,000 YEARS AGO",
+   "narration": "Either way, this crater is completely unique on planet Earth. But it wasn't just the space rock that made Lonar strange — it was the specific ground it landed on.",
+   "shots": [
+    {
+     "cue": "ground",
+     "type": "image",
+     "src": "images/ep20261217r201/deccan_plateau.jpg",
+     "caption": "Deccan Plateau basalt",
+     "sub": "Igneous terrain",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MOON SOIL IN MAHARASHTRA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/deccan_traps_maharashtra_ind.jpg",
+   "caption": "Basalt volcanic traps",
+   "sub": "Satellite image",
+   "move": "right",
+   "date": "GEOLOGICAL DISCOVERY",
+   "narration": "Lonar is the only known impact crater on Earth formed entirely within volcanic basalt. The meteorite punched straight into the Deccan Traps, an enormous volcanic province laid down roughly 66 million years ago.",
+   "shots": [
+    {
+     "cue": "province",
+     "type": "image",
+     "src": "images/ep20261217r201/deccan_traps_ranipur_geodil.jpg",
+     "caption": "Basalt rock outcrop",
+     "sub": "Deccan volcanic bed",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IIT BOMBAY STUDY",
+   "date": "GEOLOGICAL DISCOVERY",
+   "narration": "Because basalt covers large swaths of the Moon and Mars, space agencies treat Lonar like an alien laboratory. In 2019, researchers at IIT Bombay analyzed soil samples from inside the crater.",
+   "shots": [
+    {
+     "cue": "crater",
+     "type": "image",
+     "src": "images/ep20261217r201/upper_cretaceous_lameta_form.jpg",
+     "caption": "Deccan basalt formations",
+     "sub": "Geological section",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/shri_kumareshwar_temple_lona.jpg",
+   "caption": "Impact shock minerals",
+   "move": "in",
+   "sub": "Apollo rock parallels",
+   "date": "GEOLOGICAL DISCOVERY",
+   "narration": "What they found was astounding. The minerals in Lonar's soil bore striking similarities to lunar rock samples brought back to Earth by NASA's Apollo missions.",
+   "shots": [
+    {
+     "cue": "apollo",
+     "type": "image",
+     "src": "images/ep20261217r201/gomukh_temple_lonar_lake_mah.jpg",
+     "caption": "Extraterrestrial geology",
+     "move": "in",
+     "sub": "Lunar mineral match"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/kamijiya_devi_temple_lonar_m.jpg",
+   "caption": "Martian-like ejecta",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Radial debris flow",
+   "date": "GEOLOGICAL DISCOVERY",
+   "narration": "Even the debris flows around the rim mirror formations observed on Mars. When the meteorite struck, pulverized rock flowed outward at speeds of tens of meters per second, freezing into radial layers.",
+   "shots": [
+    {
+     "cue": "layers",
+     "type": "image",
+     "src": "images/ep20261217r201/lonar_crater_lake_nasa.jpg",
+     "caption": "Circular impact basin",
+     "sub": "Orbital imagery",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/line_of_hills_nashik_distric.jpg",
+   "caption": "Surrounding wildlife hills",
+   "sub": "Maharashtra nature",
+   "move": "right",
+   "date": "GEOLOGICAL DISCOVERY",
+   "narration": "Yet despite being made of space debris and ancient lava, life flourished around it. The lush crater forest supports wolves, gazelles, and over 160 species of birds.",
+   "shots": [
+    {
+     "cue": "forest",
+     "type": "image",
+     "src": "images/ep20261217r201/dhodani_panvel_maharashtra_p.jpg",
+     "caption": "Forest slope ecosystem",
+     "sub": "Western Ghats region",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/kamijiya_devi_temple_lonar_m.jpg",
+   "caption": "Kamalja Devi Temple",
+   "sub": "Lonar rim",
+   "move": "left",
+   "fit": "contain",
+   "date": "GEOLOGICAL DISCOVERY",
+   "narration": "Centuries-old temples like the Kamalja Devi temple and the Daitya Sudan temple line the rim. But down in the water itself, a completely different world was stewing.",
+   "shots": [
+    {
+     "cue": "daitya",
+     "type": "image",
+     "src": "images/ep20261217r201/temple_of_daitya_sudana_buld.jpg",
+     "caption": "Daitya Sudan Temple",
+     "sub": "Buldhana district",
+     "move": "out"
+    },
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261217r201/shri_kumareshwar_temple_lona.jpg",
+     "caption": "Ancient crater shrine",
+     "sub": "Submerged shorelines",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TRAPPED SODA BASIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CLOSED BASIN",
+   "date": "ENDYS AND ALKALINITY",
+   "narration": "Lonar Lake sits in what hydrologists call an endorheic basin. That is a fancy word for a dead end: water flows in from tiny seasonal streams and freshwater springs, but absolutely nothing flows out.",
+   "shots": [
+    {
+     "cue": "springs",
+     "type": "image",
+     "src": "images/ep20261217r201/gomukh_temple_lonar_lake_mah.jpg",
+     "caption": "Gomukh Temple spring",
+     "sub": "Freshwater feeder",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/maharashtra_panoramio.jpg",
+   "caption": "Heated Deccan plains",
+   "sub": "High evaporation",
+   "move": "out",
+   "fit": "contain",
+   "date": "ENDYS AND ALKALINITY",
+   "narration": "When water enters the basin, its only escape route is pure evaporation under the scorching Maharashtra sun. Over tens of thousands of years, as water evaporated into thin air, dissolved minerals stayed behind.",
+   "shots": [
+    {
+     "cue": "dissolved",
+     "type": "image",
+     "src": "images/ep20261217r201/deccan_trap.jpg",
+     "caption": "Mineral-rich geology",
+     "sub": "Basalt chemistry",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Water pH Comparison",
+   "sub": "pH scale (alkalinity)",
+   "items": [
+    {
+     "label": "Pure Water",
+     "value": 7.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Lonar Lake Water",
+     "value": 10.5,
+     "color": "#b83227"
+    }
+   ],
+   "date": "ENDYS AND ALKALINITY",
+   "narration": "The result is a chemical soup that is both hyper-saline and heavily soda-rich. The water's alkalinity regularly records pH readings between 9 and 10.5, nearly as caustic as household ammonia.",
+   "shots": [
+    {
+     "cue": "ammonia",
+     "type": "image",
+     "src": "images/ep20261217r201/top_20_most_poulated_places.jpg",
+     "caption": "Hyper-alkaline lake",
+     "move": "in",
+     "sub": "pH 9 to 10.5"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/san_francisco_bay_salt_ponds.jpg",
+   "caption": "Extreme salt ecology",
+   "sub": "Microbial habitat",
+   "move": "out",
+   "date": "ENDYS AND ALKALINITY",
+   "narration": "Most fish and common freshwater creatures would die instantly in this brine. Yet Lonar is teaming with microscopic life, including brand-new species like the bacteria Nitritalea halalkaliphila and the fungus Curvularia lonarensis.",
+   "shots": [
+    {
+     "cue": "fungus",
+     "type": "image",
+     "src": "images/ep20261217r201/water_sport_nashik_district.jpg",
+     "caption": "Surface waters",
+     "sub": "Microbial colonies",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/bali_khila_rajgad_maharashtr.jpg",
+   "caption": "Traditional green hue",
+   "move": "in",
+   "sub": "Cyanobacteria bloom",
+   "date": "ENDYS AND ALKALINITY",
+   "narration": "Normally, vast colonies of green cyanobacteria belonging to the genus Arthrospira blanket the surface. They thrive in alkaline soda, giving the crater its signature emerald jewel look. But in 2020, the balance snapped.",
+   "shots": [
+    {
+     "cue": "snapped",
+     "type": "image",
+     "src": "images/ep20261217r201/balaji_temple_of_buldhana_cr.jpg",
+     "caption": "Abrupt color shift",
+     "move": "in",
+     "sub": "June 2020 trigger"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MICROSCOPIC TAKEOVER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/inscriptions_at_lonar_crater.jpg",
+   "caption": "Receding lake rim",
+   "move": "in",
+   "sub": "Low water levels",
+   "date": "THE PINK TRIGGER",
+   "narration": "In early 2020, water levels in Lonar dropped significantly before the summer monsoon. With less water in the crater, the concentration of salt and alkaline soda skyrocketed to extreme highs.",
+   "shots": [
+    {
+     "cue": "skyrocketed",
+     "type": "image",
+     "src": "images/ep20261217r201/top_20_most_poulated_places.jpg",
+     "caption": "High salinity brine",
+     "move": "out",
+     "sub": "Evaporation effect"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/inscriptions_at_lonar_crater.jpg",
+   "caption": "Ancient hidden world",
+   "sub": "Microbial survivors",
+   "move": "in",
+   "date": "THE PINK TRIGGER",
+   "narration": "That hyper-salty spike was bad news for the usual green cyanobacteria. But for an ancient family of organisms known as Haloarchaea, it was the exact invitation they were waiting for.",
+   "shots": [
+    {
+     "cue": "haloarchaea",
+     "type": "image",
+     "src": "images/ep20261217r201/bali_khila_rajgad_maharashtr.jpg",
+     "caption": "Haloarchaea bloom",
+     "move": "out",
+     "sub": "Reddish pigmentation"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Salinity Threshold",
+   "items": [
+    {
+     "label": "Ocean Water",
+     "value": "3.5% Salt",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Haloarchaea Need",
+     "value": ">10% Salt",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "THE PINK TRIGGER",
+   "narration": "Haloarchaea are not actually true bacteria, but members of Archaea, an ancient branch of single-celled life. They crave salt, requiring salt concentrations above ten percent just to survive.",
+   "shots": [
+    {
+     "cue": "survive",
+     "type": "image",
+     "src": "images/ep20261217r201/deccan_trap_quarry_at_rajana.jpg",
+     "caption": "Basalt basin reservoir",
+     "sub": "Extreme salinity",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/water_sport_nashik_district.jpg",
+   "caption": "Carotenoid pigment",
+   "move": "out",
+   "sub": "UV protective barrier",
+   "date": "THE PINK TRIGGER",
+   "narration": "To survive punishing ultraviolet radiation under the blazing sun, these microbes pack their cell membranes with carotenoid pigments. In massive densities, these pigments tint entire bodies of water ruby-pink.",
+   "shots": [
+    {
+     "cue": "ruby-pink",
+     "type": "image",
+     "src": "images/ep20261217r201/line_of_hills_nashik_distric.jpg",
+     "caption": "Color transformation",
+     "move": "out",
+     "sub": "Summer 2020"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/maharashtra_panoramio.jpg",
+   "caption": "Alternative energy capture",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Retinal phototrophy",
+   "date": "THE PINK TRIGGER",
+   "narration": "Even more incredible, they possess bacteriorhodopsin, a purple protein related to the rhodopsin in our own eyes. It captures sunlight directly to produce chemical energy, completely bypassing plant photosynthesis.",
+   "shots": [
+    {
+     "cue": "photosynthesis",
+     "type": "image",
+     "src": "images/ep20261217r201/dhodani_panvel_maharashtra_p.jpg",
+     "caption": "Pink haloarchaea bloom",
+     "move": "out",
+     "sub": "Sunlight conversion"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/deccan_traps_from_the_sky_pa.jpg",
+   "caption": "Transformed crater lake",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Rapid June bloom",
+   "date": "THE PINK TRIGGER",
+   "narration": "When conditions peaked in June 2020, Halobacterium populations exploded by trillions within forty-eight hours. The green algae died back, and the microbes' pink sunscreen completely commandeered the lake.",
+   "shots": [
+    {
+     "cue": "commandeered",
+     "type": "image",
+     "src": "images/ep20261217r201/deccan_traps_maharashtra_ind.jpg",
+     "caption": "Dramatic pink lake",
+     "move": "out",
+     "sub": "Buldhana phenomenon"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A WINDOW TO OTHER WORLDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/buldhana_road_by_hrushikesh.jpg",
+   "caption": "Return of the green hue",
+   "move": "out",
+   "sub": "Monsoon dilution",
+   "date": "LOOKING TO MARS",
+   "narration": "As soon as the monsoon rains rolled in later that year, freshwater diluted the basin. Salinity dropped, the Halobacterium died back, and Lonar slowly shifted back to its customary emerald shade.",
+   "shots": [
+    {
+     "cue": "shade",
+     "type": "image",
+     "src": "images/ep20261217r201/temple_of_daitya_sudana_buld.jpg",
+     "caption": "Rain-fed water levels",
+     "move": "out",
+     "sub": "Salinity decrease"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/temple_complex_at_lonar_crat.jpg",
+   "caption": "Protected Ramsar site",
+   "sub": "Global heritage status",
+   "move": "in",
+   "date": "LOOKING TO MARS",
+   "narration": "In November 2020, Lonar was designated an internationally protected Ramsar wetland, and in 2024 it was named a Global Geological Heritage Site by the International Union of Geological Sciences.",
+   "shots": [
+    {
+     "cue": "heritage",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HERITAGE SITE 2024"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/balaji_temple_of_buldhana_cr.jpg",
+   "caption": "Astrobiology analogue",
+   "move": "out",
+   "sub": "Martian conditions",
+   "date": "LOOKING TO MARS",
+   "narration": "Astrobiologists still study the crater intensely. Because the atmospheric pressure on Mars is so thin that pure water boils away, any standing water on the red planet would have to be hyper-saline brine.",
+   "shots": [
+    {
+     "cue": "brine",
+     "type": "image",
+     "src": "images/ep20261217r201/deccan_trap_infratrappean_fo.jpg",
+     "caption": "Basaltic Mars analogue",
+     "move": "out",
+     "sub": "Deccan volcanic plain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/deccan_traps.jpg",
+   "caption": "Extraterrestrial analogue",
+   "move": "out",
+   "sub": "Lonar impact crater",
+   "date": "LOOKING TO MARS",
+   "narration": "If life ever survived in the basalt craters of Mars, it may look almost identical to the pink microbes sleeping at the bottom of Lonar right now.",
+   "shots": [
+    {
+     "cue": "microbes",
+     "type": "image",
+     "src": "images/ep20261217r201/deccan_trap.jpg",
+     "caption": "Microbial extremophiles",
+     "move": "out",
+     "sub": "Haloarchaea colonies"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/deccan_plateau.jpg",
+   "caption": "Lonar Crater Lake",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Buldhana, Maharashtra",
+   "date": "LOOKING TO MARS",
+   "narration": "If a meteor punched a crater into your hometown, what strange secrets would it dredge up? Tell me in the comments below. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "map",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEE YOU ON THE NEXT MAP"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANCIENT DEMON'S LAIR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/deccan_traps_ranipur_geodil.jpg",
+   "caption": "Daitya Sudan Temple",
+   "move": "out",
+   "sub": "Buldhana district",
+   "date": "8TH CENTURY ONWARD",
+   "narration": "Long before modern microbiologists analyzed its salty water, ancient travelers treated Lonar as sacred ground. Local folklore linked the crater directly to the god Vishnu, who supposedly slew the subterranean demon Lonasura right here.",
+   "shots": [
+    {
+     "cue": "vishnu",
+     "type": "image",
+     "src": "images/ep20261217r201/upper_cretaceous_lameta_form.jpg",
+     "caption": "Balaji Temple",
+     "move": "out",
+     "sub": "Buldhana"
+    },
+    {
+     "cue": "demon",
+     "type": "image",
+     "src": "images/ep20261217r201/basalts_of_deccan_traps_geod.jpg",
+     "caption": "Ancient temple carvings",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Lonar rim"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/crab_nebula.jpg",
+   "caption": "Kamalja Devi Temple",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Crater slope",
+   "date": "8TH CENTURY ONWARD",
+   "narration": "Descriptions appearing in the eighth-century Skanda Purana and the Mughal-era Ain-i-Akbari point to its fame. Medieval builders surrounded the crater with stone temples in the Hemadpanti and Chalukya architectural styles.",
+   "shots": [
+    {
+     "cue": "ain-i-akbari",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HISTORIC SHRINES"
+    },
+    {
+     "cue": "chalukya",
+     "type": "image",
+     "src": "images/ep20261217r201/san_francisco_bay_salt_ponds.jpg",
+     "caption": "Shri Kumareshwar Temple",
+     "move": "left",
+     "sub": "Lonar Lake"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/india_lonar_crater_meteorite.jpg",
+   "caption": "Gomukh spring shrine",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Crater edge",
+   "date": "8TH CENTURY ONWARD",
+   "narration": "Several of these shrines, including the Shankar Ganesha temple, sit right along the waterline, occasionally disappearing beneath the rising brine. But this centuries-old sanctuary now faces unprecedented pressure from the outside world.",
+   "shots": [
+    {
+     "cue": "rising",
+     "type": "image",
+     "src": "images/ep20261217r201/lonar_crater_panorama.jpg",
+     "caption": "Deccan basalt walls",
+     "move": "left",
+     "sub": "Lonar basin"
+    },
+    {
+     "cue": "pressure",
+     "type": "image",
+     "src": "images/ep20261217r201/lonar_crater_lake_nasa.jpg",
+     "caption": "Buldhana approach",
+     "move": "left",
+     "sub": "Maharashtra"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIVING SECRET",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/shri_kumareshwar_temple_lona.jpg",
+   "caption": "Satellite view",
+   "move": "left",
+   "sub": "Deccan Traps",
+   "date": "TODAY",
+   "narration": "Human expansion has encroached on the rim. Runoff from agricultural pesticides, sewage disposal, and illegal mining increasingly seep into the closed basin, threatening this irreplaceable ecosystem.",
+   "shots": [
+    {
+     "cue": "pesticides",
+     "type": "image",
+     "src": "images/ep20261217r201/gomukh_temple_lonar_lake_mah.jpg",
+     "caption": "Crater surroundings",
+     "move": "left",
+     "sub": "Maharashtra"
+    },
+    {
+     "cue": "closed",
+     "type": "image",
+     "src": "images/ep20261217r201/kamijiya_devi_temple_lonar_m.jpg",
+     "caption": "Basalt terrain",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Deccan province"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/top_20_most_poulated_places.jpg",
+   "caption": "Forest slopes",
+   "move": "left",
+   "sub": "Wildlife sanctuary",
+   "date": "TODAY",
+   "narration": "To safeguard it, Maharashtra created the Lonar Wildlife Sanctuary in 2000, adding the lake itself in 2016. Today, researchers monitor the water continuously, because its strange pink turn revealed its deepest secret.",
+   "shots": [
+    {
+     "cue": "wildlife",
+     "type": "image",
+     "src": "images/ep20261217r201/bali_khila_rajgad_maharashtr.jpg",
+     "caption": "Buldhana settlements",
+     "move": "left",
+     "sub": "Maharashtra"
+    },
+    {
+     "cue": "pink",
+     "type": "info",
+     "kind": "compare",
+     "title": "Lake Color Drivers",
+     "items": [
+      {
+       "label": "Emerald Green",
+       "value": "Cyanobacteria",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Ruby Pink",
+       "value": "Haloarchaea",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r201/water_sport_nashik_district.jpg",
+   "caption": "Basalt formation",
+   "move": "left",
+   "sub": "Deccan plateau",
+   "date": "TODAY",
+   "narration": "The lake did not turn pink from toxic waste. It changed because a meteorite forged a closed basalt cauldron, where blistering evaporation allowed salt-loving Haloarchaea to seize control. Would you ever swim in an alien soda lake like this? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "meteorite",
+     "type": "image",
+     "src": "images/ep20261217r201/line_of_hills_nashik_distric.jpg",
+     "caption": "Shocked basalt rocks",
+     "move": "left",
+     "sub": "Impact site"
+    },
+    {
+     "cue": "haloarchaea",
+     "type": "image",
+     "src": "images/ep20261217r201/maharashtra_panoramio.jpg",
+     "caption": "Basement rock layers",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Crater geology"
+    },
+    {
+     "cue": "subscribe",
+     "type": "image",
+     "src": "images/ep20261217r201/dhodani_panvel_maharashtra_p.jpg",
+     "caption": "Western India hills",
+     "move": "left",
+     "sub": "Maharashtra"
+    }
+   ]
+  }
+ ]
+}

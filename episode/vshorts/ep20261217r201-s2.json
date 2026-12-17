@@ -1,0 +1,56 @@
+{
+ "title": "THE LAKE AS HARSH / AS AMMONIA",
+ "shortTitle": [
+  "THE LAKE AS HARSH",
+  "AS AMMONIA"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Lonar Lake has water so alkaline its pH hits ten point five — almost as caustic as household cleaning ammonia.",
+   "type": "photo",
+   "src": "images/ep20261217r201/dhodani_panvel_maharashtra_p.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261217r201/lonar_crater_panorama.jpg",
+   "caption": "Closed endorheic basin",
+   "sub": "No outflow",
+   "move": "left",
+   "narration": "It sits in a closed crater basin with zero outlets, meaning incoming water can only escape through pure evaporation.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261217r201/gomukh_temple_lonar_lake_mah.jpg",
+   "caption": "Mineral concentration",
+   "sub": "Evaporation trap",
+   "move": "out",
+   "narration": "Over fifty thousand years, evaporating water concentrated dissolved minerals into a caustic, hyper-saline soda cocktail.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LONAR CRATER, INDIA",
+   "narration": "Discover how ancient microbes survive this cauldron on Polo!",
+   "shots": [],
+   "bg": "images/ep20261217r201/gomukh_temple_lonar_lake_mah.jpg"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "title": "LUNAR ROCKS IN / AN INDIAN CRATER?",
+ "shortTitle": [
+  "LUNAR ROCKS IN",
+  "AN INDIAN CRATER?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261217r201/india_lonar_crater_meteorite.jpg",
+   "caption": "Apollo mineral match",
+   "sub": "Lonar crater",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "Soil inside a crater in western India perfectly matches moon rocks brought back by Apollo astronauts.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261217r201/deccan_traps_maharashtra_ind.jpg",
+   "caption": "Basalt volcanic traps",
+   "sub": "Maharashtra",
+   "move": "left",
+   "narration": "Lonar Crater is the only impact crater on Earth formed entirely in volcanic basalt.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "2,000,000 t",
+   "label": "Meteorite Mass",
+   "narration": "A two-million-tonne meteorite slammed into the Deccan Traps, shocking the bedrock into minerals rarely seen outside lunar samples.",
+   "shots": [],
+   "bg": "images/ep20261217r201/dhodani_panvel_maharashtra_p.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261217r201/lonar_crater_lake_nasa.jpg",
+   "caption": "Full mystery on Polo",
+   "sub": "Watch now",
+   "move": "right",
+   "narration": "Catch the full story of Lonar Crater on Polo!",
+   "shots": []
+  }
+ ]
+}
