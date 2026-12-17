@@ -1,0 +1,1028 @@
+{
+ "title": "Why Does This Bird NEVER Stop Flying?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/wonder_albat.jpg",
+   "caption": "The Wandering Albatross",
+   "sub": "South Georgia Island",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "There is a bird that can travel 75,000 miles in a single year. That is like flying around the entire planet three times, mostly without ever touching land.",
+   "shots": [
+    {
+     "cue": "planet",
+     "type": "map",
+     "focus": [
+      "Antarctica",
+      "Australia",
+      "South Africa",
+      "Argentina"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTHERN OCEAN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/diomedea_exulans_se_tasmania.jpg",
+   "caption": "A giant of the skies",
+   "sub": "Tasman Peninsula",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "I'm Maya, and this is Polo. Honestly, the wandering albatross might be the closest thing nature has to a perpetual motion machine.",
+   "shots": [
+    {
+     "cue": "motion",
+     "type": "image",
+     "src": "images/ep20261217r205/diomedea_exulans_in_flight_s.jpg",
+     "caption": "Gliding indefinitely",
+     "sub": "Southern Ocean",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/phoebastria_irrorata_flying.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "It spends nearly its entire life in the air, only landing to feed or breed on a few tiny, isolated islands. But here is the part that sounds impossible.",
+   "shots": [
+    {
+     "cue": "impossible",
+     "type": "image",
+     "src": "images/ep20261217r205/2020_11_crozet_islands_wande.jpg",
+     "caption": "Possession Island colony",
+     "sub": "Crozet Archipelago",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "12-Day Travel",
+   "items": [
+    {
+     "label": "Albatross",
+     "value": "6,000 km",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Record",
+     "value": "3,700 mi",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "It can travel over 6,000 miles in just twelve days. And it does this while barely flapping its wings at all. How is that even physically possible?",
+   "shots": [
+    {
+     "cue": "flapping",
+     "type": "image",
+     "src": "images/ep20261217r205/wandering_albatross_east_of.jpg",
+     "caption": "Locked wings",
+     "sub": "Tasmania",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BUILT FOR THE GALE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Maximum Wingspan",
+   "sub": "meters",
+   "items": [
+    {
+     "label": "Albatross",
+     "value": 3.7,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Average",
+     "value": 3.1,
+     "color": "#b83227"
+    }
+   ],
+   "date": "BIOLOGY",
+   "narration": "To understand how they do it, you have to look at the sheer scale of this bird. The wandering albatross, or 'Snowy' albatross, has the largest wingspan of any living bird on Earth.",
+   "shots": [
+    {
+     "cue": "wandering",
+     "type": "image",
+     "src": "images/ep20261217r205/snowy_albatross_0a2a8292.jpg",
+     "caption": "The Snowy Albatross",
+     "sub": "Off Tasmania",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/flight_support_for_albatross.jpg",
+   "caption": "Massive scale",
+   "sub": "Auckland, NZ",
+   "move": "out",
+   "fit": "contain",
+   "date": "BIOLOGY",
+   "narration": "Tip to tip, they can reach about 12 feet. Did you know there are reports of two specimens with massive 4.22 and 5.3-meter wingspans? Even though they're unverified, those 13 to 17-foot measurements are staggering.",
+   "shots": [
+    {
+     "cue": "these",
+     "type": "image",
+     "src": "images/ep20261217r205/the_migration_of_birds_thoma.jpg",
+     "caption": "Historical illustration",
+     "sub": "1912 archive",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/wandering_albatross_37174049.jpg",
+   "caption": "Heavy lifter",
+   "sub": "Victoria, Australia",
+   "move": "in",
+   "date": "BIOLOGY",
+   "narration": "Most adults weigh between 14 and 26 pounds. But keeping those massive wings open in a gale would usually burn through a bird's energy in minutes.",
+   "shots": [
+    {
+     "cue": "energy",
+     "type": "image",
+     "src": "images/ep20261217r205/diomedea_exulans_in_flight_2.jpg",
+     "caption": "Effortless flight",
+     "sub": "Tasman Sea",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/the_structure_and_life_of_bi.jpg",
+   "caption": "Internal mechanics",
+   "sub": "1895 diagram",
+   "move": "out",
+   "old": true,
+   "date": "BIOLOGY",
+   "narration": "The albatross has a secret weapon in its skeleton. It has a special structure that allows it to 'lock' its wings into place once they are fully spread.",
+   "shots": [
+    {
+     "cue": "that",
+     "type": "image",
+     "src": "images/ep20261217r205/gibson_s_albatross_0a2a4153.jpg",
+     "caption": "Rigid wings",
+     "sub": "Tasmania",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/buller_s_albatross_east_of_t.jpg",
+   "caption": "Natural glider",
+   "sub": "Tasman Peninsula",
+   "move": "in",
+   "date": "BIOLOGY",
+   "narration": "This means they don't have to use any muscle tension to stay in a glide. They are basically living kites. But a kite still needs a string, or it eventually falls. How do they stay up?",
+   "shots": [
+    {
+     "cue": "falls",
+     "type": "image",
+     "src": "images/ep20261217r205/phoebastria_irrorata_flying.jpg",
+     "caption": "Banking turn",
+     "sub": "Galapagos Islands",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WIND THIEF",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/dynamicsoaringkepps_jpg.jpg",
+   "caption": "Dynamic soaring demo",
+   "sub": "Idaho Falls, ID",
+   "move": "out",
+   "date": "PHYSICS",
+   "narration": "The answer is a technique called 'dynamic soaring.' It is a way of stealing energy directly from the wind.",
+   "shots": [
+    {
+     "cue": "stealing",
+     "type": "image",
+     "src": "images/ep20261217r205/ocean_wind_53982055417.jpg",
+     "caption": "Southern Ocean winds",
+     "sub": "2024",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/ocean_wind_53983253654.jpg",
+   "caption": "Wind shear layers",
+   "sub": "Surface friction",
+   "move": "in",
+   "date": "PHYSICS",
+   "narration": "Over the open ocean, the wind isn't uniform. Because wave friction drags against the air, you'll mostly find wind gradients forming right near the water's surface or around various physical obstructions.",
+   "shots": [
+    {
+     "cue": "surface",
+     "type": "image",
+     "src": "images/ep20261217r205/nasa_s_earth_minute_ocean_wi.jpg",
+     "caption": "Global wind patterns",
+     "sub": "NASA satellite",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/ocean_wind_53983269669.jpg",
+   "caption": "The zigzag pattern",
+   "sub": "Southern Ocean",
+   "move": "out",
+   "date": "PHYSICS",
+   "narration": "The albatross flies in a zigzag loop between these layers. It dives downwind, picking up massive groundspeed from the tailwind. Then, it turns sharply and climbs back up.",
+   "shots": [
+    {
+     "cue": "climbs",
+     "type": "image",
+     "src": "images/ep20261217r205/waved_albatross_in_flight_es.jpg",
+     "caption": "Catching the lift",
+     "sub": "Espanola Island",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/ocean_wind_53982965011.jpg",
+   "caption": "Harvesting energy",
+   "sub": "2024",
+   "move": "in",
+   "date": "PHYSICS",
+   "narration": "As it hits that faster layer of air head-on, its airspeed suddenly jumps. This gives it the lift to climb back up without a single flap. It can do this for hours.",
+   "shots": [
+    {
+     "cue": "flap",
+     "type": "image",
+     "src": "images/ep20261217r205/chatham_albatross_0a2a3857.jpg",
+     "caption": "Effortless lift",
+     "sub": "Tasmania",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/grand_albatros_mhnt.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "PHYSICS",
+   "narration": "They can travel 22 meters forward for every single meter they drop. It is the most efficient travel in the animal kingdom. But living at sea comes with a salty problem.",
+   "shots": [
+    {
+     "cue": "salty",
+     "type": "image",
+     "src": "images/ep20261217r205/southern_ocean_32650862394.jpg",
+     "caption": "The harsh environment",
+     "sub": "Southern Ocean",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PINK STAIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/gibson_s_albatross_0a2a8124.jpg",
+   "caption": "Gibson's Albatross",
+   "sub": "Note neck color",
+   "move": "in",
+   "date": "ADAPTATION",
+   "narration": "If you look closely at some albatrosses, you will see a strange pink or yellow stain on their necks. It isn't a birthmark. It is actually salt.",
+   "shots": [
+    {
+     "cue": "salt",
+     "type": "image",
+     "src": "images/ep20261217r205/royal_albatross_east_of_the.jpg",
+     "caption": "Southern Royal",
+     "sub": "Tasmania",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/mbnms_humpback_whale_spy_hop.jpg",
+   "caption": "Ocean dwellers",
+   "sub": "Monterey Bay",
+   "move": "out",
+   "fit": "contain",
+   "date": "ADAPTATION",
+   "narration": "Because they spend so much time over the ocean, they end up drinking a lot of seawater. To survive, they have a specialized salt gland right above their nose.",
+   "shots": [
+    {
+     "cue": "nose",
+     "type": "image",
+     "src": "images/ep20261217r205/snowy_albatross_0a2a8292.jpg",
+     "caption": "Pink bill anatomy",
+     "sub": "Tasmania",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/diomedea_exulans_se_tasmania.jpg",
+   "caption": "Desalination in action",
+   "sub": "Tasman Sea",
+   "move": "in",
+   "date": "ADAPTATION",
+   "narration": "This gland filters the salt out of their blood and drips it out of their nostrils as a high-saline solution. They are literally crying out the ocean.",
+   "shots": [
+    {
+     "cue": "crying",
+     "type": "image",
+     "src": "images/ep20261217r205/wonder_albat.jpg",
+     "caption": "Resting bird",
+     "sub": "South Georgia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia",
+    "South Africa"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RANGE: 28° TO 60° S",
+   "date": "ADAPTATION",
+   "narration": "They spend years like this, wandering from 28 to 60 degrees south. They hunt squid, fish, and crustaceans near the surface, mostly during the day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261217r205/nasa_satellite_view_of_south.jpg",
+     "caption": "Feeding grounds",
+     "sub": "Phytoplankton bloom",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/southern_ocean_seamounts.jpg",
+   "caption": "Remote outposts",
+   "sub": "Southern Ocean map",
+   "move": "in",
+   "date": "ADAPTATION",
+   "narration": "But eventually, even the most dedicated wanderer has to come home. And for an albatross, 'home' is a very lonely place.",
+   "shots": [
+    {
+     "cue": "lonely",
+     "type": "image",
+     "src": "images/ep20261217r205/peterborough_au_port_campbel.jpg",
+     "caption": "Rugged coastlines",
+     "sub": "Victoria, Australia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ELEVEN WEEKS OF WAITING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/port_campbell_au_port_campbe.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "REPRODUCTION",
+   "narration": "Albatrosses mate for life. Every two years, they return to islands like the Crozets or South Georgia to find their partner.",
+   "shots": [
+    {
+     "cue": "partner",
+     "type": "image",
+     "src": "images/ep20261217r205/2020_11_crozet_islands_wande.jpg",
+     "caption": "Reunion on land",
+     "sub": "Possession Island",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/grand_albatros_mhnt.jpg",
+   "caption": "Wandering Albatross egg",
+   "sub": "Museum collection",
+   "move": "in",
+   "fit": "contain",
+   "date": "REPRODUCTION",
+   "narration": "Their courtship is a wild display of screams, whistles, and bill-clapping. Once they settle, they lay a single white egg about 10 centimeters long.",
+   "shots": [
+    {
+     "cue": "they",
+     "type": "image",
+     "src": "images/ep20261217r205/princetown_au_port_campbell.jpg",
+     "caption": "Waved albatross display",
+     "move": "in",
+     "sub": "Galapagos"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/southern_ocean_2_jpg.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "REPRODUCTION",
+   "narration": "The incubation takes 11 weeks. That is one of the longest of any bird species. Both parents take turns sitting on the nest for weeks at a time while the other hunts.",
+   "shots": [
+    {
+     "cue": "hunts",
+     "type": "image",
+     "src": "images/ep20261217r205/bright_waters_of_the_souther.jpg",
+     "caption": "Rich hunting grounds",
+     "sub": "Great Calcite Belt",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Breeding Age",
+   "sub": "years",
+   "items": [
+    {
+     "label": "Albatross",
+     "value": 11.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Small Birds",
+     "value": 1.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "REPRODUCTION",
+   "narration": "Young birds don't even start breeding until they are 11 to 15 years old. But once they start, they can live for over 50 years.",
+   "shots": [
+    {
+     "cue": "50",
+     "type": "image",
+     "src": "images/ep20261217r205/wandering_albatross_east_of.jpg",
+     "caption": "A long-lived elder",
+     "sub": "Tasmania",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/port_campbell_au_port_campbe.jpg",
+   "caption": "Shipwreck Coast",
+   "sub": "Australia",
+   "move": "out",
+   "date": "REPRODUCTION",
+   "narration": "For centuries, these birds were the only companions for sailors in the 'dreary solitudes' of the southern seas. But that companionship had a dark side.",
+   "shots": [
+    {
+     "cue": "dark",
+     "type": "image",
+     "src": "images/ep20261217r205/the_migration_of_birds_thoma.jpg",
+     "caption": "Old world records",
+     "sub": "1912",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SAILOR'S PIPE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/the_structure_and_life_of_bi.jpg",
+   "caption": "Avian bone structure",
+   "sub": "Hollow and strong",
+   "move": "in",
+   "old": true,
+   "date": "HISTORY",
+   "narration": "Sailors used to catch albatrosses for their long wing bones. They were so light and strong that they made perfect stems for tobacco pipes.",
+   "shots": [
+    {
+     "cue": "pipes",
+     "type": "image",
+     "src": "images/ep20261217r205/john_swinney_at_ocean_winds.jpg",
+     "caption": "Human interaction",
+     "sub": "Scotland",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/migration_patterns_of_white.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "HISTORY",
+   "narration": "In New Zealand, the Māori used those same bones to make needles, fish hooks, and even flutes called kōauau. They were a vital resource.",
+   "shots": [
+    {
+     "cue": "flutes",
+     "type": "image",
+     "src": "images/ep20261217r205/princetown_au_port_campbell.jpg",
+     "caption": "New Zealand coast",
+     "sub": "Twelve Apostles",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/curlew_sandpiper_flag_no_5r1.jpg",
+   "caption": "Ancient legends",
+   "move": "in",
+   "fit": "contain",
+   "sub": "1912",
+   "date": "HISTORY",
+   "narration": "But killing one was also seen as terrible luck. You might know the phrase 'an albatross around his neck' from the poem The Rime of the Ancient Mariner.",
+   "shots": [
+    {
+     "cue": "neck",
+     "type": "image",
+     "src": "images/ep20261217r205/wandering_albatross_37174049.jpg",
+     "caption": "The burden",
+     "sub": "Port Fairy",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/ocean_and_wind_dynamics_in_t.jpg",
+   "caption": "Global currents",
+   "sub": "Modern tracking",
+   "move": "out",
+   "date": "HISTORY",
+   "narration": "Today, the albatross is facing a much more modern curse. And it is happening thousands of miles from any city.",
+   "shots": [
+    {
+     "cue": "curse",
+     "type": "image",
+     "src": "images/ep20261217r205/pellichero_2018_southern_oce.jpg",
+     "caption": "Ocean layers",
+     "sub": "Research data",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAST GREAT FLIGHT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/curlew_sandpiper_flag_no_5r1.jpg",
+   "caption": "Tracking wildlife",
+   "sub": "Conservation efforts",
+   "move": "in",
+   "fit": "contain",
+   "date": "CONSERVATION",
+   "narration": "The biggest threat to these birds is longline fishing. They are attracted to the bait and get caught on the hooks, drowning before they can escape.",
+   "shots": [
+    {
+     "cue": "hooks",
+     "type": "image",
+     "src": "images/ep20261217r205/southern_ocean_2_jpg.jpg",
+     "caption": "Dangerous waters",
+     "sub": "Southern Ocean",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Annual Mortality",
+   "items": [
+    {
+     "label": "Adult Loss",
+     "value": "7.8%",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Replacement",
+     "value": "Low",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "CONSERVATION",
+   "narration": "How often do these birds survive? Well, back in 2003, the annual death rate for adults was estimated to be between 5% and 7.8%. Because they breed so slowly, that loss is devastating for the population.",
+   "shots": [
+    {
+     "cue": "devastating",
+     "type": "image",
+     "src": "images/ep20261217r205/dynamicsoaringkepps_jpg.jpg",
+     "caption": "Vulnerable colonies",
+     "move": "out",
+     "sub": "Crozet Islands"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/diomedea_exulans_in_flight_s.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "CONSERVATION",
+   "narration": "There is some hope, though. New fishing measures around South Georgia have reduced bycatch by 99%. We are learning to share the ocean with its rightful owners.",
+   "shots": [
+    {
+     "cue": "owners",
+     "type": "image",
+     "src": "images/ep20261217r205/diomedea_exulans_in_flight_2.jpg",
+     "caption": "A future in flight",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Tasmania"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/peterborough_au_port_campbel.jpg",
+   "caption": "Master of wind",
+   "move": "out",
+   "sub": "East of Tasmania",
+   "date": "CONSERVATION",
+   "narration": "Next time you see a bird flapping its wings hard to stay in the air, think of the albatross—the bird that figured out how to let the wind do all the work.",
+   "shots": [
+    {
+     "cue": "work",
+     "type": "image",
+     "src": "images/ep20261217r205/southern_ocean_32650862394.jpg",
+     "caption": "The Infinite Wanderer",
+     "move": "out",
+     "sub": "South Georgia"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica",
+    "South Africa",
+    "Argentina"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE SOUTHERN OCEAN",
+   "date": "CONSERVATION",
+   "narration": "If you could fly anywhere in the world without stopping, where would you go? I'm Maya, this was Polo—subscribe for more stories from the map, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "next",
+     "type": "image",
+     "src": "images/ep20261217r205/mbnms_humpback_whale_spy_hop.jpg",
+     "caption": "See you on the next map",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Southern Ocean"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HEAVYWEIGHT EXILE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Fledgling vs Adult",
+   "sub": "kilograms",
+   "items": [
+    {
+     "label": "Immature",
+     "value": 16.1,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Adult Male",
+     "value": 11.1,
+     "color": "#b83227"
+    }
+   ],
+   "date": "BIOLOGY",
+   "narration": "Before a young albatross takes its first flight, it is actually heavier than its parents. On their very first flights, young birds can weigh as much as 16.1 kilograms—or 35 pounds—thanks to heavy fat stores they'll burn off as they travel.",
+   "shots": [
+    {
+     "cue": "fat",
+     "type": "image",
+     "src": "images/ep20261217r205/migration_patterns_of_white.jpg",
+     "caption": "Fat reserves for flight",
+     "move": "out",
+     "sub": "Crozet Islands"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/nasa_satellite_view_of_south.jpg",
+   "caption": "Immature plumage",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Victoria, Australia",
+   "date": "BIOLOGY",
+   "narration": "As they wander, their chocolate-brown feathers slowly turn a snowy white. They will spend almost their entire lives over the waves, but they aren't just drifting.",
+   "shots": [
+    {
+     "cue": "drifting",
+     "type": "image",
+     "src": "images/ep20261217r205/gibson_s_albatross_0a2a4153.jpg",
+     "caption": "Transitioning to white",
+     "sub": "Tasmania",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica",
+    "South Africa",
+    "Australia"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SIX-YEAR EXILE",
+   "date": "BIOLOGY",
+   "narration": "They are true exiles of the wind, often staying at sea for six years straight. But how do we know their flight technique actually works?",
+   "shots": [
+    {
+     "cue": "works",
+     "type": "image",
+     "src": "images/ep20261217r205/southern_ocean_seamounts.jpg",
+     "caption": "Mapping the wanderer",
+     "sub": "Southern Ocean",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HUMAN TEST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/royal_albatross_east_of_the.jpg",
+   "caption": "Human dynamic soaring",
+   "move": "out",
+   "sub": "Idaho Falls, ID",
+   "date": "1974",
+   "narration": "In 1974, a pilot named Ingo Renner proved the albatross’s secret could work for humans too. He dived his glider between still air and a 40-knot wind.",
+   "shots": [
+    {
+     "cue": "glider",
+     "type": "image",
+     "src": "images/ep20261217r205/john_swinney_at_ocean_winds.jpg",
+     "caption": "Testing the wind",
+     "sub": "Scotland",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Glider Performance",
+   "items": [
+    {
+     "label": "Max Speed",
+     "value": "10x Wind",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Duration",
+     "value": "20 mins",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1974",
+   "narration": "By copying the bird's zigzag loop, he stayed at 350 meters for twenty minutes without any rising air. He even flew into the wind at ten times its own speed.",
+   "shots": [
+    {
+     "cue": "ten",
+     "type": "image",
+     "src": "images/ep20261217r205/ocean_wind_53982055417.jpg",
+     "caption": "High velocity gradients",
+     "sub": "Southern Ocean",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/buller_s_albatross_east_of_t.jpg",
+   "caption": "Energy harvesting",
+   "move": "out",
+   "sub": "Tasman Sea",
+   "date": "1974",
+   "narration": "The mystery isn't just big wings. It is the ability to harvest energy from the wind gradient itself. They are the only animals that treat the air like a battery.",
+   "shots": [
+    {
+     "cue": "battery",
+     "type": "image",
+     "src": "images/ep20261217r205/chatham_albatross_0a2a3857.jpg",
+     "caption": "The wind thief",
+     "sub": "Tasmania",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/gibson_s_albatross_0a2a8124.jpg",
+   "caption": "The Great Albatross",
+   "move": "out",
+   "sub": "Tasmania",
+   "date": "1974",
+   "narration": "If you could have one biological superpower from the animal kingdom, would it be this endless flight? I'm Polo. See you on the next map. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "subscribe",
+     "type": "map",
+     "focus": [
+      "Australia",
+      "Antarctica"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SOUTHERN SPEEDSTER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/ocean_wind_53983253654.jpg",
+   "caption": "Wind shear layers",
+   "sub": "Surface friction",
+   "move": "in",
+   "date": "BIOLOGY",
+   "narration": "When these birds commit to a direction, they don't just glide. They move at speeds up to about 84 miles per hour. That is faster than a car on most highways, powered by nothing but the air.",
+   "shots": [
+    {
+     "cue": "car",
+     "type": "image",
+     "src": "images/ep20261217r205/ocean_and_wind_dynamics_in_t.jpg",
+     "caption": "High-speed air",
+     "sub": "Atlantic dynamics",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/nasa_s_earth_minute_ocean_wi.jpg",
+   "caption": "Flight tracking data",
+   "move": "out",
+   "sub": "Long-distance records",
+   "date": "BIOLOGY",
+   "narration": "One bird was tracked covering about 3,700 miles in just twelve days. To keep that pace, it has to stay in the wind-gradient loop almost constantly, harvesting energy even while the rest of the world sleeps.",
+   "shots": [
+    {
+     "cue": "sleeps",
+     "type": "image",
+     "src": "images/ep20261217r205/ocean_wind_53982965011.jpg",
+     "caption": "Harvesting the gale",
+     "sub": "Southern Ocean",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ETERNAL WANDERER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/flight_support_for_albatross.jpg",
+   "caption": "Global wind patterns",
+   "move": "out",
+   "fit": "contain",
+   "sub": "NASA satellite",
+   "date": "MODERN DAY",
+   "narration": "So, how does the albatross fly forever? It turns the chaos of the Southern Ocean’s storms into a fuel source. By locking its wings and stealing energy from the wind shear, it circles the entire world three times in a single year.",
+   "shots": [
+    {
+     "cue": "circles",
+     "type": "image",
+     "src": "images/ep20261217r205/waved_albatross_in_flight_es.jpg",
+     "caption": "The ultimate loop",
+     "sub": "Espanola Island",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r205/pellichero_2018_southern_oce.jpg",
+   "caption": "The wanderer's realm",
+   "sub": "Ocean layers",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "It is a life spent almost entirely in exile, between the salt spray and the stars. If you could trade your home for a life of endless travel, would you take it? Let me know in the comments. I'm Maya, and this was Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "travel",
+     "type": "image",
+     "src": "images/ep20261217r205/ocean_wind_53983269669.jpg",
+     "caption": "The edge of the world",
+     "move": "out",
+     "sub": "Southern Ocean"
+    }
+   ]
+  }
+ ]
+}
