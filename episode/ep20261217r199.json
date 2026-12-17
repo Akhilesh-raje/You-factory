@@ -1,0 +1,769 @@
+{
+ "title": "Why Is The World's Doomsday Vault Hidden In The Arctic?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/svalbard_global_seed_vault_f.jpg",
+   "caption": "Svalbard Seed Vault entrance",
+   "sub": "Spitsbergen, Norway",
+   "move": "in",
+   "date": "2008",
+   "narration": "Deep inside an Arctic mountain, more than one million backup samples of the world's crops wait in the dark. I'm Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "mountain",
+     "type": "image",
+     "src": "images/ep20261217r199/barentsburgfromdock_jpg.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/longyear01.jpg",
+   "caption": "Longyearbyen at night",
+   "sub": "Arctic Circle",
+   "move": "out",
+   "date": "2008",
+   "narration": "It is called the Svalbard Global Seed Vault. But why build a planetary insurance policy on a remote island near the North Pole?",
+   "shots": [
+    {
+     "cue": "svalbard",
+     "type": "image",
+     "src": "images/ep20261217r199/spitzbergen_2_hg.jpg",
+     "caption": "Aerial view of Spitsbergen",
+     "sub": "Arctic landscape",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FINDING THE PERFECT ROCK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/cary_fowler_2007.jpg",
+   "caption": "Cary Fowler at the vault",
+   "sub": "2007 construction",
+   "move": "in",
+   "date": "2004",
+   "narration": "Conservationist Cary Fowler and a team searched for a place completely safe from tectonic activity. Spitsbergen had no earthquakes and plenty of permafrost.",
+   "shots": [
+    {
+     "cue": "permafrost",
+     "type": "image",
+     "src": "images/ep20261217r199/permafrost_pattern.jpg",
+     "caption": "High Arctic permafrost pattern",
+     "sub": "Svalbard",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/b_nsow_land_brisingefjellet.jpg",
+   "caption": "Western coast of Bünsow Land",
+   "sub": "Spitsbergen",
+   "move": "out",
+   "date": "2004",
+   "narration": "The vault was blasted one hundred thirty meters deep into a sandstone mountain. Even if all ice caps melt, the high elevation keeps it bone dry.",
+   "shots": [
+    {
+     "cue": "dry",
+     "type": "image",
+     "src": "images/ep20261217r199/entrance_to_svalbard_global.jpg",
+     "caption": "Vault entrance",
+     "sub": "Opening day",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BUILT FOR THE WORST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/storage_containers_in_svalba.jpg",
+   "caption": "Seed storage containers",
+   "sub": "Svalbard Vault",
+   "move": "in",
+   "fit": "contain",
+   "date": "2008",
+   "narration": "Refrigeration units cool the seeds down to minus eighteen degrees Celsius. But what happens if the power fails completely?",
+   "shots": [
+    {
+     "cue": "fails",
+     "type": "image",
+     "src": "images/ep20261217r199/aluminium_bags_for_seed_stor.jpg",
+     "caption": "Sealed seed packages",
+     "sub": "Three-ply foil",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/permafrost_stone_rings_hg.jpg",
+   "caption": "Stone rings of permafrost",
+   "sub": "Northern Norway",
+   "move": "out",
+   "date": "2008",
+   "narration": "The surrounding permafrost acts as a giant natural backup freezer. It takes about two centuries for the vault to warm to zero degrees.",
+   "shots": [
+    {
+     "cue": "centuries",
+     "type": "image",
+     "src": "images/ep20261217r199/permafrost_in_high_arctic_2.jpg",
+     "caption": "High Arctic aerial view",
+     "sub": "Svalbard",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BLACK BOX RULE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/svalbard_global_seed_vault_t.jpg",
+   "caption": "Vault exterior during opening",
+   "sub": "February 2008",
+   "move": "in",
+   "date": "2015",
+   "narration": "Norway owns the building, but depositors own their seeds. It works just like a bank safe deposit box. Nobody else can touch them.",
+   "shots": [
+    {
+     "cue": "touch",
+     "type": "image",
+     "src": "images/ep20261217r199/entrance_to_the_seed_vault_c.jpg",
+     "caption": "Illuminated artwork at night",
+     "sub": "Polar Night",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Syria"
+   ],
+   "highlight": [
+    "Syria",
+    "Norway"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SYRIA TO SVALBARD",
+   "date": "2015",
+   "narration": "That strict rule was put to the test when war made a Syrian genebank unavailable. They needed their backup seeds back.",
+   "shots": [
+    {
+     "cue": "backup",
+     "type": "image",
+     "src": "images/ep20261217r199/svalbard_esa24544704.jpg",
+     "caption": "Melting ice across Svalbard",
+     "sub": "Arctic warming",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WITHDRAWING THE FUTURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/unis01.jpg",
+   "caption": "UNIS research station",
+   "sub": "Longyearbyen",
+   "move": "in",
+   "date": "2017",
+   "narration": "Researchers in Syria successfully withdrew their seeds, planted them in Lebanon and Morocco, and then returned new samples to the vault.",
+   "shots": [
+    {
+     "cue": "returned",
+     "type": "image",
+     "src": "images/ep20261217r199/longyearbyen_colourful_homes.jpg",
+     "caption": "Multicoloured homes",
+     "sub": "Longyearbyen",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/polar_bear_sign_svalbard.jpg",
+   "caption": "Polar bear warning sign",
+   "sub": "Svalbard road",
+   "move": "out",
+   "date": "2017",
+   "narration": "By twenty twenty-six, the vault held over one point four million samples representing thirteen thousand years of human agriculture.",
+   "shots": [
+    {
+     "cue": "agriculture",
+     "type": "image",
+     "src": "images/ep20261217r199/longyearbyen_skole_2022.jpg",
+     "caption": "Longyearbyen public school",
+     "sub": "Local community",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DAY WATER GOT IN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/permafrost_thaw_14413865677.jpg",
+   "caption": "Permafrost thaw",
+   "sub": "Arctic",
+   "move": "in",
+   "date": "2016",
+   "narration": "For eight years, the vault ran perfectly. Then in October 2016, the Arctic itself came for it. Unusually warm air and heavy rain sent meltwater into the hundred-meter entrance tunnel. The water crept fifteen meters inside before it froze solid. The doomsday vault was taking on water.",
+   "shots": [
+    {
+     "cue": "fifteen",
+     "type": "image",
+     "src": "images/ep20261217r199/svalbard_esa24544704.jpg",
+     "caption": "Record melting, Svalbard",
+     "sub": "Summer heatwave",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/svalbard_global_seed_vault_e.jpg",
+   "caption": "Vault entrance",
+   "sub": "February 2008",
+   "move": "out",
+   "date": "2016",
+   "narration": "A little seepage is normal there. Every spring, thaw water drips into the tunnel—that was part of the design. But autumn rain, fifteen meters deep? That was new. The seeds were never in danger; they sit sealed behind the tunnel at minus eighteen. Still, the message was impossible to ignore.",
+   "shots": [
+    {
+     "cue": "ignore",
+     "type": "image",
+     "src": "images/ep20261217r199/permafrost_soil_flow_hg.jpg",
+     "caption": "Permafrost soil flow",
+     "sub": "Svalbard",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/ny_alesund_js_5.jpg",
+   "caption": "Ny-Ålesund research station",
+   "sub": "Svalbard 2003",
+   "move": "in",
+   "date": "2016",
+   "narration": "Because Svalbard is warming fast—record heat, record melting. So Norway sent in Statsbygg, its public works agency. By 2019, they had waterproofed the tunnel walls, removed every heat source, and dug drainage ditches into the mountainside. The seepage stopped. But keeping a vault like this alive takes more than concrete.",
+   "shots": [
+    {
+     "cue": "concrete",
+     "type": "image",
+     "src": "images/ep20261217r199/prins_karls_forrland_pho.jpg",
+     "caption": "Prince Charles Foreland",
+     "sub": "Svalbard coast",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Vault costs",
+   "items": [
+    {
+     "label": "To build (2008)",
+     "value": "~$8.8 million",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Per year (2019)",
+     "value": "~$282,000",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2016",
+   "narration": "Norway paid about 8.8 million dollars to build the vault in 2008. Running it costs roughly 282,000 dollars a year. That is the entire yearly bill for guarding a million-plus copies of the world's crops. And for the genebanks sending seeds? Storage is completely free. The Crop Trust even helps poorer countries ship their samples.",
+   "shots": [
+    {
+     "cue": "free",
+     "type": "image",
+     "src": "images/ep20261217r199/ecotourism_svalbard_jpg.jpg",
+     "caption": "Svalbard visitors",
+     "sub": "2008",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/spitzbergen_nordsyssel_hg.jpg",
+   "caption": "Governor's ship, Nordsyssel",
+   "sub": "Ny-Ålesund 2007",
+   "move": "in",
+   "date": "2016",
+   "narration": "And here's the strangest part: nobody works there. No permanent staff at all. When COVID-19 shut the planet down, the vault didn't even notice. Locally mined coal powers the freezers, the permafrost holds the cold, and the mountain guards itself. People only arrive a few times a year, carrying boxes.",
+   "shots": [
+    {
+     "cue": "boxes",
+     "type": "image",
+     "src": "images/ep20261217r199/svalbard_global_seed_vault_p.jpg",
+     "caption": "Ice-sculpture polar bear",
+     "sub": "Opening 2008",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/piramida_svalbard_img_6283_j.jpg",
+   "caption": "Nybyen, old mining settlement",
+   "sub": "Longyearbyen 2012",
+   "move": "out",
+   "date": "2016",
+   "narration": "Norway's trust in this rock actually went back decades. Beginning in 1984, the Nordic Gene Bank used a former coal mine near Longyearbyen to keep frozen backups of their plant varieties. That old mine was the prototype. The Global Seed Vault took the same idea, added concrete, and scaled it up to the entire planet.",
+   "shots": [
+    {
+     "cue": "planet",
+     "type": "image",
+     "src": "images/ep20261217r199/traankokerijen_bij_het_dorp.jpg",
+     "caption": "17th-century whale-oil works",
+     "sub": "Amsterdam Island",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/entrance_to_the_seed_vault_c.jpg",
+   "caption": "Illuminated entrance, polar night",
+   "sub": "December 2019",
+   "move": "in",
+   "date": "2016",
+   "narration": "Today the entrance glows through months of polar night. Norwegian law requires art in big public buildings, so artist Dyveke Sanne lined the roof with steel, mirrors, and prisms. In winter, two hundred fibre-optic cables burn green and turquoise in the dark. Beautiful. But the famous 'doomsday vault' nickname? That's not quite the truth.",
+   "shots": [
+    {
+     "cue": "truth",
+     "type": "image",
+     "src": "images/ep20261217r199/longyear01.jpg",
+     "caption": "Longyearbyen at 3 AM",
+     "sub": "Polar night",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY IT REALLY EXISTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/svalbard_global_seed_vault_i.jpg",
+   "caption": "Vault entrance, opening day",
+   "sub": "February 2008",
+   "move": "out",
+   "date": "2026",
+   "narration": "The press loves calling it the vault for the end of the world. But the real reason it exists is more ordinary—and more alarming. Genebanks fail all the time. Floods. Fires. Wars. Budget cuts. And every time one fails, crop varieties vanish forever.",
+   "shots": [
+    {
+     "cue": "forever",
+     "type": "image",
+     "src": "images/ep20261217r199/female_polar_bear_ursus_mari.jpg",
+     "caption": "Polar bear and cub",
+     "sub": "Hinlopen Strait",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Philippines",
+    "Afghanistan",
+    "Iraq",
+    "Syria"
+   ],
+   "highlight": [
+    "Philippines",
+    "Afghanistan",
+    "Iraq",
+    "Syria"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LOST GENE BANKS",
+   "date": "2026",
+   "narration": "This isn't hypothetical. The Philippines' national genebank was damaged by flooding, then destroyed by a fire. The genebanks of Afghanistan and Iraq were lost completely. Syria's international genebank became unreachable. The Svalbard vault is the backup for the world's 1,750 seed banks.",
+   "shots": [
+    {
+     "cue": "1,750",
+     "type": "image",
+     "src": "images/ep20261217r199/long_tailed_skua_js_26.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/b_nsow_land_brisingefjellet.jpg",
+   "caption": "Bünsow Land coast",
+   "sub": "Spitsbergen",
+   "move": "out",
+   "date": "2026",
+   "narration": "That's the whole point. One secure copy of everything, in a place chosen to survive anything. No earthquakes. Permafrost for natural freezing. High enough to stay dry even if the ice caps melt. Cold for two centuries even if the power dies. No other spot on Earth ticks every box.",
+   "shots": [
+    {
+     "cue": "box",
+     "type": "image",
+     "src": "images/ep20261217r199/barentsburgfromdock_jpg.jpg",
+     "caption": "Barentsburg from the dock",
+     "sub": "Svalbard",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Vault storage",
+   "sub": "million samples, 2026",
+   "items": [
+    {
+     "label": "Stored",
+     "value": 1.4,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Capacity",
+     "value": 4.5,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2026",
+   "narration": "Inside, each bag holds about 500 seeds, sealed airtight. The mountain has room for 4.5 million samples. As of October 2026, the collection surpassed 1.4 million samples, with 127 unique depositors protecting their agricultural heritage there by March 2025. It's barely a third full. Thirteen thousand years of farming history—and there's still space left on the shelves.",
+   "shots": [
+    {
+     "cue": "shelves",
+     "type": "image",
+     "src": "images/ep20261217r199/storage_containers_in_svalba.jpg",
+     "caption": "Seed containers shelved",
+     "sub": "Inside the vault",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "Peru",
+    "United States of America"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COMMUNITY DEPOSITS",
+   "date": "2026",
+   "narration": "And the depositors aren't only governments. Members of Peru’s Potato Park contributed 750 distinct spud varieties to the collection back in 2015. The Cherokee Nation made history in 2020 as the initial US indigenous group to store nine traditional crops from before European arrival.",
+   "shots": [
+    {
+     "cue": "colonization",
+     "type": "image",
+     "src": "images/ep20261217r199/saami_family_1900.jpg",
+     "caption": "Indigenous northern family",
+     "sub": "Norway, around 1900",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ukraine",
+    "Italy"
+   ],
+   "highlight": [
+    "Ukraine",
+    "Italy"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SEEDS TO SVALBARD",
+   "date": "2026",
+   "narration": "A total of 21 organizations—including Ukraine's national genebank and six CGIAR facilities—made a major deposit on October 13, 2026. Ukraine's national genebank was among them—sending seeds out of a war zone, just like Syria once did. Italy made its very first deposit: traditional wheat and rice varieties. The backup keeps growing.",
+   "shots": [
+    {
+     "cue": "growing",
+     "type": "image",
+     "src": "images/ep20261217r199/norway_finnmark_river_p12905.jpg",
+     "caption": "Northern Norway river",
+     "sub": "Lebesby",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/svalbard_global_seed_vault_f.jpg",
+   "caption": "Seed Vault entrance",
+   "sub": "Spitsbergen, Norway",
+   "move": "out",
+   "date": "2026",
+   "narration": "The world has noticed. Time ranked it the sixth best invention of 2008. Project managers named it the tenth most influential project of the past fifty years. In 2026 it won the Princess of Asturias Award for International Cooperation. Not bad for a hole in a frozen mountain that nobody guards.",
+   "shots": [
+    {
+     "cue": "guards",
+     "type": "image",
+     "src": "images/ep20261217r199/long_tailed_skua_js_26.jpg",
+     "caption": "Long-tailed skua",
+     "sub": "Svalbard wildlife",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/entrance_to_svalbard_global.jpg",
+   "caption": "Vault entrance, opening",
+   "sub": "February 2008",
+   "move": "in",
+   "date": "2026",
+   "narration": "So why build a global seed vault inside an Arctic mountain? The press loves talking about global doomsday scenarios, but this vault actually helps most when local banks lose seeds to simple errors, equipment failure, or lost funding. It's not a doomsday machine. It's a library card for civilization, kept where nothing can burn it down.",
+   "shots": [
+    {
+     "cue": "burn",
+     "type": "image",
+     "src": "images/ep20261217r199/lenin_statue_in_barentsburg.jpg",
+     "caption": "The glowing entrance",
+     "move": "in",
+     "sub": "Polar night"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/aluminium_bags_for_seed_stor.jpg",
+   "caption": "Sealed seed packages",
+   "sub": "Vault storage",
+   "move": "out",
+   "fit": "contain",
+   "date": "2026",
+   "narration": "One day, some seed in there might be the only copy left on Earth. Which one would you save first? Tell me in the comments. I'm Polo. See you on the next map. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261217r199/spitzbergen_2_hg.jpg",
+     "caption": "Spitsbergen from the air",
+     "sub": "Approach to Svalbard",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ART OF THE VAULT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/barentsburg_img_2473_barents.jpg",
+   "caption": "Perpetual Repercussion art",
+   "move": "in",
+   "sub": "Svalbard",
+   "date": "2008",
+   "narration": "Before a single seed arrived, the mountain got its crown. Norway's public art rule demanded something striking for the entrance. Artist Dyveke Sanne answered with mirrors and prisms.",
+   "shots": [
+    {
+     "cue": "prisms",
+     "type": "image",
+     "src": "images/ep20261217r199/svalbard_global_seed_vault_t.jpg",
+     "caption": "Vault exterior",
+     "sub": "Opening day",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/demolition_of_wireless_stati.jpg",
+   "caption": "Longyearbyen at night",
+   "move": "in",
+   "sub": "Polar night",
+   "date": "2008",
+   "narration": "During the endless polar night, two hundred fiber-optic cables trace the roof in glowing green and turquoise. It acts as a beacon in the dark. A glowing marker for the most important box on Earth.",
+   "shots": [
+    {
+     "cue": "beacon",
+     "type": "image",
+     "src": "images/ep20261217r199/tommerasfjorden_tysfjorden_o.jpg",
+     "caption": "Illuminated entrance",
+     "move": "in",
+     "sub": "Svalbard"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/ny_alesund_js_5.jpg",
+   "caption": "Ny-Ålesund research station",
+   "sub": "Svalbard",
+   "move": "in",
+   "date": "2008",
+   "narration": "And down below, the data has its own twin. The adjacent Arctic World Archive stores digital history on film reels. Project lead Piql says the encoded film can last a thousand years.",
+   "shots": [
+    {
+     "cue": "thousand",
+     "type": "image",
+     "src": "images/ep20261217r199/unis01.jpg",
+     "caption": "UNIS research station",
+     "sub": "Longyearbyen",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/northern_fulmars_chasing_kit.jpg",
+   "caption": "Seed storage racks",
+   "move": "in",
+   "sub": "Vault interior",
+   "date": "2008",
+   "narration": "Seeds and data, locked away in parallel. One preserves the wheat that feeds us, the other preserves the words we wrote. Both trusted to the same frozen rock.",
+   "shots": [
+    {
+     "cue": "rock",
+     "type": "image",
+     "src": "images/ep20261217r199/ngee_arctic_team_respnsible.jpg",
+     "caption": "Bünsow Land coast",
+     "move": "in",
+     "sub": "Spitsbergen"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY THE ARCTIC WINS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/prins_karls_forrland_pho.jpg",
+   "caption": "Spitsbergen aerial view",
+   "move": "out",
+   "sub": "Arctic approach",
+   "date": "2026",
+   "narration": "So why build a global seed vault inside an Arctic mountain instead of anywhere else? Because no other place on the planet checks every single box at once.",
+   "shots": [
+    {
+     "cue": "box",
+     "type": "image",
+     "src": "images/ep20261217r199/spitzbergen_nordsyssel_hg.jpg",
+     "caption": "Prince Charles Foreland",
+     "move": "out",
+     "sub": "Svalbard"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/permafrost_pattern.jpg",
+   "caption": "High Arctic permafrost",
+   "sub": "Svalbard",
+   "move": "out",
+   "date": "2026",
+   "narration": "It has no tectonic faults to shake it. It has permanent frost to keep it cold for centuries without power. It sits high enough to stay dry even if all ice melts.",
+   "shots": [
+    {
+     "cue": "melts",
+     "type": "image",
+     "src": "images/ep20261217r199/lenin_statue_in_barentsburg.jpg",
+     "caption": "Melting Arctic ice",
+     "move": "out",
+     "sub": "Summer thaw"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/ecotourism_svalbard_jpg.jpg",
+   "caption": "Svalbard Seed Vault",
+   "move": "out",
+   "sub": "Spitsbergen",
+   "date": "2026",
+   "narration": "Banks can lose their collections for all sorts of reasons: poor oversight, accidents, broken freezers, budget cuts, storms, and even the violence of war. But this mountain never forgets. It's an insurance policy written in concrete and permafrost.",
+   "shots": [
+    {
+     "cue": "concrete",
+     "type": "image",
+     "src": "images/ep20261217r199/longyearbyen_colourful_homes.jpg",
+     "caption": "Sealed seed bags",
+     "move": "out",
+     "sub": "Three-ply foil"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r199/polar_bear_sign_svalbard.jpg",
+   "caption": "The glowing entrance",
+   "move": "out",
+   "sub": "Polar night",
+   "date": "2026",
+   "narration": "One day, a lost crop might be revived from these shelves. Which seed would you want saved first? Tell me in the comments. I'm Polo. See you on the next map. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261217r199/barentsburg_img_2473_barents.jpg",
+     "caption": "Long-tailed skua",
+     "move": "out",
+     "sub": "Svalbard wildlife"
+    }
+   ]
+  }
+ ]
+}

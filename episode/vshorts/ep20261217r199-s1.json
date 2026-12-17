@@ -1,0 +1,42 @@
+{
+ "title": "THE DOOMSDAY VAULT / HIDDEN UNDER ICE",
+ "shortTitle": [
+  "THE DOOMSDAY VAULT",
+  "HIDDEN UNDER ICE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261217r199/svalbard_global_seed_vault_f.jpg",
+   "caption": "Svalbard Seed Vault",
+   "sub": "Norway",
+   "move": "in",
+   "narration": "Deep inside an Arctic mountain, over a million seed samples wait in the dark as a global agricultural backup.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261217r199/permafrost_pattern.jpg",
+   "caption": "Arctic permafrost",
+   "sub": "Svalbard",
+   "move": "left",
+   "narration": "Built one hundred thirty meters deep into sandstone, the vault relies on natural permafrost to keep seeds frozen.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "200 Years",
+   "label": "Warming time without power",
+   "narration": "If all power fails, it takes two centuries for the vault to warm up to zero degrees.",
+   "shots": [],
+   "bg": "images/ep20261217r199/svalbard_esa24544704.jpg"
+  }
+ ]
+}
