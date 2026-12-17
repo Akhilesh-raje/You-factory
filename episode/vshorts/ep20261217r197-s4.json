@@ -1,0 +1,43 @@
+{
+ "title": "IRISH KILTS / ARE NOT TARTAN",
+ "shortTitle": [
+  "IRISH KILTS",
+  "ARE NOT TARTAN"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261217r197/irish_army_pipe_band.jpg",
+   "caption": "Irish pipe band",
+   "sub": "Saffron kilts",
+   "move": "in",
+   "narration": "Scottish kilts are famous for intricate geometric tartan setts. But if you look at traditional Irish pipe bands, you will not see checks at all.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "SOLID SAFFRON\nOR GREEN ONLY",
+   "narration": "Irish pipers wear kilts tailored from solid-colour wool cloth, almost always in bright saffron or dark green.",
+   "shots": [],
+   "bg": "images/ep20261217r197/atlas_van_der_hagen_kw1049b1.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261217r197/archibald_macnab_1777_1860_1.jpg",
+   "caption": "Highland tartan kilt",
+   "sub": "Celtic heritage",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "narration": "It is a Celtic cousin to the Scottish garment with its own rules. Find out why Scotland kept the tartan on Polo!",
+   "shots": []
+  }
+ ]
+}
