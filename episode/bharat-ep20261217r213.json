@@ -1,0 +1,923 @@
+{
+ "title": "Bidriware Ka Yeh Kala Rang Fort Ki Mitti Se Hi Kyun Aata Hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/bidriware_hookah.jpg",
+   "caption": "Bidriware article",
+   "sub": "Bidar, Karnataka",
+   "move": "in",
+   "fit": "contain",
+   "date": "14TH CENTURY",
+   "narration": "Sochiyega zara. Ek metal ki cheez ko kaala karne ke liye aapko ek khaas fort ki mitti ki zaroorat pade? Main hoon Meera, aur aap dekh rahe hain Polo Hindi — aur yeh kahani sach mein dimaag hila deti hai.",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidar_fort_entrance.jpg",
+     "caption": "Bidar Fort entrance",
+     "sub": "Karnataka",
+     "move": "left"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BIDAR, KARNATAKA",
+     "era": 1400,
+     "realm": "Sultanate of Delhi",
+     "date": "1400 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/making_bidriware.jpg",
+   "caption": "Making Bidriware",
+   "sub": "Traditional Craft",
+   "move": "right",
+   "date": "14TH CENTURY",
+   "narration": "Yeh hai Bidriware. Ek aisa handicraft jisme white brass par pure silver ki inlay ki jaati hai. Par iska gehra kaala rang sirf ek hi jagah ki mitti se aata hai. Woh hai 15th-century ka Bidar fort.",
+   "shots": [
+    {
+     "cue": "white",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidriware_wine_decanter_jpg.jpg",
+     "caption": "Bidriware decanter",
+     "sub": "Deccan",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "bidar",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidar_fort_karnataka.jpg",
+     "caption": "Bidar Fort walls",
+     "sub": "Karnataka",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BAHMANI SULTANS AUR PERSIAN ARTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BAHMANI SULTANATE",
+   "era": 1400,
+   "realm": "Sultanate of Delhi",
+   "date": "1427 CE",
+   "narration": "Is art ki shuruat 14th century mein Bahmani Sultans ke raj mein hui thi. Sultan Ahmed Shah Bahmani ne apni capital Gulbarga se Bidar shift ki thi 1427 mein.",
+   "shots": [
+    {
+     "cue": "capital",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/solah_khamba_mosque_of_bidar.jpg",
+     "caption": "Solah Khamba Mosque",
+     "sub": "Bidar Fort",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/frescoed_calligraphy.jpg",
+   "caption": "Frescoed calligraphy",
+   "sub": "Bidar Fort",
+   "move": "left",
+   "date": "1427 CE",
+   "narration": "Iran se ek craftsman Abdullah bin Kaiser ko royal palaces decorate karne ke liye bulaya gaya tha. Unhone local artisans ke saath milkar is unique art ko banaya. Par kya aap jaante hain ki iska process kitna lamba hai?",
+   "shots": [
+    {
+     "cue": "craftsman",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidri_craft_hyderabad_india.jpg",
+     "caption": "Bidri craftsman",
+     "sub": "Hyderabad",
+     "move": "out"
+    },
+    {
+     "cue": "process",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidriware_hookah_base_1750_1.jpg",
+     "caption": "Hookah base inlay",
+     "sub": "18th Century",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AATH STAGE KA MUSHKIL SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/hookah_base_deccan_1700_1750.jpg",
+   "caption": "Hookah base",
+   "sub": "Deccan",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Bidriware banane ke aath stages hote hain. Pehle white brass banaya jata hai jiska copper-zinc ratio 1:16 hota hai. Phir mould mein metal daalkar casting hoti hai.",
+   "shots": [
+    {
+     "cue": "brass",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidriware_hookah.jpg",
+     "caption": "Bidriware object",
+     "sub": "India",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "casting",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/making_bidriware.jpg",
+     "caption": "Artisan at work",
+     "sub": "Bidar",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/archways_in_bidar_fort.jpg",
+   "caption": "Archways in Bidar fort",
+   "sub": "Karnataka",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Iske baad copper sulphate lagakar design etch ki jaati hai. Chote chisels se grooves banakar pure silver ki fine wire ya strips usme hammered ki jaati hain. Par असली game aage shuru hota hai.",
+   "shots": [
+    {
+     "cue": "silver",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidriware_wine_decanter_jpg.jpg",
+     "caption": "Silver inlay work",
+     "sub": "Detail",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "game",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidar_fort_museum.jpg",
+     "caption": "Bidar Fort Museum",
+     "sub": "Artifacts",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FORT KI MITTI KA RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/the_banyan_at_bidar_fort.jpg",
+   "caption": "The Banyan at Bidar Fort",
+   "sub": "Karnataka",
+   "move": "out",
+   "date": "15TH CENTURY",
+   "narration": "Craftsmen 15th-century ke Bidar fort ke grounds se mitti lekar aate hain. Artisan wahan jaakar mitti ko taste karke pehchante hain ki woh sahi hai ya nahi!",
+   "shots": [
+    {
+     "cue": "mitti",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/ruined_structure_in_bidar_fo.jpg",
+     "caption": "Ruined structure",
+     "sub": "Bidar Fort",
+     "move": "right"
+    },
+    {
+     "cue": "taste",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/the_entrance_to_bidar_fort.jpg",
+     "caption": "Entrance to Bidar fort",
+     "sub": "Karnataka",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BIDAR PLATEAU",
+   "date": "15TH CENTURY",
+   "narration": "Yeh mitti fort ke un hisso se li jaati hai jahan saalon tak dhoop ya baarish nahi pahunchti. Aur chemical analysis se pata chala hai ki yeh mitti alkaline nitrates se rich hoti hai.",
+   "shots": [
+    {
+     "cue": "dhoop",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/fortification_and_moat_of_bi.jpg",
+     "caption": "Fortification and moat",
+     "sub": "Bidar Fort",
+     "move": "out"
+    },
+    {
+     "cue": "nitrates",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/east_side_fortification_of_b.jpg",
+     "caption": "East side fortification",
+     "sub": "Bidar",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SCIENCE JO METAL KO KAALA KARTI HAI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/bidar_fort_large_gun.jpg",
+   "caption": "Plates from Antiques of Bidar",
+   "sub": "Archival",
+   "move": "in",
+   "date": "MODERN SCIENCE",
+   "narration": "Jab is mitti ko ammonium chloride aur water ke saath milaakar heated brass par lagaya jata hai, toh kya hota hai? Ammonium chloride surface se zinc ko hata deta hai.",
+   "shots": [
+    {
+     "cue": "brass",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/cannon_at_west_bastion_of_bi.jpg",
+     "caption": "West bastion cannon",
+     "sub": "Bidar Fort",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "zinc",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/lal_bagh_of_bidar_fort.jpg",
+     "caption": "Gumbaz Darwaza",
+     "sub": "Bidar Fort",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/bidriware_hookah_base_1750_1.jpg",
+   "caption": "Finished Bidriware",
+   "sub": "Detail",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN SCIENCE",
+   "narration": "Aur phir fort mitti ke nitrates copper ko oxidize karke copper(II) oxide banate hain. Jo ki gehra kaala rang deta hai! Silver inlay par iska koi asar nahi hota, woh chamakta rehta hai.",
+   "shots": [
+    {
+     "cue": "copper",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/hookah_base_louvre_mao739.jpg",
+     "caption": "Hookah base Louvre",
+     "sub": "Museum",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "silver",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/rangeen_mahal_hall.jpg",
+     "caption": "Shining silver inlay",
+     "move": "in",
+     "sub": "Bidriware"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/bidar_fort_karnataka_30_july.jpg",
+   "caption": "Bidar Fort view",
+   "sub": "Karnataka",
+   "move": "out",
+   "date": "MODERN SCIENCE",
+   "narration": "Toh yeh tha fort ki mitti aur science ka kamaal jo saalon se chala aa raha hai. Aapko yeh kahani kaisi lagi? Humein comments mein zaroor bataiye. Main hoon Meera, yeh tha Polo Hindi — subscribe kijiye ek nayi kahani ke liye, aur milte hain agle map par!",
+   "shots": [
+    {
+     "cue": "kamaal",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidar_fort_complex_from_sola.jpg",
+     "caption": "Fort complex view",
+     "sub": "Bidar",
+     "move": "right"
+    },
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidar_fort_p10.jpg",
+     "caption": "Bidar Fort",
+     "sub": "Karnataka",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "USTAD SHILP GURU KA SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/bidri_craft_hyderabad_india.jpg",
+   "caption": "Bidri craftsman",
+   "sub": "Hyderabad",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Yeh kala sirf purane fort ki mitti tak hi nahi simit hai. Isse aage bhi bohot kuch hai jo duniya nahi jaanti. Jaise iske maestro, Shah Rasheed Ahmed Quadari, jinhone is art ko global pehchan di.",
+   "shots": [
+    {
+     "cue": "isse",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/arches_arches_everywhere.jpg",
+     "caption": "Craft detail",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Bidar"
+    },
+    {
+     "cue": "global",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/protected_walls_jpg.jpg",
+     "caption": "Bidri object",
+     "move": "in",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/karez_system_in_bidar.jpg",
+   "caption": "Silver decanter",
+   "move": "in",
+   "sub": "Deccan",
+   "date": "MODERN ERA",
+   "narration": "Quadari sahab ko saalon ki mehnat ke baad 2023 mein President Droupadi Murmu dwara Padma Shri award se nawaza gaya tha. Unhone is art ko generation-to-generation zinda rakha hai. Par kya yeh kala sirf hukka aur paan-daan tak hi thi?",
+   "shots": [
+    {
+     "cue": "padma",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidar_fort_4278998017.jpg",
+     "caption": "Inlay work",
+     "move": "in",
+     "sub": "18th Century"
+    },
+    {
+     "cue": "hukka",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/hookah_base_louvre_mao739.jpg",
+     "caption": "Hookah base Louvre",
+     "sub": "Museum",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TARKASHI SE LUCKNOW TAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/hookah_base_deccan_1700_1750.jpg",
+   "caption": "Silver inlay hookah",
+   "sub": "Deccan, 1700s",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Ab ek aur baat jo zyada log nahi jaante. Bidriware ek hi technique se nahi banti. Paanch alag techniques hain. Tarkashi aur tainishan mein silver ki sheets aur wire inlay hoti hai. Zarnishan low relief hai, zarbuland high relief. Aur aftabi mein design cut out karke overlay kiya jata hai. Aksar do ya zyada techniques ek hi item par mila di jaati hain.",
+   "shots": [
+    {
+     "cue": "paanch",
+     "type": "map",
+     "focus": [
+      "India",
+      "Iran"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PAANCH TECHNIQUES"
+    },
+    {
+     "cue": "mila",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/tomb_of_sultan_allauddin_sha.jpg",
+     "caption": "Bahmani Sultan tomb",
+     "sub": "Ashtur, Bidar",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/hampi_hazara_rama_temple_2_i.jpg",
+   "caption": "Southern India motifs",
+   "sub": "Hampi",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Zyada tar silver hi use hota hai, kyunki kaale metal par silver ka contrast sabse zyada chamakta hai. Kuch rare cases mein copper ya phir sona bhi. Motifs mein asharfi-ki-booti, vine creepers, poppy plants aur geometric designs. Aur here's the thing nobody tells you — West mein Persian roses aur Arabic script mein Quran ke passages ki demand sabse zyada hai.",
+   "shots": [
+    {
+     "cue": "contrast",
+     "type": "map",
+     "focus": [
+      "India",
+      "Iran"
+     ],
+     "highlight": [
+      "Iran"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PERSIAN MOTIFS"
+    },
+    {
+     "cue": "west",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/arches_arches_everywhere.jpg",
+     "caption": "Persian arches",
+     "sub": "Bidar Fort",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "PEHLE VS AAJ",
+   "items": [
+    {
+     "label": "Purane items",
+     "value": "Hookah, paan-daan, vase",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Aaj ke items",
+     "value": "Earrings, tray, showpiece",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "Pehle ki duniya mein bidriware sirf kuch cheezon ke liye thi. Hookah, paan-daan aur vases. Par aaj? Aaj bowls, earrings, trays, ornament boxes, jewelry aur showpiece items ban rahi hain. Ek hi kala, lekin use badal gaya. Kyunki zamana badal gaya. Aur yeh badlaav sirf Bidar mein nahi hua.",
+   "shots": [
+    {
+     "cue": "hookah",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/protected_walls_jpg.jpg",
+     "caption": "Bidar fort walls",
+     "sub": "Karnataka",
+     "move": "right"
+    },
+    {
+     "cue": "kala",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAYE DESIGNS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "AURANGABAD",
+   "date": "MODERN ERA",
+   "narration": "Aurangabad mein yeh kala Nizam of Hyderabad ne introduce ki thi, kyunki woh tab Nizam ki empire ka hissa tha. Wahan ke artisans ne Ajanta Caves ke motifs banana shuru kiye — khaas kar Ajanta Padmapani. Aur yeh designs foreign tourists mein itne popular hue ki... achha, demand hi alag level ki ho gayi. Local art legacy ne Bidri ko apna bana liya.",
+   "shots": [
+    {
+     "cue": "nizam",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/hampi_hazara_rama_temple_2_i.jpg",
+     "caption": "Hazara Rama Temple",
+     "sub": "Hampi, 14th century",
+     "move": "out"
+    },
+    {
+     "cue": "padmapani",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AJANTA MOTIFS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PURNIA, BIHAR",
+   "date": "MODERN ERA",
+   "narration": "Lekin sabse hairan karne wali baat? Yeh kala Bidar se hazaaron kilometre door tak pahunch gayi. Bihar ke Purnia ke paas Bellori gaon mein. Wahan Kansari craftsmen vessels mold aur turn karte hain. Phir sonar — yaani goldsmith — engraving aur polishing karte hain. Wahan ek gharki naam ki variant bhi milti hai, jo thodi kam refined hai.",
+   "shots": [
+    {
+     "cue": "bellori",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/the_entrance_to_bidar_fort.jpg",
+     "caption": "Bidar ka darwaza",
+     "sub": "Karnataka",
+     "move": "left"
+    },
+    {
+     "cue": "sonar",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KALA KA SAFAR"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TEEN AUR SHEHAR",
+   "date": "MODERN ERA",
+   "narration": "Lucknow mein iska Zar Buland variant milta hai, jahan designs surface se upar uthaye jaate hain. Murshidabad mein bhi yeh art practice hoti hai. Lekin aaj bhi sabse zinda centers sirf do hain — Bidar aur Hyderabad. Wahin se asli bidriware nikalti hai. Par ek cheez ne is kala ki pehchan hamesha ke liye seal kar di.",
+   "shots": [
+    {
+     "cue": "zar",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/sharza_darwaza_in_bidar_fort.jpg",
+     "caption": "Sharza Darwaza",
+     "sub": "Bidar Fort",
+     "move": "in"
+    },
+    {
+     "cue": "centers",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/gumbaz_darwaza_of_the_bidar.jpg",
+     "caption": "Gumbaz Darwaza",
+     "sub": "Bidar Fort",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GI TAG 2006",
+   "date": "MODERN ERA",
+   "narration": "3 January 2006. Bidriware ko Geographical Indication yaani GI registry mili. Matlab? Ab sirf Bidar ki asli bidriware hi bidriware kehla sakti hai. Naam, mitti aur kala — teeno ek shehar ki pehchan ban gaye. Par ab wapas wohi asli sawal. Aakhir sirf is fort ki mitti hi kaam kyun karti hai? Iska jawab science ke paas hai.",
+   "shots": [
+    {
+     "cue": "gi",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidar_fort_karnataka_30_july.jpg",
+     "caption": "Bidar Fort",
+     "sub": "Karnataka",
+     "move": "right"
+    },
+    {
+     "cue": "sawal",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/archways_in_bidar_fort.jpg",
+     "caption": "Archways",
+     "sub": "Bidar Fort",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MITTI KA AAKHRI JAWAB",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/hazar_kothri_of_bidar_fort.jpg",
+   "caption": "Hazar Kothri",
+   "sub": "Bidar Fort",
+   "move": "left",
+   "date": "15TH CENTURY SE AAJ ",
+   "narration": "Toh wapas asli sawal par. Aakhir yeh mitti sirf Bidar fort se kyun? Artisans ka kehna hai — fort ke kuch hisson mein mitti par saalon tak na dhoop aati hai, na baarish pahunchti hai. Yani saalon tak. Yeh koi chhoti baat nahi. Aur isi baat mein poora raaz chhupa hai.",
+   "shots": [
+    {
+     "cue": "saalon",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/gumbaz_darwaza_in_the_bidar.jpg",
+     "caption": "Gumbaz Darwaza",
+     "sub": "Bidar Fort",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUNLIGHT KA EFFECT",
+   "date": "15TH CENTURY SE AAJ ",
+   "narration": "Ab science ka jawab suniye. Chemical analysis mein pata chala ki yeh mitti alkaline nitrates se rich hai. Aur yahan twist hai — sunlight nitrate ko tod deti hai! Isliye jahan dhoop nahi pahunchti, wahan nitrates saalon tak safe rehte hain. Lal Bagh jaisi khuli jagah ki mitti kaam nahi karegi. Kaam karegi woh mitti jo saalon se andhere mein padi hai.",
+   "shots": [
+    {
+     "cue": "lal",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/sherja_darwaza_of_bidar_fort.jpg",
+     "caption": "Lal Bagh garden",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Bidar Fort"
+    },
+    {
+     "cue": "andhere",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/cannon_at_north_bastion_of_b.jpg",
+     "caption": "Sherja Darwaza",
+     "move": "in",
+     "sub": "Bidar Fort"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "KAUNSA OXIDE?",
+   "items": [
+    {
+     "label": "Zinc oxide",
+     "value": "Safed",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Copper oxide",
+     "value": "Gehra kaala",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "15TH CENTURY SE AAJ ",
+   "narration": "Ab process samjhiye. Mitti ko ammonium chloride aur water ke saath milakar paste banti hai. Yeh paste heated brass par ragdi jaati hai. Ammonium chloride surface se zinc ko selectively dissolve karta hai. Bachta hai copper-rich surface. Aur phir mitti ke nitrates us copper ko oxidize karke copper(II) oxide banate hain.",
+   "shots": [
+    {
+     "cue": "paste",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MITTI KA PASTE"
+    },
+    {
+     "cue": "zinc",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/cannon_at_north_bastion_of_b.jpg",
+     "caption": "North bastion cannon",
+     "sub": "Bidar Fort",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/bidar_fort_entrance.jpg",
+   "caption": "Silver on black",
+   "move": "out",
+   "sub": "Deccan",
+   "date": "15TH CENTURY SE AAJ ",
+   "narration": "Aur yahin se magic hota hai. Zinc oxide safed hota hai. Par copper oxide? Gehra kaala. Silver inlay par is paste ka koi asar nahi hota. Paste rinse karte hi — kaali surface par chamakta silver design. Aakhri touch mein oil lagakar matte coating ko gehra banaya jata hai. Bas. 15th-century ka formula, aaj bhi wahi.",
+   "shots": [
+    {
+     "cue": "silver",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SILVER VS KAALA"
+    },
+    {
+     "cue": "design",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/rangeen_mahal_hall.jpg",
+     "caption": "Protected walls",
+     "move": "out",
+     "sub": "Bidar Fort"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/frescoed_calligraphy.jpg",
+   "caption": "Fort entrance",
+   "move": "out",
+   "sub": "Bidar",
+   "date": "15TH CENTURY SE AAJ ",
+   "narration": "Aur sabse pyari baat? Yeh fort aaj tourist attraction hai. Development se protected, lekin public ke liye khula. Aur guards ko koi etraaz nahi jab artisans thodi si mitti le jaate hain. Chhoti si quantity, har baar. Ek ASI fort ki mitti, ek GI-tagged craft ki jaan. Dono ka rishta aaj bhi chal raha hai.",
+   "shots": [
+    {
+     "cue": "guards",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/bidar_fort_large_gun.jpg",
+     "caption": "Bidar Fort view",
+     "move": "out",
+     "sub": "Karnataka"
+    },
+    {
+     "cue": "mitti",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FORT KI MITTI"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/bidar_fort_4278998017.jpg",
+   "caption": "Madrasa and fort",
+   "sub": "Bidar",
+   "move": "in",
+   "date": "15TH CENTURY SE AAJ ",
+   "narration": "Aur yeh fort mitti se bhi zyada kamaal ka hai. Iske andar 30 se zyada monuments hain. 2014 mein UNESCO ne isse apni tentative list par daala — Monuments and Forts of the Deccan Sultanate ke naam se. Aur paani ka karez system? 21 vertical shafts, lagbhag 2 kilometre lamba. Aaj sirf 17 shafts dikhte hain.",
+   "shots": [
+    {
+     "cue": "unesco",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "UNESCO TENTATIVE LIST"
+    },
+    {
+     "cue": "paani",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/karez_system_in_bidar.jpg",
+     "caption": "Karez system",
+     "sub": "Bidar",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r213/tomb_of_sultan_allauddin_sha.jpg",
+   "caption": "Sultan's tomb",
+   "sub": "Ashtur, Bidar",
+   "move": "right",
+   "fit": "contain",
+   "date": "15TH CENTURY SE AAJ ",
+   "narration": "Toh jawab ek line mein? Us fort ki mitti kaala nahi banati. Uske nitrates banate hain — dhoop se door rahkar saalon tak bachi hui mitti. Aapke ghar ki mitti yeh kaam nahi kar sakti, kyunki us par dhoop padti hai. Ab aap batayiye — kya aisi koi cheez aapne apne shehar mein dekhi hai, jiski pehchan sirf ek jagah ki mitti se judi ho? Comments mein zaroor likhiye. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "ghar",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BIDAR KI MITTI"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/bharat-ep20261217r213/gumbaz_darwaza_of_the_bidar.jpg",
+     "caption": "Gumbaz Darwaza",
+     "sub": "Bidar Fort",
+     "move": "left"
+    }
+   ]
+  }
+ ]
+}
