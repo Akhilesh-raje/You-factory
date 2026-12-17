@@ -1,0 +1,71 @@
+# Feasibility test (nothing published): can the code-drawn Three.js/Canvas scenes of doorlessai/explainer-video (MIT)
+# render on a free GitHub runner without a GPU (software WebGL)? How long does it take, and how do they look?
+# Renders one finished demo per style, 1920x1080 @ 24 fps; the MP4 + a frame sheet go to previews/samples/explainer_test/<style>.
+#
+# Safety: the third-party code runs ONLY in the "render" job, which has read-only permissions, no checkout of this repo
+# (so no stored token) and no secrets; the repo is pinned to the commit that was reviewed and npm scripts are disabled.
+# The "push" job, which can write, never runs third-party code: it only copies the finished files.
+name: explainer-test
+on:
+  workflow_dispatch:
+    inputs:
+      styles: { description: "comma list of style ids", default: "stat-chart-race,wealth-scale-skyscraper,ancient-civ-mapboard,3d-globe-network" }
+permissions: { contents: read }
+env:
+  EV_SHA: 87e202fa6ffae90bac864def87792cfb425f0c62
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { m: "${{ steps.s.outputs.m }}" }
+    steps:
+      - id: s
+        env: { STYLES: "${{ inputs.styles }}" }
+        run: echo "m=$(python3 -c "import json,os;print(json.dumps([x.strip() for x in os.environ['STYLES'].split(',') if x.strip().replace('-','').isalnum()]))")" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions: { contents: read }
+    strategy: { fail-fast: false, matrix: { style: "${{ fromJson(needs.plan.outputs.m) }}" } }
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Get the engine (pinned commit, no install scripts)
+        run: |
+          mkdir /tmp/ev && cd /tmp/ev && git init -q && git remote add origin https://github.com/doorlessai/explainer-video
+          git fetch -q --depth 1 origin "$EV_SHA" && git checkout -q FETCH_HEAD && git rev-parse HEAD
+          npm install --no-audit --no-fund --ignore-scripts --silent 2>&1 | tail -2
+          # no GPU on the runner: force Chrome's software WebGL (SwiftShader)
+          sed -i 's#"--use-gl=angle",#"--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader",#' core/render/browser.mjs
+          grep -c swiftshader core/render/browser.mjs; which google-chrome chromium chromium-browser 2>/dev/null | head -1
+      - name: Render
+        env: { STYLE: "${{ matrix.style }}" }
+        run: |
+          cd /tmp/ev && mkdir -p out && export CHROME_PATH=$(which google-chrome || which chromium)
+          S=$(date +%s)
+          timeout 75m node core/cli.mjs render "$STYLE" --out "out/$STYLE.mp4" --fps 24 --silent 2>&1 | tail -25
+          echo "RENDER_SECONDS=$(( $(date +%s) - S ))" | tee out/time.txt
+          ls -la out
+      - name: Frame sheet
+        if: always()
+        run: |
+          cd /tmp/ev/out && F=$(ls *.mp4 2>/dev/null | head -1); [ -n "$F" ] || exit 0
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F"); echo "duration $D" | tee -a time.txt
+          for i in 0 1 2 3 4 5 6 7; do ffmpeg -v error -ss $(python3 -c "print($D*($i+0.5)/8)") -i "$F" -frames:v 1 -vf scale=640:-1 f$i.jpg -y; done
+          ffmpeg -v error -framerate 1 -i f%d.jpg -vf tile=4x2 -frames:v 1 sheet.jpg -y; rm -f f?.jpg
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "ev-${{ matrix.style }}", path: /tmp/ev/out, if-no-files-found: ignore }
+  push:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: /tmp/in, pattern: "ev-*" }
+      - name: Push
+        env: { GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          for d in /tmp/in/ev-*; do [ -d "$d" ] && bash scripts/push_preview.sh "$d" "samples/explainer_test/$(basename "$d" | sed 's/^ev-//')" "explainer test $(basename "$d")"; done; true
