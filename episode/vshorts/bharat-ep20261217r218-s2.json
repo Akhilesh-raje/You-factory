@@ -1,0 +1,52 @@
+{
+ "title": "FALSE THUMB / RED PANDA SECRET",
+ "shortTitle": [
+  "FALSE THUMB",
+  "RED PANDA SECRET"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261217r218/ailurus_fulgens_styani_59714.jpg",
+   "caption": "Chinese Red Panda",
+   "sub": "China",
+   "move": "in",
+   "narration": "Red panda aur giant panda dono ke paas ek 'false thumb' hota hai bamboo pakadne ke liye!",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261217r218/mc_kleiner_panda.jpg",
+   "caption": "Red Panda",
+   "sub": "Vienna",
+   "move": "left",
+   "narration": "Lekin dono ki family bilkul alag hai—red panda raccoons aur weasels ke parivar se hai.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China",
+    "India"
+   ],
+   "highlight": [
+    "China",
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ASIA RANGE",
+   "narration": "Aise hi aur mazedaar videos ke liye Polo Hindi ko subscribe karein.",
+   "shots": [],
+   "bg": "images/bharat-ep20261217r218/temi_tea_garden_panoramic_vi.jpg"
+  }
+ ]
+}

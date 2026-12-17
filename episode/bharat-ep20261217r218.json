@@ -1,0 +1,956 @@
+{
+ "title": "Sikkim Ka Rajkiya Pashu Red Panda Itna Khaas Kyun Hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/red_panda_sikkim.jpg",
+   "caption": "Red Panda in Sikkim",
+   "sub": "Gangtok",
+   "move": "in",
+   "date": "1825",
+   "narration": "Sikkim ke ghane jangalo mein ek aisa jeev rehta hai jise dekhkar aapka dil pighal jayega... lekin iske baare mein sach mein kitna jaante hain aap?",
+   "shots": [
+    {
+     "cue": "pighal",
+     "type": "map",
+     "focus": [
+      "India",
+      "Bhutan",
+      "Nepal",
+      "China"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EASTERN HIMALAYAS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/kangch_goechala.jpg",
+   "caption": "Kangchenjunga Range",
+   "sub": "Sikkim",
+   "move": "out",
+   "date": "1825",
+   "narration": "Main hoon Meera, aur Polo Hindi par aaj hum baat kar lenge ki aakhir kyu yeh chota sa animal Sikkim ka rajkiya pashu bana...",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/namgyal_institute_of_tibetol.jpg",
+     "caption": "Tibetology Institute",
+     "sub": "Gangtok",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AJEEB NAAM KA SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/ailurus_fulgens_1700_1880_pr.jpg",
+   "caption": "Early illustration",
+   "sub": "19th Century",
+   "move": "in",
+   "old": true,
+   "date": "1825",
+   "narration": "Wait... kya aapko pata hai ki 'panda' shabd kahan se aaya? Shodh ke mutabiq yeh Nepali shabd 'ponya' yaani bamboo-footed se juda hai.",
+   "shots": [
+    {
+     "cue": "nepali",
+     "type": "map",
+     "focus": [
+      "Nepal",
+      "India",
+      "China"
+     ],
+     "highlight": [
+      "Nepal"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HIMALAYAN FOOTHILLS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/ailurus_fulgens_skull_at_the.jpg",
+   "caption": "Red Panda Skull",
+   "sub": "Museum specimen",
+   "move": "out",
+   "date": "1825",
+   "narration": "Aur iska scientific naam Ailurus fulgens hai, jismein Ailurus ka matlab Ancient Greek mein 'cat' hota hai!",
+   "shots": [
+    {
+     "cue": "greek",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/mc_kleiner_panda.jpg",
+     "caption": "Red panda in zoo",
+     "sub": "Vienna",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FALSE THUMB KA JADOO",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/endangered_red_panda.jpg",
+   "caption": "Red Panda eating bamboo",
+   "sub": "Himalayas",
+   "move": "in",
+   "date": "2020",
+   "narration": "Inke paas ek 'false thumb' hota hai jo asal mein wrist bone ka extension hai. Par kya yeh giant panda se juda hai?",
+   "shots": [
+    {
+     "cue": "thumb",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/ailurus_fulgens_styani_59714.jpg",
+     "caption": "Chinese Red Panda",
+     "sub": "China",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Nepal"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HENGDUAN MOUNTAINS",
+   "date": "2020",
+   "narration": "Bilkul nahi! Genetic evidence kehti hai ki yeh raccoons aur weasels ke kareeb hain, bears ke nahi.",
+   "shots": [
+    {
+     "cue": "weasels",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/redpanda_distribution.jpg",
+     "caption": "Distribution Map",
+     "sub": "Asia",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/two_red_panda_cubs_in_the_tr.jpg",
+   "caption": "Red Panda Cubs",
+   "sub": "Forest",
+   "move": "in",
+   "date": "2020",
+   "narration": "Aur inke do alag subspecies hain—Himalayan aur Chinese red panda—jo lagbhag 250,000 saal pehle alag hue the.",
+   "shots": [
+    {
+     "cue": "pandajo",
+     "type": "map",
+     "focus": [
+      "India",
+      "Myanmar"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SIKKIM RANGE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SIKKIM KA GARV",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/sikkim_assembly_gangtok.jpg",
+   "caption": "Sikkim Legislative Assembly",
+   "sub": "Gangtok",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "1990 ke dashak mein Sikkim ne isse apna rajkiya pashu ghoshit kiya. Par aaj inke samne bade khatre hain.",
+   "shots": [
+    {
+     "cue": "sikkim",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/kanchenjunga_range_viewed_fr.jpg",
+     "caption": "Kanchenjunga from Gangtok",
+     "sub": "Gangtok",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/temi_tea_garden_panoramic_vi.jpg",
+   "caption": "Temi Tea Garden",
+   "sub": "Sikkim",
+   "move": "in",
+   "date": "MODERN",
+   "narration": "Jungle katne ki wajah se inka habitat simat raha hai, aur yeh IUCN Red List par Endangered hain.",
+   "shots": [
+    {
+     "cue": "habitat",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal",
+      "Bhutan"
+     ],
+     "highlight": [
+      "India",
+      "Nepal",
+      "Bhutan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EASTERN HIMALAYAS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/guru_rimpoche_at_samdruptse.jpg",
+   "caption": "Guru Rinpoche Statue",
+   "sub": "Namchi",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "Toh kya hum apne is pyare pashu ko bacha payenge? Aapko kya lagta hai, comments mein zaroor bataiye.",
+   "shots": [
+    {
+     "cue": "pashu",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/kanchenjunga_waterfalls_pell.jpg",
+     "caption": "Buddha Park",
+     "sub": "Ravangla",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AAKHRI WARIS KI KAHANI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/tiergarten_schoenbrunn_klein.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "25 MILLION SAAL PEHL",
+   "narration": "Ab tak humne dekha ki red panda Sikkim mein kaise rehta hai. Par ek baat maine abhi nahi batayi... yeh animal apne poore khandaan ka aakhri bacha hua member hai. Haan! Iski family Ailuridae ki kahani lagbhag 25 million saal purani hai. Aur shuruaat kahan se hui? Europe se!",
+   "shots": [
+    {
+     "cue": "aakhri",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/two_red_panda_cubs_in_the_tr.jpg",
+     "caption": "Aakhri Members",
+     "sub": "Modern Cubs",
+     "move": "left"
+    },
+    {
+     "cue": "europe",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/recherches_pour_servir_l_his.jpg",
+     "caption": "19th Century Study",
+     "sub": "Panda Illustration",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/ailurus_fulgens_skull_at_the.jpg",
+   "caption": "Panda Skull Study",
+   "sub": "Museum Specimen",
+   "move": "right",
+   "date": "25 MILLION SAAL PEHL",
+   "narration": "Miocene ke Europe ke junglo mein Amphictis naam ka pehla member rehta tha... jiska sirf 10 centimeter ka skull mila hai. Aur yahan twist hai - iske daant bilkul sharp the! Matlab yeh bamboo nahi khata tha... yeh carnivore tha! Toh phir panda ne bamboo kab chuna? Iska jawab aage hai.",
+   "shots": [
+    {
+     "cue": "amphictis",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/historical_map_of_sikkim_in.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "carnivore",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/ailurus_fulgens_styani_59714.jpg",
+     "caption": "Modern Relative",
+     "sub": "Chinese Panda",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/simocyon_batalleri_head.jpg",
+   "caption": "Simocyon Reconstruction",
+   "sub": "Miocene Predator",
+   "move": "out",
+   "fit": "contain",
+   "date": "25 MILLION SAAL PEHL",
+   "narration": "Phir aaya Simocyon... puma jitna bada family member! Aur guess kijiye... iske paas bhi wahi false thumb tha. Par science ka twist yeh hai - Simocyon ka thumb bamboo pakadne ke liye nahi, ped par chadhne ke liye tha. Matlab red panda ka thumb pehle climbing tool tha... aur baad mein khaane ka utensil ban gaya!",
+   "shots": [
+    {
+     "cue": "thumb",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/endangered_red_panda.jpg",
+     "caption": "False Thumb Legacy",
+     "sub": "Bamboo Grip",
+     "move": "right"
+    },
+    {
+     "cue": "matlab",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/dortmund_zoo_kleiner_panda15.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/red_panda_at_neora_valley_na.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "25 MILLION SAAL PEHL",
+   "narration": "Aur yeh khandaan wahan nahi ruka. Parailurus naam ka rishtedaar Europe se nikla... aur poore Eurasia ko paar karke North America tak pahunch gaya. Sochie zara... red panda ke purane rishtedaar jahan aaj New York hai, wahan ghoomte the! Par woh bamboo nahi khate the... woh omnivores the. Phir sab badal gaya.",
+   "shots": [
+    {
+     "cue": "america",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/india_and_inner_asia.jpg",
+     "caption": "Old World Maps",
+     "sub": "Historic Atlas",
+     "move": "out"
+    },
+    {
+     "cue": "omnivores",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/mc_kleiner_panda.jpg",
+     "caption": "Aaj Ka Menu",
+     "sub": "Vienna Zoo",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/red_panda_sikkim.jpg",
+   "caption": "Akela Waris",
+   "sub": "Sikkim",
+   "move": "in",
+   "date": "25 MILLION SAAL PEHL",
+   "narration": "Million saal guzarte-guzarte yeh khandaan Europe se gaya, North America se gaya... sirf Asia mein ek lineage bachi. Amphictis gaya. Simocyon gaya. Parailurus bhi gaya. Aur aaj bacha kaun? Sirf ek - Ailurus fulgens. Poore khandaan ka akela waris. Ab aap khud andaza lagaie... is animal ki asli value kitni hai.",
+   "shots": [
+    {
+     "cue": "asia",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal",
+      "China"
+     ],
+     "highlight": [
+      "India",
+      "Nepal",
+      "China"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAST REFUGE"
+    },
+    {
+     "cue": "waris",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/tiergarten_schoenbrunn_klein.jpg",
+     "caption": "Family Ka Aakhri",
+     "sub": "Schonbrunn Zoo",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal",
+    "Bhutan",
+    "China"
+   ],
+   "highlight": [
+    "India",
+    "Nepal",
+    "Bhutan",
+    "China"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RED PANDA HABITAT",
+   "date": "25 MILLION SAAL PEHL",
+   "narration": "Aur yeh aakhri waris aaj kahan milta hai? Sirf Himalayas ki ek patli patti mein. Nepal, Sikkim, West Bengal, Arunachal Pradesh, Bhutan, Myanmar aur China ke kuch hisse. Poore duniya mein iska habitat sirf lagbhag 47,000 square kilometre... 2,000 se 4,300 meter unchai tak. Yani ek state jitna! Aur Sikkim bilkul iske dil mein hai.",
+   "shots": [
+    {
+     "cue": "sikkim",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/gurudongmar_lake_sikkim_indi.jpg",
+     "caption": "High Altitude Home",
+     "sub": "Sikkim",
+     "move": "in"
+    },
+    {
+     "cue": "square",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/kangchenjunga_east_face_from.jpg",
+     "caption": "Kangchenjunga Face",
+     "sub": "East Sikkim",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/red_panda_at_neora_valley_na.jpg",
+   "caption": "Rare Wild Sighting",
+   "sub": "Neora Valley",
+   "move": "out",
+   "date": "25 MILLION SAAL PEHL",
+   "narration": "Par isko dhoondhna aasaan nahi. Yeh din mein sota hai, raat aur dusk ko nikalta hai... aur zyada tar akele rehta hai. Scientists kehte hain ki wild mein iski nazar itna mushkil padti hai ki iske behaviour ki aadhi jaankari zoo se aayi hai. Isliye Sikkim ke jungle mein isko dekh lena... ek lottery jaisa hai!",
+   "shots": [
+    {
+     "cue": "raat",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/jorethang_at_night.jpg",
+     "caption": "Sikkim Nights",
+     "sub": "Jorethang",
+     "move": "right"
+    },
+    {
+     "cue": "lottery",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/dortmund_zoo_kleiner_panda15.jpg",
+     "caption": "Zoo Study Subject",
+     "sub": "Dortmund Zoo",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "China Ki Panda Population",
+   "items": [
+    {
+     "label": "50 saal pehle",
+     "value": "100%",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Aaj",
+     "value": "~60%",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "25 MILLION SAAL PEHL",
+   "narration": "Ab ek number jo dil dukh deta hai. Poore duniya mein kitne red pandas bache hain? Sirf lagbhag 10,000... aur trend girta hua. IUCN ne ise Endangered declare kiya hua hai. China mein pichhle 50 saal mein population lagbhag 40% giri hai. Toh sawaal yeh hai... Sikkim jaisi choti pahadi state ne is aakhri waris ke liye kya kiya?",
+   "shots": [
+    {
+     "cue": "10,000",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/red_panda_24986761703.jpg",
+     "caption": "Every Panda Counts",
+     "sub": "Captive Panda",
+     "move": "out"
+    },
+    {
+     "cue": "sikkim",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/historical_map_of_sikkim_in.jpg",
+     "caption": "Historic Sikkim",
+     "sub": "1876 Map",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/nathu_la_indo_china_border.jpg",
+   "caption": "China Border",
+   "sub": "Nathu La Pass",
+   "move": "in",
+   "date": "25 MILLION SAAL PEHL",
+   "narration": "Khatre sirf jungle katne se nahi hain. Nepal mein 2008 se 2018 ke beech 121 red panda ki skins pakdi gayi. China mein inki bushy tails se hats tak bante hain... shaadi mein dulha good luck ke liye inki hide carry karta hai! Lekin ek achhi khabar bhi hai... aur woh khabar Sikkim se shuru hoti hai.",
+   "shots": [
+    {
+     "cue": "skins",
+     "type": "map",
+     "focus": [
+      "Nepal",
+      "China"
+     ],
+     "highlight": [
+      "Nepal",
+      "China"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POACHING ROUTE"
+    },
+    {
+     "cue": "tails",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/ailurus_fulgens_1700_1880_pr.jpg",
+     "caption": "Bushy Tail Beauty",
+     "sub": "19th Century",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SIKKIM KA JAWAB",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/do_drul_chorten_stupa_gangto.jpg",
+   "caption": "Buddhist Stupa",
+   "sub": "Gangtok",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN",
+   "narration": "Ab wapas Sikkim... aur Himalayas ka ek dil-chhuwa sach. Log is animal ko sirf animal nahi maante. Central Bhutan mein log maante hain ki red panda Buddhist monks ka punarjanm hai! Aur Sikkim bhi wahi Tibetan Buddhist culture ka ghar hai. Yani jab Sikkim ne socha ki rajkiya pashu kaun banega... toh yeh naam sabse upar tha.",
+   "shots": [
+    {
+     "cue": "bhutan",
+     "type": "map",
+     "focus": [
+      "Bhutan",
+      "India"
+     ],
+     "highlight": [
+      "Bhutan",
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MONK BELIEF"
+    },
+    {
+     "cue": "monks",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/enchey_monastery_prayer_hall.jpg",
+     "caption": "Monastery Hall",
+     "sub": "Enchey",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/sikkim_assembly_gangtok.jpg",
+   "caption": "Official Declaration",
+   "sub": "Gangtok",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "Aur 1990 ke dashak ki shuruaat mein Sikkim ne officially declare kar diya... red panda hamara rajkiya pashu hai. Par kyun? Sirf pyaar se nahi... teen bade reasons the. Pehla - yeh Sikkim ke Himalayan jungles ka asli wasi hai. Dusra - yeh apne 25 million saal purane khandaan ka akela aakhri member hai.",
+   "shots": [
+    {
+     "cue": "reasons",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/kangch_goechala.jpg",
+     "caption": "Himalayan Home",
+     "sub": "Goecha La",
+     "move": "right"
+    },
+    {
+     "cue": "aakhri",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/wolverine_psf.jpg",
+     "caption": "Last Heirs",
+     "move": "in",
+     "sub": "Cubs in Tree"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/cherry_resort_inside_temi_te.jpg",
+   "caption": "Tea Garden Country",
+   "sub": "Sikkim Hills",
+   "move": "left",
+   "date": "MODERN",
+   "narration": "Aur teesra reason... sabse zaroori. Yeh animal Endangered hai... poore duniya mein sirf 10,000 bache hain. Rajkiya pashu banane ka matlab - attention, protection, pride. Sikkim ke junglo mein iski hifazat sabse zaroori thi. Aur sirf Sikkim nahi... Darjeeling Tea Festival ka bhi mascot yehi tha! Yeh poori Himalayan belt ki pehchaan hai.",
+   "shots": [
+    {
+     "cue": "mascot",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal",
+      "Bhutan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TEA FESTIVAL MASCOT"
+    },
+    {
+     "cue": "pehchaan",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/temi_tea_garden_panoramic_vi.jpg",
+     "caption": "Himalayan Pride",
+     "sub": "Temi Garden",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal",
+    "Bhutan"
+   ],
+   "highlight": [
+    "India",
+    "Nepal",
+    "Bhutan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COMMUNITY CONSERVATION",
+   "date": "MODERN",
+   "narration": "Aur yeh sirf government ka kaam nahi hai. Arunachal Pradesh ke gaon walon ne khud do community conservation areas banayi... taaki koi iske jungle ko na kaate. Nepal mein 10 districts mein villagers ke saath programme chal rahe hain. Bhutan mein 120 herder families ne 35 hectare rangeland wapas jungle banwaya. Yani asli hero... aam pahadi log hain.",
+   "shots": [
+    {
+     "cue": "gaon",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/legship_shiva_temple.jpg",
+     "caption": "Pahadi Log",
+     "sub": "Legship, Sikkim",
+     "move": "left"
+    },
+    {
+     "cue": "herder",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/kanchenjunga_waterfalls_pell.jpg",
+     "caption": "Bachaya Gaya Jungle",
+     "sub": "Sikkim",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/chardham_at_namchi.jpg",
+   "caption": "Sikkim Ka Sher",
+   "move": "in",
+   "sub": "Gangtok Zoo",
+   "date": "MODERN",
+   "narration": "Aur zoo waalon ne bhi haath bataya. Yaad hai 1869 mein London Zoo ka pehla red panda... Darjeeling se pakda gaya tha? 1908 mein pehle captive cubs ek Indian zoo mein hi paida hue. Aur aaj Darjeeling ka Padmaja Naidu Zoo is project ka hissa hai... jahan lagbhag 25 red pandas hain. Poore Europe ke 182 zoos mein bhi 407 pandas hain.",
+   "shots": [
+    {
+     "cue": "darjeeling",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ZOO HUB 1869"
+    },
+    {
+     "cue": "cubs",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/megalictis_cropped_png.jpg",
+     "caption": "Breeding Success",
+     "move": "in",
+     "sub": "Zoo Cubs"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/kanchenjunga_range_viewed_fr.jpg",
+   "caption": "Guardian Mountains",
+   "sub": "Gangtok View",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "Toh ab poora jawab. Sikkim ne red panda ko rajkiya pashu kyun banaya? Kyunki yeh sirf sundar nahi hai... yeh unique hai. Apne poore khandaan ka aakhri waris. Sikkim ke jungle ka asli wasi. Aur Endangered... yani ise naam chahiye tha, pehchaan chahiye thi. Rajkiya pashu ka status iske liye ek shield hai.",
+   "shots": [
+    {
+     "cue": "jawab",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal",
+      "China"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STATE ANIMAL SIKKIM"
+    },
+    {
+     "cue": "shield",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/guru_rimpoche_at_samdruptse.jpg",
+     "caption": "Sikkim Ka Raksha",
+     "sub": "Samdruptse",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/buddha_statue_at_buddha_park.jpg",
+   "caption": "Peace Ka Sandesh",
+   "sub": "Ravangla",
+   "move": "left",
+   "date": "MODERN",
+   "narration": "Par ek baat dhyan rakhiye... yeh shield sirf kaagaz ka hai. Asli hifazat toh wahi hogi jab jungle bachein, bamboo bache, aur poaching ruke. Sikkim ne apna farz nibhaya hai. Ab baari hamari hai. Aap kya sochte hain... kya red panda ko desh ka national animal hona chahiye? Comments mein bataiye!",
+   "shots": [
+    {
+     "cue": "jungle",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/gnathang_krishna_mandir.jpg",
+     "caption": "Jungle Ka Wasi",
+     "move": "in",
+     "sub": "Neora Valley"
+    },
+    {
+     "cue": "baari",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/buddha_in_sikkim.jpg",
+     "caption": "Sikkim Ki Shraddha",
+     "sub": "Buddhist Land",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/gangtok_to_siliguri_bus.jpg",
+   "caption": "Sikkim Ka Safar",
+   "sub": "Gangtok Route",
+   "move": "in",
+   "date": "MODERN",
+   "narration": "Aur ek aakhri baat... agli baar jab aap Sikkim jaayein aur kangchenjunga ke neeche koi laal parda sa halka... toh ruk jaiyega. Ho sakta hai aap lottery jeet gaye ho! Yehi hai is kahani ka sabse pyara sach. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "lottery",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/rumtek_monastery_inside_clos.jpg",
+     "caption": "Dream Sighting",
+     "move": "in",
+     "sub": "Wild Cubs"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/kangchenjunga_east_face_from.jpg",
+     "caption": "Agla Safar",
+     "sub": "Zemu Glacier",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SCIENCE AUR SHIKAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/pakyongsikkim.jpg",
+   "caption": "Genetic Secrets",
+   "move": "in",
+   "sub": "China DNA",
+   "date": "MODERN",
+   "narration": "Is kahani mein ek aur aisi baat hai jo kisi ne nahi sochi thi... inke genome sequencing se pata chala ki inka taste receptor gene bitter taste detect karne ke liye wapas active ho gaya hai!",
+   "shots": [
+    {
+     "cue": "genome",
+     "type": "map",
+     "focus": [
+      "India",
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GENOMICS LAB"
+    },
+    {
+     "cue": "bitter",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/red_panda_24986761703.jpg",
+     "caption": "Taste Adaptation",
+     "sub": "Diet Study",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/wolverine_psf.jpg",
+   "caption": "Bamboo Expert",
+   "move": "out",
+   "sub": "Himalayan Forest",
+   "date": "MODERN",
+   "narration": "Kyunki jab aap carnivore se herbivore bante hain, toh kadwa patta pehchanna zaroori ho jata hai. Nature ne inke DNA mein aisi coding badal di taaki yeh bamboo ke safar mein peeche na rahein.",
+   "shots": [
+    {
+     "cue": "nature",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EVOLUTIONARY SHIFT"
+    },
+    {
+     "cue": "coding",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/jorethang_at_night.jpg",
+     "caption": "Skull Structure",
+     "move": "out",
+     "sub": "Teeth & Jaw"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/nathu_la_indo_china_border.jpg",
+   "caption": "Border Trade Check",
+   "sub": "Nathu La",
+   "move": "left",
+   "date": "MODERN",
+   "narration": "Lekin science ke is chamatkar ke bawajood, unke samne sabse bada khatra insaan ban gaya hai. Poore Himalayas mein illegal trade aur poaching ne inka jeena dushwar kar diya hai.",
+   "shots": [
+    {
+     "cue": "insaan",
+     "type": "map",
+     "focus": [
+      "India",
+      "China",
+      "Myanmar"
+     ],
+     "highlight": [
+      "Myanmar"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SMUGGLING ROUTE"
+    },
+    {
+     "cue": "poaching",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/gangtok_to_siliguri_bus.jpg",
+     "caption": "Transport Route",
+     "sub": "Siliguri Highway",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r218/chardham_at_namchi.jpg",
+   "caption": "Official Stand",
+   "move": "out",
+   "sub": "Gangtok Assembly",
+   "date": "MODERN",
+   "narration": "Aur yahi wajah hai ki Sikkim ka rajkiya pashu banna sirf ek chunav nahi tha... yeh ek elaan tha ki hum apne is aakhri waris ko khone nahi denge.",
+   "shots": [
+    {
+     "cue": "elaan",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/simocyon_batalleri_head.jpg",
+     "caption": "Mountain Shield",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Sikkim Range"
+    },
+    {
+     "cue": "waris",
+     "type": "image",
+     "src": "images/bharat-ep20261217r218/namgyal_institute_of_tibetol.jpg",
+     "caption": "Cultural Heritage",
+     "sub": "Tibetology Institute",
+     "move": "out"
+    }
+   ]
+  }
+ ]
+}

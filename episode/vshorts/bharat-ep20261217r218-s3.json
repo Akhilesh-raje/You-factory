@@ -1,0 +1,51 @@
+{
+ "title": "250,000 YEARS / TWO SPECIES",
+ "shortTitle": [
+  "250,000 YEARS",
+  "TWO SPECIES"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261217r218/two_red_panda_cubs_in_the_tr.jpg",
+   "caption": "Red Panda Cubs",
+   "sub": "Forest",
+   "move": "in",
+   "narration": "Himalayan aur Chinese red panda aaj se 250,000 saal pehle ek doosre se alag ho gaye the.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "BRAHMAPUTRA BOUNDARY",
+   "narration": "Inke beech ki seema Brahmaputra river hai jo inki genetic clusters ko alag karti hai.",
+   "shots": [],
+   "bg": "images/bharat-ep20261217r218/temi_tea_garden_panoramic_vi.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261217r218/kangch_goechala.jpg",
+   "caption": "Kangchenjunga",
+   "sub": "Sikkim",
+   "move": "out",
+   "narration": "Meera ke sath judne ke liye Polo Hindi ko subscribe karein!",
+   "shots": []
+  }
+ ]
+}
