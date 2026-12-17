@@ -1,0 +1,881 @@
+{
+ "title": "How Does This GOAT Defy Gravity on Desert Cliffs?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/mitzpe_ramon_nubischer_stein.jpg",
+   "caption": "NUBIAN IBEX",
+   "sub": "Mitzpe Ramon, Israel",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "A wild goat just leapt several meters straight up a cliff wall — no rope, no net, just rock. I'm Maya, welcome to Polo, and this animal honestly makes me dizzy. It's called a Nubian ibex, and that vertical wall is its bedroom, its pantry, and its escape route, all in one.",
+   "shots": [
+    {
+     "cue": "dizzy",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_capra_nubiana_ei.jpg",
+     "caption": "ON THE ROCK FACE",
+     "sub": "Ein Gedi, Israel",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "pantry",
+     "type": "image",
+     "src": "images/ep20261217r196/ramon_canyon_29.jpg",
+     "caption": "THE WALL IT WORKS",
+     "sub": "Makhtesh Ramon",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Israel",
+    "Oman",
+    "Saudi Arabia",
+    "Egypt"
+   ],
+   "highlight": [
+    "Israel",
+    "Oman",
+    "Egypt",
+    "Jordan",
+    "Saudi Arabia",
+    "Palestine",
+    "Sudan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WHERE LEOPARDS HUNT",
+   "date": "TODAY",
+   "narration": "Here's why it lives like this. The Arabian leopard — the ibex's ancient enemy — is a brilliant climber too. But on truly vertical rock, the ibex wins. Archaeologists have dug up their bones together, proof of a chase that's been running for thousands of years. The cliff is the ibex's fortress.",
+   "shots": [
+    {
+     "cue": "climber",
+     "type": "image",
+     "src": "images/ep20261217r196/x.jpg",
+     "caption": "VERTICAL REFUGE",
+     "sub": "Judean Desert",
+     "move": "in"
+    },
+    {
+     "cue": "bones",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_in_negev_jpg.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Israel",
+    "Oman",
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Israel",
+    "Oman",
+    "Egypt",
+    "Jordan",
+    "Saudi Arabia",
+    "Palestine",
+    "Sudan"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE IBEX'S RANGE",
+   "date": "TODAY",
+   "narration": "So where does it live? Across the deserts and mountains of Israel, Oman, Egypt, Jordan, Saudi Arabia, Palestine and Sudan. But here's the number that stopped me: only about 4,500 mature Nubian ibex are left on Earth. This goat is rare — and it's officially vulnerable.",
+   "shots": [
+    {
+     "cue": "deserts",
+     "type": "image",
+     "src": "images/ep20261217r196/pikiwiki_israel_15053_the_ne.jpg",
+     "caption": "NEGEV DESERT",
+     "sub": "Israel",
+     "move": "right"
+    },
+    {
+     "cue": "4,500",
+     "type": "image",
+     "src": "images/ep20261217r196/capra_range_map2.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SMALLEST IBEX",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/two_nubian_ibexes_ein_gedi_n.jpg",
+   "caption": "SMALLEST OF THE IBEX",
+   "sub": "Ein Gedi, Israel",
+   "move": "left",
+   "date": "1825",
+   "narration": "You'd expect a mountain athlete to be huge. It's the opposite. The Nubian ibex is the smallest ibex species on Earth — about 65 to 75 centimeters tall at the shoulder. Males weigh up to about 165 pounds. Females barely half that. Less weight means less gravity to fight.",
+   "shots": [
+    {
+     "cue": "smallest",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_in_ein_gedi_rese.jpg",
+     "caption": "ONLY 65-75 CM TALL",
+     "sub": "Ein Gedi reserve",
+     "move": "out"
+    },
+    {
+     "cue": "pounds",
+     "type": "info",
+     "kind": "compare",
+     "title": "ibex weight",
+     "items": [
+      {
+       "label": "male",
+       "value": "~115-165 lb",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "female",
+       "value": "~56-72 lb",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/alpensteinbock_capra_ibex_zo.jpg",
+   "caption": "THE ALPINE COUSIN",
+   "sub": "Salzburg Zoo, Austria",
+   "move": "in",
+   "date": "1825",
+   "narration": "Science met this goat in 1825, when the French naturalist Frédéric Cuvier painted it and called it the wild goat of Upper Egypt. For about 160 years after that, everyone dismissed it as a mere variety of the Alpine ibex. The first widely recognized researcher to classify the Nubian ibex as a unique species was Hans-Peter Uerpmann in his 1987 book.",
+   "shots": [
+    {
+     "cue": "1825",
+     "type": "image",
+     "src": "images/ep20261217r196/capra_aegagrus_hircus_qtl2.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "1987",
+     "type": "image",
+     "src": "images/ep20261217r196/capra_ibex_nubiana_near_mitz.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/pikiwiki_israel_38769_male_i.jpg",
+   "caption": "A METRE OF HORN",
+   "sub": "Negev, Israel",
+   "move": "right",
+   "date": "1825",
+   "narration": "The horns are the giveaway. Males carry long, thin horns that sweep up, back, and down — about a meter long. Females stay near 30 centimeters. And those ridges along them? Count a male's ridges and you can closely estimate his age. Tree rings, but for goats.",
+   "shots": [
+    {
+     "cue": "meter",
+     "type": "image",
+     "src": "images/ep20261217r196/capra_nubiana_israel_10.jpg",
+     "caption": "MALE, SDE BOKER",
+     "sub": "Israel",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "ridges",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_07.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/nubian_ibex_08.jpg",
+   "caption": "TAN AND WHITE",
+   "move": "in",
+   "sub": "Ein Gedi, Israel",
+   "date": "1825",
+   "narration": "Even the coat is built for this life: light tan on top, white underneath, and striking black-and-white markings on the legs. Males grow a beard around age two or three — and it keeps getting longer and darker as they age. Dignified, on a cliff.",
+   "shots": [
+    {
+     "cue": "legs",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_09.jpg",
+     "caption": "STRIPED LEGS",
+     "move": "in",
+     "sub": "Ein Gedi, Israel"
+    },
+    {
+     "cue": "beard",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_11.jpg",
+     "caption": "THE MALE'S BEARD",
+     "move": "in",
+     "sub": "Ein Gedi, Israel"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PHYSICS OF THE LEAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/nubian_ibex_capra_nubiana_in.jpg",
+   "caption": "ONE LEAP, SEVERAL METERS",
+   "sub": "Ein Gedi, Israel",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "So how does it actually do it? Part one: the jump itself. A Nubian ibex can cover several meters in a single leap — up, across, or both at once. It doesn't climb a wall the way you or I would. It bounces up it.",
+   "shots": [
+    {
+     "cue": "leap",
+     "type": "image",
+     "src": "images/ep20261217r196/mitzpe_ramon_nubischer_stein.jpg",
+     "caption": "BOUNCING UP THE WALL",
+     "sub": "Ramon Crater",
+     "move": "out"
+    },
+    {
+     "cue": "bounces",
+     "type": "image",
+     "src": "images/ep20261217r196/ramon_canyon_29.jpg",
+     "caption": "VERTICAL REAL ESTATE",
+     "sub": "Makhtesh Ramon",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/isr_2016_makhtesh_ramon_ibex.jpg",
+   "caption": "SINGLE FILE",
+   "sub": "Makhtesh Ramon, Israel",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "Watch a herd cross a cliff and two things stand out. They travel in single file. And they keep themselves surprisingly level — bodies horizontal, even when the rock isn't. Repeated use of the same routes wears smooth trails into the hillsides. Goat highways, worn by generations.",
+   "shots": [
+    {
+     "cue": "level",
+     "type": "image",
+     "src": "images/ep20261217r196/x.jpg",
+     "caption": "STAYING HORIZONTAL",
+     "sub": "Judean Desert",
+     "move": "left"
+    },
+    {
+     "cue": "trails",
+     "type": "image",
+     "src": "images/ep20261217r196/israel_hiking_map_4.jpg",
+     "caption": "WORN HILLSIDE TRAILS",
+     "sub": "Negev highlands",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Israel",
+    "Jordan",
+    "Palestine"
+   ],
+   "highlight": [
+    "Israel"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FEEDING NEAR THE CLIFFS",
+   "date": "TODAY",
+   "narration": "Researchers call it a landscape of fear. Ibex would rather feed beside the cliffs than out in the open — and the farther they wander from the rock, the more time they spend with their heads up, scanning for danger. Every mouthful is traded against distance from safety.",
+   "shots": [
+    {
+     "cue": "fear",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_in_the_negev_des.jpg",
+     "caption": "HEADS UP, SCANNING",
+     "sub": "Negev Desert",
+     "move": "in"
+    },
+    {
+     "cue": "mouthful",
+     "type": "image",
+     "src": "images/ep20261217r196/pikiwiki_israel_15053_the_ne.jpg",
+     "caption": "A CALCULATED BITE",
+     "sub": "Israel",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/nubian_ibex_11.jpg",
+   "caption": "REACHING FOR ACACIA",
+   "sub": "Ein Gedi, Israel",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "And when the ground runs out of food, they go up. Ibex stand on their hind legs to browse acacia trees — and they have been recorded climbing into the trees themselves. A goat. In a tree. In the desert. Honestly, nothing about this animal is normal.",
+   "shots": [
+    {
+     "cue": "hind",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_10.jpg",
+     "caption": "UP ON TWO LEGS",
+     "sub": "Ein Gedi, Israel",
+     "move": "right"
+    },
+    {
+     "cue": "trees",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_in_negev_jpg.jpg",
+     "caption": "GOAT. TREE. DESERT.",
+     "sub": "Negev Desert",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EYES THAT READ ROCK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/nubian_ibex_capra_nubiana_ei.jpg",
+   "caption": "AN EYE FOR ROCK",
+   "sub": "Ein Gedi, Israel",
+   "move": "left",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "Part two of the answer surprised me most: it's the eyes. A study of the ibex retina found a rare, dense patch of cells aimed at the lower visual field. Translation? Most animals watch the horizon. This goat watches its feet — every hold, every edge, every crack, at speed.",
+   "shots": [
+    {
+     "cue": "retina",
+     "type": "image",
+     "src": "images/ep20261217r196/markhor_schraubenziege_capra.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "horizon",
+     "type": "info",
+     "kind": "compare",
+     "title": "what they watch",
+     "items": [
+      {
+       "label": "most animals",
+       "value": "the horizon",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Nubian ibex",
+       "value": "their feet",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/juvenile_nubian_ibex_50822.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "And the numbers are wild. A Nubian ibex can distinguish an object just three millimeters wide from thirty meters away. That's sharp enough to identify food — and to spot a predator while there's still time to run. On a cliff, vision is survival.",
+   "shots": [
+    {
+     "cue": "millimeters",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_in_ein_gedi_rese.jpg",
+     "caption": "READING THE ROCK",
+     "sub": "Ein Gedi",
+     "move": "left"
+    },
+    {
+     "cue": "predator",
+     "type": "image",
+     "src": "images/ep20261217r196/ein_gedi_997009453171505171.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/capra_ibex_nubiana_near_mitz.jpg",
+   "caption": "BUILT FOR LOW LIGHT",
+   "sub": "Mitzpe Ramon, Israel",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "Inside the eye there's one more trick: a blue-green mirror called the tapetum lucidum. It boosts night vision and sharpens how the ibex sees the horizon. Useful — because the animals that hunt them include leopards, wolves, jackals, foxes, and golden eagles. The wall helps. The eyes finish the job.",
+   "shots": [
+    {
+     "cue": "mirror",
+     "type": "image",
+     "src": "images/ep20261217r196/89115_the_ancient_synagogue.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "eagles",
+     "type": "image",
+     "src": "images/ep20261217r196/2010_06_18_09_30_17_israel_e.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BORN ON THE EDGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/two_nubian_ibexes_ein_gedi_n.jpg",
+   "caption": "SPRING MEANS KIDS",
+   "sub": "Ein Gedi, Israel",
+   "move": "out",
+   "date": "SPRING",
+   "narration": "Now the part that made me hold my breath. A pregnant female leaves the herd alone and picks a secluded spot to give birth — most kids arrive in a burst between March and July, peaking in late March and April. One or two kids per mother. On rock.",
+   "shots": [
+    {
+     "cue": "secluded",
+     "type": "map",
+     "focus": [
+      "Israel",
+      "Jordan",
+      "Palestine"
+     ],
+     "highlight": [
+      "Israel"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BIRTHS PEAK IN APRIL"
+    },
+    {
+     "cue": "april",
+     "type": "image",
+     "src": "images/ep20261217r196/capra_sibirica_381342514.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/timna_253_2022_01_21_cavanag.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "SPRING",
+   "narration": "Then the clock starts. Within fifteen minutes of being born, a kid is standing. Within two hours, it's nursing. No den. No nest. Just newborn legs on stone — because in this family, the first lesson is the only lesson: hold on.",
+   "shots": [
+    {
+     "cue": "standing",
+     "type": "image",
+     "src": "images/ep20261217r196/juvenile_nubian_ibex_50822.jpg",
+     "caption": "NEWBORN, ALREADY UP",
+     "sub": "Mitzpe Ramon, Israel",
+     "move": "out"
+    },
+    {
+     "cue": "nursing",
+     "type": "image",
+     "src": "images/ep20261217r196/6_bezoar_goat_cropped.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/huqoq_synagogue_mosaic_of_ti.jpg",
+   "caption": "THE KIDS' CRÈCHE",
+   "move": "in",
+   "sub": "Mitzpe Ramon, Israel",
+   "date": "SPRING",
+   "narration": "After a few days, mother and kid rejoin the herd — and the mothers do something clever. They park their kids together in a sheltered crèche and go feed, sometimes reaching richer patches far from the cliffs. Safety in numbers for the kids. Better meals for the mothers.",
+   "shots": [
+    {
+     "cue": "crèche",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_09.jpg",
+     "caption": "WAITING FOR MOM",
+     "sub": "Ein Gedi, Israel",
+     "move": "left"
+    },
+    {
+     "cue": "richer",
+     "type": "image",
+     "src": "images/ep20261217r196/2010_06_18_09_30_17_israel_e.jpg",
+     "caption": "RICHER, GREENER GROUND",
+     "sub": "Ein Gedi oasis",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/nubian_ibex_in_the_negev_des.jpg",
+   "caption": "BEDROOM: THE CLIFF",
+   "sub": "Negev Desert",
+   "move": "right",
+   "date": "SPRING",
+   "narration": "And at night, the whole family sleeps on the cliff itself, in shallow pits they dig into the rock face. Those pits aren't just bedrooms — seedlings sprout in them, adding greenery to the habitat. One goat's bed becomes a garden. The cliff gives back.",
+   "shots": [
+    {
+     "cue": "pits",
+     "type": "image",
+     "src": "images/ep20261217r196/ein_gedi_997009453171505171.jpg",
+     "caption": "EIN GEDI CLIFFS",
+     "sub": "Israel, 1963",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "garden",
+     "type": "image",
+     "src": "images/ep20261217r196/chalcolithic_temple.jpg",
+     "caption": "BEDS BECOME GARDENS",
+     "move": "in",
+     "sub": "David Falls, Ein Gedi"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DESERT KIT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/capra_range_map2.jpg",
+   "caption": "SUN-PROOFED",
+   "move": "out",
+   "sub": "Negev Desert",
+   "date": "TODAY",
+   "narration": "Part three is written in DNA. Geneticists compared Nubian ibex with domestic goats and found 22 positively selected genes — including three that strengthen skin barriers against solar radiation, plus extra DNA repair. This animal is sun-proofed from the inside.",
+   "shots": [
+    {
+     "cue": "genes",
+     "type": "image",
+     "src": "images/ep20261217r196/capra_aegagrus_hircus_qtl2.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "radiation",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_07.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/capra_nubiana_israel_10.jpg",
+   "caption": "POOR DIET? FINE.",
+   "sub": "Sde Boker, Israel",
+   "move": "left",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "Desert food is terrible, and the ibex has an answer for that too. It reabsorbs urea — nitrogen waste that most animals simply throw away — recycling it to balance its body on a poor diet. Its metabolism slows down. Then, when good food returns, it regains lost body mass fast.",
+   "shots": [
+    {
+     "cue": "urea",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_08.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "metabolism",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_10.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Oman",
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "highlight": [
+    "Oman"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RECORDED IN OMAN",
+   "date": "TODAY",
+   "narration": "Their genes also carry extra copies for breaking down toxins — because desert plants fight back with thorns, tannins, and poisons. And in Oman, females have been recorded doing something that sounds brutal: chewing small bone fragments. Osteophagy — recycling calcium and phosphorus the desert won't give them.",
+   "shots": [
+    {
+     "cue": "toxins",
+     "type": "image",
+     "src": "images/ep20261217r196/alpensteinbock_capra_ibex_zo.jpg",
+     "caption": "TOXINS? HANDLED.",
+     "move": "out",
+     "sub": "Ein Gedi, Israel"
+    },
+    {
+     "cue": "oman",
+     "type": "image",
+     "src": "images/ep20261217r196/pikiwiki_israel_38769_male_i.jpg",
+     "caption": "A DESERT SPECIALIST",
+     "move": "out",
+     "sub": "Ein Gedi, Israel"
+    },
+    {
+     "cue": "bone",
+     "type": "image",
+     "src": "images/ep20261217r196/markhor_schraubenziege_capra.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan",
+    "Saudi Arabia"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FOLLOWING THE SUN",
+   "date": "TODAY",
+   "narration": "One more desert trick, my favorite. On cold winter days in Egypt, ibex have been documented following the sun — moving through the day so they stay in its warmth. They track heat across the mountains like a compass made of light.",
+   "shots": [
+    {
+     "cue": "egypt",
+     "type": "image",
+     "src": "images/ep20261217r196/isr_2016_makhtesh_ramon_ibex.jpg",
+     "caption": "CHASING WARMTH",
+     "move": "out",
+     "sub": "Ein Gedi, Israel"
+    },
+    {
+     "cue": "compass",
+     "type": "image",
+     "src": "images/ep20261217r196/israel_hiking_map_4.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "150,000 YEARS ON THE ROCK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Israel",
+    "Jordan",
+    "Palestine"
+   ],
+   "highlight": [
+    "Israel",
+    "Palestine",
+    "Jordan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "150,000 YEARS HERE",
+   "date": "PLEISTOCENE",
+   "narration": "And this isn't a new trick. The earliest Nubian ibex bones in the Palestine region date back about 150,000 years — and they've never left. Even when domestic goats arrived 10,000 years ago and spread across the landscape, the wild ibex held its cliffs.",
+   "shots": [
+    {
+     "cue": "bones",
+     "type": "image",
+     "src": "images/ep20261217r196/chalcolithic_temple.jpg",
+     "caption": "DEEP HISTORY HERE",
+     "sub": "Chalcolithic temple, Ein Gedi",
+     "move": "in"
+    },
+    {
+     "cue": "10,000",
+     "type": "image",
+     "src": "images/ep20261217r196/89115_the_ancient_synagogue.jpg",
+     "caption": "THE NEWCOMERS: DOMESTIC GOATS",
+     "move": "out",
+     "sub": "Germany, 2009"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/timna_253_2022_01_21_cavanag.jpg",
+   "caption": "IBEX ROCK ART",
+   "sub": "Timna, Israel",
+   "move": "out",
+   "date": "PLEISTOCENE",
+   "narration": "Humans noticed. Ancient artists carved ibex into the desert rocks of Timna. And a fifth-century synagogue mosaic at Huqoq shows a tiger chasing one. People have been watching this animal — and its enemies — for thousands of years.",
+   "shots": [
+    {
+     "cue": "timna",
+     "type": "image",
+     "src": "images/ep20261217r196/huqoq_synagogue_mosaic_of_ti.jpg",
+     "caption": "TIGER CHASING IBEX",
+     "sub": "5th century AD mosaic",
+     "move": "right"
+    },
+    {
+     "cue": "thousands",
+     "type": "image",
+     "src": "images/ep20261217r196/capra_sibirica_381342514.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Lebanon",
+    "Syria",
+    "Israel",
+    "Jordan"
+   ],
+   "highlight": [
+    "Lebanon",
+    "Syria"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GONE FROM HERE",
+   "date": "PLEISTOCENE",
+   "narration": "Their genes say the species hasn't meaningfully changed in at least 2,000 years. The design works. But the modern map is shrinking: the ibex is gone from Syria, gone from Lebanon — where scientists are now breeding them for release — and possibly gone from Yemen.",
+   "shots": [
+    {
+     "cue": "2,000",
+     "type": "image",
+     "src": "images/ep20261217r196/nubian_ibex_capra_nubiana_in.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "lebanon",
+     "type": "image",
+     "src": "images/ep20261217r196/6_bezoar_goat_cropped.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/nubian_ibex_in_negev_jpg.jpg",
+   "caption": "THE ANSWER, IN ONE FRAME",
+   "move": "left",
+   "sub": "Ein Gedi, Israel",
+   "date": "PLEISTOCENE",
+   "narration": "So how does a goat defy gravity? A light body. Leaps of several meters. Eyes that read the rock below. And a whole life arranged so the cliff is always one jump away. The ibex doesn't fight the cliff. It made the cliff its ally.",
+   "shots": [
+    {
+     "cue": "leaps",
+     "type": "image",
+     "src": "images/ep20261217r196/capra_range_map2.jpg",
+     "caption": "SEVERAL METERS UP",
+     "move": "left",
+     "sub": "Negev, Israel"
+    },
+    {
+     "cue": "ally",
+     "type": "image",
+     "src": "images/ep20261217r196/capra_aegagrus_hircus_qtl2.jpg",
+     "caption": "HOME ON A WALL",
+     "move": "left",
+     "sub": "Ramon Crater"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r196/nubian_ibex_capra_nubiana_ei.jpg",
+   "caption": "THE NEXT GENERATION",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Mitzpe Ramon, Israel",
+   "date": "PLEISTOCENE",
+   "narration": "The wild population is estimated at about 4,500 mature individuals, and it is classified as vulnerable. Would you climb a wall just to watch one? Tell me below. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "climb",
+     "type": "image",
+     "src": "images/ep20261217r196/two_nubian_ibexes_ein_gedi_n.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "below",
+     "type": "image",
+     "src": "images/ep20261217r196/capra_ibex_nubiana_near_mitz.jpg",
+     "caption": "SEE YOU ON THE ROCK",
+     "move": "left",
+     "sub": "Ein Gedi, Israel"
+    }
+   ]
+  }
+ ]
+}
