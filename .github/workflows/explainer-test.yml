@@ -30,6 +30,8 @@ jobs:
     steps:
       - uses: actions/setup-node@v4
         with: { node-version: "22" }
+      - name: ffmpeg (the engine pipes frames into it; this runner image has none)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && ffmpeg -version | head -1
       - name: Get the engine (pinned commit, no install scripts)
         run: |
           mkdir /tmp/ev && cd /tmp/ev && git init -q && git remote add origin https://github.com/doorlessai/explainer-video
