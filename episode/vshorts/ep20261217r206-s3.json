@@ -1,0 +1,43 @@
+{
+ "title": "12,000 SLAVES / IN SILK",
+ "shortTitle": [
+  "12,000 SLAVES",
+  "IN SILK"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261217r206/nomad_tuaregs.jpg",
+   "caption": "Saharan travelers",
+   "sub": "Historical route",
+   "move": "in",
+   "narration": "Mansa Musa's 1324 caravan included upwards of 12,000 slaves, all wearing brocade and Yemeni silk.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "1.8 kg",
+   "label": "Gold per person",
+   "narration": "Each slave was said to have carried 1.8 kg (4 lb) of gold bars as they made a pilgrimage spanning 2700 miles.",
+   "shots": [],
+   "bg": "images/ep20261217r206/nomad_camp_north_of_djanet.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261217r206/mansa_moussa_on_the_map_of_a.jpg",
+   "caption": "Musa's wealth",
+   "sub": "1339 map",
+   "move": "out",
+   "old": true,
+   "narration": "It was a moving city of unimaginable wealth. See how they spent it on Polo.",
+   "shots": []
+  }
+ ]
+}

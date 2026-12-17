@@ -1,0 +1,990 @@
+{
+ "title": "Why One Man's GIFT Accidentally Ruined an Empire's ECONOMY",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/catalan_atlas_bnf_sheet_6_ma.jpg",
+   "caption": "Mansa Musa holding gold",
+   "sub": "1375 Catalan Atlas",
+   "move": "in",
+   "old": true,
+   "date": "1324",
+   "narration": "During his 1324 stay in Cairo, Musa handed out so many extravagant presents that the local gold market crashed. Polo here, I’m Maya—and this story is the ultimate example of why too much of a good thing can be a disaster.",
+   "shots": [
+    {
+     "cue": "disaster",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Mali",
+      "Saudi Arabia"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE COLLAPSE ZONE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/mansa_moussa_on_the_map_of_a.jpg",
+   "caption": "Musa on a 1339 map",
+   "sub": "Angelino Dulcert Map",
+   "move": "out",
+   "old": true,
+   "date": "1324",
+   "narration": "This man was Mansa Musa, the ruler of the Mali Empire in West Africa. He wasn’t looking for a fight; he was just heading to Mecca for a religious pilgrimage. But he brought so much gold that the price of the metal plummeted.",
+   "shots": [
+    {
+     "cue": "plummeted",
+     "type": "info",
+     "kind": "bars",
+     "title": "Value of Gold in Cairo",
+     "sub": "Post-Visit Drop",
+     "items": [
+      {
+       "label": "Before Musa",
+       "value": 100.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "After Musa",
+       "value": 75.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/post_medieval_or_modern_afri.jpg",
+   "caption": "Copper used in trade",
+   "sub": "Sub-Saharan Africa",
+   "move": "in",
+   "old": true,
+   "date": "1324",
+   "narration": "Imagine a world where gold is suddenly as common as copper. That’s what happened in Cairo. He gave away so much to the poor and local officials that he basically broke the currency. But where did one man get this much wealth?",
+   "shots": [
+    {
+     "cue": "wealth",
+     "type": "map",
+     "focus": [
+      "Mali",
+      "Senegal",
+      "Guinea",
+      "Mauritania"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE MALI EMPIRE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GOLDEN KINGDOM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mali",
+    "Senegal",
+    "Gambia",
+    "Guinea",
+    "Mauritania"
+   ],
+   "highlight": [
+    "Mali",
+    "Senegal",
+    "Gambia",
+    "Guinea",
+    "Mauritania"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1.3 MILLION SQ KM",
+   "date": "14TH CENTURY",
+   "narration": "Mali was the superpower of the 14th century. It covered about 1,300,000 square kilometers, including land that is now Senegal, Gambia, and Guinea. At its peak, it was the largest gold producer on the planet.",
+   "shots": [
+    {
+     "cue": "planet",
+     "type": "image",
+     "src": "images/ep20261217r206/map_of_the_mali_empire.jpg",
+     "caption": "Extent of Mali's power",
+     "sub": "1337 CE",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Global Gold Source",
+   "items": [
+    {
+     "label": "West African Gold",
+     "value": "50%",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Rest of World",
+     "value": "50%",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "14TH CENTURY",
+   "narration": "In fact, historians estimate that two-thirds of the gold circulating around the Mediterranean came from West Africa. That’s nearly half of the entire Old World’s supply. And the Malians were experts at handling it.",
+   "shots": [
+    {
+     "cue": "handling",
+     "type": "image",
+     "src": "images/ep20261217r206/commerce_transsaharien.jpg",
+     "caption": "Trans-Saharan Trade Routes",
+     "sub": "Medieval Era",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/an_incomplete_post_medieval.jpg",
+   "caption": "Copper production tube",
+   "sub": "Archaeological find",
+   "move": "out",
+   "old": true,
+   "date": "14TH CENTURY",
+   "narration": "They actually invented their own way to refine gold using melted glass to pull out impurities. It was high-tech for the Middle Ages. But while gold was everywhere, something else was strangely rare: copper.",
+   "shots": [
+    {
+     "cue": "copper",
+     "type": "image",
+     "src": "images/ep20261217r206/post_medieval_or_modern_afri.jpg",
+     "caption": "Copper trade currency",
+     "sub": "Mali Empire",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/keita_dynasty_family_tree.jpg",
+   "caption": "The Keita Dynasty",
+   "sub": "Succession Line",
+   "move": "in",
+   "fit": "contain",
+   "date": "14TH CENTURY",
+   "narration": "They traded gold for copper at rates we’d think were crazy today. But Musa’s wealth wasn't just in the ground. Taking the throne in the beginning of the fourteenth century, Musa's rise was shrouded in mystery alongside a massive armada of two thousand boats.",
+   "shots": [
+    {
+     "cue": "ships",
+     "type": "map",
+     "focus": [
+      "Mali"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE ATLANTIC EXPEDITION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MISSING EMPEROR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mali",
+    "Brazil"
+   ],
+   "highlight": [
+    "Mali"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE VOYAGE",
+   "date": "1312",
+   "narration": "Musa told a story about his predecessor that sounds like a movie. Musa's predecessor as Mansa of Mali launched two expeditions to explore the Atlantic Ocean with 200 and 2,000 ships. He left Musa in charge as a deputy and sailed away.",
+   "shots": [
+    {
+     "cue": "away",
+     "type": "image",
+     "src": "images/ep20261217r206/mali_empire_flag.jpg",
+     "caption": "The Sun Flag of Mali",
+     "sub": "Sundiata Keita's era",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/brooklyn_museum_1989_51_39_n.jpg",
+   "caption": "Regional Tellem artifacts",
+   "sub": "Bandiagara escarpment",
+   "move": "in",
+   "fit": "contain",
+   "date": "1312",
+   "narration": "He never came back. Some historians think Musa might have just made the whole thing up to explain how he took power, but the story stuck. Suddenly, a young man in his twenties was the richest person on Earth.",
+   "shots": [
+    {
+     "cue": "earth",
+     "type": "info",
+     "kind": "compare",
+     "title": "Age at Accession",
+     "items": [
+      {
+       "label": "Mansa Musa",
+       "value": "Early 20s",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Average King",
+       "value": "35+",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/tuareg_nomads_leading_a_came.jpg",
+   "caption": "Caravan in the Sahara",
+   "sub": "Traditional routes",
+   "move": "out",
+   "date": "1312",
+   "narration": "Musa spent his early years preparing for his pilgrimage. This wasn’t a solo backpacking trip. To feed his massive entourage, historians estimate he captured about 6,000 people a year from neighboring lands. By 1324, he was ready to move.",
+   "shots": [
+    {
+     "cue": "move",
+     "type": "map",
+     "focus": [
+      "Mali",
+      "Egypt",
+      "Saudi Arabia"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE 2,700 MILE JOURNEY"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A CITY OF SLAVES AND GOLD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/nomad_tuaregs.jpg",
+   "caption": "Sahara Nomads",
+   "sub": "Algeria",
+   "move": "in",
+   "date": "JULY 1324",
+   "narration": "The caravan was mind-blowing. Historical reports note a massive entourage featuring over 12,000 attendants dressed in fine Yemeni silk and brocade. Each of the 12,000 slaves was said to have carried 1.8 kg of gold bars. That is about four pounds of solid gold per person.",
+   "shots": [
+    {
+     "cue": "person",
+     "type": "info",
+     "kind": "compare",
+     "title": "Gold per Slave",
+     "items": [
+      {
+       "label": "Weight",
+       "value": "1.8 kg",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Material",
+       "value": "Solid Bar",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/two_tuareg_nomads_meet_on_th.jpg",
+   "caption": "Meeting in the desert",
+   "sub": "Sahara",
+   "move": "out",
+   "date": "JULY 1324",
+   "narration": "Then there were the camels. Eighty camels made up the trek, with every single animal reportedly hauling fifty to three hundred pounds of gold powder. Musa fed every single person and animal in the line. He even built a new mosque every Friday along the way.",
+   "shots": [
+    {
+     "cue": "way",
+     "type": "info",
+     "kind": "bars",
+     "title": "Camel Gold Load",
+     "sub": "Kilograms",
+     "items": [
+      {
+       "label": "Low Estimate",
+       "value": 23.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "High Estimate",
+       "value": 136.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CAIRO ARRIVAL",
+   "date": "JULY 1324",
+   "narration": "When they hit Cairo in July 1324, they camped by the Pyramids for three days. But when Musa met the Sultan of Egypt, things got awkward. The Sultan expected Musa to bow to him. Musa refused.",
+   "shots": [
+    {
+     "cue": "refused",
+     "type": "image",
+     "src": "images/ep20261217r206/radhanites2.jpg",
+     "caption": "Medieval Trade Map",
+     "sub": "Eurasia/North Africa",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/tadjella.jpg",
+   "caption": "Traditional flatbread",
+   "sub": "Sahara region",
+   "move": "out",
+   "date": "JULY 1324",
+   "narration": "He finally bowed, but said he was only doing it for God. The two rulers eventually became friends and exchanged gifts, but Musa’s real impact was on the streets. He and his men spent money like it was water.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261217r206/nomad_camp_north_of_djanet.jpg",
+     "caption": "Nomad camp",
+     "sub": "Djanet region",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE 10-YEAR HANGOVER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Economic Impact",
+   "items": [
+    {
+     "label": "Gold Value",
+     "value": "Crashed",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Duration",
+     "value": "12 Years",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1324-1334",
+   "narration": "Musa stayed in Cairo for three months. By the time he left for Mecca, he had flooded the market with so much gold that the price of the metal tanked. In Egypt, gold lost its value for the next decade.",
+   "shots": [
+    {
+     "cue": "decade",
+     "type": "image",
+     "src": "images/ep20261217r206/joseph_wright_of_derby_richa.jpg",
+     "caption": "Portrait of a merchant",
+     "sub": "Wealthy class",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Saudi Arabia"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE DISASTER AT SUEZ",
+   "date": "1324-1334",
+   "narration": "It was hyper-inflation before anyone knew what that was. But then, karma hit. On the way back from Mecca, the caravan was struck by disaster. Cold, starvation, and bandits decimated the group near Suez.",
+   "shots": [
+    {
+     "cue": "group",
+     "type": "image",
+     "src": "images/ep20261217r206/feet_of_an_older_tuareg.jpg",
+     "caption": "Harsh desert life",
+     "sub": "Sahara",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/crew_of_three_vehicles_takin.jpg",
+   "caption": "Exchange of info",
+   "sub": "Modern Saharan travelers",
+   "move": "in",
+   "date": "1324-1334",
+   "narration": "Musa actually ran out of gold. The man who had just broken the Egyptian economy was now forced to borrow money from the very merchants he had accidentally ruined. He went into massive debt just to get home.",
+   "shots": [
+    {
+     "cue": "home",
+     "type": "image",
+     "src": "images/ep20261217r206/storage_hut_of_the_tuareg_no.jpg",
+     "caption": "Nomad storage",
+     "sub": "Water and food",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CITY OF BOOKS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/fortier_372_timbuktu_djinger.jpg",
+   "caption": "Djinguereber Mosque",
+   "sub": "Timbuktu",
+   "move": "out",
+   "date": "1330S",
+   "narration": "Musa didn’t just bring back stories; he brought back people. He recruited scholars, jurists, and an Andalusian poet named al-Sahili. He wanted to turn Mali into a center of global learning.",
+   "shots": [
+    {
+     "cue": "learning",
+     "type": "image",
+     "src": "images/ep20261217r206/nomad_children_doing_homewor.jpg",
+     "caption": "Nomad children studying",
+     "sub": "Southern Algeria",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/djingareiber_cour.jpg",
+   "caption": "Courtyard of the mosque",
+   "sub": "Timbuktu",
+   "move": "in",
+   "fit": "contain",
+   "date": "1330S",
+   "narration": "They built the famous Djinguereber Mosque and the University of Sankore in Timbuktu. It became a hub for astronomers and mathematicians. News of this 'city of gold' finally reached Europe, and traders from Venice and Genoa rushed to find it.",
+   "shots": [
+    {
+     "cue": "find",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Mali"
+     ],
+     "highlight": [
+      "Italy"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EUROPEAN INTEREST"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/catalan_atlas_bnf_sheet_6_ma.jpg",
+   "caption": "The face of wealth",
+   "sub": "Medieval depiction",
+   "move": "out",
+   "old": true,
+   "date": "1330S",
+   "narration": "Musa died around 1332 or 1337, but his legacy lived on. According to Time magazine, calculating a precise figure for his total fortune remains practically impossible. He was 'inconceivably rich' in a way that modern billionaires can't even touch.",
+   "shots": [
+    {
+     "cue": "touch",
+     "type": "info",
+     "kind": "compare",
+     "title": "Wealth Comparison",
+     "items": [
+      {
+       "label": "Modern Billionaire",
+       "value": "Billions",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Mansa Musa",
+       "value": "Incalculable",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE REAL VALUE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/the_mali_empire.jpg",
+   "caption": "The Empire at its peak",
+   "sub": "1337 CE",
+   "move": "in",
+   "old": true,
+   "date": "PRESENT",
+   "narration": "So, was he the richest person ever? Most historians say yes. But his story isn't just about gold; it's about how West Africa was the center of the world's economy long before the age of exploration.",
+   "shots": [
+    {
+     "cue": "exploration",
+     "type": "image",
+     "src": "images/ep20261217r206/iberian_peninsula_at_night_n.jpg",
+     "caption": "The view from space",
+     "sub": "Modern day",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/fortier_372_timbuktu_djinger.jpg",
+   "caption": "Djinguereber Mosque",
+   "sub": "1905 Postcard",
+   "move": "out",
+   "date": "PRESENT",
+   "narration": "Building initiatives defined Musa's rule, notably adding sections to the Djinguereber Mosque located in Timbuktu. It’s a reminder that true wealth isn’t just what you spend, but what you build. If you had that much gold, would you spend it on a trip or something that lasts centuries?",
+   "shots": [
+    {
+     "cue": "centuries",
+     "type": "image",
+     "src": "images/ep20261217r206/little_nomad_children.jpg",
+     "caption": "Legacy for the future",
+     "sub": "Saharan children",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/targui8.jpg",
+   "caption": "The Saharan landscape",
+   "sub": "Algeria",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT",
+   "narration": "I’m Maya, and this was Polo. Tell me in the comments if you think any modern person will ever be as rich as Musa. Subscribe for a new story every day, and I’ll see you in the next one.",
+   "shots": [
+    {
+     "cue": "one",
+     "type": "map",
+     "focus": [
+      "Mali"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEE YOU NEXT TIME"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET OF THE SAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/map_of_the_mali_empire.jpg",
+   "caption": "The gold sources",
+   "sub": "Bambuk and Bure",
+   "move": "out",
+   "date": "14TH CENTURY",
+   "narration": "Where did all that gold actually come from? It wasn't just luck. Mali controlled the two most important resources in the medieval world: gold from the southern mines of Bambuk and Bure, and salt from the north.",
+   "shots": [
+    {
+     "cue": "luck",
+     "type": "map",
+     "focus": [
+      "Mali",
+      "Mauritania"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRADE CONTROL"
+    },
+    {
+     "cue": "north",
+     "type": "image",
+     "src": "images/ep20261217r206/commerce_transsaharien.jpg",
+     "caption": "Trans-Saharan routes",
+     "sub": "Medieval trade",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "The Salt Trade",
+   "items": [
+    {
+     "label": "1kg Salt",
+     "value": "High Value",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "1kg Gold",
+     "value": "Equal Trade",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "14TH CENTURY",
+   "narration": "In the Sahara, salt was so valuable it was sometimes traded for gold at equal weight. Musa’s empire sat right in the middle of these trade routes, taxing every single load of ivory, spice, and silk that passed through.",
+   "shots": [
+    {
+     "cue": "routes",
+     "type": "image",
+     "src": "images/ep20261217r206/tuareg_nomads_leading_a_came.jpg",
+     "caption": "Carrying salt",
+     "sub": "Sahara desert",
+     "move": "out"
+    },
+    {
+     "cue": "through",
+     "type": "image",
+     "src": "images/ep20261217r206/the_mali_empire.jpg",
+     "caption": "Taxing the trade",
+     "sub": "Mali Empire",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/an_incomplete_post_medieval.jpg",
+   "caption": "Refining technology",
+   "sub": "Melted glass process",
+   "move": "in",
+   "old": true,
+   "date": "14TH CENTURY",
+   "narration": "But gold was their specialty. Archeologists found that Malians invented a unique way to purify gold using melted glass to remove impurities. This high-purity gold accounted for nearly half of the entire world's supply at the time.",
+   "shots": [
+    {
+     "cue": "specialty",
+     "type": "info",
+     "kind": "bars",
+     "title": "Global Gold Supply",
+     "sub": "14th Century",
+     "items": [
+      {
+       "label": "Mali Empire",
+       "value": 50.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Rest of World",
+       "value": 50.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "time",
+     "type": "image",
+     "src": "images/ep20261217r206/mali_empire_map_png.jpg",
+     "caption": "Pure gold currency",
+     "move": "in",
+     "sub": "West African origin"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/djingareiber_cour.jpg",
+   "caption": "The value of copper",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Sub-Saharan trade",
+   "date": "14TH CENTURY",
+   "narration": "While they had gold to burn, copper was incredibly scarce. They prized it so much they traded gold for it at rates we’d call a total rip-off today. But Musa wasn't just interested in metal; he was buying a legacy.",
+   "shots": [
+    {
+     "cue": "today",
+     "type": "map",
+     "focus": [
+      "Mali",
+      "Egypt"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE COPPER TRADE"
+    },
+    {
+     "cue": "legacy",
+     "type": "image",
+     "src": "images/ep20261217r206/mansa_moussa_on_the_map_of_a.jpg",
+     "caption": "Musa's reputation",
+     "sub": "1339 map",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CENTER OF THE WORLD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/mali_empire_map_png.jpg",
+   "caption": "Musa's return",
+   "sub": "1325 CE",
+   "move": "out",
+   "date": "1330S",
+   "narration": "When Musa returned, he didn't just bring gold back to Mali. He brought the world’s best minds. Chronicler Ibn Khaldun documents a royal fee of 12,000 mithqals—roughly 51 kg of gold—handed over for al-Sahili's throne room. He was investing in prestige.",
+   "shots": [
+    {
+     "cue": "minds",
+     "type": "image",
+     "src": "images/ep20261217r206/nomad_children_doing_homewor.jpg",
+     "caption": "The gift of learning",
+     "sub": "Mali Empire",
+     "move": "right"
+    },
+    {
+     "cue": "prestige",
+     "type": "info",
+     "kind": "compare",
+     "title": "Architect Payment",
+     "items": [
+      {
+       "label": "Gold",
+       "value": "51 kg",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Mithqals",
+       "value": "12,000",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/targui8.jpg",
+   "caption": "University of Sankore",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Timbuktu",
+   "date": "1330S",
+   "narration": "Timbuktu became a global brand. It wasn't just a 'city of gold' for Europeans to dream about; it was a city of scholars. The University of Sankore was restaffed with the best astronomers and mathematicians from across the Muslim world.",
+   "shots": [
+    {
+     "cue": "brand",
+     "type": "map",
+     "focus": [
+      "Mali"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLOBAL HUB"
+    },
+    {
+     "cue": "world",
+     "type": "image",
+     "src": "images/ep20261217r206/brooklyn_museum_1989_51_39_n.jpg",
+     "caption": "Scholarly tradition",
+     "move": "out",
+     "fit": "contain",
+     "sub": "West Africa"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/mali_empire_flag.jpg",
+   "caption": "Empire at its peak",
+   "move": "out",
+   "sub": "1337 CE",
+   "date": "1330S",
+   "narration": "In 1330 the Mossi invaded Timbuktu, but Musa quickly regained it and placed a standing army to protect it. He quickly retook Timbuktu and built a massive stone fort to protect his scholars. He turned a desert trade stop into the intellectual capital of an entire continent.",
+   "shots": [
+    {
+     "cue": "protect",
+     "type": "image",
+     "src": "images/ep20261217r206/keita_dynasty_family_tree.jpg",
+     "caption": "The Keita banner",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Mali"
+    },
+    {
+     "cue": "continent",
+     "type": "map",
+     "focus": [
+      "Mali",
+      "Niger",
+      "Burkina Faso"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MOSSI INVASION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/radhanites2.jpg",
+   "caption": "Musa's gold",
+   "move": "out",
+   "sub": "Catalan Atlas",
+   "date": "1330S",
+   "narration": "So, how rich was he really? Musa proved that true power isn't just about how much you have, but how you change the world's map. He put West Africa at the center of the global economy for centuries.",
+   "shots": [
+    {
+     "cue": "really",
+     "type": "image",
+     "src": "images/ep20261217r206/nomad_tuaregs.jpg",
+     "caption": "The Saharan heartland",
+     "move": "out",
+     "sub": "Algeria"
+    },
+    {
+     "cue": "centuries",
+     "type": "image",
+     "src": "images/ep20261217r206/little_nomad_children.jpg",
+     "caption": "The lasting legacy",
+     "sub": "Sahara region",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r206/nomad_camp_north_of_djanet.jpg",
+   "caption": "Life in the desert",
+   "sub": "Modern Sahara",
+   "move": "out",
+   "date": "1330S",
+   "narration": "If you had Musa's billions, would you build a university or a palace? Let me know in the comments. I’m Polo. See you on the next map. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261217r206/iberian_peninsula_at_night_n.jpg",
+     "caption": "Polo's journey",
+     "move": "out",
+     "sub": "Algeria"
+    },
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "Mali"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUBSCRIBE TO POLO"
+    }
+   ]
+  }
+ ]
+}
