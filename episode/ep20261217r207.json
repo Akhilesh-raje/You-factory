@@ -1,0 +1,921 @@
+{
+ "title": "Why Does This 500-Year-Old Bridge Have to be DESTROYED?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/inka_suspension_bridge_qeswa.jpg",
+   "caption": "The grass bridge",
+   "sub": "Quehue, Peru",
+   "move": "in",
+   "date": "JUNE 2024",
+   "narration": "There's a modern bridge sitting close by, yet the locals refuse to let the old craft die—every single year, in the second week of June, they rebuild it from scratch. Polo here. I'm Maya, and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Peru"
+     ],
+     "highlight": [
+      "Peru"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PERU"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/lascar_urubamba_vilcanota_ri.jpg",
+   "caption": "The Apurímac River",
+   "sub": "Cusco region",
+   "move": "out",
+   "date": "JUNE 2024",
+   "narration": "They watch as the structure—the only one of its kind left on Earth—plummets into the Apurímac River. It looks like an act of vandalism, but it's actually the only way to keep this ancient technology alive.",
+   "shots": [
+    {
+     "cue": "alive",
+     "type": "image",
+     "src": "images/ep20261217r207/bridge_guardian.jpg",
+     "caption": "Ancient bridge guardian",
+     "sub": "Felipe Guamán Poma de Ayala",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/inka_suspension_bridge_qeswa.jpg",
+   "caption": "Woven grass cables",
+   "sub": "36-meter span",
+   "move": "in",
+   "date": "JUNE 2024",
+   "narration": "Meet Queshuachaca—the only Inca rope bridge still in existence, its grass ropes flung across the Apurímac River close to the village of Huinchiri, in Peru's Canas Province, Quehue District. If they don't destroy it and rebuild it from scratch every single year, the material will rot and the bridge will fail.",
+   "shots": [
+    {
+     "cue": "fail",
+     "type": "info",
+     "kind": "compare",
+     "title": "Bridge Longevity",
+     "items": [
+      {
+       "label": "Steel Bridge",
+       "value": "50-100 years",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Grass Bridge",
+       "value": "1 year",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/indigenous_andean_people_dan.jpg",
+   "caption": "Communal gathering",
+   "sub": "June festival",
+   "move": "out",
+   "fit": "contain",
+   "date": "JUNE 2024",
+   "narration": "But rebuilding it isn't just a maintenance task; it’s a high-stakes communal ritual for four local communities. And the engineering behind it? It once held together the largest empire in the Americas.",
+   "shots": [
+    {
+     "cue": "empire",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Bolivia",
+      "Argentina"
+     ],
+     "highlight": [
+      "Peru",
+      "Ecuador",
+      "Bolivia",
+      "Chile",
+      "Argentina",
+      "Colombia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "INCA EMPIRE",
+     "era": 1530,
+     "realm": "Inca Empire",
+     "date": "1530 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A ROAD WITHOUT WHEELS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/inca_road_system.jpg",
+   "caption": "The Royal Road",
+   "sub": "40,000 km network",
+   "move": "in",
+   "fit": "contain",
+   "date": "15TH CENTURY",
+   "narration": "To understand why this bridge exists, you have to look at the Inca Road system, or the Qhapaq Ñan. It was about 40,000 kilometers long.",
+   "shots": [
+    {
+     "cue": "kilometers",
+     "type": "map",
+     "focus": [
+      "Peru"
+     ],
+     "highlight": [
+      "Peru"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "QHAPAQ ÑAN",
+     "era": 1530,
+     "realm": "Inca Empire",
+     "date": "1530 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/andes_mountains_panoramic_vi.jpg",
+   "caption": "The high Andes",
+   "sub": "Over 5,000m altitude",
+   "move": "out",
+   "date": "15TH CENTURY",
+   "narration": "That’s enough to wrap around the entire Earth. It connected 12 million people across deserts, rainforests, and peaks over 5,000 meters high.",
+   "shots": [
+    {
+     "cue": "people",
+     "type": "image",
+     "src": "images/ep20261217r207/cartel_de_distancias_en_abra.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/inca_shoes.jpg",
+   "caption": "Inca footwear",
+   "sub": "Llama and alpaca wool",
+   "move": "in",
+   "fit": "contain",
+   "date": "15TH CENTURY",
+   "narration": "But here is the kicker: the Incas didn't use the wheel for transport. No carts, no wagons. Everything was moved on foot or by llama caravans.",
+   "shots": [
+    {
+     "cue": "caravans",
+     "type": "image",
+     "src": "images/ep20261217r207/inca_road_54543419610_croppe.jpg",
+     "caption": "Llama path",
+     "sub": "Ancient transport",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/culpeo_andean_fox.jpg",
+   "caption": "Andean wildlife",
+   "sub": "High altitude",
+   "move": "out",
+   "date": "15TH CENTURY",
+   "narration": "Llamas are nimble, but they aren't heavy lifters. A typical llama can only carry about 30 kilograms for roughly 20 kilometers a day.",
+   "shots": [
+    {
+     "cue": "kilometers",
+     "type": "info",
+     "kind": "bars",
+     "title": "Carrying Capacity",
+     "sub": "kg per animal",
+     "items": [
+      {
+       "label": "Llama",
+       "value": 30.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Donkey",
+       "value": 80.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/part_of_the_inca_trail.jpg",
+   "caption": "Inca stairways",
+   "sub": "Machu Picchu trail",
+   "move": "in",
+   "date": "15TH CENTURY",
+   "narration": "Because they weren't worried about wheels, Incan engineers didn't need flat roads. They built massive stone stairways straight up mountainsides.",
+   "shots": [
+    {
+     "cue": "mountainsides",
+     "type": "image",
+     "src": "images/ep20261217r207/qapaq_nan_at_mosollaqta_lake.jpg",
+     "caption": "Climbing the hills",
+     "sub": "Mosollaqta Lake",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/qapaq_nan_on_causeway_from_c.jpg",
+   "caption": "Inca causeway",
+   "sub": "Water management",
+   "move": "out",
+   "date": "15TH CENTURY",
+   "narration": "They even built causeways over marshes to keep the roads dry. But when the road hit a massive river canyon, stone stairs didn't work. They needed something that could hang.",
+   "shots": [
+    {
+     "cue": "hang",
+     "type": "image",
+     "src": "images/ep20261217r207/oroya_dsc_1981.jpg",
+     "caption": "Crossing the gap",
+     "sub": "Ropeway system",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE STRENGTH OF STRAW",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE FOUR COMMUNITIES",
+   "date": "16TH CENTURY",
+   "narration": "Woven entirely from grass, Queshuachaca is the final surviving rope bridge from Inca times, stretching over the Apurímac near Huinchiri, inside Peru's Quehue District of Canas Province. Today, only Q’eswachaka remains. Four villages share the job of holding it together: Choccayhua, Collana Quehue, Chaupibanda and Huinchiri.",
+   "shots": [
+    {
+     "cue": "remains",
+     "type": "image",
+     "src": "images/ep20261217r207/cusco_plaque_with_the_direct.jpg",
+     "caption": "The last bridge",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Quehue district"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/making_peruvian_inca_textile.jpg",
+   "caption": "Traditional weaving",
+   "sub": "Twisting fibers",
+   "move": "out",
+   "date": "16TH CENTURY",
+   "narration": "Every family in these villages has a job. They must prepare a specific length of grass rope made from a local straw called Q'oya. They twist the grass by hand into thin cords.",
+   "shots": [
+    {
+     "cue": "cords",
+     "type": "image",
+     "src": "images/ep20261217r207/drop_spindle_with_fine_yarn.jpg",
+     "caption": "Inca period spindle",
+     "sub": "Fiber preparation",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/three_drop_spindles_inca_per.jpg",
+   "caption": "Ancient spindles",
+   "sub": "Spanning centuries",
+   "move": "in",
+   "date": "16TH CENTURY",
+   "narration": "These small ropes are then braided together into massive cables. Imagine thousands of blades of grass working together to support the weight of humans and animals.",
+   "shots": [
+    {
+     "cue": "weight",
+     "type": "image",
+     "src": "images/ep20261217r207/andean_culture_history_1964.jpg",
+     "caption": "Andean engineering",
+     "sub": "Historical archive",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/inca_art_ama_cusco_peru.jpg",
+   "caption": "Inca gold work",
+   "sub": "Cusco museum",
+   "move": "out",
+   "fit": "contain",
+   "date": "16TH CENTURY",
+   "narration": "In the Incan days, this work was a form of tax called Mit'a. You didn't pay in gold; you paid in labor. You built roads, bridges, or warehouses for the state.",
+   "shots": [
+    {
+     "cue": "warehouses",
+     "type": "image",
+     "src": "images/ep20261217r207/ingapirca_inca_road_segment.jpg",
+     "caption": "Inca structures",
+     "sub": "Ecuador segment",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/bridge_guardian.jpg",
+   "caption": "The messenger path",
+   "sub": "Chasqui network",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "16TH CENTURY",
+   "narration": "The state used these roads to move information through runners called chasquis. They could relay a message across the empire faster than a modern horse could travel.",
+   "shots": [
+    {
+     "cue": "travel",
+     "type": "image",
+     "src": "images/ep20261217r207/cusco_plaque_with_the_direct.jpg",
+     "caption": "The four directions",
+     "sub": "Cusco navel",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/spanish_and_inca_empires_by.jpg",
+   "caption": "Empire clash",
+   "sub": "1531 map",
+   "move": "out",
+   "old": true,
+   "date": "16TH CENTURY",
+   "narration": "But the Spanish conquest changed everything. The Conquistadors arrived with horses and heavy ox carts. The grass bridges couldn't handle that kind of weight.",
+   "shots": [
+    {
+     "cue": "weight",
+     "type": "image",
+     "src": "images/ep20261217r207/atahualpa_sapa_inca_inca_kin.jpg",
+     "caption": "The Sapa Inca",
+     "sub": "Atahualpa",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MASTER BUILDER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/the_inka_coastal_road_at_pac.jpg",
+   "caption": "Abandoned road",
+   "sub": "Pachacamac",
+   "move": "in",
+   "date": "20TH CENTURY",
+   "narration": "Most of the 40,000-kilometer road network was abandoned. Only about 25 percent of it is still visible today. But at Q’eswachaka, the tradition never stopped.",
+   "shots": [
+    {
+     "cue": "stopped",
+     "type": "image",
+     "src": "images/ep20261217r207/historical_marker_of_cusco_p.jpg",
+     "caption": "UNESCO site",
+     "sub": "Cusco, Peru",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/andean_man.jpg",
+   "caption": "Traditional knowledge",
+   "sub": "Andean community",
+   "move": "out",
+   "fit": "contain",
+   "date": "20TH CENTURY",
+   "narration": "The person in charge of this is the Bridge Master. For years, that man was Victoriano Arizapana. He oversees the weaving of the six main cables that form the floor and handrails.",
+   "shots": [
+    {
+     "cue": "handrails",
+     "type": "image",
+     "src": "images/ep20261217r207/machu_picchu_panorama_2025_c.jpg",
+     "caption": "The bridge structure",
+     "move": "in",
+     "sub": "Hand-woven rails"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/making_peruvian_inca_textile.jpg",
+   "caption": "Manual skill",
+   "sub": "Generational knowledge",
+   "move": "in",
+   "date": "20TH CENTURY",
+   "narration": "They don't use modern tools or measuring tapes. They use their eyes and the wisdom passed down through generations. It takes three days of intense communal effort.",
+   "shots": [
+    {
+     "cue": "effort",
+     "type": "image",
+     "src": "images/ep20261217r207/indigenous_andean_people_dan.jpg",
+     "caption": "Community work",
+     "sub": "Annual renewal",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/santacruz_cuevamanos_p221065.jpg",
+   "caption": "The new span",
+   "move": "in",
+   "sub": "Ready for use",
+   "date": "20TH CENTURY",
+   "narration": "The old bridge is cut and falls. The new cables are pulled across the canyon. Finally, they lay down mats for the decking. But then, in 2021, something went wrong.",
+   "shots": [
+    {
+     "cue": "wrong",
+     "type": "image",
+     "src": "images/ep20261217r207/lascar_urubamba_vilcanota_ri.jpg",
+     "caption": "River below",
+     "sub": "Apurímac",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE YEAR IT FELL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/80_machu_picchu_juin_2009_ed.jpg",
+   "caption": "Fragile grass",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Weathering the elements",
+   "date": "2021-2025",
+   "narration": "When COVID-19 put maintenance on hold through 2020 and the start of 2021, the neglected bridge finally collapsed in March 2021. For the first time in memory, the ritual was skipped. Without that annual renewal, the grass couldn't hold.",
+   "shots": [
+    {
+     "cue": "hold",
+     "type": "image",
+     "src": "images/ep20261217r207/andes_mountains_panoramic_vi.jpg",
+     "caption": "Mountain weather",
+     "sub": "Harsh environment",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/chakana_inca_detalle_textil.jpg",
+   "caption": "The collapse site",
+   "move": "in",
+   "sub": "Apurímac River",
+   "date": "2021-2025",
+   "narration": "In March 2021, the bridge simply collapsed into the water. It was a wake-up call. The communities rushed to rebuild it as soon as they could, proving that the bridge only exists because people care for it.",
+   "shots": [
+    {
+     "cue": "care",
+     "type": "image",
+     "src": "images/ep20261217r207/feto_escultura_inca_001_jpg.jpg",
+     "caption": "The restoration",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Community action"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/image_from_page_464_of_am_ri.jpg",
+   "caption": "Vulnerable heritage",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Apurímac gorge",
+   "date": "2021-2025",
+   "narration": "But the bridge faced another threat. On May 17, 2025, it fell again. This time, it wasn't nature or rot—it was an act of vandalism by unknown people.",
+   "shots": [
+    {
+     "cue": "vandalism",
+     "type": "image",
+     "src": "images/ep20261217r207/historical_marker_of_cusco_p.jpg",
+     "caption": "Protected status",
+     "sub": "Peru heritage",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/image_from_page_464_of_am_ri.jpg",
+   "caption": "Historical record",
+   "sub": "Archive illustration",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "2021-2025",
+   "narration": "The local prosecutor's office had to investigate. It shows how fragile this link to the past really is. If the knowledge of how to weave it disappears, the bridge is gone forever.",
+   "shots": [
+    {
+     "cue": "forever",
+     "type": "image",
+     "src": "images/ep20261217r207/rydal_hall_neolithic_rock_ar.jpg",
+     "caption": "Fading history",
+     "sub": "Rock markings",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY KEEP WEAVING?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/bull_rock_art_neolitihc.jpg",
+   "caption": "The ancient vs modern",
+   "move": "in",
+   "sub": "Quehue district",
+   "date": "PRESENT DAY",
+   "narration": "There is a modern steel bridge just a short distance away. People don't *need* the grass bridge to cross the river anymore. So why do they keep doing it?",
+   "shots": [
+    {
+     "cue": "it",
+     "type": "image",
+     "src": "images/ep20261217r207/andean_man.jpg",
+     "caption": "Living tradition",
+     "sub": "Ancestral link",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/chakana_inca_detalle_textil.jpg",
+   "caption": "Andean cross",
+   "sub": "Pachamama symbol",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "The builders say they do it to honor their ancestors and Pachamama—the Earth Mother. It's a real, physical link to the Inca Empire—of the more than 7,000 kilometres the Andes run, this road covered about 5,000 of them.",
+   "shots": [
+    {
+     "cue": "mountains",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Argentina"
+     ],
+     "highlight": [
+      "Peru",
+      "Ecuador",
+      "Bolivia",
+      "Chile",
+      "Argentina",
+      "Colombia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE GREAT ANDEAN ROAD"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/machu_picchu_panorama_2025_c.jpg",
+   "caption": "Lasting legacy",
+   "sub": "Machu Picchu",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Research from 2021 shows its effects have lasted more than 500 years—communities within 20 kilometers of that road still see higher wages, better nutrition and stronger schooling than similar places farther out. The road is still providing for them, 500 years later.",
+   "shots": [
+    {
+     "cue": "later",
+     "type": "info",
+     "kind": "compare",
+     "title": "Road Proximity Impact",
+     "items": [
+      {
+       "label": "Within 20km",
+       "value": "Higher Wages",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Beyond 20km",
+       "value": "Lower Wages",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/an_inca_poncho.jpg",
+   "caption": "The final result",
+   "move": "in",
+   "sub": "36 meters of grass",
+   "date": "PRESENT DAY",
+   "narration": "The Q’eswachaka bridge is the last living strand of that empire. Every June, it falls so it can rise again. Would you be brave enough to be the first person to walk across it after the rebuild?",
+   "shots": [
+    {
+     "cue": "rebuild",
+     "type": "image",
+     "src": "images/ep20261217r207/80_machu_picchu_juin_2009_ed.jpg",
+     "caption": "Twilight in the Andes",
+     "sub": "Inca heritage",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/bolsa_inca_y_faja_del_period.jpg",
+   "caption": "Polo",
+   "move": "in",
+   "sub": "Cusco",
+   "date": "PRESENT DAY",
+   "narration": "Family crews from Huinchiri, Choccayhua, Chaupibanda and Collana Quehue have each braided several ropes out of grass, ready to be twisted into heavy cables on the spot. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "one",
+     "type": "image",
+     "src": "images/ep20261217r207/inca_tunic.jpg",
+     "caption": "See you soon",
+     "move": "in",
+     "fit": "contain",
+     "sub": "The grass bridge"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WAREHOUSE EMPIRE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/geographical_historical_and.jpg",
+   "caption": "Inca royal weaving",
+   "move": "in",
+   "sub": "Tapestry-woven garment",
+   "date": "1530",
+   "narration": "The Inca didn't have markets or money. Instead, they had the 'vertical archipelago.' The state owned every single potato, fish, and piece of wool in the empire.",
+   "shots": [
+    {
+     "cue": "money",
+     "type": "image",
+     "src": "images/ep20261217r207/bolsa_inca_y_faja_del_period.jpg",
+     "caption": "Inca textiles",
+     "sub": "Quito Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/inca_shoes.jpg",
+   "caption": "Mountain footwear",
+   "sub": "Llama and alpaca wool",
+   "move": "in",
+   "fit": "contain",
+   "date": "1530",
+   "narration": "To move these goods, they used massive herds of llamas. A single llama can only carry about 30 kilograms. That sounds small, but they are incredibly nimble on mountain stairs.",
+   "shots": [
+    {
+     "cue": "stairs",
+     "type": "image",
+     "src": "images/ep20261217r207/part_of_the_inca_trail.jpg",
+     "caption": "The llama path",
+     "sub": "Andean ridge",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/ingapirca_inca_road_segment.jpg",
+   "caption": "Empire logistics",
+   "sub": "Ingapirca, Ecuador",
+   "move": "out",
+   "fit": "contain",
+   "date": "1530",
+   "narration": "Along the roads, they built qullqas—massive stone warehouses. Huánuco Pampa, a key administrative hub, housed 497 collcas—storage that added up to a massive 37,100 cubic metres. Take Huánuco Pampa, a seat of Inca administration—its 497 collcas held enough to sustain a population of twelve to fifteen thousand people.",
+   "shots": [
+    {
+     "cue": "people",
+     "type": "image",
+     "src": "images/ep20261217r207/johnson_s_venezuela_new_gran.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/qapaq_nan_on_causeway_from_c.jpg",
+   "caption": "Supply lines",
+   "sub": "Inca causeway",
+   "move": "in",
+   "date": "1530",
+   "narration": "This was the empire's insurance policy. If a drought hit one valley, the grass bridges allowed the state to rush food from a thousand miles away. But the system had a fatal flaw.",
+   "shots": [
+    {
+     "cue": "flaw",
+     "type": "image",
+     "src": "images/ep20261217r207/oroya_dsc_1981.jpg",
+     "caption": "Fragile links",
+     "sub": "Ropeway crossing",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A 500-YEAR GHOST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/spanish_and_inca_empires_by.jpg",
+   "caption": "The conquest",
+   "sub": "1531 map",
+   "move": "out",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "When the Spanish arrived, their heavy ox carts couldn't handle the Incan roads. The network was mostly abandoned. Yet, the road never truly died.",
+   "shots": [
+    {
+     "cue": "died",
+     "type": "image",
+     "src": "images/ep20261217r207/geographical_historical_and.jpg",
+     "caption": "Historical map",
+     "sub": "South America",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/peru_with_inset_map_of_easte.jpg",
+   "caption": "Lasting impact",
+   "move": "in",
+   "fit": "contain",
+   "sub": "UNESCO site",
+   "date": "PRESENT DAY",
+   "narration": "A 2021 study found that the road’s footprint is still there. One 2021 study showed the effects never faded—500 years on, people living less than 20 kilometers from the Inca Road still enjoy better pay, better nutrition and more schooling.",
+   "shots": [
+    {
+     "cue": "over",
+     "type": "info",
+     "kind": "bars",
+     "title": "Modern Benefits",
+     "sub": "Near Inca Road",
+     "items": [
+      {
+       "label": "Wages",
+       "value": 1.2,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Education",
+       "value": 1.15,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/cartel_de_distancias_en_abra.jpg",
+   "caption": "Engineering legacy",
+   "move": "out",
+   "sub": "Machu Picchu",
+   "date": "PRESENT DAY",
+   "narration": "Wages are higher and schools are better. The Incan engineers built a permanent corridor of wealth that has survived five centuries of war and change.",
+   "shots": [
+    {
+     "cue": "change",
+     "type": "image",
+     "src": "images/ep20261217r207/the_inka_coastal_road_at_pac.jpg",
+     "caption": "The coastal route",
+     "sub": "Pachacamac",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/inca_road_system.jpg",
+   "caption": "The last bridge",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Apurímac River",
+   "date": "PRESENT DAY",
+   "narration": "The Q’eswachaka bridge is the last physical heartbeat of that system. It stays standing because the local people refuse to let that connection to their ancestors break.",
+   "shots": [
+    {
+     "cue": "break",
+     "type": "image",
+     "src": "images/ep20261217r207/qapaq_nan_at_mosollaqta_lake.jpg",
+     "caption": "Bridge guardian",
+     "move": "out",
+     "sub": "Ancient illustration"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/inca_road_54543419610_croppe.jpg",
+   "caption": "The renewal",
+   "move": "out",
+   "sub": "June festival",
+   "date": "PRESENT DAY",
+   "narration": "So, why do they keep destroying and rebuilding it? Because a bridge made of grass only lasts as long as the community that weaves it together.",
+   "shots": [
+    {
+     "cue": "together",
+     "type": "image",
+     "src": "images/ep20261217r207/santacruz_cuevamanos_p221065.jpg",
+     "caption": "Living history",
+     "move": "out",
+     "sub": "Community leader"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261217r207/inca_art_ama_cusco_peru.jpg",
+   "caption": "Twilight in Peru",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Inca heritage",
+   "date": "PRESENT DAY",
+   "narration": "Would you trust a bridge made of straw, or do you prefer steel and concrete? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261217r207/culpeo_andean_fox.jpg",
+     "caption": "Subscribe to Polo",
+     "move": "out",
+     "sub": "See you on the next map"
+    }
+   ]
+  }
+ ]
+}

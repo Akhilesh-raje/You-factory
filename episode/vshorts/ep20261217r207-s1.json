@@ -1,0 +1,44 @@
+{
+ "title": "NO WHEELS USED / 40,000 KM ROAD",
+ "shortTitle": [
+  "NO WHEELS USED",
+  "40,000 KM ROAD"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261217r207/inca_road_system.jpg",
+   "caption": "40,000km network",
+   "sub": "Inca Empire",
+   "move": "in",
+   "fit": "contain",
+   "narration": "The Inca Empire built a road system long enough to wrap around the Earth, but they never used a single wheel.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261217r207/part_of_the_inca_trail.jpg",
+   "caption": "Stone stairs",
+   "sub": "Machu Picchu",
+   "move": "left",
+   "narration": "Because they moved everything on foot or by llama, they didn't need flat roads. They built massive stone stairs and grass bridges instead.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261217r207/inka_suspension_bridge_qeswa.jpg",
+   "caption": "The grass bridge",
+   "sub": "Quehue, Peru",
+   "move": "out",
+   "narration": "Discover the last surviving grass bridge on Polo.",
+   "shots": []
+  }
+ ]
+}
