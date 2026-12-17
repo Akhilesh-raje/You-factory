@@ -1,0 +1,776 @@
+{
+ "title": "Samundar Ke Beech Kaise Khulta Hai Ye Bridge? | Pamban Bridge",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/pamban_bridge_train_passing.jpg",
+   "caption": "Pamban Bridge train crossing",
+   "sub": "Tamil Nadu",
+   "move": "in",
+   "date": "1914",
+   "narration": "Imagine you are standing right in the middle of a roaring sea... with water hitting concrete piers from every side. But look closer. A massive train is crossing right above the waves on a track built over a century ago! I'm Meera, welcome to Polo Hindi — and this engineering story honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "waves",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/waves_in_pacifica_1.jpg",
+     "caption": "Sea waves",
+     "sub": "Stormy waters",
+     "move": "left"
+    },
+    {
+     "cue": "meera",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PALK STRAIT"
+    },
+    {
+     "cue": "this",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/pamban_bridge_connecting_man.jpg",
+     "caption": "Old Pamban Bridge",
+     "sub": "1914",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BRITISH PLAN TO CEYLON",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/the_palk_strait_and_the_gulf.jpg",
+   "caption": "Palk Strait map",
+   "sub": "1831 chart",
+   "move": "in",
+   "old": true,
+   "date": "1870",
+   "narration": "It all started way back in 1870. The British administration wanted a direct trade route to Ceylon. But the Palk Strait stood right in the middle... a shallow, dangerous strip of water separating mainland India from Pamban Island.",
+   "shots": [
+    {
+     "cue": "ceylon",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "Sri Lanka"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CEYLON ROUTE"
+    },
+    {
+     "cue": "strait",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/admiralty_chart_no_68b_palk.jpg",
+     "caption": "Nautical chart",
+     "sub": "Palk Strait",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BUILDING ACROSS THE WAVES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/pampan_bridge_scenes_2.jpg",
+   "caption": "Pamban Bridge scenes",
+   "sub": "Historic bridge",
+   "move": "right",
+   "date": "1911",
+   "narration": "Construction finally began in August 1911. Workers had to battle high-velocity winds and constant sea storms. By February 1914, the 2 km long marvel was open. It had 143 piers and a double-leaf bascule section that opened up for ships.",
+   "shots": [
+    {
+     "cue": "1911",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/paamban_bridge.jpg",
+     "caption": "Bridge construction era",
+     "sub": "Pamban",
+     "move": "in"
+    },
+    {
+     "cue": "piers",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/a_closeup_shot_of_pamban_bri.jpg",
+     "caption": "Bridge closeup",
+     "sub": "Piers",
+     "move": "left"
+    },
+    {
+     "cue": "ships",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/pamban_bridge_rameswarm.jpg",
+     "caption": "Bascule section",
+     "sub": "Lifting span",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CYCLONE AND CORROSION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/remains_of_old_pamban_bridge.jpg",
+   "caption": "Remains of old bridge",
+   "sub": "Corrosion damage",
+   "move": "right",
+   "date": "1964",
+   "narration": "But the sea didn't make it easy. In 1964, a brutal cyclone smashed the region, destroying even the passenger train to Dhanushkodi. Decades later, the salty air started eating away at the iron. By December 2022, corrosion had weakened the old bridge so much that rail traffic had to be stopped permanently.",
+   "shots": [
+    {
+     "cue": "cyclone",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/old_pamban_bridge_remains.jpg",
+     "caption": "Old bridge remains",
+     "sub": "Structural damage",
+     "move": "in"
+    },
+    {
+     "cue": "corrosion",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/pamban_bridge_1.jpg",
+     "caption": "Corroded span",
+     "sub": "Pamban",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NEW VERTICAL LIFT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/new_pamban_bridge_constructi.jpg",
+   "caption": "New vertical-lift bridge",
+   "sub": "2025",
+   "move": "out",
+   "date": "2025",
+   "narration": "So India engineered a brand new solution. Opened in April 2025, the New Pamban Bridge was completed in 2024 and opened for traffic in April 2025. Instead of opening manually with levers, a new bridge was constructed near the old Pamban Bridge. keeping history alive on the sea.",
+   "shots": [
+    {
+     "cue": "2025",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PAMBAN ISLAND"
+    },
+    {
+     "cue": "traffic",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/sun_rise_in_gulf_of_mannar.jpg",
+     "caption": "Gulf of Mannar sunrise",
+     "sub": "Pamban",
+     "move": "in"
+    },
+    {
+     "cue": "constructed",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/pamban_bridge_tamil_nadu_ind.jpg",
+     "caption": "New bridge view",
+     "sub": "Pamban Strait",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DHANUSHKODI KA RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/mannar_79_03963e_9_52009n.jpg",
+   "caption": "Gulf of Mannar",
+   "sub": "Satellite view",
+   "move": "out",
+   "date": "1964",
+   "narration": "और सोचिए ज़रा... यह स्ट्रीट केवल रमेशवरम को ही नहीं जोड़ती थी। यह ब्रिद्ज दो हिस्सों में बांटे एक बड़े सफ़र का हिस्वा था। ट्रेन सीधे धनुषकोडि तक जाती थी। लेकिन रातोरात क्या हुआ?",
+   "shots": [
+    {
+     "cue": "यह",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DHANUSHKODI ROUTE",
+     "era": 1964,
+     "realm": "India",
+     "date": "1964 CE"
+    },
+    {
+     "cue": "जाती",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/ams_gulf_of_mannar.jpg",
+     "caption": "Gulf of Mannar area",
+     "sub": "Historic map",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EK BHAYANKAR TOOFAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/covid19_containment_measure.jpg",
+   "caption": "Storm impact zone",
+   "sub": "Cyclone history",
+   "move": "left",
+   "date": "1964",
+   "narration": "1964 के चक्रवात में धनुषकोडि तबाह हुआ, पैसेंजर ट्रेन नष्ट हुई और करीब 200 लोग मारे गए।",
+   "shots": [
+    {
+     "cue": "पैसेंजर",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/pagoda_at_thanjavur_tamil_na.jpg",
+     "caption": "Tamil Nadu heritage",
+     "sub": "Historic view",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "करीब",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/kongu_nadu_tamil_nadu.jpg",
+     "caption": "Regional topography",
+     "sub": "South India",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SREEDHARAN KA KAMAAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/heritage_building_of_iricen.jpg",
+   "caption": "Engineering institute",
+   "sub": "Railways archive",
+   "move": "in",
+   "date": "2009",
+   "narration": "सन 2009 में ई. श्रीधरण की देखरेख में ब्रिज पर मजबूती का काम किया गया। श्रीधरन की नगरानी में मजबूत किया गया। क्यों? क्योंकि भारी फ्रेट ट्रेनों को वहां से गुजरना था। लेकिन समुद्र की नमक हवा सब कुछ काट रही थी।",
+   "shots": [
+    {
+     "cue": "गया।",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/glenview_hotel_in_coonoor_ta.jpg",
+     "caption": "Colonial era architecture",
+     "sub": "Tamil Nadu",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAMUNDAR KE NICHE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/vivekananda_rock_memorial_se.jpg",
+   "caption": "Vivekananda Rock Memorial",
+   "sub": "Southern tip",
+   "move": "right",
+   "old": true,
+   "date": "2026",
+   "narration": "जनवरी 2026 में पुराने ब्रिज को हटाने का काम शुरू हुआ और एक क्रेन गिर गई।",
+   "shots": [
+    {
+     "cue": "हटाने",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/ekambareswarar_temple_kanchi.jpg",
+     "caption": "Kanchipuram temple",
+     "sub": "Tamil Nadu",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "क्रेन",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/panchapandava_cave_temple_2k.jpg",
+     "caption": "Mahabalipuram monuments",
+     "sub": "Ancient stone",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EK NAYA ITIHAS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/both_old_railway_bridge_nati.jpg",
+   "caption": "Old and new bridge view",
+   "sub": "Pamban Strait",
+   "move": "out",
+   "date": "2025",
+   "narration": "ज्योमैट्री और इंजीनियरिंग का यह सफ़र सिफ़्र एक ब्रिद्ंज नहीं है। यह मानव की जिद का प्रमाण है। जहां सलों पहले ब्रिद्ंज बनाना असम्वभ लगा, वहां आज हमने वर्टिकल लिफ्ट ब्रिद्ंज खडा कर दिया है। क्या यह चमश्तार ज्यादा लमबा चलेगा? कमेंट में बताएँ। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "यह",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PAMBAN ISLAND"
+    },
+    {
+     "cue": "ब्रिद्ंज",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/admiralty_chart_no_806_views.jpg",
+     "caption": "Mannar views chart",
+     "sub": "Historic map",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "415 TON KA BASCULE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/pamban_railway_bridge_jpg.jpg",
+   "caption": "Pamban rail bridge",
+   "sub": "Rameswaram",
+   "move": "left",
+   "date": "1914",
+   "narration": "अब एक बात बताती हूँ जो ज़्यादातर लोग नहीं जानते। पुराने पंबन ब्रिज का बीच का हिस्सा... हिलता था। समुद्र के बीचो-बीच एक ऐसा सेक्शन था जो पूरा ऊपर उठ जाता था। क्यों? क्योंकि नीचे से शिप और बार्ज को गुज़रना था। इसे कहते थे bascule... और इसकी दो पत्तियाँ थीं।",
+   "shots": [
+    {
+     "cue": "हिलता",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/a_closeup_shot_of_pamban_bri.jpg",
+     "caption": "Bridge closeup",
+     "sub": "Lifting section",
+     "move": "out"
+    },
+    {
+     "cue": "bascule",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/pamban_bridge_rameswarm.jpg",
+     "caption": "Bascule section",
+     "sub": "Lifting span",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Ek bascule leaf",
+   "items": [
+    {
+     "label": "एक पत्ती",
+     "value": "~415 टन",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "एक कार",
+     "value": "~1.5 टन",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1914",
+   "narration": "bascule section की प्रत्येक पत्ती का वजन 415 टन था। और इतना उठाने के लिए कोई बड़ी मशीन नहीं थी। इंसान थे। लोग लीवर खींचते थे, और पत्तियाँ धीरे-धीरे ऊपर चढ़ती थीं।",
+   "shots": [
+    {
+     "cue": "टन",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/the_pamban_bridge_rameswaram.jpg",
+     "caption": "Pamban Bridge",
+     "sub": "Rameswaram",
+     "move": "left"
+    },
+    {
+     "cue": "लीवर",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/paamban_bridge.jpg",
+     "caption": "Old sea bridge",
+     "sub": "Pamban",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/pampan_bridge_scenes_2.jpg",
+   "caption": "Bridge scenes",
+   "sub": "Pamban",
+   "move": "right",
+   "date": "1914",
+   "narration": "और समय? पूरे 45 मिनट लगते थे पत्ती उठाने में... और 45 मिनट उतारने में। यानी एक नाव गुज़री, तो ट्रेन एक घंटे से ज़्यादा रुकी। फिर भी 1914 में ये हिसाब कमाल का था। ऊपर ट्रेन, नीचे जहाज़, बीच में खुलता हुआ ब्रिज। इस सिस्टम का नाम था Scherzer rolling lift।",
+   "shots": [
+    {
+     "cue": "45",
+     "type": "info",
+     "kind": "bars",
+     "title": "Bascule timing",
+     "sub": "मिनट, 1914",
+     "items": [
+      {
+       "label": "उठाना",
+       "value": 45.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "उतारना",
+       "value": 45.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "scherzer",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/pamban_bridge_1.jpg",
+     "caption": "Old bridge span",
+     "sub": "Pamban",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/admiralty_chart_no_68b_palk.jpg",
+   "caption": "Palk Strait chart",
+   "sub": "Nautical map",
+   "move": "out",
+   "old": true,
+   "date": "1914",
+   "narration": "लेकिन समुद्र के साथ ये खेल आसान नहीं था। 2013 में एक नेवल बार्ज ने ब्रिज को धक्का मारा... पियर्स की मरम्मत करनी पड़ी। फिर 2016 में रेलवे ने करीब ₹25 करोड़ मंज़ूर किए। प्लान था: 65 मीटर का पुराना rolling span हटेगा, और आएगा 66 मीटर का नया truss span... जो अपने आप खुलेगा। मशीन इंसान की जगह लेने वाली थी।",
+   "shots": [
+    {
+     "cue": "बार्ज",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/waves_in_pacifica_1.jpg",
+     "caption": "Rough seas",
+     "sub": "Storm waves",
+     "move": "right"
+    },
+    {
+     "cue": "truss",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PAMBAN CROSSING"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/remains_of_old_pamban_bridge.jpg",
+   "caption": "Old bridge remains",
+   "sub": "Wear and tear",
+   "move": "left",
+   "date": "1914",
+   "narration": "फिर आया दिसंबर 2018। एक स्पैन पर दरार दिख गई। बस... ट्रेनें तुरंत बंद। पूरे तीन महीने तक ब्रिज सूना रहा। मार्च 2019 में ट्रेनें वापस आईं, लेकिन हर इंजीनियर जानता था... ये ब्रिज अब उम्र के आखिरी पड़ाव पर है। सवाल ये नहीं था कि टूटेगा या नहीं। सवाल था... कब?",
+   "shots": [
+    {
+     "cue": "दरार",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/old_pamban_bridge_remains.jpg",
+     "caption": "Bridge remains",
+     "sub": "Corrosion",
+     "move": "out"
+    },
+    {
+     "cue": "कब",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/pamban_bridge_train_passing.jpg",
+     "caption": "Train on bridge",
+     "sub": "Pamban",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/palk_bay_bathymetry.jpg",
+   "caption": "Palk Bay depth",
+   "sub": "Bathymetry chart",
+   "move": "in",
+   "fit": "contain",
+   "date": "1914",
+   "narration": "अब एक सवाल उठता है। नया ब्रिज बनाना ही था, तो बस पक्का, सीधा, हमेशा बंद ब्रिज क्यों नहीं? शोह के आसपास का क्षेत्र आमतौर पर 1 से 3 मीटर गहरा है। लेकिन फिशिंग बोट और छोटी बार्ज रोज़ आती हैं। और वो ब्रिज के नीचे से ही निकलना चाहती हैं।",
+   "shots": [
+    {
+     "cue": "क्यों",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/sun_rise_in_gulf_of_mannar.jpg",
+     "caption": "Fishing at sunrise",
+     "sub": "Gulf of Mannar",
+     "move": "left"
+    },
+    {
+     "cue": "बोट",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/mannar_79_03963e_9_52009n.jpg",
+     "caption": "Gulf of Mannar",
+     "sub": "Satellite view",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/new_pamban_bridge_constructi.jpg",
+   "caption": "Vertical-lift bridge",
+   "sub": "2025",
+   "move": "right",
+   "date": "1914",
+   "narration": "तो नए ब्रिज में इंजीनियरों ने पूरी गेम बदल दी। नीचे से लुढ़कने वाला bascule हटा... और आया vertical lift। पूरा स्पैन लिफ्ट की तरह सीधा ऊपर उठता है। जैसे आप लिफ्ट में ऊपर चढ़ते हैं... वैसे ही ट्रैक वाला पूरा हिस्सा हवा में उठ जाता है। नीचे से जहाज़, ऊपर से ट्रेन। बस, इतना सा फ़र्क़।",
+   "shots": [
+    {
+     "cue": "लिफ्ट",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/pamban_bridge_tamil_nadu_ind.jpg",
+     "caption": "New bridge view",
+     "sub": "Pamban",
+     "move": "in"
+    },
+    {
+     "cue": "जहाज़",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/ams_gulf_of_mannar.jpg",
+     "caption": "Gulf of Mannar",
+     "sub": "Historic map",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/both_old_railway_bridge_nati.jpg",
+   "caption": "Old and new bridges",
+   "sub": "Pamban",
+   "move": "out",
+   "date": "1914",
+   "narration": "और इस नए ज़माने के ब्रिज की कीमत? नया रेलवे ब्रिज बनाने की घोषणा ₹2.5 अरब की लागत से की गई। यह लागत ₹3.2 अरब यानी लगभग 34 मिलियन डॉलर थी और 2024 में नया ब्रिज पूरा हुआ। असली सवाल तो अब शुरू होता है। ये पूरा स्पैन समुद्र के तूफानों में हवा से कैसे लड़ेगा?",
+   "shots": [
+    {
+     "cue": "यानी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEW PAMBAN BRIDGE"
+    },
+    {
+     "cue": "शुरू",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/pamban_bridge_connecting_man.jpg",
+     "caption": "Sea bridge",
+     "sub": "1914 to 2025",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VERTICAL LIFT KA JAWAB",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/india_relief_location_map.jpg",
+   "caption": "Sea storm",
+   "move": "in",
+   "fit": "contain",
+   "sub": "High waves",
+   "date": "2025",
+   "narration": "चलिए, अब वो सवाल जो इस पूरी कहानी की जान है। Vertical lift ही क्यों? वजह ये जगह है। पंबन एक ऐसा इलाका है जहाँ हवा की रफ़्तार बहुत ऊँची रहती है। तूफान आते ही रहते हैं। और हवा में नमक है... जो स्टील को अंदर से खा जाता है। यहाँ हर डिज़ाइन को तीनों से एक साथ लड़ना पड़ेगा।",
+   "shots": [
+    {
+     "cue": "तूफान",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CYCLONE ZONE"
+    },
+    {
+     "cue": "नमक",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/christian_book_printed1781_t.jpg",
+     "caption": "Rusted bridge steel",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Corrosion"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/madurai_meenakshi_temple_tam.jpg",
+   "caption": "Weakened old bridge",
+   "move": "in",
+   "fit": "contain",
+   "sub": "2022",
+   "date": "2025",
+   "narration": "पुराने bascule में ये तीनों दुश्मन साल-दर-साल जीतते गए। नमक ने स्टील चटकाया। तूफानों ने पियर्स हिलाए। और 45 मिनट वाला मैन्युअल सिस्टम ज़माने के पीछे छूट गया। दिसंबर 2022 में रेल हमेशा के लिए बंद करनी पड़ी। नया जवाब? अपने आप उठने वाला स्पैन... और इसी समुद्र के लिए बनाया गया डिज़ाइन।",
+   "shots": [
+    {
+     "cue": "दुश्मन",
+     "type": "info",
+     "kind": "bars",
+     "title": "Bascule ka time",
+     "sub": "मिनट, पुराना ब्रिज",
+     "items": [
+      {
+       "label": "उठाना",
+       "value": 45.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "उतारना",
+       "value": 45.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "जवाब",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/india_relief_location_map.jpg",
+     "caption": "New vertical lift",
+     "move": "out",
+     "fit": "contain",
+     "sub": "2025"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/pamban_railway_bridge_jpg.jpg",
+   "caption": "Rail bridge",
+   "sub": "Pamban",
+   "move": "right",
+   "date": "2025",
+   "narration": "अब तस्वीर सोचिए। एक बार्ज आई... पूरा स्पैन हवा में उठ गया। बार्ज नीचे से निकली। स्पैन नीचे आया, ट्रैक जुड़ गया... नई पुल परियोजना के बाद ट्रेन यातायात रामेश्वरम के लिए बहाल किया जाना था। पर बना नहीं सके। ऊपर आसमान, नीचे समुद्र... बीच में भारत की रेल।",
+   "shots": [
+    {
+     "cue": "बार्ज",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/the_pamban_bridge_rameswaram.jpg",
+     "caption": "Shallow strait",
+     "move": "out",
+     "sub": "Satellite view"
+    },
+    {
+     "cue": "ट्रेन",
+     "type": "image",
+     "src": "images/bharat-ep20261217r211/palk_bay_bathymetry.jpg",
+     "caption": "Train crossing",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Pamban"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261217r211/christian_book_printed1781_t.jpg",
+   "caption": "",
+   "move": "out",
+   "fit": "contain",
+   "date": "2025",
+   "narration": "और ये सिर्फ इंजीनियरों",
+   "shots": []
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "title": "THE 1964 CYCLONE / LOST TRAIN DISASTER",
+ "shortTitle": [
+  "THE 1964 CYCLONE",
+  "LOST TRAIN DISASTER"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261217r211/remains_of_old_pamban_bridge.jpg",
+   "caption": "Cyclone aftermath",
+   "sub": "1964",
+   "move": "in",
+   "narration": "In 1964, a massive cyclone slammed Rameswaram and destroyed the passenger train heading to Dhanushkodi.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "200",
+   "label": "Lives lost in 1964",
+   "narration": "Around 200 people lost their lives in that disaster, and the railway line was left in ruins.",
+   "shots": [],
+   "bg": "images/bharat-ep20261217r211/admiralty_chart_no_68b_palk.jpg"
+  },
+  {
+   "type": "text",
+   "text": "Watch full video on Polo Hindi",
+   "narration": "Uncover the whole history on Polo Hindi.",
+   "shots": [],
+   "bg": "images/bharat-ep20261217r211/admiralty_chart_no_806_views.jpg"
+  }
+ ]
+}
