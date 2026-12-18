@@ -1,0 +1,43 @@
+{
+ "title": "SUITS OF ICE / 30 MINUTES TO ESCAPE",
+ "shortTitle": [
+  "SUITS OF ICE",
+  "30 MINUTES TO ESCAPE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261218r229/cristales_cueva_de_naica_jpg.jpg",
+   "caption": "Tolomea suit exploration",
+   "sub": "Naica, Mexico",
+   "move": "in",
+   "narration": "To explore Mexico's Cave of the Crystals, scientists had to wear backpacks packed with twenty kilograms of solid ice.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "20 kg",
+   "label": "Ice Backpack Weight",
+   "narration": "The Tolomea suit pumped ice water through tubes across the skin while respirators chilled scorching fifty-eight degree steam.",
+   "shots": [],
+   "bg": "images/ep20261218r229/chihuahua_prison_lccn2014695.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261218r229/naica_mine_chihuahua_mexico.jpg",
+   "caption": "Extreme heat environment",
+   "sub": "Chihuahua, Mexico",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Even with frozen armor, the ice completely melted in thirty minutes, forcing researchers to flee. Check out the full breakdown on Polo.",
+   "shots": []
+  }
+ ]
+}

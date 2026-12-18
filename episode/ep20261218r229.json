@@ -1,0 +1,1096 @@
+{
+ "title": "Why Does Mexico's Giant Crystal Cave DROWN You in 10 Minutes?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/cristales_cueva_de_naica_jpg.jpg",
+   "caption": "Giant crystal chamber",
+   "sub": "Naica, Mexico",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "If you walk into this underground chamber without protective equipment, you will suffocate in roughly ten minutes. I'm Maya, welcome to Polo—and this deadly Mexican wonder completely shocked me.",
+   "shots": [
+    {
+     "cue": "equipment",
+     "type": "image",
+     "src": "images/ep20261218r229/naica_mine_chihuahua_mexico.jpg",
+     "caption": "Deep inside Naica mine",
+     "sub": "Chihuahua, Mexico",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "mexican",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Guatemala",
+      "Belize"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHIHUAHUA, MEXICO"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/wla_hmns_selenite.jpg",
+   "caption": "Selenite gypsum pillar",
+   "sub": "Naica specimen",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "This is the Cave of the Crystals, buried three hundred metres beneath the town of Naica in northern Mexico. At first glance, it looks like an alien fortress carved from glittering white stone.",
+   "shots": [
+    {
+     "cue": "naica",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Guatemala"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAICA MINING REGION"
+    },
+    {
+     "cue": "glittering",
+     "type": "image",
+     "src": "images/ep20261218r229/gypsum_naica_chihuahua_mexic.jpg",
+     "caption": "Naica gypsum crystals",
+     "sub": "Chihuahua, Mexico",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Peak Air Temperatures",
+   "sub": "Degrees Celsius",
+   "items": [
+    {
+     "label": "Typical Cave",
+     "value": 15.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Death Valley",
+     "value": 54.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Naica Cave",
+     "value": 58.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "The chamber stays locked at temperatures up to fifty-eight degrees Celsius. That is over one hundred and thirty-six degrees Fahrenheit—comparable to the hottest afternoons in Death Valley.",
+   "shots": [
+    {
+     "cue": "fahrenheit",
+     "type": "image",
+     "src": "images/ep20261218r229/agtm_d056_mexican_table_land.jpg",
+     "caption": "Chihuahua high desert",
+     "sub": "Northern Mexico",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/naica_ubicaci_n_de_las_cueva.jpg",
+   "caption": "Subterranean cavity diagram",
+   "sub": "Naica Mine system",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "A desert is dry, but the air inside Naica holds ninety to ninety-nine percent humidity. When humidity is that extreme, your body's cooling mechanism fails instantly because sweat cannot evaporate.",
+   "shots": [
+    {
+     "cue": "cooling",
+     "type": "image",
+     "src": "images/ep20261218r229/fires_light_up_chihuahua_mex.jpg",
+     "caption": "Regional heat pattern",
+     "sub": "Chihuahua, Mexico",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/cristales_cueva_de_naica_jpg.jpg",
+   "caption": "Lethal atmosphere",
+   "sub": "Chihuahua, Mexico",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Your internal organs heat up rapidly toward severe hyperthermia. Even worse, the air you breathe is far hotter than the inside of your body, creating a horrifying physical trap.",
+   "shots": [
+    {
+     "cue": "trap",
+     "type": "image",
+     "src": "images/ep20261218r229/the_sombrillo_acec_namb_badl.jpg",
+     "caption": "Arid rock formations",
+     "sub": "Northern terrain",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DROWNING ON DRY LAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Temperature Disparity",
+   "items": [
+    {
+     "label": "Human Body",
+     "value": "37 °C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Cave Air",
+     "value": "58 °C",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "THE MECHANICS",
+   "narration": "Your lungs sit at roughly thirty-seven degrees Celsius, but the cave air is fifty-eight. When that scorching, moisture-saturated air hits your cooler airways, the water vapor condenses into liquid inside your lungs.",
+   "shots": [
+    {
+     "cue": "cooler",
+     "type": "image",
+     "src": "images/ep20261218r229/harvard_museum_of_natural_hi.jpg",
+     "caption": "Anhydrite from Naica",
+     "sub": "Harvard Museum",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/naica_mine_chihuahua_mexico.jpg",
+   "caption": "Treacherous chamber floor",
+   "sub": "Naica, Mexico",
+   "move": "out",
+   "fit": "contain",
+   "date": "THE MECHANICS",
+   "narration": "You are literally drowning on water that fell out of thin air. An unprotected explorer rapidly begins gasping for oxygen, and without immediate evacuation, they will collapse within minutes.",
+   "shots": [
+    {
+     "cue": "evacuation",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Guatemala"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAICA MOUNTAINS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/gypsum_naica_chihuahua_mexic.jpg",
+   "caption": "Prismatic crystal faces",
+   "sub": "Naica Mine",
+   "move": "in",
+   "date": "THE MECHANICS",
+   "narration": "This is not hypothetical. A mine worker once snuck into the chamber with plastic bags intending to steal valuable crystals, only to pass out and suffocate in the wet heat.",
+   "shots": [
+    {
+     "cue": "steal",
+     "type": "image",
+     "src": "images/ep20261218r229/chihuahua_prison_lccn2014695.jpg",
+     "caption": "Historic Chihuahua archives",
+     "sub": "Chihuahua, Mexico",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/museocasachihuahua1.jpg",
+   "caption": "Chihuahua cultural site",
+   "sub": "Chihuahua City",
+   "move": "out",
+   "date": "THE MECHANICS",
+   "narration": "His tragic death forced the mining company to seal the entrance behind heavy iron gates. But that raises an obvious question: how did anyone find this deadly place to begin with?",
+   "shots": [
+    {
+     "cue": "deadly",
+     "type": "image",
+     "src": "images/ep20261218r229/map_of_chihuahua_1824_png.jpg",
+     "caption": "Chihuahua territory map",
+     "sub": "1824 archival record",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ACCIDENTAL DISCOVERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mexico",
+    "Belize",
+    "Guatemala"
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "INDUSTRIAS PEÑOLES MINES",
+   "date": "APRIL 2000",
+   "narration": "The Naica Mine is one of the world's richest deposits of silver, zinc, and lead, owned by Industrias Peñoles. Miners had been blasting tunnels deep into the limestone for decades.",
+   "shots": [
+    {
+     "cue": "limestone",
+     "type": "image",
+     "src": "images/ep20261218r229/birsdeye_view_of_chihuahua_m.jpg",
+     "caption": "Chihuahua mining province",
+     "sub": "Early 1900s view",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/naica_ubicaci_n_de_las_cueva.jpg",
+   "caption": "Cross section of fault line",
+   "sub": "Mine geological plan",
+   "move": "out",
+   "date": "APRIL 2000",
+   "narration": "In April 2000, two brothers named Juan and Pedro Sánchez were drilling a new drainage tunnel through the Naica fault. They were terrified of puncturing an underground reservoir and flooding the entire shaft.",
+   "shots": [
+    {
+     "cue": "flooding",
+     "type": "map",
+     "focus": [
+      "Mexico"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAICA FAULT ZONE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/goethite_after_gypsum_cave_o.jpg",
+   "caption": "Crystalline cave chamber",
+   "move": "in",
+   "sub": "Naica, Mexico",
+   "date": "APRIL 2000",
+   "narration": "Instead of water rushing out, their drill broke into an empty horseshoe-shaped cavity roughly one hundred and nine metres long. The brothers crawled inside and stopped dead in their tracks.",
+   "shots": [
+    {
+     "cue": "tracks",
+     "type": "image",
+     "src": "images/ep20261218r229/delaware_basin_geology_exhib.jpg",
+     "caption": "Mineral growth detail",
+     "move": "in",
+     "sub": "Naica deposit"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Largest Crystal Length",
+   "sub": "Metres",
+   "items": [
+    {
+     "label": "Cave of Swords",
+     "value": 1.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Naica Giant",
+     "value": 11.4,
+     "color": "#b83227"
+    }
+   ],
+   "date": "APRIL 2000",
+   "narration": "Towering beams of translucent selenite stretched across the void like fallen trees. The largest crystal measured eleven point four metres long, boasting a volume of five cubic metres.",
+   "shots": [
+    {
+     "cue": "volume",
+     "type": "image",
+     "src": "images/ep20261218r229/wla_hmns_selenite.jpg",
+     "caption": "Giant selenite crystal",
+     "sub": "Houston Museum specimen",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/usa_mexico_border_new_mexico.jpg",
+   "caption": "Enormous gypsum pillars",
+   "move": "in",
+   "sub": "Naica, Mexico",
+   "date": "APRIL 2000",
+   "narration": "That single crystal weighed an estimated twelve tonnes. It was unlike anything geologists had ever seen on Earth, but the sheer size opened up a massive scientific puzzle.",
+   "shots": [
+    {
+     "cue": "puzzle",
+     "type": "image",
+     "src": "images/ep20261218r229/delaware_basin_geology_exhib.jpg",
+     "caption": "Geology research display",
+     "sub": "Carlsbad exhibit",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "COOKING FOR A MILLION YEARS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/tectonica_de_la_republica_me.jpg",
+   "caption": "Tectonic fault system",
+   "sub": "Mexican geological survey",
+   "move": "out",
+   "date": "500,000 YEARS AGO",
+   "narration": "Crystals of that scale do not grow by accident. About three to five kilometres beneath the cave lies a subterranean magma chamber, quietly radiating intense geothermal heat into the deep bedrock.",
+   "shots": [
+    {
+     "cue": "bedrock",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Guatemala"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GEOTHERMAL CRUST"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/harvard_museum_of_natural_hi.jpg",
+   "caption": "Anhydrite mineral formation",
+   "sub": "Hydrothermal deposit",
+   "move": "in",
+   "fit": "contain",
+   "date": "500,000 YEARS AGO",
+   "narration": "The magma boiled underground water saturated with sulfide ions. At the same time, cool, oxygenated water seeped down from the surface, contacting the hot hydrothermal fluid directly above the fault line.",
+   "shots": [
+    {
+     "cue": "contacting",
+     "type": "image",
+     "src": "images/ep20261218r229/aquaduct_at_chihuahua_mex_21.jpg",
+     "caption": "Historic aqueduct masonry",
+     "sub": "Chihuahua, Mexico",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/goethite_after_gypsum_cave_o.jpg",
+   "caption": "Oxidized mineral growth",
+   "sub": "Mineralogical sample",
+   "move": "out",
+   "date": "500,000 YEARS AGO",
+   "narration": "Because of differences in their densities, the hot and cold water never churned together. Instead, oxygen slowly diffused into the heated layer, oxidizing sulfides into sulfates and precipitating mineral anhydrite.",
+   "shots": [
+    {
+     "cue": "precipitating",
+     "type": "image",
+     "src": "images/ep20261218r229/hotel_palacio_chihuahua_mex.jpg",
+     "caption": "Chihuahua regional archives",
+     "sub": "Historic photograph",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Phase Transition",
+   "items": [
+    {
+     "label": "Above 56 °C",
+     "value": "Anhydrite stable",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Below 56 °C",
+     "value": "Gypsum grows",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "500,000 YEARS AGO",
+   "narration": "When the cave temperature eventually dropped below fifty-six degrees Celsius, that anhydrite dissolved, and hydrated sulfate gypsum began to crystallize at an unfathomably slow pace.",
+   "shots": [
+    {
+     "cue": "crystallize",
+     "type": "image",
+     "src": "images/ep20261218r229/border_barrier_near_ibm_9_jp.jpg",
+     "caption": "Faceted gypsum crystals",
+     "move": "in",
+     "sub": "Naica, Mexico"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/church_in_chihuahua_mexico_n.jpg",
+   "caption": "Giant gypsum growth",
+   "move": "in",
+   "sub": "Museum display",
+   "date": "500,000 YEARS AGO",
+   "narration": "Physicist Alexander Van Driessche measured their growth rate at barely zero point zero zero zero zero zero zero zero one four nanometres per second. The slowest growth ever documented in mineralogy.",
+   "shots": [
+    {
+     "cue": "mineralogy",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Cuba",
+      "Guatemala"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHIHUAHUA BASIN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/poodles_chihuahua_xolo.jpg",
+   "caption": "Ancient selenite formation",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Naica, Mexico",
+   "date": "500,000 YEARS AGO",
+   "narration": "Uranium-thorium dating proved these giant crystals had been growing continuously under submerged hydrothermal bathwater for at least five hundred thousand years—and possibly up to a full million.",
+   "shots": [
+    {
+     "cue": "submerged",
+     "type": "image",
+     "src": "images/ep20261218r229/chihuahua_1922.jpg",
+     "caption": "Chihuahua state map",
+     "sub": "1922 cartography",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ICE SUIT EXPEDITIONS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/bird_s_eye_view_of_chihuahua.jpg",
+   "caption": "Cavern exploration",
+   "move": "in",
+   "sub": "Naica Project",
+   "date": "2006",
+   "narration": "Because the crystals degrade when exposed to dry mine air, researchers had to enter quickly to document the chamber. But regular protective gear was completely useless against this lethal climate.",
+   "shots": [
+    {
+     "cue": "lethal",
+     "type": "image",
+     "src": "images/ep20261218r229/chihuahua_collage.jpg",
+     "caption": "Mine cavern depths",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Naica, Mexico"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mexico"
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "INTERNATIONAL EXPEDITION",
+   "date": "2006",
+   "narration": "Back in 2006, Italian crystallographer Paolo Forti spearheaded a global research group that joined forces with La Venta and Ferrino to engineer custom cooling gear: the Tolomea chilled outfit and a chilled-air breathing apparatus known as the Sinusit respirator.",
+   "shots": [
+    {
+     "cue": "develop",
+     "type": "image",
+     "src": "images/ep20261218r229/church_in_chihuahua_mexico_n.jpg",
+     "caption": "Northern Mexico heritage",
+     "sub": "Archival collection",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Exploration Time Limits",
+   "sub": "Minutes of Exposure",
+   "items": [
+    {
+     "label": "Unprotected",
+     "value": 10.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Refrigerated Suit",
+     "value": 30.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2006",
+   "narration": "The suits were lined with a continuous mattress of flexible tubes that pumped chilled water directly over the explorer's skin, connected to a backpack weighing twenty kilograms loaded with ice.",
+   "shots": [
+    {
+     "cue": "ice",
+     "type": "image",
+     "src": "images/ep20261218r229/bird_s_eye_view_of_chihuahua.jpg",
+     "caption": "Chihuahua city layout",
+     "sub": "Early 20th century",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/geologic_map_of_new_mexico.jpg",
+   "caption": "Cavern access network",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Naica Mine",
+   "date": "2006",
+   "narration": "They also wore the Sinusit respirator, a cold breathing system delivering cooled, breathable air so the scientists would not inhale superheated steam and drown their own lungs.",
+   "shots": [
+    {
+     "cue": "lungs",
+     "type": "image",
+     "src": "images/ep20261218r229/bandera_de_chihuahua_m_xico.jpg",
+     "caption": "Chihuahua regional colors",
+     "sub": "State emblem",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/geologic_map_of_new_mexico_e.jpg",
+   "caption": "Navigating crystalline floor",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Naica, Mexico",
+   "date": "2006",
+   "narration": "Even with twenty kilograms of ice strapped to their backs, the extreme heat melted their reserves in about thirty minutes. When that ice turned to lukewarm water, they had to run.",
+   "shots": [
+    {
+     "cue": "run",
+     "type": "image",
+     "src": "images/ep20261218r229/10_pesos_state_of_chihuahua.jpg",
+     "caption": "Chihuahua currency",
+     "sub": "1915 note",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CREATURES TRAPPED IN GLASS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/10_pesos_state_of_chihuahua.jpg",
+   "caption": "Sulfate crystal core",
+   "move": "in",
+   "sub": "Mineral specimen",
+   "date": "2017",
+   "narration": "During these brief half-hour dashes, geomicrobiologist Penelope Boston carefully drilled sterile boreholes into the crystal cores, searching for microscopic pockets of liquid sealed inside the mineral lattice.",
+   "shots": [
+    {
+     "cue": "lattice",
+     "type": "image",
+     "src": "images/ep20261218r229/se_orita_chihuahua_1985.jpg",
+     "caption": "Fluid inclusion sites",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Naica gypsum"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/chihuahua_city_1935.jpg",
+   "caption": "Inclusions in crystal matrix",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Naica specimen",
+   "date": "2017",
+   "narration": "What she found astounded the scientific world. Trapped inside those tiny fluid droplets were ancient, living microbes that had been entombed for up to fifty thousand years.",
+   "shots": [
+    {
+     "cue": "microbes",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Belize",
+      "Honduras"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAICA RESEARCH LAB"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/chihuahua_female_two_months.jpg",
+   "caption": "Isolated ancient microbes",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Naica crystals",
+   "date": "2017",
+   "narration": "When researchers revived them in sterile laboratory conditions, the bacteria resumed biological activity. Genetic sequencing revealed they were completely unlike anything cataloged in modern genetic databases.",
+   "shots": [
+    {
+     "cue": "databases",
+     "type": "image",
+     "src": "images/ep20261218r229/agtm_d056_mexican_table_land.jpg",
+     "caption": "Scientific reporting",
+     "sub": "Chihuahua, Mexico",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/stator_chihuahua_david_ranki.jpg",
+   "caption": "Isolated subterranean world",
+   "move": "in",
+   "sub": "Naica, Mexico",
+   "date": "2017",
+   "narration": "These bizarre organisms had been surviving in absolute darkness on chemical compounds like iron and manganese, completely isolated from the surface world since before modern humans developed written language.",
+   "shots": [
+    {
+     "cue": "isolated",
+     "type": "image",
+     "src": "images/ep20261218r229/chihuahua_collage.jpg",
+     "caption": "Chihuahua state geography",
+     "sub": "Northern Mexico",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SWALLOWED BY WATER AGAIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/map_of_chihuahua_1824_png.jpg",
+   "caption": "Drained cavern levels",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Mine schematic",
+   "date": "OCTOBER 2015 TO TODA",
+   "narration": "The only reason humans ever walked through this chamber was industrial pumps. The mining company had spent decades pumping tens of thousands of gallons of boiling groundwater out of the shafts.",
+   "shots": [
+    {
+     "cue": "groundwater",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Guatemala"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUMPING NETWORK"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/usa_mexico_border_new_mexico.jpg",
+   "caption": "The flooded giants",
+   "move": "out",
+   "sub": "Naica, Mexico",
+   "date": "OCTOBER 2015 TO TODA",
+   "narration": "In October 2015, uncontrollable flooding forced Peñoles to suspend operations. The massive pumps were finally shut down, and boiling, mineral-rich groundwater flooded back into the cave, swallowing the giant selenite pillars whole.",
+   "shots": [
+    {
+     "cue": "pillars",
+     "type": "image",
+     "src": "images/ep20261218r229/chihuahua_city_1935.jpg",
+     "caption": "Regional historical map",
+     "sub": "Chihuahua, 1935",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/border_barrier_near_ibm_9_jp.jpg",
+   "caption": "Preserved under water",
+   "move": "out",
+   "sub": "Naica crystals",
+   "date": "OCTOBER 2015 TO TODA",
+   "narration": "It was the best thing that could have happened for the crystals. Submerged in darkness and protected from the degrading effects of dry air, the giant crystals are quietly growing again at their glacial pace.",
+   "shots": [
+    {
+     "cue": "glacial",
+     "type": "image",
+     "src": "images/ep20261218r229/museocasachihuahua1.jpg",
+     "caption": "Protected mineral wonder",
+     "move": "out",
+     "sub": "Chihuahua, Mexico"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/poodles_chihuahua_xolo.jpg",
+   "caption": "Cave of the Crystals",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Naica, Chihuahua, Mexico",
+   "date": "OCTOBER 2015 TO TODA",
+   "narration": "If you had the chance to wear a refrigerated ice suit, would you brave that ten-minute death trap to see them in person? I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "person",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Guatemala",
+      "Belize"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO: NAICA, MEXICO"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SIBLING CAVERNS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mexico"
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NAICA MINING DISTRICT",
+   "date": "1910 TO 2009",
+   "narration": "The giant chamber was not the only hidden vault in Naica. Workers digging below the Naica Mine back in 1910 stumbled upon an incredible subterranean chamber known as the Cave of Swords, or Cueva de las espadas in Spanish. Sitting 120 meters (390 feet) deep, directly above the Cave of the Crystals, this chamber is packed with breathtaking mineral formations that reach modest lengths of about 1 meter (3 feet 3 inches).",
+   "shots": [
+    {
+     "cue": "swords",
+     "type": "image",
+     "src": "images/ep20261218r229/agtm_d056_mexican_table_land.jpg",
+     "caption": "Subterranean mineral strata",
+     "move": "out",
+     "sub": "Geological display"
+    },
+    {
+     "cue": "metre",
+     "type": "info",
+     "kind": "bars",
+     "title": "Crystal Size by Chamber",
+     "sub": "Length in Metres",
+     "items": [
+      {
+       "label": "Cave of Swords",
+       "value": 1.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Cave of Crystals",
+       "value": 11.4,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Cooling Rates by Depth",
+   "items": [
+    {
+     "label": "120m Depth",
+     "value": "Cooled rapidly",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "300m Depth",
+     "value": "Stable 500,000 yrs",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1910 TO 2009",
+   "narration": "Why did those crystals stay so small compared to the giants below? Because the Cave of Swords sat higher up, its temperature plunged far too rapidly. The delicate crystals stopped growing before they could turn into monsters.",
+   "shots": [
+    {
+     "cue": "rapidly",
+     "type": "image",
+     "src": "images/ep20261218r229/tectonica_de_la_republica_me.jpg",
+     "caption": "Fault lines and heat flow",
+     "sub": "Mexican tectonic survey",
+     "move": "in"
+    },
+    {
+     "cue": "monsters",
+     "type": "image",
+     "src": "images/ep20261218r229/the_sombrillo_acec_namb_badl.jpg",
+     "caption": "Eroded bedrock layers",
+     "sub": "Arid basin formation",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/geologic_map_of_new_mexico.jpg",
+   "caption": "Regional rock survey",
+   "sub": "Geological mapping",
+   "move": "out",
+   "fit": "contain",
+   "date": "1910 TO 2009",
+   "narration": "Miners also uncovered Queen's Eye Cave and Candles Cave in 2000, followed by the Ice Palace in 2009. Sitting one hundred and fifty metres down, the Ice Palace holds strange cauliflower-shaped crusts and threadlike crystals instead of massive pillars.",
+   "shots": [
+    {
+     "cue": "palace",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Guatemala"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ICE PALACE CAVERN"
+    },
+    {
+     "cue": "threadlike",
+     "type": "image",
+     "src": "images/ep20261218r229/hotel_palacio_chihuahua_mex.jpg",
+     "caption": "Chihuahua historical site",
+     "move": "out",
+     "sub": "Chihuahua, Mexico"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRETS BENEATH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Thermal Growth Window",
+   "items": [
+    {
+     "label": "Above 56 °C",
+     "value": "Anhydrite dissolves",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Under 56 °C",
+     "value": "Giant selenite grows",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "So how did the Cave of the Crystals produce the largest selenite beams on Earth? It required an impossible balance: boiling mineral fluids kept at an exact temperature just below fifty-six degrees Celsius, undisturbed for half a million years.",
+   "shots": [
+    {
+     "cue": "beams",
+     "type": "image",
+     "src": "images/ep20261218r229/geologic_map_of_new_mexico_e.jpg",
+     "caption": "Subterranean bedrock chart",
+     "sub": "Mineral formations",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "undisturbed",
+     "type": "image",
+     "src": "images/ep20261218r229/fires_light_up_chihuahua_mex.jpg",
+     "caption": "Chihuahua terrain satellite",
+     "sub": "Thermal scan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mexico",
+    "Belize",
+    "Guatemala"
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "UNMAPPED CAVERNS",
+   "date": "PRESENT DAY",
+   "narration": "Scientists believe even more chambers hide behind the stone walls, but reaching them would mean destroying priceless crystals. A report from February 2019 noted that scientists could potentially step back inside to resume investigations, provided the mining firm decides to unseal a new entry point.",
+   "shots": [
+    {
+     "cue": "destroying",
+     "type": "image",
+     "src": "images/ep20261218r229/birsdeye_view_of_chihuahua_m.jpg",
+     "caption": "Early mining era town",
+     "move": "out",
+     "sub": "Chihuahua archives"
+    },
+    {
+     "cue": "report",
+     "type": "image",
+     "src": "images/ep20261218r229/aquaduct_at_chihuahua_mex_21.jpg",
+     "caption": "Scientific documentation",
+     "move": "out",
+     "sub": "Field research record"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r229/chihuahua_prison_lccn2014695.jpg",
+   "caption": "Chihuahua heritage archives",
+   "move": "out",
+   "sub": "Chihuahua City",
+   "date": "PRESENT DAY",
+   "narration": "Would you rather explore a freshly drained crystal cavern, or leave them sealed beneath the boiling floodwaters to keep growing forever? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "boiling",
+     "type": "image",
+     "src": "images/ep20261218r229/10_pesos_state_of_chihuahua.jpg",
+     "caption": "Historic waterways",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Chihuahua masonry"
+    },
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Guatemala"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO: EXPLORE MORE"
+    }
+   ]
+  }
+ ]
+}

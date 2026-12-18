@@ -1,0 +1,43 @@
+{
+ "title": "DROWNING IN AIR / THE 10-MINUTE CAVE",
+ "shortTitle": [
+  "DROWNING IN AIR",
+  "THE 10-MINUTE CAVE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261218r229/cristales_cueva_de_naica_jpg.jpg",
+   "caption": "Lethal atmosphere",
+   "sub": "Naica, Mexico",
+   "move": "in",
+   "narration": "Step inside Mexico's Cave of the Crystals unprotected, and your own lungs will drown you in ten minutes.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "58 °C",
+   "label": "Air Temperature",
+   "narration": "The air reaches fifty-eight degrees Celsius with nearly one hundred percent humidity, stopping your sweat from evaporating.",
+   "shots": [],
+   "bg": "images/ep20261218r229/chihuahua_prison_lccn2014695.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261218r229/naica_mine_chihuahua_mexico.jpg",
+   "caption": "Deadly crystal chamber",
+   "sub": "Chihuahua, Mexico",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Because your internal organs are cooler than the air, moisture condenses straight onto your lung tissue. Watch the full story on Polo.",
+   "shots": []
+  }
+ ]
+}
