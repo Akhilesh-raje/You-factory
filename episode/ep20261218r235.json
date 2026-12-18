@@ -1,0 +1,921 @@
+{
+ "title": "Why Is There a RAINFOREST Inside a 662m Pit?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/xiaozhaitiankeng.jpg",
+   "caption": "Xiaozhai Heavenly Pit",
+   "sub": "Chongqing, China",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Imagine standing on the edge of a hole so deep you could drop the Burj Khalifa inside and still have room to spare. This is the Xiaozhai Tiankeng, and it drops about 662 meters straight into the Earth.",
+   "shots": [
+    {
+     "cue": "burj",
+     "type": "info",
+     "kind": "compare",
+     "title": "Deepest Sinkhole",
+     "items": [
+      {
+       "label": "Xiaozhai",
+       "value": "662m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Burj Khalifa",
+       "value": "828m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "662",
+     "type": "image",
+     "src": "images/ep20261218r235/xiaozhaidifeng.jpg",
+     "caption": "Looking into the abyss",
+     "sub": "Chongqing",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/xiaoqikong_jpg.jpg",
+   "caption": "Lush Karst Vegetation",
+   "sub": "South China",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "But if you look down, you won't see a dark, empty void. You’ll see a vibrant, lush jungle that shouldn't be there. Polo here. I'm Maya, and this place feels like a glitch in the world map.",
+   "shots": [
+    {
+     "cue": "vibrant",
+     "type": "image",
+     "src": "images/ep20261218r235/1.jpg",
+     "caption": "Waterfalls near the pit",
+     "sub": "Chongqing",
+     "move": "in"
+    },
+    {
+     "cue": "map",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHONGQING REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/gouffre_v_hdr.jpg",
+   "caption": "Inside a massive pit",
+   "sub": "Padirac, France (for scale)",
+   "move": "out",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "How does a rainforest survive in a pit? And what kind of animals are trapped at the bottom of a vertical chasm? To understand that, we have to look at the shape of the pit itself.",
+   "shots": [
+    {
+     "cue": "trapped",
+     "type": "image",
+     "src": "images/ep20261218r235/seasonal_migration_of_the_ch.jpg",
+     "caption": "Rare species sightings",
+     "sub": "South China",
+     "move": "right"
+    },
+    {
+     "cue": "shape",
+     "type": "image",
+     "src": "images/ep20261218r235/xiaozhaitiankeng.jpg",
+     "caption": "Double-nested structure",
+     "sub": "Chongqing",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DOUBLE NEST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/karstterrainusgs.jpg",
+   "caption": "Sinkhole formation diagram",
+   "sub": "USGS",
+   "move": "left",
+   "date": "GEOLOGICAL SCALE",
+   "narration": "The Xiaozhai Tiankeng isn't just one big hole. It’s actually a 'doubly nested' structure, which sounds like something out of a sci-fi movie.",
+   "shots": [
+    {
+     "cue": "nested",
+     "type": "image",
+     "src": "images/ep20261218r235/sinkhole.jpg",
+     "caption": "Two levels of depth",
+     "move": "in",
+     "sub": "Chongqing"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Pit Structure",
+   "sub": "Meters",
+   "items": [
+    {
+     "label": "Upper Bowl",
+     "value": 320.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Lower Bowl",
+     "value": 342.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "GEOLOGICAL SCALE",
+   "narration": "The upper bowl is about 320 meters deep. Then, there’s a sloping ledge—a tiny shelf of soil trapped in the rock—before it drops another 342 meters into the lower bowl.",
+   "shots": [
+    {
+     "cue": "ledge",
+     "type": "image",
+     "src": "images/ep20261218r235/jinfoshan_0216.jpg",
+     "caption": "Limestone ledges",
+     "sub": "South China",
+     "move": "in"
+    },
+    {
+     "cue": "lower",
+     "type": "image",
+     "src": "images/ep20261218r235/gouffre_v_hdr.jpg",
+     "caption": "Deepest sections",
+     "sub": "Vertical walls",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/subsurface_erosion_of_soil_i.jpg",
+   "caption": "How soil moves in karst",
+   "sub": "Erosion process",
+   "move": "out",
+   "fit": "contain",
+   "date": "GEOLOGICAL SCALE",
+   "narration": "This ledge is where the magic happens. Soil gets caught there, allowing plants to take root halfway down a cliff. But where did all that rock go? It didn't just vanish.",
+   "shots": [
+    {
+     "cue": "plants",
+     "type": "image",
+     "src": "images/ep20261218r235/2.jpg",
+     "caption": "Vegetation on cliffs",
+     "sub": "Chongqing",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "vanish",
+     "type": "image",
+     "src": "images/ep20261218r235/source_de_la_loue3_jpg.jpg",
+     "caption": "Water carrying sediment",
+     "sub": "Karst river",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE INVISIBLE ARCHITECT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/puerto_princesa_underground.jpg",
+   "caption": "Underground river system",
+   "sub": "Subterranean flow",
+   "move": "left",
+   "date": "9.5 KM UNDERGROUND",
+   "narration": "To find the architect of this pit, you have to go even deeper. Underneath the floor of the Tiankeng flows a massive underground river. It starts in a fissure gorge and travels about 8.5 kilometers through the dark.",
+   "shots": [
+    {
+     "cue": "8.5",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RIVER PATH"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "River Flow Rate",
+   "sub": "m3/second",
+   "items": [
+    {
+     "label": "Average",
+     "value": 9.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Peak Surge",
+     "value": 174.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "9.5 KM UNDERGROUND",
+   "narration": "This river is powerful. On average, it moves about 9 cubic meters of water every second. But during the rainy season? It can surge to a terrifying 174 cubic meters per second.",
+   "shots": [
+    {
+     "cue": "terrifying",
+     "type": "image",
+     "src": "images/ep20261218r235/alapahariver2002.jpg",
+     "caption": "River disappearing underground",
+     "sub": "Jennings",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/chinch_n_dolina_c1991.jpg",
+   "caption": "Collapse process",
+   "sub": "Limestone chasm",
+   "move": "left",
+   "date": "9.5 KM UNDERGROUND",
+   "narration": "Over millions of years, this water dissolved the limestone, carving out a giant cave called Difeng. Eventually, the roof couldn't hold its own weight anymore. It collapsed, creating the 'Heavenly Pit.'",
+   "shots": [
+    {
+     "cue": "roof",
+     "type": "image",
+     "src": "images/ep20261218r235/december_giant_sinkhole_coll.jpg",
+     "caption": "Sudden cave-in",
+     "sub": "Sinkhole example",
+     "move": "out"
+    },
+    {
+     "cue": "anymore",
+     "type": "image",
+     "src": "images/ep20261218r235/karst_dent_de_crolle_8.jpg",
+     "caption": "The result of collapse",
+     "move": "in",
+     "sub": "Chongqing"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/karst_peaks_and_green_paddy.jpg",
+   "caption": "Humid Karst Environment",
+   "sub": "South China",
+   "move": "in",
+   "date": "9.5 KM UNDERGROUND",
+   "narration": "But when the roof fell, it didn't just leave a scar. It created a sanctuary. Because the pit is so deep, it has its own microclimate—cooler and more humid than the world above.",
+   "shots": [
+    {
+     "cue": "sanctuary",
+     "type": "image",
+     "src": "images/ep20261218r235/xiaoqikong_jpg.jpg",
+     "caption": "Protected ecosystem",
+     "sub": "Guizhou",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN JUNGLE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/jinfoshan_0216.jpg",
+   "caption": "Ancient forest floor",
+   "sub": "Chongqing",
+   "move": "out",
+   "date": "1,285 SPECIES",
+   "narration": "Inside this 662-meter pit, scientists have counted 1,285 species of plants. That includes the ginkgo tree—a living fossil that has survived since the time of the dinosaurs.",
+   "shots": [
+    {
+     "cue": "1,285",
+     "type": "image",
+     "src": "images/ep20261218r235/dead_sea_sinkhole_by_david_s.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "ginkgo",
+     "type": "image",
+     "src": "images/ep20261218r235/reproduced_mural_of_220_cave.jpg",
+     "caption": "Ancient symbols of nature",
+     "sub": "China",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/seasonal_migration_of_the_ch.jpg",
+   "caption": "Rare wildlife records",
+   "sub": "South China",
+   "move": "left",
+   "date": "1,285 SPECIES",
+   "narration": "And the animals? They’re even more surprising. Local people and researchers have spotted clouded leopards prowling the ledges. Imagine a leopard living in a hole deeper than the Empire State Building.",
+   "shots": [
+    {
+     "cue": "leopards",
+     "type": "image",
+     "src": "images/ep20261218r235/reproduced_mural_of_cave_123.jpg",
+     "caption": "Wildlife in ancient art",
+     "sub": "Kizil Caves",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/1.jpg",
+   "caption": "Perfect salamander habitat",
+   "sub": "Laya Waterfall",
+   "move": "right",
+   "date": "1,285 SPECIES",
+   "narration": "They’ve also found the Chinese giant salamander here. These are the world's largest amphibians, and they thrive in the cool, wet environment of the pit floor.",
+   "shots": [
+    {
+     "cue": "salamander",
+     "type": "image",
+     "src": "images/ep20261218r235/source_de_la_loue3_jpg.jpg",
+     "caption": "Cold karst water",
+     "sub": "Underground source",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/xiaozhaidifeng.jpg",
+   "caption": "The sheer walls",
+   "sub": "Chongqing",
+   "move": "left",
+   "date": "1,285 SPECIES",
+   "narration": "But wait. If the walls are vertical and 600 meters high, how did these animals get down there in the first place? The answer lies in the village that gave the pit its name.",
+   "shots": [
+    {
+     "cue": "village",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "XIAOZHAI VILLAGE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LITTLE VILLAGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/square_plot_of_a_green_paddy.jpg",
+   "caption": "Remote village life",
+   "sub": "South China",
+   "move": "right",
+   "date": "ANCIENT TIMES",
+   "narration": "Xiaozhai means 'little village.' It was an abandoned settlement nearby that locals have known about for centuries. To them, this wasn't just a sinkhole—it was a 'Tiankeng,' or Heavenly Pit.",
+   "shots": [
+    {
+     "cue": "abandoned",
+     "type": "image",
+     "src": "images/ep20261218r235/water_reflection_of_karst_mo.jpg",
+     "caption": "Quiet karst landscape",
+     "sub": "Sunset",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/x.jpg",
+   "caption": "Natural Bridge steps",
+   "sub": "Chongqing",
+   "move": "left",
+   "fit": "contain",
+   "date": "ANCIENT TIMES",
+   "narration": "Today, if you want to reach the bottom, you don't have to be a mountain climber. But you do need a lot of stamina. There is a staircase built into the rock with exactly 2,800 steps.",
+   "shots": [
+    {
+     "cue": "2,800",
+     "type": "image",
+     "src": "images/ep20261218r235/carbonate_outcrops_world.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/furongdongfufashisun_jpg.jpg",
+   "caption": "Damp cave environment",
+   "sub": "South China Karst",
+   "move": "right",
+   "date": "ANCIENT TIMES",
+   "narration": "That’s like climbing a 200-story building. As you descend, the temperature drops and the air gets thicker with the smell of wet earth and ancient moss.",
+   "shots": [
+    {
+     "cue": "descend",
+     "type": "image",
+     "src": "images/ep20261218r235/causse_de_sauveterre_doline.jpg",
+     "caption": "Descending into the dark",
+     "move": "in",
+     "sub": "Padirac"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SOUTH CHINA KARST",
+   "date": "ANCIENT TIMES",
+   "narration": "It’s a world apart from the busy streets of Chongqing. But Xiaozhai isn't the only pit in the region. China is actually the sinkhole capital of the world. Why there?",
+   "shots": [
+    {
+     "cue": "capital",
+     "type": "image",
+     "src": "images/ep20261218r235/carbonate_outcrops_world.jpg",
+     "caption": "Global carbonate rock",
+     "sub": "Karst distribution",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAND OF KARST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/karst_dent_de_crolle_8.jpg",
+   "caption": "Surface Karst",
+   "sub": "France",
+   "move": "right",
+   "date": "15 MILLION YEARS",
+   "narration": "The reason for all these holes is a process called Karst. It happens when slightly acidic rainwater eats away at soluble rocks like limestone.",
+   "shots": [
+    {
+     "cue": "acidic",
+     "type": "image",
+     "src": "images/ep20261218r235/limestone_eocene_deposit_at.jpg",
+     "caption": "Soluble limestone rock",
+     "sub": "Dalmatia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/1_li_jiang_guilin_yangshuo_2.jpg",
+   "caption": "Li River Karst",
+   "sub": "Guilin",
+   "move": "left",
+   "date": "15 MILLION YEARS",
+   "narration": "South China has some of the most spectacular karst landscapes on the planet. Think of the Li River or the stone forests you see in travel photos. They are all made of the same dissolving rock.",
+   "shots": [
+    {
+     "cue": "forests",
+     "type": "image",
+     "src": "images/ep20261218r235/87340_li_river_29881879337.jpg",
+     "caption": "Karst peaks",
+     "sub": "China",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/07_imotski_crveno_jezero_1.jpg",
+   "caption": "Scale of the pit",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Chongqing",
+   "date": "15 MILLION YEARS",
+   "narration": "But while most sinkholes are just a few dozen meters wide, the Xiaozhai Tiankeng is a giant among giants. Its total volume is about 119 million cubic meters.",
+   "shots": [
+    {
+     "cue": "119",
+     "type": "image",
+     "src": "images/ep20261218r235/paisatge_c_rstic_2.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/zadar_hr_krupa_canyon_2022_0.jpg",
+   "caption": "Water carving rock",
+   "sub": "Krupa Canyon",
+   "move": "left",
+   "date": "15 MILLION YEARS",
+   "narration": "It’s a reminder that the ground beneath our feet isn't always as solid as we think. Even now, that underground river is still flowing, still dissolving, and still shaping the world below.",
+   "shots": [
+    {
+     "cue": "solid",
+     "type": "image",
+     "src": "images/ep20261218r235/sinkhole.jpg",
+     "caption": "Urban sinkhole collapse",
+     "sub": "Atlanta, USA",
+     "move": "out"
+    },
+    {
+     "cue": "below",
+     "type": "image",
+     "src": "images/ep20261218r235/oman2_056_8479895991.jpg",
+     "caption": "The depths of Xiaozhai",
+     "move": "in",
+     "sub": "Chongqing"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAST FRONTIER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/rubaksa_tufa_plug.jpg",
+   "caption": "Subtropical paradise",
+   "move": "in",
+   "sub": "Guizhou",
+   "date": "TODAY",
+   "narration": "So, why is there a rainforest inside a 662-meter pit? Because the Earth carved a perfect, protected greenhouse that humans couldn't easily reach.",
+   "shots": [
+    {
+     "cue": "greenhouse",
+     "type": "image",
+     "src": "images/ep20261218r235/2.jpg",
+     "caption": "Mist in the pit",
+     "sub": "Chongqing",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/karst_landscape_with_irregul.jpg",
+   "caption": "Unexplored Karst",
+   "sub": "Laos",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "It’s one of the few places where rare animals like the clouded leopard can live undisturbed by the modern world. It makes you wonder what else is hiding in the thousands of other sinkholes across China.",
+   "shots": [
+    {
+     "cue": "thousands",
+     "type": "image",
+     "src": "images/ep20261218r235/hog_wallow_kentucky_aerial_i.jpg",
+     "caption": "Sinkhole field",
+     "sub": "Kentucky, USA",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/kostivere_karst_area.jpg",
+   "caption": "The Heavenly Pit",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Chongqing",
+   "date": "TODAY",
+   "narration": "Would you be brave enough to climb down those 2,800 steps to see it for yourself? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "2,800",
+     "type": "image",
+     "src": "images/ep20261218r235/public_lands_institute_wesle.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RIVER OF SHADOWS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/puerto_princesa_underground.jpg",
+   "caption": "Subterranean river system",
+   "sub": "Underground flow",
+   "move": "out",
+   "date": "1994 EXPLORATION",
+   "narration": "To truly understand how this ecosystem stays so lush, you have to follow the water. This river is a ghost that only appears to the world at the bottom of the pit. It starts miles away in the Tianjin fissure gorge.",
+   "shots": [
+    {
+     "cue": "ghost",
+     "type": "image",
+     "src": "images/ep20261218r235/jpg.jpg",
+     "caption": "Emerging river source",
+     "move": "in",
+     "sub": "Karst spring"
+    },
+    {
+     "cue": "tianjin",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TIANJIN FISSURE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/dead_sea_sinkhole_by_david_s.jpg",
+   "caption": "Mapping the depths",
+   "move": "out",
+   "sub": "1994 Expedition",
+   "date": "1994 EXPLORATION",
+   "narration": "In 1994, the China Caves Project finally mapped its path. They found the river travels about 8.5 kilometers through the dark. Along the way, the ground drops so steeply that the water falls about 364 meters in total height.",
+   "shots": [
+    {
+     "cue": "8.5",
+     "type": "info",
+     "kind": "bars",
+     "title": "River Stats",
+     "sub": "Meters",
+     "items": [
+      {
+       "label": "Length",
+       "value": 8500.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Total Drop",
+       "value": 364.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "dark",
+     "type": "image",
+     "src": "images/ep20261218r235/furongdongfufashisun_jpg.jpg",
+     "caption": "Cave formations",
+     "sub": "Difeng Cave",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/causse_de_sauveterre_doline.jpg",
+   "caption": "Laya Waterfall",
+   "move": "out",
+   "sub": "Chongqing",
+   "date": "1994 EXPLORATION",
+   "narration": "When the river finally leaves the pit’s shadow, it doesn't just trickle out. It bursts from a vertical cliff as a 46-meter-high waterfall into the Migong River. This constant flow is what carved the Difeng Cave in the first place.",
+   "shots": [
+    {
+     "cue": "46",
+     "type": "info",
+     "kind": "compare",
+     "title": "Exit Waterfall",
+     "items": [
+      {
+       "label": "Migong Fall",
+       "value": "46m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "15-Story Bldg",
+       "value": "45m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "carved",
+     "type": "image",
+     "src": "images/ep20261218r235/zadar_hr_krupa_canyon_2022_0.jpg",
+     "caption": "Erosion at work",
+     "sub": "River carving",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/subsurface_erosion_of_soil_i.jpg",
+   "caption": "Underground erosion",
+   "sub": "Karst process",
+   "move": "right",
+   "fit": "contain",
+   "date": "1994 EXPLORATION",
+   "narration": "But the water doesn't just create; it also destroys. And in other parts of the world, this same process is creating massive holes in places you’d never expect. Some of them aren't even natural.",
+   "shots": [
+    {
+     "cue": "natural",
+     "type": "image",
+     "src": "images/ep20261218r235/alapahariver2002.jpg",
+     "caption": "Urban collapse",
+     "move": "out",
+     "sub": "Atlanta, USA"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WINDOWS TO THE DEEP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/december_giant_sinkhole_coll.jpg",
+   "caption": "The Golly Hole",
+   "sub": "Alabama, 1972",
+   "move": "left",
+   "date": "GLOBAL COMPARISON",
+   "narration": "While Xiaozhai is a natural wonder, sinkholes can be a nightmare. In Alabama, a man-made collapse called the 'Golly Hole' opened up in 1972. It’s about 130 meters long and was caused by humans pumping out too much groundwater.",
+   "shots": [
+    {
+     "cue": "130",
+     "type": "image",
+     "src": "images/ep20261218r235/chinch_n_dolina_c1991.jpg",
+     "caption": "Sudden collapse",
+     "sub": "Spain",
+     "move": "out"
+    },
+    {
+     "cue": "groundwater",
+     "type": "image",
+     "src": "images/ep20261218r235/07_imotski_crveno_jezero_1.jpg",
+     "caption": "Water table shifts",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Jennings"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/paisatge_c_rstic_2.jpg",
+   "caption": "Deep water sinkhole",
+   "move": "out",
+   "sub": "Red Lake, Croatia",
+   "date": "GLOBAL COMPARISON",
+   "narration": "In Mexico, the Zacatón cenote is the deepest water-filled sinkhole on Earth. It was shaped by volcanically heated acid. These places are like windows into the Earth’s plumbing, showing us exactly how fragile the ground really is.",
+   "shots": [
+    {
+     "cue": "acid",
+     "type": "image",
+     "src": "images/ep20261218r235/oman2_056_8479895991.jpg",
+     "caption": "Chemical erosion",
+     "move": "out",
+     "sub": "Dead Sea"
+    },
+    {
+     "cue": "plumbing",
+     "type": "image",
+     "src": "images/ep20261218r235/karstterrainusgs.jpg",
+     "caption": "Underground voids",
+     "sub": "USGS Diagram",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/rubaksa_tufa_plug.jpg",
+   "caption": "The protected basin",
+   "move": "out",
+   "sub": "South China",
+   "date": "GLOBAL COMPARISON",
+   "narration": "So, how does the Xiaozhai ecosystem survive? It thrives because the vertical walls act as a shield. The pit traps humidity from the river and keeps the temperature stable, allowing 1,285 species to live in a world that never changes.",
+   "shots": [
+    {
+     "cue": "shield",
+     "type": "image",
+     "src": "images/ep20261218r235/limestone_eocene_deposit_at.jpg",
+     "caption": "Vertical protection",
+     "move": "out",
+     "sub": "662m depth"
+    },
+    {
+     "cue": "stable",
+     "type": "image",
+     "src": "images/ep20261218r235/87340_li_river_29881879337.jpg",
+     "caption": "Ancient microclimate",
+     "move": "out",
+     "sub": "South China Karst"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/kostivere_karst_area.jpg",
+   "caption": "Life in the mist",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Chongqing",
+   "date": "GLOBAL COMPARISON",
+   "narration": "It’s a living time capsule. Without the 'Heavenly Pit,' the clouded leopard and the giant salamander might have vanished from this region long ago. If you found a new sinkhole, would you be the first to go inside?",
+   "shots": [
+    {
+     "cue": "salamander",
+     "type": "image",
+     "src": "images/ep20261218r235/hog_wallow_kentucky_aerial_i.jpg",
+     "caption": "Rare wildlife habitat",
+     "move": "out",
+     "sub": "South China"
+    },
+    {
+     "cue": "inside",
+     "type": "image",
+     "src": "images/ep20261218r235/x.jpg",
+     "caption": "The 2,800 steps",
+     "sub": "Xiaozhai Entrance",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r235/karst_landscape_with_irregul.jpg",
+   "caption": "The abyss awaits",
+   "move": "out",
+   "sub": "Chongqing, China",
+   "date": "GLOBAL COMPARISON",
+   "narration": "Let me know in the comments if you’d brave the 2,800 steps to see the bottom. I'm Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "2,800",
+     "type": "image",
+     "src": "images/ep20261218r235/public_lands_institute_wesle.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  }
+ ]
+}
