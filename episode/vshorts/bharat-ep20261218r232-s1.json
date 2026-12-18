@@ -1,0 +1,41 @@
+{
+ "title": "MOR KA NEELA RANG / ASAL MEIN JHOOTH HAI?",
+ "shortTitle": [
+  "MOR KA NEELA RANG",
+  "ASAL MEIN JHOOTH HAI?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261218r232/peacock_feather_close_up_jpg.jpg",
+   "caption": "Eyespot Close-up",
+   "sub": "Microstructure",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Mor ke pankhon mein neela ya hara koi chemical pigment hota hi nahi hai!",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "narration": "Pankh ke micro fibers suraj ki roshni ko Bragg reflections se todkar alag-alag angles par chamak paida karte hain।",
+   "shots": [],
+   "src": "images/bharat-ep20261218r232/vande_mataram_bankim_chandra.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261218r232/peacock_plumage.jpg",
+   "caption": "Indian Peacock",
+   "sub": "Optical Miracle",
+   "move": "out",
+   "narration": "Bina roshni ke yeh bas pheeke bhure dikhenge! Aise hi anokhe sach jaanne ke liye Polo Hindi dekhiye।",
+   "shots": []
+  }
+ ]
+}

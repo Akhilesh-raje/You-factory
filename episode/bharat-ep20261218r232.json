@@ -1,0 +1,952 @@
+{
+ "title": "1963 Mein MOR Ko Hi Rashtriya Pakshi Kyun Chuna Gaya?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/political_map_of_sovereign_r.jpg",
+   "caption": "Sovereign Republic of India",
+   "sub": "National Boundary",
+   "move": "in",
+   "fit": "contain",
+   "date": "1947-1963",
+   "narration": "15 August 1947 ko aazadi milte hi Tiranga hamara pehla national symbol bana, lekin rashtriya pakshi chunne mein desh ko 16 saal lag gaye! Main hoon Meera, aur Polo Hindi par yeh sach mujhe behad hairan kar gaya.",
+   "shots": [
+    {
+     "cue": "symbol",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/jana_gana_mana_sheet_music.jpg",
+     "caption": "National Anthem Sheet Music",
+     "sub": "Adopted 1950",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peacock_js.jpg",
+     "caption": "Indian Peacock",
+     "sub": "Sultanpur National Park",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/mahatma_gandhi_studio_1931.jpg",
+   "caption": "Era of Independence",
+   "sub": "National Heritage",
+   "move": "right",
+   "fit": "contain",
+   "date": "1947-1963",
+   "narration": "1947 mein Indian rupee ko official tender banaya gaya aur 30 December 1947 ko Satyameva Jayate wala State Emblem apnaya gaya। Constitution lagu hone se theek do din pehle rashtriya gaan chuna gaya।",
+   "shots": [
+    {
+     "cue": "emblem",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/vande_mataram_bankim_chandra.jpg",
+     "caption": "Vande Mataram Record",
+     "sub": "Adopted 1950",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "gaan",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "REPUBLIC OF INDIA",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/pavo_cristafus_common_pea_fo.jpg",
+   "caption": "Pavo Cristatus Study",
+   "sub": "Gould and Elliott",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "1947-1963",
+   "narration": "Lekin jab baat aayi aakash ke prateek ki, toh faisla aasan nahi tha. Aakhir 1963 mein aakar Bharat ne peacock ko apni national bird banaya. Lekin sawal yeh hai... aakhir mor mein aisa kya tha jo baaki pakshiyon mein nahi tha?",
+   "shots": [
+    {
+     "cue": "peacock",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peacock_plumage.jpg",
+     "caption": "Brilliant Plumage Display",
+     "sub": "Sultanpur",
+     "move": "right"
+    },
+    {
+     "cue": "sawal",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peahen_in_front_of_displayin.jpg",
+     "caption": "Courtship Ritual",
+     "sub": "Field Observation",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAMRAJYA AUR SHAHI PEHCHAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Pakistan",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MAURYAN HOMELAND",
+   "era": 1945,
+   "realm": "India",
+   "date": "ANCIENT INDIA",
+   "narration": "Yeh faisla sirf sundarta ka nahi tha, balki 2,000 saal purane itihas ka tha। Bharat ke sabse taakatwar samrajya, Mauryan Empire ke sansthapak Chandragupta Maurya ka bachpan mor palne wale parivar ke beech beeta tha।",
+   "shots": [
+    {
+     "cue": "chandragupta",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/dashavtar_ivory_carving.jpg",
+     "caption": "Ancient Indian Carvings",
+     "sub": "Classical Heritage",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/blue_peacock_safari_park.jpg",
+   "caption": "Vibrant Blue Neck",
+   "sub": "Natural Iridescence",
+   "move": "right",
+   "date": "ANCIENT INDIA",
+   "narration": "Buddhist parampara kehti hai ki unke poorvaj jis ilaqe mein base, wahan mor yaani Pali bhasha mein mora ki bharmar thi। Isi wajah se unhein 'Moriya' kaha gaya, yaani moron ki jagah ke log! Unke shahar Moriya-nagara ki eentein tak mor ki gardan jaise chamakdar rang ki thi।",
+   "shots": [
+    {
+     "cue": "moriya",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/golingeswara_temple_complex.jpg",
+     "caption": "Ancient Temple Sculpture",
+     "sub": "Andhra Pradesh",
+     "move": "in"
+    },
+    {
+     "cue": "gardan",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal",
+      "Bhutan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MORIYA TERRITORY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/khairullah_emperor_shah_alam.jpg",
+   "caption": "Mughal Imperial Splendour",
+   "sub": "Delhi Art",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "ANCIENT INDIA",
+   "narration": "Nanda aur Seleucid samrajyon ko harane ke baad bhi Maurya vansh ka shahi nishan mor hi bana raha। Jab tak ki Samrat Ashoka ne use badalkar sher nahi kar diya! Sadiyon baad Mughal daur mein bhi shahi takht ko Peacock Throne ya Takht-e-Taus kaha gaya।",
+   "shots": [
+    {
+     "cue": "ashoka",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/red_fort_dsc_0468.jpg",
+     "caption": "Imperial Seat of Power",
+     "sub": "Delhi Monument",
+     "move": "right"
+    },
+    {
+     "cue": "throne",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/mansur_9.jpg",
+     "caption": "Peacock by Ustad Mansur",
+     "sub": "17th Century Mughal Art",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AASTHA, YUDDH AUR SIKANDAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/murugan_by_raja_ravi_varma.jpg",
+   "caption": "Kartikeya on Peacock Mount",
+   "sub": "Raja Ravi Varma",
+   "move": "left",
+   "fit": "contain",
+   "date": "CLASSICAL ERA",
+   "narration": "Dharmik drishti se dekhein toh mor ka sthan anokha hai। Yuddh ke devta Kartikeya ne jab asur Surapadman ko beech se do tukdon mein kaat diya, toh uske parakram ka aadar karte hue unhone ek hisse ko mor banakar apna vahana banaya, aur doosre ko apne jhande par murga banaya।",
+   "shots": [
+    {
+     "cue": "surapadman",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/dashawamedha_ghat_in_varanas.jpg",
+     "caption": "Ancient Sacred Sites",
+     "sub": "Varanasi Ganges",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/india_bengal_mughal_18th_cen.jpg",
+   "caption": "Krishna with Peacock Feather",
+   "sub": "18th Century Art",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "CLASSICAL ERA",
+   "narration": "Jab mor apne pankh poore gol aakar mein phailata hai, toh use Omkara ka roop mana jata hai। Bhagwan Krishna ke mukut par bhi mor pankh sajta hai, aur yoddha devi Kaumari tatha Tantrik devi Tvarita ke sath bhi mor judaa hai।",
+   "shots": [
+    {
+     "cue": "pankh",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peacock_feather_close_up_jpg.jpg",
+     "caption": "Detailed Eyespot Structure",
+     "sub": "Microscopic View",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "kaumari",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/embroidery_artefact_crafts_m.jpg",
+     "caption": "Traditional Peacock Motif",
+     "sub": "Crafts Museum Delhi",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Greece",
+    "Turkey",
+    "Iran",
+    "India"
+   ],
+   "highlight": [
+    "Greece",
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ALEXANDER'S MARCH TO INDIA",
+   "date": "CLASSICAL ERA",
+   "narration": "Lekin yeh aadar sirf Bharat tak seemit nahi tha। Jab 326 BCE ke aaspas Alexander yaani Sikandar Bharat aaya, toh yahan ke vishal moron ko dekhkar itna dang reh gaya ki usne kisi bhi mor ko maarne par seedhe maut ki saza tay kar di thi!",
+   "shots": [
+    {
+     "cue": "sikandar",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peacock_walking.jpg",
+     "caption": "Indian Peacock Striding",
+     "sub": "Free-Range Peafowl",
+     "move": "right"
+    },
+    {
+     "cue": "saza",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/bowl_with_peacock_motif_ca_1.jpg",
+     "caption": "Ancient Peacock Motif Bowl",
+     "sub": "Ceramic Art 1200",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/the_annunciation_with_saint.jpg",
+   "caption": "Renaissance Symbolism",
+   "sub": "European Art 1486",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "CLASSICAL ERA",
+   "narration": "Greek daashanik Aristotle ne isey 'Persian bird' kaha, kyunki unke devta Hera ke rath ko mor hi kheenchte the। Prachin Greece aur Rome mein logon ka vishwas tha ki mor ka maans marne ke baad sadta nahi hai, isliye yeh amarta ka prateek ban gaya।",
+   "shots": [
+    {
+     "cue": "aristotle",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Greece",
+      "Egypt"
+     ],
+     "highlight": [
+      "Greece"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT MEDITERRANEAN"
+    },
+    {
+     "cue": "sadta",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/pauw_rp_p_2003_219.jpg",
+     "caption": "Classic European Print",
+     "sub": "Rijksmuseum Archive",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RANG JO ASAL MEIN HAIN HI NAHI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/peacock_plumage.jpg",
+   "caption": "Structural Iridescence",
+   "sub": "Optical Phenomenon",
+   "move": "in",
+   "date": "OPTICS & BIOLOGY",
+   "narration": "Par ab aati hai science ki sabse hairan karne wali baat। Mor ke pankhon mein neela ya hara rang ka koi chemical pigment hota hi nahi hai! Haan, aapne theek suna... yeh rang sirf ek optical illusion yaani drishti ka dhokha hai।",
+   "shots": [
+    {
+     "cue": "pigment",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peacock_feather_close_up_jpg.jpg",
+     "caption": "Barbules Microstructure",
+     "sub": "Bragg Reflection",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/peafowl_at_the_taipei_zoo.jpg",
+   "caption": "Green Peafowl Plumage",
+   "sub": "Angle Dependent Sheen",
+   "move": "out",
+   "date": "OPTICS & BIOLOGY",
+   "narration": "Pankh ke reshon yaani barbules par aisi microscopic nanostructures hoti hain jo sunlight ko Bragg reflections ke zariye todti hain। Jaise hi dekhne ka angle badalta hai, Fabry-Pérot interference ki wajah se rang badal jaate hain! Suraj ki roshni ke bina yeh sirf pheeke bhure dikhenge।",
+   "shots": [
+    {
+     "cue": "bragg",
+     "type": "info",
+     "kind": "compare",
+     "title": "Colour Mechanism",
+     "items": [
+      {
+       "label": "Chemical Pigment",
+       "value": "Zero Blue/Green",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Nanostructure",
+       "value": "Light Interference",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "angle",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peahen_in_front_of_displayin.jpg",
+     "caption": "90 Degree Mating Angle",
+     "sub": "Field Study",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/peahen_at_the_zoo.jpg",
+   "caption": "Female Peahen Observing",
+   "sub": "Cryptic Colours",
+   "move": "left",
+   "date": "OPTICS & BIOLOGY",
+   "narration": "Mating ke dauran mor seedhe suraj ke angle se kareeb 45 degree ghoomkar pankh phailata hai, taaki female yaani peahen ko 90 degree par sabse chamakdar rang dikhein। Aur yeh vishal pankh uski poonch nahi hain, balki upper tail coverts hain jo asli poonch ke upar ugte hain।",
+   "shots": [
+    {
+     "cue": "peahen",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peacockinthewoods.jpg",
+     "caption": "Upper Tail Coverts Fan",
+     "sub": "Thayer 1907",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "coverts",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peafowlbaburnama.jpg",
+     "caption": "Baburnama Wildlife Study",
+     "sub": "Mughal Miniature",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MAUT KA KHATRA AUR DARWIN KI PAHELI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/adult_male_royal_bengal_tige.jpg",
+   "caption": "Apex Forest Predator",
+   "sub": "Kanha National Park",
+   "move": "in",
+   "date": "EVOLUTION",
+   "narration": "Lekin itne bade pankh toh mor ke liye aafat hone chahiye the! Shikari aasani se dekh sakte hain aur bhaagna bhi mushkil ho jata hai। Charles Darwin ne kaha tha ki female hamesha sabse sundar male ko chunti hai, jise sexual selection kehte hain।",
+   "shots": [
+    {
+     "cue": "darwin",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/pavo_cristafus_common_pea_fo.jpg",
+     "caption": "Evolutionary Display",
+     "sub": "Naturalist Record",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/peacock_flying.jpg",
+   "caption": "Heavy Winged Flight",
+   "sub": "Tamil Nadu Rice Fields",
+   "move": "out",
+   "date": "EVOLUTION",
+   "narration": "Lekin Amotz Zahavi ne 'Handicap Principle' samjhaya। Unka kehna tha ki itne bhari aur chamakdar pankhon ka bhojh utha kar bhi jo mor zinda bacha reh gaya, wahi sabse takatwar aur fittest male hai! Yaani yeh pankh uski taakat ka sabut hain।",
+   "shots": [
+    {
+     "cue": "zahavi",
+     "type": "info",
+     "kind": "bars",
+     "title": "Peafowl Species Worldwide",
+     "sub": "count by genus",
+     "items": [
+      {
+       "label": "Indian Peafowl",
+       "value": 1.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Green Peafowl",
+       "value": 1.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Congo Peafowl",
+       "value": 1.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "bhojh",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/black_shouldered_indian_peaf.jpg",
+     "caption": "Genetic Plumage Variant",
+     "sub": "Naturalis Archive",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan",
+    "India"
+   ],
+   "highlight": [
+    "United Kingdom",
+    "Japan"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SCIENTIFIC STUDY SITES",
+   "date": "EVOLUTION",
+   "narration": "Marion Petrie ne England ke Whipsnade park mein jab mor ke pankhon se aankhon jaise nishan kaat diye, toh peahens ne unhein chuna band kar diya! Unke bachhon ka vajan zyada tha. Halanki Japan mein Takahashi ki 7 saal lambi research ne is par sawal bhi uthaye the.",
+   "shots": [
+    {
+     "cue": "whipsnade",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/eggs_of_peafowl_at_aravath_k.jpg",
+     "caption": "Peafowl Eggs in Kerala",
+     "sub": "Wild Nesting Record",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "vajan",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/baby_peacock_18131813108.jpg",
+     "caption": "Peachick Hatchling",
+     "sub": "Communal Incubator",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FAISLA 1963: ASLI RASHTRIYA PRATEEK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China",
+    "India",
+    "Nepal"
+   ],
+   "highlight": [
+    "India",
+    "China"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FOSSIL DISPERSAL ROUTE",
+   "date": "1963 ONWARDS",
+   "narration": "Ab sochiye, 1963 mein jab yeh chuna gaya, toh ek aisa pakshi tha jiska fossil record kareeb 13.6 million saal purana tha, jo Miocene daur ke Himalaya aur Gansu tak faila hua tha.",
+   "shots": [
+    {
+     "cue": "fossil",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/the_great_banyan_tree.jpg",
+     "caption": "Ancient Indian Forests",
+     "sub": "Botanical Heritage",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/12_the_mystical_king_cobra_a.jpg",
+   "caption": "Serpent Predator Prey",
+   "sub": "Indian Wildlife",
+   "move": "out",
+   "date": "1963 ONWARDS",
+   "narration": "Mor sirf sundar nahi, balki nidar shikari bhi hai। Zameen par ghosla banakar pedon par raat bitane wala yeh pakshi deemak, kide aur yahan tak ki zaharile saanpon tak ko maar kar khaa jata hai। Bharat ke gaon-dehat mein kisan isey fasal aur ghar ka rakshak maante the।",
+   "shots": [
+    {
+     "cue": "saanpon",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peacock_walking.jpg",
+     "caption": "Ground Foraging Peafowl",
+     "sub": "Omnivorous Diet",
+     "move": "right"
+    },
+    {
+     "cue": "rakshak",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/map_of_indian_handlooms_1985.jpg",
+     "caption": "Rural Indian Textiles",
+     "sub": "National Heritage",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/political_map_of_sovereign_r.jpg",
+   "caption": "Republic of India",
+   "sub": "All Indian States",
+   "move": "left",
+   "fit": "contain",
+   "date": "1963 ONWARDS",
+   "narration": "Toh faisla bilkul saaf tha। Ek aisa jeev jo kashmir se kanyakumari tak har kisan pehchanta ho, jiska zikr Mauryan samrajya se lekar geeta tak ho, aur jo Bharat ke aam logon se sidha juda ho—mor se behtar vikalp koi ho hi nahi sakta tha।",
+   "shots": [
+    {
+     "cue": "kisan",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/paon_blanc_mad_re_2008.jpg",
+     "caption": "The National Bird of India",
+     "move": "in",
+     "sub": "Adopted 1963"
+    },
+    {
+     "cue": "vikalp",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/kesi_roundel_with_five_clawe.jpg",
+     "caption": "Peacock Feather Threadwork",
+     "sub": "Royal Textile Art",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/nelumno_nucifera_open_flower.jpg",
+   "caption": "Nature's Optical Wonder",
+   "move": "in",
+   "sub": "Polo Hindi",
+   "date": "1963 ONWARDS",
+   "narration": "Kese laga aapko 1963 ka yeh faisla? Kya aapko pata tha ki mor ke pankhon mein koi rang ka pigment hota hi nahi? Niche comments mein zaroor bataiye। Main hoon Meera, yeh tha Polo Hindi - roz ek nayi kahani ke liye subscribe kijiye, aur milte hain agle video mein।",
+   "shots": [
+    {
+     "cue": "pigment",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/paon_blanc_mad_re_2008.jpg",
+     "caption": "Leucistic White Peacock",
+     "sub": "Genetic Pigment Loss",
+     "move": "left"
+    },
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peacock_js.jpg",
+     "caption": "Pride of India",
+     "sub": "National Symbol",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DUNIYA BHAR KA AJOOBA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/caucasian_albanian_stone_aze.jpg",
+   "caption": "Ancient Sacred Carving",
+   "sub": "Near East Heritage",
+   "move": "right",
+   "date": "GLOBAL CULTURES",
+   "narration": "Lekin kya aap jante hain ki Bharat ke bahar mor ko kis nazar se dekha gaya? Middle East ke Yazidi dharam mein mor ko Tawûsî Melek yaani Peacock Angel mana jata hai। Unki maanyata ke mutabiq, bhagwan ne duniya banane se pehle saat divya farishte banaye the, aur Tawûsî Melek unke sabse bade neta the।",
+   "shots": [
+    {
+     "cue": "tawûsî",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/abramishvili1_jpg.jpg",
+     "caption": "Peacock Angel Motifs",
+     "sub": "Sacred Symbolism",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "farishte",
+     "type": "map",
+     "focus": [
+      "Iraq",
+      "Syria",
+      "Turkey",
+      "Iran"
+     ],
+     "highlight": [
+      "Iraq"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LALISH REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/bowl_with_peacock_motif_ca_1.jpg",
+   "caption": "Peacock Ceramic Art",
+   "sub": "Historic Artifact",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "GLOBAL CULTURES",
+   "narration": "Yazidi log mor ko suraj ki kiranon aur kudrat ke alag-alag rangon ka roop maante hain। Wahan mor ka shikar karna ya use bura bhala kehna tak sakht mana hai! Lalish ke pavitra mandiron par aaj bhi mor ke chitra bane hain। Lekin Europe mein mor ke sath bilkul ulta hua।",
+   "shots": [
+    {
+     "cue": "lalish",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/pauw_rp_p_2003_219.jpg",
+     "caption": "Historic European Print",
+     "sub": "Rijksmuseum Archive",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "europe",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Greece"
+     ],
+     "highlight": [
+      "Italy"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ROMAN EMPIRE",
+     "era": 100,
+     "realm": "Roman Empire",
+     "date": "100 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/peafowlbaburnama.jpg",
+   "caption": "Feast and Wildlife Study",
+   "sub": "Historical Archive",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "GLOBAL CULTURES",
+   "narration": "Ancient Rome mein 35 BCE ke aaspas shahi ameeron ne mor ko ek mehenga pakwan bana diya! Shayar Horace ne unka mazaak udate hue likha ki mor ka swaad toh aam murge jaisa hi hota hai। Medieval daur ke shahi bhoj mein mor ko bina pankh tode paka kar dulhan ke samne sajaya jata tha।",
+   "shots": [
+    {
+     "cue": "horace",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/the_annunciation_with_saint.jpg",
+     "caption": "Renaissance Peacock Detail",
+     "sub": "15th Century Art",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "pankh",
+     "type": "info",
+     "kind": "compare",
+     "title": "Historical Peafowl Regard",
+     "items": [
+      {
+       "label": "Rome/Europe",
+       "value": "Luxury Banquet Food",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "India/Yazidi",
+       "value": "Sacred & Protected",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/peafowl_at_the_taipei_zoo.jpg",
+   "caption": "Leucistic White Peafowl",
+   "move": "out",
+   "sub": "Neural Crest Defect",
+   "date": "GLOBAL CULTURES",
+   "narration": "Aur science mein mor ka ek aur chamatkar dekhiye। Kabhi-kabhi budhi peahen ke sharir mein estrogen kam hone par woh achanak nar mor jaise chamakdar pankh uga leti hai aur nar jaisi aawazein nikalne lagti hai! Kuch mor poori tarah safed hote hain, jo albino nahi balki leucism naam ke genetic badlav ki wajah se hote hain।",
+   "shots": [
+    {
+     "cue": "pankh",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peahen_at_the_zoo.jpg",
+     "caption": "Peahen Normal Plumage",
+     "sub": "Zoo Study",
+     "move": "left"
+    },
+    {
+     "cue": "genetic",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/black_shouldered_indian_peaf.jpg",
+     "caption": "Melanistic Black Wing Mutation",
+     "sub": "Darwin Study Specimen",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PEHCHAN KA ASLI FAISLA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Global Peafowl Distribution",
+   "sub": "Species count by region",
+   "items": [
+    {
+     "label": "Indian Blue",
+     "value": 1.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Green Asian",
+     "value": 1.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Congo African",
+     "value": 1.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1963 LEGACY",
+   "narration": "Toh ab aate hain hamare mool sawal par: 1963 mein aakhir mor hi Bharat ka Rashtriya Pakshi kyun bana? Duniya mein peafowl ki teen prajatiyan hain—Southeast Asia ka green peafowl, Congo basin ka peafowl, aur hamara Indian blue peafowl। Bharat ko ek aisa prateek chahiye tha jo sirf hamari dharti ki mitti se juda ho।",
+   "shots": [
+    {
+     "cue": "green",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/nelumno_nucifera_open_flower.jpg",
+     "caption": "Green Peafowl Pavo Muticus",
+     "move": "out",
+     "sub": "Southeast Asia"
+    },
+    {
+     "cue": "blue",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/blue_peacock_safari_park.jpg",
+     "caption": "Indian Peafowl Pavo Cristatus",
+     "sub": "Native Subcontinent",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/jana_gana_mana_sheet_music.jpg",
+   "caption": "National Symbols Legacy",
+   "sub": "New Delhi Archive",
+   "move": "out",
+   "fit": "contain",
+   "date": "1963 LEGACY",
+   "narration": "Mor ki sabse badi khoobi yeh thi. 1947 mein aazadi ke jhande se lekar October 2012 mein chune gaye national microbe Lactobacillus delbrueckii tak, Bharat ke official national symbols designate kiye gaye the.",
+   "shots": [
+    {
+     "cue": "october",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/caucasian_albanian_stone_aze.jpg",
+     "caption": "Sacred National Lotus",
+     "move": "out",
+     "sub": "Flora of India"
+    },
+    {
+     "cue": "bharat",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/kesi_roundel_with_five_clawe.jpg",
+     "caption": "Peacock Feather Craft",
+     "sub": "Historic Heritage",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/12_the_mystical_king_cobra_a.jpg",
+   "caption": "Serpent and Predator Balance",
+   "sub": "Wild Habitat",
+   "move": "left",
+   "date": "1963 LEGACY",
+   "narration": "Mor sirf shahi mehlon ki sundarta nahi tha, balki Indian peafowl small snakes aur insects khate hain. Uske pankhon ki nanostructure aur uski aawaz thi. Isi aitihasik, dharmik aur kudrati vishal virasat ne mor ko 1963 mein rashtriya pakshi banaya.",
+   "shots": [
+    {
+     "cue": "nanostructure",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peacockinthewoods.jpg",
+     "caption": "Natural Wild Splendour",
+     "sub": "Abbott Thayer 1907",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "1963",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/peacock_flying.jpg",
+     "caption": "Majestic Flight of Peacock",
+     "sub": "Tamil Nadu Farmland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261218r232/the_great_banyan_tree.jpg",
+   "caption": "Living Heritage of India",
+   "sub": "Botanical Garden",
+   "move": "in",
+   "date": "1963 LEGACY",
+   "narration": "Toh yeh thi 1963 ke us aitihasik faisle ki poori kahani। Kya aapke hisab se 1963 mein mor ke alawa kisi aur pakshi ko rashtriya pakshi banna chahiye tha? Apni raye comments mein zaroor batayein! Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "pakshi",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/khairullah_emperor_shah_alam.jpg",
+     "caption": "Mughal Avian Heritage",
+     "sub": "Imperial Delhi Art",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "subscribe",
+     "type": "image",
+     "src": "images/bharat-ep20261218r232/dashavtar_ivory_carving.jpg",
+     "caption": "Timeless Art of India",
+     "sub": "National Museum",
+     "move": "out"
+    }
+   ]
+  }
+ ]
+}
