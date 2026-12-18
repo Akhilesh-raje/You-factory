@@ -1,0 +1,53 @@
+{
+ "title": "सांगई हिरण / जो सिर्फ यहीं मिलता है",
+ "shortTitle": [
+  "सांगई हिरण",
+  "जो सिर्फ यहीं मिलता है"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261218r222/cervus_eldii4.jpg",
+   "caption": "सांगई हिरण",
+   "sub": "मणिपुर",
+   "move": "in",
+   "narration": "यह दुर्लभ सांगई हिरण दुनिया में सिर्फ मणिपुर में पाया जाता है!",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261218r222/lost_identity_keibul_lamjao.jpg",
+   "caption": "प्राकृतिक वास",
+   "sub": "केइबुल लामजाओ",
+   "move": "left",
+   "narration": "यह तैरते हुए नेशनल पार्क के फमदी पर ही रहता है।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "era": 1945,
+   "realm": "India",
+   "date": "1945 CE",
+   "narration": "पूरी वीडियो देखने के लिए Polo Hindi सब्सक्राइब करें!",
+   "shots": [],
+   "bg": "images/bharat-ep20261218r222/manipuri_people_playing_pung.jpg"
+  }
+ ]
+}

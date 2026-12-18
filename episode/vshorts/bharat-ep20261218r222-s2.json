@@ -1,0 +1,53 @@
+{
+ "title": "दुनिया का इकलौता / तैरता हुआ नेशनल पार्क",
+ "shortTitle": [
+  "दुनिया का इकलौता",
+  "तैरता हुआ नेशनल पार्क"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261218r222/keibul_lamjao_nat_park_banne.jpg",
+   "caption": "केइबुल लामजाओ",
+   "sub": "मणिपुर",
+   "move": "in",
+   "narration": "दुनिया का इकलौता तैरता हुआ नेशनल पार्क भारत में है!",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261218r222/lost_identity_keibul_lamjao.jpg",
+   "caption": "तैरता पार्क",
+   "sub": "लोकतक",
+   "move": "left",
+   "narration": "केइबुल लामजाओ नाम का यह पार्क लोकतक झील के तैरते फमदी पर बना है।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "era": 1945,
+   "realm": "India",
+   "date": "1945 CE",
+   "narration": "पूरी कहानी के लिए Polo Hindi चैनल पर जाएं!",
+   "shots": [],
+   "bg": "images/bharat-ep20261218r222/manipuri_people_playing_pung.jpg"
+  }
+ ]
+}
