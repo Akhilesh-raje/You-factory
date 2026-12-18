@@ -1,0 +1,62 @@
+{
+ "title": "HOW TITO FROZE / A 1699 BORDER",
+ "shortTitle": [
+  "HOW TITO FROZE",
+  "A 1699 BORDER"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261218r225/map_of_the_balkan_states_sho.jpg",
+   "caption": "Kingdom of Yugoslavia",
+   "sub": "Banovina boundaries",
+   "move": "in",
+   "narration": "During Yugoslavia's royal era, Bosnia's historical coastal border was wiped off the map twice.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261218r225/bosnia_and_herzegovina_divis.jpg",
+   "caption": "Yugoslav republics",
+   "sub": "Federal mapping",
+   "move": "left",
+   "fit": "contain",
+   "narration": "Josip Broz Tito's federal Yugoslavia was founded on the principle of establishing the federative republics in their borders of 1878, respected by the Đilas commission in 1945.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261218r225/neum02465_jpg.jpg",
+   "caption": "Neum today",
+   "sub": "Independent coast",
+   "move": "out",
+   "narration": "Because the Neum enclave is now part of independent Bosnia and Herzegovina following the breakup of Yugoslavia, it is the country's only access to the Adriatic Sea.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Bosnia and Herz.",
+    "Croatia",
+    "Montenegro"
+   ],
+   "highlight": [
+    "Bosnia and Herz."
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "MODERN BOSNIA",
+   "narration": "Explore the full story behind world borders on Polo.",
+   "shots": [],
+   "bg": "images/ep20261218r225/map_of_the_balkan_states_sho.jpg"
+  }
+ ]
+}

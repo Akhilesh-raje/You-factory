@@ -1,0 +1,57 @@
+{
+ "title": "A 420-MILLION-EURO / BORDER BYPASS",
+ "shortTitle": [
+  "A 420-MILLION-EURO",
+  "BORDER BYPASS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261218r225/bih_coast_guard.jpg",
+   "caption": "Border checkpoints",
+   "sub": "Neum corridor",
+   "move": "in",
+   "narration": "For decades, driving to Dubrovnik meant crossing two international borders through Bosnia within twelve miles.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261218r225/neum02450_jpg.jpg",
+   "caption": "Highway traffic",
+   "sub": "Adriatic highway E65",
+   "move": "left",
+   "narration": "When Croatia was admitted to the European Union in 2013, the border crossings in the Neum region became governed as external borders of the EU, avoiding negotiating long, costly queues at Neum.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "narration": "So Croatia spent four hundred and twenty million euros on the Pelješac Bridge, bypassing Neum completely by sea.",
+   "shots": [],
+   "src": "images/ep20261218r225/map_of_the_balkan_states_sho.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Croatia",
+    "Bosnia and Herz."
+   ],
+   "highlight": [
+    "Croatia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "PELJEŠAC BYPASS",
+   "narration": "Catch the full geopolitical map breakdown on Polo.",
+   "shots": [],
+   "bg": "images/ep20261218r225/neum_adriatic_sea_bosnia_and.jpg"
+  }
+ ]
+}

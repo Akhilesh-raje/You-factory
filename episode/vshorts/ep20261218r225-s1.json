@@ -1,0 +1,62 @@
+{
+ "title": "WHY DOES BOSNIA / HAVE A COASTLINE?",
+ "shortTitle": [
+  "WHY DOES BOSNIA",
+  "HAVE A COASTLINE?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261218r225/neum_bosnia_herzegovina.jpg",
+   "caption": "Neum coastal strip",
+   "sub": "Bosnia and Herzegovina",
+   "move": "in",
+   "narration": "Bosnia touches the sea for just twenty kilometers, splitting Croatia in two. Why?",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261218r225/dubrovnik_in_1667_cropped.jpg",
+   "caption": "Republic of Ragusa",
+   "sub": "Modern Dubrovnik",
+   "move": "left",
+   "narration": "In 1699, the merchant Republic of Ragusa feared a land invasion from Venice.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261218r225/treaty_of_karlowitz.jpg",
+   "caption": "Treaty of Karlowitz",
+   "sub": "1699 agreement",
+   "move": "out",
+   "fit": "contain",
+   "narration": "So Ragusa gave Neum directly to the Ottoman Empire as a human shield.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Bosnia and Herz.",
+    "Croatia",
+    "Montenegro"
+   ],
+   "highlight": [
+    "Bosnia and Herz."
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "BUFFER ZONE",
+   "narration": "Venice could not attack Ragusa without invading the Sultan! Watch the full story on Polo.",
+   "shots": [],
+   "bg": "images/ep20261218r225/map_of_the_balkan_states_sho.jpg"
+  }
+ ]
+}

@@ -1,0 +1,945 @@
+{
+ "title": "Why Does BOSNIA Have a 20-Kilometer Coastline?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/neum_bosnia_herzegovina.jpg",
+   "caption": "Neum coastal strip",
+   "sub": "Herzegovina-Neretva",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Bosnia and Herzegovina has a coastline, but it stretches for only twenty kilometers. I'm Maya, welcome to Polo—and this tiny coastal corridor genuinely blew my mind. It slices right through neighboring Croatia, cutting off the city of Dubrovnik from the rest of the Croatian mainland.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Bosnia and Herz.",
+      "Croatia",
+      "Montenegro"
+     ],
+     "highlight": [
+      "Bosnia and Herz."
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "20-KILOMETER COASTLINE"
+    },
+    {
+     "cue": "dubrovnik",
+     "type": "image",
+     "src": "images/ep20261218r225/historical_map_of_dalmatia_a.jpg",
+     "caption": "Dalmatian coastline",
+     "sub": "Adriatic Sea",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/neum_adriatic_sea_bosnia_and.jpg",
+   "caption": "Neum on the Adriatic",
+   "sub": "Bosnia and Herzegovina",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "If you drive down the coastal highway toward Dubrovnik, you hit two international borders within twelve miles. European route E65 or Adriatic Highway has two border crossing checkpoints with Croatia in the Neum region, Neum 1 and Neum 2. Why does an entire nation touch the sea at only one single town?",
+   "shots": [
+    {
+     "cue": "checkpoint",
+     "type": "image",
+     "src": "images/ep20261218r225/bih_coast_guard.jpg",
+     "caption": "Border police patrol",
+     "sub": "Neum border strip",
+     "move": "in"
+    },
+    {
+     "cue": "town",
+     "type": "image",
+     "src": "images/ep20261218r225/neum02450_jpg.jpg",
+     "caption": "Town of Neum",
+     "sub": "Only coastal settlement",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/r0000460_neum.jpg",
+   "caption": "Bay of Neum",
+   "sub": "Adriatic waters",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "The town of Neum has just over three thousand residents, packed beneath steep hills on a sheltered bay. It is enclosed by the Klek peninsula and shaded by the larger Pelješac peninsula. But this strange border was not created during the violent breakup of Yugoslavia—the answer is far older.",
+   "shots": [
+    {
+     "cue": "klek",
+     "type": "image",
+     "src": "images/ep20261218r225/feral_beach_on_the_souther_s.jpg",
+     "caption": "Klek Peninsula coast",
+     "sub": "Southern Neum",
+     "move": "right"
+    },
+    {
+     "cue": "breakup",
+     "type": "map",
+     "focus": [
+      "Bosnia and Herz.",
+      "Croatia",
+      "Serbia",
+      "Montenegro"
+     ],
+     "highlight": [
+      "Bosnia and Herz.",
+      "Croatia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BALKAN BORDERS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/dubrovnik_in_1667_cropped.jpg",
+   "caption": "City of Ragusa",
+   "sub": "Dubrovnik before 1667",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "To understand how Bosnia ended up with this tiny sliver of salt water, you have to rewind over three centuries. You have to meet an aristocratic merchant republic terrified of its bitter rival. And its desperate move shocked the entire Mediterranean.",
+   "shots": [
+    {
+     "cue": "three",
+     "type": "map",
+     "focus": [
+      "Croatia",
+      "Bosnia and Herz.",
+      "Italy"
+     ],
+     "highlight": [
+      "Croatia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTHERN DALMATIA",
+     "era": 1700,
+     "realm": "Ottoman Empire",
+     "date": "1700 CE"
+    },
+    {
+     "cue": "rival",
+     "type": "image",
+     "src": "images/ep20261218r225/khm_wien_a_141_ceremonial_sw.jpg",
+     "caption": "Sword of the Rector",
+     "sub": "Republic of Ragusa",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A REPUBLIC TRAPPED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/territory_of_the_republic_of.jpg",
+   "caption": "Republic of Ragusa",
+   "sub": "18th-century territory",
+   "move": "in",
+   "date": "14TH–17TH CENTURY",
+   "narration": "From 1358 to 1808, Dubrovnik served as the heart of the maritime, aristocratic Republic of Ragusa. It was a fiercely independent city-state of about thirty thousand people, with five thousand living inside massive stone fortifications. Their bold Latin inscription proudly stated that freedom surpasses all worldly treasures.",
+   "shots": [
+    {
+     "cue": "five",
+     "type": "image",
+     "src": "images/ep20261218r225/dubrovnik_in_1667_cropped.jpg",
+     "caption": "Ragusa city walls",
+     "sub": "Dubrovnik archive",
+     "move": "left"
+    },
+    {
+     "cue": "motto",
+     "type": "image",
+     "src": "images/ep20261218r225/khm_wien_a_141_ceremonial_sw.jpg",
+     "caption": "Ceremonial state sword",
+     "sub": "Gift of King Matthias I",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/isole_che_son_da_venetia_nel.jpg",
+   "caption": "Venetian naval charts",
+   "sub": "Dalmatian waters",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "14TH–17TH CENTURY",
+   "narration": "Ragusa reached its commercial peak through maritime trade, but it faced a deadly predator: the Republic of Venice. Venice dominated Dalmatia and viewed Ragusa as an irritating competitor that needed to be swallowed whole. Whenever Venetian fleets sailed close, Ragusa looked inland for protection.",
+   "shots": [
+    {
+     "cue": "predator",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Croatia",
+      "Slovenia"
+     ],
+     "highlight": [
+      "Italy",
+      "Croatia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VENETIAN REACH"
+    },
+    {
+     "cue": "inland",
+     "type": "image",
+     "src": "images/ep20261218r225/historical_map_of_dalmatia_a.jpg",
+     "caption": "Dalmatia and Bosnia",
+     "sub": "Historical boundary map",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/central_europe_1683.jpg",
+   "caption": "Europe during Turkish wars",
+   "sub": "Late 17th century",
+   "move": "out",
+   "date": "14TH–17TH CENTURY",
+   "narration": "The danger peaked in the late seventeenth century during the Great Turkish War. Venice seized large stretches of territory across Dalmatia, pushing closer and closer to Ragusa's borders. If Venice took the surrounding hills, Ragusa would be encircled and destroyed by land. The Senate of Ragusa needed a radical shield.",
+   "shots": [
+    {
+     "cue": "dalmatia",
+     "type": "map",
+     "focus": [
+      "Croatia",
+      "Bosnia and Herz.",
+      "Montenegro"
+     ],
+     "highlight": [
+      "Croatia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VENETIAN ADVANCE"
+    },
+    {
+     "cue": "shield",
+     "type": "image",
+     "src": "images/ep20261218r225/hutovo_trosky.jpg",
+     "caption": "Hutovo fortress ruins",
+     "sub": "Inland borderlands",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/ottomannorth.jpg",
+   "caption": "Ottoman frontier map",
+   "sub": "17th-century boundary",
+   "move": "left",
+   "old": true,
+   "date": "14TH–17TH CENTURY",
+   "narration": "Instead of building larger armies they could not afford, the Ragusans hatched a bizarre plan. They decided to give their own valuable coastal land away to an Islamic superpower. But who would voluntarily hand their northern border to the Ottoman Empire?",
+   "shots": [
+    {
+     "cue": "bizarre",
+     "type": "map",
+     "focus": [
+      "Bosnia and Herz.",
+      "Croatia",
+      "Serbia"
+     ],
+     "highlight": [
+      "Bosnia and Herz."
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAGUSAN BUFFER",
+     "era": 1700,
+     "realm": "Ottoman Empire",
+     "date": "1700 CE"
+    },
+    {
+     "cue": "voluntarily",
+     "type": "image",
+     "src": "images/ep20261218r225/territory_of_the_republic_of.jpg",
+     "caption": "Frontier of Ragusa",
+     "sub": "Dalmatian coast",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BUFFER BARGAIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/treaty_of_karlowitz.jpg",
+   "caption": "Treaty of Karlowitz",
+   "sub": "Doge's Palace copy",
+   "move": "in",
+   "fit": "contain",
+   "date": "1699",
+   "narration": "The Treaty of Karlowitz established the Neum corridor all the way back in 1699. Ragusa took this exact opportunity to execute its survival scheme. They ceded two strips of their sovereign territory directly to the Ottoman Empire, deliberately cutting off their own republic from Venetian land.",
+   "shots": [
+    {
+     "cue": "survival",
+     "type": "image",
+     "src": "images/ep20261218r225/sremski_karlovci_kapela_mira.jpg",
+     "caption": "Chapel of Peace",
+     "sub": "Site of 1699 treaty",
+     "move": "left"
+    },
+    {
+     "cue": "ottoman",
+     "type": "map",
+     "focus": [
+      "Bosnia and Herz.",
+      "Croatia",
+      "Montenegro",
+      "Serbia"
+     ],
+     "highlight": [
+      "Bosnia and Herz."
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TREATY OF KARLOWITZ",
+     "era": 1700,
+     "realm": "Ottoman Empire",
+     "date": "1700 CE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Croatia",
+    "Bosnia and Herz.",
+    "Montenegro"
+   ],
+   "highlight": [
+    "Bosnia and Herz.",
+    "Montenegro"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TWO BUFFER ZONES",
+   "date": "1699",
+   "narration": "To the north, Ragusa handed over Neum and the bay of Klek. To the south, they ceded Sutorina on the Bay of Kotor. This meant Venetian forces could no longer march down the coast to besiege Ragusa without invading the Ottoman Empire first—a risk Venice dared not take.",
+   "shots": [
+    {
+     "cue": "sutorina",
+     "type": "image",
+     "src": "images/ep20261218r225/karada_montenegro_ia_dr_kara.jpg",
+     "caption": "Bay of Kotor region",
+     "sub": "Southern buffer",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "invading",
+     "type": "image",
+     "src": "images/ep20261218r225/eyalet_of_temesvar1699.jpg",
+     "caption": "Ottoman military frontier",
+     "sub": "Post-1699 borders",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/feral_beach_on_the_souther_s.jpg",
+   "caption": "Klek coastline",
+   "sub": "Peninsula boundary",
+   "move": "out",
+   "date": "1699",
+   "narration": "The Treaty of Passarowitz reaffirmed these borders in 1718. But then the Ottomans pushed further: tired of endless maritime negotiations with Venice, the Ottomans usurped Gornji Klek and most of the Klek peninsula from Ragusa. Ragusa had originally bought that land from King Dabiša of Bosnia back in the late fourteenth century.",
+   "shots": [
+    {
+     "cue": "usurped",
+     "type": "image",
+     "src": "images/ep20261218r225/marmont.jpg",
+     "caption": "Border territories",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Dalmatia and Ragusa"
+    },
+    {
+     "cue": "fourteenth",
+     "type": "map",
+     "focus": [
+      "Bosnia and Herz.",
+      "Croatia"
+     ],
+     "highlight": [
+      "Bosnia and Herz."
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BOSNIAN KINGDOM ROOTS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/narodna_no_nja_iz_neuma.jpg",
+   "caption": "Ragusa flanked by Ottomans",
+   "move": "in",
+   "sub": "18th century",
+   "date": "1699",
+   "narration": "Ragusa had saved its independence by placing Ottoman guards on both flanks. It seemed like an ingenious temporary fix. But empires rise and fall, and when the map of Europe shattered a century later, this improvised buffer zone refused to disappear.",
+   "shots": [
+    {
+     "cue": "temporary",
+     "type": "image",
+     "src": "images/ep20261218r225/neum02465_jpg.jpg",
+     "caption": "Fortified Ragusa",
+     "move": "in",
+     "sub": "Republic survival"
+    },
+    {
+     "cue": "disappear",
+     "type": "image",
+     "src": "images/ep20261218r225/hutovo_trosky.jpg",
+     "caption": "Hutovo border stone",
+     "sub": "Herzegovina hills",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ONE HUNDRED AND SEVENTY-NINE YEARS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/marmont.jpg",
+   "caption": "Marshal Marmont",
+   "sub": "Conquest of Ragusa",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1797–1878",
+   "narration": "Napoleon's forces seized the territory in 1806 following Venetian collapse, leading to official annexation by the Italian kingdom by 1808. The Napoleonic Kingdom of Italy officially absorbed the Republic of Ragusa in the year 1808. Following the 1797 Venetian collapse and the 1815 Congress of Vienna, Austria took control of both Ragusa and the old Venetian Dalmatian lands.",
+   "shots": [
+    {
+     "cue": "congress",
+     "type": "map",
+     "focus": [
+      "Austria",
+      "Italy",
+      "Croatia"
+     ],
+     "highlight": [
+      "Austria",
+      "Croatia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AUSTRIAN DALMATIA",
+     "era": 1814,
+     "realm": "Ottoman Empire",
+     "date": "1814 CE"
+    },
+    {
+     "cue": "dalmatian",
+     "type": "image",
+     "src": "images/ep20261218r225/lighthouse_in_neum.jpg",
+     "caption": "Austrian coastal claims",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Adriatic governance"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/adriaticwar.jpg",
+   "caption": "Neum shoreline",
+   "sub": "Blockaded waters",
+   "move": "right",
+   "date": "1797–1878",
+   "narration": "Now Austria owned both sides of the coast, but Ottoman Neum and Sutorina still sat right in the middle! The Austrian Empire tried repeatedly to buy back both enclaves from the Ottomans, but the Sultan refused. Austria became so frustrated it stationed a warship to physically blockade the port of Neum.",
+   "shots": [
+    {
+     "cue": "enclaves",
+     "type": "map",
+     "focus": [
+      "Croatia",
+      "Bosnia and Herz.",
+      "Montenegro"
+     ],
+     "highlight": [
+      "Bosnia and Herz."
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OTTOMAN ENCLAVE",
+     "era": 1880,
+     "realm": "Ottoman Empire",
+     "date": "1880 CE"
+    },
+    {
+     "cue": "blockade",
+     "type": "image",
+     "src": "images/ep20261218r225/lighthouse_in_neum.jpg",
+     "caption": "Neum coast",
+     "sub": "Adriatic gateway",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/le_petit_journal_balkan_cris.jpg",
+   "caption": "Bosnian crisis print",
+   "sub": "Austro-Hungarian rule",
+   "move": "out",
+   "fit": "contain",
+   "date": "1797–1878",
+   "narration": "In total, Neum remained under Ottoman rule for one hundred and seventy-nine years. That ended at the 1878 Congress of Berlin, when Austria-Hungary was granted administrative control over the whole of Bosnia and Herzegovina. Austrian General Franz Conrad von Hötzendorf even considered building a naval base at Neum-Klek.",
+   "shots": [
+    {
+     "cue": "berlin",
+     "type": "map",
+     "focus": [
+      "Bosnia and Herz.",
+      "Croatia",
+      "Austria",
+      "Hungary"
+     ],
+     "highlight": [
+      "Bosnia and Herz."
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TREATY OF BERLIN 1878"
+    },
+    {
+     "cue": "naval",
+     "type": "image",
+     "src": "images/ep20261218r225/r0000460_neum.jpg",
+     "caption": "Deep waters of Neum",
+     "sub": "Naval base proposal",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/map_of_the_balkan_states_sho.jpg",
+   "caption": "Post-WWI Balkans",
+   "sub": "1916 boundary survey",
+   "move": "left",
+   "date": "1797–1878",
+   "narration": "The naval base plan was shelved before World War One broke out in 1914. Then, the Austro-Hungarian Empire collapsed completely. Following Austro-Hungarian defeat in 1918, Neum became part of the Serb, Croat and Slovene state, later renamed Yugoslavia in 1929. But Yugoslavia had other plans.",
+   "shots": [
+    {
+     "cue": "collapsed",
+     "type": "map",
+     "focus": [
+      "Bosnia and Herz.",
+      "Croatia",
+      "Serbia",
+      "Slovenia"
+     ],
+     "highlight": [
+      "Bosnia and Herz.",
+      "Croatia",
+      "Serbia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KINGDOM OF YUGOSLAVIA"
+    },
+    {
+     "cue": "yugoslavia",
+     "type": "image",
+     "src": "images/ep20261218r225/map_of_the_balkan_peninsula.jpg",
+     "caption": "Balkan Peninsula map",
+     "sub": "National Library of Wales",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "HOW YUGOSLAVIA FROZE THE PAST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Bosnia and Herz.",
+    "Croatia",
+    "Serbia",
+    "Montenegro"
+   ],
+   "highlight": [
+    "Croatia",
+    "Bosnia and Herz."
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "YUGOSLAV PROVINCES",
+   "date": "1918–1991",
+   "narration": "Neum became part of the South Slav kingdom in 1918, which adopted the Yugoslav name in 1929 after World War I. The royal government ignored historical borders twice: grouping Neum into the Littoral Banovina in 1929, and into the Banovina of Croatia under the Cvetković–Maček Agreement in 1939.",
+   "shots": [
+    {
+     "cue": "littoral",
+     "type": "image",
+     "src": "images/ep20261218r225/geographic_region_of_balkans.jpg",
+     "caption": "Balkan geography",
+     "sub": "Regional mapping",
+     "move": "left"
+    },
+    {
+     "cue": "agreement",
+     "type": "image",
+     "src": "images/ep20261218r225/history_museum_of_bosnia_and.jpg",
+     "caption": "History Museum",
+     "sub": "Sarajevo archives",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/bosnia_and_herzegovina_divis.jpg",
+   "caption": "Federal boundaries",
+   "sub": "Bosnia and Herzegovina",
+   "move": "right",
+   "fit": "contain",
+   "date": "1918–1991",
+   "narration": "World War Two shattered Yugoslavia. Tito's socialist state operated on guidelines established during the 1943 Jajce gathering and refined by the 1945 Đilas panel. In 1945, the Đilas commission chose to restore the internal republic borders back to the historical lines of 1878.",
+   "shots": [
+    {
+     "cue": "avnoj",
+     "type": "image",
+     "src": "images/ep20261218r225/folk_history_of_bosnia_and_h.jpg",
+     "caption": "Medieval heritage stone",
+     "sub": "Bosnia and Herzegovina",
+     "move": "in"
+    },
+    {
+     "cue": "restore",
+     "type": "map",
+     "focus": [
+      "Bosnia and Herz.",
+      "Croatia",
+      "Montenegro"
+     ],
+     "highlight": [
+      "Bosnia and Herz."
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1878 BOUNDARIES RESTORED"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/neum02465_jpg.jpg",
+   "caption": "Neum townscape",
+   "sub": "Herzegovina coastline",
+   "move": "out",
+   "date": "1918–1991",
+   "narration": "That single legal decision attached Neum, along with most of the Klek peninsula, Ponta Kleka, and the islets of Veliki and Mali Školj, to the Republic of Bosnia and Herzegovina. Montenegro gained Sutorina and Herceg Novi on the Kotor bay in 1947, whereas Neum remained Bosnia's sole coastal town providing Adriatic access.",
+   "shots": [
+    {
+     "cue": "islets",
+     "type": "image",
+     "src": "images/ep20261218r225/water_polo_court_in_neum.jpg",
+     "caption": "Islets in Bay of Klek",
+     "move": "in",
+     "sub": "Protected waters"
+    },
+    {
+     "cue": "sutorina",
+     "type": "map",
+     "focus": [
+      "Bosnia and Herz.",
+      "Montenegro",
+      "Croatia"
+     ],
+     "highlight": [
+      "Bosnia and Herz.",
+      "Montenegro"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOLE SEA OUTLET"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/memorial_to_croatian_veteran.jpg",
+   "caption": "War memorial cross",
+   "sub": "Neum municipality",
+   "move": "left",
+   "fit": "contain",
+   "date": "1918–1991",
+   "narration": "Inside unified Yugoslavia, this internal boundary barely mattered because goods and beachgoers moved freely across borders without passports. Following the dissolution of Yugoslavia in 1991, the Neum area boundary transformed into an official international frontier between Croatia and Bosnia.",
+   "shots": [
+    {
+     "cue": "passports",
+     "type": "image",
+     "src": "images/ep20261218r225/nova_crkva_u_neumu_i_hotel_s.jpg",
+     "caption": "Neum hotels and church",
+     "sub": "Adriatic tourism",
+     "move": "out"
+    },
+    {
+     "cue": "international",
+     "type": "image",
+     "src": "images/ep20261218r225/bih_coast_guard.jpg",
+     "caption": "Border control vessel",
+     "sub": "Bosnia coastal police",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FOUR-HUNDRED-MILLION EURO BRIDGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Croatia",
+    "Bosnia and Herz."
+   ],
+   "highlight": [
+    "Croatia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EU EXTERNAL BORDER",
+   "date": "2013–PRESENT",
+   "narration": "In 2013, Croatia joined the European Union, transforming Neum's checkpoints into the external frontier of the EU. Every truck, bus, and tourist traveling between Dubrovnik and northern Croatia had to pass strict customs inspections twice within twenty kilometers, producing crippling traffic queues.",
+   "shots": [
+    {
+     "cue": "customs",
+     "type": "image",
+     "src": "images/ep20261218r225/neum02450_jpg.jpg",
+     "caption": "Highway along Neum",
+     "sub": "Adriatic route E65",
+     "move": "left"
+    },
+    {
+     "cue": "queues",
+     "type": "image",
+     "src": "images/ep20261218r225/neum_adriatic_sea_bosnia_and.jpg",
+     "caption": "Coastal corridor traffic",
+     "sub": "Coast of Neum",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Pelješac Bridge Investment",
+   "items": [
+    {
+     "label": "EU Cohesion Funds",
+     "value": "€357M",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Total Cost",
+     "value": "€420M",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2013–PRESENT",
+   "narration": "Croatia needed a permanent solution to connect its territorial exclave without crossing foreign soil. Their answer was the Pelješac Bridge: an engineering giant costing four hundred and twenty million euros, with three hundred and fifty-seven million funded by the European Union.",
+   "shots": [
+    {
+     "cue": "bridge",
+     "type": "image",
+     "src": "images/ep20261218r225/catholic_church_of_our_lady.jpg",
+     "caption": "Pelješac waters",
+     "move": "in",
+     "sub": "Ston bypass area"
+    },
+    {
+     "cue": "million",
+     "type": "map",
+     "focus": [
+      "Croatia",
+      "Bosnia and Herz."
+     ],
+     "highlight": [
+      "Croatia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PELJEŠAC BYPASS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/balkan_fires_earth_from_aqua.jpg",
+   "caption": "Bay of Mali Ston",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Ecological zone",
+   "date": "2013–PRESENT",
+   "narration": "Bosniak political parties objected, arguing the bridge might trap future maritime traffic. To address these concerns, Croatia increased the bridge's clearance height, even though Neum lacks a commercial port and Bosnia's actual primary freight port is Ploče, located further north in Croatia.",
+   "shots": [
+    {
+     "cue": "clearance",
+     "type": "image",
+     "src": "images/ep20261218r225/map_of_roman_catholic_monast.jpg",
+     "caption": "Entrance to Neum bay",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Maritime channel"
+    },
+    {
+     "cue": "ploče",
+     "type": "map",
+     "focus": [
+      "Croatia",
+      "Bosnia and Herz."
+     ],
+     "highlight": [
+      "Croatia",
+      "Bosnia and Herz."
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PORT OF PLOČE ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/nova_crkva_u_neumu_i_hotel_s.jpg",
+   "caption": "Resort hotels in Neum",
+   "sub": "Herzegovina coast",
+   "move": "left",
+   "date": "2013–PRESENT",
+   "narration": "The Pelješac Bridge opened in mid-2022, bypassing Neum completely and reconnecting Croatia's territory. But Neum is thriving on its own terms. With about seven thousand tourist beds, warm summer sea temperatures reaching twenty-eight degrees Celsius, and lower prices than Croatia, it remains Bosnia's beloved seaside escape.",
+   "shots": [
+    {
+     "cue": "reconnecting",
+     "type": "map",
+     "focus": [
+      "Croatia",
+      "Bosnia and Herz."
+     ],
+     "highlight": [
+      "Croatia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DUBROVNIK RECONNECTED"
+    },
+    {
+     "cue": "escape",
+     "type": "image",
+     "src": "images/ep20261218r225/water_polo_court_in_neum.jpg",
+     "caption": "Water polo court",
+     "sub": "VK Jadran Neum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261218r225/narodna_no_nja_iz_neuma.jpg",
+   "caption": "Traditional costumes",
+   "sub": "Linđo dance heritage",
+   "move": "in",
+   "date": "2013–PRESENT",
+   "narration": "Today, locals dance the traditional linđo and cheer on VK Jadran Neum in the Croatian water polo league. All of this exists because a seventeenth-century merchant republic feared Venice more than the Sultan. Would you give away your coastline to protect your city? Tell me below. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "league",
+     "type": "image",
+     "src": "images/ep20261218r225/catholic_church_of_our_lady.jpg",
+     "caption": "Our Lady of Health",
+     "sub": "Municipal day celebrations",
+     "move": "left"
+    },
+    {
+     "cue": "coastline",
+     "type": "map",
+     "focus": [
+      "Bosnia and Herz.",
+      "Croatia",
+      "Montenegro"
+     ],
+     "highlight": [
+      "Bosnia and Herz."
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BOSNIA'S ACCIDENTAL COAST"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "title": "THE 179-YEAR / NAVAL STANDOFF",
+ "shortTitle": [
+  "THE 179-YEAR",
+  "NAVAL STANDOFF"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261218r225/ottomannorth.jpg",
+   "caption": "Ottoman territory",
+   "sub": "Adriatic frontier",
+   "move": "in",
+   "old": true,
+   "narration": "The Ottoman Empire controlled Bosnia's twenty-kilometer coast for one hundred and seventy-nine years.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261218r225/historical_map_of_dalmatia_a.jpg",
+   "caption": "Dalmatian maps",
+   "sub": "Austrian claims",
+   "move": "left",
+   "narration": "After the Congress of Vienna in 1815, the Austrian Empire tried to buy back the Neum and Sutorina enclaves from the Ottomans, but in vain.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261218r225/adriaticwar.jpg",
+   "caption": "Neum shoreline",
+   "sub": "Austrian blockade",
+   "move": "out",
+   "narration": "When the Ottomans refused, Austria stationed an armed warship right outside Neum's port to freeze trade.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Bosnia and Herz.",
+    "Croatia",
+    "Austria"
+   ],
+   "highlight": [
+    "Bosnia and Herz."
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "TREATY OF BERLIN 1878",
+   "narration": "The Treaty of Berlin gave the whole of Bosnia and Herzegovina to Austria-Hungary in 1878. Uncover the full map history on Polo.",
+   "shots": [],
+   "bg": "images/ep20261218r225/map_of_the_balkan_states_sho.jpg"
+  }
+ ]
+}
