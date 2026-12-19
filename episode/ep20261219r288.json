@@ -1,0 +1,725 @@
+{
+ "title": "Why Does This Tanzanian Lake Turn Animals to STONE?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/lake_natron_tanzania_2017_03.jpg",
+   "caption": "Blood-red lake",
+   "sub": "Tanzania",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "An animal dies in a lake in Tanzania. Weeks later its body is hard, white, crusted — like a statue carved from stone. I'm Maya, welcome to Polo — and this one honestly blew my mind. The water here calcifies the bodies of any living thing that dies in it. So why does this lake turn animals to stone?",
+   "shots": [
+    {
+     "cue": "weeks",
+     "type": "image",
+     "src": "images/ep20261219r288/lengai_from_natron.jpg",
+     "caption": "Volcano behind",
+     "sub": "2006",
+     "move": "left"
+    },
+    {
+     "cue": "stone",
+     "type": "image",
+     "src": "images/ep20261219r288/natronsouthside.jpg",
+     "caption": "Southern tip",
+     "sub": "Tanzania",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Tanzania",
+    "Kenya"
+   ],
+   "highlight": [
+    "Tanzania",
+    "Kenya"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LAKE NATRON",
+   "date": "TODAY",
+   "narration": "The lake is Lake Natron, in northern Tanzania's Arusha Region. Its far northern end crosses into Kenya. It fills part of the Gregory Rift — the eastern branch of the East African Rift. The Southern Ewaso Ng'iro River, rising in central Kenya, feeds it, along with mineral-rich hot springs.",
+   "shots": [
+    {
+     "cue": "kenya",
+     "type": "image",
+     "src": "images/ep20261219r288/viewing_the_great_east_afric.jpg",
+     "caption": "Rift valley",
+     "sub": "2019",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "springs",
+     "type": "image",
+     "src": "images/ep20261219r288/albertine_rift_east_african.jpg",
+     "caption": "Western branch",
+     "sub": "render",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CAUSTIC BREW",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/mountain_landscape_in_the_ng.jpg",
+   "caption": "Ngorongoro highlands",
+   "sub": "aerial",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "Lake Natron is shallow — under three metres deep — yet stretches up to 57 kilometres long and 22 wide. Temperatures here regularly top 40 degrees Celsius. Most of the local precipitation falls seasonally from December through May, adding up to roughly 800 mm or 31 inches annually. With that much sun, evaporation is king. What it leaves behind: natron and trona, sodium minerals that give the lake its bite.",
+   "shots": [
+    {
+     "cue": "evaporation",
+     "type": "image",
+     "src": "images/ep20261219r288/ngorongoro_conservation_area.jpg",
+     "caption": "Conservation area",
+     "sub": "aerial",
+     "move": "right"
+    },
+    {
+     "cue": "trona",
+     "type": "image",
+     "src": "images/ep20261219r288/salt_lake_danakil.jpg",
+     "caption": "Salt flats",
+     "sub": "Ethiopia",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/crater_of_ol_doinyo_lengai_j.jpg",
+   "caption": "Old crater",
+   "sub": "2011",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "The water's alkalinity can exceed pH 12 — extreme for a natural lake. The bedrock around it is Pleistocene volcanic lava: rich in sodium and carbonate, low in calcium and magnesium. Rivers and hot springs dissolve those minerals, and evaporation concentrates the water into a caustic alkaline brine.",
+   "shots": [
+    {
+     "cue": "pleistocene",
+     "type": "image",
+     "src": "images/ep20261219r288/ol_doinyo_lengai_volcano_in.jpg",
+     "caption": "Lengai volcano",
+     "sub": "2012",
+     "move": "out"
+    },
+    {
+     "cue": "brine",
+     "type": "image",
+     "src": "images/ep20261219r288/eth_bib_ol_doinyo_lengai_kil.jpg",
+     "caption": "Lengai 1930s",
+     "sub": "1930",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/egyptian_malqata_kateriskos.jpg",
+   "caption": "Egyptian faience",
+   "sub": "Malqata",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "TODAY",
+   "narration": "So how does a dead bird become a statue? Natron pulls water out of a body like a drying agent. Its carbonate drives the pH so high bacteria can't break things down. The body dries, crusts over, and stays. The same mineral, by the way, ancient Egyptians used to make mummies.",
+   "shots": [
+    {
+     "cue": "bacteria",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NATRON VALLEY"
+    },
+    {
+     "cue": "mummies",
+     "type": "image",
+     "src": "images/ep20261219r288/egyptian_malqata_kateriskos.jpg",
+     "caption": "Faience craft",
+     "sub": "Malqata",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MUMMY SALT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WADI EL NATRUN",
+   "date": "ANCIENT EGYPT",
+   "narration": "Natron takes its name from Wadi El Natrun in Egypt, where ancient Egyptians mined it for burial rites. The Pyramid Texts describe natron pellets as funerary offerings for the pharaoh — the ceremony needed two kinds: one from Lower Egypt, one from Upper Egypt.",
+   "shots": [
+    {
+     "cue": "pharaoh",
+     "type": "image",
+     "src": "images/ep20261219r288/first_footsteps_in_east_afri.jpg",
+     "caption": "Old diagram",
+     "sub": "1894",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "upper",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "UPPER EGYPT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/salt_lake_danakil.jpg",
+   "caption": "Salt mining",
+   "sub": "Ethiopia",
+   "move": "out",
+   "fit": "contain",
+   "date": "ANCIENT EGYPT",
+   "narration": "In mummification, natron absorbed water and dried the body, while its carbonate raised the pH until bacteria couldn't survive. Mixed with castor oil it made a smokeless fuel, so artists painted tombs without soot stains. Natron served as a flux for Egyptian faience, helped create Egyptian blue, and combined with sand and lime for glass and ceramics until at least 640 AD.",
+   "shots": [
+    {
+     "cue": "soot",
+     "type": "image",
+     "src": "images/ep20261219r288/ethiopia_lake_assale.jpg",
+     "caption": "Lake Assale",
+     "sub": "2019",
+     "move": "right"
+    },
+    {
+     "cue": "640",
+     "type": "image",
+     "src": "images/ep20261219r288/nature_retreat_in_siwa_salt.jpg",
+     "caption": "Siwa lakes",
+     "sub": "Siwa",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BLOOD-RED WATER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/natronsouthside.jpg",
+   "caption": "Red shallows",
+   "sub": "Tanzania",
+   "move": "left",
+   "date": "DRY SEASON",
+   "narration": "Here's the strange part: the lake itself glows red. As water evaporates in the dry season, salinity climbs and salt-loving microbes take over. Cyanobacteria carry a red pigment that turns open water deep red and shallows orange. Even the salt crust shines pink from the halophilic microorganisms living in it.",
+   "shots": [
+    {
+     "cue": "orange",
+     "type": "image",
+     "src": "images/ep20261219r288/the_salt_lake_in_siwa.jpg",
+     "caption": "Salt crust",
+     "sub": "Siwa 2017",
+     "move": "out"
+    },
+    {
+     "cue": "pink",
+     "type": "image",
+     "src": "images/ep20261219r288/natron_deposits_trou_au_natr.jpg",
+     "caption": "Pink crust",
+     "sub": "Chad 2017",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/bunyampaka_salt_lake_view.jpg",
+   "caption": "Salt lake",
+   "sub": "Uganda 2023",
+   "move": "in",
+   "date": "DRY SEASON",
+   "narration": "Most animals find the water unbearable — temperatures reach 60 degrees Celsius and salt swings wildly. Only specialists survive: endemic algae, invertebrates, birds. Fish live in the slightly less salty margins, and two endemic tilapias — Alcolapia latilabris and A. ndalalani — thrive at the hot spring inlets. A third species, A. alcalica, is there too, but it isn't endemic.",
+   "shots": [
+    {
+     "cue": "tilapias",
+     "type": "image",
+     "src": "images/ep20261219r288/aerial_view_of_katwe_salt_la.jpg",
+     "caption": "Katwe lake",
+     "sub": "Uganda 2022",
+     "move": "left"
+    },
+    {
+     "cue": "inlets",
+     "type": "map",
+     "focus": [
+      "Uganda",
+      "Tanzania",
+      "Kenya"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ENDEMIC TILAPIA"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FLAMINGO FORTRESS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Tanzania",
+    "Kenya",
+    "Uganda",
+    "Ethiopia"
+   ],
+   "highlight": [
+    "Tanzania",
+    "Kenya"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FLAMINGO BREEDING LAKE",
+   "date": "BREEDING SEASON",
+   "narration": "Yet the lake's most famous residents arrive by the million. East Africa has just this single routine breeding ground supporting two and a half million lesser flamingos. Their near-threatened status comes from depending on this one spot. When salinity rises, cyanobacteria boom, and the lake can support more nests. The caustic water is a moat — predators can't reach nests on seasonally forming evaporite islands.",
+   "shots": [
+    {
+     "cue": "moat",
+     "type": "image",
+     "src": "images/ep20261219r288/emi_koussi_crater_natron.jpg",
+     "caption": "Natron ground",
+     "sub": "Chad",
+     "move": "in"
+    },
+    {
+     "cue": "evaporite",
+     "type": "image",
+     "src": "images/ep20261219r288/ol_doinyo_lengai_volcano_nea.jpg",
+     "caption": "Lengai near",
+     "sub": "2016",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/viewing_the_great_east_afric.jpg",
+   "caption": "Rift lakes",
+   "sub": "2019",
+   "move": "out",
+   "fit": "contain",
+   "date": "BREEDING SEASON",
+   "narration": "These birds flock to nearby saltwater lakes to consume Spirulina, a blue-green algae containing red pigments. Greater flamingoes breed on the mud flats too. The lake's bond with the lesser flamingoes inspired Disneynature's The Crimson Wing: Mystery of the Flamingos. Consider this crucial statistic: three quarters of all lesser flamingos globally hatch right here at Lake Natron.",
+   "shots": [
+    {
+     "cue": "spirulina",
+     "type": "image",
+     "src": "images/ep20261219r288/ethiopia_lake_assale.jpg",
+     "caption": "Salt lake",
+     "sub": "Ethiopia 2019",
+     "move": "right"
+    },
+    {
+     "cue": "seventy-five",
+     "type": "map",
+     "focus": [
+      "Tanzania"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "75 PERCENT BORN HERE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FIGHT FOR THE LAKE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/maasai_collect_wood.jpg",
+   "caption": "Wood gathering",
+   "sub": "2017",
+   "move": "left",
+   "date": "2008",
+   "narration": "The land around the lake has no villages — just some herding and seasonal cultivation. There's no formal protection, though Tanzania named the basin a Ramsar wetland in 2001. Threats stack up: logging in the watersheds would send silt into the lake, and Kenya planned a hydroelectric plant on the Ewaso Ng'iro. A dike at the north end would hold back freshwater — but dilution could still wreck the breeding ground.",
+   "shots": [
+    {
+     "cue": "ramsar",
+     "type": "map",
+     "focus": [
+      "Tanzania"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAMSAR 2001"
+    },
+    {
+     "cue": "dike",
+     "type": "image",
+     "src": "images/ep20261219r288/wide_aerial_landscape_of_the.jpg",
+     "caption": "Rift wilds",
+     "sub": "aerial",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/remote_wilderness_landscape.jpg",
+   "caption": "Empty shores",
+   "sub": "aerial",
+   "move": "in",
+   "date": "2008",
+   "narration": "The biggest threat was a soda ash plant. It would pump lake water, extract sodium carbonate, and export it as washing powder. Plans included housing for over 1,000 workers, a coal-fired power station — maybe even a hybrid brine shrimp to speed extraction.",
+   "shots": [
+    {
+     "cue": "washing",
+     "type": "image",
+     "src": "images/ep20261219r288/drone_photograph_of_the_ngor.jpg",
+     "caption": "Drone Ngorongoro",
+     "sub": "aerial",
+     "move": "left"
+    },
+    {
+     "cue": "workers",
+     "type": "image",
+     "src": "images/ep20261219r288/aerial_view_of_the_ngorongor.jpg",
+     "caption": "Aerial view",
+     "sub": "aerial",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/ngorongoro_landscape_viewed.jpg",
+   "caption": "Ngorongoro view",
+   "sub": "aerial",
+   "move": "right",
+   "date": "2008",
+   "narration": "Conservationist Chris Magin warned plainly that ongoing disruption destroys their breeding odds, potentially wiping out the species across East Africa. More than fifty East African conservation groups fought the plant under the Lake Natron Consultative Group. In June 2008, Tata Chemicals of Mumbai said it would not proceed.",
+   "shots": [
+    {
+     "cue": "consultative",
+     "type": "image",
+     "src": "images/ep20261219r288/mama_yeyoo_maasai_women_03.jpg",
+     "caption": "Arusha",
+     "sub": "2019",
+     "move": "in"
+    },
+    {
+     "cue": "mumbai",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TATA CHEMICALS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/ol_donyo_lengai.jpg",
+   "caption": "Lengai view",
+   "sub": "2010",
+   "move": "out",
+   "date": "2008",
+   "narration": "So why does this lake turn animals to stone? Volcanic bedrock rich in sodium carbonate but poor in calcium and magnesium feeds the water. A brutal sun and almost no rain evaporate it into a caustic alkaline brine past pH 12. Anything that dies there meets natron — a mineral that dries bodies, kills bacteria, and locks them in stone. The same salt that mummified pharaohs still sculpts statues today.",
+   "shots": [
+    {
+     "cue": "pharaohs",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MUMMY SALT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/ol_doinyo_lengai_tanzania_50.jpg",
+   "caption": "Lengai satellite",
+   "sub": "Sentinel",
+   "move": "in",
+   "date": "2008",
+   "narration": "So the statues have an ancient recipe: volcano, sun, salt. The same caustic water that kills outsiders keeps a million flamingo chicks safe. One question for you: would you dare touch this lake? Drop your answer below. I'm Maya — this was Polo. Subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "chicks",
+     "type": "map",
+     "focus": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "highlight": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FLAMINGO NURSERY"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VOLCANIC ASHES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/ol_doinyo_lengai_volcano_nea.jpg",
+   "caption": "Lengai volcano",
+   "sub": "2016",
+   "move": "out",
+   "date": "GEOLOGY",
+   "narration": "Visitors don't just see the lake. They use the area as a base to climb Ol Doinyo Lengai, the active volcano towering right over the water. Its name means Mountain of God in the Maasai language. And it produces something no other active volcano on Earth makes.",
+   "shots": [
+    {
+     "cue": "mountain",
+     "type": "image",
+     "src": "images/ep20261219r288/maasai_woman_with_stretched.jpg",
+     "caption": "Maasai woman",
+     "sub": "Serengeti",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "earth",
+     "type": "image",
+     "src": "images/ep20261219r288/crater_of_ol_doinyo_lengai_j.jpg",
+     "caption": "Volcano crater",
+     "sub": "2011",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/ol_doinyo_lengai_volcano_in.jpg",
+   "caption": "Active flow",
+   "sub": "2012",
+   "move": "left",
+   "date": "GEOLOGY",
+   "narration": "Most volcanoes spew thick, sticky silicates glowing bright orange at 1,000 degrees Celsius. Lengai spits out natrocarbonatite lava. It runs thin and black like hot motor oil, cooling at just 500 degrees. It looks like mud, and turns chalk-white in the rain.",
+   "shots": [
+    {
+     "cue": "oil",
+     "type": "image",
+     "src": "images/ep20261219r288/ol_donyo_lengai.jpg",
+     "caption": "Lengai view",
+     "sub": "2010",
+     "move": "out"
+    },
+    {
+     "cue": "rain",
+     "type": "image",
+     "src": "images/ep20261219r288/eth_bib_ol_doinyo_lengai_kil.jpg",
+     "caption": "Lengai archive",
+     "sub": "1930s",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/lengai_from_natron.jpg",
+   "caption": "Volcano and lake",
+   "sub": "2006",
+   "move": "in",
+   "date": "GEOLOGY",
+   "narration": "That weird lava feeds the lake's chemistry. When rains wash the white carbonatite ash down the slopes, it dissolves straight into the basin. The volcano itself is pumping the very minerals that turn dead birds into stone.",
+   "shots": [
+    {
+     "cue": "slopes",
+     "type": "image",
+     "src": "images/ep20261219r288/masai_woman_child.jpg",
+     "caption": "Lake shore",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Tanzania"
+    },
+    {
+     "cue": "stone",
+     "type": "image",
+     "src": "images/ep20261219r288/lake_natron_tanzania_2017_03.jpg",
+     "caption": "Lake Natron",
+     "sub": "2017",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE STONE RIDDLE SOLVED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/emi_koussi_crater_natron.jpg",
+   "caption": "Crater floor",
+   "sub": "Chad",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "So how does a living animal become a mineral monument? Birds or bats fall into the caustic brine, overcome by heat or salt. The water's high pH stops decay cold. Natron sucks every drop of moisture from skin and tissue.",
+   "shots": [
+    {
+     "cue": "decay",
+     "type": "image",
+     "src": "images/ep20261219r288/natron_deposits_trou_au_natr.jpg",
+     "caption": "Soda deposits",
+     "sub": "2017",
+     "move": "in"
+    },
+    {
+     "cue": "tissue",
+     "type": "image",
+     "src": "images/ep20261219r288/tanzania_maasai.jpg",
+     "caption": "Ancient faience",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Malqata"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/geography_of_south_and_east.jpg",
+   "caption": "Danakil salt",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Ethiopia",
+   "date": "TODAY",
+   "narration": "Minerals crystallize across the carcass, encasing bone and feather in a hard sodium carbonate shell. The animal isn't literally turned into solid rock — it is mummified and calcified by the world's most extreme salt pan.",
+   "shots": [
+    {
+     "cue": "shell",
+     "type": "image",
+     "src": "images/ep20261219r288/salt_transport_by_a_camel_tr.jpg",
+     "caption": "Salt flat",
+     "move": "in",
+     "sub": "2019"
+    },
+    {
+     "cue": "pan",
+     "type": "image",
+     "src": "images/ep20261219r288/the_salt_lake_in_siwa.jpg",
+     "caption": "Siwa salt lake",
+     "sub": "2017",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r288/ol_doinyo_lengai_tanzania_50.jpg",
+   "caption": "Satellite view",
+   "sub": "Sentinel",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "A volcano makes the soda, the sun bakes it, and the lake preserves the unfortunate. Would you ever walk out onto those red salt flats? Let me know below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "flats",
+     "type": "image",
+     "src": "images/ep20261219r288/east_african_rift_aster.jpg",
+     "caption": "Rift valley",
+     "sub": "ASTER",
+     "move": "out"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261219r288/masai_woman_child.jpg",
+     "caption": "Maasai mother",
+     "sub": "Serengeti",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "title": "MUMMY SALT / STILL PETRIFYING TODAY",
+ "shortTitle": [
+  "MUMMY SALT",
+  "STILL PETRIFYING TODAY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "The mineral that mummified pharaohs still petrifies animals today. Natron came from Wadi El Natrun in Egypt.",
+   "type": "photo",
+   "src": "images/ep20261219r288/wide_aerial_landscape_of_the.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r288/geography_of_south_and_east.jpg",
+   "caption": "Old atlas",
+   "sub": "1900",
+   "move": "left",
+   "fit": "contain",
+   "narration": "The Pyramid Texts say the pharaoh's rites needed two kinds: one from Lower Egypt, one from Upper Egypt.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "NATRON VALLEY",
+   "narration": "Full story on Polo.",
+   "shots": [],
+   "bg": "images/ep20261219r288/aerial_view_of_the_ngorongor.jpg"
+  }
+ ]
+}

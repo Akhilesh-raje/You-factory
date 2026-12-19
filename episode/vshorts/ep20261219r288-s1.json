@@ -1,0 +1,49 @@
+{
+ "title": "STONE LAKE? / ANIMALS TURNED TO",
+ "shortTitle": [
+  "STONE LAKE?",
+  "ANIMALS TURNED TO"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r288/lake_natron_tanzania_2017_03.jpg",
+   "caption": "Blood lake",
+   "sub": "Tanzania",
+   "move": "in",
+   "fit": "contain",
+   "narration": "A dead bird lands in this Tanzanian lake. Weeks later it's a white stone statue. The water calcifies anything that dies in it.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "pH above 12",
+   "narration": "Why? Alkalinity past pH 12. Sodium minerals dry the body like a mummy and lock it in stone.",
+   "shots": [],
+   "bg": "images/ep20261219r288/wide_aerial_landscape_of_the.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Tanzania"
+   ],
+   "highlight": [
+    "Tanzania"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LAKE NATRON",
+   "narration": "Want the full story? It's on Polo.",
+   "shots": [],
+   "bg": "images/ep20261219r288/aerial_view_of_the_ngorongor.jpg"
+  }
+ ]
+}

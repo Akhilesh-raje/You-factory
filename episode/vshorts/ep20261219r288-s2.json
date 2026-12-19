@@ -1,0 +1,48 @@
+{
+ "title": "75 PERCENT / BORN ON ONE LAKE",
+ "shortTitle": [
+  "75 PERCENT",
+  "BORN ON ONE LAKE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Seventy-five percent of all lesser flamingoes on Earth are born on one lake: Lake Natron.",
+   "type": "photo",
+   "src": "images/ep20261219r288/wide_aerial_landscape_of_the.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r288/seven_years_in_south_africa.jpg",
+   "caption": "Old salt pan",
+   "sub": "1881",
+   "move": "left",
+   "old": true,
+   "narration": "The caustic water is a moat. Predators can't cross it to reach nests on evaporite islands.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Tanzania"
+   ],
+   "highlight": [
+    "Tanzania"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LAKE NATRON",
+   "narration": "Full story on Polo.",
+   "shots": [],
+   "bg": "images/ep20261219r288/aerial_view_of_the_ngorongor.jpg"
+  }
+ ]
+}
