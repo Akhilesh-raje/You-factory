@@ -10,6 +10,8 @@ from PIL import Image, ImageEnhance
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 W, H, PAD = 1920, 1080, 0  # the scene zooms in (max 1.12x) around the centre, so 1:1 coverage is enough
+import subprocess
+subprocess.run([str(ROOT / "scripts/get_bluemarble.sh")], check=True)
 views = json.loads((ROOT / "public/maps/views.json").read_text(encoding="utf-8"))
 todo = {k: v for k, v in views.items() if not (ROOT / f"public/maps/{k}.jpg").exists()}
 if todo:
