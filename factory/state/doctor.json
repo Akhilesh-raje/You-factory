@@ -401,10 +401,10 @@
  },
  {
   "run": "50461046773",
-  "date": "2026-12-19 07:53",
+  "date": "2026-12-19 07:54",
   "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube Data API daily quota (10,000 units) has been exceeded. Each video upload costs approximately 1,600 units, and the factory's attempt to upload multiple videos and shorts per day has exhausted the free tier limit.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+  "kind": "needs_user",
+  "summary": "Google/YouTube OAuth authentication failed during upload and Google Drive archiving because the OAuth refresh token expired.",
+  "action": "opened an issue for you"
  }
 ]
