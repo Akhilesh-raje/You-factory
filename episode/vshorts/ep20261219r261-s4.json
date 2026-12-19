@@ -1,0 +1,39 @@
+{
+ "title": "MOUNTAINS ARE / SHRINKING",
+ "shortTitle": [
+  "MOUNTAINS ARE",
+  "SHRINKING"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "The Arabian plate is currently smashing into the Eurasian plate, and it’s shrinking the mountains of Iran.",
+   "type": "photo",
+   "src": "images/ep20261219r261/as_salt_glaciers.jpg",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "10 mm",
+   "label": "Annual movement",
+   "narration": "GPS measurements show the current rate of shortening in the southeast Zagros is about 10 mm/a, dropping to about 5 mm/a in the northwest. This pressure is what forces salt to the surface.",
+   "shots": [],
+   "bg": "images/ep20261219r261/cebras_de_burchell_equus_qua.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r261/the_view_of_dena_from_semiro.jpg",
+   "caption": "Mount Dena",
+   "sub": "Zagros",
+   "move": "out",
+   "narration": "Learn how this tectonic battle created the world's strangest mountains on Polo.",
+   "shots": []
+  }
+ ]
+}

@@ -1,0 +1,702 @@
+{
+ "title": "Why Are Iran's SALT MOUNTAINS Flowing Downhill?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/salt_dome_hadi_karimi.jpg",
+   "caption": "Konar Siyah salt dome",
+   "sub": "Firuzabad, Iran",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Imagine standing at the base of a massive mountain and realizing the entire thing is slowly sliding toward you. In southern Iran, there are mountains made of solid rock salt that flow downhill just like rivers of ice. Polo here. I'm Maya, and this story honestly blew my mind because rock shouldn't act like a liquid.",
+   "shots": [
+    {
+     "cue": "rivers",
+     "type": "image",
+     "src": "images/ep20261219r261/as_salt_glaciers.jpg",
+     "caption": "Infrared view of salt",
+     "sub": "Zagros Mountains",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Iran"
+     ],
+     "highlight": [
+      "Iran"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ZAGROS MOUNTAINS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/saltglaciers_zagrosmtns_2001.jpg",
+   "caption": "Active salt glaciers",
+   "sub": "Southern Iran",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "These are called namakiers, or salt glaciers. They are incredibly rare, found mostly in arid places where the rain won't immediately dissolve them. But how does a mountain-sized block of salt end up moving like honey? The answer is hidden miles beneath the surface, where the Earth is acting like a giant lava lamp.",
+   "shots": [
+    {
+     "cue": "rare",
+     "type": "info",
+     "kind": "compare",
+     "title": "Salt vs. Ice Glaciers",
+     "items": [
+      {
+       "label": "Ice Glacier",
+       "value": "Common",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Salt Glacier",
+       "value": "Rare",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "lamp",
+     "type": "image",
+     "src": "images/ep20261219r261/zagros_mountains_iran_srtm_s.jpg",
+     "caption": "Topography of Zagros",
+     "sub": "Iran",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAVA LAMP EFFECT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran",
+    "Iraq",
+    "Turkey",
+    "Saudi Arabia"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TECTONIC COLLISION",
+   "era": 1945,
+   "realm": "India",
+   "date": "25 MILLION YEARS AGO",
+   "narration": "To understand this, we have to go back about 25 to 5 million years. This was the Miocene era, when the Arabian tectonic plate began smashing into the Eurasian plate. This collision created the 1,600-kilometer-long Zagros mountain range. But the rocks here weren't all the same. Deep down, there were massive layers of ancient salt from the Paleozoic era.",
+   "shots": [
+    {
+     "cue": "smashing",
+     "type": "image",
+     "src": "images/ep20261219r261/the_environs_of_borujerd_gol.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "range",
+     "type": "image",
+     "src": "images/ep20261219r261/oshtoran_kooh.jpg",
+     "caption": "Zagros mountain peaks",
+     "move": "in",
+     "sub": "Western Iran"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Rock Density",
+   "sub": "kg/m3",
+   "items": [
+    {
+     "label": "Salt",
+     "value": 2160.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Sediment",
+     "value": 2600.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "25 MILLION YEARS AGO",
+   "narration": "As more sediment and rock piled on top, the weight became immense. Here is the trick: while most rocks get denser when they're squeezed, salt stays about the same. Eventually, the salt becomes lighter than the heavy rock pressing down on it. It starts to rise. It’s called a diapir—a bubble of salt punching through the Earth's crust.",
+   "shots": [
+    {
+     "cue": "weight",
+     "type": "image",
+     "src": "images/ep20261219r261/oshtoran_kooh.jpg",
+     "caption": "Oshtoran Kooh peaks",
+     "sub": "Lorestan, Iran",
+     "move": "out"
+    },
+    {
+     "cue": "punching",
+     "type": "image",
+     "src": "images/ep20261219r261/salt_dome_hadi_karimi.jpg",
+     "caption": "Rising salt dome",
+     "sub": "Firuzabad",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/as_salt_glaciers.jpg",
+   "caption": "Salt flow patterns",
+   "sub": "Southern Iran",
+   "move": "in",
+   "fit": "contain",
+   "date": "25 MILLION YEARS AGO",
+   "narration": "When that salt bubble finally breaks the surface, gravity takes over. The salt begins to spill out and flow down the mountainside. Some of these flows, like the one at Kuh-e-Namak, are 3,000 meters long and 50-100 meters thick. But if you stood there, you wouldn't see it move. It only advances a few meters every year.",
+   "shots": [
+    {
+     "cue": "gravity",
+     "type": "image",
+     "src": "images/ep20261219r261/saltglaciers_zagrosmtns_2001.jpg",
+     "caption": "Satellite view",
+     "sub": "Zagros Mountains",
+     "move": "left"
+    },
+    {
+     "cue": "meters",
+     "type": "image",
+     "src": "images/ep20261219r261/zagros_iraq.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A LAND OF TWO SIDES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KAZERUN FAULT LINE",
+   "date": "MODERN ERA",
+   "narration": "The weird thing is, these salt glaciers aren't everywhere. The Zagros range is split in two by something called the Kazerun fault. To the northwest, the mountains are high and narrow, and there is almost no salt. But to the southeast, the salt layer acts like a slippery lubricant, letting the Earth's crust spread out wider and lower.",
+   "shots": [
+    {
+     "cue": "narrow",
+     "type": "image",
+     "src": "images/ep20261219r261/zagros_iraq.jpg",
+     "caption": "Northern Zagros",
+     "sub": "Erbil, Iraq",
+     "move": "in"
+    },
+    {
+     "cue": "lubricant",
+     "type": "image",
+     "src": "images/ep20261219r261/fars_dorudzan_dashtak_panora.jpg",
+     "caption": "Southern Zagros landscape",
+     "sub": "Fars Province",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/the_view_of_dena_from_semiro.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "The collision is still happening right now. GPS measurements show the current rate of shortening in the southeast Zagros is about 10 mm/a. That pressure keeps the salt diapirs active. If the movement stopped, the salt would eventually stop rising. But as long as the plates keep pushing, the salt keeps flowing. But wait—there's a reason these mountains haven't just washed away.",
+   "shots": [
+    {
+     "cue": "pressure",
+     "type": "image",
+     "src": "images/ep20261219r261/mountain_child.jpg",
+     "caption": "Mount Dena",
+     "move": "in",
+     "sub": "Highest point in Zagros"
+    },
+    {
+     "cue": "washed",
+     "type": "image",
+     "src": "images/ep20261219r261/fars_province_rainfall_perce.jpg",
+     "caption": "Rainfall chart",
+     "sub": "Fars Province",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CAVES AND ANCIENT WINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/mountain_child.jpg",
+   "caption": "Village life in Zagros",
+   "sub": "Kurdistan, Iran",
+   "move": "left",
+   "date": "5400 BC",
+   "narration": "Humans have lived in these folding mountains for a long, long time. Neanderthals were using caves here, with remains dating from about 65,000 to 35,000 years ago. In places like Shanidar Cave, researchers found the remains of ten individuals. Later, around 9000 BC, some of the world's very first farmers started planting crops in the foothills. The Zagros wasn't just a barrier; it was a home.",
+   "shots": [
+    {
+     "cue": "neanderthals",
+     "type": "image",
+     "src": "images/ep20261219r261/x.jpg",
+     "caption": "Ancient stone pathway",
+     "sub": "Behbahan, Iran",
+     "move": "out"
+    },
+    {
+     "cue": "farmers",
+     "type": "image",
+     "src": "images/ep20261219r261/2019_09_09_iran_fars_provinc.jpg",
+     "caption": "Goat herder",
+     "sub": "Pasargad County",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/dalma_ceramic_vessel.jpg",
+   "caption": "Dalma ceramic vessel",
+   "sub": "Ancient Iran",
+   "move": "in",
+   "date": "5400 BC",
+   "narration": "They even found some of the earliest evidence of wine production here, dating between 3500 and 5400 BC. Imagine that—people were storing wine in these mountains thousands of years before the pyramids were built. They used ceramic vessels to keep it cool. But the people living here today have to deal with a environment that is constantly shifting under their feet.",
+   "shots": [
+    {
+     "cue": "wine",
+     "type": "info",
+     "kind": "compare",
+     "title": "First Wine Production",
+     "items": [
+      {
+       "label": "Zagros Mountains",
+       "value": "~5400 BC",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Great Pyramid",
+       "value": "~2500 BC",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "shifting",
+     "type": "image",
+     "src": "images/ep20261219r261/qashqai_nomad_settlement.jpg",
+     "caption": "Nomad settlement",
+     "sub": "Southern Iran",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SALT NOMADS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/qashqai_nomad_woman.jpg",
+   "caption": "Qashqai nomad",
+   "sub": "Fars Province",
+   "move": "right",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "Today, tribes like the Qashqai and the Lurs still move through these mountains. They are pastoralists, moving their herds from the high slopes in summer to the warmer valleys in winter. They navigate a landscape of limestone and salt, where the water is often filled with dissolved gypsum. It’s a tough life, but it’s one they’ve mastered over centuries.",
+   "shots": [
+    {
+     "cue": "herds",
+     "type": "image",
+     "src": "images/ep20261219r261/qashqai_nomad_lady_grazing_s.jpg",
+     "caption": "Grazing sheep",
+     "sub": "Iran",
+     "move": "in"
+    },
+    {
+     "cue": "gypsum",
+     "type": "image",
+     "src": "images/ep20261219r261/wild_goat_herd_zagros_behbah.jpg",
+     "caption": "Wild goats in Zagros",
+     "sub": "Behbahan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/qashqai_nomad_making_yarn_01.jpg",
+   "caption": "Spinning wool",
+   "sub": "Qashqai tribe",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "The Qashqai are especially famous for their wool spinning and weaving. They live in tents, often near the very salt domes that scientists are so obsessed with. While the nomads see the salt as part of the scenery, oil companies see it as a giant 'X' on a treasure map. Because where there is salt, there is usually something else.",
+   "shots": [
+    {
+     "cue": "tents",
+     "type": "image",
+     "src": "images/ep20261219r261/qashqai_nomad_settlement_3.jpg",
+     "caption": "Nomad life",
+     "sub": "Southern Iran",
+     "move": "right"
+    },
+    {
+     "cue": "treasure",
+     "type": "image",
+     "src": "images/ep20261219r261/map_of_fars_and_it_s_surroun.jpg",
+     "caption": "Map of Fars region",
+     "sub": "Southern Iran",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE UNDERGROUND FORTUNE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/muskellunge_usfws.jpg",
+   "caption": "Salt dome structure",
+   "move": "in",
+   "sub": "Firuzabad",
+   "date": "PRESENT DAY",
+   "narration": "Salt is impermeable, meaning nothing can leak through it. As the salt diapirs rise, they often bend the surrounding rock layers into 'traps.' These traps are where oil and gas get stuck for millions of years. Most of the oil we use today was found because of salt tectonics. But the salt might serve a new purpose soon.",
+   "shots": [
+    {
+     "cue": "traps",
+     "type": "image",
+     "src": "images/ep20261219r261/egretta_thula_at_las_gallina.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "purpose",
+     "type": "image",
+     "src": "images/ep20261219r261/zagros_mountains_iran_srtm_s.jpg",
+     "caption": "Geologic structure",
+     "sub": "Zagros",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/pikiwiki_israel_48262_persia.jpg",
+   "caption": "Salt glacier colors",
+   "move": "in",
+   "sub": "Zagros Mountains",
+   "date": "PRESENT DAY",
+   "narration": "Scientists are now studying these salt domes as potential storage sites for fuel or even hazardous waste. They are some of the most stable structures on the planet—as long as it stays dry. If Iran’s climate ever became wet and rainy, these flowing mountains would simply dissolve and vanish into the Persian Gulf. But for now, they remain a geological miracle.",
+   "shots": [
+    {
+     "cue": "waste",
+     "type": "image",
+     "src": "images/ep20261219r261/fars_dorudzan_dashtak_panora.jpg",
+     "caption": "Arid landscape",
+     "sub": "Southern Iran",
+     "move": "left"
+    },
+    {
+     "cue": "miracle",
+     "type": "image",
+     "src": "images/ep20261219r261/fars_province_iran_571648003.jpg",
+     "caption": "Satellite view",
+     "move": "in",
+     "sub": "Namakiers"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/qashqai_nomad_kids.jpg",
+   "caption": "Children of the Zagros",
+   "sub": "Iran",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "It’s wild to think that solid rock can act like a liquid if you just give it enough pressure and time. Would you want to live near a mountain that’s technically melting? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "pressure",
+     "type": "image",
+     "src": "images/ep20261219r261/the_environs_of_borujerd_gol.jpg",
+     "caption": "The Zagros range",
+     "sub": "Iran",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SPACE SALT AND DARK CLAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/coracias_garrulus_in_shirahm.jpg",
+   "caption": "Dark patches of salt",
+   "move": "in",
+   "sub": "Zagros Mountains",
+   "date": "PRESENT DAY",
+   "narration": "You might expect a salt glacier to be bright white, but many in the Zagros are surprisingly dark. This is because the rising salt isn't pure. It drags up clay and minerals like anhydrite and gypsum from deep underground. It’s a messy, moving chemical cocktail. But not all salt glaciers are made of the same stuff.",
+   "shots": [
+    {
+     "cue": "clay",
+     "type": "image",
+     "src": "images/ep20261219r261/cebras_de_burchell_equus_qua.jpg",
+     "caption": "Minerals in the salt",
+     "move": "in",
+     "sub": "Firuzabad, Iran"
+    },
+    {
+     "cue": "cocktail",
+     "type": "image",
+     "src": "images/ep20261219r261/persian_fallow_deers_in_dash.jpg",
+     "caption": "Chemical flow patterns",
+     "move": "in",
+     "sub": "Southern Iran"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LÜNEBURG GLACIER",
+   "date": "PRESENT DAY",
+   "narration": "In Lüneburg, Germany, there is a salt glacier made of gypsum and carbonate instead of halite. These formations are so rare on Earth that scientists have started looking for them in space. Mars has salt glaciers made of sulfates. A paper published in November 2023 suggests that salt glaciers composed of halite might also be present on Mercury.",
+   "shots": [
+    {
+     "cue": "space",
+     "type": "image",
+     "src": "images/ep20261219r261/persian_blue_ischnura_interm.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "mercury",
+     "type": "info",
+     "kind": "compare",
+     "title": "Glacier Composition",
+     "items": [
+      {
+       "label": "Mars",
+       "value": "Sulfates",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Mercury",
+       "value": "Halite",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/fars_province_ethnic_map.jpg",
+   "caption": "Geologic window",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Zagros Range",
+   "date": "PRESENT DAY",
+   "narration": "These flows are a window into how planets move deep inside. By watching the Zagros namakiers, we can guess how salt behaves on worlds we’ve never even touched. But Earth has a way of hiding its oldest secrets. Some of the most massive salt glaciers in history aren't even on the surface anymore.",
+   "shots": [
+    {
+     "cue": "touched",
+     "type": "image",
+     "src": "images/ep20261219r261/copper_sunbird_cinnyris_cupr.jpg",
+     "caption": "Ancient rock layers",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Western Iran"
+    },
+    {
+     "cue": "surface",
+     "type": "image",
+     "src": "images/ep20261219r261/wildlife_photographer_giles.jpg",
+     "caption": "Hidden structures",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Lorestan, Iran"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BURIED GIANTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany",
+    "Mexico"
+   ],
+   "highlight": [
+    "Germany",
+    "Mexico"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANCIENT SALT FLOWS",
+   "date": "PRESENT DAY",
+   "narration": "Millions of years ago, salt glaciers flowed across Germany and the Gulf of Mexico. Instead of dissolving, they were buried by layers of sand and mud. These 'fossil' glaciers are now trapped in the rock record. They tell us exactly how the Earth’s crust was stretching and squeezing during the Triassic and Miocene eras.",
+   "shots": [
+    {
+     "cue": "buried",
+     "type": "image",
+     "src": "images/ep20261219r261/qashqai_nomad_lady.jpg",
+     "caption": "Sediment layers",
+     "move": "in",
+     "sub": "Fars Province"
+    },
+    {
+     "cue": "squeezing",
+     "type": "image",
+     "src": "images/ep20261219r261/qashqai_nomad_settlement_2.jpg",
+     "caption": "Tectonic folding",
+     "move": "in",
+     "sub": "Erbil, Iraq"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/wild_goat_herd_zagros_behbah.jpg",
+   "caption": "Wild goats",
+   "sub": "Behbahan, Iran",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "While the salt moves below, a wild world thrives above. In the Zagros, you’ll find wild goats navigating the sharp limestone ridges. Persian fallow deer hide in the brush, and bright birds like the roller fly through the valleys. The salt creates a unique landscape that has supported these animals for thousands of years.",
+   "shots": [
+    {
+     "cue": "deer",
+     "type": "image",
+     "src": "images/ep20261219r261/persian_fallow_deers_in_dash.jpg",
+     "caption": "Persian fallow deer",
+     "sub": "Wildlife refuge",
+     "move": "out"
+    },
+    {
+     "cue": "roller",
+     "type": "image",
+     "src": "images/ep20261219r261/coracias_garrulus_in_shirahm.jpg",
+     "caption": "European roller",
+     "sub": "Shirahmad refuge",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Density Contrast",
+   "sub": "kg/m3",
+   "items": [
+    {
+     "label": "Salt",
+     "value": 2160.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Overburden",
+     "value": 2600.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "So, how does rock flow like a river? It’s all about density. Most rocks get heavier as they are buried, but salt stays light. Gravity forces the heavy sediment down, which squeezes the salt upward like toothpaste. Once it hits the surface, gravity pulls it downhill, creating a glacier that never freezes.",
+   "shots": [
+    {
+     "cue": "toothpaste",
+     "type": "image",
+     "src": "images/ep20261219r261/qashqai_nomad_settlement_4.jpg",
+     "caption": "Salt piercing the surface",
+     "move": "in",
+     "sub": "Konar Siyah"
+    },
+    {
+     "cue": "downhill",
+     "type": "image",
+     "src": "images/ep20261219r261/qashqai_nomad_settlement_5.jpg",
+     "caption": "Flowing salt",
+     "move": "in",
+     "sub": "Zagros Mountains"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r261/the_view_of_dena_from_semiro.jpg",
+   "caption": "The peaks of Dena",
+   "sub": "Highest point",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "These namakiers prove that our planet is much more fluid than it looks. It just takes a few million years to see the change. Would you ever want to hike across a glacier made of salt? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "change",
+     "type": "image",
+     "src": "images/ep20261219r261/qashqai_nomad_kids.jpg",
+     "caption": "Living in the Zagros",
+     "sub": "Southern Iran",
+     "move": "in"
+    }
+   ]
+  }
+ ]
+}

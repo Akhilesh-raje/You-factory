@@ -1,0 +1,42 @@
+{
+ "title": "SALT ON MARS? / AND MERCURY",
+ "shortTitle": [
+  "SALT ON MARS?",
+  "AND MERCURY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r261/as_salt_glaciers.jpg",
+   "caption": "Alien landscape?",
+   "sub": "Iran",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Salt glaciers are incredibly rare on Earth, but scientists have discovered them on other planets too.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Salt Glaciers on Mars & Mercury",
+   "narration": "Mars has similar salt flows made of sulfates, and new research suggests they might exist on Mercury as well.",
+   "shots": [],
+   "bg": "images/ep20261219r261/as_salt_glaciers.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r261/saltglaciers_zagrosmtns_2001.jpg",
+   "caption": "Namakiers",
+   "sub": "Zagros",
+   "move": "out",
+   "narration": "See the closest thing we have to an alien landscape right here on Earth at Polo.",
+   "shots": []
+  }
+ ]
+}
