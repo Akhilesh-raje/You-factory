@@ -366,5 +366,13 @@
   "kind": "quota",
   "summary": "The YouTube API daily upload quota has been exceeded. The system attempted to upload too many videos in a single day, hitting the limit allowed by Google.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50450132792",
+  "date": "2026-12-19 05:56",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "needs_user",
+  "summary": "The Google Drive API refresh token has expired (likely due to the 7-day limit for apps in 'Testing' status), preventing the archival of video files.",
+  "action": "opened an issue for you"
  }
 ]
