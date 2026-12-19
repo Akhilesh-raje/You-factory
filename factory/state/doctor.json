@@ -502,5 +502,13 @@
   "kind": "quota",
   "summary": "YouTube Data API daily quota was exceeded while uploading the episode's Shorts. The 10,000 units daily limit resets at midnight Pacific Time.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50535424194",
+  "date": "2026-12-19 20:56",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The automated video generation run failed because free LLM endpoints returned malformed JSON during the text extension phase, combined with temporary Wikimedia search server timeouts.",
+  "action": "re-ran the factory once"
  }
 ]
