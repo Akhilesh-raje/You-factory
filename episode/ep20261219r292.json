@@ -1,0 +1,967 @@
+{
+ "title": "Why Does Real TEQUILA Legally Belong to Just ONE Plant?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/agave_fields_mountain.jpg",
+   "caption": "Agave fields in Jalisco",
+   "sub": "Central Western Mexico",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "More than three hundred million spiky blue plants are ripped from Mexico's volcanic earth every single year just to satisfy the world's bars. I'm Maya, welcome to Polo—and this liquid empire hides a shocking legal lockdown. If you try to make this drink anywhere else, over forty countries will legally seize your bottles.",
+   "shots": [
+    {
+     "cue": "volcanic",
+     "type": "image",
+     "src": "images/ep20261219r292/campo_y_cerro.jpg",
+     "caption": "Red volcanic soil landscape",
+     "sub": "Tequila, Jalisco",
+     "move": "left"
+    },
+    {
+     "cue": "lockdown",
+     "type": "map",
+     "focus": [
+      "Mexico"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JALISCO HEARTLAND"
+    },
+    {
+     "cue": "seize",
+     "type": "image",
+     "src": "images/ep20261219r292/venta_de_tequila_en_tequila.jpg",
+     "caption": "Tequila retail shop",
+     "sub": "Jalisco, Mexico",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/agave_tequilana_1.jpg",
+   "caption": "Agave tequilana plant",
+   "sub": "Jalisco, Mexico",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "True tequila cannot come from just any desert succulent. By Mexican law, it must be distilled exclusively from one single variety: the blue agave plant. Other agave spirits are classified as mezcal, but tequila stands alone under strict government regulations.",
+   "shots": [
+    {
+     "cue": "variety",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_tequilana_jay8085.jpg",
+     "caption": "Blue Agave specimen",
+     "sub": "Tequila, Mexico",
+     "move": "left"
+    },
+    {
+     "cue": "mezcal",
+     "type": "image",
+     "src": "images/ep20261219r292/tequilas_jpg.jpg",
+     "caption": "Bottles of Mexican spirits",
+     "sub": "Commercial brands",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mexico"
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TOWN OF TEQUILA",
+   "date": "PRESENT DAY",
+   "narration": "Most of it comes from the area surrounding the town of Tequila, about sixty-five kilometers northwest of Guadalajara, and the highlands of Los Altos in Jalisco. Back in 2006, the area around Tequila earned UNESCO World Heritage status, officially named the Agave Landscape and Ancient Industrial Facilities of Tequila, because of its deep cultural and historical significance.",
+   "shots": [
+    {
+     "cue": "highlands",
+     "type": "image",
+     "src": "images/ep20261219r292/paisaje_agavero_de_jose_cuer.jpg",
+     "caption": "Jose Cuervo agave landscape",
+     "sub": "Tequila, Jalisco",
+     "move": "in"
+    },
+    {
+     "cue": "heritage",
+     "type": "image",
+     "src": "images/ep20261219r292/paisaje_agavero_en_para_so_a.jpg",
+     "caption": "UNESCO protected landscape",
+     "sub": "Paraiso Azul, Jalisco",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/agave_fields_hill.jpg",
+   "caption": "Rolling hills of agave",
+   "sub": "Tequila Valley",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "The geography completely alters the flavor. Agaves grown in the Los Altos highlands grow larger and taste sweeter and fruitier. Plants harvested down in the valley region carry a noticeably more herbaceous, earthy fragrance. But harvesting them is where modern machinery completely fails.",
+   "shots": [
+    {
+     "cue": "highlands",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_field_in_jalisco_mexic.jpg",
+     "caption": "Highland agave plantation",
+     "sub": "Jalisco, Mexico",
+     "move": "right"
+    },
+    {
+     "cue": "machinery",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_plants.jpg",
+     "caption": "Agave plants before harvest",
+     "sub": "Jalisco, Mexico",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BLADE OF THE JIMADOR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/el_jimador_jpg.jpg",
+   "caption": "Jimador working in the field",
+   "sub": "Jalisco, Mexico",
+   "move": "left",
+   "fit": "contain",
+   "date": "CENTURIES OF TRADITI",
+   "narration": "Despite global multi-million dollar corporations buying up brands, no combine harvester or tractor can pick this crop. Planting, tending, and harvesting remain entirely manual, carried out by specialized generational experts known as jimadores.",
+   "shots": [
+    {
+     "cue": "corporations",
+     "type": "image",
+     "src": "images/ep20261219r292/tequila_factory.jpg",
+     "caption": "Distillery facilities",
+     "sub": "Hacienda Dona Engracia",
+     "move": "out"
+    },
+    {
+     "cue": "generational",
+     "type": "image",
+     "src": "images/ep20261219r292/paisaje_agaves_cerca_de_tequ.jpg",
+     "caption": "Agave field terrain",
+     "sub": "Near Tequila, Jalisco",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/blaue_agaven_im_park.jpg",
+   "caption": "Agave plant center",
+   "sub": "Botanical specimen",
+   "move": "in",
+   "date": "CENTURIES OF TRADITI",
+   "narration": "Jimadores watch the plants for years. If a central flower stalk called a quiote shoots up, it can reach several meters high. But if it blooms, the agave dies. So the jimadores must manually trim the quiote back, forcing all carbohydrates to concentrate in the heart.",
+   "shots": [
+    {
+     "cue": "blooms",
+     "type": "image",
+     "src": "images/ep20261219r292/flickr_brewbooks_agave_victo.jpg",
+     "caption": "Agave structure",
+     "sub": "Agavaceae family",
+     "move": "left"
+    },
+    {
+     "cue": "heart",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_5726704413.jpg",
+     "caption": "Mature agave plant",
+     "sub": "North of Jalpa",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/el_jimador_jpg.jpg",
+   "caption": "Jimador using a sharp coa",
+   "sub": "Harvesting piña",
+   "move": "right",
+   "fit": "contain",
+   "date": "CENTURIES OF TRADITI",
+   "narration": "When harvest day arrives, the jimador uses a coa—a long pole tipped with a razor-sharp circular blade. With rhythmic swings, they slice away dozens of spiky leaves to uncover the massive, succulent core known as the piña.",
+   "shots": [
+    {
+     "cue": "circular",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_tequilana_1.jpg",
+     "caption": "Spiky blue leaves",
+     "sub": "Agave tequilana",
+     "move": "in"
+    },
+    {
+     "cue": "piña",
+     "type": "image",
+     "src": "images/ep20261219r292/distillery_oven_loaded_with.jpg",
+     "caption": "Harvested agave piñas",
+     "sub": "El Jimador factory",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Average Piña Weight",
+   "sub": "kilograms",
+   "items": [
+    {
+     "label": "Valley Piña",
+     "value": 70.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Highland Piña",
+     "value": 110.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "CENTURIES OF TRADITI",
+   "narration": "These cores are enormous. A valley piña averages about seventy kilograms, while highland piñas can weigh up to one hundred and ten kilograms. If you cut them too early or too late, fermentation is ruined. But how did people ever figure out how to distill them?",
+   "shots": [
+    {
+     "cue": "highland",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_5726698551.jpg",
+     "caption": "Fields of agave",
+     "sub": "Jalpa region",
+     "move": "right"
+    },
+    {
+     "cue": "distill",
+     "type": "image",
+     "src": "images/ep20261219r292/tequila_distillery_oven_jpg.jpg",
+     "caption": "Traditional baking oven",
+     "sub": "Amatitán, Jalisco",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FILIPINO CONNECTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/image_from_page_326_of_mexic.jpg",
+   "caption": "Historical archival engraving",
+   "sub": "Historic Mexican culture",
+   "move": "left",
+   "date": "1500S–1700S",
+   "narration": "Before distillation existed in the Americas, indigenous peoples fermented agave sap into a cloudy drink called pulque for thousands of years. Pulque was fermented, never distilled. The secret to distilling agave juice actually arrived across the Pacific Ocean.",
+   "shots": [
+    {
+     "cue": "distilled",
+     "type": "image",
+     "src": "images/ep20261219r292/guadalajara_tequila_town_12.jpg",
+     "caption": "Historic architecture",
+     "sub": "Guadalajara region",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "pacific",
+     "type": "map",
+     "focus": [
+      "Philippines",
+      "Mexico"
+     ],
+     "highlight": [
+      "Philippines",
+      "Mexico"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRANS-PACIFIC ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mexico"
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NUEVA GALICIA DISTILLATION",
+   "date": "1500S–1700S",
+   "narration": "Filipino sailors and migrants brought distillation technology into the coastal regions of Nueva Galicia. During the middle of the eighteenth century, distilling expertise moved away from the shoreline and spread inward to the high valleys of Magdalena, Amatitán, El Arenal, and Tequila. The resulting mezcal spirit took the town's name: tequila.",
+   "shots": [
+    {
+     "cue": "amatitán",
+     "type": "image",
+     "src": "images/ep20261219r292/tequila_distillery_oven_jpg.jpg",
+     "caption": "Baking agave hearts",
+     "sub": "Amatitán, Jalisco",
+     "move": "left"
+    },
+    {
+     "cue": "name",
+     "type": "image",
+     "src": "images/ep20261219r292/tequila_town_street_21030980.jpg",
+     "caption": "Streets of Tequila town",
+     "sub": "Jalisco, Mexico",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/paisaje_agavero_de_jose_cuer.jpg",
+   "caption": "Jose Cuervo landscape",
+   "sub": "Tequila, Jalisco",
+   "move": "right",
+   "date": "1500S–1700S",
+   "narration": "King Carlos IV of Spain gave the Cuervo clan the initial official permit to produce tequila commercially. A century later, Don Cenobio Sauza, who served as Municipal President of Tequila in the 1880s, became the first person to export it to the United States.",
+   "shots": [
+    {
+     "cue": "century",
+     "type": "image",
+     "src": "images/ep20261219r292/tequila_town_distillery_2083.jpg",
+     "caption": "Historic distillery facade",
+     "sub": "Tequila, Jalisco",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "export",
+     "type": "image",
+     "src": "images/ep20261219r292/tequila_town_carriage_208369.jpg",
+     "caption": "Tequila town square",
+     "sub": "Jalisco, Mexico",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/tequilas_jpg.jpg",
+   "caption": "Tequila bottles collection",
+   "sub": "Mexican brands",
+   "move": "out",
+   "fit": "contain",
+   "date": "1500S–1700S",
+   "narration": "Harry J. launched the initial American tequila distillery back in 1936 within Nogales, Arizona. Karns, former Arizona state senator and Nogales Mayor. Karns. Ownership of the name \"tequila\" was claimed as exclusive intellectual property by Mexico's administration back in 1974.",
+   "shots": [
+    {
+     "cue": "arizona",
+     "type": "map",
+     "focus": [
+      "Mexico",
+      "Guatemala",
+      "Belize"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1974 IP PROTECTION"
+    },
+    {
+     "cue": "intellectual",
+     "type": "image",
+     "src": "images/ep20261219r292/bandera_of_mexican_tequila_r.jpg",
+     "caption": "Traditional Mexican serving",
+     "sub": "Mexico City restaurant",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CHEMISTRY OF THE BOIL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/tequila_oven.jpg",
+   "caption": "Traditional tequila kiln",
+   "sub": "Hacienda Dona Engracia",
+   "move": "left",
+   "fit": "contain",
+   "date": "INSIDE THE FACTORY",
+   "narration": "Inside the distilleries, turning tough piñas into liquor is a brutal mechanical process. First, the harvested hearts are slowly baked inside giant ovens. This prolonged heat breaks down complex carbohydrate fructans into simple, fermentable fructose.",
+   "shots": [
+    {
+     "cue": "baked",
+     "type": "image",
+     "src": "images/ep20261219r292/distillery_oven_loaded_with.jpg",
+     "caption": "Oven loaded with agaves",
+     "sub": "El Jimador distillery",
+     "move": "out"
+    },
+    {
+     "cue": "fructose",
+     "type": "image",
+     "src": "images/ep20261219r292/tequila_barrel_jpg.jpg",
+     "caption": "Agave oven cooking",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Amatitán facility"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/tequila_factory.jpg",
+   "caption": "Processing facilities",
+   "sub": "Tequila distillery",
+   "move": "in",
+   "date": "INSIDE THE FACTORY",
+   "narration": "Next, the baked cores are shredded or crushed under a colossal rotating stone wheel called a tahona. The remaining dry pulp fiber, called bagazo, is recycled into animal feed, compost, paper, or fuel—though some distillers toss it back into the vat for extra flavor.",
+   "shots": [
+    {
+     "cue": "tahona",
+     "type": "image",
+     "src": "images/ep20261219r292/tequilafermentationvatmuseum.jpg",
+     "caption": "Fermentation vat display",
+     "sub": "National Museum of Tequila",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "bagazo",
+     "type": "image",
+     "src": "images/ep20261219r292/vinha_retirada_do_artigo.jpg",
+     "caption": "Agricultural plant growth",
+     "sub": "Botanical research",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/tequilafermentationvatmuseum.jpg",
+   "caption": "Historic wooden vat",
+   "sub": "Tequila Museum, Jalisco",
+   "move": "right",
+   "fit": "contain",
+   "date": "INSIDE THE FACTORY",
+   "narration": "The extracted juice pours into massive vats for anaerobic fermentation. Without added inoculum, wild yeasts take up to seven days. Adding inoculum speeds it up to between twenty hours and three days, producing a low-alcohol wort of four to nine percent.",
+   "shots": [
+    {
+     "cue": "inoculum",
+     "type": "image",
+     "src": "images/ep20261219r292/s_cerevisiae_under_dic_micro.jpg",
+     "caption": "Saccharomyces cerevisiae cells",
+     "sub": "DIC microscopy",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "nine",
+     "type": "info",
+     "kind": "bars",
+     "title": "Fermentation Alcohol Yield",
+     "sub": "percent alcohol by volume",
+     "items": [
+      {
+       "label": "Minimum Wort",
+       "value": 4.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Maximum Wort",
+       "value": 9.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/flessen_drank.jpg",
+   "caption": "Stainless steel facility",
+   "move": "in",
+   "sub": "Hacienda Dona Engracia",
+   "date": "INSIDE THE FACTORY",
+   "narration": "Central Mexico's climate makes this tricky. Daytime temperatures often reach thirty-one to thirty-five degrees Celsius. Excessive heat can cripple yeast efficiency or spur erratic higher-order alcohols like isobutanol through the Ehrlich pathway. To survive the heat, modern producers rely on large stainless steel tanks.",
+   "shots": [
+    {
+     "cue": "thirty-five",
+     "type": "image",
+     "src": "images/ep20261219r292/catedral_de_guadalajara_202.jpg",
+     "caption": "Guadalajara climate zone",
+     "sub": "Central Western Mexico",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "stainless",
+     "type": "image",
+     "src": "images/ep20261219r292/limones_con_sal_jpg.jpg",
+     "caption": "Vat engineering exhibit",
+     "move": "in",
+     "sub": "National Museum of Tequila"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Older Agave Chemical Shift",
+   "sub": "percent increase in concentration",
+   "items": [
+    {
+     "label": "Amyl Alcohol Increase",
+     "value": 30.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "INSIDE THE FACTORY",
+   "narration": "Plant age dramatically shifts the chemistry. If agaves are harvested too young, distillers detect higher levels of methanol. But if they wait for older plants, the concentration of amyl alcohol spikes by thirty percent, enriching the spirit's complex organoleptic compounds.",
+   "shots": [
+    {
+     "cue": "methanol",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_plants.jpg",
+     "caption": "Field of blue agaves",
+     "sub": "Jalisco harvest",
+     "move": "out"
+    },
+    {
+     "cue": "organoleptic",
+     "type": "image",
+     "src": "images/ep20261219r292/flessen_drank.jpg",
+     "caption": "Distilled liquor bottles",
+     "sub": "Finished spirits",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GLOBAL LEGAL FORTRESS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/tequila_barrel_jpg.jpg",
+   "caption": "Aging oak barrels",
+   "sub": "Tequila warehouse",
+   "move": "in",
+   "fit": "contain",
+   "date": "2000S–PRESENT",
+   "narration": "Mexican law strictly mandates at least two rounds of distillation. The first produces a liquid called ordinario. The second yields silver tequila. Bottled immediately, it stays crystal clear. Pumped into wooden barrels, it ages into amber, mellower spirits.",
+   "shots": [
+    {
+     "cue": "ordinario",
+     "type": "image",
+     "src": "images/ep20261219r292/tequila_silver_reposado_and.jpg",
+     "caption": "Silver, reposado, and añejo",
+     "sub": "Color maturation",
+     "move": "left"
+    },
+    {
+     "cue": "barrels",
+     "type": "image",
+     "src": "images/ep20261219r292/wilhelm_kuhnert_south_americ.jpg",
+     "caption": "Stacked wooden casks",
+     "move": "in",
+     "sub": "Aging facility"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/tequila_silver_reposado_and.jpg",
+   "caption": "Patron tequila lineup",
+   "sub": "Aged varieties",
+   "move": "right",
+   "date": "2000S–PRESENT",
+   "narration": "In 2006, regulators created the extra añejo class, demanding a minimum of three years of aging. That same year, a company in Tequila called Tequila Ley point nine-two-five sold a one-liter platinum and gold bottle for two hundred and twenty-five thousand dollars, setting a Guinness World Record.",
+   "shots": [
+    {
+     "cue": "platinum",
+     "type": "info",
+     "kind": "compare",
+     "title": "Record Tequila Bottle",
+     "items": [
+      {
+       "label": "Standard Bottle",
+       "value": "~$40",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Ley .925 Bottle",
+       "value": "$225,000",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "record",
+     "type": "image",
+     "src": "images/ep20261219r292/venta_de_tequila_en_tequila.jpg",
+     "caption": "Bottles on commercial display",
+     "sub": "Tequila shop",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mexico",
+    "Canada"
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NAFTA TRADE TENSION",
+   "date": "2000S–PRESENT",
+   "narration": "Maintaining this monopoly triggered fierce international battles. In 2003, Mexico proposed requiring all tequila to be bottled inside Mexico to guarantee quality. Liquor companies in the United States pushed back hard, warning that bottling plants in California, Arkansas, Missouri, and Kentucky would lose jobs.",
+   "shots": [
+    {
+     "cue": "bottled",
+     "type": "image",
+     "src": "images/ep20261219r292/day_74_blue_glass_agave_3308.jpg",
+     "caption": "Bottled spirit inventory",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Bulk distribution"
+    },
+    {
+     "cue": "kentucky",
+     "type": "image",
+     "src": "images/ep20261219r292/guadalajara_tequila_town_06.jpg",
+     "caption": "Historic town scene",
+     "sub": "Tequila region",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Israel",
+    "Japan",
+    "Mexico"
+   ],
+   "highlight": [
+    "Israel",
+    "Japan",
+    "Mexico"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PROTECTED STATUS DEALS",
+   "date": "2000S–PRESENT",
+   "narration": "On January 17, 2006, both nations compromised, signing an agreement permitting bulk exports under a strict registry. Global treaties additionally block selling any \"tequila\" made outside of Mexico, as the EU recognized it as a protected designation of origin in 1997, alongside similar bilateral pacts with nations like Israel and Japan.",
+   "shots": [
+    {
+     "cue": "exports",
+     "type": "image",
+     "src": "images/ep20261219r292/tequila_town_distillery_2083.jpg",
+     "caption": "Export distillery operations",
+     "sub": "Jalisco, Mexico",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "union",
+     "type": "image",
+     "src": "images/ep20261219r292/guadalajara_tequila_town_03.jpg",
+     "caption": "Town of Tequila plaza",
+     "sub": "Jalisco, Mexico",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China",
+    "Mexico"
+   ],
+   "highlight": [
+    "China",
+    "Mexico"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SHANGHAI TRADE ROUTE",
+   "date": "2000S–PRESENT",
+   "narration": "Then in 2013, China lifted its ban on 100% blue agave tequila after a state visit from Xi Jinping. Mexico's top sixteen producers invested up to three million dollars each to break into the market, shipping over seventy thousand bottles to Shanghai in a single debut event.",
+   "shots": [
+    {
+     "cue": "producers",
+     "type": "image",
+     "src": "images/ep20261219r292/el_capricho_rillo_de_gallo_g.jpg",
+     "caption": "Premium tequila lineup",
+     "move": "in",
+     "sub": "Commercial brands"
+    },
+    {
+     "cue": "shanghai",
+     "type": "image",
+     "src": "images/ep20261219r292/day_74_blue_glass_agave_3308.jpg",
+     "caption": "Glass agave cocktail swizzle",
+     "sub": "Guadalajara design",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "2024 Tequila Sales",
+   "sub": "millions of USD, Tequila municipality",
+   "items": [
+    {
+     "label": "International Sales",
+     "value": 572.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "2000S–PRESENT",
+   "narration": "By 2024, international sales from the municipality of Tequila alone hit roughly five hundred and seventy-two million dollars. Over one hundred distilleries pump out more than nine hundred brands, yet every legal bottle requires thirty-five to fifty-five percent alcohol and originates in Jalisco or tiny slivers of four bordering states.",
+   "shots": [
+    {
+     "cue": "nine",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_fields_mountain.jpg",
+     "caption": "Commercial tequila store",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Jalisco, Mexico"
+    },
+    {
+     "cue": "states",
+     "type": "map",
+     "focus": [
+      "Mexico"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JALISCO & REGULATORY STATES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/limones_con_sal_jpg.jpg",
+   "caption": "Limes and salt accompaniment",
+   "sub": "Traditional serving",
+   "move": "out",
+   "date": "2000S–PRESENT",
+   "narration": "Whether enjoyed neat in Mexico or slammed as a shot with salt and lime abroad, every drop traces back to that volcanic earth and the generational strike of a jimador's coa. Did you know a single succulent held this much global legal power? Tell me in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "earth",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_fields_hill.jpg",
+     "caption": "Volcanic agave fields",
+     "move": "out",
+     "sub": "Jalisco landscape"
+    },
+    {
+     "cue": "coa",
+     "type": "image",
+     "src": "images/ep20261219r292/tequila_oven.jpg",
+     "caption": "Jimador with harvesting coa",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Field harvest"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261219r292/bandera_of_mexican_tequila_r.jpg",
+     "caption": "Tequila presentation",
+     "sub": "Mexican restaurant",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WASTEWATER CRISIS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Tequila Wastewater Ratio",
+   "sub": "liters of waste per liter of tequila",
+   "items": [
+    {
+     "label": "Tequila",
+     "value": 1.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Vinaza Waste",
+     "value": 11.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "ENVIRONMENTAL TOLL",
+   "narration": "Behind the golden bottles and strict global laws lies a brutal environmental byproduct. For every single liter of tequila produced, up to eleven liters of toxic wastewater are left behind. This acidic runoff is known locally as vinaza.",
+   "shots": [
+    {
+     "cue": "golden",
+     "type": "image",
+     "src": "images/ep20261219r292/s_cerevisiae_under_dic_micro.jpg",
+     "caption": "Bottled tequila lineup",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Commercial products"
+    },
+    {
+     "cue": "acidic",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_tequilana_jay8085.jpg",
+     "caption": "Distillery grounds",
+     "move": "out",
+     "sub": "Jalisco, Mexico"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/blaue_agaven_im_park.jpg",
+   "caption": "Distillery processing equipment",
+   "move": "out",
+   "sub": "Amatitán facility",
+   "date": "ENVIRONMENTAL TOLL",
+   "narration": "Vinaza is scorching hot, highly acidic, and packed with organic matter. Unchecked discharge into local rivers strips oxygen from the water and destroys aquatic life. But can distilleries turn this ecological nightmare into clean fuel?",
+   "shots": [
+    {
+     "cue": "hot",
+     "type": "image",
+     "src": "images/ep20261219r292/campo_y_cerro.jpg",
+     "caption": "Baking oven interior",
+     "move": "out",
+     "sub": "Hacienda Dona Engracia"
+    },
+    {
+     "cue": "fuel",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_5726704413.jpg",
+     "caption": "Volcanic hillside landscape",
+     "move": "out",
+     "sub": "Tequila, Jalisco"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TURNING WASTE TO POWER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/agave_5726698551.jpg",
+   "caption": "Microscopic yeast cells",
+   "move": "out",
+   "sub": "Biological digestion",
+   "date": "MODERN SOLUTIONS",
+   "narration": "Modern engineering is finally catching up with centuries of tradition. Innovative plants now capture vinaza to feed anaerobic digesters. These massive tanks harness bacteria to break down the acidic sludge without oxygen.",
+   "shots": [
+    {
+     "cue": "plants",
+     "type": "image",
+     "src": "images/ep20261219r292/vinha_retirada_do_artigo.jpg",
+     "caption": "Historical fermentation vat",
+     "move": "out",
+     "sub": "Tequila Museum"
+    },
+    {
+     "cue": "bacteria",
+     "type": "image",
+     "src": "images/ep20261219r292/paisaje_agavero_en_para_so_a.jpg",
+     "caption": "Distillery operations",
+     "move": "out",
+     "sub": "Jalisco, Mexico"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r292/paisaje_agaves_cerca_de_tequ.jpg",
+   "caption": "Bottles of finished liquor",
+   "move": "out",
+   "sub": "Global distribution",
+   "date": "MODERN SOLUTIONS",
+   "narration": "This clever biological process generates biogas to power the distilleries themselves, proving even harsh industrial waste has a hidden second act. Would you try a spirit driven by green energy? Tell me in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "biogas",
+     "type": "image",
+     "src": "images/ep20261219r292/agave_field_in_jalisco_mexic.jpg",
+     "caption": "Assorted tequila bottles",
+     "move": "out",
+     "sub": "Retail display"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261219r292/flickr_brewbooks_agave_victo.jpg",
+     "caption": "Traditional serving ritual",
+     "move": "out",
+     "sub": "Global enjoyment"
+    }
+   ]
+  }
+ ]
+}

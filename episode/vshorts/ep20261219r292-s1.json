@@ -1,0 +1,62 @@
+{
+ "title": "TEQUILA'S SECRET / ASIAN ORIGIN",
+ "shortTitle": [
+  "TEQUILA'S SECRET",
+  "ASIAN ORIGIN"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r292/tequilas_jpg.jpg",
+   "caption": "Tequila bottles",
+   "sub": "Mexican spirit",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Tequila didn't start with the Spanish.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r292/image_from_page_326_of_mexic.jpg",
+   "caption": "Historic agave harvesting",
+   "sub": "Archival drawing",
+   "move": "left",
+   "narration": "Indigenous Mexicans fermented agave into pulque for thousands of years, but never distilled it.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Philippines",
+    "Mexico"
+   ],
+   "highlight": [
+    "Philippines",
+    "Mexico"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "PACIFIC DISTILLATION ROUTE",
+   "narration": "Distillation was actually brought to Mexico's Pacific coast by Filipino sailors.",
+   "shots": [],
+   "bg": "images/ep20261219r292/paisaje_agaves_cerca_de_tequ.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r292/tequila_distillery_oven_jpg.jpg",
+   "caption": "Historic agave oven",
+   "sub": "Amatitán, Jalisco",
+   "move": "right",
+   "narration": "Mezcal distillation spread into the highland valleys of Amatitán, Tequila, Magdalena, and El Arenal in the mid-1700s, and the distinctive mezcal produced became known as \"tequila\". Full story on Polo!",
+   "shots": []
+  }
+ ]
+}

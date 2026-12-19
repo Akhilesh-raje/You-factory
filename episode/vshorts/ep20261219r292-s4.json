@@ -1,0 +1,53 @@
+{
+ "title": "OLD VS YOUNG / AGAVE CHEMISTRY",
+ "shortTitle": [
+  "OLD VS YOUNG",
+  "AGAVE CHEMISTRY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r292/agave_field_in_jalisco_mexic.jpg",
+   "caption": "Agave plantation",
+   "sub": "Jalisco, Mexico",
+   "move": "in",
+   "narration": "Picking an agave plant at the wrong age can literally alter its chemical compounds.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r292/tequilafermentationvatmuseum.jpg",
+   "caption": "Fermentation vat display",
+   "sub": "National Tequila Museum",
+   "move": "left",
+   "fit": "contain",
+   "narration": "Scientists found that young agaves produce higher levels of unwanted methanol during distillation.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "+30%",
+   "label": "Amyl Alcohol in Older Agaves",
+   "narration": "Older plants yield thirty percent more amyl alcohol, drastically improving the rich aroma.",
+   "shots": [],
+   "bg": "images/ep20261219r292/paisaje_agaves_cerca_de_tequ.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r292/tequilas_jpg.jpg",
+   "caption": "Finished tequila bottles",
+   "sub": "Craft expressions",
+   "move": "right",
+   "fit": "contain",
+   "narration": "That subtle shift creates the smooth taste across nine hundred tequila brands. Dive into the full science on Polo!",
+   "shots": []
+  }
+ ]
+}
