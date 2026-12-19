@@ -1,0 +1,52 @@
+{
+ "title": "NO CLAWS NEEDED / DIGGING WITH TEETH",
+ "shortTitle": [
+  "NO CLAWS NEEDED",
+  "DIGGING WITH TEETH"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r295/westelijke_blindmuis_lesser.jpg",
+   "caption": "Lesser blind mole-rat",
+   "sub": "Field photo",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Most digging mammals use giant front claws to tunnel, but blind mole-rats have no such tools.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r295/blind_mole_rat_diggings_01.jpg",
+   "caption": "Fresh diggings",
+   "sub": "Underground",
+   "move": "left",
+   "narration": "They excavate dirt almost exclusively using their powerful front incisors.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkey",
+    "Bulgaria"
+   ],
+   "highlight": [
+    "Turkey"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "RANGE",
+   "narration": "Catch the full story on the Polo channel.",
+   "shots": [],
+   "bg": "images/ep20261219r295/apomys_gracilirostris.jpg"
+  }
+ ]
+}

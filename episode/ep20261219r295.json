@@ -1,0 +1,729 @@
+{
+ "title": "Why Do Blind Mole-Rats BANG Their Heads Against Walls?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Ukraine",
+    "Romania",
+    "Bulgaria"
+   ],
+   "highlight": [
+    "Ukraine"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EASTERN EUROPEAN SOILS",
+   "date": "MODERN ERA",
+   "narration": "Deep beneath the soil of Eastern Europe, a strange mammal spends its entire life in total, pitch-black darkness. I'm Maya, welcome to Polo—and this strange little creature uses physics in a way that honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "mammal",
+     "type": "image",
+     "src": "images/ep20261219r295/spalax_microphthalmus.jpg",
+     "caption": "Blind mole-rat in Ukraine",
+     "sub": "2009",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/westelijke_blindmuis_lesser.jpg",
+   "caption": "Lesser blind mole-rat",
+   "sub": "Greece",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Meet the blind mole-rat. It belongs to the subfamily Spalacinae, packed tightly into the family Spalacidae. But don't look for eyes. They don't have functional ones.",
+   "shots": [
+    {
+     "cue": "eyes",
+     "type": "map",
+     "focus": [
+      "Greece",
+      "Turkey",
+      "Ukraine"
+     ],
+     "highlight": [
+      "Greece"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MEDITERRANEAN RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/blind_mole_rat_mound.jpg",
+   "caption": "Blind mole-rat mound",
+   "sub": "Hungary",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Their very small eyes are completely covered by a layer of skin. They live life in permanent night. Yet, they manage to navigate, find food, and spot rivals without ever seeing a single ray of light.",
+   "shots": [
+    {
+     "cue": "skin",
+     "type": "image",
+     "src": "images/ep20261219r295/blind_mole_rat_diggings_01.jpg",
+     "caption": "Active tunnel diggings",
+     "sub": "Field site",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DIGGING WITHOUT CLAWS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/blind_mole_rat_mound_2017072.jpg",
+   "caption": "Fresh mound site",
+   "sub": "Field study",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Most digging rodents use giant front claws to claw their way through the earth. But look closely at these animals. They lack those giant front digging claws entirely.",
+   "shots": [
+    {
+     "cue": "claws",
+     "type": "image",
+     "src": "images/ep20261219r295/blind_mole_rat_diggings_02.jpg",
+     "caption": "Fresh soil ejection",
+     "sub": "Research site",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan",
+    "Ukraine"
+   ],
+   "highlight": [
+    "Kazakhstan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "STEPPE BURROWS",
+   "date": "MODERN ERA",
+   "narration": "Instead, digging is almost exclusively conducted using their powerful front teeth. Imagine chiselling through hard dirt with your own face. That is their daily routine.",
+   "shots": [
+    {
+     "cue": "teeth",
+     "type": "image",
+     "src": "images/ep20261219r295/spalax_microphthalmus.jpg",
+     "caption": "Powerful incisors",
+     "sub": "Spalax microphthalmus",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/westelijke_blindmuis_lesser.jpg",
+   "caption": "Defensive posture",
+   "sub": "Field photo",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Even wilder, their incisors are separated from the rest of their mouth by a special flap of skin. When they close their mouth, their incisors stay on the outside. They can dig through soil without swallowing dirt.",
+   "shots": [
+    {
+     "cue": "skin",
+     "type": "image",
+     "src": "images/ep20261219r295/blind_mole_rat_diggings_01.jpg",
+     "caption": "Tunnel system",
+     "sub": "Underground view",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HEADBANGING MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Romania",
+    "Ukraine",
+    "Moldova"
+   ],
+   "highlight": [
+    "Romania"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SEISMIC TUNNELS",
+   "date": "MODERN ERA",
+   "narration": "So how do they talk to each other in the dark labyrinth? They use seismic communication. They literally bang their heads against the walls of their underground tunnels.",
+   "shots": [
+    {
+     "cue": "communication",
+     "type": "image",
+     "src": "images/ep20261219r295/blind_mole_rat_mound.jpg",
+     "caption": "Ejected soil mound",
+     "sub": "Surface view",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/apomys_gracilirostris.jpg",
+   "caption": "Close-up of Spalax",
+   "move": "in",
+   "sub": "Research archive",
+   "date": "MODERN ERA",
+   "narration": "Each strike sends low-frequency vibrations rippling through the soil. Other blind mole-rats pick up these vibrations through their skulls and sensitive bodies, translating earth tremors into messages.",
+   "shots": [
+    {
+     "cue": "vibrations",
+     "type": "image",
+     "src": "images/ep20261219r295/blind_mole_rat_mound_2017072.jpg",
+     "caption": "Mound network",
+     "sub": "Field observation",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkey",
+    "Bulgaria",
+    "Greece"
+   ],
+   "highlight": [
+    "Turkey"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANATOLIAN DIVERGENCE",
+   "date": "MODERN ERA",
+   "narration": "It acts like a subterranean telephone network. But building this network took millions of years of hidden evolutionary split.",
+   "shots": [
+    {
+     "cue": "network",
+     "type": "image",
+     "src": "images/ep20261219r295/tenerife_rat_restoration.jpg",
+     "caption": "Nannospalax leucodon",
+     "move": "in",
+     "sub": "Lesbos"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GENERA AND SPLIT HISTORIES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ukraine",
+    "Kazakhstan"
+   ],
+   "highlight": [
+    "Ukraine"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SPALAX HABITAT",
+   "date": "MODERN ERA",
+   "narration": "Scientists split these subterranean rodents into two main surviving genera: Spalax and Nannospalax. That split happened way back during the Late Miocene.",
+   "shots": [
+    {
+     "cue": "genera",
+     "type": "image",
+     "src": "images/ep20261219r295/canariomys_tamarani_restorat.jpg",
+     "caption": "Greater blind mole-rat",
+     "move": "in",
+     "sub": "Spalax genus"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkey",
+    "Greece",
+    "Bulgaria"
+   ],
+   "highlight": [
+    "Bulgaria"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANCIENT SEA BARRIER",
+   "date": "MODERN ERA",
+   "narration": "A massive marine barrier formed between Anatolia and the Balkans. It physically separated the populations. They evolved down separate genetic paths while keeping their dark, underground lifestyle.",
+   "shots": [
+    {
+     "cue": "barrier",
+     "type": "image",
+     "src": "images/ep20261219r295/malpaisomys_restoration.jpg",
+     "caption": "Small-bodied mole-rat",
+     "move": "in",
+     "sub": "Nannospalax"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/cephalopods_octopus_and_cutt.jpg",
+   "caption": "Subterranean tracks",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Field archive",
+   "date": "MODERN ERA",
+   "narration": "Today, species like the giant blind mole-rat, the sandy blind mole-rat, and the Bukovina blind mole-rat rule these hidden dirt kingdoms.",
+   "shots": [
+    {
+     "cue": "giant",
+     "type": "image",
+     "src": "images/ep20261219r295/baleen_whales_in_polar_water.jpg",
+     "caption": "Mound cluster",
+     "move": "in",
+     "sub": "Habitat"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CLOCKS WITHOUT SUN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Israel",
+    "Jordan",
+    "Syria"
+   ],
+   "highlight": [
+    "Israel"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LABORATORY STUDIES",
+   "date": "MODERN ERA",
+   "narration": "Without eyes to see the sun, you might expect their internal clocks to completely break down. But laboratory tests revealed something fascinating.",
+   "shots": [
+    {
+     "cue": "clocks",
+     "type": "image",
+     "src": "images/ep20261219r295/polar_bears_hunting_in_the_a.jpg",
+     "caption": "Subject of study",
+     "move": "in",
+     "sub": "Lab subject"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/blind_mole_rat_diggings_02.jpg",
+   "caption": "Burrow analysis",
+   "sub": "Scientific archive",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Research publications proved that their circadian genes still express themselves just like sighted mammals above ground. Their biological clock ticks on, even without ever seeing daylight.",
+   "shots": [
+    {
+     "cue": "genes",
+     "type": "image",
+     "src": "images/ep20261219r295/cape_wild_cat_lying_under_bu.jpg",
+     "caption": "Excavation site",
+     "move": "in",
+     "sub": "Field research"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ukraine",
+    "Romania",
+    "Turkey"
+   ],
+   "highlight": [
+    "Ukraine"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SEISMIC WORLD",
+   "date": "MODERN ERA",
+   "narration": "So why do blind mole-rat species bang their heads against underground walls? To send seismic signals through the dirt, bridging the dark gaps of their underground world. I'm Maya, this was Polo. What other bizarre animal secrets do you want to explore? Drop your ideas in the comments, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "signals",
+     "type": "image",
+     "src": "images/ep20261219r295/cape_fox_standing_in_dirt_dp.jpg",
+     "caption": "Lesser blind mole-rat",
+     "move": "in",
+     "sub": "Final view"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "UNSEEN EVOLUTIONARY SECRETS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ukraine",
+    "Romania",
+    "Moldova"
+   ],
+   "highlight": [
+    "Ukraine"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SCIENTIFIC STUDY",
+   "date": "MODERN ERA",
+   "narration": "Let us look closer at how science actually studies an animal that lives its entire life underground. Researchers look at eye proteins and atrophied organs to understand how evolution works when light is completely removed from the equation.",
+   "shots": [
+    {
+     "cue": "science",
+     "type": "image",
+     "src": "images/ep20261219r295/cape_wild_cat_carrying_mouse.jpg",
+     "caption": "Research subject",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Laboratory archive"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/burrowing_owls_on_rock_close.jpg",
+   "caption": "Subterranean excavation",
+   "move": "in",
+   "sub": "Field study",
+   "date": "MODERN ERA",
+   "narration": "Because they are completely blind, these rodents became vital models in laboratories testing eye protein function. Their subcutaneous eyes are hidden away beneath thick skin, yet the genetic blueprints for vision remnants remain tucked inside their DNA.",
+   "shots": [
+    {
+     "cue": "models",
+     "type": "image",
+     "src": "images/ep20261219r295/cape_wild_cat_sitting_on_gro.jpg",
+     "caption": "Burrow field site",
+     "move": "in",
+     "sub": "Research archive"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkey",
+    "Bulgaria",
+    "Greece"
+   ],
+   "highlight": [
+    "Turkey"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANATOLIAN RANGE",
+   "date": "MODERN ERA",
+   "narration": "Think about what happens to your body when you spend just one day away from sunlight. Now imagine living dozens of generations in pitch blackness, where your skull acts as your primary tool for both digging and talking.",
+   "shots": [
+    {
+     "cue": "sunlight",
+     "type": "image",
+     "src": "images/ep20261219r295/antelope_ground_squirrel_sit.jpg",
+     "caption": "Nannospalax leucodon",
+     "move": "in",
+     "sub": "Field observation"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PHYSICS OF HEADBANGING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan",
+    "Ukraine"
+   ],
+   "highlight": [
+    "Kazakhstan"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "STEPPE TERRITORY",
+   "date": "MODERN ERA",
+   "narration": "This brings us right back to the central mystery of why they hammer their heads against earthen walls. They are not just digging tunnels blindly. They are broadcasting seismic signals across long underground distances.",
+   "shots": [
+    {
+     "cue": "mystery",
+     "type": "image",
+     "src": "images/ep20261219r295/the_juliana_s_golden_mole_is.jpg",
+     "caption": "Ejected mound earth",
+     "move": "in",
+     "sub": "Field site"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/apomys_gracilirostris.jpg",
+   "caption": "Tunnel network view",
+   "move": "out",
+   "sub": "Research site",
+   "date": "MODERN ERA",
+   "narration": "Without eyes to spot a neighbor or a mate, seismic communication is their lifeline. Every headbang sends specific vibrations through the dirt floor, carrying messages that other mole-rats decode through sensitive bone structures.",
+   "shots": [
+    {
+     "cue": "lifeline",
+     "type": "image",
+     "src": "images/ep20261219r295/tenerife_rat_restoration.jpg",
+     "caption": "Greater blind mole-rat",
+     "move": "out",
+     "sub": "Scientific archive"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ukraine",
+    "Romania",
+    "Turkey"
+   ],
+   "highlight": [
+    "Romania"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SEISMIC WORLD",
+   "date": "MODERN ERA",
+   "narration": "So why do blind mole-rats bang their heads against underground tunnel walls? To conquer the pitch-black void with seismic vibrations, turning solid earth into a communication network. What other bizarre underground animal behaviors surprise you? Drop your thoughts below, and subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "void",
+     "type": "image",
+     "src": "images/ep20261219r295/canariomys_tamarani_restorat.jpg",
+     "caption": "Final subterranean view",
+     "move": "out",
+     "sub": "Field study"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANATOMY OF A DIGGING MACHINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ukraine",
+    "Romania",
+    "Moldova"
+   ],
+   "highlight": [
+    "Ukraine"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SKELETAL ADAPTATIONS",
+   "date": "MODERN ERA",
+   "narration": "Let us take a closer look at their physical build. Unlike other burrowing animals, their arms tell a fascinating evolutionary story.",
+   "shots": [
+    {
+     "cue": "build",
+     "type": "image",
+     "src": "images/ep20261219r295/malpaisomys_restoration.jpg",
+     "caption": "Spalax skeletal view",
+     "move": "out",
+     "sub": "Research archive"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/cephalopods_octopus_and_cutt.jpg",
+   "caption": "Arm bone anatomy",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Lab study",
+   "date": "MODERN ERA",
+   "narration": "Their olecranon process is surprisingly large relative to the rest of their arm bones. That is the exact part of the ulna bone where major muscles attach.",
+   "shots": [
+    {
+     "cue": "bone",
+     "type": "image",
+     "src": "images/ep20261219r295/baleen_whales_in_polar_water.jpg",
+     "caption": "Excavation site",
+     "move": "out",
+     "sub": "Field observation"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan",
+    "Ukraine"
+   ],
+   "highlight": [
+    "Kazakhstan"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ARM EVOLUTION",
+   "date": "MODERN ERA",
+   "narration": "Digging animals always develop enlarged olecranon processes to provide surface area for massive muscle power. But why would they need that if they do not use front claws for digging?",
+   "shots": [
+    {
+     "cue": "power",
+     "type": "image",
+     "src": "images/ep20261219r295/polar_bears_hunting_in_the_a.jpg",
+     "caption": "Forelimb structure",
+     "move": "out",
+     "sub": "Field archive"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/cape_wild_cat_lying_under_bu.jpg",
+   "caption": "Tunnel system",
+   "move": "out",
+   "sub": "Underground view",
+   "date": "MODERN ERA",
+   "narration": "It suggests their ancient ancestors actually did use their front limbs to dig before shifting entirely to their teeth. Evolution left a footprint in their bones.",
+   "shots": [
+    {
+     "cue": "ancestors",
+     "type": "image",
+     "src": "images/ep20261219r295/cape_fox_standing_in_dirt_dp.jpg",
+     "caption": "Greater blind mole-rat",
+     "move": "out",
+     "sub": "Scientific archive"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN SUBTERRANEAN KINGDOM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan",
+    "Ukraine"
+   ],
+   "highlight": [
+    "Kazakhstan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "STEPPE KINGDOMS",
+   "date": "MODERN ERA",
+   "narration": "Across the steppes of Eastern Europe and Central Asia, these rodents maintain vast, hidden kingdoms. Species like the giant blind mole-rat and the sandy blind mole-rat push the limits of survival.",
+   "shots": [
+    {
+     "cue": "kingdoms",
+     "type": "image",
+     "src": "images/ep20261219r295/cape_wild_cat_carrying_mouse.jpg",
+     "caption": "Surface mounds",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Field survey"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r295/burrowing_owls_on_rock_close.jpg",
+   "caption": "Active mound cluster",
+   "move": "out",
+   "sub": "Research site",
+   "date": "MODERN ERA",
+   "narration": "They spend every waking hour chiselling through packed dirt, sealing off tunnels, and dodging predators that hunt near their surface mounds.",
+   "shots": [
+    {
+     "cue": "predators",
+     "type": "image",
+     "src": "images/ep20261219r295/cape_wild_cat_sitting_on_gro.jpg",
+     "caption": "Burrow excavation",
+     "move": "out",
+     "sub": "Field study"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ukraine",
+    "Romania",
+    "Turkey"
+   ],
+   "highlight": [
+    "Ukraine"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SEISMIC NETWORK",
+   "date": "MODERN ERA",
+   "narration": "So why do blind mole-rats bang their heads against underground tunnel walls? To send low-frequency seismic messages through the earth, bridging the pitch-black void with vibrations instead of sight. What other secret animal signals amaze you? Drop your thoughts in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "signals",
+     "type": "image",
+     "src": "images/ep20261219r295/antelope_ground_squirrel_sit.jpg",
+     "caption": "Lesser blind mole-rat",
+     "move": "out",
+     "sub": "Final view"
+    }
+   ]
+  }
+ ]
+}

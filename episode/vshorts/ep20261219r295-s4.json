@@ -1,0 +1,49 @@
+{
+ "title": "MOUTH FLAPS / DIGGING WITHOUT DIRT",
+ "shortTitle": [
+  "MOUTH FLAPS",
+  "DIGGING WITHOUT DIRT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r295/blind_mole_rat_diggings_02.jpg",
+   "caption": "Excavation site",
+   "sub": "Soil work",
+   "move": "in",
+   "narration": "When a blind mole-rat closes its mouth, its massive incisors stay entirely on the outside.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "8",
+   "label": "Species in Spalax",
+   "narration": "A special flap of skin seals behind the teeth, preventing dirt from entering the mouth while digging.",
+   "shots": [],
+   "bg": "images/ep20261219r295/apomys_gracilirostris.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan"
+   ],
+   "highlight": [
+    "Kazakhstan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "STEPPES",
+   "narration": "Head over to Polo for the full underground investigation.",
+   "shots": [],
+   "bg": "images/ep20261219r295/blind_mole_rat_mound_2017072.jpg"
+  }
+ ]
+}
