@@ -446,5 +446,13 @@
   "kind": "needs_user",
   "summary": "Both the YouTube upload and Google Drive archival steps failed across multiple attempts today, which typically indicates that the Google OAuth refresh token has expired or been revoked.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "50516984166",
+  "date": "2026-12-19 17:38",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The AI failed to generate a script meeting the minimum word count (825 words) within the allowed retries, hindered by temporary Wikimedia search errors and malformed JSON responses from the free LLM models.",
+  "action": "re-ran the factory once"
  }
 ]
