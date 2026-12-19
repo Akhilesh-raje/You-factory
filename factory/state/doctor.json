@@ -408,11 +408,11 @@
   "action": "opened an issue for you"
  },
  {
-  "run": "50462090616",
-  "date": "2026-12-19 08:05",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The AI model repeatedly generated scripts that fell below the minimum word count requirement and returned malformed JSON during expansion attempts, exhausting all quality gate retries.",
-  "action": "re-ran the factory once"
+  "run": "50461380357",
+  "date": "2026-12-19 08:08",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "The Google OAuth refresh token has expired or been revoked, causing all YouTube and Google Drive operations to fail authentication.",
+  "action": "opened an issue for you"
  }
 ]
