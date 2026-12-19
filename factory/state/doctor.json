@@ -382,5 +382,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or API glitch, but the core script and files are correct.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50453628184",
+  "date": "2026-12-19 06:32",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "The YouTube upload failed because the OAuth refresh token has likely expired. This is common for Google Cloud projects in 'Testing' mode, which enforces a 7-day token expiration.",
+  "action": "opened an issue for you"
  }
 ]
