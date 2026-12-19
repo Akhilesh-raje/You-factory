@@ -406,5 +406,13 @@
   "kind": "needs_user",
   "summary": "Google/YouTube OAuth authentication failed during upload and Google Drive archiving because the OAuth refresh token expired.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "50462090616",
+  "date": "2026-12-19 08:05",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The AI model repeatedly generated scripts that fell below the minimum word count requirement and returned malformed JSON during expansion attempts, exhausting all quality gate retries.",
+  "action": "re-ran the factory once"
  }
 ]
