@@ -441,10 +441,10 @@
  },
  {
   "run": "50515711359",
-  "date": "2026-12-19 17:24",
+  "date": "2026-12-19 17:25",
   "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube Data API daily upload quota has been exceeded due to a high volume of video generation runs (over 8 runs) on the same day.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+  "kind": "needs_user",
+  "summary": "Both the YouTube upload and Google Drive archival steps failed across multiple attempts today, which typically indicates that the Google OAuth refresh token has expired or been revoked.",
+  "action": "opened an issue for you"
  }
 ]
