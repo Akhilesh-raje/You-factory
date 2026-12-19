@@ -550,5 +550,13 @@
   "kind": "bug",
   "summary": "The Python script failed with a PermissionError because the helper script 'scripts/get_bluemarble.sh' lacks executable permissions in the workflow environment.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/70 - auto-merged and re-ran"
+ },
+ {
+  "run": "50552153523",
+  "date": "2026-12-19 23:34",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The pipeline encountered a temporary Wikimedia Commons API rate-limit error ('cirrussearch-too-busy-error') and intermittent LLM free-tier rate limits (HTTP 429 and JSON parsing issues), which caused text generation to fall short of the required word count.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
