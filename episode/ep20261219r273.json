@@ -1,0 +1,957 @@
+{
+ "title": "Why This Arctic Tribe Sings WITHOUT Any Words",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/saami_family_1900.jpg",
+   "caption": "Sami family in Norway",
+   "sub": "circa 1896",
+   "move": "in",
+   "old": true,
+   "date": "ANCIENT TIMES",
+   "narration": "In the high Arctic, there is a way of singing where you don't use words to tell a story. Instead, the song itself becomes the person you’re singing for.",
+   "shots": [
+    {
+     "cue": "singing",
+     "type": "image",
+     "src": "images/ep20261219r273/sj_samisk_mann_finnmark_norg.jpg",
+     "caption": "Sea Sami man",
+     "sub": "1884",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Finland"
+   ],
+   "highlight": [
+    "Sweden",
+    "Finland"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE LAND OF SÁPMI",
+   "date": "ANCIENT TIMES",
+   "narration": "I'm Maya, this is Polo—and this ancient tradition honestly blew my mind. It’s called a joik, and for the Sami people of Sápmi, it’s not just music.",
+   "shots": [
+    {
+     "cue": "sápmi",
+     "type": "image",
+     "src": "images/ep20261219r273/sapmi_lappland.jpg",
+     "caption": "Lappland landscape",
+     "sub": "Jokkmokk, Sweden",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/sami_family_easter.jpg",
+   "caption": "Sami spring celebration",
+   "sub": "2005",
+   "move": "in",
+   "fit": "contain",
+   "date": "ANCIENT TIMES",
+   "narration": "If you meet a friend in these frozen lands, you don't sing a song about them. You sing them. It sounds like a small distinction, but it changes everything.",
+   "shots": [
+    {
+     "cue": "distinction",
+     "type": "image",
+     "src": "images/ep20261219r273/shaman.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/sami_child.jpg",
+   "caption": "Sami boy Klas Andersson",
+   "sub": "1923",
+   "move": "out",
+   "fit": "contain",
+   "date": "ANCIENT TIMES",
+   "narration": "Think of it like a portrait made of sound. You aren't describing the flower; you are the flower. But how do you capture a human soul without any lyrics?",
+   "shots": [
+    {
+     "cue": "soul",
+     "type": "image",
+     "src": "images/ep20261219r273/three_s_mi_lapp_women_c1890s.jpg",
+     "caption": "Sami women",
+     "sub": "circa 1890",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GRAMMAR OF THE SOUL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Finland",
+    "Sweden"
+   ],
+   "highlight": [
+    "Finland",
+    "Sweden"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SAMI LANGUAGES",
+   "date": "PRESENT DAY",
+   "narration": "In the Northern Sami language, the verb for joiking is what linguists call a transitive verb. You don't joik 'about' your friend.",
+   "shots": [
+    {
+     "cue": "friend",
+     "type": "image",
+     "src": "images/ep20261219r273/sami_people_in_h_rjedalen_sw.jpg",
+     "caption": "Sami community",
+     "sub": "Härjedalen, Sweden",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/sami_family_finland_1936.jpg",
+   "caption": "Family in Finland",
+   "sub": "1936",
+   "move": "out",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "You simply 'joik your friend.' It’s a personal signature, often given to a person the moment they are born. It stays with them for life.",
+   "shots": [
+    {
+     "cue": "born",
+     "type": "image",
+     "src": "images/ep20261219r273/lapper_og_reinsdyr.jpg",
+     "caption": "Sami man and child",
+     "sub": "circa 1895",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/fran_ois_auguste_biard_un_la.jpg",
+   "caption": "A Laplander portrait",
+   "sub": "Unknown date",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "The music is usually pentatonic, using just five notes, and it’s traditionally sung a cappella. No instruments, no distractions. Just the essence of a person.",
+   "shots": [
+    {
+     "cue": "pentatonic",
+     "type": "info",
+     "kind": "bars",
+     "title": "Joik Tonality",
+     "sub": "Common Notes",
+     "items": [
+      {
+       "label": "Pentatonic",
+       "value": 5.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Western Scale",
+       "value": 7.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/reindeer_herding.jpg",
+   "caption": "Reindeer herder at work",
+   "sub": "Sweden, 2005",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "It can mimic the rhythm of a reindeer's gait or the sharp peak of a mountain. But where did this strange power come from? The answer is hidden in legend.",
+   "shots": [
+    {
+     "cue": "mountain",
+     "type": "image",
+     "src": "images/ep20261219r273/syterskalet.jpg",
+     "caption": "Syterskalet valley",
+     "sub": "Sweden",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GIFTS FROM THE FAIRIES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/johan_turi_muitalus_s_miid_b.jpg",
+   "caption": "Tale of Sami life",
+   "sub": "1907",
+   "move": "in",
+   "fit": "contain",
+   "date": "ANCIENT ORAL TRADITI",
+   "narration": "Because the Sami had no written language for centuries, the origins of the joik are a bit of a mystery. But their oral stories have an explanation.",
+   "shots": [
+    {
+     "cue": "mystery",
+     "type": "image",
+     "src": "images/ep20261219r273/view_from_b_rr_s.jpg",
+     "caption": "Bárrás mountain pond",
+     "sub": "August 2006",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/laureus_lappalaisia_nuotioll.jpg",
+   "caption": "Sami by the campfire",
+   "sub": "Painting",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "ANCIENT ORAL TRADITI",
+   "narration": "Legend says that the fairies and elves of the Arctic lands were the ones who gave the joik to the Sami people. It was a gift from the spirits.",
+   "shots": [
+    {
+     "cue": "spirits",
+     "type": "image",
+     "src": "images/ep20261219r273/yllastunturi_finland.jpg",
+     "caption": "Ylläs, Finland",
+     "sub": "2005",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/shaman.jpg",
+   "caption": "Sami shaman with drum",
+   "sub": "Copper carving",
+   "move": "in",
+   "fit": "contain",
+   "date": "ANCIENT ORAL TRADITI",
+   "narration": "Music researchers believe this is one of the oldest continuous musical traditions in all of Europe. It shares roots with shamanistic cultures in Siberia.",
+   "shots": [
+    {
+     "cue": "siberia",
+     "type": "map",
+     "focus": [
+      "Finland",
+      "Sweden"
+     ],
+     "highlight": [
+      "Finland",
+      "Sweden"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTHERN TRADITIONS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/chibini_massif_and_lake_iman.jpg",
+   "caption": "Chibini mountains",
+   "sub": "July 2009",
+   "move": "out",
+   "date": "ANCIENT ORAL TRADITI",
+   "narration": "The sounds often mimic nature—the wind, the birds, the wolves. It was a way to communicate with the world around them. But soon, that communication became dangerous.",
+   "shots": [
+    {
+     "cue": "dangerous",
+     "type": "image",
+     "src": "images/ep20261219r273/rune_drum_s_pmi_mek.jpg",
+     "caption": "Sami frame drum",
+     "sub": "Traditional instrument",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FORBIDDEN SONG",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/nordic_sami_people_lavvu_190.jpg",
+   "caption": "Sami people by Lavvo tents",
+   "sub": "circa 1900",
+   "move": "in",
+   "date": "18TH - 20TH CENTURY",
+   "narration": "As Christianity spread north, the joik was condemned. To the church, these wordless chants sounded like magic spells or pagan rituals.",
+   "shots": [
+    {
+     "cue": "rituals",
+     "type": "image",
+     "src": "images/ep20261219r273/portrait_of_nils_p_xavier_ch.jpg",
+     "caption": "Sami pastor Nils Xavier",
+     "sub": "Chicago",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/rune_drum_s_pmi_mek.jpg",
+   "caption": "Traditional Sami drum",
+   "sub": "Museum exhibit",
+   "move": "out",
+   "fit": "contain",
+   "date": "18TH - 20TH CENTURY",
+   "narration": "It was labeled a sin. Shamans, known as Noaidi, were targeted. Their sacred drums were confiscated or destroyed. The music had to go underground.",
+   "shots": [
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261219r273/sami_knives_arctic_museum.jpg",
+     "caption": "Sami knives",
+     "sub": "Arctic Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Finland"
+   ],
+   "highlight": [
+    "Sweden",
+    "Finland"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1950S BAN AREAS",
+   "date": "18TH - 20TH CENTURY",
+   "narration": "In the 1950s, it was forbidden to use joiking in Sami area schools. It was actually forbidden to use joiking in many schools in Sami areas.",
+   "shots": [
+    {
+     "cue": "schools",
+     "type": "image",
+     "src": "images/ep20261219r273/1928_lyngen_troms_norway_gro.jpg",
+     "caption": "Mountain Sami group",
+     "sub": "1928",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/suorvajaure_in_stora_sjofall.jpg",
+   "caption": "Stora Sjöfallet Park",
+   "sub": "Sweden, 2007",
+   "move": "out",
+   "date": "18TH - 20TH CENTURY",
+   "narration": "In some regions, people stopped joiking entirely to avoid being seen as 'heathen.' A whole style, called Vuelie, nearly vanished. But you can't kill a soul that easily.",
+   "shots": [
+    {
+     "cue": "vanished",
+     "type": "image",
+     "src": "images/ep20261219r273/lohttet_att_l_gga_samiska_sk.jpg",
+     "caption": "Braiding shoe laces",
+     "sub": "Traditional craft",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE JOIK RENAISSANCE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/sametinget_sami_parliament_o.jpg",
+   "caption": "Sami Parliament",
+   "sub": "Kiruna, Sweden",
+   "move": "in",
+   "date": "1970 - PRESENT",
+   "narration": "In the 1970s, a 'joik renaissance' began. Sami musicians started their own record companies and fought to bring their voices back to the light.",
+   "shots": [
+    {
+     "cue": "light",
+     "type": "image",
+     "src": "images/ep20261219r273/riddu_ri_u_9.jpg",
+     "caption": "Riddu Riđđu festival",
+     "sub": "Norway, 2007",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/agnete_johnsen_esc2016_01.jpg",
+   "caption": "Sami singer at Eurovision",
+   "sub": "2016",
+   "move": "out",
+   "date": "1970 - PRESENT",
+   "narration": "In 1980, the tradition hit the global stage at the Eurovision Song Contest. It was a massive moment for a culture that had been told to keep quiet.",
+   "shots": [
+    {
+     "cue": "quiet",
+     "type": "image",
+     "src": "images/ep20261219r273/nilsgaup.jpg",
+     "caption": "Director Nils Gaup",
+     "sub": "2017",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/sami_woman_with_white_reinde.jpg",
+   "caption": "Woman with white reindeer",
+   "sub": "2006",
+   "move": "in",
+   "fit": "contain",
+   "date": "1970 - PRESENT",
+   "narration": "Suddenly, joiking was everywhere. You might even recognize it from the opening of Disney’s Frozen. That track, 'Vuelie,' was written by a South Sami musician.",
+   "shots": [
+    {
+     "cue": "frozen",
+     "type": "image",
+     "src": "images/ep20261219r273/sami_clothing_3_jpg.jpg",
+     "caption": "Traditional Sami clothing",
+     "sub": "Arctikum museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/roundupnunivak1964fws.jpg",
+   "caption": "Reindeer herd",
+   "sub": "1964",
+   "move": "out",
+   "date": "1970 - PRESENT",
+   "narration": "As of about 2007, about 10% of Sámi were connected to reindeer herding, which provides them with meat, fur, and transportation. It's a way to keep their ancestors alive.",
+   "shots": [
+    {
+     "cue": "them",
+     "type": "image",
+     "src": "images/ep20261219r273/ljungris_july_2013.jpg",
+     "caption": "Sami community building",
+     "sub": "Sweden, 2013",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A SONG THAT NEVER ENDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/view_from_b_rr_s.jpg",
+   "caption": "Mountain pond",
+   "sub": "Bárrás",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "The most beautiful thing about a joik is that it has no formal beginning and no end. Like the person it represents, it just is.",
+   "shots": [
+    {
+     "cue": "end",
+     "type": "image",
+     "src": "images/ep20261219r273/sami_belt_and_needle_cases_j.jpg",
+     "caption": "Sami belt and needle case",
+     "sub": "Norway",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/sami_child.jpg",
+   "caption": "Sami boy",
+   "sub": "1923",
+   "move": "out",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "It’s a reminder that we don't always need words to be understood. Sometimes, a melody is the only thing that can truly capture a life.",
+   "shots": [
+    {
+     "cue": "life",
+     "type": "image",
+     "src": "images/ep20261219r273/mapping_s_mi_languages.jpg",
+     "caption": "Sami language map",
+     "sub": "Geographic distribution",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/syterskalet.jpg",
+   "caption": "Syterskalet valley",
+   "sub": "Sweden",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "If someone were to write a joik for you today, what would it sound like? Would it be fast and bright, or slow and deep like the mountains?",
+   "shots": [
+    {
+     "cue": "mountains",
+     "type": "image",
+     "src": "images/ep20261219r273/sapmi_lappland.jpg",
+     "caption": "Lappland landscape",
+     "sub": "Sweden",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Finland"
+   ],
+   "highlight": [
+    "Sweden",
+    "Finland"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SÁPMI",
+   "date": "TODAY",
+   "narration": "I’m Maya, this was Polo. Tell me in the comments—what sound would your personal signature have? Subscribe for a new story every day, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261219r273/sami_family_easter.jpg",
+     "caption": "Sami celebration",
+     "sub": "2005",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VOICES OF THE ARCTIC",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/agnete_johnsen_esc2016_01.jpg",
+   "caption": "Sami singer on stage",
+   "sub": "2016",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Today, artists are taking these ancient vocal styles and mixing them with modern electronic beats, hip hop, and heavy metal.",
+   "shots": [
+    {
+     "cue": "beats",
+     "type": "image",
+     "src": "images/ep20261219r273/riddu_ri_u_9.jpg",
+     "caption": "Riddu Riđđu festival",
+     "sub": "Norway, 2007",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/sami_national_cultural_centr.jpg",
+   "caption": "Cultural Center",
+   "sub": "Lovozero, Russia",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Take the band ISÁK, for instance. They combine energetic electronic pop with traditional joik, bringing urgent messages about equal rights and climate action to huge international crowds.",
+   "shots": [
+    {
+     "cue": "crowds",
+     "type": "image",
+     "src": "images/ep20261219r273/yllastunturi_finland.jpg",
+     "caption": "Ylläs fells",
+     "sub": "Finland, 2005",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/anja_p_rson_semmering_2008.jpg",
+   "caption": "Swedish sports event",
+   "sub": "2008",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Or look at Jon Henrik Fjällgren, a Colombian-born Swedish singer who won audiences over by pouring his entire soul into traditional joiks on live television talent shows.",
+   "shots": [
+    {
+     "cue": "television",
+     "type": "map",
+     "focus": [
+      "Sweden"
+     ],
+     "highlight": [
+      "Sweden",
+      "Norway"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORDIC STAGES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/sametinget_sami_parliament_o.jpg",
+   "caption": "Sami Parliament",
+   "sub": "Kiruna, Sweden",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "These performers aren't just putting on a show. They are proving that a culture told to stay silent for a century has an unbreakable voice.",
+   "shots": [
+    {
+     "cue": "voice",
+     "type": "image",
+     "src": "images/ep20261219r273/sami_belt_and_needle_cases_j.jpg",
+     "caption": "Sami belt and needle case",
+     "sub": "Oslo Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIVING SIGNATURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/mapping_s_mi_languages.jpg",
+   "caption": "Sami language map",
+   "sub": "Geographic distribution",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "So why does this music still matter so much in a world full of digital noise and auto-tune? Because a joik is a living archive.",
+   "shots": [
+    {
+     "cue": "archive",
+     "type": "image",
+     "src": "images/ep20261219r273/johan_turi_muitalus_s_miid_b.jpg",
+     "caption": "Tale of Sami life",
+     "sub": "1907",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/lapper_og_reinsdyr.jpg",
+   "caption": "Sami man and child",
+   "sub": "Finnmark",
+   "move": "out",
+   "old": true,
+   "date": "TODAY",
+   "narration": "It holds the memory of the wind, the path of the migration, and the exact spirit of a loved one who passed down through generations.",
+   "shots": [
+    {
+     "cue": "generations",
+     "type": "image",
+     "src": "images/ep20261219r273/corrected_sami_map_4_png.jpg",
+     "caption": "Sami family",
+     "move": "in",
+     "fit": "contain",
+     "sub": "circa 1896"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/nordkappsami.jpg",
+   "caption": "Sami settlement",
+   "sub": "Nordkapp, Norway",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "When a joiker stands before a crowd and lets out that wordless melody, they aren't singing about history. They are living it.",
+   "shots": [
+    {
+     "cue": "living",
+     "type": "image",
+     "src": "images/ep20261219r273/x.jpg",
+     "caption": "Lappland landscape",
+     "move": "in",
+     "sub": "Sweden"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Finland"
+   ],
+   "highlight": [
+    "Sweden",
+    "Finland",
+    "Norway"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SÁPMI",
+   "date": "TODAY",
+   "narration": "That is how a song becomes a person. What would your personal melody sound like? Drop your thoughts in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261219r273/saami_family_1900.jpg",
+     "caption": "Sami spring celebration",
+     "move": "out",
+     "sub": "2005"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SECRETS OF THE DRUM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/suorvajaure_in_stora_sjofall.jpg",
+   "caption": "Sami shaman carving",
+   "move": "out",
+   "sub": "Nord-Trøndelag",
+   "date": "ANCIENT TRADITIONS",
+   "narration": "Long before joiks were sung on modern stages, they belonged to the Noaidi, the shamans of the Sami people.",
+   "shots": [
+    {
+     "cue": "shamans",
+     "type": "image",
+     "src": "images/ep20261219r273/reindeer_herding.jpg",
+     "caption": "Frame drum",
+     "move": "out",
+     "sub": "Torne lappmark"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Finland"
+   ],
+   "highlight": [
+    "Norway",
+    "Sweden",
+    "Finland"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE ARCTIC REALM",
+   "date": "ANCIENT TRADITIONS",
+   "narration": "These spiritual leaders used sacred frame drums to enter trances, beating out rhythms that connected the physical world to the spirit realm.",
+   "shots": [
+    {
+     "cue": "trances",
+     "type": "image",
+     "src": "images/ep20261219r273/laureus_lappalaisia_nuotioll.jpg",
+     "caption": "Sami by campfire",
+     "sub": "Historical painting",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/sami_knives_arctic_museum.jpg",
+   "caption": "Traditional Sami knives",
+   "sub": "Arctic Museum",
+   "move": "in",
+   "date": "ANCIENT TRADITIONS",
+   "narration": "Every strike of the hammer on the drum was paired with a specific joik. The song acted as a map for the soul's journey.",
+   "shots": [
+    {
+     "cue": "journey",
+     "type": "image",
+     "src": "images/ep20261219r273/chibini_massif_and_lake_iman.jpg",
+     "caption": "Chibini mountains",
+     "sub": "Russia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/portrait_of_nils_p_xavier_ch.jpg",
+   "caption": "Sami pastor Nils Xavier",
+   "sub": "Chicago",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "ANCIENT TRADITIONS",
+   "narration": "When church authorities realized how deeply these chants were tied to pre-Christian beliefs, they tried to erase them completely.",
+   "shots": [
+    {
+     "cue": "erase",
+     "type": "image",
+     "src": "images/ep20261219r273/nordic_sami_people_lavvu_190.jpg",
+     "caption": "Lavvu tents",
+     "sub": "circa 1900",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIVING ARCHIVE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden"
+   ],
+   "highlight": [
+    "Norway",
+    "Sweden"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SÁPMI REGION",
+   "date": "TODAY",
+   "narration": "So why did this vulnerable, unwritten music survive centuries of bans, church burnings, and school punishments?",
+   "shots": [
+    {
+     "cue": "punishments",
+     "type": "image",
+     "src": "images/ep20261219r273/1928_lyngen_troms_norway_gro.jpg",
+     "caption": "Mountain Sami group",
+     "sub": "Norway, 1928",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/sami_woman_with_white_reinde.jpg",
+   "caption": "Reindeer herder",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Sweden, 2005",
+   "date": "TODAY",
+   "narration": "Because a joik isn't just entertainment. It is an oral passport. It carries the exact shape of a person, a river, or a reindeer herd across generations.",
+   "shots": [
+    {
+     "cue": "passport",
+     "type": "image",
+     "src": "images/ep20261219r273/roundupnunivak1964fws.jpg",
+     "caption": "Reindeer corral",
+     "sub": "1964",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r273/sami_clothing_3_jpg.jpg",
+   "caption": "Sami family",
+   "move": "out",
+   "sub": "circa 1896",
+   "date": "TODAY",
+   "narration": "When a joiker sings, they aren't remembering history from a book. They are breathing life straight into the ancestors who came before them.",
+   "shots": [
+    {
+     "cue": "ancestors",
+     "type": "image",
+     "src": "images/ep20261219r273/sj_samisk_mann_finnmark_norg.jpg",
+     "caption": "Sami man and child",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Finnmark"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Finland"
+   ],
+   "highlight": [
+    "Norway",
+    "Sweden",
+    "Finland"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SÁPMI",
+   "date": "TODAY",
+   "narration": "That is how a simple wordless melody outlived every empire that tried to silence it. What song would your life sound like? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "silence",
+     "type": "image",
+     "src": "images/ep20261219r273/anja_p_rson_semmering_2008.jpg",
+     "caption": "Lappland landscape",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Jokkmokk"
+    }
+   ]
+  }
+ ]
+}
