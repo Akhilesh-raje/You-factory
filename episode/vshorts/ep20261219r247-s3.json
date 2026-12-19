@@ -1,0 +1,55 @@
+{
+ "title": "ICE-FREE PORT / BALTIC LIFELINE",
+ "shortTitle": [
+  "ICE-FREE PORT",
+  "BALTIC LIFELINE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r247/baltiysk_kaliningrad_oblast.jpg",
+   "caption": "Baltiysk ice-free port",
+   "sub": "Baltic Sea",
+   "move": "in",
+   "narration": "Baltiysk is Russia's only port on the Baltic Sea that remains completely ice-free all winter.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "BALTIC FLEET",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1945 CE",
+   "narration": "That makes this tiny exclave one of the most strategic military and fishing hubs in all of Europe.",
+   "shots": [],
+   "bg": "images/ep20261219r247/admiralty_chart_no_2262_balt.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r247/the_baltic_sea.jpg",
+   "caption": "The Baltic Sea Region",
+   "sub": "Polo Maps",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Subscribe to Polo for more untold geography mysteries every single day.",
+   "shots": []
+  }
+ ]
+}

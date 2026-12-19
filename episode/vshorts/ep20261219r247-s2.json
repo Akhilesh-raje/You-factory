@@ -1,0 +1,56 @@
+{
+ "title": "KÖNIGSBERG CASTLE / DEMOLISHED BY ORDER",
+ "shortTitle": [
+  "KÖNIGSBERG CASTLE",
+  "DEMOLISHED BY ORDER"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r247/k_nigsberg_castle.jpg",
+   "caption": "Königsberg Castle",
+   "sub": "Historical view",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "Founded by Teutonic knights in twelve fifty-five, Königsberg was a crown jewel of European history.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r247/k_nigsberger_schloss_schloss.jpg",
+   "caption": "Demolition of Königsberg Castle",
+   "sub": "1959",
+   "move": "left",
+   "narration": "After World War II, Soviet leaders ordered the historic castle ruins completely demolished despite protests.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "WATCH FULL VIDEO",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1945 CE",
+   "narration": "Watch the full video on Polo to see how East Prussia became modern Kaliningrad.",
+   "shots": [],
+   "bg": "images/ep20261219r247/admiralty_chart_no_2262_balt.jpg"
+  }
+ ]
+}

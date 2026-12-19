@@ -1,0 +1,1343 @@
+{
+ "title": "Why Is This RUSSIAN City Trapped Inside EUROPE?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania",
+    "Germany"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RUSSIAN EXCLAVE",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "2021 CE",
+   "narration": "Look at a map of modern Europe. You will spot a strange patch of Russia that is completely cut off from the rest of the country. I'm Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "map",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Lithuania"
+     ],
+     "highlight": [
+      "Poland",
+      "Lithuania"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SURROUNDED BY EU",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261219r247/svetlogorsk_kaliningrad_obla.jpg",
+     "caption": "Kaliningrad Oblast today",
+     "sub": "Baltic Coast",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1,000,000 RESIDENTS",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "2021 CE",
+   "narration": "It is bordered by Poland to the south, Lithuania to the north and east, and the Baltic Sea to the west. About one million people live here today. But this territory was not always Russian.",
+   "shots": [
+    {
+     "cue": "million",
+     "type": "image",
+     "src": "images/ep20261219r247/statue_albrecht_von_brandenb.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "russian",
+     "type": "image",
+     "src": "images/ep20261219r247/baltiysk_kaliningrad_oblast.jpg",
+     "caption": "Baltiysk ice-free port",
+     "sub": "Baltic Sea",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/eastprussiamap1944.jpg",
+   "caption": "East Prussia in 1944",
+   "sub": "German Province",
+   "move": "out",
+   "fit": "contain",
+   "date": "2021 CE",
+   "narration": "For centuries, this land was the northern part of East Prussia, overwhelmingly inhabited by Germans. Then came the end of World War II. And everything changed overnight.",
+   "shots": [
+    {
+     "cue": "germans",
+     "type": "map",
+     "focus": [
+      "Germany",
+      "Poland"
+     ],
+     "highlight": [
+      "Germany"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EAST PRUSSIA"
+    },
+    {
+     "cue": "world",
+     "type": "image",
+     "src": "images/ep20261219r247/probsteikirche.jpg",
+     "caption": "Königsberg after air raids",
+     "sub": "1944",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TEUTONIC KNIGHTS AND KINGS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "OLD PRUSSIAN LANDS",
+   "era": 1530,
+   "realm": "Tsardom of Muscovy",
+   "date": "1255 CE",
+   "narration": "Before it was Russian, long before it was even German, the region was home to Old Prussians and Baltic tribes. But in the thirteenth century, the Teutonic Order conquered the territory.",
+   "shots": [
+    {
+     "cue": "order",
+     "type": "image",
+     "src": "images/ep20261219r247/statue_albrecht_von_brandenb.jpg",
+     "caption": "Statue of Albrecht von Brandenburg",
+     "sub": "Malbork",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/k_nigsberg_castle.jpg",
+   "caption": "Königsberg Castle",
+   "sub": "Historical view",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1255 CE",
+   "narration": "In twelve fifty-five, the knights founded a brand new city. They named it Königsberg, in honor of King Ottokar the second of Bohemia.",
+   "shots": [
+    {
+     "cue": "city",
+     "type": "image",
+     "src": "images/ep20261219r247/wien_deutschordenskirche_inn.jpg",
+     "caption": "Teutonic church interior",
+     "sub": "Vienna",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "bohemia",
+     "type": "image",
+     "src": "images/ep20261219r247/flag_of_the_teutonic_order.jpg",
+     "caption": "Banner of Teutonic Knights",
+     "sub": "15th Century",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/1799_cary_map_of_prussia_and.jpg",
+   "caption": "John Cary map of Prussia",
+   "sub": "1799",
+   "move": "right",
+   "old": true,
+   "date": "1255 CE",
+   "narration": "Centuries passed. The region turned into a powerhouse of printing and the Reformation. The very first book printed in the Lithuanian language was published right here in fifteen forty-seven.",
+   "shots": [
+    {
+     "cue": "printing",
+     "type": "image",
+     "src": "images/ep20261219r247/east_prussia_religious_map_1.jpg",
+     "caption": "Religious map of East Prussia",
+     "sub": "1905",
+     "move": "in"
+    },
+    {
+     "cue": "lithuanian",
+     "type": "image",
+     "src": "images/ep20261219r247/east_prussia_ethnic_map_1905.jpg",
+     "caption": "Ethnic map of East Prussia",
+     "sub": "1905",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/kr_nungszug_k_nigsberg_1861.jpg",
+   "caption": "Coronation procession in castle",
+   "sub": "1861",
+   "move": "out",
+   "old": true,
+   "date": "1255 CE",
+   "narration": "Kings were crowned here. Napoleon fought major battles nearby. By eighteen seventy-one, the entire province became part of the unified German Empire. But the twentieth century brought total destruction.",
+   "shots": [
+    {
+     "cue": "napoleon",
+     "type": "image",
+     "src": "images/ep20261219r247/antoine_jean_gros_napoleon_o.jpg",
+     "caption": "Napoleon at Eylau",
+     "sub": "1807",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "empire",
+     "type": "image",
+     "src": "images/ep20261219r247/defence_of_paris.jpg",
+     "caption": "Prussian era student defense",
+     "sub": "Historical archive",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SOVIET TAKEOVER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/east_prussia_physical_map.jpg",
+   "caption": "Physical map of East Prussia",
+   "sub": "1905",
+   "move": "left",
+   "date": "1945 CE",
+   "narration": "During the final months of World War II, the Red Army closed in on East Prussia. Königsberg finally surrendered on April ninth, nineteen forty-five, after fierce fighting.",
+   "shots": [
+    {
+     "cue": "surrendered",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Germany"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RED ARMY ADVANCE",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "fighting",
+     "type": "image",
+     "src": "images/ep20261219r247/admiralty_chart_no_259_balti.jpg",
+     "caption": "Baltic nautical chart",
+     "sub": "1946",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/karte_viertepolnischeteilung.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1945 CE",
+   "narration": "At the Potsdam Conference in August nineteen forty-five, Allied leaders agreed in principle to transfer the city and surrounding territory to the Soviet Union.",
+   "shots": [
+    {
+     "cue": "transfer",
+     "type": "image",
+     "src": "images/ep20261219r247/admiralty_chart_no_2262_balt.jpg",
+     "caption": "General chart of Baltic Sea",
+     "sub": "1854",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "union",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Lithuania"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOVIET CONTROL",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/angrapa.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1945 CE",
+   "narration": "In July nineteen forty-six, both the city and the oblast were renamed Kaliningrad, honoring Mikhail Kalinin, the recently deceased Soviet head of state. But what happened to the people who already lived there?",
+   "shots": [
+    {
+     "cue": "kalinin",
+     "type": "image",
+     "src": "images/ep20261219r247/vodokreschi_in_kaliningrad_2.jpg",
+     "caption": "Kaliningrad waters",
+     "sub": "Modern view",
+     "move": "in"
+    },
+    {
+     "cue": "there",
+     "type": "image",
+     "src": "images/ep20261219r247/zelenogradsk_view_from_ferri.jpg",
+     "caption": "Zelenogradsk Ferris wheel view",
+     "sub": "Baltic Coast",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/k_nigsberg_erl_serkirche03.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1945 CE",
+   "narration": "The remaining German population was largely expelled in nineteen forty-seven and forty-eight. The empty territory was repopulated with Soviet citizens—mostly ethnic Russians, Ukrainians, and Belarusians.",
+   "shots": [
+    {
+     "cue": "expelled",
+     "type": "map",
+     "focus": [
+      "Germany",
+      "Poland"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RESETTLEMENT",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "belarusians",
+     "type": "image",
+     "src": "images/ep20261219r247/39_41_4_2016.jpg",
+     "caption": "Gusev residential buildings",
+     "sub": "Kaliningrad Oblast",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BEHIND CLOSED BORDERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CLOSED CITY",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1960 CE",
+   "narration": "During the Soviet era, Kaliningrad became a completely closed city. Foreigners were almost entirely banned from visiting. And the old German architecture was left to decay.",
+   "shots": [
+    {
+     "cue": "banned",
+     "type": "image",
+     "src": "images/ep20261219r247/k_nigsberger_schloss_schloss.jpg",
+     "caption": "Demolition of Königsberg Castle",
+     "sub": "1959",
+     "move": "out"
+    },
+    {
+     "cue": "decay",
+     "type": "image",
+     "src": "images/ep20261219r247/x.jpg",
+     "caption": "Soviet-era street in Sovetsk",
+     "sub": "Kaliningrad Oblast",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/2.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1960 CE",
+   "narration": "On Leonid Brezhnev's personal orders, the bombed ruins of the historic Königsberg Castle were demolished in the late sixties, despite protests from architects and historians.",
+   "shots": [
+    {
+     "cue": "demolished",
+     "type": "image",
+     "src": "images/ep20261219r247/1.jpg",
+     "caption": "Guryevsk parish church",
+     "sub": "Kaliningrad Oblast",
+     "move": "left"
+    },
+    {
+     "cue": "historians",
+     "type": "image",
+     "src": "images/ep20261219r247/angrapa.jpg",
+     "caption": "Angrapa River",
+     "sub": "Mayakovskoye",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/baltiysk_kaliningrad_oblast.jpg",
+   "caption": "Baltiysk naval harbor",
+   "sub": "Ice-free port",
+   "move": "right",
+   "date": "1960 CE",
+   "narration": "Meanwhile, the Soviets turned the region into a massive naval and fishing hub. Baltiysk became Russia's only major ice-free port on the Baltic Sea. But big geopolitical changes were looming.",
+   "shots": [
+    {
+     "cue": "hub",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Lithuania"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BALTIC FLEET BASE",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "looming",
+     "type": "image",
+     "src": "images/ep20261219r247/victory_day_in_kaliningrad_2.jpg",
+     "caption": "Victory Day parade",
+     "sub": "Kaliningrad",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TRAPPED IN EUROPE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Lithuania",
+    "Belarus"
+   ],
+   "highlight": [
+    "Russia",
+    "Lithuania"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1991 INDEPENDENCE",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1991 CE",
+   "narration": "When the Soviet Union collapsed in nineteen ninety-one, Kaliningrad's isolation suddenly became permanent. It was no longer connected to Russia by other Soviet republics.",
+   "shots": [
+    {
+     "cue": "permanent",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Lithuania"
+     ],
+     "highlight": [
+      "Poland",
+      "Lithuania"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEW BORDERS",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "republics",
+     "type": "image",
+     "src": "images/ep20261219r247/k_nigsberg_erl_serkirche03.jpg",
+     "caption": "Cathedral of Christ the Saviour",
+     "sub": "Kaliningrad",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Poland",
+    "Lithuania"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NATO & EU BORDERS",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1991 CE",
+   "narration": "Then both Poland and Lithuania joined NATO and the European Union. Strict border controls went up. Today, every single land journey between Kaliningrad and mainland Russia must cross foreign EU territory.",
+   "shots": [
+    {
+     "cue": "up",
+     "type": "image",
+     "src": "images/ep20261219r247/collana_d_oro_con_pendenti_d.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "territory",
+     "type": "map",
+     "focus": [
+      "Belarus",
+      "Lithuania"
+     ],
+     "highlight": [
+      "Belarus",
+      "Lithuania"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRANSIT CORRIDOR",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/overview_baltic_shield.jpg",
+   "caption": "Baltic regional overview",
+   "sub": "Satellite view",
+   "move": "in",
+   "fit": "contain",
+   "date": "1991 CE",
+   "narration": "Citizens ride special transit trains like the Yantar through Lithuania just to reach Moscow. It's a tiny Russian world stranded inside Europe. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one!",
+   "shots": [
+    {
+     "cue": "lithuania",
+     "type": "map",
+     "focus": [
+      "Lithuania",
+      "Poland"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "YANTAR TRAIN ROUTE",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "one",
+     "type": "image",
+     "src": "images/ep20261219r247/the_baltic_sea.jpg",
+     "caption": "The Baltic Sea Region",
+     "sub": "Polo Maps",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A SHRINKING WORLD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MILITARY FORTIFIED",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "2016 CE",
+   "narration": "Being stranded inside Europe had immediate consequences. Russia suddenly found itself sharing borders with NATO members who held all the cards. But Moscow pushed back with heavy artillery.",
+   "shots": [
+    {
+     "cue": "cards",
+     "type": "map",
+     "focus": [
+      "Lithuania",
+      "Poland"
+     ],
+     "highlight": [
+      "Poland",
+      "Lithuania"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EU SURROUNDED",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "artillery",
+     "type": "image",
+     "src": "images/ep20261219r247/victory_day_in_kaliningrad_2.jpg",
+     "caption": "Military parade in Kaliningrad",
+     "sub": "Modern Era",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/collana_a_catena_doppia_con.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "2016 CE",
+   "narration": "In two thousand seven, Moscow warned that nuclear-capable weapons might be deployed here if US missile defense systems went up in Poland. By twenty sixteen, those exact plans became reality.",
+   "shots": [
+    {
+     "cue": "poland",
+     "type": "map",
+     "focus": [
+      "Poland"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "IKER MISSILES",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "reality",
+     "type": "image",
+     "src": "images/ep20261219r247/2.jpg",
+     "caption": "Power plant facility",
+     "sub": "Kaliningrad Oblast",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/svetlogorsk_kaliningrad_obla.jpg",
+   "caption": "Baltic coast near Pionersky",
+   "sub": "Kaliningrad Oblast",
+   "move": "left",
+   "date": "2016 CE",
+   "narration": "A massive long-range Voronezh radar was also built right on the coast at Pionersky. It can track missile launches across a staggering six thousand kilometers. This tiny plot of land punches way above its weight.",
+   "shots": [
+    {
+     "cue": "coast",
+     "type": "map",
+     "focus": [
+      "Lithuania"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RADAR RANGE 6,000 KM",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "weight",
+     "type": "image",
+     "src": "images/ep20261219r247/prussian_homage.jpg",
+     "caption": "Naval vessels in Baltiysk",
+     "move": "in",
+     "sub": "Baltic Fleet"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/franco_prussian_war_students.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "2016 CE",
+   "narration": "Then came two thousand twenty-two. Following the invasion of Ukraine, Lithuania began enforcing European Union sanctions. Roughly half of all rail imports into Kaliningrad were suddenly blocked.",
+   "shots": [
+    {
+     "cue": "sanctions",
+     "type": "map",
+     "focus": [
+      "Lithuania",
+      "Belarus"
+     ],
+     "highlight": [
+      "Lithuania"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRANSIT RESTRICTIONS",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "blocked",
+     "type": "image",
+     "src": "images/ep20261219r247/39_41_4_2016.jpg",
+     "caption": "Urban street in Gusev",
+     "sub": "Kaliningrad Oblast",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/vodokreschi_in_kaliningrad_2.jpg",
+   "caption": "Waterways and cargo routes",
+   "sub": "Kaliningrad",
+   "move": "right",
+   "date": "2016 CE",
+   "narration": "Food, medicine, and passenger travel were thankfully exempted. But Russia had to scramble, ramping up cargo shipments by sea to bypass its angry neighbors entirely. Supply lines became a daily chess match.",
+   "shots": [
+    {
+     "cue": "exempted",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Lithuania"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEA SUPPLY LINES",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "match",
+     "type": "image",
+     "src": "images/ep20261219r247/zelenogradsk_view_from_ferri.jpg",
+     "caption": "Zelenogradsk from above",
+     "sub": "Baltic Coast",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/pseudomelanosis_duodeni_prus.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2016 CE",
+   "narration": "Poland even officially changed its name for the region in twenty twenty-three. It dropped Kaliningrad entirely, adopting the historical Polish name Królewiec because of Mikhail Kalinin's dark past.",
+   "shots": [
+    {
+     "cue": "twenty",
+     "type": "map",
+     "focus": [
+      "Poland"
+     ],
+     "highlight": [
+      "Poland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KRÓLEWIEC RENAME",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "past",
+     "type": "image",
+     "src": "images/ep20261219r247/eastprussiamap1944.jpg",
+     "caption": "East Prussia historical map",
+     "sub": "National Archives",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE EXCLAVE TODAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/teutonicorder1422.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2024 CE",
+   "narration": "Today, over a million people call this strange exclave home. Nearly eighty percent of the population is ethnically Russian. But ghosts of the past refuse to stay buried.",
+   "shots": [
+    {
+     "cue": "home",
+     "type": "image",
+     "src": "images/ep20261219r247/teutonic_order_state.jpg",
+     "caption": "Cathedral interior",
+     "move": "in",
+     "sub": "Kaliningrad"
+    },
+    {
+     "cue": "buried",
+     "type": "image",
+     "src": "images/ep20261219r247/1.jpg",
+     "caption": "Restored rural church",
+     "sub": "Guryevsk District",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/k_nigsberg_castle.jpg",
+   "caption": "Königsberg Castle archive",
+   "sub": "Pre-war view",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "2024 CE",
+   "narration": "In the nineteen nineties, locals finally began restoring the ruined Königsberg Cathedral. They started embracing the German heritage that Soviet leaders spent decades trying to bulldoze and erase.",
+   "shots": [
+    {
+     "cue": "nineties",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Lithuania"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HERITAGE RESTORATION",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "erase",
+     "type": "image",
+     "src": "images/ep20261219r247/ribbon_of_the_teutonic_order.jpg",
+     "caption": "Angrapa River landscape",
+     "move": "in",
+     "sub": "Kaliningrad Oblast"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/x.jpg",
+   "caption": "Old architecture in Sovetsk",
+   "sub": "Tilsit area",
+   "move": "right",
+   "date": "2024 CE",
+   "narration": "German, Lithuanian, and Polish organizations now run joint cultural projects here. Towns are slowly reconnecting with their roots while remaining firmly under Moscow's flag.",
+   "shots": [
+    {
+     "cue": "projects",
+     "type": "map",
+     "focus": [
+      "Germany",
+      "Poland"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CROSS-BORDER TIES",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "flag",
+     "type": "image",
+     "src": "images/ep20261219r247/baltic_region_10th_century_e.jpg",
+     "caption": "Russian naval outpost",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Baltiysk"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania",
+    "Germany"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RUSSIAN EXCLAVE",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "2024 CE",
+   "narration": "So why is Kaliningrad a Russian exclave? Because a bloody conquest, a Potsdam conference table, and a deliberate post-war resettlement carved a permanent Russian fortress right into the heart of Europe.",
+   "shots": [
+    {
+     "cue": "table",
+     "type": "map",
+     "focus": [
+      "Germany"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1945 BORDER SHIFT",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "europe",
+     "type": "image",
+     "src": "images/ep20261219r247/overview_baltic_shield.jpg",
+     "caption": "Baltic Sea geography",
+     "sub": "Satellite overview",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/the_baltic_sea.jpg",
+   "caption": "The Baltic Sea Region",
+   "sub": "Polo Maps",
+   "move": "left",
+   "fit": "contain",
+   "date": "2024 CE",
+   "narration": "Drop a comment below: would you visit this bizarre slice of Russia stranded inside the EU? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "eu",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Lithuania"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KALININGRAD OBLAST",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261219r247/view_plate_2_prussian_and_ge.jpg",
+     "caption": "Kaliningrad coastline",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Baltic Sea"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RIVERS AND LAGOONS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COASTAL LAGOONS",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "2024 CE",
+   "narration": "Beyond the concrete and the missiles, Kaliningrad holds a wild, fragile geography. It sits wrapped around two massive, shallow coastal bodies of water: the Curonian Lagoon and the Vistula Lagoon.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261219r247/karte_viertepolnischeteilung.jpg",
+     "caption": "Angrapa River waters",
+     "move": "out",
+     "sub": "Kaliningrad Oblast"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/probsteikirche.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "2024 CE",
+   "narration": "The region is mostly flat. Its absolute highest point is the Gora Dozor hill, reaching just two hundred thirty meters near the exact tripoint where Russia, Poland, and Lithuania meet.",
+   "shots": [
+    {
+     "cue": "hill",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Lithuania"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GORA DOZOR HILL",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "meet",
+     "type": "image",
+     "src": "images/ep20261219r247/east_prussia_physical_map.jpg",
+     "caption": "Physical terrain map",
+     "sub": "Historical archive",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/1799_cary_map_of_prussia_and.jpg",
+   "caption": "River basin view",
+   "move": "out",
+   "sub": "Zelenogradsk",
+   "date": "2024 CE",
+   "narration": "And then there is the Pregolya River. It stretches over one hundred twenty kilometers, draining straight through the heart of the oblast into the Vistula Lagoon before emptying into the sea.",
+   "shots": [
+    {
+     "cue": "river",
+     "type": "map",
+     "focus": [
+      "Poland"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PREGOLYA RIVER BASIN",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "sea",
+     "type": "image",
+     "src": "images/ep20261219r247/kr_nungszug_k_nigsberg_1861.jpg",
+     "caption": "Baltic coastline",
+     "move": "out",
+     "sub": "Kaliningrad"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/antoine_jean_gros_napoleon_o.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "2024 CE",
+   "narration": "This land bridge between East and West experiences a very mild climate by Russian standards. Winters usually stay above freezing, heavily moderated by the open Baltic breezes.",
+   "shots": [
+    {
+     "cue": "climate",
+     "type": "image",
+     "src": "images/ep20261219r247/collana_d_oro_con_pendenti_d.jpg",
+     "caption": "Baltiysk ice-free harbor",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Winter port"
+    },
+    {
+     "cue": "breezes",
+     "type": "image",
+     "src": "images/ep20261219r247/k_nigsberger_schloss_schloss.jpg",
+     "caption": "Baltic Sea overview",
+     "move": "out",
+     "sub": "Satellite view"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A MILLION STRANGERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/east_prussia_ethnic_map_1905.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "2024 CE",
+   "narration": "Today's demographic reality is striking. The latest census recorded over one million residents packed inside this small fifteen-thousand-square-kilometer federal subject.",
+   "shots": [
+    {
+     "cue": "residents",
+     "type": "image",
+     "src": "images/ep20261219r247/collana_a_catena_doppia_con.jpg",
+     "caption": "Cathedral square",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Kaliningrad City"
+    },
+    {
+     "cue": "subject",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Lithuania"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "15,125 SQ KM",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/east_prussia_religious_map_1.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "2024 CE",
+   "narration": "Nearly seventy-nine percent of the population identifies as Russian. Small minorities of Ukrainians, Belarusians, Armenians, Lithuanians, and Germans make up the remaining cultural mosaic.",
+   "shots": [
+    {
+     "cue": "russian",
+     "type": "image",
+     "src": "images/ep20261219r247/prussian_homage.jpg",
+     "caption": "Modern Gusev street",
+     "move": "out",
+     "sub": "Kaliningrad Oblast"
+    },
+    {
+     "cue": "mosaic",
+     "type": "image",
+     "src": "images/ep20261219r247/defence_of_paris.jpg",
+     "caption": "Local community church",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Guryevsk"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r247/franco_prussian_war_students.jpg",
+   "caption": "",
+   "move": "out",
+   "fit": "contain",
+   "date": "2024 CE",
+   "narration": "Yet, fertility rates hover around one point two children per woman. Like much of the developed world, the population faces a slow demographic contraction.",
+   "shots": [
+    {
+     "cue": "woman",
+     "type": "image",
+     "src": "images/ep20261219r247/pseudomelanosis_duodeni_prus.jpg",
+     "caption": "Historic architecture in Sovetsk",
+     "move": "out",
+     "sub": "Tilsit"
+    },
+    {
+     "cue": "contraction",
+     "type": "image",
+     "src": "images/ep20261219r247/wien_deutschordenskirche_inn.jpg",
+     "caption": "Quiet rural riverbank",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Mayakovskoye"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania",
+    "Germany"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BALTIC BASTION",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "2024 CE",
+   "narration": "Why does this isolated piece of land remain Russian against all odds? Because historical conquest, shifting borders, and strategic naval power turned an ancient Prussian capital into Moscow's unsinkable Baltic bastion. Drop a comment below: will Kaliningrad ever reconnect directly with Europe? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "bastion",
+     "type": "image",
+     "src": "images/ep20261219r247/admiralty_chart_no_259_balti.jpg",
+     "caption": "Military parade",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Kaliningrad"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261219r247/teutonicorder1422.jpg",
+     "caption": "The Baltic Sea Region",
+     "move": "out",
+     "sub": "Polo Maps"
+    }
+   ]
+  }
+ ]
+}

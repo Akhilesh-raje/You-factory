@@ -1,0 +1,53 @@
+{
+ "title": "RUSSIAN EXCLAVE / TRAPPED IN EUROPE",
+ "shortTitle": [
+  "RUSSIAN EXCLAVE",
+  "TRAPPED IN EUROPE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Kaliningrad is a piece of Russia completely cut off from the mainland, sitting right on the Baltic Sea.",
+   "type": "photo",
+   "src": "images/ep20261219r247/admiralty_chart_no_2262_balt.jpg",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Poland",
+    "Lithuania"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "EU BORDERS",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1945 CE",
+   "narration": "It is entirely surrounded by Poland and Lithuania—both members of NATO and the European Union.",
+   "shots": [],
+   "bg": "images/ep20261219r247/east_prussia_ethnic_map_1905.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r247/eastprussiamap1944.jpg",
+   "caption": "East Prussia in 1944",
+   "sub": "German Province",
+   "move": "out",
+   "fit": "contain",
+   "narration": "This territory was German East Prussia for centuries until World War II changed the map forever.",
+   "shots": []
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "title": "ONE MILLION / NEW RESIDENTS",
+ "shortTitle": [
+  "ONE MILLION",
+  "NEW RESIDENTS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "After the German population was expelled in nineteen forty-seven, Kaliningrad was left largely empty.",
+   "type": "photo",
+   "src": "images/ep20261219r247/admiralty_chart_no_2262_balt.jpg",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "1,000,000",
+   "label": "New Population",
+   "narration": "About one million Soviet citizens—mostly ethnic Russians—were resettled into the region.",
+   "shots": [],
+   "bg": "images/ep20261219r247/east_prussia_ethnic_map_1905.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r247/svetlogorsk_kaliningrad_obla.jpg",
+   "caption": "Kaliningrad Oblast today",
+   "sub": "Baltic Coast",
+   "move": "out",
+   "narration": "Head over to Polo to discover the full story behind the world's most surprising exclave.",
+   "shots": []
+  }
+ ]
+}
