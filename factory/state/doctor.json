@@ -478,5 +478,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step experienced a temporary network or API timeout failure during upload of the long-form video or shorts, which caused the process to exit with a non-zero code.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50520378440",
+  "date": "2026-12-19 18:11",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step or subsequent drive archive command experienced a temporary failure, potentially due to a transient network timeout or API hiccup during video transfer.",
+  "action": "re-ran the factory once"
  }
 ]
