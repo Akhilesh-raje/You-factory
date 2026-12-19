@@ -1,0 +1,50 @@
+{
+ "title": "MELTING INTO / THE GLACIER",
+ "shortTitle": [
+  "MELTING INTO",
+  "THE GLACIER"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r287/taylor_glacier_antarctica_1.jpg",
+   "caption": "Taylor Glacier",
+   "sub": "Antarctica",
+   "move": "in",
+   "narration": "How do you study a pristine subglacial lake without contaminating it?",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r287/takacs_vesbachandthepps.jpg",
+   "caption": "Sampling gear deployment",
+   "sub": "Research",
+   "move": "left",
+   "fit": "contain",
+   "narration": "In 2014, researchers deployed a thermal probe called IceMole to melt straight into the ice safely.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "-7°C",
+   "label": "Brine Temperature",
+   "narration": "They pulled up freezing cold, iron-rich brine that proved ancient ecosystems thrive in extreme isolation.",
+   "shots": [],
+   "bg": "images/ep20261219r287/taylor_glacier_cryoconite_ho.jpg"
+  },
+  {
+   "type": "text",
+   "text": "Subscribe to Polo",
+   "narration": "See the full video on Polo for more bizarre world mysteries.",
+   "shots": [],
+   "bg": "images/ep20261219r287/gallery_of_scientific_explor.jpg"
+  }
+ ]
+}

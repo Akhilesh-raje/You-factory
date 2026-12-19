@@ -1,0 +1,48 @@
+{
+ "title": "MICROBES LIVING / WITHOUT OXYGEN",
+ "shortTitle": [
+  "MICROBES LIVING",
+  "WITHOUT OXYGEN"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "At least 17 different types of bacteria survive under Taylor Glacier with zero sunlight and almost no oxygen.",
+   "type": "photo",
+   "src": "images/ep20261219r287/taylor_glacier_cryoconite_ho.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r287/blood_falls1_f_low_res_nsf_g.jpg",
+   "caption": "Subglacial ecosystem",
+   "sub": "Schematic",
+   "move": "left",
+   "narration": "They feed on sulfate and iron in a metabolic process never observed anywhere else in nature.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r287/mars_subglacialwater_southpo.jpg",
+   "caption": "Astrobiology concept",
+   "sub": "Space",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Scientists study these organisms to understand how life could exist on icy moons like Europa.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Watch on Polo",
+   "narration": "Check out the full story on Polo.",
+   "shots": [],
+   "bg": "images/ep20261219r287/gallery_of_scientific_explor.jpg"
+  }
+ ]
+}

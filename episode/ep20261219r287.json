@@ -1,0 +1,865 @@
+{
+ "title": "Why Does This Antarctic Glacier BLEED Crimson?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/blood_falls_by_peter_rejcek.jpg",
+   "caption": "Blood Falls at Taylor Glacier",
+   "sub": "Antarctica",
+   "move": "in",
+   "date": "1911",
+   "narration": "Picture a pristine, blinding white wall of ice in Antarctica. Now picture a bright, jagged gash of crimson red liquid pouring straight out of it. I'm Maya, welcome to Polo — and this strange sight honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "white",
+     "type": "image",
+     "src": "images/ep20261219r287/taylor_glacier_2013_01.jpg",
+     "caption": "Taylor Glacier ice wall",
+     "sub": "Antarctica",
+     "move": "left"
+    },
+    {
+     "cue": "crimson",
+     "type": "image",
+     "src": "images/ep20261219r287/blood_falls_2010_01.jpg",
+     "caption": "Outflow of iron-rich brine",
+     "sub": "Taylor Valley",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "VICTORIA LAND",
+   "date": "1911",
+   "narration": "This is Blood Falls. It sits at the edge of the Taylor Glacier in Victoria Land. But where is the blood-red water actually coming from?",
+   "shots": [
+    {
+     "cue": "edge",
+     "type": "image",
+     "src": "images/ep20261219r287/mcmurdo_dry_valleys_from_ant.jpg",
+     "caption": "McMurdo Dry Valleys map",
+     "sub": "USGS",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/taylor_valley_2009_02.jpg",
+   "caption": "Taylor Valley terrain",
+   "sub": "Antarctica",
+   "move": "left",
+   "date": "1911",
+   "narration": "The reddish deposit was found in 1911 by the Australian geologist Thomas Griffith Taylor, and pioneers first attributed the red color to red algae. But he was completely wrong.",
+   "shots": [
+    {
+     "cue": "wrong",
+     "type": "image",
+     "src": "images/ep20261219r287/horn_scientific_exploration.jpg",
+     "caption": "Early polar exploration era",
+     "sub": "Archive",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TRAPPED FOR MILLIONS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/blood_falls1_f_low_res_nsf_g.jpg",
+   "caption": "Subglacial schematic",
+   "sub": "Cross-section",
+   "move": "right",
+   "date": "MIOCENE PERIOD",
+   "narration": "The secret lies buried about 400 metres beneath solid ice. Imagine an ancient pocket of seawater left behind from the Miocene period, some 5 million years ago.",
+   "shots": [
+    {
+     "cue": "metres",
+     "type": "image",
+     "src": "images/ep20261219r287/schematic_of_bright_radar_re.jpg",
+     "caption": "Basal reflection model",
+     "sub": "Research",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MIOCENE FJORD",
+   "era": 1880,
+   "realm": "Russian Empire",
+   "date": "MIOCENE PERIOD",
+   "narration": "Back then, sea levels were higher, and a fjord carved into the land. As the glacier advanced, it isolated this body of water completely.",
+   "shots": [
+    {
+     "cue": "isolated",
+     "type": "image",
+     "src": "images/ep20261219r287/taylor_glacier_antarctica_1.jpg",
+     "caption": "Glacier tongue and valley",
+     "sub": "Taylor Glacier",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/taylor_glacier_2474033.jpg",
+   "caption": "Lake Bonney edge",
+   "sub": "Antarctica",
+   "move": "right",
+   "date": "MIOCENE PERIOD",
+   "narration": "This trapped pool has been sealed off in a pitch-black time capsule for about 1.5 to 2 million years. But why doesn't the water freeze solid in the bitter cold?",
+   "shots": [
+    {
+     "cue": "freeze",
+     "type": "image",
+     "src": "images/ep20261219r287/lake_joyce.jpg",
+     "caption": "Ice-covered lake surface",
+     "sub": "Pearse Valley",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SALT TRAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/taylor_glacier_antarctica_20.jpg",
+   "caption": "Taylor Glacier ice structures",
+   "sub": "Antarctica",
+   "move": "left",
+   "fit": "contain",
+   "date": "ANCIENT OCEAN",
+   "narration": "Here is the clever trick physics plays. As pure ice crystals formed from the cooling seawater, they expelled their dissolved salts downward.",
+   "shots": [
+    {
+     "cue": "crystals",
+     "type": "image",
+     "src": "images/ep20261219r287/taylor_glacier_1958_02.jpg",
+     "caption": "Ice fall features",
+     "sub": "Historic Archive",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Salinity Check",
+   "items": [
+    {
+     "label": "Normal Ocean",
+     "value": "1x Brine",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Blood Falls Source",
+     "value": "3x Brine",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "ANCIENT OCEAN",
+   "narration": "This salt cryo-concentration squeezed the remaining liquid into a hyper-saline brine with a salinity two to three times that of normal ocean water.",
+   "shots": [
+    {
+     "cue": "brine",
+     "type": "image",
+     "src": "images/ep20261219r287/lake_bonney_view_from_tip_of.jpg",
+     "caption": "Lake Bonney view",
+     "sub": "Taylor Glacier",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/antarctica_relief_location_m.jpg",
+   "caption": "Antarctic Relief map",
+   "sub": "Topography",
+   "move": "left",
+   "fit": "contain",
+   "date": "ANCIENT OCEAN",
+   "narration": "Because of this concentrated salt, the freezing point dropped to minus 7 degrees Celsius. The water stays liquid at the base, and Taylor Glacier behaves like a cold-based giant pushed forward by its own weight.",
+   "shots": [
+    {
+     "cue": "weight",
+     "type": "image",
+     "src": "images/ep20261219r287/ice_flow_in_the_mcmurdo_dry.jpg",
+     "caption": "Ice flow in Dry Valleys",
+     "sub": "McMurdo",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ALIENS BENEATH THE ICE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/taylor_valley_2009_03.jpg",
+   "caption": "Taylor Valley landscape",
+   "sub": "Antarctica",
+   "move": "right",
+   "date": "2014 PROBE",
+   "narration": "Most Antarctic glaciers are frozen solid to the bedrock. Taylor Glacier is different. It floats on its own brine lubricant.",
+   "shots": [
+    {
+     "cue": "lubricant",
+     "type": "image",
+     "src": "images/ep20261219r287/aerial_view_of_taylor_valley.jpg",
+     "caption": "Aerial view up valley",
+     "sub": "Archive",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/takacs_vesbachandthepps.jpg",
+   "caption": "Deploying sampling equipment",
+   "sub": "Research Team",
+   "move": "left",
+   "fit": "contain",
+   "date": "2014 PROBE",
+   "narration": "In 2014, scientists used a specialized thermal probe called IceMole to melt straight into the glacier and sample the brine without contaminating the pristine site.",
+   "shots": [
+    {
+     "cue": "probe",
+     "type": "image",
+     "src": "images/ep20261219r287/gallery_of_scientific_explor.jpg",
+     "caption": "Research facility lab",
+     "sub": "Science",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/c77190s1_ant_map_ross_island.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2014 PROBE",
+   "narration": "What they found inside was astonishing. At least 17 different types of microbes live down there in total darkness, with almost no oxygen at all.",
+   "shots": [
+    {
+     "cue": "darkness",
+     "type": "image",
+     "src": "images/ep20261219r287/mars_subglacialwater_southpo.jpg",
+     "caption": "Subglacial water concepts",
+     "sub": "Astrobiology",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE IRON BREATH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/taylor_glacier_cryoconite_ho.jpg",
+   "caption": "Cryoconite melt-hole",
+   "sub": "Surface ice",
+   "move": "left",
+   "date": "MODERN RESEARCH",
+   "narration": "How do living things survive with zero sunlight and zero oxygen for two million years? They eat sulfur and iron.",
+   "shots": [
+    {
+     "cue": "iron",
+     "type": "image",
+     "src": "images/ep20261219r287/c77198s1_ant_map_taylor_glac.jpg",
+     "caption": "Topographic map of Taylor Glacier",
+     "sub": "USGS",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/c77190s1_ant_map_ross_island.jpg",
+   "caption": "Ross Island and McMurdo map",
+   "sub": "Map",
+   "move": "right",
+   "date": "MODERN RESEARCH",
+   "narration": "Bacteria like Marinobacter use sulfate to respire with ferric ions, metabolizing tiny traces of trapped organic matter. It is a metabolic process never seen anywhere else in nature before.",
+   "shots": [
+    {
+     "cue": "nature",
+     "type": "image",
+     "src": "images/ep20261219r287/a_glacier_flowing_through_a.jpg",
+     "caption": "Glacier valley overview",
+     "sub": "Antarctica",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/blood_falls_by_peter_rejcek.jpg",
+   "caption": "Blood Falls outflow detail",
+   "sub": "Lake Bonney",
+   "move": "left",
+   "date": "MODERN RESEARCH",
+   "narration": "And when this ferrous-rich brine finally hits the open air at Blood Falls, the iron oxidizes instantly upon contact with atmospheric oxygen.",
+   "shots": [
+    {
+     "cue": "air",
+     "type": "image",
+     "src": "images/ep20261219r287/blood_falls_2010_01.jpg",
+     "caption": "Rust-colored deposit on ice",
+     "sub": "Taylor Glacier",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A WINDOW TO MARS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/taylor_glacier_antarctica_2.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "ASTROBIOLOGY",
+   "narration": "It turns into rust right before your eyes. That is why the ice bleeds bright red.",
+   "shots": [
+    {
+     "cue": "red",
+     "type": "image",
+     "src": "images/ep20261219r287/taylor_valley_2008_01.jpg",
+     "caption": "Crimson cascade on ice",
+     "move": "in",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/space_sustainability_challen.jpg",
+   "caption": "Planetary exploration context",
+   "sub": "Science",
+   "move": "left",
+   "date": "ASTROBIOLOGY",
+   "narration": "This frozen time capsule isn't just a weird Antarctic quirk. Scientists study Blood Falls to understand how life might have survived during Snowball Earth six hundred million years ago.",
+   "shots": [
+    {
+     "cue": "ago",
+     "type": "image",
+     "src": "images/ep20261219r287/mars_subglacialwater_southpo.jpg",
+     "caption": "Subglacial lake on Mars",
+     "sub": "NASA",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/rhone_glacier_antarctica_200.jpg",
+   "caption": "Radar detection of subglacial water",
+   "move": "in",
+   "sub": "Space research",
+   "date": "ASTROBIOLOGY",
+   "narration": "Even more exciting? Places like Mars or Jupiter's icy moon Europa might hide similar subglacial lakes, protecting elementary life from cosmic radiation. Would you ever want to drill down and see what's hiding under Europa's ice?",
+   "shots": [
+    {
+     "cue": "europa",
+     "type": "image",
+     "src": "images/ep20261219r287/space_sustainability_challen.jpg",
+     "caption": "Astrobiology research goals",
+     "sub": "Research",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/taylor_valley_2008_01.jpg",
+   "caption": "Canada Glacier and Taylor Valley",
+   "sub": "Antarctica",
+   "move": "left",
+   "date": "ASTROBIOLOGY",
+   "narration": "Let me know in the comments below. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261219r287/blood_falls1_f_low_res_nsf_g.jpg",
+     "caption": "Subglacial ecosystem diagram",
+     "sub": "NSF",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ICEMOLE MISSION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/takacs_vesbachandthepps.jpg",
+   "caption": "Preparing the IceMole probe",
+   "sub": "Taylor Glacier",
+   "move": "right",
+   "fit": "contain",
+   "date": "2014",
+   "narration": "Melting through four hundred meters of solid glacial ice sounds impossible. But in December 2014, engineers pulled it off with a custom thermal probe.",
+   "shots": [
+    {
+     "cue": "impossible",
+     "type": "image",
+     "src": "images/ep20261219r287/taylor_glacier_2013_01.jpg",
+     "caption": "Taylor Glacier surface",
+     "sub": "Antarctica",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/glacial_lakes_bhutan.jpg",
+   "caption": "Subglacial cross-section",
+   "move": "in",
+   "sub": "Research",
+   "date": "2014",
+   "narration": "They called the device IceMole. It melted its way downward without letting surface air contaminate the pristine brine below.",
+   "shots": [
+    {
+     "cue": "icemole",
+     "type": "image",
+     "src": "images/ep20261219r287/gallery_of_scientific_explor.jpg",
+     "caption": "Science laboratory setup",
+     "sub": "Lab",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Brine Chemistry",
+   "items": [
+    {
+     "label": "Temperature",
+     "value": "-7 C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Salt Content",
+     "value": "8% NaCl",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2014",
+   "narration": "The melted sample revealed a chilling minus seven degrees Celsius liquid. It carried three point four millimoles of dissolved iron and eight percent sodium chloride.",
+   "shots": [
+    {
+     "cue": "liquid",
+     "type": "image",
+     "src": "images/ep20261219r287/taylor_glacier_2474033.jpg",
+     "caption": "Lake Bonney edge",
+     "sub": "Antarctica",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "INSIDE THE TIME CAPSULE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/a_danish_perspective.jpg",
+   "caption": "Astrobiology concepts",
+   "move": "in",
+   "sub": "NASA",
+   "date": "MICROBIAL LIFE",
+   "narration": "Genetic sequencing of those samples blew researchers away. They found at least four distinct gene clusters building special molecular armor.",
+   "shots": [
+    {
+     "cue": "armor",
+     "type": "image",
+     "src": "images/ep20261219r287/glacier_pond_in_the_glacier.jpg",
+     "caption": "Planetary protection",
+     "move": "in",
+     "sub": "Science"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/c77198s1_ant_map_taylor_glac.jpg",
+   "caption": "Topographic map",
+   "sub": "USGS",
+   "move": "right",
+   "date": "MICROBIAL LIFE",
+   "narration": "Some genes produce aryl polyenes acting as powerful antioxidants. Others synthesize specific terpene pigments to protect cells from reactive oxygen.",
+   "shots": [
+    {
+     "cue": "antioxidants",
+     "type": "image",
+     "src": "images/ep20261219r287/a_glacial_lake_tight_ohio_ge.jpg",
+     "caption": "Blood Falls outflow",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Taylor Valley"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "REWRITING EARTH HISTORY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/a_glacier_flowing_through_a.jpg",
+   "caption": "Glacial valley walls",
+   "sub": "Antarctica",
+   "move": "left",
+   "date": "PROTEROZOIC ERA",
+   "narration": "How did these resilient microbes arrive at such clever survival traits? They were cut off from the rest of the planet for millions of years.",
+   "shots": [
+    {
+     "cue": "millions",
+     "type": "image",
+     "src": "images/ep20261219r287/taylor_valley_2009_02.jpg",
+     "caption": "Dry Valleys terrain",
+     "sub": "Antarctica",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/antarctica_relief_location_m.jpg",
+   "caption": "Antarctic relief map",
+   "sub": "Topography",
+   "move": "right",
+   "fit": "contain",
+   "date": "PROTEROZOIC ERA",
+   "narration": "During the Proterozoic eon, theorists suggest ice-covered oceans served as the only refugium for life when global glaciers reached tropical latitudes.",
+   "shots": [
+    {
+     "cue": "latitudes",
+     "type": "image",
+     "src": "images/ep20261219r287/mcmurdo_dry_valleys_from_ant.jpg",
+     "caption": "McMurdo Dry Valleys map",
+     "sub": "USGS",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/ohio_glacial_geologic_map.jpg",
+   "caption": "Subglacial water on Mars",
+   "move": "in",
+   "sub": "Space research",
+   "date": "PROTEROZOIC ERA",
+   "narration": "Blood Falls gives us a living model of that ancient frozen world. Would you want to explore an ice-covered ocean on another planet?",
+   "shots": [
+    {
+     "cue": "planet",
+     "type": "image",
+     "src": "images/ep20261219r287/nps_yosemite_valley_glacial.jpg",
+     "caption": "Crimson iron deposit",
+     "move": "in",
+     "sub": "Taylor Glacier"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL ANSWER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/taylor_glacier_1958_01.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "So why does Taylor Glacier bleed? Ancient seawater trapped for millions of years became hyper-saline and liquid under crushing ice.",
+   "shots": [
+    {
+     "cue": "ice",
+     "type": "image",
+     "src": "images/ep20261219r287/taylor_glacier_1958_03.jpg",
+     "caption": "Taylor Glacier wall",
+     "move": "in",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/taylor_glacier_1958_04.jpg",
+   "caption": "Blood Falls cascade",
+   "move": "in",
+   "sub": "Lake Bonney",
+   "date": "TODAY",
+   "narration": "Unique microbes respire with iron and sulfur down below, and when that hidden brine finally reaches the surface, atmospheric oxygen instantly turns it to rust.",
+   "shots": [
+    {
+     "cue": "rust",
+     "type": "image",
+     "src": "images/ep20261219r287/taylor_glacier_cryoconite_ho.jpg",
+     "caption": "Cryoconite melt-hole",
+     "sub": "Surface ice",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/scientific_exploration_10185.jpg",
+   "caption": "Canada Glacier view",
+   "move": "in",
+   "sub": "Antarctica",
+   "date": "TODAY",
+   "narration": "What strange underground secret do you think we will find next? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "every",
+     "type": "image",
+     "src": "images/ep20261219r287/hypotheses_for_bright_radar.jpg",
+     "caption": "Ecosystem schematic",
+     "move": "in",
+     "sub": "NSF"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SULFUR CYCLE MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/taylor_glacier_antarctica_2.jpg",
+   "caption": "Subglacial geochemical schematic",
+   "move": "out",
+   "sub": "Research",
+   "date": "GEOPHYSICAL PUZZLE",
+   "narration": "Digging deeper into the geochemical data reveals an even bigger puzzle. How can ferrous ions and sulfate ions coexist under completely anoxic conditions?",
+   "shots": [
+    {
+     "cue": "anoxic",
+     "type": "image",
+     "src": "images/ep20261219r287/ice_flow_in_the_mcmurdo_dry.jpg",
+     "caption": "Taylor Glacier wall",
+     "move": "out",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Chemical Check",
+   "items": [
+    {
+     "label": "Expected",
+     "value": "Sulfide Anions",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Found",
+     "value": "Zero Sulfide",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "GEOPHYSICAL PUZZLE",
+   "narration": "In normal environments, bacteria using sulfate produce sulfide anions as a byproduct. But testers found zero sulfide anions anywhere in the system.",
+   "shots": [
+    {
+     "cue": "sulfide",
+     "type": "image",
+     "src": "images/ep20261219r287/taylor_valley_2009_03.jpg",
+     "caption": "Laboratory analysis setup",
+     "move": "out",
+     "sub": "Science"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/lake_bonney_view_from_tip_of.jpg",
+   "caption": "Cryoconite surface hole",
+   "move": "out",
+   "sub": "Taylor Glacier",
+   "date": "GEOPHYSICAL PUZZLE",
+   "narration": "This points to a deeply intricate and poorly understood interaction between sulfur and iron cycles. What hidden biochemical pathways are still waiting to be discovered down there?",
+   "shots": [
+    {
+     "cue": "cycles",
+     "type": "image",
+     "src": "images/ep20261219r287/aerial_view_of_taylor_valley.jpg",
+     "caption": "Astrobiology concepts",
+     "move": "out",
+     "sub": "NASA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/rhone_glacier_antarctica_200.jpg",
+   "caption": "Planetary protection context",
+   "move": "out",
+   "sub": "Research",
+   "date": "GEOPHYSICAL PUZZLE",
+   "narration": "Researchers believe this unique loop keeps the subglacial ecosystem running without ever needing fresh inputs from the outside world. But how fragile is that balance?",
+   "shots": [
+    {
+     "cue": "balance",
+     "type": "image",
+     "src": "images/ep20261219r287/lake_joyce.jpg",
+     "caption": "Lake Bonney edge",
+     "move": "out",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ULTIMATE ORIGIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/glacial_lakes_bhutan.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "THE ANSWER",
+   "narration": "So why does Blood Falls pour its crimson brine across the ice? It is the result of a five-million-year-old ancient ocean trapped and concentrated by an advancing glacier.",
+   "shots": [
+    {
+     "cue": "ocean",
+     "type": "image",
+     "src": "images/ep20261219r287/a_danish_perspective.jpg",
+     "caption": "Blood Falls outflow",
+     "move": "out",
+     "sub": "Taylor Glacier"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/glacier_pond_in_the_glacier.jpg",
+   "caption": "Iron-rich brine deposit",
+   "move": "out",
+   "sub": "Victoria Land",
+   "date": "THE ANSWER",
+   "narration": "Isolated beneath four hundred meters of solid ice, rare microbes breathe iron and sulfur in total darkness, surviving without sunlight or fresh oxygen.",
+   "shots": [
+    {
+     "cue": "darkness",
+     "type": "image",
+     "src": "images/ep20261219r287/taylor_glacier_antarctica_1.jpg",
+     "caption": "Taylor Valley terrain",
+     "move": "out",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/a_glacial_lake_tight_ohio_ge.jpg",
+   "caption": "Subglacial cross-section",
+   "move": "out",
+   "fit": "contain",
+   "sub": "NSF",
+   "date": "THE ANSWER",
+   "narration": "When that ancient pressurized brine finally reaches the surface through ice fissures, atmospheric oxygen instantly rusts the iron into bright red. That is the true secret of the bleeding glacier.",
+   "shots": [
+    {
+     "cue": "rust",
+     "type": "image",
+     "src": "images/ep20261219r287/ohio_glacial_geologic_map.jpg",
+     "caption": "Glacier tongue and valley",
+     "move": "out",
+     "sub": "Taylor Glacier"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r287/nps_yosemite_valley_glacial.jpg",
+   "caption": "Canada Glacier view",
+   "move": "out",
+   "sub": "Antarctica",
+   "date": "THE ANSWER",
+   "narration": "Would you want to drink a cup of this ancient, iron-heavy brine? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261219r287/horn_scientific_exploration.jpg",
+     "caption": "Taylor Valley landscape",
+     "move": "out",
+     "sub": "Antarctica"
+    }
+   ]
+  }
+ ]
+}

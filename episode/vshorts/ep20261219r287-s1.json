@@ -1,0 +1,49 @@
+{
+ "title": "WHY DOES THE / GLACIER BLEED?",
+ "shortTitle": [
+  "WHY DOES THE",
+  "GLACIER BLEED?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r287/blood_falls_by_peter_rejcek.jpg",
+   "caption": "Blood Falls outflow",
+   "sub": "Antarctica",
+   "move": "in",
+   "narration": "An Antarctic glacier is literally bleeding bright red brine from a crack in the ice.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "400m",
+   "label": "Ice Thickness",
+   "narration": "The water has been sealed 400 metres underground in a pitch-black time capsule for two million years.",
+   "shots": [],
+   "bg": "images/ep20261219r287/taylor_glacier_cryoconite_ho.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r287/blood_falls_2010_01.jpg",
+   "caption": "Rust deposit on ice",
+   "sub": "Taylor Glacier",
+   "move": "out",
+   "narration": "When the iron-rich saltwater hits the air, it oxidizes instantly into rust, staining the ice crimson red.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Watch the full story on Polo",
+   "narration": "Discover the full story on Polo!",
+   "shots": [],
+   "bg": "images/ep20261219r287/gallery_of_scientific_explor.jpg"
+  }
+ ]
+}
