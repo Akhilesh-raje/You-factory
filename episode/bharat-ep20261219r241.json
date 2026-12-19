@@ -1,0 +1,915 @@
+{
+ "title": "2000 Saal Purana KALLANAI Dam Paani Mein Kaise Bana?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/kallanai.jpg",
+   "caption": "Kallanai Dam, Trichy",
+   "sub": "Tamil Nadu",
+   "move": "in",
+   "date": "150 CE",
+   "narration": "Kaveri nadi ke tez bahaav mein do hazaar saal se khada yeh pathar ka baandh aaj bhi zinda hai. Main hoon Meera, welcome to Polo Hindi — aur yeh engineering dekh kar mera dimaag sach mein ghoom gaya!",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/grand_anaicut_jpg.jpg",
+     "caption": "Grand Anicut",
+     "sub": "Kallanai",
+     "move": "left"
+    },
+    {
+     "cue": "engineering",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TAMIL NADU, INDIA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/kallanai_2.jpg",
+   "caption": "Kallanai Dam barrage",
+   "sub": "Thanjavur District",
+   "move": "right",
+   "date": "150 CE",
+   "narration": "Tamil Nadu ke Thanjavur district mein bana Kallanai duniya ka chautha sabse purana paani modne wala structure hai, aur Bharat ka sabse purana jo aaj bhi chal raha hai. Tiruchirappalli se lagbhag 14 ya 15 kilometre door, yeh baandh Kaveri ke delta ko seenchta hai.",
+   "shots": [
+    {
+     "cue": "purana",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/kallanai_name_inscription.jpg",
+     "caption": "Tamil Inscription at Kallanai",
+     "sub": "Heritage Record",
+     "move": "in"
+    },
+    {
+     "cue": "kaveri",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KAVERI DELTA REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/grand_anicut_kallanai_118760.jpg",
+   "caption": "Grand Anicut View",
+   "sub": "Kallanai",
+   "move": "out",
+   "date": "150 CE",
+   "narration": "Lekin zara sochiye... us daur mein na cement tha, na steel, aur na hi paani rokne wali koi modern heavy machine. Toh Chola samrajya ke logon ne tez bahaav ke beech patharon ko jamaya kaise?",
+   "shots": [
+    {
+     "cue": "chola",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/chola_symbol_of_tiger.jpg",
+     "caption": "Tiger Crest of Cholas",
+     "sub": "Chola Dynasty Emblem",
+     "move": "right"
+    },
+    {
+     "cue": "bahaav",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/fishing_kallanai.jpg",
+     "caption": "Sluices of Kallanai",
+     "sub": "Running Water",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KARIKALAN KI CHUNAUTI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/karikaala_chozan_memorial_1.jpg",
+   "caption": "Karikala Chola Memorial",
+   "sub": "Thanjavur",
+   "move": "left",
+   "date": "100-150 CE",
+   "narration": "Kallanai ka matlab hi hai pathar ka baandh. Is anokhe baandh ko banwaya tha Early Chola vansh ke sabse mashhoor raja Karikalan ne, kareeb 100 se 150 CE ke beech. Unka naam Karikala pada kyunki bachepan mein ek aag ke haadse mein unka pair jhulash gaya tha.",
+   "shots": [
+    {
+     "cue": "chola",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/tiger_symbol_of_chola_kings.jpg",
+     "caption": "Chola Tiger Emblem",
+     "sub": "Ancient Stone Carving",
+     "move": "out"
+    },
+    {
+     "cue": "karikala",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/india_del_sud_dinastia_chola.jpg",
+     "caption": "Chola Art Exhibit",
+     "sub": "Ancient Tamilakam",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/chera_coin_ancient_south_ind.jpg",
+   "caption": "Ancient Chera Coin",
+   "sub": "South India",
+   "move": "in",
+   "date": "100-150 CE",
+   "narration": "Sangam sahitya kehta hai ki dushmano ne unhe qaid karke aag laga di thi, par Karikalan bach nikle aur unhone apne chacha ki madad se dushmano ko dharashayi kar diya. Venni ki ladai mein unhone Chera aur Pandya dono raajaon ko ek sath hara kar poore Tamil region par apna dabdaba kayam kiya.",
+   "shots": [
+    {
+     "cue": "ladai",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/dvarapalika_india_chola_dyna.jpg",
+     "caption": "Granite Dvarapalika",
+     "sub": "Chola Period",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "tamil",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TAMILAKAM REALM"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/physical_map_of_india_fronti.jpg",
+   "caption": "River Systems Map",
+   "sub": "South India",
+   "move": "right",
+   "fit": "contain",
+   "date": "100-150 CE",
+   "narration": "Jung jeetne ke baad unki sabse badi chunauti koyi dushman fauj nahi thi, balki Kaveri nadi ka bahaav tha. Har saal monsoon mein baadh delta ke khet ujhad deti thi, aur garmiyon mein paani samundar mein beh kar barbaad ho jata tha.",
+   "shots": [
+    {
+     "cue": "kaveri",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/kallanai_3.jpg",
+     "caption": "Kallanai Structure",
+     "sub": "Kaveri Flow",
+     "move": "in"
+    },
+    {
+     "cue": "samundar",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BAY OF BENGAL OUTLET"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BEHTE PAANI MEIN PATHAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SRIRANGAM ISLAND SPLIT",
+   "date": "150 CE",
+   "narration": "Kallanai se kareeb 32 kilometre pehle Kaveri do hisson mein batt jaati hai, jisse beech mein Srirangam island banta hai. Northern branch ko Kollidam ya Coleroon kehte hain, aur southern hissa Kaveri kehlata hai jo aage chal kar Poompuhar par Bay of Bengal mein girta hai.",
+   "shots": [
+    {
+     "cue": "kollidam",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/kallanai.jpg",
+     "caption": "Kallanai River Division",
+     "sub": "Thanjavur District",
+     "move": "right"
+    },
+    {
+     "cue": "poompuhar",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POOMPUHAR PORT COAST"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/grand_anaicut_jpg.jpg",
+   "caption": "Regulator Channels",
+   "sub": "Four Branches",
+   "move": "left",
+   "date": "150 CE",
+   "narration": "Kallanai par aakar dono dhaaraayein milti hain aur fir aage chaar hisson mein batt ti hain — Kollidam Aru, Kaveri, Vennaru aur Puthu Aru. Karikalan ka maqsad yeh tha ki Kaveri ka meetha paani sidha khetom tak jaye aur faltu paani samundar mein zaya na ho.",
+   "shots": [
+    {
+     "cue": "chaar",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DELTA RIVER NETWORK"
+    },
+    {
+     "cue": "khetom",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/fishing_kallanai.jpg",
+     "caption": "Canal Waters",
+     "sub": "Irrigation Gates",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/hampi_india_rocky_landscape.jpg",
+   "caption": "Heavy Boulder Formations",
+   "sub": "Natural Stone Material",
+   "move": "in",
+   "date": "150 CE",
+   "narration": "Lekin behti hui nadi mein baandh banaye kaise? Unhone unhewn stones yaani bina tarashe hue bhaari patharon ka istemaal kiya. In vishal patharon ko behti Kaveri ki retili satah par daala gaya, jahan bahaav ki wajah se yeh dheere-dheere ret ke andar dhans gaye aur ek pakki neev ban gayi.",
+   "shots": [
+    {
+     "cue": "patharon",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/hampi_india_stone_sculptures.jpg",
+     "caption": "Rough Cut Masonry",
+     "sub": "Ancient Craft",
+     "move": "left"
+    },
+    {
+     "cue": "neev",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/kallanai_2.jpg",
+     "caption": "Solid Stone Foundation",
+     "sub": "Kallanai Dam",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "KALLANAI DAM SCALE",
+   "items": [
+    {
+     "label": "Length",
+     "value": "329 m",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Width",
+     "value": "20 m",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "150 CE",
+   "narration": "Ek ke upar ek pathar jamakar unhone 329 metre lambi, 20 metre chaudi aur kareeb 5.4 metre unchi deewar tayyar kar di! Inth aur mitti ke bajaye wazan aur paani ke bahaav ke physics ko samajh kar yeh deewar aisi curve mein bani jo dharayein mod deti thi.",
+   "shots": [
+    {
+     "cue": "deewar",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/grand_anicut_kallanai_118760.jpg",
+     "caption": "Curved Dam Wall",
+     "sub": "Grand Anicut",
+     "move": "in"
+    },
+    {
+     "cue": "physics",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/kallanai_3.jpg",
+     "caption": "Stone Alignment",
+     "sub": "Water Deflection",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SADIYON KI SEVA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "Sri Lanka",
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SRI LANKA TO KAVERI",
+   "date": "1804-1836 CE",
+   "narration": "Aitihasik records batate hain ki Karikalan ne Ceylon yaani Lanka jeetne ke baad lagbhag 12,000 ladaku qaidiyon ko Kaveri nadi par patthar dhoone ke kaam mein lagaya tha. इस पुरानी सिंचाई व्यवस्था के ज़रिए लगभग 69,000 एकड़, यानी 28,000 हेक्टेयर ज़मीन की प्यास बुझाई जाती है।",
+   "shots": [
+    {
+     "cue": "12,000",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/chola_style_architecture_wit.jpg",
+     "caption": "Chola Monumental Work",
+     "sub": "Ancient Craft",
+     "move": "right"
+    },
+    {
+     "cue": "area",
+     "type": "info",
+     "kind": "bars",
+     "title": "IRRIGATED AREA",
+     "sub": "Acres over centuries",
+     "items": [
+      {
+       "label": "Ancient Era",
+       "value": 69000.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "20th Century",
+       "value": 1000000.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/perur_patteeswarar1.jpg",
+   "caption": "19th Century British Survey",
+   "move": "in",
+   "sub": "Kallanai Site",
+   "date": "1804-1836 CE",
+   "narration": "Sadiyan beet gayi, Chola vansh chala gaya, par Kallanai khada raha. Jab 1804 mein British hukumat aayi, toh military engineer Captain Caldwell ko Kaveri par irrigation ka jaiza lene bheja gaya. Unhone dekha ki zyadatar paani Kollidam branch mein beh kar chala jata tha.",
+   "shots": [
+    {
+     "cue": "caldwell",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/kallanai_name_inscription.jpg",
+     "caption": "Historical Sluice Record",
+     "sub": "Trichy District",
+     "move": "out"
+    },
+    {
+     "cue": "kollidam",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KOLLIDAM DIVERSION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/chola_art_bronze_nataraja_at.jpg",
+   "caption": "Under-sluice Gates",
+   "move": "in",
+   "sub": "Silt Clearance",
+   "date": "1804-1836 CE",
+   "narration": "Caldwell ne dam ke patharon ko lagbhag 69 centimetres yaani 27 inch uncha uthaya taaki kheti ke liye zyada paani bache. Iske baad Major Sim ne silt ya ret jamne se rokne ke liye undersluices ka intezam kiya jo Kollidam nadi ki taraf khulte the.",
+   "shots": [
+    {
+     "cue": "69",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/shiva_nataraja_tamil_nadu_in.jpg",
+     "caption": "Raised Dam Crest",
+     "move": "in",
+     "fit": "contain",
+     "sub": "British Modifications"
+    },
+    {
+     "cue": "undersluices",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/shiva_nataraja_southern_indi.jpg",
+     "caption": "Water Inflow Gates",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Grand Anicut"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/hampi_india_sri_krishna_temp.jpg",
+   "caption": "Grand Anicut Structure",
+   "move": "in",
+   "sub": "Arthur Cotton Model",
+   "date": "1804-1836 CE",
+   "narration": "British engineer Sir Arthur Cotton is Chola structure ko dekh kar hairan the. 19वीं सदी के दौरान सर आर्थर कॉटन ने कावेरी की मुख्य शाखा, कोलेरून पर लोअर एनीकट बनवाया, जिसे कल्लणै की ही एक हूबहू नकल कहा जाता है। Angrezon ne iska naam 'Grand Anicut' rakh diya.",
+   "shots": [
+    {
+     "cue": "cotton",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/hampi_india_lotus_mahal.jpg",
+     "caption": "Barrage Gates",
+     "move": "in",
+     "sub": "Replicated Engineering"
+    },
+    {
+     "cue": "coleroon",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/chola_art_bronze_nataraja_at.jpg",
+     "caption": "Ancient Chola Heritage",
+     "sub": "Tamil Nadu",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AMAR VIRASAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/parvathi_in_bronze_chola_dyn.jpg",
+   "caption": "Fertile Kaveri Delta",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Thanjavur District",
+   "date": "MODERN ERA",
+   "narration": "Beesween sadi tak aate-aate is ancient network se seenchi jaane wali zameen 69,000 acres se badhkar kareeb 10 lakh yaani one million acres tak pahunch chuki thi. Thanjavur ka poora rice bowl isi dam ke paani se lahlahata raha.",
+   "shots": [
+    {
+     "cue": "lakh",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THANJAVUR RICE BOWL"
+    },
+    {
+     "cue": "thanjavur",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/south_asian_indian_ancestry.jpg",
+     "caption": "Main Canal Outflow",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Kallanai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/karikaala_chozan_memorial_1.jpg",
+   "caption": "Karikala Cholan Manimandapam",
+   "sub": "Memorial Hall",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Karikala Chola ki yaad mein wahan ₹21 million yaani do sau das lakh rupaye ki laagat se Chola architecture style mein ek sundar Manimandapam banaya gaya hai, jahan unki bronze statue sthapit hai.",
+   "shots": [
+    {
+     "cue": "manimandapam",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/perur_patteeswarar1.jpg",
+     "caption": "Perur Patteeswarar Temple",
+     "sub": "Karikala Patronage",
+     "move": "out"
+    },
+    {
+     "cue": "statue",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/shiva_nataraja_tamil_nadu_in.jpg",
+     "caption": "Chola Bronze Art",
+     "sub": "Sculptural Heritage",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/ancient_stupa_south_close_de.jpg",
+   "caption": "Water Flowing Today",
+   "move": "in",
+   "sub": "Kallanai Dam",
+   "date": "MODERN ERA",
+   "narration": "Tamil Nadu ke delta ke kisan aaj bhi Karikala Cholan ko apna masiha maante hain aur sarkar se unhe sammaan dene ki maang karte hain. The dam is still in excellent condition, built by Karikala of Chola dynasty in about 150 CE.",
+   "shots": [
+    {
+     "cue": "kisan",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/ancient_stupa_south_deur_kot.jpg",
+     "caption": "Fishermen at Kallanai",
+     "move": "in",
+     "sub": "Lifeline of Delta"
+    },
+    {
+     "cue": "karte",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/dvarapalika_india_chola_dyna.jpg",
+     "caption": "2000 Years Old Dam",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Grand Anicut"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/chola_style_architecture_wit.jpg",
+   "caption": "Kallanai Engineering",
+   "move": "out",
+   "sub": "Still Standing",
+   "date": "MODERN ERA",
+   "narration": "Kya aapko lagta hai ki hamari modern buildinge do hazaar saal tak paani ke beech tik payengi? Comments mein zaroor batana. Main hoon Meera, yeh tha Polo Hindi — subscribe kijiye rozana ek nayi kahani ke liye, aur milte hain agle video mein!",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/parvathi_in_bronze_chola_dyn.jpg",
+     "caption": "Chola Dynasty Bronze",
+     "sub": "Centuries of Art",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/tiger_symbol_of_chola_kings.jpg",
+     "caption": "Kallanai Grand Anicut",
+     "move": "out",
+     "sub": "Polo Hindi"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KARIKALAN KA PRATAAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/india_del_sud_dinastia_chola.jpg",
+   "caption": "Early Chola Art",
+   "sub": "Ancient Tamilakam",
+   "move": "out",
+   "fit": "contain",
+   "date": "100-150 CE",
+   "narration": "Karikalan ka naam hi unki sangharsh ki kahani batata hai. Kuch vidwan kehte hain ki iska matlab hai 'haathiyon ka shikaari', par ek mashhoor kissa unke bachpan ka hai. Dushmano ne unhe qaid karke unke ghar mein aag laga di thi... jisme unka ek pair jhulash gaya. Isi wajah se unhe 'Karikalan' yaani 'jhulse pair wala' kaha gaya.",
+   "shots": [
+    {
+     "cue": "shikaari'",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/chola_symbol_of_tiger.jpg",
+     "caption": "Chola Heritage",
+     "move": "out",
+     "sub": "Tamil Nadu"
+    },
+    {
+     "cue": "jhulash",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/shiva_nataraja_southern_indi.jpg",
+     "caption": "Stone Guardian",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Chola Period"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/chera_coin_ancient_south_ind.jpg",
+   "caption": "Tiger Cub Symbol",
+   "move": "out",
+   "sub": "Chola Dynasty",
+   "date": "100-150 CE",
+   "narration": "Pattinappalai mein unhe ek sher ke bache jaisa bataya gaya hai, jo pinjre mein rehkar bhi apni taqat badhata raha. Jab mauka mila, toh unhone jail ki deewaron ko tod diya aur apne chacha ki madad se dushmano ko hara kar apna takht wapas liya. Yeh unki himmat hi thi jisne aage chalkar Kaveri ko kabu karne ka hausla diya.",
+   "shots": [
+    {
+     "cue": "sher",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/hampi_india_sri_krishna_temp.jpg",
+     "caption": "Royal Tiger Crest",
+     "move": "out",
+     "sub": "Emblem"
+    },
+    {
+     "cue": "deewaron",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/hampi_india_stone_sculptures.jpg",
+     "caption": "Ancient Masonry",
+     "sub": "Hampi",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/hampi_india_lotus_mahal.jpg",
+   "caption": "Ancient Chera Coin",
+   "move": "out",
+   "sub": "South India",
+   "date": "100-150 CE",
+   "narration": "Venni ki ladai Karikalan ke career ka sabse bada turning point thi. Wahan unhone Pandya aur Chera rajaon ke saath-saath 11 aur chhote sardaron ko ek sath dhool chatai. Kehte hain ki Chera raja apni peeth par lage zakhm ki sharm se itne dukhi hue ki unhone bhookh-pyaas tyag kar apni jaan de di. Is jeet ne Karikalan ko poore South India ka sabse bada raja bana diya.",
+   "shots": [
+    {
+     "cue": "sardaron",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VENNI BATTLE SITE"
+    },
+    {
+     "cue": "jaan",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/hampi_india_rocky_landscape.jpg",
+     "caption": "Chola Bronze Nataraja",
+     "move": "out",
+     "sub": "Artistic Legacy"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Pakistan"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HIMALAYAN EXPEDITION",
+   "date": "100-150 CE",
+   "narration": "Karikalan ka dabdaba sirf South India tak nahi tha. Silappadikaram ke mutabiq, unhone Himalayas tak apni jeet ka danka bajaya aur wahan Chola ka tiger emblem khoda. Unhone apni rajdhani Uraiyur se badalkar Puhar kar di, jo ek bada port ban gaya. Videshi vyapaar aur navy ki taqat se Chola samrajya sone ki chidiya ban gaya... par unka dil aaj bhi Kaveri ke khetom mein basa tha.",
+   "shots": [
+    {
+     "cue": "tiger",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/physical_map_of_india_fronti.jpg",
+     "caption": "Tiger Crest",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Chola Power"
+    },
+    {
+     "cue": "puhar",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUHAR PORT CAPITAL"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/south_asian_indian_ancestry.jpg",
+   "caption": "Perur Patteeswarar Temple",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Coimbatore",
+   "date": "100-150 CE",
+   "narration": "Raja Karikalan Bhagwan Shiva ke param bhakt the. Unhone Coimbatore ke Perur Patteeswarar mandir ka Kumbhabhishekham 100 sone ke kalashon se karwaya tha. Lekin itne bade vijeta hone ke baad bhi, unhe pata tha ki asli samridhi talwar se nahi, balki paani se aayegi. Lekin kya aapko pata hai ki in patharon ko nadi ke beech lane ke liye Karikalan ne kya kiya tha?",
+   "shots": [
+    {
+     "cue": "shiva",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/ancient_stupa_south_close_de.jpg",
+     "caption": "Shiva Nataraja",
+     "move": "out",
+     "sub": "Chola Art"
+    },
+    {
+     "cue": "patharon",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/ancient_stupa_south_deur_kot.jpg",
+     "caption": "Stone Dam Sluice",
+     "move": "out",
+     "sub": "Kallanai"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CHOLA ENGINEERING KA RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Sri Lanka"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LABOUR FROM LANKA",
+   "date": "150 CE - MODERN",
+   "narration": "Legend kehta hai ki Karikalan ne Sri Lanka par kabza karke wahan se 12,000 qaidiyon ko Bharat laya. In qaidiyon se unhone pahadon se bhaari pathar dho kar Kaveri ki retili satah par dalwaye. Sochiye, hazaron log behti nadi mein pathar phenk rahe hain... कावेरी नदी पर बिना तराशे हुए पत्थरों से तैयार यह कमाल का ढांचा करीब 2,000 साल पुराना होने के बावजूद आज भी इस्तेमाल में है।",
+   "shots": [
+    {
+     "cue": "12,000",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/kallanai.jpg",
+     "caption": "Boulder Transport",
+     "move": "left",
+     "sub": "Ancient Methods"
+    },
+    {
+     "cue": "retili",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/grand_anaicut_jpg.jpg",
+     "caption": "River Bed Sluice",
+     "move": "left",
+     "sub": "Kaveri Flow"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/karikaala_chozan_memorial_1.jpg",
+   "caption": "Curved Engineering",
+   "move": "left",
+   "sub": "Kallanai",
+   "date": "150 CE - MODERN",
+   "narration": "In patharon ko kisi cement ya mortar se nahi joda gaya. Yeh 'unhewn stones' the, yaani bina tarashe hue. Physics ka jaadu yeh tha ki patharon ke bhari wazan aur nadi ke bahaav ne unhe ret mein itna gehra dhansa diya ki ek kudrati neev ban gayi. Is deewar ko itne anokhe curve mein banaya gaya ki yeh paani ko todti nahi, balki use modti hai.",
+   "shots": [
+    {
+     "cue": "cement",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/perur_patteeswarar1.jpg",
+     "caption": "Ancient Masonry",
+     "move": "left",
+     "sub": "Stone Detail"
+    },
+    {
+     "cue": "physics",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/grand_anicut_kallanai_118760.jpg",
+     "caption": "Water Deflection",
+     "move": "left",
+     "sub": "Grand Anicut"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/fishing_kallanai.jpg",
+   "caption": "Stone Records",
+   "move": "left",
+   "sub": "Ancient Inscriptions",
+   "date": "150 CE - MODERN",
+   "narration": "Karikalan ki is legacy ko sirf Tamil Nadu ne hi nahi, balki Andhra ke Telugu Choda aur Kakatiya rajaon ne bhi apna maana. Andhra ke kayi raja khud ko Karikalan ka vanshaj batate hain. Inscriptions kehte hain ki Karikalan ne Pallava raja Trilochana ko bhi hara kar unse Kaveri ke kinare flood banks banwaye the. Unka asar poore South India ki geography par dikhta hai.",
+   "shots": [
+    {
+     "cue": "andhra",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHOLA INFLUENCE ZONE"
+    },
+    {
+     "cue": "kakatiya",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/kallanai_2.jpg",
+     "caption": "Deccan Architecture",
+     "move": "left",
+     "sub": "Legacy"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261219r241/kallanai_3.jpg",
+   "caption": "The Immortal Dam",
+   "move": "left",
+   "sub": "Kallanai",
+   "date": "150 CE - MODERN",
+   "narration": "क्या आपको पता है कि यह दुनिया का चौथा सबसे पुराना पानी रेगुलेटर है? भारत में तो यह सबसे प्राचीन है जो अब भी सेवा में है। Woh hai nature ke saath milkar kaam karna, na ki uske khilaaf. Karikalan ne nadi ko rokne ki koshish nahi ki, balki use raasta dikhaya. Aaj bhi yeh baandh 10 lakh acres zameen ko seench raha hai, jo kisi chamatkaar se kam nahi hai. Kya aapne kabhi koi aisi purani jagah dekhi hai jo aaj bhi bilkul naye jaisi kaam kar rahi ho? Comments mein zaroor batana. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "khilaaf",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/kallanai_name_inscription.jpg",
+     "caption": "Living Heritage",
+     "move": "left",
+     "sub": "Tamil Nadu"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/bharat-ep20261219r241/dvarapalika_india_chola_dyna.jpg",
+     "caption": "Chola Bronze",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Polo Hindi"
+    }
+   ]
+  }
+ ]
+}

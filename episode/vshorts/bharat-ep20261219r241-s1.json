@@ -1,0 +1,42 @@
+{
+ "title": "2000 SAAL PURANA / KALLANAI DAM KAISE",
+ "shortTitle": [
+  "2000 SAAL PURANA",
+  "KALLANAI DAM KAISE"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261219r241/kallanai.jpg",
+   "caption": "Kallanai Dam",
+   "sub": "150 CE",
+   "move": "in",
+   "narration": "Tamil Nadu ka Kallanai Dam duniya ka chautha sabse purana water regulator hai, jo kareeb 150 CE se aaj tak chal raha hai!",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261219r241/grand_anaicut_jpg.jpg",
+   "caption": "Unhewn Stones",
+   "sub": "Kallanai",
+   "move": "left",
+   "narration": "Chola raja Karikalan ne behti Kaveri nadi mein bina tarashe hue bhaari pathar daal kar iski mazboot neev tayyar ki thi.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "329 m",
+   "label": "DAM LENGTH",
+   "narration": "329 metre lamba yeh baandh aaj bhi kheti ke liye paani modta hai. Poori kahani dekhiye Polo Hindi par!",
+   "shots": [],
+   "bg": "images/bharat-ep20261219r241/ancient_stupa_south_close_de.jpg"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "title": "69 CM SE BADLA / POORA DELTA?",
+ "shortTitle": [
+  "69 CM SE BADLA",
+  "POORA DELTA?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261219r241/kallanai_3.jpg",
+   "caption": "Kallanai River Sluice",
+   "sub": "Survey 1804",
+   "move": "in",
+   "narration": "In 1804, Captain Caldwell found that a large amount of water passed onto the Kollidam leaving behind a small volume for irrigation purposes.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "69 cm",
+   "label": "HEIGHT RAISED",
+   "narration": "Unhone Chola dam ke patharon ki unchai sirf 69 centimetres yaani 27 inches utha di, jisse kheti ko naya jeevan mila.",
+   "shots": [],
+   "bg": "images/bharat-ep20261219r241/ancient_stupa_south_close_de.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261219r241/fishing_kallanai.jpg",
+   "caption": "Delta Irrigation",
+   "sub": "Polo Hindi",
+   "move": "out",
+   "narration": "Is ek badlaav ne aage chal kar 10 lakh acres zameen ko hara-bhara kar diya. Aise aur raaz janiye Polo Hindi par!",
+   "shots": []
+  }
+ ]
+}
