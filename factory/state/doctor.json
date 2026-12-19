@@ -534,5 +534,13 @@
   "kind": "transient",
   "summary": "The episode generation failed because Wikimedia Commons search experienced temporary CirrusSearch busy errors and free LLM attempts produced incomplete or out-of-range word counts during script extension and quality checks.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50548475458",
+  "date": "2026-12-19 22:51",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The shell script 'scripts/get_bluemarble.sh' lacks executable permissions, causing a PermissionError when invoked via subprocess during map generation.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/69"
  }
 ]
