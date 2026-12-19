@@ -542,5 +542,13 @@
   "kind": "bug",
   "summary": "The shell script 'scripts/get_bluemarble.sh' lacks executable permissions, causing a PermissionError when invoked via subprocess during map generation.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/69"
+ },
+ {
+  "run": "50550124691",
+  "date": "2026-12-19 23:10",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The Python script failed with a PermissionError because the helper script 'scripts/get_bluemarble.sh' lacks executable permissions in the workflow environment.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/70 - auto-merged and re-ran"
  }
 ]
