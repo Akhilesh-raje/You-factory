@@ -1,0 +1,1267 @@
+{
+ "title": "Why Is This US Town Trapped Inside CANADA?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/point_roberts_washington_jpg.jpg",
+   "caption": "Point Roberts from the south",
+   "sub": "Washington, USA",
+   "move": "in",
+   "date": "1846",
+   "narration": "Imagine living in a town where you have to cross an international border twice just to buy groceries in your own country.",
+   "shots": [
+    {
+     "cue": "town",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POINT ROBERTS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/us_border_notice.jpg",
+   "caption": "Border notice sign",
+   "sub": "Point Roberts",
+   "move": "out",
+   "date": "1846",
+   "narration": "I'm Maya, welcome to Polo—and this geographic oddity honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "geographic",
+     "type": "image",
+     "src": "images/ep20261219r296/boundary_marker_no_1_point_r.jpg",
+     "caption": "Boundary Marker No. 1",
+     "sub": "49th Parallel",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TSAWWASSEN PENINSULA",
+   "date": "1846",
+   "narration": "This is Point Roberts, Washington. It sits at the very tip of a Canadian peninsula.",
+   "shots": [
+    {
+     "cue": "washington",
+     "type": "image",
+     "src": "images/ep20261219r296/point_roberts_usgs_map_cropp.jpg",
+     "caption": "USGS Map of Point Roberts",
+     "sub": "Whatcom County",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/us_port_of_entry_at_point_ro.jpg",
+   "caption": "US Border Station",
+   "sub": "Point Roberts",
+   "move": "out",
+   "date": "1846",
+   "narration": "If you want to drive to the rest of Whatcom County, you have to travel twenty-five miles through British Columbia.",
+   "shots": [
+    {
+     "cue": "drive",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "25 MILES THROUGH CANADA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/oregoncountry.jpg",
+   "caption": "Oregon Country map",
+   "sub": "19th Century",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1846",
+   "narration": "But the mapmakers didn't plan for this. They just drew a straight line across a ruler.",
+   "shots": [
+    {
+     "cue": "straight",
+     "type": "image",
+     "src": "images/ep20261219r296/polk_crop.jpg",
+     "caption": "President James K. Polk",
+     "sub": "1846",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/boundary_monument_at_point_r.jpg",
+   "caption": "Boundary monument",
+   "sub": "Archibald Campbell",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "1846",
+   "narration": "And that ruler left this tiny piece of land stranded on the wrong side of history.",
+   "shots": [
+    {
+     "cue": "stranded",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STRANDED BY A LINE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DRAWING THE LINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/oregoncountry2.jpg",
+   "caption": "Oregon Country dispute",
+   "sub": "1818-1846",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1846",
+   "narration": "Back in eighteen forty-six, the United States and Great Britain were arguing over the Pacific Northwest.",
+   "shots": [
+    {
+     "cue": "great",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "United States of America"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OREGON COUNTRY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/flickr_uscapitol_apotheosis.jpg",
+   "caption": "US Capitol",
+   "sub": "Washington DC",
+   "move": "out",
+   "date": "1846",
+   "narration": "American expansionists chanted 'Fifty-Four Forty or Fight', demanding territory far to the north.",
+   "shots": [
+    {
+     "cue": "demanding",
+     "type": "image",
+     "src": "images/ep20261219r296/polk_crop.jpg",
+     "caption": "James K. Polk",
+     "sub": "President",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "49TH PARALLEL",
+   "date": "1846",
+   "narration": "President James K. Polk eventually compromised with the British Foreign Secretary, Lord Aberdeen.",
+   "shots": [
+    {
+     "cue": "compromised",
+     "type": "image",
+     "src": "images/ep20261219r296/karlsruhe_01_jpg.jpg",
+     "caption": "49th Parallel line",
+     "sub": "Latitude mark",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/monument_49_latitude_presov.jpg",
+   "caption": "Latitude monument",
+   "sub": "49th Parallel",
+   "move": "out",
+   "fit": "contain",
+   "date": "1846",
+   "narration": "They agreed that the forty-ninth parallel would define the border from the Rocky Mountains to the sea.",
+   "shots": [
+    {
+     "cue": "parallel",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TO THE SEA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/strait_of_georgia_vancouver.jpg",
+   "caption": "Strait of Georgia",
+   "sub": "British Columbia",
+   "move": "in",
+   "date": "1846",
+   "narration": "Neither side looked closely at the map. They just assumed the water would handle the details.",
+   "shots": [
+    {
+     "cue": "details",
+     "type": "image",
+     "src": "images/ep20261219r296/boundary_bay_tsawwassen_and.jpg",
+     "caption": "Boundary Bay",
+     "sub": "Tsawwassen",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "REALIZING THE MISTAKE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BOUNDARY SURVEY",
+   "date": "1850",
+   "narration": "As the Boundary Commission surveyed the line, a strange realization hit the British camp.",
+   "shots": [
+    {
+     "cue": "realization",
+     "type": "image",
+     "src": "images/ep20261219r296/warning_sign_at_point_robert.jpg",
+     "caption": "English Bluff boundary post",
+     "sub": "Point Roberts",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/north_from_maple_beach.jpg",
+   "caption": "Maple Beach view",
+   "sub": "Point Roberts",
+   "move": "in",
+   "date": "1850",
+   "narration": "A tiny peninsula hung south of the line, completely detached from the American mainland.",
+   "shots": [
+    {
+     "cue": "detached",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HANGING SOUTH"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/east_cliff_face_lily_point.jpg",
+   "caption": "Lily Point cliff face",
+   "sub": "Point Roberts",
+   "move": "out",
+   "date": "1850",
+   "narration": "The British tried to fix it. Captain James Prevost asked his American counterpart to hand the sliver over.",
+   "shots": [
+    {
+     "cue": "sliver",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "United States of America"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OFFERING A TRADE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/peacearch_boundarymarkers.jpg",
+   "caption": "Peace Arch boundary markers",
+   "sub": "Surrey, BC",
+   "move": "in",
+   "fit": "contain",
+   "date": "1850",
+   "narration": "He even offered alternative compensation by adjusting the line slightly elsewhere on the mainland.",
+   "shots": [
+    {
+     "cue": "compensation",
+     "type": "image",
+     "src": "images/ep20261219r296/canada_us_border_jpg.jpg",
+     "caption": "Peace Arch border",
+     "sub": "Border crossing",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/point_roberts_boundary_marke.jpg",
+   "caption": "Boundary marker",
+   "sub": "Point Roberts",
+   "move": "out",
+   "fit": "contain",
+   "date": "1850",
+   "narration": "Nobody knows how the American commissioner replied, but the mistake became permanent.",
+   "shots": [
+    {
+     "cue": "permanent",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STATUS UNCHANGED"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GOLD RUSH AND WATER THREATS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/point_roberts_marina_resort.jpg",
+   "caption": "Point Roberts Marina",
+   "sub": "Marina Resort",
+   "move": "in",
+   "date": "1973",
+   "narration": "Once people noticed the enclave, they started using it for strange schemes.",
+   "shots": [
+    {
+     "cue": "schemes",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ROBERT'S TOWN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/lighthouse_marine_park_looko.jpg",
+   "caption": "Lighthouse Marine Park",
+   "sub": "Point Roberts",
+   "move": "out",
+   "date": "1973",
+   "narration": "During the eighteen fifty-eight gold rush, prospectors built Robert's Town here to dodge tax collectors.",
+   "shots": [
+    {
+     "cue": "prospectors",
+     "type": "image",
+     "src": "images/ep20261219r296/san_juan_valley.jpg",
+     "caption": "San Juan Valley",
+     "sub": "Pacific Northwest",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/strait_of_georgia_1.jpg",
+   "caption": "Strait of Georgia",
+   "sub": "British Columbia",
+   "move": "in",
+   "date": "1973",
+   "narration": "It lasted less than a year. But decades later, geography caused an even bigger crisis.",
+   "shots": [
+    {
+     "cue": "crisis",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WATER CRISIS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/point_roberts_international.jpg",
+   "caption": "International Marketplace",
+   "sub": "Point Roberts",
+   "move": "out",
+   "date": "1973",
+   "narration": "During a nineteen seventy-three drought, the local wells ran completely dry.",
+   "shots": [
+    {
+     "cue": "drought",
+     "type": "image",
+     "src": "images/ep20261219r296/strait_of_georgia_from_orcas.jpg",
+     "caption": "Strait of Georgia view",
+     "sub": "Orcas Island",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/point_roberts_united_states.jpg",
+   "caption": "Point Roberts Post Office",
+   "sub": "US ZIP Code 98281",
+   "move": "in",
+   "date": "1973",
+   "narration": "Desperate American residents threatened to shut off water to Canadian homes and put up signs telling Canadians to go home.",
+   "shots": [
+    {
+     "cue": "homes",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WATER SUPPLY TENSION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GATED COMMUNITY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/point_roberts_elementary_sch.jpg",
+   "caption": "Elementary School",
+   "sub": "Point Roberts",
+   "move": "out",
+   "date": "2020",
+   "narration": "Today, Point Roberts is often called the best gated community in the United States.",
+   "shots": [
+    {
+     "cue": "community",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GATED BY BORDERS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/boundary_monument_at_point_r.jpg",
+   "caption": "Flight from Vancouver",
+   "sub": "Strait of Georgia",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "2020",
+   "narration": "During the twenty twenty pandemic, the border closed. The town lost eighty percent of its business.",
+   "shots": [
+    {
+     "cue": "closed",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BORDER SHUTDOWN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/dynamic_mobile_steel_sculptu.jpg",
+   "caption": "Steel sculpture",
+   "sub": "Vancouver",
+   "move": "out",
+   "date": "2020",
+   "narration": "With twenty-five miles of Canada blocking the road, a temporary ferry had to be set up just to reach the rest of Washington.",
+   "shots": [
+    {
+     "cue": "ferry",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FERRY RESCUE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/karlsruhe_02_jpg.jpg",
+   "caption": "49th parallel marker",
+   "sub": "Karlsruhe",
+   "move": "in",
+   "fit": "contain",
+   "date": "2020",
+   "narration": "Why does this town stay trapped? Because despite every odd border quirk, nobody has ever managed to change it.",
+   "shots": [
+    {
+     "cue": "trapped",
+     "type": "image",
+     "src": "images/ep20261219r296/ogden_point_breakwater_victo.jpg",
+     "caption": "Victoria breakwater",
+     "sub": "British Columbia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/cusheon_lake_in_the_early_mo.jpg",
+   "caption": "Cusheon Lake",
+   "sub": "Salt Spring Island",
+   "move": "out",
+   "date": "2020",
+   "narration": "I'm Maya, this was Polo. Would you live in a town where your commute crosses an international border? Let me know in the comments, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO MAPS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MAILBOX ECONOMY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/point_roberts_international.jpg",
+   "caption": "International Marketplace",
+   "sub": "Point Roberts",
+   "move": "in",
+   "date": "2020",
+   "narration": "If living here sounds entirely impractical, consider how the local economy actually survives.",
+   "shots": [
+    {
+     "cue": "impractical",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MAILBOX ECONOMY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/point_roberts_united_states.jpg",
+   "caption": "Point Roberts Post Office",
+   "sub": "ZIP Code 98281",
+   "move": "out",
+   "date": "2020",
+   "narration": "Forty times more Canadians rent post office boxes here than the number of actual residents.",
+   "shots": [
+    {
+     "cue": "boxes",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CANADIAN P.O. BOXES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/point_roberts_marina_resort.jpg",
+   "caption": "Point Roberts Marina",
+   "sub": "Marina Resort",
+   "move": "in",
+   "date": "2020",
+   "narration": "Vancouver shoppers drive down just to pick up online packages and avoid steep cross-border shipping fees.",
+   "shots": [
+    {
+     "cue": "packages",
+     "type": "image",
+     "src": "images/ep20261219r296/us_port_of_entry_at_point_ro.jpg",
+     "caption": "US Border Station",
+     "sub": "Boundary Bay",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/lighthouse_marine_park_looko.jpg",
+   "caption": "Lighthouse Marine Park",
+   "sub": "Point Roberts",
+   "move": "out",
+   "date": "2020",
+   "narration": "They load up on cheaper American gas, alcohol, and groceries whenever the exchange rate cooperates.",
+   "shots": [
+    {
+     "cue": "groceries",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CROSS-BORDER SHOPPING"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/strait_of_georgia_from_orcas.jpg",
+   "caption": "Strait of Georgia",
+   "sub": "Orcas Island",
+   "move": "in",
+   "date": "2020",
+   "narration": "Before British Columbia legalized Sunday drinking in nineteen eighty-six, Canadians packed local bars every weekend.",
+   "shots": [
+    {
+     "cue": "weekend",
+     "type": "image",
+     "src": "images/ep20261219r296/east_cliff_face_lily_point.jpg",
+     "caption": "Lily Point cliff face",
+     "sub": "Point Roberts",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/warning_sign_at_point_robert.jpg",
+   "caption": "English Bluff boundary post",
+   "sub": "Point Roberts",
+   "move": "out",
+   "date": "2020",
+   "narration": "But then a brand new physical barrier appeared to complicate even those simple trips.",
+   "shots": [
+    {
+     "cue": "barrier",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEW FENCES"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FENCES AND THE FUTURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/north_from_maple_beach.jpg",
+   "caption": "Maple Beach view",
+   "sub": "Point Roberts",
+   "move": "in",
+   "date": "2025",
+   "narration": "Even today, local geography continues to cause bizarre diplomatic friction.",
+   "shots": [
+    {
+     "cue": "friction",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DIPLOMATIC FRICTION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/boundary_bay_tsawwassen_and.jpg",
+   "caption": "Boundary Bay",
+   "sub": "Tsawwassen",
+   "move": "out",
+   "date": "2025",
+   "narration": "In twenty twenty-five, the neighboring Canadian city of Delta installed a chain-link fence at English Bluff Road.",
+   "shots": [
+    {
+     "cue": "fence",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ENGLISH BLUFF FENCE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/point_roberts_elementary_sch.jpg",
+   "caption": "Elementary School",
+   "sub": "Point Roberts",
+   "move": "in",
+   "date": "2025",
+   "narration": "It was meant to stop accidental crossings after an elderly man wandered blindly into the enclave.",
+   "shots": [
+    {
+     "cue": "crossings",
+     "type": "image",
+     "src": "images/ep20261219r296/boundary_marker_no_1_point_r.jpg",
+     "caption": "Boundary Marker No. 1",
+     "sub": "49th Parallel",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/us_border_notice.jpg",
+   "caption": "Border notice sign",
+   "sub": "Point Roberts",
+   "move": "out",
+   "date": "2025",
+   "narration": "Local residents hated it, and council members immediately demanded its removal.",
+   "shots": [
+    {
+     "cue": "removal",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LOCAL OUTCRY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/point_roberts_washington_jpg.jpg",
+   "caption": "Point Roberts from the south",
+   "sub": "Washington, USA",
+   "move": "in",
+   "date": "2025",
+   "narration": "So why does Point Roberts survive as a US town cut off from its own country?",
+   "shots": [
+    {
+     "cue": "survive",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WHY IT REMAINS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/strait_of_georgia_vancouver.jpg",
+   "caption": "Strait of Georgia",
+   "sub": "British Columbia",
+   "move": "out",
+   "date": "2025",
+   "narration": "Because despite every fence, checkpoint, and twenty-five-mile detour, people love living at the end of the line. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "line",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO MAPS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ISLAND OF ICE AND DRIFT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/european_countries_above_49t.jpg",
+   "caption": "European latitudes",
+   "sub": "49th Parallel",
+   "move": "in",
+   "date": "1846",
+   "narration": "To understand why Point Roberts is shaped the way it is, you have to look down at what lies beneath the soil.",
+   "shots": [
+    {
+     "cue": "soil",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GEOLOGICAL ROOTS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/birdhouses_on_sidney_spit_si.jpg",
+   "caption": "Sidney Spit pilings",
+   "sub": "British Columbia",
+   "move": "out",
+   "fit": "contain",
+   "date": "1846",
+   "narration": "Thousands of years ago, colossal glaciers roared south out of the Canadian mountains.",
+   "shots": [
+    {
+     "cue": "mountains",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLACIAL ADVANCE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/sidney_spit_sidney_island_br.jpg",
+   "caption": "Rotting timber pilings",
+   "sub": "British Columbia",
+   "move": "in",
+   "date": "1846",
+   "narration": "An ice sheet over seven thousand feet thick plastered a massive layer of hard till over the ancient bedrock.",
+   "shots": [
+    {
+     "cue": "bedrock",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "7,000-FOOT ICE SHEET"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/tower_in_uptown_saanich_brit.jpg",
+   "caption": "Hexagonal tower",
+   "sub": "Saanich, BC",
+   "move": "out",
+   "fit": "contain",
+   "date": "1846",
+   "narration": "When those giant ice sheets finally melted away, Point Roberts was left stranded as a standalone island.",
+   "shots": [
+    {
+     "cue": "island",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLACIAL ISLAND"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/main_entrance_to_royal_briti.jpg",
+   "caption": "Royal British Columbia Museum",
+   "sub": "Victoria, BC",
+   "move": "in",
+   "date": "1846",
+   "narration": "Only later did the rushing Fraser River dump enough silt to connect the southern tip to the Tsawwassen mainland.",
+   "shots": [
+    {
+     "cue": "mainland",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FRASER RIVER SILT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/beechy_head_13331134143.jpg",
+   "caption": "Beechy Head cairn",
+   "sub": "East Sooke Park",
+   "move": "out",
+   "date": "1846",
+   "narration": "Nature built the peninsula together, but politicians split it apart with a single stroke of a pen.",
+   "shots": [
+    {
+     "cue": "pen",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "United States of America"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SPLIT BY A PEN"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIVING AT THE EDGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/ogden_point_breakwater_victo.jpg",
+   "caption": "Ogden Point Breakwater",
+   "sub": "Victoria, BC",
+   "move": "in",
+   "date": "2020",
+   "narration": "Today, life inside this isolated U.S. pocket runs on a completely different clock than the rest of America.",
+   "shots": [
+    {
+     "cue": "america",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DIFFERENT CLOCK"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/u_s_territorial_acquisitions.jpg",
+   "caption": "Point Roberts Elementary",
+   "move": "in",
+   "sub": "Washington",
+   "date": "2020",
+   "narration": "Local kids attend a tiny local elementary school, while high schoolers must commute across the international border daily.",
+   "shots": [
+    {
+     "cue": "daily",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BORDER COMMUTE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/flight_from_vancouver_to_kau.jpg",
+   "caption": "US Port of Entry",
+   "move": "in",
+   "sub": "Boundary Bay",
+   "date": "2020",
+   "narration": "Emergency medical crews often coordinate with Canadian hospitals just minutes away rather than waiting for help from Bellingham.",
+   "shots": [
+    {
+     "cue": "bellingham",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CROSS-BORDER EMS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/oregoncountry.jpg",
+   "caption": "Point Roberts from south",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Washington, USA",
+   "date": "2020",
+   "narration": "It is an American town powered by Canadian neighbors, protected by geography, and defined by a mapping mistake.",
+   "shots": [
+    {
+     "cue": "mistake",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "A MAPPING MISTAKE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/canada_us_border_jpg.jpg",
+   "caption": "Lighthouse Marine Park",
+   "move": "out",
+   "sub": "Point Roberts",
+   "date": "2020",
+   "narration": "Why does Point Roberts stay American instead of trading flags? Because its people love being at the end of the line.",
+   "shots": [
+    {
+     "cue": "line",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "END OF THE LINE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r296/peacearch_boundarymarkers.jpg",
+   "caption": "Strait of Georgia",
+   "move": "out",
+   "fit": "contain",
+   "sub": "British Columbia",
+   "date": "2020",
+   "narration": "Would you want to live in a town with two border crossings just to buy milk? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO MAPS"
+    }
+   ]
+  }
+ ]
+}

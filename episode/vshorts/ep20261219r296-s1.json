@@ -1,0 +1,50 @@
+{
+ "title": "TRAPPED IN CANADA / US TOWN, FOREIGN ROADS",
+ "shortTitle": [
+  "TRAPPED IN CANADA",
+  "US TOWN, FOREIGN ROADS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r296/point_roberts_washington_jpg.jpg",
+   "caption": "Point Roberts from the south",
+   "sub": "",
+   "move": "in",
+   "narration": "Point Roberts, Washington is an American town where you have to drive through Canada just to reach the rest of your own country.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ISOLATED PENINSULA",
+   "narration": "The Tsawwassen peninsula sits entirely south of the forty-ninth parallel, leaving it completely isolated by land.",
+   "shots": [],
+   "bg": "images/ep20261219r296/cusheon_lake_in_the_early_mo.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r296/point_roberts_usgs_map_cropp.jpg",
+   "caption": "USGS Map",
+   "sub": "",
+   "move": "out",
+   "narration": "Subscribed to Polo? See you on the next map.",
+   "shots": []
+  }
+ ]
+}

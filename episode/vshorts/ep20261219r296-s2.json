@@ -1,0 +1,54 @@
+{
+ "title": "THE 1846 MISTAKE / A STRAIGHT LINE",
+ "shortTitle": [
+  "THE 1846 MISTAKE",
+  "A STRAIGHT LINE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r296/oregoncountry.jpg",
+   "caption": "Oregon Country map",
+   "sub": "",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "When the US and Britain signed the Oregon Treaty in eighteen forty-six, they drew the border straight across the map.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "BOUNDARY MISTAKE",
+   "narration": "The British later realized Point Roberts was stranded and offered a trade, but the US never moved the line.",
+   "shots": [],
+   "bg": "images/ep20261219r296/cusheon_lake_in_the_early_mo.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r296/boundary_monument_at_point_r.jpg",
+   "caption": "Boundary monument",
+   "sub": "",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "narration": "More strange geography on Polo every day.",
+   "shots": []
+  }
+ ]
+}
