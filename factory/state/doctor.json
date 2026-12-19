@@ -361,10 +361,10 @@
  },
  {
   "run": "50447912146",
-  "date": "2026-12-19 05:29",
+  "date": "2026-12-19 05:30",
   "step": "6 Upload to YouTube",
   "kind": "quota",
-  "summary": "The YouTube Data API daily quota has been exhausted due to the high volume of video uploads (multiple episodes and shorts) processed today.",
+  "summary": "The YouTube API daily upload quota has been exceeded. The system attempted to upload too many videos in a single day, hitting the limit allowed by Google.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
