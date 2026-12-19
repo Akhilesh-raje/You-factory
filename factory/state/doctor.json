@@ -430,5 +430,13 @@
   "kind": "needs_user",
   "summary": "YouTube and Google Drive authentication failed because the Google OAuth refresh token has expired or been revoked.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "50505529700",
+  "date": "2026-12-19 15:47",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "needs_user",
+  "summary": "The Google Drive archival failed, likely because the Google Drive API is not enabled, the folder ID is missing in the channel configuration, or the OAuth token lacks the required permissions for Drive access.",
+  "action": "opened an issue for you"
  }
 ]
