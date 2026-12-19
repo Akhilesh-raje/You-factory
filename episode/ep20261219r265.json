@@ -1,0 +1,850 @@
+{
+ "title": "Why Did Mountain Warriors Hunt SKULLS to Grow Rice?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/enemy_skulls_at_the_foot_of.jpg",
+   "caption": "Skulls kept near village post",
+   "sub": "Naga Hills",
+   "move": "in",
+   "date": "19TH CENTURY",
+   "narration": "To an outsider, bringing a human skull back to your village looks like pure terror. But to an ancient Naga farmer, it was life itself.",
+   "shots": [
+    {
+     "cue": "farmer",
+     "type": "image",
+     "src": "images/ep20261219r265/khonoma_33.jpg",
+     "caption": "Agricultural terraces in Nagaland",
+     "sub": "Khonoma",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/chakhesang_1883b.jpg",
+   "caption": "Naga warrior portrait",
+   "sub": "Nagaland",
+   "move": "out",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "I'm Maya, welcome to Polo—and this ritual completely challenged what I thought I knew about mountain warfare. Anthropologists studying headhunting found that the violence was not random cruelty. It was deeply ritual.",
+   "shots": [
+    {
+     "cue": "cruelty",
+     "type": "image",
+     "src": "images/ep20261219r265/headhunting_skulls_479589250.jpg",
+     "caption": "Skulls preserved from conflicts",
+     "sub": "Historical display",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/a_rengma_man_from_the_naga_h.jpg",
+   "caption": "Rengma man from Naga hills",
+   "sub": "Circa 1868",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "Scholars theorize that the human head was believed to contain soul matter, a potent life force. If a village captured a head, they believed they were capturing that spiritual energy.",
+   "shots": [
+    {
+     "cue": "energy",
+     "type": "map",
+     "focus": [
+      "India",
+      "Myanmar",
+      "Bangladesh",
+      "Bhutan"
+     ],
+     "highlight": [
+      "India",
+      "Myanmar"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAGA HILLS REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/naga_hills_kohima_nagaland.jpg",
+   "caption": "Ridge line near Kohima",
+   "sub": "Nagaland",
+   "move": "out",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "That energy did not just stay on a shelf. The community believed it brought cosmological balance, defended the village, and made their crops burst with abundance. But where did this world begin?",
+   "shots": [
+    {
+     "cue": "abundance",
+     "type": "image",
+     "src": "images/ep20261219r265/khonoma_33.jpg",
+     "caption": "Terraced rice fields",
+     "sub": "Nagaland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EIGHTY-NINE TONGUES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Myanmar",
+    "China"
+   ],
+   "highlight": [
+    "India",
+    "Myanmar"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NAGA HOMELANDS",
+   "date": "14TH CENTURY",
+   "narration": "The Nagas are a Tibeto-Burman group living across the jagged ridges of northeastern India and northwestern Myanmar. Today, they form the majority in Nagaland and the Naga Self-Administered Zone in Myanmar.",
+   "shots": [
+    {
+     "cue": "ridges",
+     "type": "image",
+     "src": "images/ep20261219r265/journey_to_mount_mugaphi.jpg",
+     "caption": "Mugaphi peak in Naga Hills",
+     "sub": "Border ridge",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/naga_women_from_the_patkoi_h.jpg",
+   "caption": "Naga women from Patkoi hills",
+   "sub": "Assam borderlands",
+   "move": "out",
+   "date": "14TH CENTURY",
+   "narration": "Neighboring people in the plains called them Noga or Naka, meaning people with pierced ears. In Myanmar, they were called Nakas, while the Meitei called them Hao.",
+   "shots": [
+    {
+     "cue": "meitei",
+     "type": "map",
+     "focus": [
+      "India",
+      "Myanmar"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "IMPHAL VALLEY AND HILLS"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Naga Linguistic Diversity",
+   "sub": "Languages and dialects documented",
+   "items": [
+    {
+     "label": "Dialects Spoken",
+     "value": 89.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "14TH CENTURY",
+   "narration": "Yet they were never a single centralized nation. The Nagas speak over eighty-nine distinct languages and dialects—most completely unintelligible to neighboring villages. Imagine living two valleys away and not understanding a single sentence.",
+   "shots": [
+    {
+     "cue": "valleys",
+     "type": "image",
+     "src": "images/ep20261219r265/a_view_of_naga_hills_from_mu.jpg",
+     "caption": "Ridge view across Mukokchang",
+     "sub": "Naga Hills",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/porter_on_mount_mugaphi.jpg",
+   "caption": "Travelling steep mountain slopes",
+   "sub": "Arunachal Pradesh",
+   "move": "out",
+   "date": "14TH CENTURY",
+   "narration": "According to legend, clan migrations over vast lands led to constant absorptions and intense rivalries. Cut off by deep ravines, each settlement became a fiercely defended fortress—and identity was stamped directly into what people wore.",
+   "shots": [
+    {
+     "cue": "wore",
+     "type": "image",
+     "src": "images/ep20261219r265/an_ao_naga_lady_in_her_tradi.jpg",
+     "caption": "Traditional Ao woven attire",
+     "sub": "Nagaland",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "STATUS WOVEN IN CLOTH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/naga_traditional_shawl.jpg",
+   "caption": "Weaving traditional Naga shawl",
+   "sub": "Nagaland",
+   "move": "in",
+   "date": "TRADITIONAL ERA",
+   "narration": "Naga culture celebrated brilliant color. Women spent days at backstrap looms weaving heavy cotton and woolen shawls. But here is the thing: a shawl was never just clothing.",
+   "shots": [
+    {
+     "cue": "shawls",
+     "type": "image",
+     "src": "images/ep20261219r265/an_ao_naga_lady_in_her_tradi.jpg",
+     "caption": "Ao Naga skirt patterning",
+     "sub": "Handwoven textile",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/chakhesang_1883b.jpg",
+   "caption": "Ornate warrior jewelry and attire",
+   "sub": "Chakhesang Naga",
+   "move": "out",
+   "fit": "contain",
+   "date": "TRADITIONAL ERA",
+   "narration": "Almost every shawl is made of three distinct panels woven separately, then stitched together down the middle. Specific patterns, like the Tsüngkotepsü of the Ao or the Lohe of the Angami, told everyone your exact social standing.",
+   "shots": [
+    {
+     "cue": "standing",
+     "type": "image",
+     "src": "images/ep20261219r265/naga_traditional_shawl.jpg",
+     "caption": "Detailed hand-stitched cloth",
+     "sub": "Yimkhiung pattern",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/a_rengma_man_from_the_naga_h.jpg",
+   "caption": "Self-crafted headgear and ornaments",
+   "sub": "1868 archive",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "TRADITIONAL ERA",
+   "narration": "Necklaces carried beads of stone, glass, shells, animal bone, claws, and tusks. Anthropologist Verrier Elwin noted that Naga communities made everything themselves—cloth, hats, raincoats, earthen cooking pots, and medicines.",
+   "shots": [
+    {
+     "cue": "medicines",
+     "type": "image",
+     "src": "images/ep20261219r265/naga_smoked_pork_with_axone.jpg",
+     "caption": "Smoked pork with axone",
+     "sub": "Fermented soybean cuisine",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/journey_to_mount_mugaphi_vij.jpg",
+   "caption": "Sacred peaks and wild forests",
+   "sub": "Indo-Myanmar frontier",
+   "move": "out",
+   "date": "TRADITIONAL ERA",
+   "narration": "Every tool and garment tied into animism. The Nagas venerated the sun, moon, ancient trees, and sacred stones. When disaster struck, only a ritual sacrifice could appease the spirits—and sometimes, spirits demanded the highest prize.",
+   "shots": [
+    {
+     "cue": "prize",
+     "type": "image",
+     "src": "images/ep20261219r265/enemy_skulls_at_the_foot_of.jpg",
+     "caption": "Preserved trophies beside stone menhir",
+     "sub": "Sacrificial ritual site",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE IMPERIAL CLASHES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Myanmar",
+    "India",
+    "Bangladesh",
+    "China"
+   ],
+   "highlight": [
+    "Myanmar"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MOGAUNG AND NAGA HILLS",
+   "date": "1350–1850",
+   "narration": "Mighty empires skirted these hills for centuries. Burmese chronicles record that in the mid-1300s, Chaopha Samlongpha of Mongkawng invaded and captured the Naga country, calling it Khang Se.",
+   "shots": [
+    {
+     "cue": "khang",
+     "type": "image",
+     "src": "images/ep20261219r265/the_historical_atlas_1911_di.jpg",
+     "caption": "Frontier mountain territories",
+     "sub": "Historic cartography",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Myanmar",
+    "India"
+   ],
+   "highlight": [
+    "Myanmar"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KINGDOM OF AVA INVASIONS",
+   "date": "1350–1850",
+   "narration": "Decades later, an inscription at the Yan-aung-myin Pagoda recorded that the Burmese Kingdom of Ava under Minkhaung I extended right up to the Naga border. But holding these high ridges was nearly impossible.",
+   "shots": [
+    {
+     "cue": "ridges",
+     "type": "image",
+     "src": "images/ep20261219r265/a_view_of_naga_hills_from_mu.jpg",
+     "caption": "Impassable mountain ranges",
+     "sub": "Mukokchang district",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/hornbill_festival.jpg",
+   "caption": "Athletic tribal war dance",
+   "sub": "Nagaland festival",
+   "move": "in",
+   "date": "1350–1850",
+   "narration": "Naga warriors developed fierce martial dances, thumping massive log drums carved from single tree trunks and shouting coordinated war cries. Raiding parties targeted rival clans to settle blood feuds and assert dominance.",
+   "shots": [
+    {
+     "cue": "dominance",
+     "type": "image",
+     "src": "images/ep20261219r265/headhunting_skulls_479589250.jpg",
+     "caption": "Trophies of intertribal warfare",
+     "sub": "Highland heritage",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/the_great_eastern_hotel_colo.jpg",
+   "caption": "British administration hub",
+   "sub": "Kolkata, colonial era",
+   "move": "out",
+   "date": "1350–1850",
+   "narration": "Then, during the nineteenth century, British colonial forces marched into the highlands. Shocked by intertribal violence, the colonial administration made subjugating the tribes and eradicating headhunting its central military objective.",
+   "shots": [
+    {
+     "cue": "objective",
+     "type": "image",
+     "src": "images/ep20261219r265/colonial_era_facade_shimla_h.jpg",
+     "caption": "Colonial authority center",
+     "sub": "British India",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A WORLD TRANSFORMED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/naga_hills_kohima_nagaland.jpg",
+   "caption": "Missionary routes across hills",
+   "sub": "Kohima region",
+   "move": "in",
+   "fit": "contain",
+   "date": "1850 TO PRESENT",
+   "narration": "Gunfire alone did not end the ancient raids. The real turning point came with American Baptist missionaries who entered the rugged hills around the middle of the nineteenth century.",
+   "shots": [
+    {
+     "cue": "century",
+     "type": "image",
+     "src": "images/ep20261219r265/naga_women_from_the_patkoi_h.jpg",
+     "caption": "Village life during colonial contact",
+     "sub": "Patkoi hills",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/collectie_tropenmuseum_portr.jpg",
+   "caption": "Traditional warrior ornaments",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Pre-missionary identity",
+   "date": "1850 TO PRESENT",
+   "narration": "The missionaries actively suppressed indigenous music and folk songs, seeing them as tied to spirit worship and warfare. In their place came translated hymns—and a profound religious shift.",
+   "shots": [
+    {
+     "cue": "shift",
+     "type": "info",
+     "kind": "bars",
+     "title": "Christian Majority in Nagaland",
+     "sub": "Share of population today",
+     "items": [
+      {
+       "label": "Christian",
+       "value": 87.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Other faiths",
+       "value": 13.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/hornbill_festival.jpg",
+   "caption": "Modern Hornbill Festival performance",
+   "sub": "Nagaland",
+   "move": "in",
+   "date": "1850 TO PRESENT",
+   "narration": "Today, over eighty-seven percent of Nagaland identifies as Christian. Yet the old soul was not erased. Handwoven shawls, log drums, and ancestral war songs are celebrated every year at the massive Hornbill Festival.",
+   "shots": [
+    {
+     "cue": "shawls",
+     "type": "image",
+     "src": "images/ep20261219r265/dajakfrauen_mit_menschensch.jpg",
+     "caption": "Continuing ancestral weaving methods",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Nagaland artisan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/head_trophy_munduruku_people.jpg",
+   "caption": "Green terrace fields of Khonoma",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Nagaland",
+   "date": "1850 TO PRESENT",
+   "narration": "Those severed skulls were never just trophies of hate. They were sacred containers of life force, taken so a village's children would thrive and their terraced rice would flourish. Did you expect an ancient raid to be about farming? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "trophies",
+     "type": "image",
+     "src": "images/ep20261219r265/picturesque_new_guinea_plate.jpg",
+     "caption": "Skulls honored at sacred stone",
+     "move": "in",
+     "sub": "Historical ritual record"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261219r265/objets_damazonie_r_serves_vi.jpg",
+     "caption": "The mist-covered Naga hills",
+     "move": "in",
+     "sub": "Highlands"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SOUL HUNTERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/the_pagan_tribes_of_borneo_a.jpg",
+   "caption": "Ceremonial longhouse gathering",
+   "sub": "Borneo archive",
+   "move": "left",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "Anthropologists who studied these raids found that headhunting was rarely about ordinary warfare or mindless feuding. It was fundamentally ceremonial. In many headhunting societies, taking a skull was the only way to mark the transition to true adulthood. But taking a life was only step one.",
+   "shots": [
+    {
+     "cue": "ceremonial",
+     "type": "image",
+     "src": "images/ep20261219r265/collectie_tropenmuseum_portr.jpg",
+     "caption": "Dayak ceremonial attire",
+     "sub": "Traditional portrait",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "adulthood",
+     "type": "image",
+     "src": "images/ep20261219r265/punan_s_heads_taken_by_sea_d.jpg",
+     "caption": "Weapons and tribal trophies",
+     "sub": "Southeast Asia",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/dajakfrauen_mit_menschensch.jpg",
+   "caption": "Ritual dance with trophies",
+   "sub": "Dayak ceremony",
+   "move": "in",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "Among related tribal cultures across Southeast Asia, every single taken head was recorded directly onto the warrior's body with tattoos. The location and number of ink marks showed everyone their exact prowess and rank. Without bringing back a trophy, a young man could not claim full manhood or social respect.",
+   "shots": [
+    {
+     "cue": "marks",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia",
+      "India"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AUSTRONESIAN TRIBAL REGIONS"
+    },
+    {
+     "cue": "manhood",
+     "type": "image",
+     "src": "images/ep20261219r265/picturesque_new_guinea_plate.jpg",
+     "caption": "Highland communal house",
+     "sub": "1885 archive",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/head_trophy_munduruku_people.jpg",
+   "caption": "Preserved tribal trophy display",
+   "sub": "Ethnographic museum",
+   "move": "right",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "The reasons reached far beyond status in this world. Italian explorer Elio Modigliani discovered on Nias Island that warriors believed anyone they killed would serve as their personal slave for all eternity in the afterlife. Capturing a skull literally meant capturing an eternal servant. But there was another urgent spiritual need.",
+   "shots": [
+    {
+     "cue": "modigliani",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "India"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NIAS ISLAND EXPEDITION"
+    },
+    {
+     "cue": "afterlife",
+     "type": "image",
+     "src": "images/ep20261219r265/vonoler_s_tomb.jpg",
+     "caption": "Tomb of Lushai chieftain",
+     "sub": "Eastern hills, 1876",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/objets_damazonie_r_serves_vi.jpg",
+   "caption": "Tribal weapon collection",
+   "sub": "Lisbon reserves",
+   "move": "out",
+   "date": "19TH CENTURY",
+   "narration": "When a village lost family members, the entire community entered deep grief. For tribes like the Dayak, bringing home a head acted as the catalyst that officially ended communal mourning. On Sumba Island, war parties operated in large groups, hanging captured skulls from a massive village skull tree to restore balance.",
+   "shots": [
+    {
+     "cue": "mourning",
+     "type": "image",
+     "src": "images/ep20261219r265/roquepertuse_guerriers.jpg",
+     "caption": "Carved warrior pillars",
+     "sub": "Ancient stone relief",
+     "move": "right"
+    },
+    {
+     "cue": "tree",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Australia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUMBA AND SULAWESI"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Headhunting Ritual Substitutes",
+   "items": [
+    {
+     "label": "Traditional Raid",
+     "value": "Human Skull",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Mappurondo Pangngae",
+     "value": "Harvest Coconut",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "19TH CENTURY",
+   "narration": "Yet taking human lives was not the only way to balance the spiritual scales. In Sulawesi, the Mappurondo people preserved the meaning of the headhunting ceremony without killing anyone at all. At the end of every rice harvest, they substituted human heads with coconuts. But why did the ancient raids vanish in the hills?",
+   "shots": [
+    {
+     "cue": "harvest",
+     "type": "image",
+     "src": "images/ep20261219r265/porter_on_mount_mugaphi.jpg",
+     "caption": "Highland trails on border",
+     "sub": "Changlang district",
+     "move": "out"
+    },
+    {
+     "cue": "vanish",
+     "type": "image",
+     "src": "images/ep20261219r265/journey_to_mount_mugaphi.jpg",
+     "caption": "Mugaphi ridge in clouds",
+     "sub": "Indo-Myanmar border",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BEYOND THE BLADE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/colonial_era_mansion_shimla.jpg",
+   "caption": "British administrative center",
+   "sub": "Shimla headquarters",
+   "move": "in",
+   "date": "20TH CENTURY TO TODA",
+   "narration": "The pressure to end headhunting came from two powerful directions. Colonial authorities like James Brooke in Borneo and British officers in India spent decades enforcing bans on tribal raids. The British demanded an absolute end to intertribal conflict in the Naga hills. Yet force alone was never what truly stopped the practice.",
+   "shots": [
+    {
+     "cue": "borneo",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Indonesia",
+      "India"
+     ],
+     "highlight": [
+      "Malaysia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SARAWAK AND RAJAH BROOKE"
+    },
+    {
+     "cue": "practice",
+     "type": "image",
+     "src": "images/ep20261219r265/colonial_era_architecture_da.jpg",
+     "caption": "Colonial mountain outpost",
+     "sub": "Darjeeling hills",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/colonial_era_building_under.jpg",
+   "caption": "Colonial hill station structure",
+   "sub": "Historic Mall road",
+   "move": "right",
+   "date": "20TH CENTURY TO TODA",
+   "narration": "Just like on Nias Island, where headhunting stopped after voluntary mass conversions to Christianity, the Naga hills transformed through faith. When American Baptist missionaries arrived, whole villages adopted the new religion. Today, over eighty-seven percent of Nagaland is Christian, making it one of India's three Christian-majority states. But their heritage never died.",
+   "shots": [
+    {
+     "cue": "missionaries",
+     "type": "image",
+     "src": "images/ep20261219r265/colonial_era_hotel_elgin_dar.jpg",
+     "caption": "Nineteenth century hill station",
+     "sub": "Darjeeling",
+     "move": "in"
+    },
+    {
+     "cue": "making",
+     "type": "info",
+     "kind": "bars",
+     "title": "Religion in Nagaland Today",
+     "sub": "State population percentage",
+     "items": [
+      {
+       "label": "Christian",
+       "value": 87.9,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Other Beliefs",
+       "value": 12.1,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Myanmar",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India",
+    "Myanmar"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NAGALAND AND BORDER ZONES",
+   "date": "20TH CENTURY TO TODA",
+   "narration": "Since Indian independence in 1947, the regional identity expanded rapidly. By December 2015, 89 groups were classified as Naga by various sources, and they speak over 89 languages and dialects. To communicate, they speak Nagamese or English, which became the official state language in 1967. Yet the memory of the ancient warriors remains alive.",
+   "shots": [
+    {
+     "cue": "classified",
+     "type": "image",
+     "src": "images/ep20261219r265/colonial_era_facade_fort_dis.jpg",
+     "caption": "Administrative records district",
+     "sub": "Mumbai archives",
+     "move": "right"
+    },
+    {
+     "cue": "warriors",
+     "type": "image",
+     "src": "images/ep20261219r265/journey_to_mount_mugaphi_vij.jpg",
+     "caption": "High mountain frontier path",
+     "sub": "Naga hills ridge",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/naga_smoked_pork_with_axone.jpg",
+   "caption": "Traditional smoked pork axone",
+   "sub": "Nagaland cuisine",
+   "move": "left",
+   "date": "20TH CENTURY TO TODA",
+   "narration": "Traditional customs survive in everyday living culture, like smoked pork flavored with fermented soybeans called axone. Log drums carved from entire tree trunks still echo during community gatherings, and woven textiles still display clan lineage. The old martial dances are no longer preparations for war, but proud reminders of ancestral endurance.",
+   "shots": [
+    {
+     "cue": "drums",
+     "type": "image",
+     "src": "images/ep20261219r265/tessaratoma_papillosa_insect.jpg",
+     "caption": "Highland wildlife and ecology",
+     "sub": "Naga hills fauna",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "endurance",
+     "type": "image",
+     "src": "images/ep20261219r265/the_historical_atlas_1911_di.jpg",
+     "caption": "Historical mountain borders",
+     "sub": "Early 20th century",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r265/horatio_robley_seated_with_h.jpg",
+   "caption": "Historic trophy collection",
+   "sub": "Anthropology archive",
+   "move": "in",
+   "date": "20TH CENTURY TO TODA",
+   "narration": "So why did the Nagas hunt heads? Because to them, the skull was not death—it held soul matter, crop fertility, and eternal spiritual balance. Could your community completely transform its core rituals while still keeping its soul? Tell me what you think below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "fertility",
+     "type": "image",
+     "src": "images/ep20261219r265/the_great_eastern_hotel_colo.jpg",
+     "caption": "Colonial eastern headquarters",
+     "sub": "Kolkata, colonial era",
+     "move": "left"
+    },
+    {
+     "cue": "subscribe",
+     "type": "image",
+     "src": "images/ep20261219r265/colonial_era_facade_shimla_h.jpg",
+     "caption": "Preserved mountain heritage",
+     "sub": "Shimla facade",
+     "move": "out"
+    }
+   ]
+  }
+ ]
+}
