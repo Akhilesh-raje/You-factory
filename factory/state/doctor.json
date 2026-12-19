@@ -470,5 +470,13 @@
   "kind": "quota",
   "summary": "The YouTube channel has reached its daily video upload limit imposed by YouTube, resulting in an uploadLimitExceeded error.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50519028624",
+  "date": "2026-12-19 17:57",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step experienced a temporary network or API timeout failure during upload of the long-form video or shorts, which caused the process to exit with a non-zero code.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
