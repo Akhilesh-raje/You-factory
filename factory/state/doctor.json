@@ -454,5 +454,13 @@
   "kind": "transient",
   "summary": "The AI failed to generate a script meeting the minimum word count (825 words) within the allowed retries, hindered by temporary Wikimedia search errors and malformed JSON responses from the free LLM models.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50517860977",
+  "date": "2026-12-19 17:45",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube API daily quota (10,000 units) has been exceeded. Multiple upload attempts for recent episodes (r243 through r265) have exhausted the limit, as each video upload costs 1,600 units.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
