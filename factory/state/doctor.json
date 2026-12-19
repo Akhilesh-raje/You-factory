@@ -510,5 +510,13 @@
   "kind": "transient",
   "summary": "The automated video generation run failed because free LLM endpoints returned malformed JSON during the text extension phase, combined with temporary Wikimedia search server timeouts.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50538716529",
+  "date": "2026-12-19 21:05",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The map generation script failed because the required asset file 'assets/bluemarble-24000.jpg' was missing or not downloaded in the repository environment.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/67 - auto-merged and re-ran"
  }
 ]
