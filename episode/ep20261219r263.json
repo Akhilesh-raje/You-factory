@@ -1,0 +1,789 @@
+{
+ "title": "Why This House Is HALF-DUTCH and Half-Belgian",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/baarle_hertog_and_baarle_nas.jpg",
+   "caption": "The border through a shop",
+   "sub": "Baarle",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "Imagine you're sitting in your living room, watching TV in Belgium. But to get a snack from the kitchen, you have to cross into the Netherlands. This isn't a joke—it's daily life in a town where the international border doesn't just run down the street; it runs through the middle of your sofa.",
+   "shots": [
+    {
+     "cue": "joke",
+     "type": "map",
+     "focus": [
+      "Belgium"
+     ],
+     "highlight": [
+      "Belgium",
+      "Netherlands"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE BORDER"
+    },
+    {
+     "cue": "sofa",
+     "type": "image",
+     "src": "images/ep20261219r263/baarle_nassau_fronti_re_caf.jpg",
+     "caption": "Border markers on the ground",
+     "sub": "Baarle-Nassau",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/p1020712baarle_nassau_jpg.jpg",
+   "caption": "A town of two nations",
+   "sub": "Netherlands",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "I'm Maya, welcome to Polo—and this story is the ultimate geographical headache. We are looking at Baarle-Hertog and Baarle-Nassau, two municipalities that share the same space but belong to two different nations. In this town, the border is marked by white crosses on the pavement, but sometimes those crosses lead right into a brick wall.",
+   "shots": [
+    {
+     "cue": "headache",
+     "type": "map",
+     "focus": [
+      "Belgium"
+     ],
+     "highlight": [
+      "Belgium"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BELGIAN ENCLAVES"
+    },
+    {
+     "cue": "wall",
+     "type": "image",
+     "src": "images/ep20261219r263/baarle_hertog_and_baarle_nas.jpg",
+     "caption": "Border running up a wall",
+     "sub": "Baarle",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium"
+   ],
+   "highlight": [
+    "Belgium"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "22 ENCLAVES",
+   "date": "MODERN DAY",
+   "narration": "You'll find 22 pieces of Belgium tucked entirely inside Dutch territory, making up a total of 26 distinct land plots. And just to make it weirder, there are seven Dutch enclaves inside the Belgian ones. It’s like a Russian nesting doll of international law. But how did a single town end up as a jigsaw puzzle of two different countries?",
+   "shots": [
+    {
+     "cue": "make",
+     "type": "image",
+     "src": "images/ep20261219r263/gem_baarle_nassau_opentopo.jpg",
+     "caption": "The complex map",
+     "sub": "Baarle",
+     "move": "right"
+    },
+    {
+     "cue": "puzzle",
+     "type": "image",
+     "src": "images/ep20261219r263/gemeentehuis_baarle_hertog.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A MEDIEVAL HANDSHAKE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/kaart_van_baronie_van_breda.jpg",
+   "caption": "The Barony of Breda",
+   "sub": "17th Century Map",
+   "move": "left",
+   "old": true,
+   "date": "1198",
+   "narration": "To understand this border complexity, we go back to medieval treaties, agreements, land-swaps and sales. This wasn't caused by a modern war or a mapping error. This mess traces back to ancient deals and property trades involving two influential dynasties, the Brabant Dukes and the Breda Lords. They traded parcels of land like kids trading cards.",
+   "shots": [
+    {
+     "cue": "treaties",
+     "type": "image",
+     "src": "images/ep20261219r263/monument_nassau_baronie_deta.jpg",
+     "caption": "Arms of the Barony",
+     "sub": "Breda",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "cards",
+     "type": "image",
+     "src": "images/ep20261219r263/kaart_van_de_baronie_van_bre.jpg",
+     "caption": "Ancient land boundaries",
+     "sub": "Breda",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/baronie_van_breda_strijbeeks.jpg",
+   "caption": "Wilder lands of Breda",
+   "sub": "North Brabant",
+   "move": "in",
+   "date": "1198",
+   "narration": "Basically, if land was already built on or used for farming, it often went to the Duke of Brabant. The empty, wilder parts went to the Lord of Breda. They didn't care about making a straight line; they only cared about who owned which specific field or house. For centuries, this was just a local property dispute.",
+   "shots": [
+    {
+     "cue": "farming",
+     "type": "image",
+     "src": "images/ep20261219r263/klederdracht_van_breda_en_he.jpg",
+     "caption": "Local culture in 1857",
+     "sub": "North Brabant",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "dispute",
+     "type": "image",
+     "src": "images/ep20261219r263/inhuldiging_van_de_prins_en.jpg",
+     "caption": "Inauguration of the Lords",
+     "sub": "Breda",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium"
+   ],
+   "highlight": [
+    "Belgium"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NEW NATION 1830",
+   "date": "1198",
+   "narration": "A tangled mix of old-world contracts, handshakes, real estate deals, and exchanges created this chaotic boundary. Suddenly, those old property lines weren't just about which lord got the rent—they were about which nation controlled the land. In 1843, officials finally confirmed and sorted out these land divisions during the Maastricht Treaty negotiations. But there was a problem.",
+   "shots": [
+    {
+     "cue": "rent",
+     "type": "image",
+     "src": "images/ep20261219r263/p1070673gemeentehuis_jpg.jpg",
+     "caption": "Dutch town hall",
+     "sub": "Baarle-Nassau",
+     "move": "in"
+    },
+    {
+     "cue": "problem",
+     "type": "image",
+     "src": "images/ep20261219r263/baarle_nassau_rathaus.jpg",
+     "caption": "The Dutch administrative center",
+     "sub": "Baarle-Nassau",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium"
+   ],
+   "highlight": [
+    "Belgium"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PARCEL H7",
+   "date": "1198",
+   "narration": "The locals refused to give up their specific nationalities. They had been 'Brabant' or 'Breda' for generations. So, the officials gave up on a straight line and just ratified the patchwork. They mapped out every single parcel, including the tiny H7 plot, which is only about 2,500 square meters. But wait... how do you actually live in a town like this?",
+   "shots": [
+    {
+     "cue": "patchwork",
+     "type": "image",
+     "src": "images/ep20261219r263/gem_baarle_nassau_opentopo.jpg",
+     "caption": "The enclave map",
+     "sub": "Baarle",
+     "move": "right"
+    },
+    {
+     "cue": "live",
+     "type": "image",
+     "src": "images/ep20261219r263/baarle_nassau_fronti_re_caf.jpg",
+     "caption": "Life on the line",
+     "sub": "Netherlands",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MOVE YOUR TABLE RULE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/p1020708sint_remigiuskerk_jp.jpg",
+   "caption": "A border cafe",
+   "move": "in",
+   "sub": "Baarle",
+   "date": "1970S",
+   "narration": "For a long time, Dutch and Belgian laws were very different. In the late 20th century, Dutch law required restaurants to close earlier than Belgian ones. This created a hilarious situation for cafes sitting right on the border. When the clock struck the Dutch closing time, the waiters didn't kick everyone out.",
+   "shots": [
+    {
+     "cue": "different",
+     "type": "image",
+     "src": "images/ep20261219r263/grensovergang_poppel_baarle.jpg",
+     "caption": "The line inside",
+     "move": "in",
+     "sub": "Baarle"
+    },
+    {
+     "cue": "waiters",
+     "type": "image",
+     "src": "images/ep20261219r263/p1020712baarle_nassau_jpg.jpg",
+     "caption": "Dutch street side",
+     "sub": "Baarle-Nassau",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/baarle_nassau_onze_lieve_vro.jpg",
+   "caption": "Dividing the shop",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Baarle",
+   "date": "1970S",
+   "narration": "They simply asked the customers to move their tables a few meters to the Belgian side of the room. Since that part of the building followed Belgian law, they could keep drinking. It sounds like a comedy sketch, but it was the law. And the rules for your house are even more specific.",
+   "shots": [
+    {
+     "cue": "meters",
+     "type": "image",
+     "src": "images/ep20261219r263/buick_enclave_back_p4250801.jpg",
+     "caption": "Border crosses",
+     "move": "in",
+     "sub": "Baarle"
+    },
+    {
+     "cue": "specific",
+     "type": "image",
+     "src": "images/ep20261219r263/p1070673gemeentehuis_jpg.jpg",
+     "caption": "Dutch municipal building",
+     "sub": "Baarle-Nassau",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/buick_enclave_china.jpg",
+   "caption": "House number styles",
+   "move": "in",
+   "sub": "Baarle",
+   "date": "1970S",
+   "narration": "If the border cuts through your front door, that door determines your nationality. You pay taxes to that country and follow its laws. You can see this on the house numbers—Belgian houses have one style of plate, often with a little flag, while Dutch houses have another. But being Belgian in a Dutch sea became a matter of life and death in 1914.",
+   "shots": [
+    {
+     "cue": "taxes",
+     "type": "image",
+     "src": "images/ep20261219r263/gemeentehuis_baarle_hertog.jpg",
+     "caption": "Belgian town hall",
+     "sub": "Baarle-Hertog",
+     "move": "in"
+    },
+    {
+     "cue": "1914",
+     "type": "map",
+     "focus": [
+      "Belgium",
+      "Germany"
+     ],
+     "highlight": [
+      "Germany"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WWI FRONT",
+     "era": 1914,
+     "realm": "German Empire",
+     "date": "1914 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET ENCLAVE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium",
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "OCCUPIED BELGIUM",
+   "era": 1914,
+   "realm": "German Empire",
+   "date": "1914-1918",
+   "narration": "During World War I, the German army occupied almost all of Belgium. But they had a problem with Baarle-Hertog. To reach these Belgian enclaves, the Germans would have to cross the Netherlands. But the Dutch were neutral, and they refused to let the German army step foot on their soil.",
+   "shots": [
+    {
+     "cue": "neutral",
+     "type": "image",
+     "src": "images/ep20261219r263/buick_enclave_china_3.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "soil",
+     "type": "image",
+     "src": "images/ep20261219r263/grensovergang_poppel_baarle.jpg",
+     "caption": "The border crossing",
+     "sub": "1910s era",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/p1020708sint_remigiuskerk_jp.jpg",
+   "caption": "St. Remigius church",
+   "sub": "Baarle-Hertog",
+   "move": "left",
+   "date": "1914-1918",
+   "narration": "This turned the Belgian enclaves into tiny islands of freedom. Refugees flooded in to escape the occupation. The Dutch government actually fenced off the enclaves to control the flow of people, even building a special church and school for the stranded Belgians. But the enclaves weren't just sitting idle.",
+   "shots": [
+    {
+     "cue": "freedom",
+     "type": "image",
+     "src": "images/ep20261219r263/baarle_nassau_onze_lieve_vro.jpg",
+     "caption": "Dutch church nearby",
+     "sub": "Baarle-Nassau",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "stranded",
+     "type": "image",
+     "src": "images/ep20261219r263/buick_enclave_avenir_china.jpg",
+     "caption": "Center of the enclave",
+     "move": "in",
+     "sub": "Baarle-Hertog"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/buick_enclave_china_11.jpg",
+   "caption": "The border line",
+   "move": "in",
+   "sub": "Baarle",
+   "date": "1914-1918",
+   "narration": "A secret radio transmitter was smuggled into the Belgian territory. From there, the Belgian resistance could broadcast messages right under the noses of the Germans, who were standing just meters away on the Dutch border, unable to cross. It was a loophole that saved lives. But modern times brought a different kind of challenge.",
+   "shots": [
+    {
+     "cue": "resistance",
+     "type": "image",
+     "src": "images/ep20261219r263/madha_enclave_oman_map.jpg",
+     "caption": "The Dutch side",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Baarle-Nassau"
+    },
+    {
+     "cue": "challenge",
+     "type": "image",
+     "src": "images/ep20261219r263/2012_buick_enclave_premium_d.jpg",
+     "caption": "Modern border shop",
+     "move": "in",
+     "sub": "Baarle"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ONE TOWN, TWO PANDEMICS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/2026_buick_enclave_rear.jpg",
+   "caption": "Open or closed?",
+   "move": "in",
+   "sub": "2020",
+   "date": "2020",
+   "narration": "In 2020, the COVID-19 pandemic hit, and the border became a headache again. Belgium and the Netherlands had different lockdown rules. At one point, a Belgian citizen could look out their window and see a Dutch bar open just meters away, but they weren't legally allowed to enter it.",
+   "shots": [
+    {
+     "cue": "lockdown",
+     "type": "image",
+     "src": "images/ep20261219r263/baarle_nassau_rathaus.jpg",
+     "caption": "Empty streets",
+     "move": "out",
+     "sub": "Baarle-Nassau"
+    },
+    {
+     "cue": "legal",
+     "type": "image",
+     "src": "images/ep20261219r263/monument_nassau_baronie_deta.jpg",
+     "caption": "The line dividing life",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Baarle"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/buick_enclave_back_p4250801.jpg",
+   "caption": "Fireworks shops",
+   "move": "out",
+   "sub": "Baarle-Hertog",
+   "date": "2020",
+   "narration": "Then there's the fireworks. Belgian laws are much more lenient on selling them than Dutch laws. Every New Year, thousands of Dutch tourists flood into the tiny Belgian enclaves of Baarle-Hertog to buy fireworks that are illegal just across the street. It’s a massive business for a town of about 3,000 Belgians.",
+   "shots": [
+    {
+     "cue": "tourists",
+     "type": "image",
+     "src": "images/ep20261219r263/kaart_van_baronie_van_breda.jpg",
+     "caption": "Dutch visitors",
+     "move": "out",
+     "sub": "Baarle-Nassau"
+    },
+    {
+     "cue": "business",
+     "type": "info",
+     "kind": "bars",
+     "title": "Population",
+     "sub": "2021",
+     "items": [
+      {
+       "label": "Hertog",
+       "value": 2935.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Nassau",
+       "value": 7256.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/kaart_van_de_baronie_van_bre.jpg",
+   "caption": "The joint library",
+   "move": "out",
+   "sub": "Baarle",
+   "date": "2020",
+   "narration": "Despite the confusion, the two towns work together. They share a joint library with both Belgian and Dutch staff. They have two different mayors and two different town halls, but they live as one community. They even share the fame of their most notable inhabitant, the 15th-century painter Petrus Christus.",
+   "shots": [
+    {
+     "cue": "mayors",
+     "type": "image",
+     "src": "images/ep20261219r263/klederdracht_van_breda_en_he.jpg",
+     "caption": "One of two town halls",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Baarle-Nassau"
+    },
+    {
+     "cue": "christus",
+     "type": "image",
+     "src": "images/ep20261219r263/buick_enclave_china.jpg",
+     "caption": "Historic church center",
+     "move": "out",
+     "sub": "Baarle"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL ANSWER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium",
+    "Germany"
+   ],
+   "highlight": [
+    "Belgium",
+    "Netherlands"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SCHENGEN ZONE",
+   "date": "PRESENT",
+   "narration": "So why don't they just fix it? Why keep this 800-year-old headache alive? The answer is simple: because it works. Thanks to the European Union and the Schengen Agreement, the border is mostly invisible now. People move freely, and the complexity has become a point of pride and a huge draw for tourists.",
+   "shots": [
+    {
+     "cue": "invisible",
+     "type": "image",
+     "src": "images/ep20261219r263/baronie_van_breda_strijbeeks.jpg",
+     "caption": "Just a line on the floor",
+     "move": "out",
+     "sub": "Baarle"
+    },
+    {
+     "cue": "pride",
+     "type": "image",
+     "src": "images/ep20261219r263/buick_enclave_china_3.jpg",
+     "caption": "Tourist destination",
+     "move": "out",
+     "sub": "Baarle"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/buick_enclave_avenir_china.jpg",
+   "caption": "Walking the line",
+   "move": "out",
+   "sub": "Baarle",
+   "date": "PRESENT",
+   "narration": "It’s a place where history isn't in a museum; it's under your feet as you walk to the bakery. Baarle is a living reminder that borders are just lines we draw on a map, and sometimes, those lines can be pretty funny. If you lived here, which side of the line would you want your bed on?",
+   "shots": [
+    {
+     "cue": "lines",
+     "type": "map",
+     "focus": [
+      "Belgium"
+     ],
+     "highlight": [
+      "Belgium"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LIVING HISTORY"
+    },
+    {
+     "cue": "bed",
+     "type": "image",
+     "src": "images/ep20261219r263/buick_enclave_china_11.jpg",
+     "caption": "The quiet Dutch side",
+     "move": "out",
+     "sub": "Baarle-Nassau"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/inhuldiging_van_de_prins_en.jpg",
+   "caption": "See you in Baarle",
+   "move": "out",
+   "sub": "Polo",
+   "date": "PRESENT",
+   "narration": "Let me know in the comments if you could handle living in a house with two nationalities. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261219r263/madha_enclave_oman_map.jpg",
+     "caption": "The final map",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Baarle"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BACKYARD BORDER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium"
+   ],
+   "highlight": [
+    "Belgium"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PARCEL H7",
+   "date": "PRESENT DAY",
+   "narration": "The scale of this patchwork is hard to believe. Take the parcel known as H7, or the Loversche Akkers. It is the smallest Belgian piece in the town, measuring only about 2,500 square meters. That is barely the size of a few suburban backyards, yet it is legally sovereign Belgian soil.",
+   "shots": [
+    {
+     "cue": "loversche",
+     "type": "image",
+     "src": "images/ep20261219r263/2012_buick_enclave_premium_d.jpg",
+     "caption": "A map of fragments",
+     "move": "out",
+     "sub": "Baarle"
+    },
+    {
+     "cue": "meters",
+     "type": "info",
+     "kind": "bars",
+     "title": "Size of H7",
+     "sub": "Square Meters",
+     "items": [
+      {
+       "label": "H7 Parcel",
+       "value": 2469.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Avg Garden",
+       "value": 500.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "soil",
+     "type": "image",
+     "src": "images/ep20261219r263/2026_buick_enclave_rear.jpg",
+     "caption": "Markers of the Barony",
+     "move": "out",
+     "sub": "Breda"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/gemeentehuis_baarle_hertog.jpg",
+   "caption": "Iron pins in the street",
+   "move": "left",
+   "sub": "The Border",
+   "date": "PRESENT DAY",
+   "narration": "To keep track of it all, the streets are marked with iron pins. You can literally stand with one foot in a Dutch bakery and the other on Belgian pavement. But even these tiny islands aren't the end of the complexity—because the map has one more trick.",
+   "shots": [
+    {
+     "cue": "pins",
+     "type": "image",
+     "src": "images/ep20261219r263/baarle_nassau_fronti_re_caf.jpg",
+     "caption": "The line continues",
+     "move": "left",
+     "sub": "Baarle"
+    },
+    {
+     "cue": "trick",
+     "type": "image",
+     "src": "images/ep20261219r263/p1020708sint_remigiuskerk_jp.jpg",
+     "caption": "The original puzzle",
+     "move": "left",
+     "sub": "1624 Map"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NESTING DOLL TOWN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium"
+   ],
+   "highlight": [
+    "Netherlands"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COUNTER-ENCLAVES",
+   "date": "PRESENT DAY",
+   "narration": "Inside those Belgian islands, there are seven more pieces of land that belong back to the Netherlands. These counter-enclaves mean you can be in a Dutch town, inside a Belgian enclave, inside a Dutch province. In the largest Belgian patch alone, there are six of these Dutch spots.",
+   "shots": [
+    {
+     "cue": "islands",
+     "type": "image",
+     "src": "images/ep20261219r263/p1020712baarle_nassau_jpg.jpg",
+     "caption": "A global phenomenon",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Enclave Map"
+    },
+    {
+     "cue": "spots",
+     "type": "image",
+     "src": "images/ep20261219r263/grensovergang_poppel_baarle.jpg",
+     "caption": "Nesting borders",
+     "move": "left",
+     "sub": "Baarle"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r263/baarle_nassau_onze_lieve_vro.jpg",
+   "caption": "The shared town center",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Baarle-Nassau",
+   "date": "PRESENT DAY",
+   "narration": "Why is the line so messy? It’s down to centuries of trading, selling, and bargaining between the Breda and Brabant ruling houses. They proved that medieval borders don't have to be a headache if you have a sense of humor. Would you want to live in a house with two nationalities? Let me know in the comments. I'm Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "they",
+     "type": "image",
+     "src": "images/ep20261219r263/p1070673gemeentehuis_jpg.jpg",
+     "caption": "A peaceful community",
+     "move": "left",
+     "sub": "Netherlands"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261219r263/gem_baarle_nassau_opentopo.jpg",
+     "caption": "The Dutch town hall",
+     "move": "left",
+     "sub": "Baarle"
+    }
+   ]
+  }
+ ]
+}
