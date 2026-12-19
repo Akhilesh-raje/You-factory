@@ -1,0 +1,971 @@
+{
+ "title": "WHY Does This Animal Have a Giant Inflatable NOSE?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/saiga_antelope_at_the_stepno.jpg",
+   "caption": "The saiga antelope",
+   "sub": "Astrakhan Oblast, Russia",
+   "move": "in",
+   "date": "PLEISTOCENE",
+   "narration": "This animal has a nose that looks like a total mistake. It’s bloated, it’s drooping, and it honestly looks like a cartoon character that got stung by a bee. I’m Maya, welcome to Polo—and this creature honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "bloated",
+     "type": "image",
+     "src": "images/ep20261219r243/saiga_antelope_skull_and_tax.jpg",
+     "caption": "Distinctive nasal cavity",
+     "sub": "Museum of Osteology",
+     "move": "left"
+    },
+    {
+     "cue": "cartoon",
+     "type": "image",
+     "src": "images/ep20261219r243/saiga_antilope_saiga_tataric.jpg",
+     "caption": "The unique snout",
+     "sub": "2023",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/central_europe_last_glacial.jpg",
+   "caption": "Ice Age ecosystem",
+   "sub": "Pleistocene era",
+   "move": "right",
+   "date": "PLEISTOCENE",
+   "narration": "This is the saiga antelope. While most animals from the Ice Age vanished thousands of years ago, the saiga is still here, roaming the vast, flat grasslands of Central Asia. It didn’t just survive; it thrived alongside some of history’s most famous giants.",
+   "shots": [
+    {
+     "cue": "vanished",
+     "type": "image",
+     "src": "images/ep20261219r243/coelodonta_antiquitatis.jpg",
+     "caption": "Woolly Rhinoceros",
+     "sub": "Extinct",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "grasslands",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Mongolia"
+     ],
+     "highlight": [
+      "Kazakhstan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SAIGA HABITAT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/woolly_mammoth_late_pleistoc.jpg",
+   "caption": "Mammoth range",
+   "sub": "Late Pleistocene",
+   "move": "out",
+   "date": "PLEISTOCENE",
+   "narration": "Imagine a world where the saiga shared the horizon with woolly mammoths and saber-toothed cats. Its range used to be massive, stretching all the way from the British Isles across to Alaska. But today, it’s been pushed into a few corners of the world.",
+   "shots": [
+    {
+     "cue": "british",
+     "type": "image",
+     "src": "images/ep20261219r243/early_man_in_britain_and_his.jpg",
+     "caption": "Pleistocene Europe",
+     "sub": "1880 illustration",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "corners",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan",
+      "Turkmenistan",
+      "Mongolia"
+     ],
+     "highlight": [
+      "Kazakhstan",
+      "Mongolia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MODERN RANGE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SCYTHIAN MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/costume_of_a_scythian_prince.jpg",
+   "caption": "Scythian princess",
+   "sub": "3rd Century BC",
+   "move": "left",
+   "date": "5TH CENTURY BC",
+   "narration": "Ancient people were just as confused by this nose as we are. The Greek historian Strabo wrote about an animal he called the 'kolos' in the lands of the Scythians. He claimed it was between a deer and a ram in size.",
+   "shots": [
+    {
+     "cue": "strabo",
+     "type": "image",
+     "src": "images/ep20261219r243/020210817_130728_scythian_ve.jpg",
+     "caption": "Scythian artifacts",
+     "sub": "Przemyśl",
+     "move": "out"
+    },
+    {
+     "cue": "deer",
+     "type": "image",
+     "src": "images/ep20261219r243/brockhaus_and_efron_encyclop.jpg",
+     "caption": "Early antelope drawings",
+     "sub": "1890",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/saiga_tatarica_tatarica_8183.jpg",
+   "caption": "Russian Saiga",
+   "sub": "Russia",
+   "move": "in",
+   "date": "5TH CENTURY BC",
+   "narration": "But here is the weird part: Strabo believed the saiga actually drank through its nose. Of course, that’s not true, but it shows how long people have been staring at that snout and wondering what on earth it’s for. But the saiga’s nose wasn’t its only problem.",
+   "shots": [
+    {
+     "cue": "drank",
+     "type": "image",
+     "src": "images/ep20261219r243/saigaherd_jpg.jpg",
+     "caption": "Saiga herd",
+     "sub": "St. Petersburg Museum",
+     "move": "left"
+    },
+    {
+     "cue": "problem",
+     "type": "image",
+     "src": "images/ep20261219r243/scythian_period_artifacts_br.jpg",
+     "caption": "Scythian arrowheads",
+     "sub": "Poltava region",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE $150 TARGET",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/saiga_west_kazakhstan.jpg",
+   "caption": "Male saiga with horns",
+   "sub": "West Kazakhstan",
+   "move": "right",
+   "date": "20TH CENTURY",
+   "narration": "For centuries, the saiga was hunted for more than just meat. Only the males have horns, and they are beautiful—thick, slightly translucent, and wax-colored. But that beauty came with a high price tag.",
+   "shots": [
+    {
+     "cue": "translucent",
+     "type": "image",
+     "src": "images/ep20261219r243/examples_of_saiga_antelope_h.jpg",
+     "caption": "Confiscated horns",
+     "sub": "Wildlife trafficking",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Horn Value",
+   "items": [
+    {
+     "label": "Saiga Horn",
+     "value": "$150",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Rhino Horn (Banned)",
+     "value": "Varies",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "20TH CENTURY",
+   "narration": "In traditional Chinese medicine, these horns are known as Cornu Antelopis. They are used as a cheaper substitute for rhinoceros horn. Valued in traditional Chinese healing practices, a single saiga horn can fetch up to 150 US dollars. That might not sound like a fortune to you, but in the steppe, it’s a massive incentive for poachers.",
+   "shots": [
+    {
+     "cue": "fortune",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRADE ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Kazakhstan Saiga Population",
+   "sub": "Individuals",
+   "items": [
+    {
+     "label": "1950",
+     "value": 2000000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "2003",
+     "value": 21000.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "20TH CENTURY",
+   "narration": "The demand was so high that by the 1920s, the saiga was almost completely exterminated. They made a brief recovery, but then the USSR collapsed, and uncontrolled hunting started all over again. By 2003, there were only about 21,000 left in Kazakhstan. But then, things got even darker.",
+   "shots": [
+    {
+     "cue": "collapsed",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Ukraine"
+     ],
+     "highlight": [
+      "Kazakhstan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POST-SOVIET RANGE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GREAT DIE-OFF",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan"
+   ],
+   "highlight": [
+    "Kazakhstan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BETPAK-DALA REGION",
+   "date": "2015",
+   "narration": "In May 2015, something terrifying happened in the Betpak-Dala region of central Kazakhstan. Healthy saigas started dropping dead by the thousands. It wasn't just a few sick animals—it was entire herds.",
+   "shots": [
+    {
+     "cue": "thousands",
+     "type": "image",
+     "src": "images/ep20261219r243/saigaherd_jpg.jpg",
+     "caption": "Massive herds",
+     "sub": "Vulnerable state",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "2015 Mass Mortality",
+   "sub": "Deaths in 2 weeks",
+   "items": [
+    {
+     "label": "Dead",
+     "value": 120000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Surviving Global",
+     "value": 250000.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2015",
+   "narration": "A massive die-off struck central Kazakhstan in May 2015, leaving over 120,000 confirmed dead within the Betpak-Dala herd. That was more than a third of the global population at the time. Scientists were baffled. The fatality rate for an infected herd was 100%. If one saiga got it, they all died. But what was 'it'?",
+   "shots": [
+    {
+     "cue": "fatality",
+     "type": "image",
+     "src": "images/ep20261219r243/saiga_antelope_skull_and_tax.jpg",
+     "caption": "Skeletal remains",
+     "sub": "Museum study",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/saiga_antilope_saiga_tataric.jpg",
+   "caption": "Respiratory system",
+   "sub": "The nose connection",
+   "move": "left",
+   "fit": "contain",
+   "date": "2015",
+   "narration": "It turns out the killer was already inside them. A bacterium called Pasteurella multocida lives naturally in the saiga’s respiratory tract. Usually, it’s harmless. But scientists think unusually warm and wet weather triggered the bacteria to enter the bloodstream and become lethal.",
+   "shots": [
+    {
+     "cue": "lethal",
+     "type": "image",
+     "src": "images/ep20261219r243/x.jpg",
+     "caption": "Newborn saiga",
+     "sub": "Kalmykia, Russia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MIRACLE COMEBACK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan"
+   ],
+   "highlight": [
+    "Kazakhstan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PROTECTED AREAS",
+   "date": "2025",
+   "narration": "You would think a species hit by poaching and mass disease would be gone for good. But the saiga is a survivor. Kazakhstan cracked down on poaching and created massive protected areas. The results have been nothing short of a miracle.",
+   "shots": [
+    {
+     "cue": "miracle",
+     "type": "image",
+     "src": "images/ep20261219r243/saiga_west_kazakhstan.jpg",
+     "caption": "Recovering population",
+     "sub": "Kazakhstan",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "The Great Recovery",
+   "sub": "Kazakhstan Population",
+   "items": [
+    {
+     "label": "2003",
+     "value": 21000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "2021",
+     "value": 842000.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "2025",
+     "value": 3900000.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2025",
+   "narration": "In 2021, the population rose to about 842,000. Their numbers rebounded dramatically by 2022, reaching an unprecedented peak of 1.32 million. And by the spring of 2025, some estimates suggest there are now 3.9 million adult saigas in Kazakhstan. They are actually starting to cause problems for local farmers because there are so many of them.",
+   "shots": [
+    {
+     "cue": "farmers",
+     "type": "image",
+     "src": "images/ep20261219r243/steppe_garden_jpg.jpg",
+     "caption": "Steppe landscape",
+     "sub": "Eurasian Steppe",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET OF THE SNOUT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/mongolian_steppe.jpg",
+   "caption": "The dusty steppe",
+   "sub": "August 2002",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "So, back to the big question: why the nose? It turns out that giant, inflatable snout is a high-tech filter. In the summer, the Eurasian steppe is incredibly dusty. When the saiga runs, it kicks up massive clouds of dirt that would choke any other animal.",
+   "shots": [
+    {
+     "cue": "filter",
+     "type": "image",
+     "src": "images/ep20261219r243/em_saiga_tatarica_and_addax.jpg",
+     "caption": "Air filtration system",
+     "move": "in",
+     "sub": "Close-up"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/saiga_tatarica_tatarica_8183.jpg",
+   "caption": "Winter coat saiga",
+   "sub": "Cold climate adaptation",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "The long, flexible nose filters out that lethal dust before it can reach the lungs. But in the winter, the nose switches roles. It becomes a heater. The freezing air of the steppe—which can drop way below zero—is warmed up inside those bloated nostrils before the saiga breathes it in.",
+   "shots": [
+    {
+     "cue": "heater",
+     "type": "image",
+     "src": "images/ep20261219r243/bremen_berseemuseum_saigaant.jpg",
+     "caption": "Taxidermy detail",
+     "sub": "Snout structure",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/saiga_antelope_at_the_stepno.jpg",
+   "caption": "The survivor",
+   "sub": "Stepnoi Sanctuary",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "Physically, the saiga appears almost identical to the way it looked back in prehistoric eras. The saiga survived the mammoths, the Scythians, and nearly us. Do you think this is the most effective adaptation in the animal kingdom, or just the weirdest? I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "weirdest",
+     "type": "image",
+     "src": "images/ep20261219r243/em_saiga_tatarica_and_addax.jpg",
+     "caption": "Saiga vs Addax",
+     "sub": "Museum comparison",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ICE AGE LEGACY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/early_man_in_britain_and_his.jpg",
+   "caption": "Ancient saiga range",
+   "sub": "Pleistocene era",
+   "move": "left",
+   "old": true,
+   "date": "100,000 YEARS AGO",
+   "narration": "The saiga is a living link to a world that no longer exists. During the Pleistocene, it didn't just live in Kazakhstan. It was one of the most widespread mammals on Earth, roaming from the hills of France all the way to the frozen plains of Alaska.",
+   "shots": [
+    {
+     "cue": "pleistocene",
+     "type": "image",
+     "src": "images/ep20261219r243/central_europe_last_glacial.jpg",
+     "caption": "The mammoth steppe",
+     "sub": "Ice Age Europe",
+     "move": "out"
+    },
+    {
+     "cue": "france",
+     "type": "image",
+     "src": "images/ep20261219r243/panthera_leo_spelaea_mhnt_pa.jpg",
+     "caption": "Cave lion fossil",
+     "sub": "Haute-Garonne, France",
+     "move": "right"
+    },
+    {
+     "cue": "alaska",
+     "type": "image",
+     "src": "images/ep20261219r243/woolly_mammoth_late_pleistoc.jpg",
+     "caption": "Mammoth distribution",
+     "sub": "Late Pleistocene",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/coelodonta_antiquitatis.jpg",
+   "caption": "Woolly Rhinoceros",
+   "sub": "Extinct",
+   "move": "left",
+   "old": true,
+   "date": "100,000 YEARS AGO",
+   "narration": "It shared the mammoth steppe with giants like the woolly rhino. While those massive beasts couldn't handle the changing climate at the end of the Ice Age, the saiga's flexible nature allowed it to survive. It adapted to the drying grasslands while others simply faded away.",
+   "shots": [
+    {
+     "cue": "rhino",
+     "type": "image",
+     "src": "images/ep20261219r243/coelodonta_antiquitatis_cran.jpg",
+     "caption": "Woolly rhino skull",
+     "sub": "Pleistocene fossil",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "climate",
+     "type": "image",
+     "src": "images/ep20261219r243/the_age_of_mammals_in_europe.jpg",
+     "caption": "Ice Age transition",
+     "sub": "1910 illustration",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "grasslands",
+     "type": "image",
+     "src": "images/ep20261219r243/eurasian_steppe_belt.jpg",
+     "caption": "The Eurasian Steppe",
+     "sub": "Modern extent",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/overview_of_the_genetic_hist.jpg",
+   "caption": "Genetic history",
+   "sub": "Steppe migrations",
+   "move": "left",
+   "date": "100,000 YEARS AGO",
+   "narration": "This ancient history is written in their DNA. Scientists have found that the saiga's genetic variety has dropped significantly since those early days, likely due to a massive population bottleneck. They are essentially a remnant of a much larger, more diverse family that once ruled the north.",
+   "shots": [
+    {
+     "cue": "dna",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Mongolia"
+     ],
+     "highlight": [
+      "Kazakhstan"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GENETIC RANGE"
+    },
+    {
+     "cue": "bottleneck",
+     "type": "image",
+     "src": "images/ep20261219r243/eurasian_steppe_belt_cropped.jpg",
+     "caption": "Shrinking habitat",
+     "sub": "2021",
+     "move": "right"
+    },
+    {
+     "cue": "diverse",
+     "type": "image",
+     "src": "images/ep20261219r243/pleistocene_mammals_99743352.jpg",
+     "caption": "Ice Age diversity",
+     "sub": "Anhui Museum",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/pleistocene_mammals_99743349.jpg",
+   "caption": "Mammal fossils",
+   "sub": "Hefei, China",
+   "move": "left",
+   "date": "100,000 YEARS AGO",
+   "narration": "Even their bones tell a story. Ancient remains unearthed in regions like England and the Yukon reveal that this creature's anatomy has barely shifted since primeval times. They found a design that worked perfectly for the harsh, open plains and they stuck with it. But that design faced a new threat.",
+   "shots": [
+    {
+     "cue": "bones",
+     "type": "image",
+     "src": "images/ep20261219r243/scythian_horse_equipment_gim.jpg",
+     "caption": "Ancient artifacts",
+     "sub": "7th Century BC",
+     "move": "out"
+    },
+    {
+     "cue": "yukon",
+     "type": "image",
+     "src": "images/ep20261219r243/pleistocene_mammals_of_chile.jpg",
+     "caption": "Pleistocene lagoon",
+     "sub": "Laguna de Tagua Tagua",
+     "move": "right"
+    },
+    {
+     "cue": "design",
+     "type": "image",
+     "src": "images/ep20261219r243/brockhaus_and_efron_encyclop.jpg",
+     "caption": "Early anatomy study",
+     "sub": "1890",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SURVIVAL MACHINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/bremen_berseemuseum_saigaant.jpg",
+   "caption": "Saiga ears",
+   "sub": "Overseas Museum",
+   "move": "left",
+   "date": "THE FUTURE",
+   "narration": "Every part of the saiga is built for efficiency. Beyond that famous nose, they have ears that are only about three to five inches long. This might seem small, but it's a genius way to prevent heat loss and frostbite during the brutal winters of the Central Asian steppe.",
+   "shots": [
+    {
+     "cue": "efficiency",
+     "type": "image",
+     "src": "images/ep20261219r243/scythian_period_artifacts_br.jpg",
+     "caption": "Bronze arrowheads",
+     "sub": "Poltava region",
+     "move": "out"
+    },
+    {
+     "cue": "ears",
+     "type": "image",
+     "src": "images/ep20261219r243/020210817_130638_scythian_ar.jpg",
+     "caption": "Scythian tools",
+     "sub": "6th Century BC",
+     "move": "right"
+    },
+    {
+     "cue": "winters",
+     "type": "image",
+     "src": "images/ep20261219r243/steppe_garden_jpg.jpg",
+     "caption": "Winter landscape",
+     "sub": "Eurasian Steppe",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/scythian_karagodeuashkh_head.jpg",
+   "caption": "Taxidermy comparison",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Naturhistorisches Museum",
+   "date": "THE FUTURE",
+   "narration": "Then there's the coat. In the summer, it's a thin, sandy-colored layer that helps them blend into the dry grass. But in the winter, they grow a thick mane of hair that can be nearly three inches long, turning them almost white to match the snow.",
+   "shots": [
+    {
+     "cue": "coat",
+     "type": "image",
+     "src": "images/ep20261219r243/mongolian_steppe.jpg",
+     "caption": "Summer grasslands",
+     "sub": "Mongolia",
+     "move": "out"
+    },
+    {
+     "cue": "white",
+     "type": "image",
+     "src": "images/ep20261219r243/x.jpg",
+     "caption": "Newborn saiga",
+     "sub": "Kalmykia, Russia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/02022_1277_culture_of_eurasi.jpg",
+   "caption": "Nomad life",
+   "sub": "Caspian Steppe",
+   "move": "left",
+   "date": "THE FUTURE",
+   "narration": "They are also incredibly fast. This speed is vital because they live in wide-open spaces with nowhere to hide. Their only defense against a pack of hungry wolves is to simply outrun them across the flat ground. They can cover massive distances to find safety.",
+   "shots": [
+    {
+     "cue": "fast",
+     "type": "image",
+     "src": "images/ep20261219r243/costume_of_a_scythian_prince.jpg",
+     "caption": "Scythian speed",
+     "sub": "Reconstruction",
+     "move": "out"
+    },
+    {
+     "cue": "wolves",
+     "type": "image",
+     "src": "images/ep20261219r243/scythian_karagodeuashkh_head.jpg",
+     "caption": "Scythian gold",
+     "sub": "Meothian Culture",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "ground",
+     "type": "image",
+     "src": "images/ep20261219r243/020210817_130638_scythian_ar.jpg",
+     "caption": "Ancient relics",
+     "sub": "Przemyśl",
+     "move": "in"
+    },
+    {
+     "cue": "safety",
+     "type": "image",
+     "src": "images/ep20261219r243/02022_1256_culture_of_eurasi.jpg",
+     "caption": "Steppe expanse",
+     "sub": "Central Asia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/examples_of_saiga_antelope_h.jpg",
+   "caption": "The distinctive horns",
+   "sub": "Wildlife protection",
+   "move": "out",
+   "date": "THE FUTURE",
+   "narration": "So, why the nose? It’s the ultimate multi-tool: a dust filter for the summer and a heater for the winter. It’s the reason this weird-looking antelope outlasted the mammoths and survived the modern world. It’s a biological masterpiece hidden in plain sight.",
+   "shots": [
+    {
+     "cue": "nose",
+     "type": "image",
+     "src": "images/ep20261219r243/map_of_the_eurasian_steppe_b.jpg",
+     "caption": "Young saiga",
+     "move": "in",
+     "sub": "Nature Reserve"
+    },
+    {
+     "cue": "mammoths",
+     "type": "image",
+     "src": "images/ep20261219r243/the_age_of_mammals_in_europe.jpg",
+     "caption": "Ice Age fauna",
+     "sub": "1910",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "biological",
+     "type": "image",
+     "src": "images/ep20261219r243/eurasian_steppe_belt.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MONGOLIAN COUSIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mongolia"
+   ],
+   "highlight": [
+    "Mongolia"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MONGOLIAN SAIGA RANGE",
+   "date": "2025",
+   "narration": "But while the Russian saiga is booming, its cousin in the east is still on the edge. The Mongolian saiga is a separate subspecies found only in western Mongolia. They don't have the luxury of millions of neighbors.",
+   "shots": [
+    {
+     "cue": "cousin",
+     "type": "map",
+     "focus": [
+      "Mongolia"
+     ],
+     "highlight": [
+      "Mongolia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MONGOLIA"
+    },
+    {
+     "cue": "luxury",
+     "type": "image",
+     "src": "images/ep20261219r243/coelodonta_antiquitatis_cran.jpg",
+     "caption": "The Eurasian Steppe",
+     "move": "out",
+     "sub": "Grassland ecoregion"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Mongolian Saiga Growth",
+   "sub": "Individuals, 2024-2025",
+   "items": [
+    {
+     "label": "2024",
+     "value": 23215.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "2025",
+     "value": 28857.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2025",
+   "narration": "Even while remaining critically endangered, saiga numbers in Mongolia grew 24% from October 2024 through October 2025, climbing from roughly 23,215 to 28,857 individuals. But even in this small population, hope is growing. Their numbers jumped by 24 percent in just one year. But their future is still a delicate balance.",
+   "shots": [
+    {
+     "cue": "hope",
+     "type": "info",
+     "kind": "bars",
+     "title": "Mongolian Saiga Growth",
+     "sub": "Individuals, 2024-2025",
+     "items": [
+      {
+       "label": "2024",
+       "value": 23215.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "2025",
+       "value": 28857.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "balance",
+     "type": "image",
+     "src": "images/ep20261219r243/map_of_the_eurasian_steppe_b.jpg",
+     "caption": "Steppe belt map",
+     "sub": "2023",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PRICE OF SUCCESS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/eurasian_steppe_belt_cropped.jpg",
+   "caption": "Shrinking steppe",
+   "sub": "2021",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "In Kazakhstan, the comeback has been so successful it's actually causing a new kind of trouble. The massive herds are now competing with livestock for water and grass. Farmers are watching their crops get trampled by thousands of hooves.",
+   "shots": [
+    {
+     "cue": "trouble",
+     "type": "image",
+     "src": "images/ep20261219r243/panthera_leo_spelaea_mhnt_pa.jpg",
+     "caption": "Habitat pressure",
+     "move": "out",
+     "sub": "Central Asia"
+    },
+    {
+     "cue": "crops",
+     "type": "image",
+     "src": "images/ep20261219r243/02022_1277_culture_of_eurasi.jpg",
+     "caption": "Nomadic lands",
+     "sub": "Pontic-Caspian steppe",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/scythian_horse_equipment_gim.jpg",
+   "caption": "History of hunting",
+   "sub": "Scythian artifacts",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "Because booming herds were destroying agricultural fields, Kazakhstan authorized hunters to target the species starting in 2025. In 2025, they legalized saiga hunting again to manage the population. It’s a strange turn for an animal that was almost extinct twenty years ago.",
+   "shots": [
+    {
+     "cue": "legalized",
+     "type": "image",
+     "src": "images/ep20261219r243/pleistocene_mammals_of_chile.jpg",
+     "caption": "Ancient relics",
+     "move": "out",
+     "sub": "7th-5th Century BC"
+    },
+    {
+     "cue": "extinct",
+     "type": "image",
+     "src": "images/ep20261219r243/overview_of_the_genetic_hist.jpg",
+     "caption": "Genetic history",
+     "sub": "Population study",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r243/020210817_130728_scythian_ve.jpg",
+   "caption": "Woolly rhino",
+   "move": "out",
+   "sub": "Extinct species",
+   "date": "TODAY",
+   "narration": "So, why the nose? It’s the ultimate survival tool that kept them alive while the woolly mammoths vanished. It filters the summer dust and heats the winter air. Would you rather have a built-in heater or a dust mask? I'm Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "mammoths",
+     "type": "image",
+     "src": "images/ep20261219r243/pleistocene_mammals_99743352.jpg",
+     "caption": "Pleistocene fossil",
+     "move": "out",
+     "sub": "Ancient remains"
+    },
+    {
+     "cue": "heater",
+     "type": "image",
+     "src": "images/ep20261219r243/pleistocene_mammals_99743349.jpg",
+     "caption": "Ice Age diversity",
+     "move": "out",
+     "sub": "Anhui Museum"
+    }
+   ]
+  }
+ ]
+}
