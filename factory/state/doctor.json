@@ -374,5 +374,13 @@
   "kind": "needs_user",
   "summary": "The Google Drive API refresh token has expired (likely due to the 7-day limit for apps in 'Testing' status), preventing the archival of video files.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "50452437533",
+  "date": "2026-12-19 06:18",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "The Google API authentication has likely expired; both YouTube and Google Drive steps failed simultaneously, which typically happens when a 'Testing' status OAuth token hits its 7-day expiration limit.",
+  "action": "opened an issue for you"
  }
 ]
