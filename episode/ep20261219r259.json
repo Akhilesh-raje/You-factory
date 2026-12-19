@@ -1,0 +1,824 @@
+{
+ "title": "How Did an EXTINCT Monster Survive on a 572m Rock?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/balls_pyramid_near_lord_howe.jpg",
+   "caption": "Ball's Pyramid rock",
+   "sub": "Tasman Sea",
+   "move": "in",
+   "date": "PACIFIC OCEAN",
+   "narration": "A creature declared dead for eighty years was found alive on a single bush hanging off a 572-meter sheer ocean cliff. I'm Maya, welcome to Polo — and this one honestly blew my mind. Rising straight out of the Tasman Sea, Ball's Pyramid looks like an impossible stone fortress.",
+   "shots": [
+    {
+     "cue": "dead",
+     "type": "image",
+     "src": "images/ep20261219r259/dryococelus_australis_02_pen.jpg",
+     "caption": "Lord Howe stick insect",
+     "sub": "Presumed extinct",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "tasman",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TASMAN SEA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/balls_pyramid_south_pacific.jpg",
+   "caption": "Survey chart 1853",
+   "sub": "HMS Herald",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "PACIFIC OCEAN",
+   "narration": "It sits 20 kilometers southeast of Lord Howe Island, right between Australia and New Zealand. This jagged basalt plug is all that remains of an ancient shield caldera formed 6.4 million years ago. It stretches 1,100 meters long, but it is only 300 meters wide.",
+   "shots": [
+    {
+     "cue": "basalt",
+     "type": "image",
+     "src": "images/ep20261219r259/balls_pyramid_lord_howe_mari.jpg",
+     "caption": "Vertical sea stack",
+     "sub": "572 meters high",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "stretches",
+     "type": "info",
+     "kind": "compare",
+     "title": "Ball's Pyramid Dimensions",
+     "items": [
+      {
+       "label": "Height",
+       "value": "572 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Width",
+       "value": "300 m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/p_hoehoe_lava_meets_pacific.jpg",
+   "caption": "Volcanic origins",
+   "sub": "Pacific Ocean",
+   "move": "out",
+   "date": "PACIFIC OCEAN",
+   "narration": "That makes it the tallest volcanic sea stack on the entire planet. Surrounded by treacherous swell and violent currents, just getting a boat near its base can be a nightmare. Yet on this barren knife of rock, something impossible was hiding.",
+   "shots": [
+    {
+     "cue": "currents",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BALL'S PYRAMID"
+    },
+    {
+     "cue": "hiding",
+     "type": "image",
+     "src": "images/ep20261219r259/lord_howe_island_stick_insec.jpg",
+     "caption": "The tree lobster",
+     "sub": "Hiding in isolation",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NIGHT THE ISLAND FELL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/lordhoweislandfromkimslookou.jpg",
+   "caption": "Lord Howe Island",
+   "sub": "South Pacific",
+   "move": "left",
+   "date": "1918",
+   "narration": "To understand how it got there, you have to go back to Lord Howe Island. For thousands of years, this lush paradise was home to massive, flightless insects called tree lobsters. They could grow up to 20 centimeters long and weigh 25 grams.",
+   "shots": [
+    {
+     "cue": "lobsters",
+     "type": "image",
+     "src": "images/ep20261219r259/dryococelus_australis_02b_pe.jpg",
+     "caption": "Dryococelus australis",
+     "sub": "Adult tree lobster",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/morphological_differences_be.jpg",
+   "caption": "Museum specimens",
+   "sub": "Anatomy differences",
+   "move": "in",
+   "fit": "contain",
+   "date": "1918",
+   "narration": "They were so common that local fishermen scooped them up by the handful to use as fishing bait. Males had unusually thick thighs and pairs actually slept together, limb over limb. But in 1918, everything changed overnight.",
+   "shots": [
+    {
+     "cue": "fishermen",
+     "type": "image",
+     "src": "images/ep20261219r259/green_turtle_near_settlement.jpg",
+     "caption": "Lord Howe lagoon",
+     "sub": "Settlement Beach",
+     "move": "left"
+    },
+    {
+     "cue": "overnight",
+     "type": "image",
+     "src": "images/ep20261219r259/australian_merchant_ensign_a.jpg",
+     "caption": "Maritime trade",
+     "sub": "Early 20th century",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/lord_howe_island_view_to_adm.jpg",
+   "caption": "Coastline of Lord Howe",
+   "sub": "SS Makambo wreck site",
+   "move": "right",
+   "date": "1918",
+   "narration": "The supply ship SS Makambo ran aground on the island's reef. Black rats scrambled off the battered hull and into the forest. For the flightless, slow-moving tree lobsters, it was total slaughter. Within just two years, every single one had vanished.",
+   "shots": [
+    {
+     "cue": "rats",
+     "type": "image",
+     "src": "images/ep20261219r259/arius_felis.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "vanished",
+     "type": "image",
+     "src": "images/ep20261219r259/lord_howe_island_sooty_tern.jpg",
+     "caption": "Lord Howe wildlife",
+     "sub": "Ecosystem disrupted",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GHOSTS ON THE BASALT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/balls_pyramid_near_lord_howe.jpg",
+   "caption": "Sheer rock face",
+   "sub": "Ball's Pyramid",
+   "move": "out",
+   "date": "1964",
+   "narration": "By 1920, scientists officially declared the Lord Howe Island stick insect extinct. Gone forever. Or so everyone believed. Forty-four years later, in 1964, a team of daring climbers attempted to scale the vertical face of Ball's Pyramid.",
+   "shots": [
+    {
+     "cue": "extinct",
+     "type": "image",
+     "src": "images/ep20261219r259/dryococelus_australis_02_pen.jpg",
+     "caption": "Declared extinct 1920",
+     "sub": "Historic specimen",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "climbers",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1964 EXPEDITION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/balls_pyramid_lord_howe_mari.jpg",
+   "caption": "Vertical basalt cliffs",
+   "sub": "Climbers route",
+   "move": "left",
+   "old": true,
+   "date": "1964",
+   "narration": "Led by adventurer Dick Smith, the team ran short of food and water on day five and had to turn back. But high up on a narrow ledge, they stumbled upon something bizarre: a freshly dead tree lobster carcass. How was that even possible?",
+   "shots": [
+    {
+     "cue": "bizarre",
+     "type": "image",
+     "src": "images/ep20261219r259/dryococelus_australis_photo.jpg",
+     "caption": "Dead specimen found",
+     "sub": "High on cliff ledge",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "possible",
+     "type": "image",
+     "src": "images/ep20261219r259/notolabrus_parilus.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/lord_howe_island_stick_insec.jpg",
+   "caption": "Wingless anatomy",
+   "sub": "Cannot fly or swim",
+   "move": "in",
+   "date": "1964",
+   "narration": "These insects have no wings. They cannot swim across 20 kilometers of open ocean. Over the following decades, other mountaineers discovered a handful of dead bodies on the rock, but every single search for a living insect came back completely empty.",
+   "shots": [
+    {
+     "cue": "ocean",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "20 KM GAP"
+    },
+    {
+     "cue": "empty",
+     "type": "image",
+     "src": "images/ep20261219r259/balls_pyramid_south_pacific.jpg",
+     "caption": "Survey map",
+     "sub": "Unforgiving cliffs",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MIDNIGHT SCRAMBLE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/ictiobus_bubalus.jpg",
+   "caption": "Ocean swell at base",
+   "move": "in",
+   "sub": "Landing site",
+   "date": "2001",
+   "narration": "Then, in 2001, Australian scientists David Priddel and Nicholas Carlile decided to solve the mystery once and for all. They landed through punishing ocean swell onto the base of the spire. Their mission was simple: find out if anything was truly alive up there.",
+   "shots": [
+    {
+     "cue": "spire",
+     "type": "image",
+     "src": "images/ep20261219r259/amia_calva.jpg",
+     "caption": "The 572m stack",
+     "move": "in",
+     "sub": "Ball's Pyramid"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/lordhoweislandfromkimslookou.jpg",
+   "caption": "Island vegetation",
+   "sub": "Crevice plants",
+   "move": "out",
+   "date": "2001",
+   "narration": "The scientists scaled 120 meters of grassy, low-angled slope, but found only crickets. But they found nothing except crickets. Disappointed, they began their descent. That was when they noticed a tiny patch of green: a single Melaleuca howeana shrub growing out of a rock crevice.",
+   "shots": [
+    {
+     "cue": "crickets",
+     "type": "image",
+     "src": "images/ep20261219r259/arthur_bartholomew_red_shoul.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "shrub",
+     "type": "image",
+     "src": "images/ep20261219r259/2nd_last_instar_of_titan_sti.jpg",
+     "caption": "Isolated shrub",
+     "move": "in",
+     "sub": "100m above sea"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/dryococelus_australis_photo.jpg",
+   "caption": "Sign of life",
+   "sub": "Under Melaleuca bush",
+   "move": "left",
+   "fit": "contain",
+   "date": "2001",
+   "narration": "Beneath this single bush, about 100 meters above the roaring shoreline, they spotted huge insect droppings. But stick insects are nocturnal. To see them, Carlile and local ranger Dean Hiscox had to do the unthinkable: climb back up the cliff in total darkness.",
+   "shots": [
+    {
+     "cue": "droppings",
+     "type": "image",
+     "src": "images/ep20261219r259/dryococelus_australis_02b_pe.jpg",
+     "caption": "Nocturnal behaviour",
+     "sub": "Active after sunset",
+     "move": "out"
+    },
+    {
+     "cue": "darkness",
+     "type": "image",
+     "src": "images/ep20261219r259/members_of_the_auckland_isla.jpg",
+     "caption": "Night climb",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Vertical basalt"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TWENTY-FOUR CLINGING SURVIVORS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/bowfin_recropped.jpg",
+   "caption": "The rediscovery",
+   "move": "in",
+   "sub": "Alive in the dark",
+   "date": "2001",
+   "narration": "Armed with flashlights and a camera, they scrambled back onto the rock face. As the flashlight beam swept across the base of that lonely tea tree bush, Carlile could hardly breathe. There, crawling through the decaying plant debris, were giant, shiny, black insects.",
+   "shots": [
+    {
+     "cue": "bush",
+     "type": "image",
+     "src": "images/ep20261219r259/miroslav_bobek_with_dryococe.jpg",
+     "caption": "Adult female",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Ball's Pyramid"
+    },
+    {
+     "cue": "debris",
+     "type": "image",
+     "src": "images/ep20261219r259/artefacts.jpg",
+     "caption": "Dryococelus australis",
+     "move": "in",
+     "sub": "Found alive"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/gallirallus_philippensis_lor.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2001",
+   "narration": "They counted exactly twenty-four individuals. Twenty-four! The entire wild population on Earth, crammed into an area just six meters by thirty meters. Water seeping through cracks in the basalt had sustained that single bush, allowing plant mulch to build up several meters deep.",
+   "shots": [
+    {
+     "cue": "crammed",
+     "type": "info",
+     "kind": "compare",
+     "title": "Survivor Territory Size",
+     "items": [
+      {
+       "label": "Length",
+       "value": "30 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Width",
+       "value": "6 m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "mulch",
+     "type": "image",
+     "src": "images/ep20261219r259/lord_howe_island_noddy_2_jpg.jpg",
+     "caption": "Water seeping crack",
+     "move": "in",
+     "sub": "Subterranean moisture"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/lord_howe_island_noddy_portr.jpg",
+   "caption": "Parthenogenesis capable",
+   "move": "in",
+   "sub": "Virgin birth adaptation",
+   "date": "2001",
+   "narration": "And this creature had one secret superpower that saved it: females can reproduce through parthenogenesis, laying viable eggs without a male whenever numbers drop dangerously low. One single rockfall or severe drought could have wiped out the entire species in a second.",
+   "shots": [
+    {
+     "cue": "superpower",
+     "type": "image",
+     "src": "images/ep20261219r259/lord_howe_island_noddy_sunni.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "wiped",
+     "type": "image",
+     "src": "images/ep20261219r259/ocean_city_md_historical_mar.jpg",
+     "caption": "Precarious survival",
+     "move": "in",
+     "sub": "Isolated sea stack"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "OPERATION NOAH'S ARK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/miroslav_bobek_with_dryococe.jpg",
+   "caption": "Captive breeding effort",
+   "sub": "Zoo conservation",
+   "move": "left",
+   "fit": "contain",
+   "date": "2003 TO PRESENT",
+   "narration": "Leaving them on that rock was too risky. In 2003, conservationists returned to Ball's Pyramid and collected two breeding pairs. One pair went to Sydney, and the other arrived at the Melbourne Zoo, where specialists fought tooth and nail to keep their fragile eggs alive.",
+   "shots": [
+    {
+     "cue": "pairs",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MELBOURNE ZOO"
+    },
+    {
+     "cue": "eggs",
+     "type": "image",
+     "src": "images/ep20261219r259/iss_38_hawaiian_island_chain.jpg",
+     "caption": "Breeding population",
+     "move": "in",
+     "sub": "Melbourne Zoo"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Melbourne Zoo Captive Breeding",
+   "sub": "Total insects, 2006 vs 2012",
+   "items": [
+    {
+     "label": "2006 Adults",
+     "value": 50.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "2012 Adults",
+     "value": 1000.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2003 TO PRESENT",
+   "narration": "The gamble worked. By 2012, Melbourne Zoo had bred more than 9,000 stick insects. Insurance colonies were sent across the globe to zoos in Bristol, San Diego, Toronto, and Prague. Then, in 2014, unauthorized climbers spotted them high up at 500 meters, feeding on sedges.",
+   "shots": [
+    {
+     "cue": "globe",
+     "type": "image",
+     "src": "images/ep20261219r259/australian_merchant_ensign_1.jpg",
+     "caption": "Prague Zoo exhibit",
+     "move": "in",
+     "sub": "Global insurance colonies"
+    },
+    {
+     "cue": "sedges",
+     "type": "image",
+     "src": "images/ep20261219r259/historical_hand_atlas_illust.jpg",
+     "caption": "500m near summit",
+     "move": "in",
+     "sub": "Sedge thicket habitat"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/morphological_differences_be.jpg",
+   "caption": "DNA confirmation 2017",
+   "sub": "Exact species match",
+   "move": "right",
+   "fit": "contain",
+   "date": "2003 TO PRESENT",
+   "narration": "A 2017 study comparing DNA sequences confirmed that the two populations represent the same species. With rat eradication approved on Lord Howe Island, plans are underway to return these tree lobsters to where they belong. Would you brave a midnight climb on Ball's Pyramid? Let me know below. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "belong",
+     "type": "image",
+     "src": "images/ep20261219r259/san_diego_historical_landmar.jpg",
+     "caption": "Lord Howe Island",
+     "move": "in",
+     "sub": "Future reintroduction"
+    },
+    {
+     "cue": "climb",
+     "type": "image",
+     "src": "images/ep20261219r259/admiralty_chart_no_1174_suva.jpg",
+     "caption": "Ball's Pyramid",
+     "move": "in",
+     "sub": "World's tallest sea stack"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SECRETS OF THE TREE LOBSTER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/admiralty_chart_no_1830_elli.jpg",
+   "caption": "Keeper with stick insect",
+   "move": "in",
+   "sub": "Prague Zoo",
+   "date": "HIDDEN BIOLOGY",
+   "narration": "How did twenty-four tiny creatures endure eighty long years on a sheer vertical spire without genetic collapse? Their biology holds the surprising answer. The Lord Howe stick insect carries a massive genome of over four gigabases, likely hexaploid. That extraordinary genetic redundancy acted as an ancient shield, keeping their tiny gene pool intact.",
+   "shots": [
+    {
+     "cue": "genome",
+     "type": "info",
+     "kind": "compare",
+     "title": "Genome Size Comparison",
+     "items": [
+      {
+       "label": "D. australis",
+       "value": ">4 Gb",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Human Genome",
+       "value": "3.1 Gb",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "redundancy",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia",
+      "New Zealand"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LORD HOWE RISE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/2nd_last_instar_of_titan_sti.jpg",
+   "caption": "Phasmid nymph stage",
+   "sub": "Juvenile development",
+   "move": "left",
+   "date": "HIDDEN BIOLOGY",
+   "narration": "Their life cycle on that wind-blasted rock face was uniquely bizarre. When nymphs hatch after up to nine months, they emerge bright green and roam by daylight. But as they grow into heavy, twenty-centimeter adults, they turn glossy black and feed exclusively under cover of night. Males even wrap their legs around mates while sleeping.",
+   "shots": [
+    {
+     "cue": "green",
+     "type": "image",
+     "src": "images/ep20261219r259/arthur_bartholomew_red_shoul.jpg",
+     "caption": "Stick insect coloration",
+     "sub": "Natural camouflage",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "black",
+     "type": "info",
+     "kind": "compare",
+     "title": "Life Stage Shift",
+     "items": [
+      {
+       "label": "Nymph",
+       "value": "Green & Diurnal",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Adult",
+       "value": "Black & Nocturnal",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/notolabrus_parilus.jpg",
+   "caption": "Subtropical marine life",
+   "sub": "Ball's Pyramid waters",
+   "move": "in",
+   "date": "HIDDEN BIOLOGY",
+   "narration": "Beneath their fragile perch, the cliffs drop into a five-hundred-meter deep submarine canyon separating the stack from Lord Howe Island. Ball's Pyramid rests on the submerged continent of Zealandia, ringed by violent reefs where the rare Ballina angelfish thrives in dark caves. Above the crashing waves, those few insects hung on against all odds.",
+   "shots": [
+    {
+     "cue": "canyon",
+     "type": "image",
+     "src": "images/ep20261219r259/admiralty_chart_no_1936_isla.jpg",
+     "caption": "Deep ocean soundings",
+     "sub": "Submarine canyon",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "angelfish",
+     "type": "image",
+     "src": "images/ep20261219r259/gallirallus_philippensis_lor.jpg",
+     "caption": "Lord Howe sanctuary",
+     "sub": "Isolated wilderness",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GREAT RETURN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/the_biggest_islands_of_the_p.jpg",
+   "caption": "Pacific Ocean range",
+   "sub": "Insurance colonies",
+   "move": "right",
+   "date": "2023 AND BEYOND",
+   "narration": "Saving the tree lobster quickly turned into an international operation. In 2012, Budapest Zoo became the first overseas zoo to successfully breed them. By 2025, Prague Zoo constructed a dedicated Ball's Pyramid exhibit with specialized feed greenhouses, celebrating their first newly hatched nymphs in February 2026 to ensure the species never faces oblivion again.",
+   "shots": [
+    {
+     "cue": "budapest",
+     "type": "info",
+     "kind": "bars",
+     "title": "Global Breeding Expansion",
+     "sub": "Year established",
+     "items": [
+      {
+       "label": "Budapest Zoo",
+       "value": 2012.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Prague Zoo",
+       "value": 2025.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "nymphs",
+     "type": "image",
+     "src": "images/ep20261219r259/lord_howe_island_noddy_2_jpg.jpg",
+     "caption": "Native seabird fauna",
+     "sub": "Lord Howe Island",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/lord_howe_island_view_to_adm.jpg",
+   "caption": "Lord Howe lagoon",
+   "sub": "Blackburn Island site",
+   "move": "out",
+   "date": "2023 AND BEYOND",
+   "narration": "Now comes the ultimate milestone: returning home. After local authorities approved the extermination of black rats on Lord Howe Island, scientists organized a trial release on nearby Blackburn Island in the lagoon. If those trial colonies survive, the rarest insect on Earth will finally reclaim the ancient forests taken from them over a century ago.",
+   "shots": [
+    {
+     "cue": "lagoon",
+     "type": "image",
+     "src": "images/ep20261219r259/green_turtle_near_settlement.jpg",
+     "caption": "Settlement Beach waters",
+     "sub": "Protected marine park",
+     "move": "right"
+    },
+    {
+     "cue": "reclaim",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BLACKBURN ISLAND"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r259/large_cyclone_south_of_the_a.jpg",
+   "caption": "Open ocean gales",
+   "sub": "South Pacific",
+   "move": "left",
+   "date": "2023 AND BEYOND",
+   "narration": "So how did they survive? Virgin births, a single water seep in the basalt, and a razor-sharp cliff no rat could ever climb. Could you survive knowing your entire species depended on one windswept bush? Tell me your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "could",
+     "type": "info",
+     "kind": "compare",
+     "title": "Extreme Refuge",
+     "items": [
+      {
+       "label": "Elevation",
+       "value": "100 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Survivors",
+       "value": "24",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "bush",
+     "type": "image",
+     "src": "images/ep20261219r259/lord_howe_island_noddy_sunni.jpg",
+     "caption": "Island outpost",
+     "sub": "Lord Howe Group",
+     "move": "right"
+    }
+   ]
+  }
+ ]
+}
