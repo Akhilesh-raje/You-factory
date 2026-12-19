@@ -414,5 +414,13 @@
   "kind": "needs_user",
   "summary": "The Google OAuth refresh token has expired or been revoked, causing all YouTube and Google Drive operations to fail authentication.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "50484925851",
+  "date": "2026-12-19 12:15",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "The Google API authentication token has likely expired or been revoked, causing both the YouTube and Google Drive scripts to fail during the API call.",
+  "action": "opened an issue for you"
  }
 ]
