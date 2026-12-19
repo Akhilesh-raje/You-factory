@@ -1,0 +1,1259 @@
+{
+ "title": "Why Does This Tiny Ant RUN on 60°C Sand?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/western_sahara_desert_1.jpg",
+   "caption": "Midday Sahara desert",
+   "sub": "North Africa",
+   "move": "in",
+   "date": "SAHARA DESERT",
+   "narration": "At midday in the Sahara Desert, the ground turns into an open-air furnace that kills almost anything that touches it. I'm Maya, welcome to Polo—and this creature honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Morocco",
+      "Mauritania",
+      "Mali",
+      "Niger",
+      "Libya",
+      "Egypt"
+     ],
+     "highlight": [
+      "Algeria",
+      "Libya",
+      "Egypt"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE SAHARA DESERT"
+    },
+    {
+     "cue": "creature",
+     "type": "image",
+     "src": "images/ep20261219r260/cataglyphis_bombycinus_casen.jpg",
+     "caption": "Cataglyphis bombycina",
+     "sub": "Specimen casent0102114",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/sahara_07.jpg",
+   "caption": "Windblown Sahara dunes",
+   "sub": "Taghit, Algeria",
+   "move": "right",
+   "date": "SAHARA DESERT",
+   "narration": "Every resident predator—from sand lizards to desert birds—flees into deep shade or burrows underground to avoid being baked alive. But right when the heat peaks around forty-seven degrees Celsius, something strange emerges.",
+   "shots": [
+    {
+     "cue": "degrees",
+     "type": "info",
+     "kind": "compare",
+     "title": "Midday Air Temp",
+     "items": [
+      {
+       "label": "Predator Retreat",
+       "value": "~45°C",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Midday Peak",
+       "value": "~47°C",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "emerges",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_silver_ant_nest.jpg",
+     "caption": "Silver ant nest entrance",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/saharan_silver_ants_erg_cheb.jpg",
+   "caption": "Saharan silver ants",
+   "sub": "Erg Chebbi dunes",
+   "move": "out",
+   "date": "SAHARA DESERT",
+   "narration": "A tiny, metallic creature dashes out into the inferno. This is Cataglyphis bombycina, the Saharan silver ant. And it only has about ten minutes before the heat kills it too.",
+   "shots": [
+    {
+     "cue": "silver",
+     "type": "image",
+     "src": "images/ep20261219r260/cataglyphis_bombycinus_casen.jpg",
+     "caption": "Metallic hair coat",
+     "sub": "Specimen profile",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "minutes",
+     "type": "info",
+     "kind": "bars",
+     "title": "Daily Above-Ground Time",
+     "sub": "minutes per day",
+     "items": [
+      {
+       "label": "Silver Ant",
+       "value": 10.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Max Limit",
+       "value": 60.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/saharan_silver_ants_capturin.jpg",
+   "caption": "Scavenging a dead beetle",
+   "sub": "Erg Chebbi",
+   "move": "left",
+   "date": "SAHARA DESERT",
+   "narration": "Why would an ant risk certain death during the most brutal part of the day? Because the desert is full of fresh food—if you are fast enough to beat the sun.",
+   "shots": [
+    {
+     "cue": "fresh",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_silver_ant_nest.jpg",
+     "caption": "Ants devouring tick",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "out"
+    },
+    {
+     "cue": "sun",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_2.jpg",
+     "caption": "Blazing desert sun",
+     "sub": "Western Sahara",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SCAVENGER'S JACKPOT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/saharan_silver_ants_capturin.jpg",
+   "caption": "Harvesting heat victims",
+   "sub": "Sahara dunes",
+   "move": "in",
+   "date": "MIDDAY FORAGING",
+   "narration": "The silver ant does not hunt live prey. Instead, it scours the open sand for insects that suffered heat stress and dropped dead under the blazing sun.",
+   "shots": [
+    {
+     "cue": "sand",
+     "type": "image",
+     "src": "images/ep20261219r260/libya_4985_tadrart_acacus_lu.jpg",
+     "caption": "Sand tracks in Tadrart Acacus",
+     "sub": "Western Libya",
+     "move": "left"
+    },
+    {
+     "cue": "stress",
+     "type": "image",
+     "src": "images/ep20261219r260/western_desert_sahara_desert.jpg",
+     "caption": "Arid rocky desert",
+     "sub": "Egypt-Libya border",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/morocco_africa_flickr_rosino.jpg",
+   "caption": "Erg Chebbi dunes",
+   "sub": "Morocco",
+   "move": "right",
+   "fit": "contain",
+   "date": "MIDDAY FORAGING",
+   "narration": "During cooler hours, predatory lizards patrol the dunes, eating any insect that moves. To stay alive, the ants must wait until the sand is so blisteringly hot that the lizards give up and retreat into burrows.",
+   "shots": [
+    {
+     "cue": "blisteringly",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Mauritania",
+      "Mali"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTHERN SAHARA"
+    },
+    {
+     "cue": "burrows",
+     "type": "image",
+     "src": "images/ep20261219r260/dune_types_in_the_issaouane.jpg",
+     "caption": "Harsh sand sea",
+     "sub": "Central Sahara",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/260_boa_vista.jpg",
+   "caption": "Colony nest entrance",
+   "move": "in",
+   "sub": "Erg Chebbi",
+   "date": "MIDDAY FORAGING",
+   "narration": "Colony scouts actually keep watch at the nest entrance. The second the ant-eating lizards take shelter, the scouts send an alert—and hundreds of silver ants burst outside on a rapid foraging frenzy.",
+   "shots": [
+    {
+     "cue": "hundreds",
+     "type": "image",
+     "src": "images/ep20261219r260/saharan_silver_ants_erg_cheb.jpg",
+     "caption": "Hundreds foraging",
+     "sub": "Erg Chebbi dunes",
+     "move": "right"
+    },
+    {
+     "cue": "frenzy",
+     "type": "image",
+     "src": "images/ep20261219r260/cataglyphis_bicolor_casent01.jpg",
+     "caption": "Cataglyphis worker",
+     "sub": "Profile view",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Thermal Limits",
+   "items": [
+    {
+     "label": "Midday Air",
+     "value": "~47°C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Lethal Maximum",
+     "value": "53.6°C",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MIDDAY FORAGING",
+   "narration": "Their window is razor-thin. If the temperature reaches fifty-three degrees Celsius, their bodies break down and they die. So how do they sprint across boiling dunes without roasting?",
+   "shots": [
+    {
+     "cue": "reaches",
+     "type": "image",
+     "src": "images/ep20261219r260/central_algeria_esa343516.jpg",
+     "caption": "Scorched rocky terrain",
+     "sub": "Central Algeria",
+     "move": "out"
+    },
+    {
+     "cue": "roasting",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_3.jpg",
+     "caption": "Scorching plains",
+     "sub": "Western Sahara",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE METALLIC COAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/western_sahara_desert_4.jpg",
+   "caption": "Reflective silver hairs",
+   "move": "in",
+   "sub": "Specimen view",
+   "date": "BIOLOGICAL ARMOR",
+   "narration": "The secret to surviving the midday glare is sitting right on the ant's back. The top and sides of its body are covered in a dense coat of uniquely shaped hairs.",
+   "shots": [
+    {
+     "cue": "sides",
+     "type": "image",
+     "src": "images/ep20261219r260/cataglyphis_bicolor_casent01.jpg",
+     "caption": "Desert ant morphology",
+     "sub": "Formicinae genus",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "hairs",
+     "type": "image",
+     "src": "images/ep20261219r260/camping_in_the_desert_wester.jpg",
+     "caption": "Silver sheen visible",
+     "move": "in",
+     "sub": "Morocco"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/caravan_in_the_desert.jpg",
+   "caption": "Triangular hair array",
+   "move": "in",
+   "sub": "Microscopic shielding",
+   "date": "BIOLOGICAL ARMOR",
+   "narration": "Each individual hair has a triangular cross-section. This strange geometric structure turns the ant into an optical mirror, reflecting visible and near-infrared light right where solar radiation is at its absolute maximum.",
+   "shots": [
+    {
+     "cue": "mirror",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_4.jpg",
+     "caption": "Intense desert sunlight",
+     "sub": "Western Sahara",
+     "move": "in"
+    },
+    {
+     "cue": "absolute",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Niger"
+     ],
+     "highlight": [
+      "Algeria",
+      "Libya"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CENTRAL SAHARA REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/erg_tiffernine_1411_0777.jpg",
+   "caption": "Sahara sand dunes",
+   "sub": "Erg Tiffernine, Algeria",
+   "move": "out",
+   "date": "BIOLOGICAL ARMOR",
+   "narration": "Wait... it gets stranger. Those same hairs are also highly emissive in the mid-infrared spectrum. That means they act like an antireflection layer, venting internal body heat straight out into the cooler open air.",
+   "shots": [
+    {
+     "cue": "antireflection",
+     "type": "image",
+     "src": "images/ep20261219r260/sahara_06.jpg",
+     "caption": "Radiative cooling coat",
+     "move": "in",
+     "sub": "Microscopic detail"
+    },
+    {
+     "cue": "cooler",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_in_the_evening_li.jpg",
+     "caption": "Open desert surface",
+     "move": "in",
+     "sub": "Taghit dunes"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/structure_erg_occidental_en.jpg",
+   "caption": "Grand Erg Occidental",
+   "sub": "Algerian Sahara",
+   "move": "left",
+   "date": "BIOLOGICAL ARMOR",
+   "narration": "This passive daytime radiative cooling works under the direct, unblocked desert sun. Human engineers are now studying these hairs to design synthetic cooling coatings. But armor alone cannot save this ant from the ground beneath its feet.",
+   "shots": [
+    {
+     "cue": "synthetic",
+     "type": "image",
+     "src": "images/ep20261219r260/cataglyphis_nigra_lateral.jpg",
+     "caption": "Desert ant posture",
+     "sub": "Caesarea, Israel",
+     "move": "out"
+    },
+    {
+     "cue": "beneath",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_landscape.jpg",
+     "caption": "Vast sand sheet",
+     "sub": "Western Sahara",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RUNNING ON FOUR LEGS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Top Land Speeds",
+   "sub": "body lengths per second",
+   "items": [
+    {
+     "label": "Silver Ant",
+     "value": 108.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Tiger Beetle",
+     "value": 170.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Cheetah",
+     "value": 16.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "108 BODY LENGTHS",
+   "narration": "The sand itself can reach sixty degrees Celsius, far hotter than the air. To survive touching it, the Saharan silver ant became the fastest runner in the entire ant world.",
+   "shots": [
+    {
+     "cue": "fastest",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_sunset.jpg",
+     "caption": "World speed record ant",
+     "move": "in",
+     "sub": "Cataglyphis bombycina"
+    },
+    {
+     "cue": "entire",
+     "type": "image",
+     "src": "images/ep20261219r260/caravan_in_the_desert.jpg",
+     "caption": "Endless Sahara terrain",
+     "sub": "Morocco",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Relative Speed Scale",
+   "items": [
+    {
+     "label": "Ant (relative)",
+     "value": "720 km/h",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Human Walking",
+     "value": "~5 km/h",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "108 BODY LENGTHS",
+   "narration": "It clocks eight hundred and fifty-five millimetres per second. That is over three kilometres per hour—nearly the walking pace of an adult human. For its tiny size, that is equal to travelling one hundred and eight times its own body length every single second.",
+   "shots": [
+    {
+     "cue": "walking",
+     "type": "image",
+     "src": "images/ep20261219r260/sahara_06.jpg",
+     "caption": "Footsteps on sand",
+     "sub": "Taghit, Algeria",
+     "move": "in"
+    },
+    {
+     "cue": "single",
+     "type": "image",
+     "src": "images/ep20261219r260/libya_4985_tadrart_acacus_lu.jpg",
+     "caption": "Dune field footprints",
+     "sub": "Western Libya",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Human Scale Equivalent",
+   "items": [
+    {
+     "label": "Human Runner",
+     "value": "200 m/s",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Speed",
+     "value": "720 km/h",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "108 BODY LENGTHS",
+   "narration": "If a six-foot human ran that fast relative to body size, they would be sprinting at about seven hundred and twenty kilometres per hour. Only two other creatures on Earth top that relative pace: a coastal mite and an Australian beetle.",
+   "shots": [
+    {
+     "cue": "pace",
+     "type": "image",
+     "src": "images/ep20261219r260/grand_erg_occidental_and_gra.jpg",
+     "caption": "Vast sand ocean",
+     "sub": "Algerian Sahara",
+     "move": "right"
+    },
+    {
+     "cue": "beetle",
+     "type": "image",
+     "src": "images/ep20261219r260/utah_dunes_landscape_west_de.jpg",
+     "caption": "Ants subduing prey",
+     "move": "in",
+     "sub": "Erg Chebbi dunes"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/cataglyphis_nigra_lateral.jpg",
+   "caption": "Cataglyphis acrobat posture",
+   "sub": "Raised abdomen",
+   "move": "left",
+   "date": "108 BODY LENGTHS",
+   "narration": "To hit that speed, the ant does something bizarre. It lifts its front two legs completely off the ground. It runs on just four legs, using an ultra-high stride frequency so its feet barely graze the burning sand.",
+   "shots": [
+    {
+     "cue": "lifts",
+     "type": "image",
+     "src": "images/ep20261219r260/e_003261_e_maoris_in_north_a.jpg",
+     "caption": "Front limb structure",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Cataglyphis specimen"
+    },
+    {
+     "cue": "burning",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_sunset.jpg",
+     "caption": "Sun-baked sand dunes",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE INTERNAL SOLAR COMPASS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/sahara_07.jpg",
+   "caption": "Wind erasing dune ridges",
+   "sub": "Bechar, Algeria",
+   "move": "in",
+   "date": "SOLAR NAVIGATION",
+   "narration": "Speed is useless if you get lost in the dunes. In the Sahara, wind erases foot tracks within seconds, and there are no bushes or grass landmarks to guide you.",
+   "shots": [
+    {
+     "cue": "erases",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_1.jpg",
+     "caption": "Featureless sand plains",
+     "sub": "Western Sahara",
+     "move": "left"
+    },
+    {
+     "cue": "landmarks",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Libya",
+      "Egypt",
+      "Chad",
+      "Niger",
+      "Sudan"
+     ],
+     "highlight": [
+      "Algeria",
+      "Libya",
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SAHARA BASIN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/1794_boulton_and_anville_wal.jpg",
+   "caption": "Desert ant scout",
+   "move": "in",
+   "sub": "Cataglyphis bicolor",
+   "date": "SOLAR NAVIGATION",
+   "narration": "As each ant searches for dead insects, it runs in an erratic zigzag pattern. Every time it turns, it lifts its head and takes a bearing on the position of the sun, calculating both direction and distance.",
+   "shots": [
+    {
+     "cue": "zigzag",
+     "type": "image",
+     "src": "images/ep20261219r260/dune_types_in_the_issaouane.jpg",
+     "caption": "Dune navigation routes",
+     "sub": "Issaouane sand sea",
+     "move": "in"
+    },
+    {
+     "cue": "sun",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_2.jpg",
+     "caption": "Midday solar bearing",
+     "sub": "Western Sahara",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/ball_python_16271012717.jpg",
+   "caption": "Securing insect corpse",
+   "move": "in",
+   "sub": "Erg Chebbi",
+   "date": "SOLAR NAVIGATION",
+   "narration": "The moment an ant grabs a dead insect, it does not retrace its zigzag steps. Retracing its path would take too long, and heat exhaustion would kill it on the way.",
+   "shots": [
+    {
+     "cue": "steps",
+     "type": "image",
+     "src": "images/ep20261219r260/types_of_mankind_or_ethnolog.jpg",
+     "caption": "Straight path over sand",
+     "move": "in",
+     "sub": "Tadrart Acacus dunes"
+    },
+    {
+     "cue": "exhaustion",
+     "type": "image",
+     "src": "images/ep20261219r260/central_algeria_esa343516.jpg",
+     "caption": "Heat-scorched terrain",
+     "sub": "Algerian desert",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/cycling_near_tarfaya_western.jpg",
+   "caption": "Direct line to nest hole",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Morocco",
+   "date": "SOLAR NAVIGATION",
+   "narration": "Instead, it calculates a direct straight line back to the nest hole. In fact, this navigational trick was so precise that NASA named an award-winning autonomous rover after Cataglyphis.",
+   "shots": [
+    {
+     "cue": "rover",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Israel"
+     ],
+     "highlight": [
+      "Israel",
+      "Morocco",
+      "Algeria"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CATAGLYPHIS RANGE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SHIELD ACTIVATED EARLY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/moonlight_in_the_sahara.jpg",
+   "caption": "Extreme radiant heat",
+   "move": "in",
+   "sub": "Western Sahara",
+   "date": "THE PREDICTIVE SHIEL",
+   "narration": "And this is the part that gets me. Even with reflective silver armor, quadrupedal running, and perfect solar math, an ant rushing into sudden fifty-degree heat should experience instant cellular shock.",
+   "shots": [
+    {
+     "cue": "cellular",
+     "type": "info",
+     "kind": "compare",
+     "title": "Body Limit",
+     "items": [
+      {
+       "label": "Foraging Air",
+       "value": "~47°C",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Critical Maximum",
+       "value": "53.6°C",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Foraging Run Duration",
+   "sub": "minutes per outing",
+   "items": [
+    {
+     "label": "Silver Ant Trip",
+     "value": 10.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Protein Synthesis",
+     "value": 30.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "THE PREDICTIVE SHIEL",
+   "narration": "Most living animals produce protective molecules called heat shock proteins after their bodies get too hot. But synthesizing these proteins takes time—and the ant's entire foraging trip lasts only a few minutes.",
+   "shots": [
+    {
+     "cue": "synthesizing",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3442953.jpg",
+     "caption": "Rapid feeding frenzy",
+     "move": "in",
+     "sub": "Morocco"
+    },
+    {
+     "cue": "trip",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3442954.jpg",
+     "caption": "Nest exit frenzy",
+     "move": "in",
+     "sub": "Erg Chebbi dunes"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/desert_ecology_trail_3443773.jpg",
+   "caption": "Cool nest interior prep",
+   "move": "in",
+   "sub": "Erg Chebbi",
+   "date": "THE PREDICTIVE SHIEL",
+   "narration": "If it waited until it stepped onto the sand to make them, it would be dead before they took effect. So the silver ant does something almost no other animal does: it produces the heat shock proteins inside the cool nest, before leaving.",
+   "shots": [
+    {
+     "cue": "animal",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3442957.jpg",
+     "caption": "Anticipatory protein armor",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Microscopic adaptation"
+    },
+    {
+     "cue": "leaving",
+     "type": "image",
+     "src": "images/ep20261219r260/western_desert_sahara_desert.jpg",
+     "caption": "Burning surface landscape",
+     "sub": "Egypt-Libya border",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Thermal Ceiling",
+   "items": [
+    {
+     "label": "Air Temperature",
+     "value": "~47°C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Thermal Max",
+     "value": "53.6°C",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "THE PREDICTIVE SHIEL",
+   "narration": "It arms its cells in anticipation of heat shock before taking a single step outside. Its critical thermal maximum is fifty-three point six degrees Celsius, making it one of the most heat-resistant creatures known to science.",
+   "shots": [
+    {
+     "cue": "degrees",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3442959.jpg",
+     "caption": "Heat-adapted physiology",
+     "move": "in",
+     "sub": "Cataglyphis genus"
+    },
+    {
+     "cue": "science",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_in_the_evening_li.jpg",
+     "caption": "Sahara dunes at rest",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/morocco_africa_flickr_rosino.jpg",
+   "caption": "Sunlit dunes of Erg Chebbi",
+   "sub": "Morocco",
+   "move": "in",
+   "fit": "contain",
+   "date": "THE PREDICTIVE SHIEL",
+   "narration": "If you had just ten minutes to grab food in sixty-degree heat, would you risk the sprint? Tell me in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3443778.jpg",
+     "caption": "Endless desert sands",
+     "move": "in",
+     "sub": "Sahara, Morocco"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Sudan"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria",
+      "Libya",
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE GREAT SAHARA"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TRICKING THE SUN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/camping_in_the_desert_wester.jpg",
+   "caption": "Desert field trials",
+   "sub": "Western Sahara",
+   "move": "right",
+   "date": "FIELD EXPERIMENT",
+   "narration": "To prove these ants were navigating strictly by the sun, researchers set up an ingenious desert experiment. They fitted individual ants with tiny shields that blocked their direct view of the sky, then pointed a mirror at them.",
+   "shots": [
+    {
+     "cue": "sky",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_3.jpg",
+     "caption": "Unshaded desert sky",
+     "sub": "Western Sahara",
+     "move": "in"
+    },
+    {
+     "cue": "mirror",
+     "type": "info",
+     "kind": "compare",
+     "title": "Compass Input",
+     "items": [
+      {
+       "label": "Direct Sky",
+       "value": "True Sun",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Mirror Reflection",
+       "value": "Shifted Sun",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Morocco",
+    "Mauritania",
+    "Mali"
+   ],
+   "highlight": [
+    "Morocco",
+    "Algeria"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NAVIGATION TRIAL SITE",
+   "date": "FIELD EXPERIMENT",
+   "narration": "The mirror shifted the apparent position of the sun. When the ant turned to sprint back toward its burrow, it did not head for home. It dashed off in the wrong direction, displaced by the exact angle of the mirror.",
+   "shots": [
+    {
+     "cue": "direction",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3443779.jpg",
+     "caption": "Sun trajectory on sand",
+     "move": "in",
+     "sub": "Erg Chebbi dunes"
+    },
+    {
+     "cue": "exact",
+     "type": "info",
+     "kind": "compare",
+     "title": "Heading Deviation",
+     "items": [
+      {
+       "label": "Mirror Angle Shift",
+       "value": "X Degrees",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Ant Run Displacement",
+       "value": "X Degrees",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/structure_erg_occidental_en.jpg",
+   "caption": "Dune ridge formations",
+   "sub": "Grand Erg Occidental",
+   "move": "left",
+   "date": "FIELD EXPERIMENT",
+   "narration": "The ant had calculated its outbound journey by taking sun bearings every few seconds while counting every step. Shifting the sun by thirty degrees shifted its entire return route by thirty degrees. Its internal computer worked with mechanical precision.",
+   "shots": [
+    {
+     "cue": "seconds",
+     "type": "info",
+     "kind": "bars",
+     "title": "Outbound Journey",
+     "sub": "navigation data points",
+     "items": [
+      {
+       "label": "Sun Sightings",
+       "value": 15.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Minutes Out",
+       "value": 15.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "mechanical",
+     "type": "image",
+     "src": "images/ep20261219r260/cycling_near_tarfaya_western.jpg",
+     "caption": "Vast desert crossing",
+     "sub": "Tarfaya region",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/western_sahara_landscape.jpg",
+   "caption": "Windblown sand plains",
+   "sub": "Western Sahara",
+   "move": "in",
+   "date": "FIELD EXPERIMENT",
+   "narration": "At the same time, researchers noticed another odd trick. While sprinting across sand dunes, Cataglyphis workers tilt their abdomen straight up into a vertical position. Like acrobats, this posture improves their agility and balance across burning ridges.",
+   "shots": [
+    {
+     "cue": "cataglyphis",
+     "type": "image",
+     "src": "images/ep20261219r260/grand_erg_occidental_and_gra.jpg",
+     "caption": "Vast sand ocean",
+     "sub": "Algerian Sahara",
+     "move": "left"
+    },
+    {
+     "cue": "acrobats",
+     "type": "info",
+     "kind": "compare",
+     "title": "Gait and Balance",
+     "items": [
+      {
+       "label": "Abdomen Posture",
+       "value": "Vertical",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Active Legs",
+       "value": "Quadrupedal",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MASTERING THE FURNACE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/erg_tiffernine_1411_0777.jpg",
+   "caption": "Pastel sand dunes",
+   "sub": "Erg Tiffernine, Algeria",
+   "move": "right",
+   "date": "DESERT EVOLUTION",
+   "narration": "So why did this tiny creature evolve to live on the absolute brink of death? The answer comes down to escaping competition. By tolerating midday sand that kills all other insects, the silver ant claimed a desert niche entirely for itself.",
+   "shots": [
+    {
+     "cue": "escaping",
+     "type": "info",
+     "kind": "compare",
+     "title": "Predation Threat",
+     "items": [
+      {
+       "label": "Cooler Hours",
+       "value": "Lizard Patrol",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Midday Window",
+       "value": "Zero Predators",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "entirely",
+     "type": "image",
+     "src": "images/ep20261219r260/260_boa_vista.jpg",
+     "caption": "Scorched desert plateau",
+     "sub": "Hamada terrain",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Libya",
+    "Egypt",
+    "Israel",
+    "Greece",
+    "Turkey"
+   ],
+   "highlight": [
+    "Morocco",
+    "Algeria",
+    "Israel",
+    "Spain",
+    "Greece"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CATAGLYPHIS RANGE",
+   "date": "DESERT EVOLUTION",
+   "narration": "Five different Cataglyphis species dominate the Sahara, with relatives stretching across Israel, southern Spain, Greece, and Central Asia. They turned the hottest hours of the day into an exclusive buffet, scavenged without a single predator in sight.",
+   "shots": [
+    {
+     "cue": "dominate",
+     "type": "info",
+     "kind": "bars",
+     "title": "Regional Species",
+     "sub": "known Cataglyphis species",
+     "items": [
+      {
+       "label": "Sahara Desert",
+       "value": 5.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Israel",
+       "value": 5.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "predator",
+     "type": "image",
+     "src": "images/ep20261219r260/utah_dunes_landscape_west_de.jpg",
+     "caption": "Dunes at sunset",
+     "move": "out",
+     "sub": "Erg Chebbi, Morocco"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Survival Limits",
+   "items": [
+    {
+     "label": "Sand Heat",
+     "value": "~60°C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Thermal Ceiling",
+     "value": "53.6°C",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "DESERT EVOLUTION",
+   "narration": "No other known animal survives by anticipating cellular damage before stepping into the heat, nor reflects solar light with triangular hairs. From pre-made heat shock proteins to running on four legs, every millimetre of its body is tuned to cheat death.",
+   "shots": [
+    {
+     "cue": "damage",
+     "type": "image",
+     "src": "images/ep20261219r260/e_003261_e_maoris_in_north_a.jpg",
+     "caption": "Scorched dunes",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Western Sahara"
+    },
+    {
+     "cue": "legs",
+     "type": "info",
+     "kind": "bars",
+     "title": "Running Gait",
+     "sub": "functional limbs",
+     "items": [
+      {
+       "label": "Standard Insects",
+       "value": 6.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Silver Ant Sprint",
+       "value": 4.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/moonlight_in_the_sahara.jpg",
+   "caption": "Dunes under open night",
+   "sub": "Sahara, Morocco",
+   "move": "in",
+   "date": "DESERT EVOLUTION",
+   "narration": "Would you rather have built-in silver armor to beat extreme heat, or a built-in solar compass to never get lost? Let me know what you think down below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "armor",
+     "type": "image",
+     "src": "images/ep20261219r260/1794_boulton_and_anville_wal.jpg",
+     "caption": "Endless open desert",
+     "move": "out",
+     "sub": "Western Sahara"
+    },
+    {
+     "cue": "lost",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Egypt"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria",
+      "Libya",
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE GREAT SAHARA"
+    }
+   ]
+  }
+ ]
+}

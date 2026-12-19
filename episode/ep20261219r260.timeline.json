@@ -1,0 +1,7180 @@
+{
+ "title": "Why Does This Tiny Ant RUN on 60°C Sand?",
+ "captions": true,
+ "guide": false,
+ "thumbnail": null,
+ "episode": "ep20261219r260",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/western_sahara_desert_1.jpg",
+   "caption": "Midday Sahara desert",
+   "sub": "North Africa",
+   "move": "in",
+   "date": "SAHARA DESERT",
+   "narration": "At midday in the Sahara Desert, the ground turns into an open-air furnace that kills almost anything that touches it. I'm Maya, welcome to Polo—and this creature honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Morocco",
+      "Mauritania",
+      "Mali",
+      "Niger",
+      "Libya",
+      "Egypt"
+     ],
+     "highlight": [
+      "Algeria",
+      "Libya",
+      "Egypt"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE SAHARA DESERT"
+    },
+    {
+     "cue": "creature",
+     "type": "image",
+     "src": "images/ep20261219r260/cataglyphis_bombycinus_casen.jpg",
+     "caption": "Cataglyphis bombycina",
+     "sub": "Specimen casent0102114",
+     "move": "out",
+     "old": true
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-0.mp3",
+   "words": [
+    {
+     "w": "At",
+     "start": 0.01,
+     "end": 0.16
+    },
+    {
+     "w": "midday",
+     "start": 0.16,
+     "end": 0.535
+    },
+    {
+     "w": "in",
+     "start": 0.535,
+     "end": 0.623
+    },
+    {
+     "w": "the",
+     "start": 0.623,
+     "end": 0.71
+    },
+    {
+     "w": "Sahara",
+     "start": 0.71,
+     "end": 1.11
+    },
+    {
+     "w": "Desert,",
+     "start": 1.11,
+     "end": 1.71
+    },
+    {
+     "w": "the",
+     "start": 1.71,
+     "end": 1.81
+    },
+    {
+     "w": "ground",
+     "start": 1.81,
+     "end": 2.16
+    },
+    {
+     "w": "turns",
+     "start": 2.16,
+     "end": 2.473
+    },
+    {
+     "w": "into",
+     "start": 2.473,
+     "end": 2.673
+    },
+    {
+     "w": "an",
+     "start": 2.673,
+     "end": 2.798
+    },
+    {
+     "w": "open-air",
+     "start": 2.798,
+     "end": 3.26
+    },
+    {
+     "w": "furnace",
+     "start": 3.26,
+     "end": 3.635
+    },
+    {
+     "w": "that",
+     "start": 3.635,
+     "end": 3.785
+    },
+    {
+     "w": "kills",
+     "start": 3.785,
+     "end": 4.135
+    },
+    {
+     "w": "almost",
+     "start": 4.135,
+     "end": 4.535
+    },
+    {
+     "w": "anything",
+     "start": 4.535,
+     "end": 4.935
+    },
+    {
+     "w": "that",
+     "start": 4.935,
+     "end": 5.085
+    },
+    {
+     "w": "touches",
+     "start": 5.085,
+     "end": 5.435
+    },
+    {
+     "w": "it.",
+     "start": 5.435,
+     "end": 6.06
+    },
+    {
+     "w": "I'm",
+     "start": 6.06,
+     "end": 6.235
+    },
+    {
+     "w": "Maya,",
+     "start": 6.235,
+     "end": 6.785
+    },
+    {
+     "w": "welcome",
+     "start": 6.785,
+     "end": 7.16
+    },
+    {
+     "w": "to",
+     "start": 7.16,
+     "end": 7.26
+    },
+    {
+     "w": "Polo—and",
+     "start": 7.26,
+     "end": 8.098
+    },
+    {
+     "w": "this",
+     "start": 8.098,
+     "end": 8.26
+    },
+    {
+     "w": "creature",
+     "start": 8.26,
+     "end": 8.673
+    },
+    {
+     "w": "honestly",
+     "start": 8.673,
+     "end": 9.135
+    },
+    {
+     "w": "blew",
+     "start": 9.135,
+     "end": 9.36
+    },
+    {
+     "w": "my",
+     "start": 9.36,
+     "end": 9.51
+    },
+    {
+     "w": "mind.",
+     "start": 9.51,
+     "end": 10.21
+    }
+   ],
+   "duration": 10.12
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/sahara_07.jpg",
+   "caption": "Windblown Sahara dunes",
+   "sub": "Taghit, Algeria",
+   "move": "right",
+   "date": "SAHARA DESERT",
+   "narration": "Every resident predator—from sand lizards to desert birds—flees into deep shade or burrows underground to avoid being baked alive. But right when the heat peaks around forty-seven degrees Celsius, something strange emerges.",
+   "shots": [
+    {
+     "cue": "degrees",
+     "type": "info",
+     "kind": "compare",
+     "title": "Midday Air Temp",
+     "items": [
+      {
+       "label": "Predator Retreat",
+       "value": "~45°C",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Midday Peak",
+       "value": "~47°C",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "emerges",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_silver_ant_nest.jpg",
+     "caption": "Silver ant nest entrance",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-1.mp3",
+   "words": [
+    {
+     "w": "Every",
+     "start": 0.028,
+     "end": 0.328
+    },
+    {
+     "w": "resident",
+     "start": 0.328,
+     "end": 0.728
+    },
+    {
+     "w": "predator—from",
+     "start": 0.728,
+     "end": 1.591
+    },
+    {
+     "w": "sand",
+     "start": 1.591,
+     "end": 1.903
+    },
+    {
+     "w": "lizards",
+     "start": 1.903,
+     "end": 2.303
+    },
+    {
+     "w": "to",
+     "start": 2.303,
+     "end": 2.428
+    },
+    {
+     "w": "desert",
+     "start": 2.428,
+     "end": 2.778
+    },
+    {
+     "w": "birds—flees",
+     "start": 2.778,
+     "end": 3.816
+    },
+    {
+     "w": "into",
+     "start": 3.816,
+     "end": 4.041
+    },
+    {
+     "w": "deep",
+     "start": 4.041,
+     "end": 4.316
+    },
+    {
+     "w": "shade",
+     "start": 4.316,
+     "end": 4.703
+    },
+    {
+     "w": "or",
+     "start": 4.703,
+     "end": 4.853
+    },
+    {
+     "w": "burrows",
+     "start": 4.853,
+     "end": 5.303
+    },
+    {
+     "w": "underground",
+     "start": 5.303,
+     "end": 5.878
+    },
+    {
+     "w": "to",
+     "start": 5.878,
+     "end": 6.028
+    },
+    {
+     "w": "avoid",
+     "start": 6.028,
+     "end": 6.403
+    },
+    {
+     "w": "being",
+     "start": 6.403,
+     "end": 6.653
+    },
+    {
+     "w": "baked",
+     "start": 6.653,
+     "end": 6.903
+    },
+    {
+     "w": "alive.",
+     "start": 6.903,
+     "end": 7.778
+    },
+    {
+     "w": "But",
+     "start": 7.778,
+     "end": 7.941
+    },
+    {
+     "w": "right",
+     "start": 7.941,
+     "end": 8.166
+    },
+    {
+     "w": "when",
+     "start": 8.166,
+     "end": 8.291
+    },
+    {
+     "w": "the",
+     "start": 8.291,
+     "end": 8.378
+    },
+    {
+     "w": "heat",
+     "start": 8.378,
+     "end": 8.603
+    },
+    {
+     "w": "peaks",
+     "start": 8.603,
+     "end": 8.866
+    },
+    {
+     "w": "around",
+     "start": 8.866,
+     "end": 9.216
+    },
+    {
+     "w": "forty-seven",
+     "start": 9.216,
+     "end": 9.828
+    },
+    {
+     "w": "degrees",
+     "start": 9.828,
+     "end": 10.153
+    },
+    {
+     "w": "Celsius,",
+     "start": 10.153,
+     "end": 10.978
+    },
+    {
+     "w": "something",
+     "start": 10.978,
+     "end": 11.303
+    },
+    {
+     "w": "strange",
+     "start": 11.303,
+     "end": 11.728
+    },
+    {
+     "w": "emerges.",
+     "start": 11.728,
+     "end": 12.578
+    }
+   ],
+   "duration": 12.517
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/saharan_silver_ants_erg_cheb.jpg",
+   "caption": "Saharan silver ants",
+   "sub": "Erg Chebbi dunes",
+   "move": "out",
+   "date": "SAHARA DESERT",
+   "narration": "A tiny, metallic creature dashes out into the inferno. This is Cataglyphis bombycina, the Saharan silver ant. And it only has about ten minutes before the heat kills it too.",
+   "shots": [
+    {
+     "cue": "silver",
+     "type": "image",
+     "src": "images/ep20261219r260/cataglyphis_bombycinus_casen.jpg",
+     "caption": "Metallic hair coat",
+     "sub": "Specimen profile",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "minutes",
+     "type": "info",
+     "kind": "bars",
+     "title": "Daily Above-Ground Time",
+     "sub": "minutes per day",
+     "items": [
+      {
+       "label": "Silver Ant",
+       "value": 10.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Max Limit",
+       "value": 60.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-2.mp3",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.028,
+     "end": 0.116
+    },
+    {
+     "w": "tiny,",
+     "start": 0.116,
+     "end": 0.603
+    },
+    {
+     "w": "metallic",
+     "start": 0.603,
+     "end": 1.103
+    },
+    {
+     "w": "creature",
+     "start": 1.103,
+     "end": 1.516
+    },
+    {
+     "w": "dashes",
+     "start": 1.516,
+     "end": 1.878
+    },
+    {
+     "w": "out",
+     "start": 1.878,
+     "end": 2.066
+    },
+    {
+     "w": "into",
+     "start": 2.066,
+     "end": 2.241
+    },
+    {
+     "w": "the",
+     "start": 2.241,
+     "end": 2.353
+    },
+    {
+     "w": "inferno.",
+     "start": 2.353,
+     "end": 3.291
+    },
+    {
+     "w": "This",
+     "start": 3.291,
+     "end": 3.553
+    },
+    {
+     "w": "is",
+     "start": 3.553,
+     "end": 3.703
+    },
+    {
+     "w": "Cataglyphis",
+     "start": 3.703,
+     "end": 4.303
+    },
+    {
+     "w": "bombycina,",
+     "start": 4.303,
+     "end": 5.078
+    },
+    {
+     "w": "the",
+     "start": 5.078,
+     "end": 5.178
+    },
+    {
+     "w": "Saharan",
+     "start": 5.178,
+     "end": 5.716
+    },
+    {
+     "w": "silver",
+     "start": 5.716,
+     "end": 6.103
+    },
+    {
+     "w": "ant.",
+     "start": 6.103,
+     "end": 6.716
+    },
+    {
+     "w": "And",
+     "start": 6.716,
+     "end": 6.841
+    },
+    {
+     "w": "it",
+     "start": 6.841,
+     "end": 6.916
+    },
+    {
+     "w": "only",
+     "start": 6.916,
+     "end": 7.203
+    },
+    {
+     "w": "has",
+     "start": 7.203,
+     "end": 7.366
+    },
+    {
+     "w": "about",
+     "start": 7.366,
+     "end": 7.641
+    },
+    {
+     "w": "ten",
+     "start": 7.641,
+     "end": 7.903
+    },
+    {
+     "w": "minutes",
+     "start": 7.903,
+     "end": 8.228
+    },
+    {
+     "w": "before",
+     "start": 8.228,
+     "end": 8.491
+    },
+    {
+     "w": "the",
+     "start": 8.491,
+     "end": 8.578
+    },
+    {
+     "w": "heat",
+     "start": 8.578,
+     "end": 8.803
+    },
+    {
+     "w": "kills",
+     "start": 8.803,
+     "end": 9.078
+    },
+    {
+     "w": "it",
+     "start": 9.078,
+     "end": 9.203
+    },
+    {
+     "w": "too.",
+     "start": 9.203,
+     "end": 9.803
+    }
+   ],
+   "duration": 9.684
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/saharan_silver_ants_capturin.jpg",
+   "caption": "Scavenging a dead beetle",
+   "sub": "Erg Chebbi",
+   "move": "left",
+   "date": "SAHARA DESERT",
+   "narration": "Why would an ant risk certain death during the most brutal part of the day? Because the desert is full of fresh food—if you are fast enough to beat the sun.",
+   "shots": [
+    {
+     "cue": "fresh",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_silver_ant_nest.jpg",
+     "caption": "Ants devouring tick",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "out"
+    },
+    {
+     "cue": "sun",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_2.jpg",
+     "caption": "Blazing desert sun",
+     "sub": "Western Sahara",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-3.mp3",
+   "words": [
+    {
+     "w": "Why",
+     "start": 0.013,
+     "end": 0.213
+    },
+    {
+     "w": "would",
+     "start": 0.213,
+     "end": 0.326
+    },
+    {
+     "w": "an",
+     "start": 0.326,
+     "end": 0.451
+    },
+    {
+     "w": "ant",
+     "start": 0.451,
+     "end": 0.713
+    },
+    {
+     "w": "risk",
+     "start": 0.713,
+     "end": 1.001
+    },
+    {
+     "w": "certain",
+     "start": 1.001,
+     "end": 1.288
+    },
+    {
+     "w": "death",
+     "start": 1.288,
+     "end": 1.776
+    },
+    {
+     "w": "during",
+     "start": 1.776,
+     "end": 1.976
+    },
+    {
+     "w": "the",
+     "start": 1.976,
+     "end": 2.051
+    },
+    {
+     "w": "most",
+     "start": 2.051,
+     "end": 2.313
+    },
+    {
+     "w": "brutal",
+     "start": 2.313,
+     "end": 2.663
+    },
+    {
+     "w": "part",
+     "start": 2.663,
+     "end": 2.876
+    },
+    {
+     "w": "of",
+     "start": 2.876,
+     "end": 2.951
+    },
+    {
+     "w": "the",
+     "start": 2.951,
+     "end": 3.038
+    },
+    {
+     "w": "day?",
+     "start": 3.038,
+     "end": 3.688
+    },
+    {
+     "w": "Because",
+     "start": 3.616,
+     "end": 3.916
+    },
+    {
+     "w": "the",
+     "start": 3.916,
+     "end": 4.016
+    },
+    {
+     "w": "desert",
+     "start": 4.016,
+     "end": 4.416
+    },
+    {
+     "w": "is",
+     "start": 4.416,
+     "end": 4.603
+    },
+    {
+     "w": "full",
+     "start": 4.603,
+     "end": 4.828
+    },
+    {
+     "w": "of",
+     "start": 4.828,
+     "end": 4.953
+    },
+    {
+     "w": "fresh",
+     "start": 4.953,
+     "end": 5.241
+    },
+    {
+     "w": "food—if",
+     "start": 5.241,
+     "end": 5.928
+    },
+    {
+     "w": "you",
+     "start": 5.928,
+     "end": 6.003
+    },
+    {
+     "w": "are",
+     "start": 6.003,
+     "end": 6.091
+    },
+    {
+     "w": "fast",
+     "start": 6.091,
+     "end": 6.378
+    },
+    {
+     "w": "enough",
+     "start": 6.378,
+     "end": 6.616
+    },
+    {
+     "w": "to",
+     "start": 6.616,
+     "end": 6.716
+    },
+    {
+     "w": "beat",
+     "start": 6.716,
+     "end": 6.903
+    },
+    {
+     "w": "the",
+     "start": 6.903,
+     "end": 6.991
+    },
+    {
+     "w": "sun.",
+     "start": 6.991,
+     "end": 7.616
+    }
+   ],
+   "duration": 7.535
+  },
+  {
+   "type": "title",
+   "text": "THE SCAVENGER'S JACKPOT",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/saharan_silver_ants_capturin.jpg",
+   "caption": "Harvesting heat victims",
+   "sub": "Sahara dunes",
+   "move": "in",
+   "date": "MIDDAY FORAGING",
+   "narration": "The silver ant does not hunt live prey. Instead, it scours the open sand for insects that suffered heat stress and dropped dead under the blazing sun.",
+   "shots": [
+    {
+     "cue": "sand",
+     "type": "image",
+     "src": "images/ep20261219r260/libya_4985_tadrart_acacus_lu.jpg",
+     "caption": "Sand tracks in Tadrart Acacus",
+     "sub": "Western Libya",
+     "move": "left"
+    },
+    {
+     "cue": "stress",
+     "type": "image",
+     "src": "images/ep20261219r260/western_desert_sahara_desert.jpg",
+     "caption": "Arid rocky desert",
+     "sub": "Egypt-Libya border",
+     "move": "out"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-5.mp3",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.026,
+     "end": 0.138
+    },
+    {
+     "w": "silver",
+     "start": 0.138,
+     "end": 0.501
+    },
+    {
+     "w": "ant",
+     "start": 0.501,
+     "end": 0.776
+    },
+    {
+     "w": "does",
+     "start": 0.776,
+     "end": 0.951
+    },
+    {
+     "w": "not",
+     "start": 0.951,
+     "end": 1.151
+    },
+    {
+     "w": "hunt",
+     "start": 1.151,
+     "end": 1.326
+    },
+    {
+     "w": "live",
+     "start": 1.326,
+     "end": 1.576
+    },
+    {
+     "w": "prey.",
+     "start": 1.576,
+     "end": 2.276
+    },
+    {
+     "w": "Instead,",
+     "start": 2.276,
+     "end": 3.051
+    },
+    {
+     "w": "it",
+     "start": 3.051,
+     "end": 3.176
+    },
+    {
+     "w": "scours",
+     "start": 3.176,
+     "end": 3.563
+    },
+    {
+     "w": "the",
+     "start": 3.563,
+     "end": 3.676
+    },
+    {
+     "w": "open",
+     "start": 3.676,
+     "end": 4.001
+    },
+    {
+     "w": "sand",
+     "start": 4.001,
+     "end": 4.301
+    },
+    {
+     "w": "for",
+     "start": 4.301,
+     "end": 4.426
+    },
+    {
+     "w": "insects",
+     "start": 4.426,
+     "end": 4.901
+    },
+    {
+     "w": "that",
+     "start": 4.901,
+     "end": 5.026
+    },
+    {
+     "w": "suffered",
+     "start": 5.026,
+     "end": 5.376
+    },
+    {
+     "w": "heat",
+     "start": 5.376,
+     "end": 5.576
+    },
+    {
+     "w": "stress",
+     "start": 5.576,
+     "end": 6.163
+    },
+    {
+     "w": "and",
+     "start": 6.163,
+     "end": 6.301
+    },
+    {
+     "w": "dropped",
+     "start": 6.301,
+     "end": 6.651
+    },
+    {
+     "w": "dead",
+     "start": 6.651,
+     "end": 6.926
+    },
+    {
+     "w": "under",
+     "start": 6.926,
+     "end": 7.113
+    },
+    {
+     "w": "the",
+     "start": 7.113,
+     "end": 7.201
+    },
+    {
+     "w": "blazing",
+     "start": 7.201,
+     "end": 7.576
+    },
+    {
+     "w": "sun.",
+     "start": 7.576,
+     "end": 8.201
+    }
+   ],
+   "duration": 8.095
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/morocco_africa_flickr_rosino.jpg",
+   "caption": "Erg Chebbi dunes",
+   "sub": "Morocco",
+   "move": "right",
+   "fit": "contain",
+   "date": "MIDDAY FORAGING",
+   "narration": "During cooler hours, predatory lizards patrol the dunes, eating any insect that moves. To stay alive, the ants must wait until the sand is so blisteringly hot that the lizards give up and retreat into burrows.",
+   "shots": [
+    {
+     "cue": "blisteringly",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Mauritania",
+      "Mali"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTHERN SAHARA"
+    },
+    {
+     "cue": "burrows",
+     "type": "image",
+     "src": "images/ep20261219r260/dune_types_in_the_issaouane.jpg",
+     "caption": "Harsh sand sea",
+     "sub": "Central Sahara",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-6.mp3",
+   "words": [
+    {
+     "w": "During",
+     "start": 0.03,
+     "end": 0.28
+    },
+    {
+     "w": "cooler",
+     "start": 0.28,
+     "end": 0.605
+    },
+    {
+     "w": "hours,",
+     "start": 0.605,
+     "end": 1.13
+    },
+    {
+     "w": "predatory",
+     "start": 1.13,
+     "end": 1.655
+    },
+    {
+     "w": "lizards",
+     "start": 1.655,
+     "end": 2.055
+    },
+    {
+     "w": "patrol",
+     "start": 2.055,
+     "end": 2.418
+    },
+    {
+     "w": "the",
+     "start": 2.418,
+     "end": 2.505
+    },
+    {
+     "w": "dunes,",
+     "start": 2.505,
+     "end": 3.18
+    },
+    {
+     "w": "eating",
+     "start": 3.18,
+     "end": 3.48
+    },
+    {
+     "w": "any",
+     "start": 3.48,
+     "end": 3.68
+    },
+    {
+     "w": "insect",
+     "start": 3.68,
+     "end": 4.043
+    },
+    {
+     "w": "that",
+     "start": 4.043,
+     "end": 4.205
+    },
+    {
+     "w": "moves.",
+     "start": 4.205,
+     "end": 5.08
+    },
+    {
+     "w": "To",
+     "start": 5.08,
+     "end": 5.205
+    },
+    {
+     "w": "stay",
+     "start": 5.205,
+     "end": 5.43
+    },
+    {
+     "w": "alive,",
+     "start": 5.43,
+     "end": 6.005
+    },
+    {
+     "w": "the",
+     "start": 6.005,
+     "end": 6.168
+    },
+    {
+     "w": "ants",
+     "start": 6.168,
+     "end": 6.505
+    },
+    {
+     "w": "must",
+     "start": 6.505,
+     "end": 6.755
+    },
+    {
+     "w": "wait",
+     "start": 6.755,
+     "end": 7.018
+    },
+    {
+     "w": "until",
+     "start": 7.018,
+     "end": 7.243
+    },
+    {
+     "w": "the",
+     "start": 7.243,
+     "end": 7.343
+    },
+    {
+     "w": "sand",
+     "start": 7.343,
+     "end": 7.668
+    },
+    {
+     "w": "is",
+     "start": 7.668,
+     "end": 7.83
+    },
+    {
+     "w": "so",
+     "start": 7.83,
+     "end": 8.118
+    },
+    {
+     "w": "blisteringly",
+     "start": 8.118,
+     "end": 8.68
+    },
+    {
+     "w": "hot",
+     "start": 8.68,
+     "end": 9.168
+    },
+    {
+     "w": "that",
+     "start": 9.168,
+     "end": 9.293
+    },
+    {
+     "w": "the",
+     "start": 9.293,
+     "end": 9.38
+    },
+    {
+     "w": "lizards",
+     "start": 9.38,
+     "end": 9.78
+    },
+    {
+     "w": "give",
+     "start": 9.78,
+     "end": 9.968
+    },
+    {
+     "w": "up",
+     "start": 9.968,
+     "end": 10.155
+    },
+    {
+     "w": "and",
+     "start": 10.155,
+     "end": 10.28
+    },
+    {
+     "w": "retreat",
+     "start": 10.28,
+     "end": 10.693
+    },
+    {
+     "w": "into",
+     "start": 10.693,
+     "end": 10.905
+    },
+    {
+     "w": "burrows.",
+     "start": 10.905,
+     "end": 11.705
+    }
+   ],
+   "duration": 11.621
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/260_boa_vista.jpg",
+   "caption": "Colony nest entrance",
+   "move": "in",
+   "sub": "Erg Chebbi",
+   "date": "MIDDAY FORAGING",
+   "narration": "Colony scouts actually keep watch at the nest entrance. The second the ant-eating lizards take shelter, the scouts send an alert—and hundreds of silver ants burst outside on a rapid foraging frenzy.",
+   "shots": [
+    {
+     "cue": "hundreds",
+     "type": "image",
+     "src": "images/ep20261219r260/saharan_silver_ants_erg_cheb.jpg",
+     "caption": "Hundreds foraging",
+     "sub": "Erg Chebbi dunes",
+     "move": "right"
+    },
+    {
+     "cue": "frenzy",
+     "type": "image",
+     "src": "images/ep20261219r260/cataglyphis_bicolor_casent01.jpg",
+     "caption": "Cataglyphis worker",
+     "sub": "Profile view",
+     "move": "in",
+     "old": true
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-7.mp3",
+   "words": [
+    {
+     "w": "Colony",
+     "start": 0.031,
+     "end": 0.406
+    },
+    {
+     "w": "scouts",
+     "start": 0.406,
+     "end": 0.819
+    },
+    {
+     "w": "actually",
+     "start": 0.819,
+     "end": 1.231
+    },
+    {
+     "w": "keep",
+     "start": 1.231,
+     "end": 1.468
+    },
+    {
+     "w": "watch",
+     "start": 1.468,
+     "end": 1.768
+    },
+    {
+     "w": "at",
+     "start": 1.768,
+     "end": 1.844
+    },
+    {
+     "w": "the",
+     "start": 1.844,
+     "end": 1.931
+    },
+    {
+     "w": "nest",
+     "start": 1.931,
+     "end": 2.168
+    },
+    {
+     "w": "entrance.",
+     "start": 2.168,
+     "end": 3.031
+    },
+    {
+     "w": "The",
+     "start": 3.031,
+     "end": 3.168
+    },
+    {
+     "w": "second",
+     "start": 3.168,
+     "end": 3.518
+    },
+    {
+     "w": "the",
+     "start": 3.518,
+     "end": 3.631
+    },
+    {
+     "w": "ant-eating",
+     "start": 3.631,
+     "end": 4.106
+    },
+    {
+     "w": "lizards",
+     "start": 4.106,
+     "end": 4.506
+    },
+    {
+     "w": "take",
+     "start": 4.506,
+     "end": 4.731
+    },
+    {
+     "w": "shelter,",
+     "start": 4.731,
+     "end": 5.406
+    },
+    {
+     "w": "the",
+     "start": 5.406,
+     "end": 5.506
+    },
+    {
+     "w": "scouts",
+     "start": 5.506,
+     "end": 5.856
+    },
+    {
+     "w": "send",
+     "start": 5.856,
+     "end": 6.094
+    },
+    {
+     "w": "an",
+     "start": 6.094,
+     "end": 6.181
+    },
+    {
+     "w": "alert—and",
+     "start": 6.181,
+     "end": 6.981
+    },
+    {
+     "w": "hundreds",
+     "start": 6.981,
+     "end": 7.418
+    },
+    {
+     "w": "of",
+     "start": 7.418,
+     "end": 7.544
+    },
+    {
+     "w": "silver",
+     "start": 7.544,
+     "end": 7.906
+    },
+    {
+     "w": "ants",
+     "start": 7.906,
+     "end": 8.194
+    },
+    {
+     "w": "burst",
+     "start": 8.194,
+     "end": 8.481
+    },
+    {
+     "w": "outside",
+     "start": 8.481,
+     "end": 8.968
+    },
+    {
+     "w": "on",
+     "start": 8.968,
+     "end": 9.069
+    },
+    {
+     "w": "a",
+     "start": 9.069,
+     "end": 9.156
+    },
+    {
+     "w": "rapid",
+     "start": 9.156,
+     "end": 9.544
+    },
+    {
+     "w": "foraging",
+     "start": 9.544,
+     "end": 9.981
+    },
+    {
+     "w": "frenzy.",
+     "start": 9.981,
+     "end": 10.806
+    }
+   ],
+   "duration": 10.684
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Thermal Limits",
+   "items": [
+    {
+     "label": "Midday Air",
+     "value": "~47°C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Lethal Maximum",
+     "value": "53.6°C",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MIDDAY FORAGING",
+   "narration": "Their window is razor-thin. If the temperature reaches fifty-three degrees Celsius, their bodies break down and they die. So how do they sprint across boiling dunes without roasting?",
+   "shots": [
+    {
+     "cue": "reaches",
+     "type": "image",
+     "src": "images/ep20261219r260/central_algeria_esa343516.jpg",
+     "caption": "Scorched rocky terrain",
+     "sub": "Central Algeria",
+     "move": "out"
+    },
+    {
+     "cue": "roasting",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_3.jpg",
+     "caption": "Scorching plains",
+     "sub": "Western Sahara",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-8.mp3",
+   "words": [
+    {
+     "w": "Their",
+     "start": 0.006,
+     "end": 0.219
+    },
+    {
+     "w": "window",
+     "start": 0.219,
+     "end": 0.694
+    },
+    {
+     "w": "is",
+     "start": 0.694,
+     "end": 0.881
+    },
+    {
+     "w": "razor-thin.",
+     "start": 0.881,
+     "end": 1.831
+    },
+    {
+     "w": "If",
+     "start": 1.831,
+     "end": 1.969
+    },
+    {
+     "w": "the",
+     "start": 1.969,
+     "end": 2.056
+    },
+    {
+     "w": "temperature",
+     "start": 2.056,
+     "end": 2.506
+    },
+    {
+     "w": "reaches",
+     "start": 2.506,
+     "end": 2.869
+    },
+    {
+     "w": "fifty-three",
+     "start": 2.869,
+     "end": 3.369
+    },
+    {
+     "w": "degrees",
+     "start": 3.369,
+     "end": 3.681
+    },
+    {
+     "w": "Celsius,",
+     "start": 3.681,
+     "end": 4.456
+    },
+    {
+     "w": "their",
+     "start": 4.456,
+     "end": 4.606
+    },
+    {
+     "w": "bodies",
+     "start": 4.606,
+     "end": 5.031
+    },
+    {
+     "w": "break",
+     "start": 5.031,
+     "end": 5.281
+    },
+    {
+     "w": "down",
+     "start": 5.281,
+     "end": 5.694
+    },
+    {
+     "w": "and",
+     "start": 5.694,
+     "end": 5.819
+    },
+    {
+     "w": "they",
+     "start": 5.819,
+     "end": 5.956
+    },
+    {
+     "w": "die.",
+     "start": 5.956,
+     "end": 6.669
+    },
+    {
+     "w": "So",
+     "start": 6.669,
+     "end": 6.856
+    },
+    {
+     "w": "how",
+     "start": 6.856,
+     "end": 7.031
+    },
+    {
+     "w": "do",
+     "start": 7.031,
+     "end": 7.144
+    },
+    {
+     "w": "they",
+     "start": 7.144,
+     "end": 7.281
+    },
+    {
+     "w": "sprint",
+     "start": 7.281,
+     "end": 7.544
+    },
+    {
+     "w": "across",
+     "start": 7.544,
+     "end": 7.881
+    },
+    {
+     "w": "boiling",
+     "start": 7.881,
+     "end": 8.281
+    },
+    {
+     "w": "dunes",
+     "start": 8.281,
+     "end": 8.619
+    },
+    {
+     "w": "without",
+     "start": 8.619,
+     "end": 8.856
+    },
+    {
+     "w": "roasting?",
+     "start": 8.856,
+     "end": 9.631
+    }
+   ],
+   "duration": 9.541
+  },
+  {
+   "type": "title",
+   "text": "THE METALLIC COAT",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/western_sahara_desert_4.jpg",
+   "caption": "Reflective silver hairs",
+   "move": "in",
+   "sub": "Specimen view",
+   "date": "BIOLOGICAL ARMOR",
+   "narration": "The secret to surviving the midday glare is sitting right on the ant's back. The top and sides of its body are covered in a dense coat of uniquely shaped hairs.",
+   "shots": [
+    {
+     "cue": "sides",
+     "type": "image",
+     "src": "images/ep20261219r260/cataglyphis_bicolor_casent01.jpg",
+     "caption": "Desert ant morphology",
+     "sub": "Formicinae genus",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "hairs",
+     "type": "image",
+     "src": "images/ep20261219r260/camping_in_the_desert_wester.jpg",
+     "caption": "Silver sheen visible",
+     "move": "in",
+     "sub": "Morocco"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-10.mp3",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.011,
+     "end": 0.123
+    },
+    {
+     "w": "secret",
+     "start": 0.123,
+     "end": 0.486
+    },
+    {
+     "w": "to",
+     "start": 0.486,
+     "end": 0.611
+    },
+    {
+     "w": "surviving",
+     "start": 0.611,
+     "end": 1.098
+    },
+    {
+     "w": "the",
+     "start": 1.098,
+     "end": 1.186
+    },
+    {
+     "w": "midday",
+     "start": 1.186,
+     "end": 1.536
+    },
+    {
+     "w": "glare",
+     "start": 1.536,
+     "end": 2.073
+    },
+    {
+     "w": "is",
+     "start": 2.073,
+     "end": 2.223
+    },
+    {
+     "w": "sitting",
+     "start": 2.223,
+     "end": 2.523
+    },
+    {
+     "w": "right",
+     "start": 2.523,
+     "end": 2.773
+    },
+    {
+     "w": "on",
+     "start": 2.773,
+     "end": 2.873
+    },
+    {
+     "w": "the",
+     "start": 2.873,
+     "end": 2.961
+    },
+    {
+     "w": "ant's",
+     "start": 2.961,
+     "end": 3.211
+    },
+    {
+     "w": "back.",
+     "start": 3.211,
+     "end": 3.936
+    },
+    {
+     "w": "The",
+     "start": 3.936,
+     "end": 4.036
+    },
+    {
+     "w": "top",
+     "start": 4.036,
+     "end": 4.336
+    },
+    {
+     "w": "and",
+     "start": 4.336,
+     "end": 4.461
+    },
+    {
+     "w": "sides",
+     "start": 4.461,
+     "end": 4.773
+    },
+    {
+     "w": "of",
+     "start": 4.773,
+     "end": 4.848
+    },
+    {
+     "w": "its",
+     "start": 4.848,
+     "end": 4.961
+    },
+    {
+     "w": "body",
+     "start": 4.961,
+     "end": 5.261
+    },
+    {
+     "w": "are",
+     "start": 5.261,
+     "end": 5.361
+    },
+    {
+     "w": "covered",
+     "start": 5.361,
+     "end": 5.823
+    },
+    {
+     "w": "in",
+     "start": 5.823,
+     "end": 5.923
+    },
+    {
+     "w": "a",
+     "start": 5.923,
+     "end": 6.023
+    },
+    {
+     "w": "dense",
+     "start": 6.023,
+     "end": 6.361
+    },
+    {
+     "w": "coat",
+     "start": 6.361,
+     "end": 6.686
+    },
+    {
+     "w": "of",
+     "start": 6.686,
+     "end": 6.786
+    },
+    {
+     "w": "uniquely",
+     "start": 6.786,
+     "end": 7.248
+    },
+    {
+     "w": "shaped",
+     "start": 7.248,
+     "end": 7.536
+    },
+    {
+     "w": "hairs.",
+     "start": 7.536,
+     "end": 8.236
+    }
+   ],
+   "duration": 8.175
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/caravan_in_the_desert.jpg",
+   "caption": "Triangular hair array",
+   "move": "in",
+   "sub": "Microscopic shielding",
+   "date": "BIOLOGICAL ARMOR",
+   "narration": "Each individual hair has a triangular cross-section. This strange geometric structure turns the ant into an optical mirror, reflecting visible and near-infrared light right where solar radiation is at its absolute maximum.",
+   "shots": [
+    {
+     "cue": "mirror",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_4.jpg",
+     "caption": "Intense desert sunlight",
+     "sub": "Western Sahara",
+     "move": "in"
+    },
+    {
+     "cue": "absolute",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Niger"
+     ],
+     "highlight": [
+      "Algeria",
+      "Libya"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CENTRAL SAHARA REGION"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-11.mp3",
+   "words": [
+    {
+     "w": "Each",
+     "start": 0.027,
+     "end": 0.227
+    },
+    {
+     "w": "individual",
+     "start": 0.227,
+     "end": 0.752
+    },
+    {
+     "w": "hair",
+     "start": 0.752,
+     "end": 1.052
+    },
+    {
+     "w": "has",
+     "start": 1.052,
+     "end": 1.215
+    },
+    {
+     "w": "a",
+     "start": 1.215,
+     "end": 1.277
+    },
+    {
+     "w": "triangular",
+     "start": 1.277,
+     "end": 1.927
+    },
+    {
+     "w": "cross-section.",
+     "start": 1.927,
+     "end": 3.065
+    },
+    {
+     "w": "This",
+     "start": 3.065,
+     "end": 3.315
+    },
+    {
+     "w": "strange",
+     "start": 3.315,
+     "end": 3.815
+    },
+    {
+     "w": "geometric",
+     "start": 3.815,
+     "end": 4.377
+    },
+    {
+     "w": "structure",
+     "start": 4.377,
+     "end": 5.052
+    },
+    {
+     "w": "turns",
+     "start": 5.052,
+     "end": 5.365
+    },
+    {
+     "w": "the",
+     "start": 5.365,
+     "end": 5.477
+    },
+    {
+     "w": "ant",
+     "start": 5.477,
+     "end": 5.777
+    },
+    {
+     "w": "into",
+     "start": 5.777,
+     "end": 5.99
+    },
+    {
+     "w": "an",
+     "start": 5.99,
+     "end": 6.115
+    },
+    {
+     "w": "optical",
+     "start": 6.115,
+     "end": 6.552
+    },
+    {
+     "w": "mirror,",
+     "start": 6.552,
+     "end": 7.202
+    },
+    {
+     "w": "reflecting",
+     "start": 7.202,
+     "end": 7.74
+    },
+    {
+     "w": "visible",
+     "start": 7.74,
+     "end": 8.24
+    },
+    {
+     "w": "and",
+     "start": 8.24,
+     "end": 8.415
+    },
+    {
+     "w": "near-infrared",
+     "start": 8.415,
+     "end": 9.077
+    },
+    {
+     "w": "light",
+     "start": 9.077,
+     "end": 9.302
+    },
+    {
+     "w": "right",
+     "start": 9.302,
+     "end": 9.79
+    },
+    {
+     "w": "where",
+     "start": 9.79,
+     "end": 9.99
+    },
+    {
+     "w": "solar",
+     "start": 9.99,
+     "end": 10.352
+    },
+    {
+     "w": "radiation",
+     "start": 10.352,
+     "end": 10.94
+    },
+    {
+     "w": "is",
+     "start": 10.94,
+     "end": 11.315
+    },
+    {
+     "w": "at",
+     "start": 11.315,
+     "end": 11.415
+    },
+    {
+     "w": "its",
+     "start": 11.415,
+     "end": 11.565
+    },
+    {
+     "w": "absolute",
+     "start": 11.565,
+     "end": 12.052
+    },
+    {
+     "w": "maximum.",
+     "start": 12.052,
+     "end": 12.877
+    }
+   ],
+   "duration": 12.756
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/erg_tiffernine_1411_0777.jpg",
+   "caption": "Sahara sand dunes",
+   "sub": "Erg Tiffernine, Algeria",
+   "move": "out",
+   "date": "BIOLOGICAL ARMOR",
+   "narration": "Wait... it gets stranger. Those same hairs are also highly emissive in the mid-infrared spectrum. That means they act like an antireflection layer, venting internal body heat straight out into the cooler open air.",
+   "shots": [
+    {
+     "cue": "antireflection",
+     "type": "image",
+     "src": "images/ep20261219r260/sahara_06.jpg",
+     "caption": "Radiative cooling coat",
+     "move": "in",
+     "sub": "Microscopic detail"
+    },
+    {
+     "cue": "cooler",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_in_the_evening_li.jpg",
+     "caption": "Open desert surface",
+     "move": "in",
+     "sub": "Taghit dunes"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-12.mp3",
+   "words": [
+    {
+     "w": "Wait...",
+     "start": 0.058,
+     "end": 0.783
+    },
+    {
+     "w": "it",
+     "start": 0.969,
+     "end": 1.07
+    },
+    {
+     "w": "gets",
+     "start": 1.07,
+     "end": 1.294
+    },
+    {
+     "w": "stranger.",
+     "start": 1.294,
+     "end": 2.157
+    },
+    {
+     "w": "Those",
+     "start": 2.157,
+     "end": 2.37
+    },
+    {
+     "w": "same",
+     "start": 2.37,
+     "end": 2.644
+    },
+    {
+     "w": "hairs",
+     "start": 2.644,
+     "end": 2.97
+    },
+    {
+     "w": "are",
+     "start": 2.97,
+     "end": 3.069
+    },
+    {
+     "w": "also",
+     "start": 3.069,
+     "end": 3.432
+    },
+    {
+     "w": "highly",
+     "start": 3.432,
+     "end": 3.77
+    },
+    {
+     "w": "emissive",
+     "start": 3.77,
+     "end": 4.17
+    },
+    {
+     "w": "in",
+     "start": 4.17,
+     "end": 4.257
+    },
+    {
+     "w": "the",
+     "start": 4.257,
+     "end": 4.344
+    },
+    {
+     "w": "mid-infrared",
+     "start": 4.344,
+     "end": 4.97
+    },
+    {
+     "w": "spectrum.",
+     "start": 4.97,
+     "end": 5.882
+    },
+    {
+     "w": "That",
+     "start": 5.882,
+     "end": 6.119
+    },
+    {
+     "w": "means",
+     "start": 6.119,
+     "end": 6.382
+    },
+    {
+     "w": "they",
+     "start": 6.382,
+     "end": 6.532
+    },
+    {
+     "w": "act",
+     "start": 6.532,
+     "end": 6.82
+    },
+    {
+     "w": "like",
+     "start": 6.82,
+     "end": 6.982
+    },
+    {
+     "w": "an",
+     "start": 6.982,
+     "end": 7.07
+    },
+    {
+     "w": "antireflection",
+     "start": 7.07,
+     "end": 7.794
+    },
+    {
+     "w": "layer,",
+     "start": 7.794,
+     "end": 8.382
+    },
+    {
+     "w": "venting",
+     "start": 8.382,
+     "end": 8.744
+    },
+    {
+     "w": "internal",
+     "start": 8.744,
+     "end": 9.195
+    },
+    {
+     "w": "body",
+     "start": 9.195,
+     "end": 9.47
+    },
+    {
+     "w": "heat",
+     "start": 9.47,
+     "end": 9.844
+    },
+    {
+     "w": "straight",
+     "start": 9.844,
+     "end": 10.157
+    },
+    {
+     "w": "out",
+     "start": 10.157,
+     "end": 10.307
+    },
+    {
+     "w": "into",
+     "start": 10.307,
+     "end": 10.482
+    },
+    {
+     "w": "the",
+     "start": 10.482,
+     "end": 10.57
+    },
+    {
+     "w": "cooler",
+     "start": 10.57,
+     "end": 10.92
+    },
+    {
+     "w": "open",
+     "start": 10.92,
+     "end": 11.22
+    },
+    {
+     "w": "air.",
+     "start": 11.22,
+     "end": 11.82
+    }
+   ],
+   "duration": 11.695
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/structure_erg_occidental_en.jpg",
+   "caption": "Grand Erg Occidental",
+   "sub": "Algerian Sahara",
+   "move": "left",
+   "date": "BIOLOGICAL ARMOR",
+   "narration": "This passive daytime radiative cooling works under the direct, unblocked desert sun. Human engineers are now studying these hairs to design synthetic cooling coatings. But armor alone cannot save this ant from the ground beneath its feet.",
+   "shots": [
+    {
+     "cue": "synthetic",
+     "type": "image",
+     "src": "images/ep20261219r260/cataglyphis_nigra_lateral.jpg",
+     "caption": "Desert ant posture",
+     "sub": "Caesarea, Israel",
+     "move": "out"
+    },
+    {
+     "cue": "beneath",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_landscape.jpg",
+     "caption": "Vast sand sheet",
+     "sub": "Western Sahara",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-13.mp3",
+   "words": [
+    {
+     "w": "This",
+     "start": 0.01,
+     "end": 0.185
+    },
+    {
+     "w": "passive",
+     "start": 0.185,
+     "end": 0.585
+    },
+    {
+     "w": "daytime",
+     "start": 0.585,
+     "end": 1.01
+    },
+    {
+     "w": "radiative",
+     "start": 1.01,
+     "end": 1.51
+    },
+    {
+     "w": "cooling",
+     "start": 1.51,
+     "end": 2.035
+    },
+    {
+     "w": "works",
+     "start": 2.035,
+     "end": 2.322
+    },
+    {
+     "w": "under",
+     "start": 2.322,
+     "end": 2.497
+    },
+    {
+     "w": "the",
+     "start": 2.497,
+     "end": 2.585
+    },
+    {
+     "w": "direct,",
+     "start": 2.585,
+     "end": 3.235
+    },
+    {
+     "w": "unblocked",
+     "start": 3.235,
+     "end": 3.797
+    },
+    {
+     "w": "desert",
+     "start": 3.797,
+     "end": 4.16
+    },
+    {
+     "w": "sun.",
+     "start": 4.16,
+     "end": 4.897
+    },
+    {
+     "w": "Human",
+     "start": 4.897,
+     "end": 5.222
+    },
+    {
+     "w": "engineers",
+     "start": 5.222,
+     "end": 5.735
+    },
+    {
+     "w": "are",
+     "start": 5.735,
+     "end": 5.835
+    },
+    {
+     "w": "now",
+     "start": 5.835,
+     "end": 6.035
+    },
+    {
+     "w": "studying",
+     "start": 6.035,
+     "end": 6.397
+    },
+    {
+     "w": "these",
+     "start": 6.397,
+     "end": 6.585
+    },
+    {
+     "w": "hairs",
+     "start": 6.585,
+     "end": 7.085
+    },
+    {
+     "w": "to",
+     "start": 7.085,
+     "end": 7.185
+    },
+    {
+     "w": "design",
+     "start": 7.185,
+     "end": 7.585
+    },
+    {
+     "w": "synthetic",
+     "start": 7.585,
+     "end": 8.085
+    },
+    {
+     "w": "cooling",
+     "start": 8.085,
+     "end": 8.41
+    },
+    {
+     "w": "coatings.",
+     "start": 8.41,
+     "end": 9.235
+    },
+    {
+     "w": "But",
+     "start": 9.235,
+     "end": 9.385
+    },
+    {
+     "w": "armor",
+     "start": 9.385,
+     "end": 9.71
+    },
+    {
+     "w": "alone",
+     "start": 9.71,
+     "end": 10.197
+    },
+    {
+     "w": "cannot",
+     "start": 10.197,
+     "end": 10.597
+    },
+    {
+     "w": "save",
+     "start": 10.597,
+     "end": 10.847
+    },
+    {
+     "w": "this",
+     "start": 10.847,
+     "end": 11.01
+    },
+    {
+     "w": "ant",
+     "start": 11.01,
+     "end": 11.26
+    },
+    {
+     "w": "from",
+     "start": 11.26,
+     "end": 11.397
+    },
+    {
+     "w": "the",
+     "start": 11.397,
+     "end": 11.485
+    },
+    {
+     "w": "ground",
+     "start": 11.485,
+     "end": 11.86
+    },
+    {
+     "w": "beneath",
+     "start": 11.86,
+     "end": 12.122
+    },
+    {
+     "w": "its",
+     "start": 12.122,
+     "end": 12.31
+    },
+    {
+     "w": "feet.",
+     "start": 12.31,
+     "end": 12.91
+    }
+   ],
+   "duration": 12.743
+  },
+  {
+   "type": "title",
+   "text": "RUNNING ON FOUR LEGS",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Top Land Speeds",
+   "sub": "body lengths per second",
+   "items": [
+    {
+     "label": "Silver Ant",
+     "value": 108.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Tiger Beetle",
+     "value": 170.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Cheetah",
+     "value": 16.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "108 BODY LENGTHS",
+   "narration": "The sand itself can reach sixty degrees Celsius, far hotter than the air. To survive touching it, the Saharan silver ant became the fastest runner in the entire ant world.",
+   "shots": [
+    {
+     "cue": "fastest",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_sunset.jpg",
+     "caption": "World speed record ant",
+     "move": "in",
+     "sub": "Cataglyphis bombycina"
+    },
+    {
+     "cue": "entire",
+     "type": "image",
+     "src": "images/ep20261219r260/caravan_in_the_desert.jpg",
+     "caption": "Endless Sahara terrain",
+     "sub": "Morocco",
+     "move": "out"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-15.mp3",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.014,
+     "end": 0.089
+    },
+    {
+     "w": "sand",
+     "start": 0.089,
+     "end": 0.327
+    },
+    {
+     "w": "itself",
+     "start": 0.327,
+     "end": 0.714
+    },
+    {
+     "w": "can",
+     "start": 0.714,
+     "end": 0.839
+    },
+    {
+     "w": "reach",
+     "start": 0.839,
+     "end": 1.102
+    },
+    {
+     "w": "sixty",
+     "start": 1.102,
+     "end": 1.452
+    },
+    {
+     "w": "degrees",
+     "start": 1.452,
+     "end": 1.764
+    },
+    {
+     "w": "Celsius,",
+     "start": 1.764,
+     "end": 2.577
+    },
+    {
+     "w": "far",
+     "start": 2.577,
+     "end": 2.839
+    },
+    {
+     "w": "hotter",
+     "start": 2.839,
+     "end": 3.189
+    },
+    {
+     "w": "than",
+     "start": 3.189,
+     "end": 3.302
+    },
+    {
+     "w": "the",
+     "start": 3.302,
+     "end": 3.414
+    },
+    {
+     "w": "air.",
+     "start": 3.414,
+     "end": 4.139
+    },
+    {
+     "w": "To",
+     "start": 4.139,
+     "end": 4.264
+    },
+    {
+     "w": "survive",
+     "start": 4.264,
+     "end": 4.739
+    },
+    {
+     "w": "touching",
+     "start": 4.739,
+     "end": 5.064
+    },
+    {
+     "w": "it,",
+     "start": 5.064,
+     "end": 5.439
+    },
+    {
+     "w": "the",
+     "start": 5.439,
+     "end": 5.539
+    },
+    {
+     "w": "Saharan",
+     "start": 5.539,
+     "end": 6.027
+    },
+    {
+     "w": "silver",
+     "start": 6.027,
+     "end": 6.414
+    },
+    {
+     "w": "ant",
+     "start": 6.414,
+     "end": 6.639
+    },
+    {
+     "w": "became",
+     "start": 6.639,
+     "end": 6.927
+    },
+    {
+     "w": "the",
+     "start": 6.927,
+     "end": 7.027
+    },
+    {
+     "w": "fastest",
+     "start": 7.027,
+     "end": 7.514
+    },
+    {
+     "w": "runner",
+     "start": 7.514,
+     "end": 7.864
+    },
+    {
+     "w": "in",
+     "start": 7.864,
+     "end": 7.952
+    },
+    {
+     "w": "the",
+     "start": 7.952,
+     "end": 8.039
+    },
+    {
+     "w": "entire",
+     "start": 8.039,
+     "end": 8.489
+    },
+    {
+     "w": "ant",
+     "start": 8.489,
+     "end": 8.664
+    },
+    {
+     "w": "world.",
+     "start": 8.664,
+     "end": 9.314
+    }
+   ],
+   "duration": 9.236
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Relative Speed Scale",
+   "items": [
+    {
+     "label": "Ant (relative)",
+     "value": "720 km/h",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Human Walking",
+     "value": "~5 km/h",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "108 BODY LENGTHS",
+   "narration": "It clocks eight hundred and fifty-five millimetres per second. That is over three kilometres per hour—nearly the walking pace of an adult human. For its tiny size, that is equal to travelling one hundred and eight times its own body length every single second.",
+   "shots": [
+    {
+     "cue": "walking",
+     "type": "image",
+     "src": "images/ep20261219r260/sahara_06.jpg",
+     "caption": "Footsteps on sand",
+     "sub": "Taghit, Algeria",
+     "move": "in"
+    },
+    {
+     "cue": "single",
+     "type": "image",
+     "src": "images/ep20261219r260/libya_4985_tadrart_acacus_lu.jpg",
+     "caption": "Dune field footprints",
+     "sub": "Western Libya",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-16.mp3",
+   "words": [
+    {
+     "w": "It",
+     "start": 0.006,
+     "end": 0.131
+    },
+    {
+     "w": "clocks",
+     "start": 0.131,
+     "end": 0.494
+    },
+    {
+     "w": "eight",
+     "start": 0.494,
+     "end": 0.706
+    },
+    {
+     "w": "hundred",
+     "start": 0.706,
+     "end": 1.106
+    },
+    {
+     "w": "and",
+     "start": 1.106,
+     "end": 1.231
+    },
+    {
+     "w": "fifty-five",
+     "start": 1.231,
+     "end": 1.781
+    },
+    {
+     "w": "millimetres",
+     "start": 1.781,
+     "end": 2.331
+    },
+    {
+     "w": "per",
+     "start": 2.331,
+     "end": 2.456
+    },
+    {
+     "w": "second.",
+     "start": 2.456,
+     "end": 3.244
+    },
+    {
+     "w": "That",
+     "start": 3.244,
+     "end": 3.419
+    },
+    {
+     "w": "is",
+     "start": 3.419,
+     "end": 3.519
+    },
+    {
+     "w": "over",
+     "start": 3.519,
+     "end": 3.781
+    },
+    {
+     "w": "three",
+     "start": 3.781,
+     "end": 4.031
+    },
+    {
+     "w": "kilometres",
+     "start": 4.031,
+     "end": 4.581
+    },
+    {
+     "w": "per",
+     "start": 4.581,
+     "end": 4.731
+    },
+    {
+     "w": "hour—nearly",
+     "start": 4.731,
+     "end": 5.656
+    },
+    {
+     "w": "the",
+     "start": 5.656,
+     "end": 5.781
+    },
+    {
+     "w": "walking",
+     "start": 5.781,
+     "end": 6.131
+    },
+    {
+     "w": "pace",
+     "start": 6.131,
+     "end": 6.456
+    },
+    {
+     "w": "of",
+     "start": 6.456,
+     "end": 6.544
+    },
+    {
+     "w": "an",
+     "start": 6.544,
+     "end": 6.631
+    },
+    {
+     "w": "adult",
+     "start": 6.631,
+     "end": 6.981
+    },
+    {
+     "w": "human.",
+     "start": 6.981,
+     "end": 7.806
+    },
+    {
+     "w": "For",
+     "start": 7.806,
+     "end": 7.944
+    },
+    {
+     "w": "its",
+     "start": 7.944,
+     "end": 8.106
+    },
+    {
+     "w": "tiny",
+     "start": 8.106,
+     "end": 8.431
+    },
+    {
+     "w": "size,",
+     "start": 8.431,
+     "end": 9.081
+    },
+    {
+     "w": "that",
+     "start": 9.081,
+     "end": 9.256
+    },
+    {
+     "w": "is",
+     "start": 9.256,
+     "end": 9.406
+    },
+    {
+     "w": "equal",
+     "start": 9.406,
+     "end": 9.706
+    },
+    {
+     "w": "to",
+     "start": 9.706,
+     "end": 9.806
+    },
+    {
+     "w": "travelling",
+     "start": 9.806,
+     "end": 10.256
+    },
+    {
+     "w": "one",
+     "start": 10.256,
+     "end": 10.481
+    },
+    {
+     "w": "hundred",
+     "start": 10.481,
+     "end": 10.794
+    },
+    {
+     "w": "and",
+     "start": 10.794,
+     "end": 10.906
+    },
+    {
+     "w": "eight",
+     "start": 10.906,
+     "end": 11.106
+    },
+    {
+     "w": "times",
+     "start": 11.106,
+     "end": 11.481
+    },
+    {
+     "w": "its",
+     "start": 11.481,
+     "end": 11.669
+    },
+    {
+     "w": "own",
+     "start": 11.669,
+     "end": 11.931
+    },
+    {
+     "w": "body",
+     "start": 11.931,
+     "end": 12.206
+    },
+    {
+     "w": "length",
+     "start": 12.206,
+     "end": 12.544
+    },
+    {
+     "w": "every",
+     "start": 12.544,
+     "end": 12.869
+    },
+    {
+     "w": "single",
+     "start": 12.869,
+     "end": 13.206
+    },
+    {
+     "w": "second.",
+     "start": 13.206,
+     "end": 13.931
+    }
+   ],
+   "duration": 13.841
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Human Scale Equivalent",
+   "items": [
+    {
+     "label": "Human Runner",
+     "value": "200 m/s",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Speed",
+     "value": "720 km/h",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "108 BODY LENGTHS",
+   "narration": "If a six-foot human ran that fast relative to body size, they would be sprinting at about seven hundred and twenty kilometres per hour. Only two other creatures on Earth top that relative pace: a coastal mite and an Australian beetle.",
+   "shots": [
+    {
+     "cue": "pace",
+     "type": "image",
+     "src": "images/ep20261219r260/grand_erg_occidental_and_gra.jpg",
+     "caption": "Vast sand ocean",
+     "sub": "Algerian Sahara",
+     "move": "right"
+    },
+    {
+     "cue": "beetle",
+     "type": "image",
+     "src": "images/ep20261219r260/utah_dunes_landscape_west_de.jpg",
+     "caption": "Ants subduing prey",
+     "move": "in",
+     "sub": "Erg Chebbi dunes"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-17.mp3",
+   "words": [
+    {
+     "w": "If",
+     "start": 0.013,
+     "end": 0.125
+    },
+    {
+     "w": "a",
+     "start": 0.125,
+     "end": 0.225
+    },
+    {
+     "w": "six-foot",
+     "start": 0.225,
+     "end": 0.613
+    },
+    {
+     "w": "human",
+     "start": 0.613,
+     "end": 0.988
+    },
+    {
+     "w": "ran",
+     "start": 0.988,
+     "end": 1.238
+    },
+    {
+     "w": "that",
+     "start": 1.238,
+     "end": 1.438
+    },
+    {
+     "w": "fast",
+     "start": 1.438,
+     "end": 1.788
+    },
+    {
+     "w": "relative",
+     "start": 1.788,
+     "end": 2.213
+    },
+    {
+     "w": "to",
+     "start": 2.213,
+     "end": 2.313
+    },
+    {
+     "w": "body",
+     "start": 2.313,
+     "end": 2.613
+    },
+    {
+     "w": "size,",
+     "start": 2.613,
+     "end": 3.288
+    },
+    {
+     "w": "they",
+     "start": 3.288,
+     "end": 3.425
+    },
+    {
+     "w": "would",
+     "start": 3.425,
+     "end": 3.525
+    },
+    {
+     "w": "be",
+     "start": 3.525,
+     "end": 3.65
+    },
+    {
+     "w": "sprinting",
+     "start": 3.65,
+     "end": 4.088
+    },
+    {
+     "w": "at",
+     "start": 4.088,
+     "end": 4.175
+    },
+    {
+     "w": "about",
+     "start": 4.175,
+     "end": 4.45
+    },
+    {
+     "w": "seven",
+     "start": 4.45,
+     "end": 4.813
+    },
+    {
+     "w": "hundred",
+     "start": 4.813,
+     "end": 5.163
+    },
+    {
+     "w": "and",
+     "start": 5.163,
+     "end": 5.288
+    },
+    {
+     "w": "twenty",
+     "start": 5.288,
+     "end": 5.588
+    },
+    {
+     "w": "kilometres",
+     "start": 5.588,
+     "end": 6.138
+    },
+    {
+     "w": "per",
+     "start": 6.138,
+     "end": 6.288
+    },
+    {
+     "w": "hour.",
+     "start": 6.288,
+     "end": 7.063
+    },
+    {
+     "w": "Only",
+     "start": 7.063,
+     "end": 7.4
+    },
+    {
+     "w": "two",
+     "start": 7.4,
+     "end": 7.613
+    },
+    {
+     "w": "other",
+     "start": 7.613,
+     "end": 7.838
+    },
+    {
+     "w": "creatures",
+     "start": 7.838,
+     "end": 8.25
+    },
+    {
+     "w": "on",
+     "start": 8.25,
+     "end": 8.388
+    },
+    {
+     "w": "Earth",
+     "start": 8.388,
+     "end": 8.663
+    },
+    {
+     "w": "top",
+     "start": 8.663,
+     "end": 8.938
+    },
+    {
+     "w": "that",
+     "start": 8.938,
+     "end": 9.113
+    },
+    {
+     "w": "relative",
+     "start": 9.113,
+     "end": 9.538
+    },
+    {
+     "w": "pace:",
+     "start": 9.538,
+     "end": 10.288
+    },
+    {
+     "w": "a",
+     "start": 10.288,
+     "end": 10.388
+    },
+    {
+     "w": "coastal",
+     "start": 10.388,
+     "end": 10.788
+    },
+    {
+     "w": "mite",
+     "start": 10.788,
+     "end": 11.225
+    },
+    {
+     "w": "and",
+     "start": 11.225,
+     "end": 11.35
+    },
+    {
+     "w": "an",
+     "start": 11.35,
+     "end": 11.45
+    },
+    {
+     "w": "Australian",
+     "start": 11.45,
+     "end": 11.988
+    },
+    {
+     "w": "beetle.",
+     "start": 11.988,
+     "end": 12.663
+    }
+   ],
+   "duration": 12.536
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/cataglyphis_nigra_lateral.jpg",
+   "caption": "Cataglyphis acrobat posture",
+   "sub": "Raised abdomen",
+   "move": "left",
+   "date": "108 BODY LENGTHS",
+   "narration": "To hit that speed, the ant does something bizarre. It lifts its front two legs completely off the ground. It runs on just four legs, using an ultra-high stride frequency so its feet barely graze the burning sand.",
+   "shots": [
+    {
+     "cue": "lifts",
+     "type": "image",
+     "src": "images/ep20261219r260/e_003261_e_maoris_in_north_a.jpg",
+     "caption": "Front limb structure",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Cataglyphis specimen"
+    },
+    {
+     "cue": "burning",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_sunset.jpg",
+     "caption": "Sun-baked sand dunes",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-18.mp3",
+   "words": [
+    {
+     "w": "To",
+     "start": 0.048,
+     "end": 0.148
+    },
+    {
+     "w": "hit",
+     "start": 0.148,
+     "end": 0.323
+    },
+    {
+     "w": "that",
+     "start": 0.323,
+     "end": 0.523
+    },
+    {
+     "w": "speed,",
+     "start": 0.523,
+     "end": 1.123
+    },
+    {
+     "w": "the",
+     "start": 1.123,
+     "end": 1.286
+    },
+    {
+     "w": "ant",
+     "start": 1.286,
+     "end": 1.548
+    },
+    {
+     "w": "does",
+     "start": 1.548,
+     "end": 1.723
+    },
+    {
+     "w": "something",
+     "start": 1.723,
+     "end": 1.986
+    },
+    {
+     "w": "bizarre.",
+     "start": 1.986,
+     "end": 2.798
+    },
+    {
+     "w": "It",
+     "start": 2.798,
+     "end": 2.948
+    },
+    {
+     "w": "lifts",
+     "start": 2.948,
+     "end": 3.236
+    },
+    {
+     "w": "its",
+     "start": 3.236,
+     "end": 3.398
+    },
+    {
+     "w": "front",
+     "start": 3.398,
+     "end": 3.686
+    },
+    {
+     "w": "two",
+     "start": 3.686,
+     "end": 3.898
+    },
+    {
+     "w": "legs",
+     "start": 3.898,
+     "end": 4.198
+    },
+    {
+     "w": "completely",
+     "start": 4.198,
+     "end": 4.723
+    },
+    {
+     "w": "off",
+     "start": 4.723,
+     "end": 4.911
+    },
+    {
+     "w": "the",
+     "start": 4.911,
+     "end": 4.998
+    },
+    {
+     "w": "ground.",
+     "start": 4.998,
+     "end": 5.798
+    },
+    {
+     "w": "It",
+     "start": 5.798,
+     "end": 5.961
+    },
+    {
+     "w": "runs",
+     "start": 5.961,
+     "end": 6.286
+    },
+    {
+     "w": "on",
+     "start": 6.286,
+     "end": 6.423
+    },
+    {
+     "w": "just",
+     "start": 6.423,
+     "end": 6.673
+    },
+    {
+     "w": "four",
+     "start": 6.673,
+     "end": 6.898
+    },
+    {
+     "w": "legs,",
+     "start": 6.898,
+     "end": 7.498
+    },
+    {
+     "w": "using",
+     "start": 7.498,
+     "end": 7.786
+    },
+    {
+     "w": "an",
+     "start": 7.786,
+     "end": 7.911
+    },
+    {
+     "w": "ultra-high",
+     "start": 7.911,
+     "end": 8.423
+    },
+    {
+     "w": "stride",
+     "start": 8.423,
+     "end": 8.748
+    },
+    {
+     "w": "frequency",
+     "start": 8.748,
+     "end": 9.411
+    },
+    {
+     "w": "so",
+     "start": 9.411,
+     "end": 9.561
+    },
+    {
+     "w": "its",
+     "start": 9.561,
+     "end": 9.723
+    },
+    {
+     "w": "feet",
+     "start": 9.723,
+     "end": 9.948
+    },
+    {
+     "w": "barely",
+     "start": 9.948,
+     "end": 10.273
+    },
+    {
+     "w": "graze",
+     "start": 10.273,
+     "end": 10.586
+    },
+    {
+     "w": "the",
+     "start": 10.586,
+     "end": 10.673
+    },
+    {
+     "w": "burning",
+     "start": 10.673,
+     "end": 11.023
+    },
+    {
+     "w": "sand.",
+     "start": 11.023,
+     "end": 11.673
+    }
+   ],
+   "duration": 11.601
+  },
+  {
+   "type": "title",
+   "text": "THE INTERNAL SOLAR COMPASS",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/sahara_07.jpg",
+   "caption": "Wind erasing dune ridges",
+   "sub": "Bechar, Algeria",
+   "move": "in",
+   "date": "SOLAR NAVIGATION",
+   "narration": "Speed is useless if you get lost in the dunes. In the Sahara, wind erases foot tracks within seconds, and there are no bushes or grass landmarks to guide you.",
+   "shots": [
+    {
+     "cue": "erases",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_1.jpg",
+     "caption": "Featureless sand plains",
+     "sub": "Western Sahara",
+     "move": "left"
+    },
+    {
+     "cue": "landmarks",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Libya",
+      "Egypt",
+      "Chad",
+      "Niger",
+      "Sudan"
+     ],
+     "highlight": [
+      "Algeria",
+      "Libya",
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SAHARA BASIN"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-20.mp3",
+   "words": [
+    {
+     "w": "Speed",
+     "start": 0.058,
+     "end": 0.332
+    },
+    {
+     "w": "is",
+     "start": 0.332,
+     "end": 0.458
+    },
+    {
+     "w": "useless",
+     "start": 0.458,
+     "end": 0.857
+    },
+    {
+     "w": "if",
+     "start": 0.857,
+     "end": 0.97
+    },
+    {
+     "w": "you",
+     "start": 0.97,
+     "end": 1.058
+    },
+    {
+     "w": "get",
+     "start": 1.058,
+     "end": 1.232
+    },
+    {
+     "w": "lost",
+     "start": 1.232,
+     "end": 1.595
+    },
+    {
+     "w": "in",
+     "start": 1.595,
+     "end": 1.67
+    },
+    {
+     "w": "the",
+     "start": 1.67,
+     "end": 1.758
+    },
+    {
+     "w": "dunes.",
+     "start": 1.758,
+     "end": 2.645
+    },
+    {
+     "w": "In",
+     "start": 2.645,
+     "end": 2.77
+    },
+    {
+     "w": "the",
+     "start": 2.77,
+     "end": 2.858
+    },
+    {
+     "w": "Sahara,",
+     "start": 2.858,
+     "end": 3.62
+    },
+    {
+     "w": "wind",
+     "start": 3.62,
+     "end": 3.882
+    },
+    {
+     "w": "erases",
+     "start": 3.882,
+     "end": 4.332
+    },
+    {
+     "w": "foot",
+     "start": 4.332,
+     "end": 4.532
+    },
+    {
+     "w": "tracks",
+     "start": 4.532,
+     "end": 4.87
+    },
+    {
+     "w": "within",
+     "start": 4.87,
+     "end": 5.132
+    },
+    {
+     "w": "seconds,",
+     "start": 5.132,
+     "end": 5.882
+    },
+    {
+     "w": "and",
+     "start": 5.882,
+     "end": 5.995
+    },
+    {
+     "w": "there",
+     "start": 5.995,
+     "end": 6.108
+    },
+    {
+     "w": "are",
+     "start": 6.108,
+     "end": 6.208
+    },
+    {
+     "w": "no",
+     "start": 6.208,
+     "end": 6.42
+    },
+    {
+     "w": "bushes",
+     "start": 6.42,
+     "end": 6.882
+    },
+    {
+     "w": "or",
+     "start": 6.882,
+     "end": 7.032
+    },
+    {
+     "w": "grass",
+     "start": 7.032,
+     "end": 7.358
+    },
+    {
+     "w": "landmarks",
+     "start": 7.358,
+     "end": 7.833
+    },
+    {
+     "w": "to",
+     "start": 7.833,
+     "end": 7.932
+    },
+    {
+     "w": "guide",
+     "start": 7.932,
+     "end": 8.183
+    },
+    {
+     "w": "you.",
+     "start": 8.183,
+     "end": 8.708
+    }
+   ],
+   "duration": 8.578
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/1794_boulton_and_anville_wal.jpg",
+   "caption": "Desert ant scout",
+   "move": "in",
+   "sub": "Cataglyphis bicolor",
+   "date": "SOLAR NAVIGATION",
+   "narration": "As each ant searches for dead insects, it runs in an erratic zigzag pattern. Every time it turns, it lifts its head and takes a bearing on the position of the sun, calculating both direction and distance.",
+   "shots": [
+    {
+     "cue": "zigzag",
+     "type": "image",
+     "src": "images/ep20261219r260/dune_types_in_the_issaouane.jpg",
+     "caption": "Dune navigation routes",
+     "sub": "Issaouane sand sea",
+     "move": "in"
+    },
+    {
+     "cue": "sun",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_2.jpg",
+     "caption": "Midday solar bearing",
+     "sub": "Western Sahara",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-21.mp3",
+   "words": [
+    {
+     "w": "As",
+     "start": 0.007,
+     "end": 0.182
+    },
+    {
+     "w": "each",
+     "start": 0.182,
+     "end": 0.407
+    },
+    {
+     "w": "ant",
+     "start": 0.407,
+     "end": 0.682
+    },
+    {
+     "w": "searches",
+     "start": 0.682,
+     "end": 1.057
+    },
+    {
+     "w": "for",
+     "start": 1.057,
+     "end": 1.207
+    },
+    {
+     "w": "dead",
+     "start": 1.207,
+     "end": 1.395
+    },
+    {
+     "w": "insects,",
+     "start": 1.395,
+     "end": 2.182
+    },
+    {
+     "w": "it",
+     "start": 2.182,
+     "end": 2.32
+    },
+    {
+     "w": "runs",
+     "start": 2.32,
+     "end": 2.707
+    },
+    {
+     "w": "in",
+     "start": 2.707,
+     "end": 2.795
+    },
+    {
+     "w": "an",
+     "start": 2.795,
+     "end": 2.882
+    },
+    {
+     "w": "erratic",
+     "start": 2.882,
+     "end": 3.37
+    },
+    {
+     "w": "zigzag",
+     "start": 3.37,
+     "end": 3.807
+    },
+    {
+     "w": "pattern.",
+     "start": 3.807,
+     "end": 4.695
+    },
+    {
+     "w": "Every",
+     "start": 4.695,
+     "end": 5.007
+    },
+    {
+     "w": "time",
+     "start": 5.007,
+     "end": 5.245
+    },
+    {
+     "w": "it",
+     "start": 5.245,
+     "end": 5.332
+    },
+    {
+     "w": "turns,",
+     "start": 5.332,
+     "end": 5.932
+    },
+    {
+     "w": "it",
+     "start": 5.932,
+     "end": 6.057
+    },
+    {
+     "w": "lifts",
+     "start": 6.057,
+     "end": 6.32
+    },
+    {
+     "w": "its",
+     "start": 6.32,
+     "end": 6.457
+    },
+    {
+     "w": "head",
+     "start": 6.457,
+     "end": 6.895
+    },
+    {
+     "w": "and",
+     "start": 6.895,
+     "end": 7.032
+    },
+    {
+     "w": "takes",
+     "start": 7.032,
+     "end": 7.27
+    },
+    {
+     "w": "a",
+     "start": 7.27,
+     "end": 7.332
+    },
+    {
+     "w": "bearing",
+     "start": 7.332,
+     "end": 7.67
+    },
+    {
+     "w": "on",
+     "start": 7.67,
+     "end": 7.77
+    },
+    {
+     "w": "the",
+     "start": 7.77,
+     "end": 7.857
+    },
+    {
+     "w": "position",
+     "start": 7.857,
+     "end": 8.295
+    },
+    {
+     "w": "of",
+     "start": 8.295,
+     "end": 8.37
+    },
+    {
+     "w": "the",
+     "start": 8.37,
+     "end": 8.47
+    },
+    {
+     "w": "sun,",
+     "start": 8.47,
+     "end": 9.082
+    },
+    {
+     "w": "calculating",
+     "start": 9.082,
+     "end": 9.707
+    },
+    {
+     "w": "both",
+     "start": 9.707,
+     "end": 9.932
+    },
+    {
+     "w": "direction",
+     "start": 9.932,
+     "end": 10.52
+    },
+    {
+     "w": "and",
+     "start": 10.52,
+     "end": 10.657
+    },
+    {
+     "w": "distance.",
+     "start": 10.657,
+     "end": 11.432
+    }
+   ],
+   "duration": 11.38
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/ball_python_16271012717.jpg",
+   "caption": "Securing insect corpse",
+   "move": "in",
+   "sub": "Erg Chebbi",
+   "date": "SOLAR NAVIGATION",
+   "narration": "The moment an ant grabs a dead insect, it does not retrace its zigzag steps. Retracing its path would take too long, and heat exhaustion would kill it on the way.",
+   "shots": [
+    {
+     "cue": "steps",
+     "type": "image",
+     "src": "images/ep20261219r260/types_of_mankind_or_ethnolog.jpg",
+     "caption": "Straight path over sand",
+     "move": "in",
+     "sub": "Tadrart Acacus dunes"
+    },
+    {
+     "cue": "exhaustion",
+     "type": "image",
+     "src": "images/ep20261219r260/central_algeria_esa343516.jpg",
+     "caption": "Heat-scorched terrain",
+     "sub": "Algerian desert",
+     "move": "in"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-22.mp3",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.022,
+     "end": 0.097
+    },
+    {
+     "w": "moment",
+     "start": 0.097,
+     "end": 0.422
+    },
+    {
+     "w": "an",
+     "start": 0.422,
+     "end": 0.56
+    },
+    {
+     "w": "ant",
+     "start": 0.56,
+     "end": 0.86
+    },
+    {
+     "w": "grabs",
+     "start": 0.86,
+     "end": 1.21
+    },
+    {
+     "w": "a",
+     "start": 1.21,
+     "end": 1.297
+    },
+    {
+     "w": "dead",
+     "start": 1.297,
+     "end": 1.522
+    },
+    {
+     "w": "insect,",
+     "start": 1.522,
+     "end": 2.247
+    },
+    {
+     "w": "it",
+     "start": 2.247,
+     "end": 2.335
+    },
+    {
+     "w": "does",
+     "start": 2.335,
+     "end": 2.472
+    },
+    {
+     "w": "not",
+     "start": 2.472,
+     "end": 2.672
+    },
+    {
+     "w": "retrace",
+     "start": 2.672,
+     "end": 3.147
+    },
+    {
+     "w": "its",
+     "start": 3.147,
+     "end": 3.297
+    },
+    {
+     "w": "zigzag",
+     "start": 3.297,
+     "end": 3.722
+    },
+    {
+     "w": "steps.",
+     "start": 3.722,
+     "end": 4.522
+    },
+    {
+     "w": "Retracing",
+     "start": 4.522,
+     "end": 5.01
+    },
+    {
+     "w": "its",
+     "start": 5.01,
+     "end": 5.147
+    },
+    {
+     "w": "path",
+     "start": 5.147,
+     "end": 5.435
+    },
+    {
+     "w": "would",
+     "start": 5.435,
+     "end": 5.547
+    },
+    {
+     "w": "take",
+     "start": 5.547,
+     "end": 5.772
+    },
+    {
+     "w": "too",
+     "start": 5.772,
+     "end": 5.972
+    },
+    {
+     "w": "long,",
+     "start": 5.972,
+     "end": 6.522
+    },
+    {
+     "w": "and",
+     "start": 6.522,
+     "end": 6.66
+    },
+    {
+     "w": "heat",
+     "start": 6.66,
+     "end": 6.86
+    },
+    {
+     "w": "exhaustion",
+     "start": 6.86,
+     "end": 7.36
+    },
+    {
+     "w": "would",
+     "start": 7.36,
+     "end": 7.497
+    },
+    {
+     "w": "kill",
+     "start": 7.497,
+     "end": 7.71
+    },
+    {
+     "w": "it",
+     "start": 7.71,
+     "end": 7.785
+    },
+    {
+     "w": "on",
+     "start": 7.785,
+     "end": 7.885
+    },
+    {
+     "w": "the",
+     "start": 7.885,
+     "end": 7.972
+    },
+    {
+     "w": "way.",
+     "start": 7.972,
+     "end": 8.622
+    }
+   ],
+   "duration": 8.499
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/cycling_near_tarfaya_western.jpg",
+   "caption": "Direct line to nest hole",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Morocco",
+   "date": "SOLAR NAVIGATION",
+   "narration": "Instead, it calculates a direct straight line back to the nest hole. In fact, this navigational trick was so precise that NASA named an award-winning autonomous rover after Cataglyphis.",
+   "shots": [
+    {
+     "cue": "rover",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Israel"
+     ],
+     "highlight": [
+      "Israel",
+      "Morocco",
+      "Algeria"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CATAGLYPHIS RANGE"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-23.mp3",
+   "words": [
+    {
+     "w": "Instead,",
+     "start": 0.026,
+     "end": 0.576
+    },
+    {
+     "w": "it",
+     "start": 0.576,
+     "end": 0.676
+    },
+    {
+     "w": "calculates",
+     "start": 0.676,
+     "end": 1.239
+    },
+    {
+     "w": "a",
+     "start": 1.239,
+     "end": 1.301
+    },
+    {
+     "w": "direct",
+     "start": 1.301,
+     "end": 1.726
+    },
+    {
+     "w": "straight",
+     "start": 1.726,
+     "end": 2.026
+    },
+    {
+     "w": "line",
+     "start": 2.026,
+     "end": 2.326
+    },
+    {
+     "w": "back",
+     "start": 2.326,
+     "end": 2.601
+    },
+    {
+     "w": "to",
+     "start": 2.601,
+     "end": 2.689
+    },
+    {
+     "w": "the",
+     "start": 2.689,
+     "end": 2.776
+    },
+    {
+     "w": "nest",
+     "start": 2.776,
+     "end": 3.026
+    },
+    {
+     "w": "hole.",
+     "start": 3.026,
+     "end": 3.751
+    },
+    {
+     "w": "In",
+     "start": 3.751,
+     "end": 3.901
+    },
+    {
+     "w": "fact,",
+     "start": 3.901,
+     "end": 4.426
+    },
+    {
+     "w": "this",
+     "start": 4.426,
+     "end": 4.626
+    },
+    {
+     "w": "navigational",
+     "start": 4.626,
+     "end": 5.276
+    },
+    {
+     "w": "trick",
+     "start": 5.276,
+     "end": 5.601
+    },
+    {
+     "w": "was",
+     "start": 5.601,
+     "end": 5.739
+    },
+    {
+     "w": "so",
+     "start": 5.739,
+     "end": 5.926
+    },
+    {
+     "w": "precise",
+     "start": 5.926,
+     "end": 6.551
+    },
+    {
+     "w": "that",
+     "start": 6.551,
+     "end": 6.701
+    },
+    {
+     "w": "NASA",
+     "start": 6.701,
+     "end": 7.076
+    },
+    {
+     "w": "named",
+     "start": 7.076,
+     "end": 7.314
+    },
+    {
+     "w": "an",
+     "start": 7.314,
+     "end": 7.401
+    },
+    {
+     "w": "award-winning",
+     "start": 7.401,
+     "end": 8.039
+    },
+    {
+     "w": "autonomous",
+     "start": 8.039,
+     "end": 8.664
+    },
+    {
+     "w": "rover",
+     "start": 8.664,
+     "end": 9.076
+    },
+    {
+     "w": "after",
+     "start": 9.076,
+     "end": 9.351
+    },
+    {
+     "w": "Cataglyphis.",
+     "start": 9.351,
+     "end": 10.351
+    }
+   ],
+   "duration": 10.303
+  },
+  {
+   "type": "title",
+   "text": "THE SHIELD ACTIVATED EARLY",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/moonlight_in_the_sahara.jpg",
+   "caption": "Extreme radiant heat",
+   "move": "in",
+   "sub": "Western Sahara",
+   "date": "THE PREDICTIVE SHIEL",
+   "narration": "And this is the part that gets me. Even with reflective silver armor, quadrupedal running, and perfect solar math, an ant rushing into sudden fifty-degree heat should experience instant cellular shock.",
+   "shots": [
+    {
+     "cue": "cellular",
+     "type": "info",
+     "kind": "compare",
+     "title": "Body Limit",
+     "items": [
+      {
+       "label": "Foraging Air",
+       "value": "~47°C",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Critical Maximum",
+       "value": "53.6°C",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-25.mp3",
+   "words": [
+    {
+     "w": "And",
+     "start": 0.003,
+     "end": 0.141
+    },
+    {
+     "w": "this",
+     "start": 0.141,
+     "end": 0.328
+    },
+    {
+     "w": "is",
+     "start": 0.328,
+     "end": 0.466
+    },
+    {
+     "w": "the",
+     "start": 0.466,
+     "end": 0.553
+    },
+    {
+     "w": "part",
+     "start": 0.553,
+     "end": 0.816
+    },
+    {
+     "w": "that",
+     "start": 0.816,
+     "end": 0.953
+    },
+    {
+     "w": "gets",
+     "start": 0.953,
+     "end": 1.203
+    },
+    {
+     "w": "me.",
+     "start": 1.203,
+     "end": 1.866
+    },
+    {
+     "w": "Even",
+     "start": 1.866,
+     "end": 2.141
+    },
+    {
+     "w": "with",
+     "start": 2.141,
+     "end": 2.303
+    },
+    {
+     "w": "reflective",
+     "start": 2.303,
+     "end": 2.841
+    },
+    {
+     "w": "silver",
+     "start": 2.841,
+     "end": 3.228
+    },
+    {
+     "w": "armor,",
+     "start": 3.228,
+     "end": 3.828
+    },
+    {
+     "w": "quadrupedal",
+     "start": 3.828,
+     "end": 4.428
+    },
+    {
+     "w": "running,",
+     "start": 4.428,
+     "end": 4.978
+    },
+    {
+     "w": "and",
+     "start": 4.978,
+     "end": 5.103
+    },
+    {
+     "w": "perfect",
+     "start": 5.103,
+     "end": 5.478
+    },
+    {
+     "w": "solar",
+     "start": 5.478,
+     "end": 5.753
+    },
+    {
+     "w": "math,",
+     "start": 5.753,
+     "end": 6.403
+    },
+    {
+     "w": "an",
+     "start": 6.403,
+     "end": 6.541
+    },
+    {
+     "w": "ant",
+     "start": 6.541,
+     "end": 6.841
+    },
+    {
+     "w": "rushing",
+     "start": 6.841,
+     "end": 7.191
+    },
+    {
+     "w": "into",
+     "start": 7.191,
+     "end": 7.453
+    },
+    {
+     "w": "sudden",
+     "start": 7.453,
+     "end": 7.816
+    },
+    {
+     "w": "fifty-degree",
+     "start": 7.816,
+     "end": 8.403
+    },
+    {
+     "w": "heat",
+     "start": 8.403,
+     "end": 8.841
+    },
+    {
+     "w": "should",
+     "start": 8.841,
+     "end": 8.991
+    },
+    {
+     "w": "experience",
+     "start": 8.991,
+     "end": 9.591
+    },
+    {
+     "w": "instant",
+     "start": 9.591,
+     "end": 10.066
+    },
+    {
+     "w": "cellular",
+     "start": 10.066,
+     "end": 10.578
+    },
+    {
+     "w": "shock.",
+     "start": 10.578,
+     "end": 11.228
+    }
+   ],
+   "duration": 11.147
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Foraging Run Duration",
+   "sub": "minutes per outing",
+   "items": [
+    {
+     "label": "Silver Ant Trip",
+     "value": 10.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Protein Synthesis",
+     "value": 30.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "THE PREDICTIVE SHIEL",
+   "narration": "Most living animals produce protective molecules called heat shock proteins after their bodies get too hot. But synthesizing these proteins takes time—and the ant's entire foraging trip lasts only a few minutes.",
+   "shots": [
+    {
+     "cue": "synthesizing",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3442953.jpg",
+     "caption": "Rapid feeding frenzy",
+     "move": "in",
+     "sub": "Morocco"
+    },
+    {
+     "cue": "trip",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3442954.jpg",
+     "caption": "Nest exit frenzy",
+     "move": "in",
+     "sub": "Erg Chebbi dunes"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-26.mp3",
+   "words": [
+    {
+     "w": "Most",
+     "start": 0.04,
+     "end": 0.315
+    },
+    {
+     "w": "living",
+     "start": 0.315,
+     "end": 0.615
+    },
+    {
+     "w": "animals",
+     "start": 0.615,
+     "end": 1.04
+    },
+    {
+     "w": "produce",
+     "start": 1.04,
+     "end": 1.365
+    },
+    {
+     "w": "protective",
+     "start": 1.365,
+     "end": 1.865
+    },
+    {
+     "w": "molecules",
+     "start": 1.865,
+     "end": 2.44
+    },
+    {
+     "w": "called",
+     "start": 2.44,
+     "end": 2.728
+    },
+    {
+     "w": "heat",
+     "start": 2.728,
+     "end": 2.978
+    },
+    {
+     "w": "shock",
+     "start": 2.978,
+     "end": 3.265
+    },
+    {
+     "w": "proteins",
+     "start": 3.265,
+     "end": 4.028
+    },
+    {
+     "w": "after",
+     "start": 4.028,
+     "end": 4.303
+    },
+    {
+     "w": "their",
+     "start": 4.303,
+     "end": 4.415
+    },
+    {
+     "w": "bodies",
+     "start": 4.415,
+     "end": 4.79
+    },
+    {
+     "w": "get",
+     "start": 4.79,
+     "end": 4.965
+    },
+    {
+     "w": "too",
+     "start": 4.965,
+     "end": 5.14
+    },
+    {
+     "w": "hot.",
+     "start": 5.14,
+     "end": 5.865
+    },
+    {
+     "w": "But",
+     "start": 5.865,
+     "end": 6.028
+    },
+    {
+     "w": "synthesizing",
+     "start": 6.028,
+     "end": 6.59
+    },
+    {
+     "w": "these",
+     "start": 6.59,
+     "end": 6.815
+    },
+    {
+     "w": "proteins",
+     "start": 6.815,
+     "end": 7.29
+    },
+    {
+     "w": "takes",
+     "start": 7.29,
+     "end": 7.565
+    },
+    {
+     "w": "time—and",
+     "start": 7.565,
+     "end": 8.353
+    },
+    {
+     "w": "the",
+     "start": 8.353,
+     "end": 8.478
+    },
+    {
+     "w": "ant's",
+     "start": 8.478,
+     "end": 8.79
+    },
+    {
+     "w": "entire",
+     "start": 8.79,
+     "end": 9.24
+    },
+    {
+     "w": "foraging",
+     "start": 9.24,
+     "end": 9.64
+    },
+    {
+     "w": "trip",
+     "start": 9.64,
+     "end": 10.028
+    },
+    {
+     "w": "lasts",
+     "start": 10.028,
+     "end": 10.415
+    },
+    {
+     "w": "only",
+     "start": 10.415,
+     "end": 10.703
+    },
+    {
+     "w": "a",
+     "start": 10.703,
+     "end": 10.765
+    },
+    {
+     "w": "few",
+     "start": 10.765,
+     "end": 10.928
+    },
+    {
+     "w": "minutes.",
+     "start": 10.928,
+     "end": 11.615
+    }
+   ],
+   "duration": 11.563
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/desert_ecology_trail_3443773.jpg",
+   "caption": "Cool nest interior prep",
+   "move": "in",
+   "sub": "Erg Chebbi",
+   "date": "THE PREDICTIVE SHIEL",
+   "narration": "If it waited until it stepped onto the sand to make them, it would be dead before they took effect. So the silver ant does something almost no other animal does: it produces the heat shock proteins inside the cool nest, before leaving.",
+   "shots": [
+    {
+     "cue": "animal",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3442957.jpg",
+     "caption": "Anticipatory protein armor",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Microscopic adaptation"
+    },
+    {
+     "cue": "leaving",
+     "type": "image",
+     "src": "images/ep20261219r260/western_desert_sahara_desert.jpg",
+     "caption": "Burning surface landscape",
+     "sub": "Egypt-Libya border",
+     "move": "in"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-27.mp3",
+   "words": [
+    {
+     "w": "If",
+     "start": 0.006,
+     "end": 0.144
+    },
+    {
+     "w": "it",
+     "start": 0.144,
+     "end": 0.231
+    },
+    {
+     "w": "waited",
+     "start": 0.231,
+     "end": 0.544
+    },
+    {
+     "w": "until",
+     "start": 0.544,
+     "end": 0.819
+    },
+    {
+     "w": "it",
+     "start": 0.819,
+     "end": 0.906
+    },
+    {
+     "w": "stepped",
+     "start": 0.906,
+     "end": 1.194
+    },
+    {
+     "w": "onto",
+     "start": 1.194,
+     "end": 1.419
+    },
+    {
+     "w": "the",
+     "start": 1.419,
+     "end": 1.506
+    },
+    {
+     "w": "sand",
+     "start": 1.506,
+     "end": 1.806
+    },
+    {
+     "w": "to",
+     "start": 1.806,
+     "end": 1.894
+    },
+    {
+     "w": "make",
+     "start": 1.894,
+     "end": 2.106
+    },
+    {
+     "w": "them,",
+     "start": 2.106,
+     "end": 2.606
+    },
+    {
+     "w": "it",
+     "start": 2.606,
+     "end": 2.694
+    },
+    {
+     "w": "would",
+     "start": 2.694,
+     "end": 2.794
+    },
+    {
+     "w": "be",
+     "start": 2.794,
+     "end": 2.944
+    },
+    {
+     "w": "dead",
+     "start": 2.944,
+     "end": 3.256
+    },
+    {
+     "w": "before",
+     "start": 3.256,
+     "end": 3.519
+    },
+    {
+     "w": "they",
+     "start": 3.519,
+     "end": 3.656
+    },
+    {
+     "w": "took",
+     "start": 3.656,
+     "end": 3.869
+    },
+    {
+     "w": "effect.",
+     "start": 3.869,
+     "end": 4.694
+    },
+    {
+     "w": "So",
+     "start": 4.694,
+     "end": 4.881
+    },
+    {
+     "w": "the",
+     "start": 4.881,
+     "end": 4.994
+    },
+    {
+     "w": "silver",
+     "start": 4.994,
+     "end": 5.381
+    },
+    {
+     "w": "ant",
+     "start": 5.381,
+     "end": 5.656
+    },
+    {
+     "w": "does",
+     "start": 5.656,
+     "end": 5.806
+    },
+    {
+     "w": "something",
+     "start": 5.806,
+     "end": 6.106
+    },
+    {
+     "w": "almost",
+     "start": 6.106,
+     "end": 6.569
+    },
+    {
+     "w": "no",
+     "start": 6.569,
+     "end": 6.781
+    },
+    {
+     "w": "other",
+     "start": 6.781,
+     "end": 7.031
+    },
+    {
+     "w": "animal",
+     "start": 7.031,
+     "end": 7.381
+    },
+    {
+     "w": "does:",
+     "start": 7.381,
+     "end": 8.056
+    },
+    {
+     "w": "it",
+     "start": 8.056,
+     "end": 8.144
+    },
+    {
+     "w": "produces",
+     "start": 8.144,
+     "end": 8.581
+    },
+    {
+     "w": "the",
+     "start": 8.581,
+     "end": 8.719
+    },
+    {
+     "w": "heat",
+     "start": 8.719,
+     "end": 8.994
+    },
+    {
+     "w": "shock",
+     "start": 8.994,
+     "end": 9.281
+    },
+    {
+     "w": "proteins",
+     "start": 9.281,
+     "end": 9.856
+    },
+    {
+     "w": "inside",
+     "start": 9.856,
+     "end": 10.244
+    },
+    {
+     "w": "the",
+     "start": 10.244,
+     "end": 10.331
+    },
+    {
+     "w": "cool",
+     "start": 10.331,
+     "end": 10.581
+    },
+    {
+     "w": "nest,",
+     "start": 10.581,
+     "end": 11.081
+    },
+    {
+     "w": "before",
+     "start": 11.081,
+     "end": 11.431
+    },
+    {
+     "w": "leaving.",
+     "start": 11.431,
+     "end": 12.156
+    }
+   ],
+   "duration": 12.04
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Thermal Ceiling",
+   "items": [
+    {
+     "label": "Air Temperature",
+     "value": "~47°C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Thermal Max",
+     "value": "53.6°C",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "THE PREDICTIVE SHIEL",
+   "narration": "It arms its cells in anticipation of heat shock before taking a single step outside. Its critical thermal maximum is fifty-three point six degrees Celsius, making it one of the most heat-resistant creatures known to science.",
+   "shots": [
+    {
+     "cue": "degrees",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3442959.jpg",
+     "caption": "Heat-adapted physiology",
+     "move": "in",
+     "sub": "Cataglyphis genus"
+    },
+    {
+     "cue": "science",
+     "type": "image",
+     "src": "images/ep20261219r260/erg_chebbi_in_the_evening_li.jpg",
+     "caption": "Sahara dunes at rest",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-28.mp3",
+   "words": [
+    {
+     "w": "It",
+     "start": 0.006,
+     "end": 0.131
+    },
+    {
+     "w": "arms",
+     "start": 0.131,
+     "end": 0.393
+    },
+    {
+     "w": "its",
+     "start": 0.393,
+     "end": 0.531
+    },
+    {
+     "w": "cells",
+     "start": 0.531,
+     "end": 0.931
+    },
+    {
+     "w": "in",
+     "start": 0.931,
+     "end": 1.031
+    },
+    {
+     "w": "anticipation",
+     "start": 1.031,
+     "end": 1.718
+    },
+    {
+     "w": "of",
+     "start": 1.718,
+     "end": 1.806
+    },
+    {
+     "w": "heat",
+     "start": 1.806,
+     "end": 2.043
+    },
+    {
+     "w": "shock",
+     "start": 2.043,
+     "end": 2.593
+    },
+    {
+     "w": "before",
+     "start": 2.593,
+     "end": 2.906
+    },
+    {
+     "w": "taking",
+     "start": 2.906,
+     "end": 3.206
+    },
+    {
+     "w": "a",
+     "start": 3.206,
+     "end": 3.318
+    },
+    {
+     "w": "single",
+     "start": 3.318,
+     "end": 3.656
+    },
+    {
+     "w": "step",
+     "start": 3.656,
+     "end": 3.931
+    },
+    {
+     "w": "outside.",
+     "start": 3.931,
+     "end": 4.931
+    },
+    {
+     "w": "Its",
+     "start": 4.931,
+     "end": 5.181
+    },
+    {
+     "w": "critical",
+     "start": 5.181,
+     "end": 5.581
+    },
+    {
+     "w": "thermal",
+     "start": 5.581,
+     "end": 5.931
+    },
+    {
+     "w": "maximum",
+     "start": 5.931,
+     "end": 6.593
+    },
+    {
+     "w": "is",
+     "start": 6.593,
+     "end": 6.768
+    },
+    {
+     "w": "fifty-three",
+     "start": 6.768,
+     "end": 7.281
+    },
+    {
+     "w": "point",
+     "start": 7.281,
+     "end": 7.593
+    },
+    {
+     "w": "six",
+     "start": 7.593,
+     "end": 7.881
+    },
+    {
+     "w": "degrees",
+     "start": 7.881,
+     "end": 8.206
+    },
+    {
+     "w": "Celsius,",
+     "start": 8.206,
+     "end": 9.081
+    },
+    {
+     "w": "making",
+     "start": 9.081,
+     "end": 9.381
+    },
+    {
+     "w": "it",
+     "start": 9.381,
+     "end": 9.506
+    },
+    {
+     "w": "one",
+     "start": 9.506,
+     "end": 9.643
+    },
+    {
+     "w": "of",
+     "start": 9.643,
+     "end": 9.718
+    },
+    {
+     "w": "the",
+     "start": 9.718,
+     "end": 9.806
+    },
+    {
+     "w": "most",
+     "start": 9.806,
+     "end": 10.093
+    },
+    {
+     "w": "heat-resistant",
+     "start": 10.093,
+     "end": 10.781
+    },
+    {
+     "w": "creatures",
+     "start": 10.781,
+     "end": 11.231
+    },
+    {
+     "w": "known",
+     "start": 11.231,
+     "end": 11.481
+    },
+    {
+     "w": "to",
+     "start": 11.481,
+     "end": 11.606
+    },
+    {
+     "w": "science.",
+     "start": 11.606,
+     "end": 12.381
+    }
+   ],
+   "duration": 12.305
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/morocco_africa_flickr_rosino.jpg",
+   "caption": "Sunlit dunes of Erg Chebbi",
+   "sub": "Morocco",
+   "move": "in",
+   "fit": "contain",
+   "date": "THE PREDICTIVE SHIEL",
+   "narration": "If you had just ten minutes to grab food in sixty-degree heat, would you risk the sprint? Tell me in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3443778.jpg",
+     "caption": "Endless desert sands",
+     "move": "in",
+     "sub": "Sahara, Morocco"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Sudan"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria",
+      "Libya",
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE GREAT SAHARA"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-29.mp3",
+   "words": [
+    {
+     "w": "If",
+     "start": 0.001,
+     "end": 0.139
+    },
+    {
+     "w": "you",
+     "start": 0.139,
+     "end": 0.226
+    },
+    {
+     "w": "had",
+     "start": 0.226,
+     "end": 0.401
+    },
+    {
+     "w": "just",
+     "start": 0.401,
+     "end": 0.626
+    },
+    {
+     "w": "ten",
+     "start": 0.626,
+     "end": 0.839
+    },
+    {
+     "w": "minutes",
+     "start": 0.839,
+     "end": 1.151
+    },
+    {
+     "w": "to",
+     "start": 1.151,
+     "end": 1.251
+    },
+    {
+     "w": "grab",
+     "start": 1.251,
+     "end": 1.576
+    },
+    {
+     "w": "food",
+     "start": 1.576,
+     "end": 1.839
+    },
+    {
+     "w": "in",
+     "start": 1.839,
+     "end": 1.976
+    },
+    {
+     "w": "sixty-degree",
+     "start": 1.976,
+     "end": 2.601
+    },
+    {
+     "w": "heat,",
+     "start": 2.601,
+     "end": 3.126
+    },
+    {
+     "w": "would",
+     "start": 3.126,
+     "end": 3.251
+    },
+    {
+     "w": "you",
+     "start": 3.251,
+     "end": 3.414
+    },
+    {
+     "w": "risk",
+     "start": 3.414,
+     "end": 3.701
+    },
+    {
+     "w": "the",
+     "start": 3.701,
+     "end": 3.801
+    },
+    {
+     "w": "sprint?",
+     "start": 3.801,
+     "end": 4.526
+    },
+    {
+     "w": "Tell",
+     "start": 4.553,
+     "end": 4.715
+    },
+    {
+     "w": "me",
+     "start": 4.715,
+     "end": 4.815
+    },
+    {
+     "w": "in",
+     "start": 4.815,
+     "end": 4.89
+    },
+    {
+     "w": "the",
+     "start": 4.89,
+     "end": 4.978
+    },
+    {
+     "w": "comments.",
+     "start": 4.978,
+     "end": 5.878
+    },
+    {
+     "w": "I'm",
+     "start": 5.878,
+     "end": 6.053
+    },
+    {
+     "w": "Maya,",
+     "start": 6.053,
+     "end": 6.428
+    },
+    {
+     "w": "this",
+     "start": 6.428,
+     "end": 6.615
+    },
+    {
+     "w": "was",
+     "start": 6.615,
+     "end": 6.778
+    },
+    {
+     "w": "Polo—subscribe",
+     "start": 6.778,
+     "end": 7.978
+    },
+    {
+     "w": "for",
+     "start": 7.978,
+     "end": 8.09
+    },
+    {
+     "w": "a",
+     "start": 8.09,
+     "end": 8.153
+    },
+    {
+     "w": "new",
+     "start": 8.153,
+     "end": 8.328
+    },
+    {
+     "w": "story",
+     "start": 8.328,
+     "end": 8.653
+    },
+    {
+     "w": "every",
+     "start": 8.653,
+     "end": 8.953
+    },
+    {
+     "w": "day,",
+     "start": 8.953,
+     "end": 9.353
+    },
+    {
+     "w": "and",
+     "start": 9.353,
+     "end": 9.465
+    },
+    {
+     "w": "I'll",
+     "start": 9.465,
+     "end": 9.615
+    },
+    {
+     "w": "see",
+     "start": 9.615,
+     "end": 9.828
+    },
+    {
+     "w": "you",
+     "start": 9.828,
+     "end": 9.965
+    },
+    {
+     "w": "in",
+     "start": 9.965,
+     "end": 10.04
+    },
+    {
+     "w": "the",
+     "start": 10.04,
+     "end": 10.128
+    },
+    {
+     "w": "next",
+     "start": 10.128,
+     "end": 10.415
+    },
+    {
+     "w": "one.",
+     "start": 10.415,
+     "end": 10.953
+    }
+   ],
+   "duration": 10.86
+  },
+  {
+   "type": "title",
+   "text": "TRICKING THE SUN",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/camping_in_the_desert_wester.jpg",
+   "caption": "Desert field trials",
+   "sub": "Western Sahara",
+   "move": "right",
+   "date": "FIELD EXPERIMENT",
+   "narration": "To prove these ants were navigating strictly by the sun, researchers set up an ingenious desert experiment. They fitted individual ants with tiny shields that blocked their direct view of the sky, then pointed a mirror at them.",
+   "shots": [
+    {
+     "cue": "sky",
+     "type": "image",
+     "src": "images/ep20261219r260/western_sahara_desert_3.jpg",
+     "caption": "Unshaded desert sky",
+     "sub": "Western Sahara",
+     "move": "in"
+    },
+    {
+     "cue": "mirror",
+     "type": "info",
+     "kind": "compare",
+     "title": "Compass Input",
+     "items": [
+      {
+       "label": "Direct Sky",
+       "value": "True Sun",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Mirror Reflection",
+       "value": "Shifted Sun",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-31.mp3",
+   "words": [
+    {
+     "w": "To",
+     "start": 0.046,
+     "end": 0.146
+    },
+    {
+     "w": "prove",
+     "start": 0.146,
+     "end": 0.446
+    },
+    {
+     "w": "these",
+     "start": 0.446,
+     "end": 0.684
+    },
+    {
+     "w": "ants",
+     "start": 0.684,
+     "end": 0.984
+    },
+    {
+     "w": "were",
+     "start": 0.984,
+     "end": 1.121
+    },
+    {
+     "w": "navigating",
+     "start": 1.121,
+     "end": 1.759
+    },
+    {
+     "w": "strictly",
+     "start": 1.759,
+     "end": 2.221
+    },
+    {
+     "w": "by",
+     "start": 2.221,
+     "end": 2.359
+    },
+    {
+     "w": "the",
+     "start": 2.359,
+     "end": 2.446
+    },
+    {
+     "w": "sun,",
+     "start": 2.446,
+     "end": 3.021
+    },
+    {
+     "w": "researchers",
+     "start": 3.021,
+     "end": 3.596
+    },
+    {
+     "w": "set",
+     "start": 3.596,
+     "end": 3.759
+    },
+    {
+     "w": "up",
+     "start": 3.759,
+     "end": 3.946
+    },
+    {
+     "w": "an",
+     "start": 3.946,
+     "end": 4.046
+    },
+    {
+     "w": "ingenious",
+     "start": 4.046,
+     "end": 4.659
+    },
+    {
+     "w": "desert",
+     "start": 4.659,
+     "end": 5.046
+    },
+    {
+     "w": "experiment.",
+     "start": 5.046,
+     "end": 6.096
+    },
+    {
+     "w": "They",
+     "start": 6.096,
+     "end": 6.271
+    },
+    {
+     "w": "fitted",
+     "start": 6.271,
+     "end": 6.546
+    },
+    {
+     "w": "individual",
+     "start": 6.546,
+     "end": 7.071
+    },
+    {
+     "w": "ants",
+     "start": 7.071,
+     "end": 7.421
+    },
+    {
+     "w": "with",
+     "start": 7.421,
+     "end": 7.609
+    },
+    {
+     "w": "tiny",
+     "start": 7.609,
+     "end": 7.959
+    },
+    {
+     "w": "shields",
+     "start": 7.959,
+     "end": 8.446
+    },
+    {
+     "w": "that",
+     "start": 8.446,
+     "end": 8.596
+    },
+    {
+     "w": "blocked",
+     "start": 8.596,
+     "end": 8.921
+    },
+    {
+     "w": "their",
+     "start": 8.921,
+     "end": 9.096
+    },
+    {
+     "w": "direct",
+     "start": 9.096,
+     "end": 9.521
+    },
+    {
+     "w": "view",
+     "start": 9.521,
+     "end": 9.734
+    },
+    {
+     "w": "of",
+     "start": 9.734,
+     "end": 9.809
+    },
+    {
+     "w": "the",
+     "start": 9.809,
+     "end": 9.896
+    },
+    {
+     "w": "sky,",
+     "start": 9.896,
+     "end": 10.546
+    },
+    {
+     "w": "then",
+     "start": 10.546,
+     "end": 10.771
+    },
+    {
+     "w": "pointed",
+     "start": 10.771,
+     "end": 11.134
+    },
+    {
+     "w": "a",
+     "start": 11.134,
+     "end": 11.196
+    },
+    {
+     "w": "mirror",
+     "start": 11.196,
+     "end": 11.521
+    },
+    {
+     "w": "at",
+     "start": 11.521,
+     "end": 11.609
+    },
+    {
+     "w": "them.",
+     "start": 11.609,
+     "end": 12.146
+    }
+   ],
+   "duration": 12.05
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Morocco",
+    "Mauritania",
+    "Mali"
+   ],
+   "highlight": [
+    "Morocco",
+    "Algeria"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NAVIGATION TRIAL SITE",
+   "date": "FIELD EXPERIMENT",
+   "narration": "The mirror shifted the apparent position of the sun. When the ant turned to sprint back toward its burrow, it did not head for home. It dashed off in the wrong direction, displaced by the exact angle of the mirror.",
+   "shots": [
+    {
+     "cue": "direction",
+     "type": "image",
+     "src": "images/ep20261219r260/desert_ecology_trail_3443779.jpg",
+     "caption": "Sun trajectory on sand",
+     "move": "in",
+     "sub": "Erg Chebbi dunes"
+    },
+    {
+     "cue": "exact",
+     "type": "info",
+     "kind": "compare",
+     "title": "Heading Deviation",
+     "items": [
+      {
+       "label": "Mirror Angle Shift",
+       "value": "X Degrees",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Ant Run Displacement",
+       "value": "X Degrees",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-32.mp3",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.026,
+     "end": 0.101
+    },
+    {
+     "w": "mirror",
+     "start": 0.101,
+     "end": 0.476
+    },
+    {
+     "w": "shifted",
+     "start": 0.476,
+     "end": 0.863
+    },
+    {
+     "w": "the",
+     "start": 0.863,
+     "end": 0.976
+    },
+    {
+     "w": "apparent",
+     "start": 0.976,
+     "end": 1.376
+    },
+    {
+     "w": "position",
+     "start": 1.376,
+     "end": 1.788
+    },
+    {
+     "w": "of",
+     "start": 1.788,
+     "end": 1.863
+    },
+    {
+     "w": "the",
+     "start": 1.863,
+     "end": 1.951
+    },
+    {
+     "w": "sun.",
+     "start": 1.951,
+     "end": 2.701
+    },
+    {
+     "w": "When",
+     "start": 2.701,
+     "end": 2.838
+    },
+    {
+     "w": "the",
+     "start": 2.838,
+     "end": 2.963
+    },
+    {
+     "w": "ant",
+     "start": 2.963,
+     "end": 3.226
+    },
+    {
+     "w": "turned",
+     "start": 3.226,
+     "end": 3.501
+    },
+    {
+     "w": "to",
+     "start": 3.501,
+     "end": 3.626
+    },
+    {
+     "w": "sprint",
+     "start": 3.626,
+     "end": 3.901
+    },
+    {
+     "w": "back",
+     "start": 3.901,
+     "end": 4.201
+    },
+    {
+     "w": "toward",
+     "start": 4.201,
+     "end": 4.463
+    },
+    {
+     "w": "its",
+     "start": 4.463,
+     "end": 4.601
+    },
+    {
+     "w": "burrow,",
+     "start": 4.601,
+     "end": 5.176
+    },
+    {
+     "w": "it",
+     "start": 5.176,
+     "end": 5.263
+    },
+    {
+     "w": "did",
+     "start": 5.263,
+     "end": 5.388
+    },
+    {
+     "w": "not",
+     "start": 5.388,
+     "end": 5.576
+    },
+    {
+     "w": "head",
+     "start": 5.576,
+     "end": 5.801
+    },
+    {
+     "w": "for",
+     "start": 5.801,
+     "end": 5.926
+    },
+    {
+     "w": "home.",
+     "start": 5.926,
+     "end": 6.651
+    },
+    {
+     "w": "It",
+     "start": 6.651,
+     "end": 6.801
+    },
+    {
+     "w": "dashed",
+     "start": 6.801,
+     "end": 7.176
+    },
+    {
+     "w": "off",
+     "start": 7.176,
+     "end": 7.413
+    },
+    {
+     "w": "in",
+     "start": 7.413,
+     "end": 7.488
+    },
+    {
+     "w": "the",
+     "start": 7.488,
+     "end": 7.576
+    },
+    {
+     "w": "wrong",
+     "start": 7.576,
+     "end": 7.851
+    },
+    {
+     "w": "direction,",
+     "start": 7.851,
+     "end": 8.576
+    },
+    {
+     "w": "displaced",
+     "start": 8.576,
+     "end": 9.101
+    },
+    {
+     "w": "by",
+     "start": 9.101,
+     "end": 9.238
+    },
+    {
+     "w": "the",
+     "start": 9.238,
+     "end": 9.376
+    },
+    {
+     "w": "exact",
+     "start": 9.376,
+     "end": 9.863
+    },
+    {
+     "w": "angle",
+     "start": 9.863,
+     "end": 10.188
+    },
+    {
+     "w": "of",
+     "start": 10.188,
+     "end": 10.263
+    },
+    {
+     "w": "the",
+     "start": 10.263,
+     "end": 10.351
+    },
+    {
+     "w": "mirror.",
+     "start": 10.351,
+     "end": 11.026
+    }
+   ],
+   "duration": 10.914
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/structure_erg_occidental_en.jpg",
+   "caption": "Dune ridge formations",
+   "sub": "Grand Erg Occidental",
+   "move": "left",
+   "date": "FIELD EXPERIMENT",
+   "narration": "The ant had calculated its outbound journey by taking sun bearings every few seconds while counting every step. Shifting the sun by thirty degrees shifted its entire return route by thirty degrees. Its internal computer worked with mechanical precision.",
+   "shots": [
+    {
+     "cue": "seconds",
+     "type": "info",
+     "kind": "bars",
+     "title": "Outbound Journey",
+     "sub": "navigation data points",
+     "items": [
+      {
+       "label": "Sun Sightings",
+       "value": 15.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Minutes Out",
+       "value": 15.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "mechanical",
+     "type": "image",
+     "src": "images/ep20261219r260/cycling_near_tarfaya_western.jpg",
+     "caption": "Vast desert crossing",
+     "sub": "Tarfaya region",
+     "move": "right",
+     "fit": "contain"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-33.mp3",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.005,
+     "end": 0.142
+    },
+    {
+     "w": "ant",
+     "start": 0.142,
+     "end": 0.38
+    },
+    {
+     "w": "had",
+     "start": 0.38,
+     "end": 0.53
+    },
+    {
+     "w": "calculated",
+     "start": 0.53,
+     "end": 1.142
+    },
+    {
+     "w": "its",
+     "start": 1.142,
+     "end": 1.28
+    },
+    {
+     "w": "outbound",
+     "start": 1.28,
+     "end": 1.705
+    },
+    {
+     "w": "journey",
+     "start": 1.705,
+     "end": 2.242
+    },
+    {
+     "w": "by",
+     "start": 2.242,
+     "end": 2.405
+    },
+    {
+     "w": "taking",
+     "start": 2.405,
+     "end": 2.742
+    },
+    {
+     "w": "sun",
+     "start": 2.742,
+     "end": 2.98
+    },
+    {
+     "w": "bearings",
+     "start": 2.98,
+     "end": 3.43
+    },
+    {
+     "w": "every",
+     "start": 3.43,
+     "end": 3.73
+    },
+    {
+     "w": "few",
+     "start": 3.73,
+     "end": 3.955
+    },
+    {
+     "w": "seconds",
+     "start": 3.955,
+     "end": 4.43
+    },
+    {
+     "w": "while",
+     "start": 4.43,
+     "end": 4.605
+    },
+    {
+     "w": "counting",
+     "start": 4.605,
+     "end": 5.005
+    },
+    {
+     "w": "every",
+     "start": 5.005,
+     "end": 5.305
+    },
+    {
+     "w": "step.",
+     "start": 5.305,
+     "end": 6.18
+    },
+    {
+     "w": "Shifting",
+     "start": 6.18,
+     "end": 6.517
+    },
+    {
+     "w": "the",
+     "start": 6.517,
+     "end": 6.617
+    },
+    {
+     "w": "sun",
+     "start": 6.617,
+     "end": 6.93
+    },
+    {
+     "w": "by",
+     "start": 6.93,
+     "end": 7.08
+    },
+    {
+     "w": "thirty",
+     "start": 7.08,
+     "end": 7.405
+    },
+    {
+     "w": "degrees",
+     "start": 7.405,
+     "end": 8.067
+    },
+    {
+     "w": "shifted",
+     "start": 8.067,
+     "end": 8.442
+    },
+    {
+     "w": "its",
+     "start": 8.442,
+     "end": 8.58
+    },
+    {
+     "w": "entire",
+     "start": 8.58,
+     "end": 9.08
+    },
+    {
+     "w": "return",
+     "start": 9.08,
+     "end": 9.505
+    },
+    {
+     "w": "route",
+     "start": 9.505,
+     "end": 9.892
+    },
+    {
+     "w": "by",
+     "start": 9.892,
+     "end": 10.055
+    },
+    {
+     "w": "thirty",
+     "start": 10.055,
+     "end": 10.38
+    },
+    {
+     "w": "degrees.",
+     "start": 10.38,
+     "end": 11.28
+    },
+    {
+     "w": "Its",
+     "start": 11.28,
+     "end": 11.455
+    },
+    {
+     "w": "internal",
+     "start": 11.455,
+     "end": 11.93
+    },
+    {
+     "w": "computer",
+     "start": 11.93,
+     "end": 12.38
+    },
+    {
+     "w": "worked",
+     "start": 12.38,
+     "end": 12.692
+    },
+    {
+     "w": "with",
+     "start": 12.692,
+     "end": 12.855
+    },
+    {
+     "w": "mechanical",
+     "start": 12.855,
+     "end": 13.405
+    },
+    {
+     "w": "precision.",
+     "start": 13.405,
+     "end": 14.28
+    }
+   ],
+   "duration": 14.162
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/western_sahara_landscape.jpg",
+   "caption": "Windblown sand plains",
+   "sub": "Western Sahara",
+   "move": "in",
+   "date": "FIELD EXPERIMENT",
+   "narration": "At the same time, researchers noticed another odd trick. While sprinting across sand dunes, Cataglyphis workers tilt their abdomen straight up into a vertical position. Like acrobats, this posture improves their agility and balance across burning ridges.",
+   "shots": [
+    {
+     "cue": "cataglyphis",
+     "type": "image",
+     "src": "images/ep20261219r260/grand_erg_occidental_and_gra.jpg",
+     "caption": "Vast sand ocean",
+     "sub": "Algerian Sahara",
+     "move": "left"
+    },
+    {
+     "cue": "acrobats",
+     "type": "info",
+     "kind": "compare",
+     "title": "Gait and Balance",
+     "items": [
+      {
+       "label": "Abdomen Posture",
+       "value": "Vertical",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Active Legs",
+       "value": "Quadrupedal",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-34.mp3",
+   "words": [
+    {
+     "w": "At",
+     "start": 0.003,
+     "end": 0.115
+    },
+    {
+     "w": "the",
+     "start": 0.115,
+     "end": 0.203
+    },
+    {
+     "w": "same",
+     "start": 0.203,
+     "end": 0.478
+    },
+    {
+     "w": "time,",
+     "start": 0.478,
+     "end": 1.028
+    },
+    {
+     "w": "researchers",
+     "start": 1.028,
+     "end": 1.603
+    },
+    {
+     "w": "noticed",
+     "start": 1.603,
+     "end": 1.978
+    },
+    {
+     "w": "another",
+     "start": 1.978,
+     "end": 2.378
+    },
+    {
+     "w": "odd",
+     "start": 2.378,
+     "end": 2.603
+    },
+    {
+     "w": "trick.",
+     "start": 2.603,
+     "end": 3.328
+    },
+    {
+     "w": "While",
+     "start": 3.328,
+     "end": 3.503
+    },
+    {
+     "w": "sprinting",
+     "start": 3.503,
+     "end": 3.903
+    },
+    {
+     "w": "across",
+     "start": 3.903,
+     "end": 4.228
+    },
+    {
+     "w": "sand",
+     "start": 4.228,
+     "end": 4.528
+    },
+    {
+     "w": "dunes,",
+     "start": 4.528,
+     "end": 5.153
+    },
+    {
+     "w": "Cataglyphis",
+     "start": 5.153,
+     "end": 5.778
+    },
+    {
+     "w": "workers",
+     "start": 5.778,
+     "end": 6.178
+    },
+    {
+     "w": "tilt",
+     "start": 6.178,
+     "end": 6.44
+    },
+    {
+     "w": "their",
+     "start": 6.44,
+     "end": 6.603
+    },
+    {
+     "w": "abdomen",
+     "start": 6.603,
+     "end": 7.065
+    },
+    {
+     "w": "straight",
+     "start": 7.065,
+     "end": 7.365
+    },
+    {
+     "w": "up",
+     "start": 7.365,
+     "end": 7.515
+    },
+    {
+     "w": "into",
+     "start": 7.515,
+     "end": 7.753
+    },
+    {
+     "w": "a",
+     "start": 7.753,
+     "end": 7.828
+    },
+    {
+     "w": "vertical",
+     "start": 7.828,
+     "end": 8.228
+    },
+    {
+     "w": "position.",
+     "start": 8.228,
+     "end": 9.228
+    },
+    {
+     "w": "Like",
+     "start": 9.228,
+     "end": 9.453
+    },
+    {
+     "w": "acrobats,",
+     "start": 9.453,
+     "end": 10.253
+    },
+    {
+     "w": "this",
+     "start": 10.253,
+     "end": 10.453
+    },
+    {
+     "w": "posture",
+     "start": 10.453,
+     "end": 10.878
+    },
+    {
+     "w": "improves",
+     "start": 10.878,
+     "end": 11.353
+    },
+    {
+     "w": "their",
+     "start": 11.353,
+     "end": 11.528
+    },
+    {
+     "w": "agility",
+     "start": 11.528,
+     "end": 12.078
+    },
+    {
+     "w": "and",
+     "start": 12.078,
+     "end": 12.203
+    },
+    {
+     "w": "balance",
+     "start": 12.203,
+     "end": 12.628
+    },
+    {
+     "w": "across",
+     "start": 12.628,
+     "end": 12.965
+    },
+    {
+     "w": "burning",
+     "start": 12.965,
+     "end": 13.328
+    },
+    {
+     "w": "ridges.",
+     "start": 13.328,
+     "end": 14.078
+    }
+   ],
+   "duration": 13.993
+  },
+  {
+   "type": "title",
+   "text": "MASTERING THE FURNACE",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/erg_tiffernine_1411_0777.jpg",
+   "caption": "Pastel sand dunes",
+   "sub": "Erg Tiffernine, Algeria",
+   "move": "right",
+   "date": "DESERT EVOLUTION",
+   "narration": "So why did this tiny creature evolve to live on the absolute brink of death? The answer comes down to escaping competition. By tolerating midday sand that kills all other insects, the silver ant claimed a desert niche entirely for itself.",
+   "shots": [
+    {
+     "cue": "escaping",
+     "type": "info",
+     "kind": "compare",
+     "title": "Predation Threat",
+     "items": [
+      {
+       "label": "Cooler Hours",
+       "value": "Lizard Patrol",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Midday Window",
+       "value": "Zero Predators",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "entirely",
+     "type": "image",
+     "src": "images/ep20261219r260/260_boa_vista.jpg",
+     "caption": "Scorched desert plateau",
+     "sub": "Hamada terrain",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-36.mp3",
+   "words": [
+    {
+     "w": "So",
+     "start": 0.051,
+     "end": 0.239
+    },
+    {
+     "w": "why",
+     "start": 0.239,
+     "end": 0.439
+    },
+    {
+     "w": "did",
+     "start": 0.439,
+     "end": 0.564
+    },
+    {
+     "w": "this",
+     "start": 0.564,
+     "end": 0.726
+    },
+    {
+     "w": "tiny",
+     "start": 0.726,
+     "end": 1.051
+    },
+    {
+     "w": "creature",
+     "start": 1.051,
+     "end": 1.664
+    },
+    {
+     "w": "evolve",
+     "start": 1.664,
+     "end": 2.051
+    },
+    {
+     "w": "to",
+     "start": 2.051,
+     "end": 2.176
+    },
+    {
+     "w": "live",
+     "start": 2.176,
+     "end": 2.439
+    },
+    {
+     "w": "on",
+     "start": 2.439,
+     "end": 2.539
+    },
+    {
+     "w": "the",
+     "start": 2.539,
+     "end": 2.664
+    },
+    {
+     "w": "absolute",
+     "start": 2.664,
+     "end": 3.126
+    },
+    {
+     "w": "brink",
+     "start": 3.126,
+     "end": 3.339
+    },
+    {
+     "w": "of",
+     "start": 3.339,
+     "end": 3.426
+    },
+    {
+     "w": "death?",
+     "start": 3.426,
+     "end": 4.051
+    },
+    {
+     "w": "The",
+     "start": 3.911,
+     "end": 4.036
+    },
+    {
+     "w": "answer",
+     "start": 4.036,
+     "end": 4.361
+    },
+    {
+     "w": "comes",
+     "start": 4.361,
+     "end": 4.636
+    },
+    {
+     "w": "down",
+     "start": 4.636,
+     "end": 4.961
+    },
+    {
+     "w": "to",
+     "start": 4.961,
+     "end": 5.086
+    },
+    {
+     "w": "escaping",
+     "start": 5.086,
+     "end": 5.536
+    },
+    {
+     "w": "competition.",
+     "start": 5.536,
+     "end": 6.611
+    },
+    {
+     "w": "By",
+     "start": 6.611,
+     "end": 6.786
+    },
+    {
+     "w": "tolerating",
+     "start": 6.786,
+     "end": 7.399
+    },
+    {
+     "w": "midday",
+     "start": 7.399,
+     "end": 7.799
+    },
+    {
+     "w": "sand",
+     "start": 7.799,
+     "end": 8.161
+    },
+    {
+     "w": "that",
+     "start": 8.161,
+     "end": 8.286
+    },
+    {
+     "w": "kills",
+     "start": 8.286,
+     "end": 8.699
+    },
+    {
+     "w": "all",
+     "start": 8.699,
+     "end": 8.961
+    },
+    {
+     "w": "other",
+     "start": 8.961,
+     "end": 9.211
+    },
+    {
+     "w": "insects,",
+     "start": 9.211,
+     "end": 10.036
+    },
+    {
+     "w": "the",
+     "start": 10.036,
+     "end": 10.174
+    },
+    {
+     "w": "silver",
+     "start": 10.174,
+     "end": 10.536
+    },
+    {
+     "w": "ant",
+     "start": 10.536,
+     "end": 10.811
+    },
+    {
+     "w": "claimed",
+     "start": 10.811,
+     "end": 11.099
+    },
+    {
+     "w": "a",
+     "start": 11.099,
+     "end": 11.174
+    },
+    {
+     "w": "desert",
+     "start": 11.174,
+     "end": 11.561
+    },
+    {
+     "w": "niche",
+     "start": 11.561,
+     "end": 11.836
+    },
+    {
+     "w": "entirely",
+     "start": 11.836,
+     "end": 12.411
+    },
+    {
+     "w": "for",
+     "start": 12.411,
+     "end": 12.561
+    },
+    {
+     "w": "itself.",
+     "start": 12.561,
+     "end": 13.311
+    }
+   ],
+   "duration": 13.204
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Libya",
+    "Egypt",
+    "Israel",
+    "Greece",
+    "Turkey"
+   ],
+   "highlight": [
+    "Morocco",
+    "Algeria",
+    "Israel",
+    "Spain",
+    "Greece"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CATAGLYPHIS RANGE",
+   "date": "DESERT EVOLUTION",
+   "narration": "Five different Cataglyphis species dominate the Sahara, with relatives stretching across Israel, southern Spain, Greece, and Central Asia. They turned the hottest hours of the day into an exclusive buffet, scavenged without a single predator in sight.",
+   "shots": [
+    {
+     "cue": "dominate",
+     "type": "info",
+     "kind": "bars",
+     "title": "Regional Species",
+     "sub": "known Cataglyphis species",
+     "items": [
+      {
+       "label": "Sahara Desert",
+       "value": 5.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Israel",
+       "value": 5.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "predator",
+     "type": "image",
+     "src": "images/ep20261219r260/utah_dunes_landscape_west_de.jpg",
+     "caption": "Dunes at sunset",
+     "move": "out",
+     "sub": "Erg Chebbi, Morocco"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-37.mp3",
+   "words": [
+    {
+     "w": "Five",
+     "start": 0.017,
+     "end": 0.317
+    },
+    {
+     "w": "different",
+     "start": 0.317,
+     "end": 0.617
+    },
+    {
+     "w": "Cataglyphis",
+     "start": 0.617,
+     "end": 1.167
+    },
+    {
+     "w": "species",
+     "start": 1.167,
+     "end": 1.642
+    },
+    {
+     "w": "dominate",
+     "start": 1.642,
+     "end": 2.054
+    },
+    {
+     "w": "the",
+     "start": 2.054,
+     "end": 2.142
+    },
+    {
+     "w": "Sahara,",
+     "start": 2.142,
+     "end": 2.867
+    },
+    {
+     "w": "with",
+     "start": 2.867,
+     "end": 3.042
+    },
+    {
+     "w": "relatives",
+     "start": 3.042,
+     "end": 3.492
+    },
+    {
+     "w": "stretching",
+     "start": 3.492,
+     "end": 3.854
+    },
+    {
+     "w": "across",
+     "start": 3.854,
+     "end": 4.192
+    },
+    {
+     "w": "Israel,",
+     "start": 4.192,
+     "end": 4.904
+    },
+    {
+     "w": "southern",
+     "start": 4.904,
+     "end": 5.267
+    },
+    {
+     "w": "Spain,",
+     "start": 5.267,
+     "end": 5.867
+    },
+    {
+     "w": "Greece,",
+     "start": 5.867,
+     "end": 6.317
+    },
+    {
+     "w": "and",
+     "start": 6.317,
+     "end": 6.442
+    },
+    {
+     "w": "Central",
+     "start": 6.442,
+     "end": 6.767
+    },
+    {
+     "w": "Asia.",
+     "start": 6.767,
+     "end": 7.567
+    },
+    {
+     "w": "They",
+     "start": 7.567,
+     "end": 7.742
+    },
+    {
+     "w": "turned",
+     "start": 7.742,
+     "end": 7.979
+    },
+    {
+     "w": "the",
+     "start": 7.979,
+     "end": 8.067
+    },
+    {
+     "w": "hottest",
+     "start": 8.067,
+     "end": 8.467
+    },
+    {
+     "w": "hours",
+     "start": 8.467,
+     "end": 8.754
+    },
+    {
+     "w": "of",
+     "start": 8.754,
+     "end": 8.829
+    },
+    {
+     "w": "the",
+     "start": 8.829,
+     "end": 8.917
+    },
+    {
+     "w": "day",
+     "start": 8.917,
+     "end": 9.217
+    },
+    {
+     "w": "into",
+     "start": 9.217,
+     "end": 9.454
+    },
+    {
+     "w": "an",
+     "start": 9.454,
+     "end": 9.542
+    },
+    {
+     "w": "exclusive",
+     "start": 9.542,
+     "end": 10.092
+    },
+    {
+     "w": "buffet,",
+     "start": 10.092,
+     "end": 10.804
+    },
+    {
+     "w": "scavenged",
+     "start": 10.804,
+     "end": 11.329
+    },
+    {
+     "w": "without",
+     "start": 11.329,
+     "end": 11.579
+    },
+    {
+     "w": "a",
+     "start": 11.579,
+     "end": 11.692
+    },
+    {
+     "w": "single",
+     "start": 11.692,
+     "end": 12.042
+    },
+    {
+     "w": "predator",
+     "start": 12.042,
+     "end": 12.467
+    },
+    {
+     "w": "in",
+     "start": 12.467,
+     "end": 12.617
+    },
+    {
+     "w": "sight.",
+     "start": 12.617,
+     "end": 13.242
+    }
+   ],
+   "duration": 13.096
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Survival Limits",
+   "items": [
+    {
+     "label": "Sand Heat",
+     "value": "~60°C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Thermal Ceiling",
+     "value": "53.6°C",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "DESERT EVOLUTION",
+   "narration": "No other known animal survives by anticipating cellular damage before stepping into the heat, nor reflects solar light with triangular hairs. From pre-made heat shock proteins to running on four legs, every millimetre of its body is tuned to cheat death.",
+   "shots": [
+    {
+     "cue": "damage",
+     "type": "image",
+     "src": "images/ep20261219r260/e_003261_e_maoris_in_north_a.jpg",
+     "caption": "Scorched dunes",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Western Sahara"
+    },
+    {
+     "cue": "legs",
+     "type": "info",
+     "kind": "bars",
+     "title": "Running Gait",
+     "sub": "functional limbs",
+     "items": [
+      {
+       "label": "Standard Insects",
+       "value": 6.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Silver Ant Sprint",
+       "value": 4.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-38.mp3",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.033,
+     "end": 0.233
+    },
+    {
+     "w": "other",
+     "start": 0.233,
+     "end": 0.508
+    },
+    {
+     "w": "known",
+     "start": 0.508,
+     "end": 0.758
+    },
+    {
+     "w": "animal",
+     "start": 0.758,
+     "end": 1.133
+    },
+    {
+     "w": "survives",
+     "start": 1.133,
+     "end": 1.683
+    },
+    {
+     "w": "by",
+     "start": 1.683,
+     "end": 1.833
+    },
+    {
+     "w": "anticipating",
+     "start": 1.833,
+     "end": 2.546
+    },
+    {
+     "w": "cellular",
+     "start": 2.546,
+     "end": 3.033
+    },
+    {
+     "w": "damage",
+     "start": 3.033,
+     "end": 3.558
+    },
+    {
+     "w": "before",
+     "start": 3.558,
+     "end": 3.908
+    },
+    {
+     "w": "stepping",
+     "start": 3.908,
+     "end": 4.246
+    },
+    {
+     "w": "into",
+     "start": 4.246,
+     "end": 4.421
+    },
+    {
+     "w": "the",
+     "start": 4.421,
+     "end": 4.508
+    },
+    {
+     "w": "heat,",
+     "start": 4.508,
+     "end": 5.121
+    },
+    {
+     "w": "nor",
+     "start": 5.121,
+     "end": 5.358
+    },
+    {
+     "w": "reflects",
+     "start": 5.358,
+     "end": 5.821
+    },
+    {
+     "w": "solar",
+     "start": 5.821,
+     "end": 6.183
+    },
+    {
+     "w": "light",
+     "start": 6.183,
+     "end": 6.458
+    },
+    {
+     "w": "with",
+     "start": 6.458,
+     "end": 6.608
+    },
+    {
+     "w": "triangular",
+     "start": 6.608,
+     "end": 7.208
+    },
+    {
+     "w": "hairs.",
+     "start": 7.208,
+     "end": 8.033
+    },
+    {
+     "w": "From",
+     "start": 8.033,
+     "end": 8.208
+    },
+    {
+     "w": "pre-made",
+     "start": 8.208,
+     "end": 8.658
+    },
+    {
+     "w": "heat",
+     "start": 8.658,
+     "end": 8.896
+    },
+    {
+     "w": "shock",
+     "start": 8.896,
+     "end": 9.183
+    },
+    {
+     "w": "proteins",
+     "start": 9.183,
+     "end": 9.946
+    },
+    {
+     "w": "to",
+     "start": 9.946,
+     "end": 10.083
+    },
+    {
+     "w": "running",
+     "start": 10.083,
+     "end": 10.346
+    },
+    {
+     "w": "on",
+     "start": 10.346,
+     "end": 10.521
+    },
+    {
+     "w": "four",
+     "start": 10.521,
+     "end": 10.758
+    },
+    {
+     "w": "legs,",
+     "start": 10.758,
+     "end": 11.358
+    },
+    {
+     "w": "every",
+     "start": 11.358,
+     "end": 11.658
+    },
+    {
+     "w": "millimetre",
+     "start": 11.658,
+     "end": 12.171
+    },
+    {
+     "w": "of",
+     "start": 12.171,
+     "end": 12.246
+    },
+    {
+     "w": "its",
+     "start": 12.246,
+     "end": 12.408
+    },
+    {
+     "w": "body",
+     "start": 12.408,
+     "end": 12.708
+    },
+    {
+     "w": "is",
+     "start": 12.708,
+     "end": 12.858
+    },
+    {
+     "w": "tuned",
+     "start": 12.858,
+     "end": 13.121
+    },
+    {
+     "w": "to",
+     "start": 13.121,
+     "end": 13.208
+    },
+    {
+     "w": "cheat",
+     "start": 13.208,
+     "end": 13.433
+    },
+    {
+     "w": "death.",
+     "start": 13.433,
+     "end": 14.033
+    }
+   ],
+   "duration": 13.872
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r260/moonlight_in_the_sahara.jpg",
+   "caption": "Dunes under open night",
+   "sub": "Sahara, Morocco",
+   "move": "in",
+   "date": "DESERT EVOLUTION",
+   "narration": "Would you rather have built-in silver armor to beat extreme heat, or a built-in solar compass to never get lost? Let me know what you think down below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "armor",
+     "type": "image",
+     "src": "images/ep20261219r260/1794_boulton_and_anville_wal.jpg",
+     "caption": "Endless open desert",
+     "move": "out",
+     "sub": "Western Sahara"
+    },
+    {
+     "cue": "lost",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Egypt"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria",
+      "Libya",
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE GREAT SAHARA"
+    }
+   ],
+   "audio": "audio/ep20261219r260/scene-39.mp3",
+   "words": [
+    {
+     "w": "Would",
+     "start": 0.0,
+     "end": 0.125
+    },
+    {
+     "w": "you",
+     "start": 0.125,
+     "end": 0.225
+    },
+    {
+     "w": "rather",
+     "start": 0.225,
+     "end": 0.5
+    },
+    {
+     "w": "have",
+     "start": 0.5,
+     "end": 0.7
+    },
+    {
+     "w": "built-in",
+     "start": 0.7,
+     "end": 1.138
+    },
+    {
+     "w": "silver",
+     "start": 1.138,
+     "end": 1.5
+    },
+    {
+     "w": "armor",
+     "start": 1.5,
+     "end": 1.85
+    },
+    {
+     "w": "to",
+     "start": 1.85,
+     "end": 1.95
+    },
+    {
+     "w": "beat",
+     "start": 1.95,
+     "end": 2.15
+    },
+    {
+     "w": "extreme",
+     "start": 2.15,
+     "end": 2.6
+    },
+    {
+     "w": "heat,",
+     "start": 2.6,
+     "end": 3.225
+    },
+    {
+     "w": "or",
+     "start": 3.225,
+     "end": 3.35
+    },
+    {
+     "w": "a",
+     "start": 3.35,
+     "end": 3.425
+    },
+    {
+     "w": "built-in",
+     "start": 3.425,
+     "end": 3.863
+    },
+    {
+     "w": "solar",
+     "start": 3.863,
+     "end": 4.2
+    },
+    {
+     "w": "compass",
+     "start": 4.2,
+     "end": 4.6
+    },
+    {
+     "w": "to",
+     "start": 4.6,
+     "end": 4.725
+    },
+    {
+     "w": "never",
+     "start": 4.725,
+     "end": 4.975
+    },
+    {
+     "w": "get",
+     "start": 4.975,
+     "end": 5.15
+    },
+    {
+     "w": "lost?",
+     "start": 5.15,
+     "end": 5.875
+    },
+    {
+     "w": "Let",
+     "start": 5.878,
+     "end": 5.991
+    },
+    {
+     "w": "me",
+     "start": 5.991,
+     "end": 6.091
+    },
+    {
+     "w": "know",
+     "start": 6.091,
+     "end": 6.241
+    },
+    {
+     "w": "what",
+     "start": 6.241,
+     "end": 6.366
+    },
+    {
+     "w": "you",
+     "start": 6.366,
+     "end": 6.453
+    },
+    {
+     "w": "think",
+     "start": 6.453,
+     "end": 6.628
+    },
+    {
+     "w": "down",
+     "start": 6.628,
+     "end": 6.841
+    },
+    {
+     "w": "below.",
+     "start": 6.841,
+     "end": 7.478
+    },
+    {
+     "w": "Subscribe",
+     "start": 7.478,
+     "end": 7.928
+    },
+    {
+     "w": "to",
+     "start": 7.928,
+     "end": 8.028
+    },
+    {
+     "w": "Polo",
+     "start": 8.028,
+     "end": 8.353
+    },
+    {
+     "w": "for",
+     "start": 8.353,
+     "end": 8.466
+    },
+    {
+     "w": "a",
+     "start": 8.466,
+     "end": 8.528
+    },
+    {
+     "w": "new",
+     "start": 8.528,
+     "end": 8.703
+    },
+    {
+     "w": "story",
+     "start": 8.703,
+     "end": 9.053
+    },
+    {
+     "w": "every",
+     "start": 9.053,
+     "end": 9.341
+    },
+    {
+     "w": "day.",
+     "start": 9.341,
+     "end": 9.903
+    }
+   ],
+   "duration": 9.813
+  }
+ ]
+}
