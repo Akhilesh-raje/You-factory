@@ -1,0 +1,54 @@
+{
+ "title": "THE SPICE HEIST / THAT BROKE VOC",
+ "shortTitle": [
+  "THE SPICE HEIST",
+  "THAT BROKE VOC"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r256/miniature_nutmeg_grater_met.jpg",
+   "caption": "Nutmeg Luxury",
+   "sub": "Silver Grater",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "For nearly two centuries, the Dutch maintained an iron monopoly over the world's nutmeg.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r256/banda1810cole.jpg",
+   "caption": "Captain Cole",
+   "sub": "Banda 1810",
+   "move": "left",
+   "narration": "That ended in 1810 when British Captain Cole invaded the Spice Islands and stole live seedlings.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sri Lanka",
+    "Grenada"
+   ],
+   "highlight": [
+    "Sri Lanka",
+    "Grenada"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "GLOBAL CROPS",
+   "narration": "They replanted them across Ceylon, Grenada, and Singapore, smashing Dutch supremacy forever. Check out Polo for more.",
+   "shots": [],
+   "bg": "images/ep20261219r256/1664_1668_nicolls_map_of_new.jpg"
+  }
+ ]
+}

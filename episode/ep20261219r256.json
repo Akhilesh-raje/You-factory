@@ -1,0 +1,1277 @@
+{
+ "title": "Why Did the Dutch Trade MANHATTAN for a Tiny Island?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/congress_of_breda.jpg",
+   "caption": "Treaty of Breda",
+   "sub": "1667",
+   "move": "in",
+   "old": true,
+   "date": "1667",
+   "narration": "In the summer of 1667, the English kept the island of Manhattan, and Run was formally abandoned to the Dutch. I'm Maya, welcome to Polo—and this trade honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "manhattan",
+     "type": "image",
+     "src": "images/ep20261219r256/1664_1668_nicolls_map_of_new.jpg",
+     "caption": "Manhattan Island",
+     "sub": "ca. 1664",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261219r256/amh_4740_na_map_of_poeloe_ru.jpg",
+     "caption": "Pulo Run",
+     "sub": "Banda Sea",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/rembrandt_de_staalmeesters_h.jpg",
+   "caption": "Dutch Merchants",
+   "sub": "17th Century",
+   "move": "right",
+   "old": true,
+   "date": "1667",
+   "narration": "To modern eyes, surrendering the future financial capital of the planet sounds insane. But back then, Dutch merchants celebrated in the streets of Amsterdam.",
+   "shots": [
+    {
+     "cue": "planet",
+     "type": "image",
+     "src": "images/ep20261219r256/1899_home_life_map_of_new_yo.jpg",
+     "caption": "Modern New York",
+     "sub": "1899 Map",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/pulau_run_c_1790.jpg",
+   "caption": "Run Island",
+   "sub": "ca. 1790",
+   "move": "out",
+   "old": true,
+   "date": "1667",
+   "narration": "They believed they had completely outsmarted the British Crown. So what was on this remote patch of jungle that made New York look worthless?",
+   "shots": [
+    {
+     "cue": "outsmarted",
+     "type": "image",
+     "src": "images/ep20261219r256/bandabesarislandseenfromfort.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "patch",
+     "type": "image",
+     "src": "images/ep20261219r256/bandavolcano_jpg.jpg",
+     "caption": "Banda Islands",
+     "move": "in",
+     "sub": "Maluku"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A SPECK IN THE BANDA SEA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Indonesia"
+   ],
+   "highlight": [
+    "Indonesia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RUN ISLAND",
+   "date": "1616",
+   "narration": "The tiny prize was an island called Run, hidden deep in the Banda Islands of eastern Indonesia. It measures just three kilometers long and one kilometer wide.",
+   "shots": [
+    {
+     "cue": "banda",
+     "type": "image",
+     "src": "images/ep20261219r256/maluku_islands_en.jpg",
+     "caption": "Maluku Islands",
+     "sub": "Indonesia",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "three",
+     "type": "image",
+     "src": "images/ep20261219r256/bandavolcano_jpg.jpg",
+     "caption": "Gunung Api Volcano",
+     "sub": "Banda",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/amh_4740_na_map_of_poeloe_ru.jpg",
+   "caption": "Chart of Run",
+   "sub": "17th Century",
+   "move": "in",
+   "old": true,
+   "date": "1616",
+   "narration": "You can walk across the whole island in an afternoon. Yet in the seventeenth century, Run was at the dead center of global trade.",
+   "shots": [
+    {
+     "cue": "walk",
+     "type": "image",
+     "src": "images/ep20261219r256/banda_0039.jpg",
+     "caption": "Banda Group",
+     "sub": "From Volcano",
+     "move": "left"
+    },
+    {
+     "cue": "global",
+     "type": "image",
+     "src": "images/ep20261219r256/miniature_nutmeg_grater_met.jpg",
+     "caption": "Silver Nutmeg Grater",
+     "sub": "London 1698",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/van_minderhout_battle_of_low.jpg",
+   "caption": "Precious Spice",
+   "move": "in",
+   "sub": "Luxury Item",
+   "date": "1616",
+   "narration": "The secret was growing on the trees: nutmeg and mace. Back then, these aromatic spices grew almost nowhere else on Earth.",
+   "shots": [
+    {
+     "cue": "trees",
+     "type": "image",
+     "src": "images/ep20261219r256/bandabesarislandseenfromfort.jpg",
+     "caption": "Spice Island Groves",
+     "sub": "Banda Besar",
+     "move": "in"
+    },
+    {
+     "cue": "earth",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SPICE ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/rembrandt_de_staalmeesters_h.jpg",
+   "caption": "Amsterdam Elite",
+   "sub": "Dutch Republic",
+   "move": "out",
+   "old": true,
+   "date": "1616",
+   "narration": "Nutmeg was a luxury spice worth its weight in gold across Europe. But one company wanted every single seed for itself.",
+   "shots": [
+    {
+     "cue": "gold",
+     "type": "image",
+     "src": "images/ep20261219r256/1868_knapp_map_of_northern_m.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "company",
+     "type": "image",
+     "src": "images/ep20261219r256/pulau_run_c_1790.jpg",
+     "caption": "Dutch Indiamen",
+     "sub": "Banda Sea",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE 1,540-DAY SIEGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/1868_shannon_and_rogers_map.jpg",
+   "caption": "Run Roadstead",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Spice Ships",
+   "date": "1616–1620",
+   "narration": "The Dutch East India Company, known as the VOC, had spent years eliminating every rival in Asia. Come 1663, both local contenders and European rivals like Portugal had been cleared out, leaving Run's nutmeg groves as the final holdout.",
+   "shots": [
+    {
+     "cue": "eliminating",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VOC EXPANSION"
+    },
+    {
+     "cue": "like",
+     "type": "image",
+     "src": "images/ep20261219r256/1870_hardy_map_of_manhattan.jpg",
+     "caption": "Fort Belgica Lookout",
+     "move": "in",
+     "sub": "Banda Islands"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/1870_knapp_map_of_northern_m.jpg",
+   "caption": "Defenses of Run",
+   "move": "in",
+   "sub": "Dutch Archives",
+   "date": "1616–1620",
+   "narration": "Only Run held out. Fearing the Dutch, the islanders pledged allegiance to the English East India Company on Christmas Day, 1616.",
+   "shots": [
+    {
+     "cue": "allegiance",
+     "type": "image",
+     "src": "images/ep20261219r256/jasper_danckaerts_map_based.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "christmas",
+     "type": "image",
+     "src": "images/ep20261219r256/cornelis_de_witt_door_jan_de.jpg",
+     "caption": "Banda Waters",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Approaches"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/banda1810cole.jpg",
+   "caption": "Banda Outposts",
+   "sub": "Banda Neira",
+   "move": "right",
+   "date": "1616–1620",
+   "narration": "An English captain named Nathaniel Courthope arrived with just thirty-nine European defenders. He built forts overlooking the eastern water approaches and dug in.",
+   "shots": [
+    {
+     "cue": "european",
+     "type": "image",
+     "src": "images/ep20261219r256/van_minderhout_battle_of_low.jpg",
+     "caption": "Naval Clash",
+     "sub": "17th Century",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "forts",
+     "type": "image",
+     "src": "images/ep20261219r256/r_p_bolton_indicating_native.jpg",
+     "caption": "Fort Belgica",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Banda"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/map_of_venice_met_dp828280.jpg",
+   "caption": "Siege of Run",
+   "move": "in",
+   "sub": "Banda Waters",
+   "date": "1616–1620",
+   "narration": "The Dutch laid siege, sinking English ships and blockading the shore. Yet Courthope and his local allies held out for 1,540 days—over four entire years.",
+   "shots": [
+    {
+     "cue": "sinking",
+     "type": "image",
+     "src": "images/ep20261219r256/portret_van_cornelis_de_witt.jpg",
+     "caption": "Naval Warfare",
+     "move": "in",
+     "fit": "contain",
+     "sub": "1665"
+    },
+    {
+     "cue": "allies",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1540 DAYS HELD"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/map_of_new_york_in_1695.jpg",
+   "caption": "Fall of Run",
+   "move": "in",
+   "sub": "1620",
+   "date": "1616–1620",
+   "narration": "When Courthope was finally killed in an attack in 1620, the English abandoned the island. What the Dutch did next was ruthless.",
+   "shots": [
+    {
+     "cue": "english",
+     "type": "image",
+     "src": "images/ep20261219r256/jan_de_baen_portret_van_corn.jpg",
+     "caption": "Banda Islands",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Volcanic Soil"
+    },
+    {
+     "cue": "ruthless",
+     "type": "image",
+     "src": "images/ep20261219r256/dutch_attack_on_the_medway_j.jpg",
+     "caption": "Banda Archipelago",
+     "move": "in",
+     "sub": "VOC Control"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ERASING THE NUTMEG",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/cornelis_de_witt_pa03328.jpg",
+   "caption": "Cleared Groves",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Run Island",
+   "date": "1620–1664",
+   "narration": "The VOC killed or enslaved every adult man on Run, exiled the women and children, and chopped down every single nutmeg tree on the island.",
+   "shots": [
+    {
+     "cue": "exiled",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BANDA REGENCY"
+    },
+    {
+     "cue": "chopped",
+     "type": "image",
+     "src": "images/ep20261219r256/cornelis_de_witt_pa04403.jpg",
+     "caption": "Barren Island",
+     "move": "in",
+     "fit": "contain",
+     "sub": "VOC Map"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/johan_and_cornelis_de_witt_p.jpg",
+   "caption": "Patrolled Coast",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Pulau Run",
+   "date": "1620–1664",
+   "narration": "They wanted it so barren that England would never bother returning. The VOC turned Run into a cattle pasture and inspected it every year.",
+   "shots": [
+    {
+     "cue": "cattle",
+     "type": "image",
+     "src": "images/ep20261219r256/banda_0039.jpg",
+     "caption": "Isolated Islands",
+     "sub": "Banda Group",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/cornelis_de_witt_door_jan_de.jpg",
+   "caption": "Cornelis de Witt",
+   "sub": "Dutch Leader",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "1620–1664",
+   "narration": "Treaties ordered Run returned to England, but the Dutch refused to give it up. Toward the end of 1664, English forces reclaimed Run, but the Dutch drove them out once more and completely leveled the spice trees.",
+   "shots": [
+    {
+     "cue": "refused",
+     "type": "image",
+     "src": "images/ep20261219r256/congress_of_breda.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "reoccupied",
+     "type": "image",
+     "src": "images/ep20261219r256/1899_home_life_map_of_new_yo.jpg",
+     "caption": "Conflict on Run",
+     "move": "out",
+     "sub": "1664"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Suriname",
+    "Ghana"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL THEATER",
+   "date": "1620–1664",
+   "narration": "Meanwhile, halfway across the planet, England struck a massive blow in North America. That set off an all-out global war.",
+   "shots": [
+    {
+     "cue": "america",
+     "type": "image",
+     "src": "images/ep20261219r256/1664_1668_nicolls_map_of_new.jpg",
+     "caption": "New Amsterdam",
+     "sub": "August 1664",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "global",
+     "type": "image",
+     "src": "images/ep20261219r256/1868_knapp_map_of_northern_m.jpg",
+     "caption": "Second Dutch War",
+     "move": "out",
+     "sub": "1665"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WAR FOR TRADE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/1868_shannon_and_rogers_map.jpg",
+   "caption": "New York Island",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Nicolls Map",
+   "date": "1664–1667",
+   "narration": "In August 1664, English forces sailed into North America and seized New Netherland. The Duke of York promptly renamed its capital from New Amsterdam to New York.",
+   "shots": [
+    {
+     "cue": "forces",
+     "type": "map",
+     "focus": [
+      "Ghana"
+     ],
+     "highlight": [
+      "United Kingdom"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ATLANTIC SEIZURE"
+    },
+    {
+     "cue": "capital",
+     "type": "image",
+     "src": "images/ep20261219r256/map_of_new_york_in_1695.jpg",
+     "caption": "New York Town",
+     "sub": "Late 1600s",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/1870_hardy_map_of_manhattan.jpg",
+   "caption": "Battle of Lowestoft",
+   "move": "out",
+   "sub": "June 1665",
+   "date": "1664–1667",
+   "narration": "This sparked the Second Anglo-Dutch War. It was fought across the North Sea, the coast of modern Ghana, and the sugar plantations of the Caribbean.",
+   "shots": [
+    {
+     "cue": "ghana",
+     "type": "map",
+     "focus": [
+      "Ghana"
+     ],
+     "highlight": [
+      "Ghana"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WEST AFRICA"
+    },
+    {
+     "cue": "caribbean",
+     "type": "map",
+     "focus": [
+      "Suriname"
+     ],
+     "highlight": [
+      "Suriname"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SURINAME"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/1870_knapp_map_of_northern_m.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "1664–1667",
+   "narration": "England suffered staggering financial strain and domestic disasters, including the Great Fire of London. To save cash, King Charles the Second decommissioned his battle fleet.",
+   "shots": [
+    {
+     "cue": "fire",
+     "type": "image",
+     "src": "images/ep20261219r256/johan_and_cornelis_de_witt_p.jpg",
+     "caption": "Dutch Leaders",
+     "sub": "De Witt Brothers",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "fleet",
+     "type": "image",
+     "src": "images/ep20261219r256/dutch_attack_on_the_medway_j.jpg",
+     "caption": "Raid on the Medway",
+     "sub": "June 1667",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/jasper_danckaerts_map_based.jpg",
+   "caption": "Burning the Fleet",
+   "move": "out",
+   "sub": "Medway River",
+   "date": "1664–1667",
+   "narration": "The Dutch struck instantly. In June 1667, their ships sailed right up the River Medway in England, burning English warships at anchor in a humiliating raid.",
+   "shots": [
+    {
+     "cue": "ships",
+     "type": "image",
+     "src": "images/ep20261219r256/cornelis_de_witt_pa03328.jpg",
+     "caption": "Cornelis de Witt",
+     "sub": "At the Medway",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "humiliating",
+     "type": "image",
+     "src": "images/ep20261219r256/maluku_islands_en.jpg",
+     "caption": "Peace Talks",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Breda"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TRADE OF THE CENTURY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/r_p_bolton_indicating_native.jpg",
+   "caption": "Treaty of Breda",
+   "move": "out",
+   "fit": "contain",
+   "sub": "July 31, 1667",
+   "date": "1667",
+   "narration": "Both exhausted sides met in the Dutch city of Breda to settle terms. And here is where the famous legal rule took over: uti possidetis—what you hold, you keep.",
+   "shots": [
+    {
+     "cue": "settle",
+     "type": "image",
+     "src": "images/ep20261219r256/jan_de_baen_portret_van_corn.jpg",
+     "caption": "Dutch Delegates",
+     "sub": "Cornelis de Witt",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "keep",
+     "type": "map",
+     "focus": [
+      "Suriname",
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Suriname"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STATUS QUO"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Suriname",
+    "Ghana",
+    "Indonesia"
+   ],
+   "highlight": [
+    "Suriname",
+    "Indonesia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DUTCH GAINS",
+   "date": "1667",
+   "narration": "On July 31, 1667, the Treaty of Breda was signed. The Dutch kept Suriname in South America, Fort Cormantin in Africa, and undisputed control of Run.",
+   "shots": [
+    {
+     "cue": "africa",
+     "type": "map",
+     "focus": [
+      "Ghana"
+     ],
+     "highlight": [
+      "Ghana"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FORT CORMANTIN"
+    },
+    {
+     "cue": "run",
+     "type": "image",
+     "src": "images/ep20261219r256/miniature_nutmeg_grater_met.jpg",
+     "caption": "Island of Run",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Dutch Territory"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/map_of_venice_met_dp828280.jpg",
+   "caption": "Manhattan Kept",
+   "move": "out",
+   "sub": "English Crown",
+   "date": "1667",
+   "narration": "In return, England formally abandoned all claims to Run. And in exchange for letting Run go, England got to keep the island of Manhattan.",
+   "shots": [
+    {
+     "cue": "claims",
+     "type": "image",
+     "src": "images/ep20261219r256/banda1810cole.jpg",
+     "caption": "Run Island",
+     "move": "out",
+     "sub": "Secured Monopoly"
+    },
+    {
+     "cue": "exchange",
+     "type": "image",
+     "src": "images/ep20261219r256/portret_van_cornelis_de_witt.jpg",
+     "caption": "New York Harbour",
+     "move": "out",
+     "fit": "contain",
+     "sub": "English Settlement"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/cornelis_de_witt_pa04403.jpg",
+   "caption": "Early Manhattan Trails",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Wild Woods",
+   "date": "1667",
+   "narration": "To the Dutch, this was a triumph. Manhattan was just a muddy fur-trading post surrounded by woods, while Run locked down the global nutmeg monopoly.",
+   "shots": [
+    {
+     "cue": "muddy",
+     "type": "image",
+     "src": "images/ep20261219r256/bandabesarislandseenfromfort.jpg",
+     "caption": "Early Brooklyn Heights View",
+     "move": "left",
+     "sub": "1679"
+    },
+    {
+     "cue": "monopoly",
+     "type": "image",
+     "src": "images/ep20261219r256/bandavolcano_jpg.jpg",
+     "caption": "Spice Wealth",
+     "move": "left",
+     "sub": "VOC Prize"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BIGGEST OF APPLES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/van_minderhout_battle_of_low.jpg",
+   "caption": "Dutch Fleet",
+   "move": "left",
+   "sub": "Banda Sea",
+   "date": "1810–PRESENT",
+   "narration": "For more than a century, the trade paid off for the Dutch. Their iron grip on nutmeg and mace lasted all the way into the Napoleonic Wars.",
+   "shots": [
+    {
+     "cue": "century",
+     "type": "image",
+     "src": "images/ep20261219r256/congress_of_breda.jpg",
+     "caption": "Banda Stronghold",
+     "move": "left",
+     "sub": "Fort Belgica"
+    },
+    {
+     "cue": "napoleonic",
+     "type": "image",
+     "src": "images/ep20261219r256/rembrandt_de_staalmeesters_h.jpg",
+     "caption": "Captain Cole Capture",
+     "move": "left",
+     "sub": "1810"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/1899_home_life_map_of_new_yo.jpg",
+   "caption": "British Assault",
+   "move": "left",
+   "sub": "Banda Neira 1810",
+   "date": "1810–PRESENT",
+   "narration": "Fast forward to 1810, when British troops commanded by Captain Cole launched an assault and seized the Spice Islands. By 1817, the British transferred living nutmeg trees to Ceylon, Grenada, and Singapore.",
+   "shots": [
+    {
+     "cue": "transferred",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "Sri Lanka"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRANSPLANT TO CEYLON"
+    },
+    {
+     "cue": "grenada",
+     "type": "map",
+     "focus": [
+      "Grenada"
+     ],
+     "highlight": [
+      "Grenada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GRENADA GROVES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/1868_knapp_map_of_northern_m.jpg",
+   "caption": "Manhattan Expanding",
+   "move": "left",
+   "sub": "1870",
+   "date": "1810–PRESENT",
+   "narration": "Just like that, the Dutch spice monopoly collapsed forever. Meanwhile, that quiet fur outpost called Manhattan exploded into the financial capital of the Western hemisphere.",
+   "shots": [
+    {
+     "cue": "collapsed",
+     "type": "image",
+     "src": "images/ep20261219r256/1868_shannon_and_rogers_map.jpg",
+     "caption": "Quiet Banda",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Modern Era"
+    },
+    {
+     "cue": "exploded",
+     "type": "image",
+     "src": "images/ep20261219r256/1870_hardy_map_of_manhattan.jpg",
+     "caption": "Metropolis of New York",
+     "move": "left",
+     "sub": "1899"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/1870_knapp_map_of_northern_m.jpg",
+   "caption": "Nutmeg Islands Today",
+   "move": "left",
+   "sub": "Banda Sea",
+   "date": "1810–PRESENT",
+   "narration": "Historian Giles Milton framed it brilliantly: forfeiting Run might have stripped England of her nutmeg, but it handed her the grandest apple of all. Nutmeg trees still grow on Run today, but the island holds only a quiet rural community.",
+   "shots": [
+    {
+     "cue": "apples",
+     "type": "image",
+     "src": "images/ep20261219r256/banda_0039.jpg",
+     "caption": "New York City",
+     "move": "left",
+     "sub": "1868 Map"
+    },
+    {
+     "cue": "rural",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MALUKU PROVINCE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/jasper_danckaerts_map_based.jpg",
+   "caption": "Upper Manhattan",
+   "move": "left",
+   "sub": "1870 Survey",
+   "date": "1810–PRESENT",
+   "narration": "Looking back, would you have traded the world's most lucrative spice for a patch of wild woods? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "spice",
+     "type": "image",
+     "src": "images/ep20261219r256/cornelis_de_witt_door_jan_de.jpg",
+     "caption": "Historic Spice",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Nutmeg"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia",
+      "United Kingdom"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GENESIS OF EMPIRE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/maluku_islands_en.jpg",
+   "caption": "Cornelis de Witt",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Dutch Statesman",
+   "date": "1667–1674",
+   "narration": "Historians still argue about whether England or the Netherlands actually won the deal. Historian John Keay called tiny Run the genesis of the entire British Empire, comparing its significance to Runnymede. But at Breda, English diplomats were desperate to escape financial ruin and secure a lasting peace.",
+   "shots": [
+    {
+     "cue": "john",
+     "type": "image",
+     "src": "images/ep20261219r256/amh_4740_na_map_of_poeloe_ru.jpg",
+     "caption": "Maluku Archipelago",
+     "move": "left",
+     "sub": "Spice Islands"
+    },
+    {
+     "cue": "desperate",
+     "type": "image",
+     "src": "images/ep20261219r256/r_p_bolton_indicating_native.jpg",
+     "caption": "Dutch Leadership",
+     "move": "left",
+     "fit": "contain",
+     "sub": "The Hague"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium"
+   ],
+   "highlight": [
+    "Netherlands",
+    "France"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FRENCH ADVANCE",
+   "date": "1667–1674",
+   "narration": "English negotiators originally demanded William of Orange become Dutch leader and asked for the return of Run. But the States-General flatly refused. When French armies marched into the Spanish Netherlands in May, panic forced both sides to drop their pride and sign immediately.",
+   "shots": [
+    {
+     "cue": "demanded",
+     "type": "image",
+     "src": "images/ep20261219r256/miniature_nutmeg_grater_met.jpg",
+     "caption": "De Witt Brothers",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Dutch Republic"
+    },
+    {
+     "cue": "marched",
+     "type": "image",
+     "src": "images/ep20261219r256/map_of_venice_met_dp828280.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/banda1810cole.jpg",
+   "caption": "Upper Manhattan",
+   "move": "left",
+   "sub": "1868 Survey",
+   "date": "1667–1674",
+   "narration": "Under the principle of uti possidetis, whatever land you held on May twentieth, you kept. King Charles walked away with the whole territory of New Netherland. That single sweep of land would eventually be carved into six separate American colonies, from New York down to Delaware.",
+   "shots": [
+    {
+     "cue": "territory",
+     "type": "image",
+     "src": "images/ep20261219r256/portret_van_cornelis_de_witt.jpg",
+     "caption": "New York Harbour",
+     "move": "left",
+     "fit": "contain",
+     "sub": "1679"
+    },
+    {
+     "cue": "carved",
+     "type": "info",
+     "kind": "compare",
+     "title": "Colonies Formed",
+     "items": [
+      {
+       "label": "From Run",
+       "value": "0 colonies",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "From New Netherland",
+       "value": "6 colonies",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ghana",
+    "Indonesia"
+   ],
+   "highlight": [
+    "United Kingdom",
+    "Netherlands"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL CEASEFIRE",
+   "date": "1667–1674",
+   "narration": "To prevent fresh skirmishes, the treaty staggered enforcement across the globe. Hostilities ended in the North Sea by September, off West Africa by November, and across the distant spice islands by April 1668. But the bitter memory of losing Run never entirely faded from English minds.",
+   "shots": [
+    {
+     "cue": "africa",
+     "type": "map",
+     "focus": [
+      "Ghana"
+     ],
+     "highlight": [
+      "Ghana"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AFRICAN FORTS"
+    },
+    {
+     "cue": "memory",
+     "type": "image",
+     "src": "images/ep20261219r256/pulau_run_c_1790.jpg",
+     "caption": "Seaborne Trade",
+     "move": "left",
+     "sub": "17th Century"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TWO ISLANDS, TWO FATES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "1667 Value Perception",
+   "items": [
+    {
+     "label": "Run Island",
+     "value": "Nutmeg Monopoly",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Manhattan",
+     "value": "Fur Trading Post",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT",
+   "narration": "So why did the Dutch trade Manhattan for a speck of volcanic rock? Because in the Treaty of Breda, England kept New Netherland while Run was formally abandoned to the Dutch. Nutmeg was a guaranteed fortune right now, while North American timber and beaver pelts were an unpredictable gamble.",
+   "shots": [
+    {
+     "cue": "breda",
+     "type": "image",
+     "src": "images/ep20261219r256/map_of_new_york_in_1695.jpg",
+     "caption": "Manhattan Wilderness",
+     "move": "left",
+     "sub": "Pre-Colonial"
+    },
+    {
+     "cue": "gamble",
+     "type": "image",
+     "src": "images/ep20261219r256/1664_1668_nicolls_map_of_new.jpg",
+     "caption": "Manhattan Growth",
+     "move": "left",
+     "sub": "1870 Map"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/jan_de_baen_portret_van_corn.jpg",
+   "caption": "City of New York",
+   "move": "left",
+   "fit": "contain",
+   "sub": "1868",
+   "date": "PRESENT",
+   "narration": "Today, the contrast between these two traded islands could not be more dramatic. Manhattan is packed with millions of commuters and towering skyscrapers. Run, by comparison, remains a quiet haven within Indonesia's Maluku province, where Dutch colonial rule finally came to an end in 1949.",
+   "shots": [
+    {
+     "cue": "skyscrapers",
+     "type": "image",
+     "src": "images/ep20261219r256/dutch_attack_on_the_medway_j.jpg",
+     "caption": "Manhattan Avenues",
+     "move": "left",
+     "sub": "Late 1800s"
+    },
+    {
+     "cue": "haven",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MALUKU PROVINCE"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "2020 Census Population",
+   "sub": "people, 2020",
+   "items": [
+    {
+     "label": "Banda Islands",
+     "value": 20924.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Central Maluku",
+     "value": 423094.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "PRESENT",
+   "narration": "Across the entire Banda Islands group, the 2020 census counted around twenty-one thousand people. On Run itself, daily life centers around simple village paths, where children attend junior high at SMP Negeri 82 and elementary school at SD Negeri 72.",
+   "shots": [
+    {
+     "cue": "paths",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PULAU RUN"
+    },
+    {
+     "cue": "elementary",
+     "type": "image",
+     "src": "images/ep20261219r256/cornelis_de_witt_pa04403.jpg",
+     "caption": "Colonial Legacy",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Banda Archives"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r256/cornelis_de_witt_pa03328.jpg",
+   "caption": "Dutch Era",
+   "move": "left",
+   "fit": "contain",
+   "sub": "17th Century",
+   "date": "PRESENT",
+   "narration": "Nutmeg still flourishes on Run's hillsides, while visitors fly into tiny Bandanaira airport for world-class reef snorkeling and diving. But the global spice monopoly is gone forever. In the Treaty of Breda, England kept Manhattan in return for Run being formally abandoned to the Dutch. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "airport",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BANDANAIRA AIRPORT"
+    },
+    {
+     "cue": "manhattan",
+     "type": "image",
+     "src": "images/ep20261219r256/johan_and_cornelis_de_witt_p.jpg",
+     "caption": "Manhattan Island",
+     "move": "left",
+     "fit": "contain",
+     "sub": "19th Century"
+    },
+    {
+     "cue": "subscribe",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  }
+ ]
+}
