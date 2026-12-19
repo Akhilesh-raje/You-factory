@@ -518,5 +518,13 @@
   "kind": "bug",
   "summary": "The map generation script failed because the required asset file 'assets/bluemarble-24000.jpg' was missing or not downloaded in the repository environment.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/67 - auto-merged and re-ran"
+ },
+ {
+  "run": "50539645456",
+  "date": "2026-12-19 22:03",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The shell script 'scripts/get_bluemarble.sh' lacks executable permissions, causing a PermissionError when invoked by the maps generation step.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/68"
  }
 ]
