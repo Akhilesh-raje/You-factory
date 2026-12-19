@@ -484,7 +484,7 @@
   "date": "2026-12-19 18:11",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload step or subsequent drive archive command experienced a temporary failure, potentially due to a transient network timeout or API hiccup during video transfer.",
+  "summary": "The YouTube upload step failed due to a transient network interruption or API hiccup while communicating with the YouTube Data API during upload for episode ep20261219r265.",
   "action": "re-ran the factory once"
  }
 ]
