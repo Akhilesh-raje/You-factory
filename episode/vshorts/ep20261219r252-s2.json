@@ -1,0 +1,54 @@
+{
+ "title": "A NEW HOUSE EVERY / THE TRAVELING SAINT",
+ "shortTitle": [
+  "A NEW HOUSE EVERY",
+  "THE TRAVELING SAINT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r252/maximon_in_santiago_atitlan.jpg",
+   "caption": "Maximón effigy",
+   "sub": "Santiago Atitlán",
+   "move": "in",
+   "fit": "contain",
+   "narration": "In Santiago Atitlán, the wooden saint Maximón does not stay in a permanent church.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r252/esgl_sia_de_santiago_atitlan.jpg",
+   "caption": "Parish church",
+   "sub": "Guatemala",
+   "move": "left",
+   "narration": "Instead, his image resides in a completely different household every single year.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Guatemala"
+   ],
+   "highlight": [
+    "Guatemala"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LAKE ATITLÁN",
+   "era": 1530,
+   "realm": "Inca Empire",
+   "date": "1530 CE",
+   "narration": "Head over to Polo for the full video on the secret traditions of the Guatemalan Highlands.",
+   "shots": [],
+   "bg": "images/ep20261219r252/santiago_atitl_n_guatemala_m.jpg"
+  }
+ ]
+}

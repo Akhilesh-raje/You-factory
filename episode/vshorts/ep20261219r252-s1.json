@@ -1,0 +1,54 @@
+{
+ "title": "THE SAINT WHO / RUM AND CIGARS",
+ "shortTitle": [
+  "THE SAINT WHO",
+  "RUM AND CIGARS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r252/maximon_lago_atitlan.jpg",
+   "caption": "Saint Maximón offering",
+   "sub": "Guatemala",
+   "move": "in",
+   "fit": "contain",
+   "narration": "High in the mountains of Guatemala, the folk saint Maximón is offered lit cigars and moonshine.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r252/zunil_sansimon_jpg.jpg",
+   "caption": "San Simón doll",
+   "sub": "Zunil",
+   "move": "left",
+   "narration": "His attendants stay by his altar year-round, drinking and smoking right alongside the wooden effigy.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Guatemala"
+   ],
+   "highlight": [
+    "Guatemala"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "GUATEMALA HIGHLANDS",
+   "era": 1530,
+   "realm": "Inca Empire",
+   "date": "1530 CE",
+   "narration": "Check out the full story on Polo to see how an ancient Maya deity became a modern smoking saint.",
+   "shots": [],
+   "bg": "images/ep20261219r252/santiago_atitl_n_guatemala_m.jpg"
+  }
+ ]
+}
