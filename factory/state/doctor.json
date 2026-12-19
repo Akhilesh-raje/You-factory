@@ -462,5 +462,13 @@
   "kind": "transient",
   "summary": "The YouTube upload or subsequent Google Drive archiving step experienced a temporary network failure or API hiccup causing a non-zero exit code. Re-running the workflow should succeed.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50518046050",
+  "date": "2026-12-19 17:47",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube channel has reached its daily video upload limit imposed by YouTube, resulting in an uploadLimitExceeded error.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
