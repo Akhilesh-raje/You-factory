@@ -1,0 +1,67 @@
+{
+ "title": "WAR OVER BIRD POOP / THE GUANO WAR",
+ "shortTitle": [
+  "WAR OVER BIRD POOP",
+  "THE GUANO WAR"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261219r290/guano.jpg",
+   "caption": "Guano deposits",
+   "sub": "Pacific Coast",
+   "move": "in",
+   "narration": "Three South American nations fought a brutal war over bird droppings in the Atacama Desert. Guano was worth a fortune as global fertilizer.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Bolivia"
+   ],
+   "highlight": [
+    "Chile",
+    "Bolivia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ATACAMA DESERT",
+   "narration": "A tiny ten-cent tax dispute in Bolivia sparked the entire conflict in eighteen seventy-nine. Chile occupied Antofagasta without firing a shot.",
+   "shots": [],
+   "bg": "images/ep20261219r290/t6_d296_fig_251_combat_des_d.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r290/huascar1.jpg",
+   "caption": "Ironclad Huáscar",
+   "sub": "Talcahuano",
+   "move": "out",
+   "narration": "Peru had a secret military alliance with Bolivia to protect saltpeter mines. But Chile's ironclads won control of the ocean.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Bolivia"
+   ],
+   "highlight": [
+    "Bolivia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LANDLOCKED",
+   "narration": "Bolivia lost its entire coastline in the peace deal, becoming permanently landlocked. Watch the full story on Polo.",
+   "shots": [],
+   "bg": "images/ep20261219r290/thomas_somerscales_combate_d.jpg"
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "title": "HOW BOLIVIA LOST / ITS OCEAN ACCESS",
+ "shortTitle": [
+  "HOW BOLIVIA LOST",
+  "ITS OCEAN ACCESS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Bolivia entered the War of the Pacific with Chile over nitrate taxes and secret alliances. They lost their coastal territory.",
+   "type": "photo",
+   "src": "images/ep20261219r290/t6_d296_fig_251_combat_des_d.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r290/boliviachile.jpg",
+   "caption": "Border region",
+   "sub": "Bolivia",
+   "move": "left",
+   "narration": "After withdrawing from the conflict following the Battle of Tacna, Bolivia signed a truce in eighteen eighty-four.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Bolivia"
+   ],
+   "highlight": [
+    "Bolivia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LANDLOCKED TODAY",
+   "narration": "The Treaty of Peace in nineteen zero four finalized the borders, leaving Bolivia entirely landlocked to this day.",
+   "shots": [],
+   "bg": "images/ep20261219r290/thomas_somerscales_combate_d.jpg"
+  }
+ ]
+}

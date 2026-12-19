@@ -1,0 +1,48 @@
+{
+ "title": "THE 10-CENT TAX / THAT STARTED A WAR",
+ "shortTitle": [
+  "THE 10-CENT TAX",
+  "THAT STARTED A WAR"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "narration": "Bolivia broke a treaty by raising taxes on Chilean mining companies by just ten centavos. That tiny tax triggered the War of the Pacific.",
+   "shots": [],
+   "src": "images/ep20261219r290/t6_d296_fig_251_combat_des_d.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Bolivia"
+   ],
+   "highlight": [
+    "Chile"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ANTOFAGASTA",
+   "narration": "Chile responded immediately by seizing the port city of Antofagasta on February fourteenth, eighteen seventy-nine.",
+   "shots": [],
+   "bg": "images/ep20261219r290/thomas_somerscales_combate_d.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261219r290/ironclads_hu_scar_e_independ.jpg",
+   "caption": "Peruvian ironclads",
+   "sub": "1866",
+   "move": "out",
+   "old": true,
+   "narration": "Bolivia and Peru had signed a secret alliance years earlier. But Chile's modern military and ironclads crushed their combined forces.",
+   "shots": []
+  }
+ ]
+}

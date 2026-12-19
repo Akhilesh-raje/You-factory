@@ -1,0 +1,768 @@
+{
+ "title": "Why Did Three Nations Go to War Over BIRD POOP?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r290/guano.jpg",
+   "caption": "Guano deposits on coast",
+   "sub": "Pacific Coast",
+   "move": "in",
+   "date": "1840",
+   "narration": "Heaps of bird droppings fifty meters deep piled up along a stretch of the Pacific coast for thousands of years. I'm Maya, welcome to Polo—and this strange conflict genuinely changed the map of South America. Nobody cared about the barren desert until European ships realized this exact white dust could double crop yields overnight. And suddenly, nations were killing each other for it.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Bolivia"
+     ],
+     "highlight": [
+      "Chile",
+      "Peru",
+      "Bolivia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE ATACAMA COAST"
+    },
+    {
+     "cue": "dust",
+     "type": "image",
+     "src": "images/ep20261219r290/chincha_guano_islands_jpg.jpg",
+     "caption": "Chincha Islands guano",
+     "sub": "Peru",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r290/guano_mining_in_chincha_isla.jpg",
+   "caption": "Miners working guano",
+   "sub": "Chincha Islands",
+   "move": "right",
+   "old": true,
+   "date": "1840",
+   "narration": "Rain almost never fell on the Atacama Desert. That dry climate preserved thick layers of guano and sodium nitrate. Farmers in Europe desperately needed fertilizer, while armies needed saltpeter for gunpowder. Bolivia, Chile, and Peru sat directly on top of the largest reserves on the planet. But borders in the remote desert were messy and unclear.",
+   "shots": [
+    {
+     "cue": "desert",
+     "type": "map",
+     "focus": [
+      "Bolivia"
+     ],
+     "highlight": [
+      "Chile",
+      "Bolivia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ATACAMA DESERT"
+    },
+    {
+     "cue": "gunpowder",
+     "type": "image",
+     "src": "images/ep20261219r290/l_mite_entre_chile_y_per_en.jpg",
+     "caption": "Early regional map",
+     "sub": "1793",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TEN CENT SPARK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Bolivia"
+   ],
+   "highlight": [
+    "Bolivia",
+    "Chile"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "24TH PARALLEL BORDER",
+   "date": "1878",
+   "narration": "To keep the peace, Bolivia and Chile signed treaties setting their border at the twenty-fourth parallel south. Bolivia promised never to raise taxes on Chilean mining companies working in the area. Then, in February eighteen seventy-eight, the Bolivian dictator Hilarión Daza broke that exact promise. He imposed a tax increase of just ten centavos per quintal of saltpeter exported.",
+   "shots": [
+    {
+     "cue": "treaties",
+     "type": "image",
+     "src": "images/ep20261219r290/boliviachile.jpg",
+     "caption": "Border region today",
+     "sub": "Bolivia-Chile",
+     "move": "right"
+    },
+    {
+     "cue": "centavos",
+     "type": "info",
+     "kind": "compare",
+     "title": "The Disputed Tax",
+     "items": [
+      {
+       "label": "Agreed Tax",
+       "value": "Zero increase",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "New Tax",
+       "value": "10 centavos",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r290/territorio_ocupado_en_tarapa.jpg",
+   "caption": "Occupied territory map",
+   "sub": "Tarapacá",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "1878",
+   "narration": "Chile protested immediately and asked for international arbitration. Bolivia refused, calling it an internal matter for their own courts. When the Chilean company could not pay, Daza seized all their assets and put them up for public auction. On February fourteenth, eighteen seventy-nine—the exact day of the auction—Chilean warships moved in. They occupied the port city of Antofagasta without firing a single shot.",
+   "shots": [
+    {
+     "cue": "auction",
+     "type": "map",
+     "focus": [
+      "Bolivia"
+     ],
+     "highlight": [
+      "Chile"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANTOFAGASTA OCCUPIED"
+    },
+    {
+     "cue": "antofagasta",
+     "type": "image",
+     "src": "images/ep20261219r290/combate_naval_iquique_thomas.jpg",
+     "caption": "Naval conflict begins",
+     "sub": "Pacific Coast",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET ALLIANCE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Peru",
+    "Bolivia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SECRET ALLIANCE",
+   "date": "1879",
+   "narration": "Here is the twist that nobody in Santiago saw coming. Years earlier, in February eighteen seventy-three, Peru and Bolivia had signed a secret treaty of alliance against Chile. They wanted to protect their own monopoly on guano and saltpeter. When the crisis hit, Peru tried to mediate, but Chile discovered the secret pact. War was officially declared in March and April of eighteen seventy-nine.",
+   "shots": [
+    {
+     "cue": "secret",
+     "type": "image",
+     "src": "images/ep20261219r290/ironclads_hu_scar_e_independ.jpg",
+     "caption": "Peruvian ironclads",
+     "sub": "1866",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "declared",
+     "type": "info",
+     "kind": "bars",
+     "title": "Alliance Forces",
+     "sub": "Troops and Ships",
+     "items": [
+      {
+       "label": "Peru",
+       "value": 1.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Bolivia",
+       "value": 0.8,
+       "color": "#b83227"
+      },
+      {
+       "label": "Chile",
+       "value": 1.5,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r290/huascar1.jpg",
+   "caption": "Monitor Huáscar preserved",
+   "sub": "Talcahuano",
+   "move": "right",
+   "date": "1879",
+   "narration": "For the first five months, the war played out entirely on the Pacific Ocean. Chile struggled to supply its troops across the driest desert on earth without controlling the waves. Peru possessed the feared ironclad warship Huáscar, which raided Chilean supply lines for months. But naval dominance was about to shift dramatically.",
+   "shots": [
+    {
+     "cue": "ocean",
+     "type": "map",
+     "focus": [
+      "Peru"
+     ],
+     "highlight": [
+      "Peru",
+      "Chile"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAVAL CAMPAIGN"
+    },
+    {
+     "cue": "huáscar",
+     "type": "image",
+     "src": "images/ep20261219r290/rh_monitor_huascar_jpg.jpg",
+     "caption": "Ironclad Huáscar",
+     "sub": "Naval Base",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "IRON AND DUST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r290/combate_naval_de_angamos.jpg",
+   "caption": "Battle of Angamos",
+   "sub": "1879",
+   "move": "out",
+   "old": true,
+   "date": "1879",
+   "narration": "On October eighth, eighteen seventy-nine, the Chilean navy cornered the Huáscar at the Battle of Angamos. Powerful Chilean ironclads pounded the Peruvian vessel until its commander fell. With the Huáscar captured, Chile controlled the sea lanes. Their army could now land supplies directly in the northern deserts and march inland.",
+   "shots": [
+    {
+     "cue": "angamos",
+     "type": "image",
+     "src": "images/ep20261219r290/battle_of_angamos_by_te_filo.jpg",
+     "caption": "Fall of the Huascar",
+     "sub": "Painting",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "captured",
+     "type": "map",
+     "focus": [
+      "Peru"
+     ],
+     "highlight": [
+      "Chile"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANGA MOS BATTLE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r290/batalla_de_dolores_jpg.jpg",
+   "caption": "Battle of Dolores",
+   "sub": "Atacama Desert",
+   "move": "left",
+   "date": "1879",
+   "narration": "The land campaign was brutal. Armies fought across parched salt flats like the Battle of Dolores and high mountain passes. Bolivia withdrew from the fighting after the Battle of Tacna in May eighteen eighty, leaving Peru to fight the rest of the war alone. By January eighteen eighty-one, Chilean forces occupied the Peruvian capital of Lima.",
+   "shots": [
+    {
+     "cue": "tacna",
+     "type": "map",
+     "focus": [
+      "Peru"
+     ],
+     "highlight": [
+      "Peru"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LIMA OCCUPIED"
+    },
+    {
+     "cue": "lima",
+     "type": "image",
+     "src": "images/ep20261219r290/chorrillos_war_ruins_1881.jpg",
+     "caption": "Ruins of Chorrillos",
+     "sub": "Lima, 1881",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LANDLOCKED LEGACY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r290/chorrillos_courret_1881.jpg",
+   "caption": "Destruction in Chorrillos",
+   "sub": "1881",
+   "move": "in",
+   "old": true,
+   "date": "1884",
+   "narration": "Even after Lima fell, Peruvian irregulars waged a bitter guerrilla war in the mountains. But weary factions finally signed a peace deal. On October twentieth, eighteen eighty-three, Chile and Peru signed the Treaty of Ancón. Bolivia signed a formal truce the following year. Chile gained the rich Peruvian province of Tarapacá and the disputed Bolivian coast.",
+   "shots": [
+    {
+     "cue": "peace",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Bolivia"
+     ],
+     "highlight": [
+      "Chile"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TREATY OF ANCON"
+    },
+    {
+     "cue": "tarapacá",
+     "type": "image",
+     "src": "images/ep20261219r290/comedor_del_buque_museo_moni.jpg",
+     "caption": "Interior of the Huascar",
+     "sub": "Talcahuano Museum",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Bolivia",
+    "Peru"
+   ],
+   "highlight": [
+    "Bolivia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BOLIVIA LANDLOCKED",
+   "date": "1884",
+   "narration": "Because of this war over bird droppings, Bolivia lost its entire coastline and became permanently landlocked—a grievance that echoes in South America to this day. What started as a ten-cent tax on fertilizer reshaped an entire continent. I'm Maya, this was Polo. What other bizarre wars should we map out next? Let me know in the comments, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "landlocked",
+     "type": "image",
+     "src": "images/ep20261219r290/la_cubierta_del_monitor_hu_s.jpg",
+     "caption": "Deck of the Huascar",
+     "sub": "Preserved Ship",
+     "move": "in"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Bolivia"
+     ],
+     "highlight": [
+      "Chile",
+      "Peru",
+      "Bolivia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE WAR OF THE PACIFIC"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET DIPLOMATIC SCRAMBLE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Peru",
+    "Bolivia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SECRET PACT SIGNED",
+   "date": "1873",
+   "narration": "Long before a single shot echoed across the Atacama, South America was caught in a web of secret deals. Back in February eighteen seventy-three, Peru and Bolivia locked arms in a hidden pact. They wanted to box in Chile and control the world's most lucrative fertilizer supply. But nobody in Santiago knew it existed yet.",
+   "shots": [
+    {
+     "cue": "secret",
+     "type": "image",
+     "src": "images/ep20261219r290/l_mite_entre_chile_y_per_en.jpg",
+     "caption": "Regional border map",
+     "sub": "1793",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "fertilizer",
+     "type": "image",
+     "src": "images/ep20261219r290/chincha_guano_islands_jpg.jpg",
+     "caption": "Guano deposits",
+     "sub": "Peru",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Argentina",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Argentina"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ARGENTINE DEBATE",
+   "date": "1873",
+   "narration": "The alliance even tried to rope Argentina into the fold with offers of vast territory. The Argentine Congress briefly agreed to war preparations before political infighting derailed the plan. Meanwhile, Chile remained completely in the dark, trusting diplomatic norms while its neighbors carved up its future behind closed doors.",
+   "shots": [
+    {
+     "cue": "territory",
+     "type": "image",
+     "src": "images/ep20261219r290/boliviachile.jpg",
+     "caption": "Border markers",
+     "sub": "Andes",
+     "move": "out"
+    },
+    {
+     "cue": "doors",
+     "type": "image",
+     "src": "images/ep20261219r290/ironclads_hu_scar_e_independ.jpg",
+     "caption": "Naval buildup",
+     "sub": "1866",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Peruvian Debt Crisis",
+   "sub": "Million Pounds",
+   "items": [
+    {
+     "label": "External Loan",
+     "value": 7.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Nitrate Purchase",
+     "value": 4.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1873",
+   "narration": "Historians still argue whether the secret treaty was purely defensive or an aggressive trap. Some experts argue that Peru wanted to monopolize nitrate works to rescue its own collapsing economy. Peru had defaulted on its massive foreign debts just years earlier. Grabbing the saltpeter fields was seen as a desperate financial lifeline.",
+   "shots": [
+    {
+     "cue": "defensive",
+     "type": "map",
+     "focus": [
+      "Peru"
+     ],
+     "highlight": [
+      "Peru"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ECONOMIC COLLAPSE"
+    },
+    {
+     "cue": "lifeline",
+     "type": "image",
+     "src": "images/ep20261219r290/guano_mining_in_chincha_isla.jpg",
+     "caption": "Guano extraction",
+     "sub": "Chincha",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ECONOMIC MACHINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "Chile"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CHILEAN EXPANSION",
+   "date": "1884",
+   "narration": "By the time the smoke cleared in eighteen eighty-four, Chile possessed vast coastal territories that generated staggering wealth. The new nitrate tax revenues funded modern railways, schools, and a formidable military. Critics argued the war was engineered purely by wealthy capitalists to escape an economic slump in Santiago.",
+   "shots": [
+    {
+     "cue": "wealth",
+     "type": "image",
+     "src": "images/ep20261219r290/territorio_ocupado_en_tarapa.jpg",
+     "caption": "Captured Tarapacá",
+     "sub": "Tarapacá",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "slump",
+     "type": "image",
+     "src": "images/ep20261219r290/chorrillos_war_ruins_1881.jpg",
+     "caption": "War devastation",
+     "sub": "Chorrillos",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Before and After",
+   "items": [
+    {
+     "label": "Coastline before",
+     "value": "Shorter",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Coastline after",
+     "value": "Much Expanded",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1884",
+   "narration": "Other historians point out that many powerful Chilean politicians actually opposed the conflict because their investments faced immediate ruin. But once the ironclads secured the coast, the economic transformation was unstoppable. A tiny ten-cent tax dispute had successfully rewritten the geopolitical map of South America forever.",
+   "shots": [
+    {
+     "cue": "investments",
+     "type": "image",
+     "src": "images/ep20261219r290/rh_monitor_huascar_jpg.jpg",
+     "caption": "Monitor Huáscar",
+     "sub": "Talcahuano",
+     "move": "right"
+    },
+    {
+     "cue": "unstoppable",
+     "type": "image",
+     "src": "images/ep20261219r290/la_cubierta_del_monitor_hu_s.jpg",
+     "caption": "Warship deck",
+     "sub": "Museum",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Chile",
+    "Peru",
+    "Bolivia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE PACIFIC COAST",
+   "date": "1884",
+   "narration": "What obscure border dispute should we map out next? Drop your ideas in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261219r290/comedor_del_buque_museo_moni.jpg",
+     "caption": "Historical interior",
+     "sub": "Talcahuano",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE IRON MONITOR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r290/thomas_somerscales_combate_d.jpg",
+   "caption": "The Huascar in action",
+   "sub": "1879",
+   "move": "in",
+   "old": true,
+   "date": "1879",
+   "narration": "How did one single warship hold off an entire invading navy for five whole months? The Peruvian monitor Huáscar was a masterpiece of British engineering. Armed with revolving gun turrets and thick iron armor, it zipped along the coast like an armored ghost.",
+   "shots": [
+    {
+     "cue": "warship",
+     "type": "map",
+     "focus": [
+      "Peru"
+     ],
+     "highlight": [
+      "Peru"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HUASCAR'S PATROL"
+    },
+    {
+     "cue": "armor",
+     "type": "image",
+     "src": "images/ep20261219r290/t6_d296_fig_251_combat_des_d.jpg",
+     "caption": "Combat between ironclads",
+     "sub": "Naval Battle",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL SALVO",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r290/combate_naval_de_angamos_som.jpg",
+   "caption": "Painting of Angamos",
+   "sub": "1890",
+   "move": "right",
+   "old": true,
+   "date": "1879",
+   "narration": "For months, the Huáscar sank supply ships and dodged every trap the Chilean navy set. But time eventually ran out at Angamos when two fast Chilean ironclads boxed it in from both sides. A lucky shell crashed straight into the command tower, instantly killing Peru's greatest naval hero, Admiral Miguel Grau.",
+   "shots": [
+    {
+     "cue": "eventually",
+     "type": "map",
+     "focus": [
+      "Peru"
+     ],
+     "highlight": [
+      "Chile"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANGA MOS TRAP"
+    },
+    {
+     "cue": "grau",
+     "type": "image",
+     "src": "images/ep20261219r290/angamos5.jpg",
+     "caption": "Battle of Angamos",
+     "sub": "1889",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r290/monitor_hu_scar_vista_en_lat.jpg",
+   "caption": "Huascar today",
+   "sub": "Talcahuano",
+   "move": "out",
+   "date": "1879",
+   "narration": "With its captain gone and its steering jammed, surviving crew members tried to scuttle the ship to prevent capture. Chilean boarding parties rushed the deck just in time to stop the sinking valves. They captured the legendary ironclad, turning it into a floating museum that still floats in Chile today. What other legendary warships deserve their own map? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "valves",
+     "type": "map",
+     "focus": [
+      "Peru"
+     ],
+     "highlight": [
+      "Chile"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HUASCAR CAPTURED"
+    },
+    {
+     "cue": "subscribe",
+     "type": "image",
+     "src": "images/ep20261219r290/batalla_de_chorrillos.jpg",
+     "caption": "Museum interior",
+     "move": "in",
+     "sub": "Chile"
+    }
+   ]
+  }
+ ]
+}
