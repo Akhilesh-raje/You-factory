@@ -678,5 +678,13 @@
   "kind": "needs_user",
   "summary": "Both the YouTube upload and Google Drive archive scripts failed simultaneously, which strongly indicates that the Google OAuth refresh token has expired or been revoked. This is common for unverified Google Cloud projects where tokens expire every 7 days.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "50657363194",
+  "date": "2026-12-20 17:47",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube channel has reached its daily limit for the number of videos it is allowed to upload. This is a platform-imposed cap on the account that typically resets every 24 hours.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
