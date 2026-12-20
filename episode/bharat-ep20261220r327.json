@@ -1,0 +1,1103 @@
+{
+ "title": "Why Do 20 LAKH Animals Risk Death Every Single Year?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/western_white_bearded_wildeb.jpg",
+   "caption": "Serengeti Migration",
+   "sub": "Tanzania",
+   "move": "in",
+   "date": "JANUARY",
+   "narration": "हर साल अफ्रीका के एक विशाल मैदान पर करीब 20 लाख जानवर एक कतार में चलना शुरू करते हैं, यह जानते हुए कि इनमें से ढाई लाख जानवर कभी वापस नहीं लौटेंगे।",
+   "shots": [
+    {
+     "cue": "कतार",
+     "type": "map",
+     "focus": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "highlight": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE MIGRATION ROUTE"
+    },
+    {
+     "cue": "इनमें",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/tree_hyrax.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/004_sunrise_at_serengeti_nat.jpg",
+   "caption": "Sunrise over Serengeti",
+   "sub": "Serengeti National Park",
+   "move": "right",
+   "date": "JANUARY",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi... और आज का यह सवाल सच में दिमाग हिला देने वाला है। आखिर ऐसी कौन सी मजबूरी है जो इतने सारे शाकाहारी जीवों को 800 किलोमीटर के इस खूनी रास्ते पर धकेल देती है?",
+   "shots": [
+    {
+     "cue": "सवाल",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/serengeti_stefan_swanepoel.jpg",
+     "caption": "Endless Plains",
+     "sub": "East Africa",
+     "move": "in"
+    },
+    {
+     "cue": "रास्ते",
+     "type": "map",
+     "focus": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SERENGETI ECOSYSTEM"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/zebra_herd_in_ngorongoro_cra.jpg",
+   "caption": "Zebras on Migration",
+   "sub": "Ngorongoro Crater",
+   "move": "out",
+   "date": "JANUARY",
+   "narration": "तंजानिया के सेरेन्गेटी इलाके में करीब 17 लाख वाइल्डबीस्ट, 2 लाख 60 हजार ज़ेब्रा और लगभग 4 लाख 70 हजार गैज़ेल एक साथ चलते हैं।",
+   "shots": [
+    {
+     "cue": "वाइल्डबीस्ट",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/022_grant_s_gazelle_in_the_s.jpg",
+     "caption": "Grant's Gazelle",
+     "sub": "Serengeti",
+     "move": "right"
+    },
+    {
+     "cue": "हजार",
+     "type": "info",
+     "kind": "bars",
+     "title": "Migrating Herbivores",
+     "sub": "Population scale",
+     "items": [
+      {
+       "label": "Wildebeest",
+       "value": 1700000.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Gazelles",
+       "value": 470000.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Zebras",
+       "value": 260000.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/savanna_grasslands_199168845.jpg",
+   "caption": "Vast Savanna",
+   "sub": "East African plains",
+   "move": "left",
+   "date": "JANUARY",
+   "narration": "यह पूरी दुनिया में जमीन पर होने वाला जानवरों का सबसे भारी माइग्रेशन है। लेकिन इस सफर की शुरुआत किसी लड़ाई से नहीं, बल्कि एक बेहद अनोखे जन्म उत्सव से होती है...",
+   "shots": [
+    {
+     "cue": "माइग्रेशन",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/lake_manyara_wildlife.jpg",
+     "caption": "East African Wildlife",
+     "sub": "Manyara Region",
+     "move": "out"
+    },
+    {
+     "cue": "उत्सव",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/016_divine_light_illuminatin.jpg",
+     "caption": "Southern Plains",
+     "sub": "Ngorongoro Region",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "5 LAKH BACHHON KA RAHASYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/ngorongoro_landscape_crater.jpg",
+   "caption": "Ngorongoro Rim",
+   "sub": "Tanzania",
+   "move": "in",
+   "date": "FEBRUARY",
+   "narration": "बात यह है कि जनवरी से मार्च के बीच, यह भारी भीड़ तंजानिया के न्गोरोंगोरो कंजर्वेशन एरिया और दक्षिणी सेरेन्गेटी के छोटे घास वाले मैदानों पर जमा होती है।",
+   "shots": [
+    {
+     "cue": "भीड़",
+     "type": "map",
+     "focus": [
+      "Tanzania"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NGORONGORO HIGHLANDS"
+    },
+    {
+     "cue": "मैदानों",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/savanna_landscape_at_sabi_sa.jpg",
+     "caption": "Short Grass Plains",
+     "sub": "Southern Serengeti",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/western_white_bearded_wildeb.jpg",
+   "caption": "Newborn Season",
+   "sub": "Southern Plains",
+   "move": "right",
+   "date": "FEBRUARY",
+   "narration": "और फरवरी के महीने में यहां एक चमत्कार होता है। सिर्फ 2 से 3 हफ्तों के भीतर, वाइल्डबीस्ट करीब 5 लाख बच्चों को जन्म देते हैं! सोचिए ज़रा... प्रतिदिन हजारों नए शावक।",
+   "shots": [
+    {
+     "cue": "चमत्कार",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/lake_manyara_2012_authorbeva.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "शावक",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/african_landscape_393188499.jpg",
+     "caption": "Southern Grasslands",
+     "sub": "Tanzania",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/013_black_backed_jackal_in_t.jpg",
+   "caption": "Jackal on Prowl",
+   "sub": "Ngorongoro Crater",
+   "move": "out",
+   "date": "FEBRUARY",
+   "narration": "वैज्ञानिकों का रिकॉर्ड बताता है कि जो बच्चे वक्त से पहले पैदा होते हैं, उनमें से लगभग कोई भी जिंदा नहीं बच पाता। क्योंकि पुराने बच्चों के बीच छोटा नवजात शिकारी की नजर में तुरंत आ जाता है।",
+   "shots": [
+    {
+     "cue": "उनमें",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/023_african_wolf_in_the_sere.jpg",
+     "caption": "Predator Watching",
+     "sub": "Serengeti National Park",
+     "move": "right"
+    },
+    {
+     "cue": "शिकारी",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/002_the_lion_king_snyggve_in.jpg",
+     "caption": "Apex Hunter",
+     "sub": "Serengeti Plains",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/004_sunrise_at_serengeti_nat.jpg",
+   "caption": "End of Rains",
+   "sub": "Serengeti Landscape",
+   "move": "left",
+   "date": "FEBRUARY",
+   "narration": "लेकिन यह शांत हरी-भरी घाटी हमेशा हरी नहीं रहती। मई आते-आते बारिश थमने लगती है, और इसी के साथ शुरू होती है भूख की भयानक दौड़।",
+   "shots": [
+    {
+     "cue": "घाटी",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/african_landscape_393188325.jpg",
+     "caption": "Drying Savannah",
+     "sub": "East Africa",
+     "move": "out"
+    },
+    {
+     "cue": "दौड़",
+     "type": "map",
+     "focus": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTHWEST HEADING"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BHOOKH AUR GHAAS KA KHEL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/zebra_herd_in_ngorongoro_cra.jpg",
+   "caption": "Mixed Herbivores",
+   "sub": "Savannah Grazing",
+   "move": "in",
+   "date": "MAY TO JUNE",
+   "narration": "अब सवाल यह उठता है कि ये लाखों जानवर आपस में घास के लिए लड़कर मर क्यों नहीं जाते? इसका जवाब इन जानवरों के खान-पान के अनोखे तालमेल में छिपा है।",
+   "shots": [
+    {
+     "cue": "जानवर",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/lake_manyara_2012_authorbeva.jpg",
+     "caption": "Diverse Grazers",
+     "sub": "Manyara Park",
+     "move": "left"
+    },
+    {
+     "cue": "तालमेल",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/kruger_national_park_za_gira.jpg",
+     "caption": "Browser Feeding",
+     "sub": "Feeding on Trees",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/lake_manyara_wildlife.jpg",
+   "caption": "Zebras Lead the Way",
+   "sub": "Grazing Succession",
+   "move": "right",
+   "date": "MAY TO JUNE",
+   "narration": "ज़ेब्रा सबसे आगे चलते हैं क्योंकि उन्हें सख्त और लंबी घास पसंद होती है। जब ज़ेब्रा ऊपरी घास खाकर साफ कर देते हैं, तब पीछे आ रहे वाइल्डबीस्ट के लिए ताजी और छोटी घास खुल जाती है!",
+   "shots": [
+    {
+     "cue": "ऊपरी",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/oxfam_east_africa_a_mass_gra.jpg",
+     "caption": "Wildebeest Follow",
+     "move": "in",
+     "sub": "Feeding on Short Grass"
+    },
+    {
+     "cue": "वाइल्डबीस्ट",
+     "type": "info",
+     "kind": "compare",
+     "title": "Grazing Hierarchy",
+     "items": [
+      {
+       "label": "Plains Zebras",
+       "value": "Taller Grasses",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Wildebeests",
+       "value": "Shorter Grasses",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/kruger_national_park_za_elef.jpg",
+   "caption": "Bush Herbivores",
+   "sub": "Feeding Habits",
+   "move": "out",
+   "date": "MAY TO JUNE",
+   "narration": "इसी तरह डिक-डिक जमीन के सबसे पास की पत्तियां खाते हैं, इम्पाला बीच की पत्तियां खाते हैं, और जिराफ सबसे ऊपरी डालियों तक पहुंचते हैं। कोई किसी का खाना नहीं छीनता।",
+   "shots": [
+    {
+     "cue": "पत्तियां",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/kruger_national_park_za_afri.jpg",
+     "caption": "African Buffalo",
+     "sub": "Savannah Grazers",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "जिराफ",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/kruger_national_park_za_gira.jpg",
+     "caption": "Top Tier Browser",
+     "sub": "Canopy Feeding",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/048_hippopotamus_fight_in_th.jpg",
+   "caption": "River Inhabitants",
+   "sub": "Grumeti River Basin",
+   "move": "left",
+   "date": "MAY TO JUNE",
+   "narration": "मई के अंत तक झुंड ग्रुमेती नदी के इलाकों की तरफ मुड़ता है। लेकिन जैसे ही वे नदी किनारे पहुंचते हैं, रास्ता एक भयानक जाल में बदल जाता है...",
+   "shots": [
+    {
+     "cue": "ग्रुमेती",
+     "type": "map",
+     "focus": [
+      "Tanzania"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GRUMETI RIVER BASIN"
+    },
+    {
+     "cue": "जाल",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/hippos_in_the_water_at_ngoro.jpg",
+     "caption": "Dangerous Waters",
+     "sub": "River System",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NADI KA KHUNI CHAKRAVYUH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/plain_tiger_danaus_chrysippu.jpg",
+   "caption": "Mara River Crossing",
+   "move": "in",
+   "sub": "Serengeti National Park",
+   "date": "JULY TO AUGUST",
+   "narration": "जुलाई का महीना आते ही वाइल्डबीस्ट और ज़ेब्रा को ग्रुमेती और मारा नदी पार करनी पड़ती है। पानी के अंदर विशाल मगरमच्छ कई हफ्तों से भूखे पेट इनका इंतजार कर रहे होते हैं।",
+   "shots": [
+    {
+     "cue": "वाइल्डबीस्ट",
+     "type": "map",
+     "focus": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "highlight": [
+      "Kenya",
+      "Tanzania"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MARA RIVER CROSSING"
+    },
+    {
+     "cue": "मगरमच्छ",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/048_hippopotamus_fight_in_th.jpg",
+     "caption": "River Crossings",
+     "sub": "Predator Territory",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/serengeti_stefan_swanepoel.jpg",
+   "caption": "Crossing Chaos",
+   "sub": "River Ambush",
+   "move": "right",
+   "date": "JULY TO AUGUST",
+   "narration": "हजारों जानवर नदी के किनारे खड़े होकर हिचकिचाते हैं। फिर कोई एक जानवर छलांग लगाता है, और उसके पीछे पूरा रेवड़ उफनते पानी में कूद पड़ता है! भगदड़, डूबने और मगरमच्छों के हमलों में हजारों बह जाते हैं।",
+   "shots": [
+    {
+     "cue": "छलांग",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/serengeti_national_park_2021.jpg",
+     "caption": "Eagle Circling Overhead",
+     "sub": "Predators Watching",
+     "move": "in"
+    },
+    {
+     "cue": "हमलों",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/009_augur_buzzard_in_flight.jpg",
+     "caption": "Buzzard Hunting",
+     "sub": "Ngorongoro Basin",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/011_the_lion_king_tryggve_in.jpg",
+   "caption": "Serengeti Lion",
+   "sub": "Tanzania",
+   "move": "out",
+   "fit": "contain",
+   "date": "JULY TO AUGUST",
+   "narration": "और जो बचकर किनारे पर आते हैं, उनका स्वागत करने के लिए सेरेन्गेटी के शिकारी तैयार बैठे हैं। इस इलाके में over 3,000 शेर, 1,000 तेंदुए और 7,700 से 8,700 के करीब चित्तीदार लकड़बग्घे मौजूद हैं।",
+   "shots": [
+    {
+     "cue": "शिकारी",
+     "type": "info",
+     "kind": "bars",
+     "title": "Large Predator Count",
+     "sub": "Serengeti Ecosystem",
+     "items": [
+      {
+       "label": "Spotted Hyenas",
+       "value": 8700.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Lions",
+       "value": 3000.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Leopards",
+       "value": 1000.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "लकड़बग्घे",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/020_the_lion_king_snyggve_in.jpg",
+     "caption": "Lion on Lava Rock",
+     "sub": "Serengeti Ridge",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/029_african_buffalo_in_the_s.jpg",
+   "caption": "Survivor Buffalo",
+   "sub": "Serengeti Ecosystem",
+   "move": "left",
+   "date": "JULY TO AUGUST",
+   "narration": "प्यास, थकावट, डूबने और इन शिकारियों के हमलों के चलते करीब 2,50,000 वाइल्डबीस्ट इस रास्ते में दम तोड़ देते हैं। लेकिन हैरानी की बात यह है कि बिना इस मौत के, यह पूरा जंगल बर्बाद हो जाता!",
+   "shots": [
+    {
+     "cue": "रास्ते",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/027_common_warthog_in_the_se.jpg",
+     "caption": "Warthog on Plains",
+     "sub": "Serengeti",
+     "move": "out"
+    },
+    {
+     "cue": "बर्बाद",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/after_savanna_management_fir.jpg",
+     "caption": "Savanna Ecosystem",
+     "sub": "Ecology & Renewal",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BIMARI AUR INSAN KA DAKHAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/african_artifact.jpg",
+   "caption": "Maasai Artifact",
+   "sub": "East Africa History",
+   "move": "in",
+   "date": "19TH TO 20TH CENTURY",
+   "narration": "इतिहास गवाह है कि सेरेन्गेटी हमेशा से ऐसी नहीं थी। 1800 की शुरुआत में जब मासाई चरवाहे यहां आए, तो 1880 के दशक में हैजा और 1892 में चेचक की महामारी ने हजारों आदिवासियों की जान ले ली।",
+   "shots": [
+    {
+     "cue": "मासाई",
+     "type": "map",
+     "focus": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MAASAI LANDS",
+     "era": 1880,
+     "realm": "Ottoman Empire",
+     "date": "1880 CE"
+    },
+    {
+     "cue": "चेचक",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/horn_africa_1898.jpg",
+     "caption": "Historic East Africa",
+     "sub": "Circa 1898",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/german_east_africa_flag_map.jpg",
+   "caption": "Colonial East Africa Map",
+   "sub": "Historical Boundary",
+   "move": "right",
+   "fit": "contain",
+   "date": "19TH TO 20TH CENTURY",
+   "narration": "उसी दौर में रिंडरपेस्ट नाम की मवेशी बीमारी ने उनके सारे मवेशी खत्म कर दिए। बाद में बीसवीं सदी में तंजानिया की सरकार ने मासाई लोगों को न्गोरोंगोरो क्रेटर के आसपास दोबारा बसा दिया।",
+   "shots": [
+    {
+     "cue": "मवेशी",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/ngorongoro_landscape_crater.jpg",
+     "caption": "Ngorongoro Rim",
+     "sub": "Resettlement Area",
+     "move": "in"
+    },
+    {
+     "cue": "सरकार",
+     "type": "map",
+     "focus": [
+      "Tanzania"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TANZANIA RESETTLEMENT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/tree_hyrax.jpg",
+   "caption": "Tree Hyrax in Bush",
+   "sub": "Tanzania Woodland",
+   "move": "out",
+   "date": "19TH TO 20TH CENTURY",
+   "narration": "इंसानों के हटने और आग न लगने की वजह से 30 से 50 सालों तक यहां घने कांटेदार जंगल उग आए, और त्सेत्से मक्खियों ने इंसानों का लौटना नामुमकिन कर दिया। सेरेन्गेटी नेशनल पार्क में 1992 तक अफ्रीकी जंगली कुत्ते भी पूरी तरह विलुप्त हो गए।",
+   "shots": [
+    {
+     "cue": "जंगल",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/after_savanna_management_fir.jpg",
+     "caption": "Woodland Regeneration",
+     "sub": "Tsetse fly habitat",
+     "move": "right"
+    },
+    {
+     "cue": "कुत्ते",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/wildlife_totem_sculpture.jpg",
+     "caption": "African Wildlife Carving",
+     "sub": "Historic Fauna",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/029_african_buffalo_in_the_s.jpg",
+   "caption": "Cape Buffalo Herds",
+   "sub": "Regulating Savanna",
+   "move": "left",
+   "date": "19TH TO 20TH CENTURY",
+   "narration": "लेकिन 1970 के दशक के मध्य तक वाइल्डबीस्ट और केप भैंसों की संख्या फिर से बढ़ी। इन लाखों शाकाहारी जीवों ने सूखी घास को चरकर साफ कर दिया, जिससे जंगलों में लगने वाली भीषण आग की तीव्रता अपने आप घट गई!",
+   "shots": [
+    {
+     "cue": "भैंसों",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/kruger_national_park_za_afri.jpg",
+     "caption": "Grazing Buffalo",
+     "sub": "Fire Fuel Reduction",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "तीव्रता",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/savanna_grasslands_199168845.jpg",
+     "caption": "Controlled Savannah",
+     "sub": "Open Grasslands",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CHALTA HUA SANSAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/east_africa_map.jpg",
+   "caption": "Herds Turning South",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Southward Migration",
+   "date": "NOVEMBER TO PRESENT",
+   "narration": "नवंबर की शुरुआत में जैसे ही हल्की बारिशें शुरू होती हैं, यह विशाल काफिला केन्या के मसाई मारा से निकलकर वापस दक्षिण की ओर मुड़ जाता है, ताकि दिसंबर तक अपने पुराने मैदानों पर पहुंच सके।",
+   "shots": [
+    {
+     "cue": "काफिला",
+     "type": "map",
+     "focus": [
+      "Kenya",
+      "Tanzania"
+     ],
+     "highlight": [
+      "Kenya",
+      "Tanzania"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RETURN SOUTH"
+    },
+    {
+     "cue": "मैदानों",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/enhydriodon_east_africa.jpg",
+     "caption": "Southern Horizon",
+     "move": "in",
+     "sub": "Serengeti Plains"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/milwaukee_public_museum_nove.jpg",
+   "caption": "30,000 Sq Km System",
+   "move": "in",
+   "sub": "Protected Landscape",
+   "date": "NOVEMBER TO PRESENT",
+   "narration": "यह कोई रैंडम सफर नहीं है। करीब 30,000 वर्ग किलोमीटर के इस पूरे तंत्र में अगर यह जानवर एक जगह रुक गए, तो कुछ ही महीनों में जमीन बंजर हो जाएगी और लाखों जानवर भूख से मर जाएंगे।",
+   "shots": [
+    {
+     "cue": "तंत्र",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/portuguese_campaigns_on_the.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "बंजर",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/african_landscape_393188499.jpg",
+     "caption": "Dry Season Landscape",
+     "sub": "East Africa",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Ecosystem Shrinkage",
+   "items": [
+    {
+     "label": "Current Size",
+     "value": "60% of original",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Protected Area",
+     "value": "Over 80%",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "NOVEMBER TO PRESENT",
+   "narration": "दुख की बात यह है कि इंसानी बस्तियों के फैलाव की वजह से यह विशाल इकोसिस्टम अब अपने मूल आकार का सिर्फ 60 प्रतिशत ही बचा है, भले ही तंजानिया और केन्या की सरकारों ने इसके 80 प्रतिशत से ज्यादा हिस्से को कानूनी सुरक्षा दे रखी है।",
+   "shots": [
+    {
+     "cue": "बस्तियों",
+     "type": "map",
+     "focus": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "highlight": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PROTECTED SANCTUARIES"
+    },
+    {
+     "cue": "सुरक्षा",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/speke_s_weaver_ploceus_speke.jpg",
+     "caption": "Diverse Avian Life",
+     "sub": "Serengeti Biodiversity",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/016_divine_light_illuminatin.jpg",
+   "caption": "Eternal Cycle",
+   "sub": "Serengeti National Park",
+   "move": "left",
+   "date": "NOVEMBER TO PRESENT",
+   "narration": "तो अगली बार जब आप सेरेन्गेटी के माइग्रेशन का कोई वीडियो देखें, तो खुद से पूछिए—क्या इन जानवरों के पास कोई दूसरा रास्ता है? मुझे कमेंट्स में अपनी राय जरूर बताइए। मैं हूँ मीरा, यह था Polo Hindi... चैनल को सब्सक्राइब करिए, और मिलते हैं अगले मैप पर!",
+   "shots": [
+    {
+     "cue": "वीडियो",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/oxfam_east_africa_a_mass_gra.jpg",
+     "caption": "Great Migration",
+     "move": "out",
+     "sub": "Endless Journey"
+    },
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/002_the_lion_king_snyggve_in.jpg",
+     "caption": "King of the Plains",
+     "sub": "Serengeti Tanzania",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VIGYAN AUR KUDRAT KA SANTULAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/speke_s_weaver_ploceus_speke.jpg",
+   "caption": "Avian Diversity",
+   "sub": "Ngorongoro Crater",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "सेरेन्गेटी सिर्फ घास का मैदान नहीं है, यह कुदरत की एक बहुत ही बारीकी से बनाई गई मशीन है। यहाँ पक्षियों की करीब 500 प्रजातियां और बड़े स्तनधारी जीवों की 70 प्रजातियां एक साथ रहती हैं। लेकिन क्या आप जानते हैं कि यहाँ की विविधता का असली राज क्या है?",
+   "shots": [
+    {
+     "cue": "मशीन",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/african_landscape_393188325.jpg",
+     "caption": "Serengeti Wildlife",
+     "move": "out",
+     "sub": "Tanzania"
+    },
+    {
+     "cue": "प्रजातियां",
+     "type": "info",
+     "kind": "bars",
+     "title": "Serengeti Biodiversity",
+     "sub": "Species count",
+     "items": [
+      {
+       "label": "Bird Species",
+       "value": 500.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Large Mammals",
+       "value": 70.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/plain_tiger_danaus_chrysippu.jpg",
+   "caption": "Feeding Layers",
+   "move": "out",
+   "sub": "Savannah Browsing",
+   "date": "MODERN ERA",
+   "narration": "राज है—बाँटकर खाना। जहाँ हाथी और जिराफ पेड़ों की सबसे ऊँची टहनियों तक पहुँचते हैं, वहीं इम्पाला बीच की पत्तियां खाते हैं और नन्हे डिक-डिक ज़मीन के पास की झाड़ियाँ। कोई भी जीव दूसरे के खाने में दखल नहीं देता, जिससे सबको अपनी ज़रूरत का पोषण मिल जाता है।",
+   "shots": [
+    {
+     "cue": "टहनियों",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/kruger_national_park_za_elef.jpg",
+     "caption": "High-level Browsers",
+     "sub": "Elephant Feeding",
+     "move": "in"
+    },
+    {
+     "cue": "झाड़ियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/027_common_warthog_in_the_se.jpg",
+     "caption": "Ground Grazers",
+     "sub": "Serengeti National Park",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/wildlife_totem_sculpture.jpg",
+   "caption": "Wildlife Conservation",
+   "sub": "Serengeti Protectors",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "इंसानों ने भी इस संतुलन को बचाने में मदद की है। 21वीं सदी में पालतू कुत्तों के लिए चलाए गए बड़े पैमाने पर रेबीज़ वैक्सीनेशन प्रोग्राम ने न केवल सैकड़ों इंसानों की जान बचाई, बल्कि अफ्रीकी जंगली कुत्तों जैसे लुप्तप्राय जीवों को भी फिर से सुरक्षा दी है।",
+   "shots": [
+    {
+     "cue": "वैक्सीनेशन",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/savanna_landscape_at_sabi_sa.jpg",
+     "caption": "Human Impact",
+     "move": "out",
+     "sub": "East Africa"
+    },
+    {
+     "cue": "सुरक्षा",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/023_african_wolf_in_the_sere.jpg",
+     "caption": "Protected Species",
+     "sub": "Serengeti Wolf",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/horn_africa_1898.jpg",
+   "caption": "Endless Plains",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Serengeti Horizon",
+   "date": "MODERN ERA",
+   "narration": "वैसे, 'सेरेन्गेटी' नाम का मतलब अक्सर मासाई भाषा में 'अंतहीन मैदान' बताया जाता है। हालांकि डिक्शनरी में इसके पुख्ता सबूत नहीं मिलते, लेकिन जो भी यहाँ आता है, उसे ये मैदान वाकई कभी न खत्म होने वाले ही लगते हैं। पर इन मैदानों की मिट्टी में दफन है इंसानों का एक ऐसा राज़ जो लाखों साल पुराना है।",
+   "shots": [
+    {
+     "cue": "मैदान",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/east_africa_map.jpg",
+     "caption": "Infinite Savannah",
+     "move": "out",
+     "fit": "contain",
+     "sub": "East Africa"
+    },
+    {
+     "cue": "मिट्टी",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/serengeti_national_park_2021.jpg",
+     "caption": "Ancient Ground",
+     "move": "out",
+     "sub": "Tanzania"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SADIYON PURANA SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/enhydriodon_east_africa.jpg",
+   "caption": "Ancient Fossils",
+   "sub": "Olduvai Gorge",
+   "move": "in",
+   "old": true,
+   "date": "PREHISTORIC TO PRESE",
+   "narration": "यह सफर आज का नहीं है। सेरेन्गेटी में मौजूद ओल्डुवई गॉर्ज में दुनिया के सबसे पुराने मानव पूर्वजों के जीवाश्म यानी फॉसिल्स मिले हैं। इसका मतलब है कि लाखों सालों से इंसान और जानवर इस ज़मीन पर एक साथ विकसित हुए हैं।",
+   "shots": [
+    {
+     "cue": "फॉसिल्स",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/milwaukee_public_museum_nove.jpg",
+     "caption": "East Africa Exhibit",
+     "sub": "History of Life",
+     "move": "left"
+    },
+    {
+     "cue": "विकसित",
+     "type": "map",
+     "focus": [
+      "Tanzania"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CRADLE OF MANKIND"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/009_augur_buzzard_in_flight.jpg",
+   "caption": "Water Sources",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Lake Manyara Basin",
+   "date": "PREHISTORIC TO PRESE",
+   "narration": "आज की सबसे बड़ी चुनौती है बारिश का बदलता मिज़ाज। यहाँ तापमान 15 से 25 डिग्री के बीच रहता है, लेकिन बारिश कहीं 500 मिलीमीटर होती है तो कहीं 1,200 मिलीमीटर। इसी पानी की तलाश में ये जानवर हर साल 800 किलोमीटर का चक्कर काटते हैं, ताकि उनकी अगली पीढ़ी ज़िंदा रह सके।",
+   "shots": [
+    {
+     "cue": "तापमान",
+     "type": "info",
+     "kind": "compare",
+     "title": "Annual Rainfall Range",
+     "items": [
+      {
+       "label": "Low (Lee of Highlands)",
+       "value": "508 mm",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "High (Lake Victoria)",
+       "value": "1200 mm",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "चक्कर",
+     "type": "map",
+     "focus": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "highlight": [
+      "Tanzania",
+      "Kenya"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "800 KM LOOP"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/011_the_lion_king_tryggve_in.jpg",
+   "caption": "Survival Cycle",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Serengeti Plains",
+   "date": "PREHISTORIC TO PRESE",
+   "narration": "तो हमारे शुरुआती सवाल का जवाब मिल गया—ये जानवर मौत के रास्ते पर इसलिए चलते हैं क्योंकि रुकने का मतलब है पूरी प्रजाति का अंत। यह माइग्रेशन एक खूनी संघर्ष ज़रूर है, लेकिन यही सेरेन्गेटी की धड़कन है जो इस इकोसिस्टम को जवान रखती है।",
+   "shots": [
+    {
+     "cue": "जवाब",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/013_black_backed_jackal_in_t.jpg",
+     "caption": "The Apex Cycle",
+     "move": "out",
+     "sub": "Serengeti Ecosystem"
+    },
+    {
+     "cue": "धड़कन",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/german_east_africa_flag_map.jpg",
+     "caption": "Living Landscape",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Ngorongoro Crater"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r327/020_the_lion_king_snyggve_in.jpg",
+   "caption": "Future of Serengeti",
+   "move": "out",
+   "sub": "Ngorongoro Highlands",
+   "date": "PREHISTORIC TO PRESE",
+   "narration": "सोचिए, अगर ये माइग्रेशन रुक गया, तो क्या अफ्रीका का ये वन्यजीवन बच पाएगा? आपको क्या लगता है—क्या इंसान इस 60 प्रतिशत बचे हुए इलाके को बचा पाएंगे? अपनी राय कमेंट्स में बताएं। मैं हूँ मीरा, यह था Polo Hindi। सब्सक्राइब करिए Polo Hindi को हर रोज़ एक नई कहानी के लिए।",
+   "shots": [
+    {
+     "cue": "वन्यजीवन",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/022_grant_s_gazelle_in_the_s.jpg",
+     "caption": "Preserving Nature",
+     "move": "out",
+     "sub": "Tanzania"
+    },
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261220r327/hippos_in_the_water_at_ngoro.jpg",
+     "caption": "Polo Hindi",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Subscribe for more"
+    }
+   ]
+  }
+ ]
+}

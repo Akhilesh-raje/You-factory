@@ -1,0 +1,42 @@
+{
+ "title": "ZEBRA AAGE KYUN? / WILDEBEEST PEECHHE?",
+ "shortTitle": [
+  "ZEBRA AAGE KYUN?",
+  "WILDEBEEST PEECHHE?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r327/zebra_herd_in_ngorongoro_cra.jpg",
+   "caption": "Zebras Leading",
+   "sub": "Ngorongoro",
+   "move": "in",
+   "narration": "सेरेन्गेटी के 800 किलोमीटर के सफर में ज़ेब्रा हमेशा वाइल्डबीस्ट से आगे क्यों चलते हैं? इसका कारण कोई लीडरशिप नहीं बल्कि खाना है!",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "260,000",
+   "label": "Plains zebras",
+   "narration": "2 लाख 60 हजार ज़ेब्रा सबसे पहले जाकर सख्त और लंबी घास खा लेते हैं।",
+   "shots": [],
+   "bg": "images/bharat-ep20261220r327/004_sunrise_at_serengeti_nat.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r327/western_white_bearded_wildeb.jpg",
+   "caption": "Wildebeest Herds",
+   "sub": "Serengeti",
+   "move": "out",
+   "narration": "इसके बाद पीछे आ रहे 17 लाख वाइल्डबीस्ट के लिए ताजी और छोटी घास बचती है। नेचर की यह अनोखी साझेदारी पूरी देखिए Polo Hindi पर!",
+   "shots": []
+  }
+ ]
+}
