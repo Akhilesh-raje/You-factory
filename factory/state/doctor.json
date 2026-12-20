@@ -622,5 +622,13 @@
   "kind": "transient",
   "summary": "The archive step encountered a temporary network timeout or API glitch while uploading to Google Drive. A re-run of the workflow should complete successfully.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50588126753",
+  "date": "2026-12-20 06:07",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The Google Drive archive script encountered a temporary network or API timeout while attempting to upload and prune the generated files for episode bharat-ep20261219r268.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
