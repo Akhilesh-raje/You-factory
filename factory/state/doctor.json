@@ -590,5 +590,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network hiccup or service timeout while communicating with the YouTube Data API. Re-running the workflow or waiting for the next scheduled run should resolve the issue.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50576588009",
+  "date": "2026-12-20 03:52",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "YouTube's daily upload limit for this channel has been reached (uploadLimitExceeded). Uploads will succeed again once the 24-hour rolling limit resets.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
