@@ -638,5 +638,13 @@
   "kind": "quota",
   "summary": "The YouTube upload step failed due to hitting a quota limit or rate limit during the batch upload of the main video and its associated shorts.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50598552591",
+  "date": "2026-12-20 08:04",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "YouTube uploads for the main channel have repeatedly failed across multiple days because the YouTube OAuth refresh token has expired or been revoked.",
+  "action": "opened an issue for you"
  }
 ]
