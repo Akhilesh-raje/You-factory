@@ -1,0 +1,46 @@
+{
+ "title": "ZAMEEN KE NICHE / 20,000 LOG KAHAN THE?",
+ "shortTitle": [
+  "ZAMEEN KE NICHE",
+  "20,000 LOG KAHAN THE?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Turkey ke Cappadocia mein zameen ke 280 feet niche ek poora shahar chhipa hai jismein 20,000 log ek saath reh sakte the!",
+   "type": "photo",
+   "src": "images/bharat-ep20261220r307/cappadocia_chimneys_wikimedi.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r307/derinkuyu_underground_city_9.jpg",
+   "caption": "Derinkuyu city",
+   "sub": "Turkey",
+   "move": "left",
+   "narration": "Derinkuyu naam ke is underground shahar mein stables, kitchens, schools aur poori ki poori churches bani hui hain.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "55M",
+   "label": "WATER WELL",
+   "narration": "Yahan tak ki isme 55-meter gehra well aur hazaron ventilation shafts hain jo fresh air provide karte hain.",
+   "shots": [],
+   "bg": "images/bharat-ep20261220r307/byzantine_church_daveli_s_ca.jpg"
+  },
+  {
+   "type": "text",
+   "text": "POLO HINDI",
+   "narration": "Puri story ke liye Polo Hindi channel check karo!",
+   "shots": [],
+   "bg": "images/bharat-ep20261220r307/kaymakl_underground_city_11.jpg"
+  }
+ ]
+}

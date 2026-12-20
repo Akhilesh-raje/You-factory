@@ -1,0 +1,47 @@
+{
+ "title": "1963 KA EK RAAZ / DEEWAR KE PICHE DUNIA",
+ "shortTitle": [
+  "1963 KA EK RAAZ",
+  "DEEWAR KE PICHE DUNIA"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "1963 mein ek local resident ne apne ghar ki basement mein renovation karte waqt ek deewar tod di.",
+   "type": "photo",
+   "src": "images/bharat-ep20261220r307/cappadocia_chimneys_wikimedi.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r307/derinkuyu_underground_city_2.jpg",
+   "caption": "Tunnel discovery",
+   "sub": "Cappadocia",
+   "move": "left",
+   "narration": "Us deewar ke piche ek mysterious room mila jo sadiyon se kisi ne nahi dekha tha.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r307/derinkuyu_underground_city_1.jpg",
+   "caption": "Underground chambers",
+   "sub": "Derinkuyu",
+   "move": "out",
+   "narration": "Wahan se shuru hui ek poori underground civilization ki khoj.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "SUBSCRIBE",
+   "narration": "Aise aur amazing raaz ke liye Polo Hindi subscribe karo!",
+   "shots": [],
+   "bg": "images/bharat-ep20261220r307/byzantine_church_daveli_s_ca.jpg"
+  }
+ ]
+}
