@@ -1,0 +1,38 @@
+{
+ "title": "DUNIYA KE 75% / SIRF INDIA MEIN!",
+ "shortTitle": [
+  "DUNIYA KE 75%",
+  "SIRF INDIA MEIN!"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "आज दुनिया के हर 4 में से 3 टाइगर इंडिया में रहते हैं। 2022 की गिनती के हिसाब से इंडिया में 3,682 टाइगर हैं, जो प्रोजेक्ट टाइगर की बड़ी कामयाबी है।",
+   "type": "photo",
+   "src": "images/bharat-ep20261220r332/vande_mataram_bankim_chandra.jpg",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "GLOBAL TIGER HUB",
+   "narration": "ये सफर कैसे शुरू हुआ? देखिए Polo Hindi पर फुल वीडियो।",
+   "shots": [],
+   "bg": "images/bharat-ep20261220r332/young_tikuna_girl_from_the_w.jpg"
+  }
+ ]
+}
