@@ -686,5 +686,13 @@
   "kind": "quota",
   "summary": "The YouTube channel has reached its daily limit for the number of videos it is allowed to upload. This is a platform-imposed cap on the account that typically resets every 24 hours.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50658114263",
+  "date": "2026-12-20 17:54",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube upload failed, likely because the daily API quota (quotaExceeded) was reached while attempting to upload a long-form video and three shorts in a single run.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
