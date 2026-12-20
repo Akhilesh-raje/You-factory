@@ -1,0 +1,1059 @@
+{
+ "title": "Why Does This Monkey Have a GIANT Hanging Nose?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/proboscis_monkey_in_borneo.jpg",
+   "caption": "Proboscis monkey in Borneo",
+   "sub": "Borneo, Malaysia",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Picture a monkey with a flesh-colored nose that hangs past its own chin like a limp balloon. I'm Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "nose",
+     "type": "image",
+     "src": "images/ep20261220r309/proboscis_monkey_nasalis_lar.jpg",
+     "caption": "Female proboscis monkey",
+     "sub": "Labuk Bay",
+     "move": "left"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Indonesia",
+      "Brunei"
+     ],
+     "highlight": [
+      "Malaysia",
+      "Indonesia",
+      "Brunei"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ISLAND OF BORNEO"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Malaysia",
+    "Indonesia",
+    "Brunei"
+   ],
+   "highlight": [
+    "Malaysia",
+    "Indonesia",
+    "Brunei"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BORNEO HABITATS",
+   "date": "PRESENT DAY",
+   "narration": "This is the proboscis monkey, and it lives only on the tropical island of Borneo in Southeast Asia.",
+   "shots": [
+    {
+     "cue": "borneo",
+     "type": "image",
+     "src": "images/ep20261220r309/primary_rainforest_106233800.jpg",
+     "caption": "Primary rainforest",
+     "sub": "Danum Valley",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/011191_00001_nasenaffen_am_k.jpg",
+   "caption": "Male with giant nose",
+   "sub": "Kinabatangan River",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Only the males get that absurd facial decoration. But why would any animal evolve a feature that big?",
+   "shots": [
+    {
+     "cue": "males",
+     "type": "image",
+     "src": "images/ep20261220r309/nasalis_larvatus_paris_15011.jpg",
+     "caption": "Skull structure",
+     "sub": "Paris Museum",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BUILT LIKE NO OTHER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Body Weight",
+   "items": [
+    {
+     "label": "Adult Male",
+     "value": "30 kg max",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Adult Female",
+     "value": "15 kg max",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "Let's look at the scale. Adult males weigh up to about 30 kilograms, while females max out at about 15 kilograms.",
+   "shots": [
+    {
+     "cue": "males",
+     "type": "image",
+     "src": "images/ep20261220r309/proboscis_monkey_nasalis_lar.jpg",
+     "caption": "Female for comparison",
+     "sub": "Sabah",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/proboscis_monkey_in_borneo.jpg",
+   "caption": "Pot-bellied profile",
+   "sub": "Borneo",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Both sexes also share another strange trait: a bulging stomach that makes them look like they are permanently pot-bellied.",
+   "shots": [
+    {
+     "cue": "stomach",
+     "type": "image",
+     "src": "images/ep20261220r309/011191_00001_nasenaffen_am_k.jpg",
+     "caption": "Feeding posture",
+     "sub": "Kinabatangan",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/waterfall_in_tabin_wildlife.jpg",
+   "caption": "Riverine habitat",
+   "sub": "Tabin Reserve",
+   "move": "right",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "They also have webbed toes, making them surprisingly good swimmers in the rivers of the lowland rainforest.",
+   "shots": [
+    {
+     "cue": "swimmers",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Indonesia"
+     ],
+     "highlight": [
+      "Malaysia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RIVER NETWORKS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MEGAPHONE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/nasalis_larvatus_paris_15011.jpg",
+   "caption": "Nasal cartilage",
+   "sub": "Museum anatomy",
+   "move": "left",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "Back to that nose. It can easily exceed 10 centimeters in length and is actually supported by specialized nasal cartilages in the skull.",
+   "shots": [
+    {
+     "cue": "length",
+     "type": "image",
+     "src": "images/ep20261220r309/logs_dsc_9204_jpg.jpg",
+     "caption": "Hanging proboscis",
+     "move": "in",
+     "sub": "Borneo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/benuang_octomeles_sumatrana.jpg",
+   "caption": "Developing features",
+   "move": "in",
+   "sub": "Labuk Bay",
+   "date": "PRESENT DAY",
+   "narration": "Infants are actually born with blue faces and upturned, tiny noses. The giant snout only develops as the males grow up.",
+   "shots": [
+    {
+     "cue": "giant",
+     "type": "image",
+     "src": "images/ep20261220r309/pygmy_elephant_elephas_maxim.jpg",
+     "caption": "Adult male",
+     "move": "in",
+     "sub": "Borneo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/malaysia_and_the_pacific_arc.jpg",
+   "caption": "Vocal display",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Riverbank",
+   "date": "PRESENT DAY",
+   "narration": "Why invest all that energy in growing a massive piece of flesh? Biologists found the answer in how they talk to each other.",
+   "shots": [
+    {
+     "cue": "talk",
+     "type": "image",
+     "src": "images/ep20261220r309/primateairsacs_schematic.jpg",
+     "caption": "Primate vocal anatomy",
+     "sub": "Schematic",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LOUD AND CLEAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/rifle_and_collection_box_of.jpg",
+   "caption": "Calling male",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Borneo mangroves",
+   "date": "PRESENT DAY",
+   "narration": "It turns out females prefer louder calls. The giant nose acts like a living megaphone, amplifying every honk and roar a male makes.",
+   "shots": [
+    {
+     "cue": "megaphone",
+     "type": "image",
+     "src": "images/ep20261220r309/gigantopithecus.jpg",
+     "caption": "Sound resonance",
+     "move": "in",
+     "sub": "Sabah"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/tabin_wildlife_reserve_14839.jpg",
+   "caption": "Group dynamics",
+   "move": "in",
+   "sub": "Labuk Bay",
+   "date": "PRESENT DAY",
+   "narration": "The bigger the nose, the louder the call. And the louder the call, the more mates the male attracts in the crowded canopy.",
+   "shots": [
+    {
+     "cue": "mates",
+     "type": "image",
+     "src": "images/ep20261220r309/dipterocarp_forest_at_danum.jpg",
+     "caption": "Canopy view",
+     "sub": "Danum Valley",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/eosimiasdb15.jpg",
+   "caption": "Female profile",
+   "move": "in",
+   "sub": "Sabah",
+   "date": "PRESENT DAY",
+   "narration": "Females have smaller noses, but they are still huge compared to other primates—proving that everyone in the troop needs to make themselves heard.",
+   "shots": [
+    {
+     "cue": "heard",
+     "type": "image",
+     "src": "images/ep20261220r309/teilhardinadb15.jpg",
+     "caption": "Troop interaction",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Borneo"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FADING FORESTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/logs_dsc_9204_jpg.jpg",
+   "caption": "Logging activity",
+   "sub": "Sabah, Borneo",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Living in the mangroves of Borneo sounds peaceful, but these monkeys face severe threats today.",
+   "shots": [
+    {
+     "cue": "threats",
+     "type": "image",
+     "src": "images/ep20261220r309/tabin_wildlife_reserve_14839.jpg",
+     "caption": "Plantation edge",
+     "sub": "Tabin Reserve",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Population Decline",
+   "sub": "Percentage drop over 40 years",
+   "items": [
+    {
+     "label": "Decline",
+     "value": 50.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "Their total population has dropped by more than 50 percent over the past 36 to 40 years due to logging and oil palm plantations.",
+   "shots": [
+    {
+     "cue": "plantations",
+     "type": "image",
+     "src": "images/ep20261220r309/bornean_orangutan_pongo_pygm.jpg",
+     "caption": "Forest next to palm",
+     "move": "in",
+     "sub": "Borneo"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Malaysia",
+    "Indonesia",
+    "Brunei"
+   ],
+   "highlight": [
+    "Malaysia",
+    "Indonesia",
+    "Brunei"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PROTECTED RESERVES",
+   "date": "PRESENT DAY",
+   "narration": "Protected areas now offer a lifeline across Malaysia, Indonesia, and Brunei, keeping these giant-nosed swimmers safe in the wild.",
+   "shots": [
+    {
+     "cue": "wild",
+     "type": "image",
+     "src": "images/ep20261220r309/olive_baboon.jpg",
+     "caption": "Wild proboscis monkey",
+     "move": "in",
+     "sub": "Borneo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/sunset_at_tabin_wildlife_res.jpg",
+   "caption": "Sunset in Borneo",
+   "sub": "Tabin Reserve",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "Why do you think nature went so wild with this design? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261220r309/n_borneo_ops_1945.jpg",
+     "caption": "Final look",
+     "move": "in",
+     "sub": "Sabah"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SWAMP AND CANOPY LIFE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Malaysia",
+    "Indonesia",
+    "Brunei"
+   ],
+   "highlight": [
+    "Malaysia",
+    "Indonesia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BORNEO ISLAND RANGE",
+   "date": "PRESENT DAY",
+   "narration": "To understand why this monkey evolved in Borneo, we need to look at the other creatures sharing its home.",
+   "shots": [
+    {
+     "cue": "home",
+     "type": "image",
+     "src": "images/ep20261220r309/benuang_octomeles_sumatrana.jpg",
+     "caption": "Rainforest trees",
+     "sub": "Sarawak",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/bornean_orangutan_pongo_pygm.jpg",
+   "caption": "Bornean orangutan",
+   "sub": "Tanjung Putting",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "They share the dense lowland forests with the Bornean orangutan and groups of silvered langurs.",
+   "shots": [
+    {
+     "cue": "langurs",
+     "type": "image",
+     "src": "images/ep20261220r309/endangered_dusky_leaf_monkey.jpg",
+     "caption": "Primate neighbors",
+     "sub": "Borneo",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/langurs_on_a_tree.jpg",
+   "caption": "Mixed species group",
+   "sub": "Canopy",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Sometimes, when forests shrink due to logging, proboscis monkeys even mix with other species in tight river corridors.",
+   "shots": [
+    {
+     "cue": "corridors",
+     "type": "image",
+     "src": "images/ep20261220r309/dipterocarp_forest_at_danum.jpg",
+     "caption": "Dipterocarp forest",
+     "sub": "Danum Valley",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/primary_rainforest_106233800.jpg",
+   "caption": "Primary rainforest",
+   "sub": "Danum Valley",
+   "move": "right",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "Despite sharing space, their lifestyle remains unique. They spend most of their time high up in the trees.",
+   "shots": [
+    {
+     "cue": "trees",
+     "type": "image",
+     "src": "images/ep20261220r309/arachnid_of_borneo.jpg",
+     "caption": "Forest biodiversity",
+     "sub": "Borneo",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/waterfall_in_tabin_wildlife.jpg",
+   "caption": "River habitat",
+   "sub": "Tabin Reserve",
+   "move": "left",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "When danger strikes or they need to cross a river, they drop straight down into the water.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261220r309/borneo_file_eared_frog_polyp.jpg",
+     "caption": "Wetland wildlife",
+     "sub": "Kinabatangan",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/pygmy_elephant_elephas_maxim.jpg",
+   "caption": "Kinabatangan River",
+   "sub": "Sabah, Malaysia",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "They are a fairly good swimmer, capable of swimming up to 20 m underwater.",
+   "shots": [
+    {
+     "cue": "underwater",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Indonesia"
+     ],
+     "highlight": [
+      "Malaysia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RIVER CROSSINGS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A FRAGILE FUTURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/sunset_at_tabin_wildlife_res.jpg",
+   "caption": "Tabin Wildlife Reserve",
+   "sub": "Sabah",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Back on land, their daily routine is all about finding food across fragile lowland ecosystems.",
+   "shots": [
+    {
+     "cue": "ecosystems",
+     "type": "image",
+     "src": "images/ep20261220r309/orangutan_kalimantan.jpg",
+     "caption": "Kalimantan forest",
+     "sub": "Borneo",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/koh_tarutao_thailand_langur.jpg",
+   "caption": "Foraging primate",
+   "sub": "Canopy",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "They feed on young leaves, unripe fruits, and flowers across at least 55 different plant species.",
+   "shots": [
+    {
+     "cue": "species",
+     "type": "image",
+     "src": "images/ep20261220r309/northern_plains_gray_langur.jpg",
+     "caption": "Leaf-eating specialist",
+     "sub": "Asia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/primates.jpg",
+   "caption": "Primate anatomy",
+   "sub": "Comparative study",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "That pot belly we saw earlier? It acts like a fermentation chamber to break down all those tough leaves.",
+   "shots": [
+    {
+     "cue": "leaves",
+     "type": "image",
+     "src": "images/ep20261220r309/comparative_primate_foot_ana.jpg",
+     "caption": "Skeletal structure",
+     "sub": "Anatomy",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Malaysia",
+    "Indonesia",
+    "Brunei"
+   ],
+   "highlight": [
+    "Malaysia",
+    "Indonesia",
+    "Brunei"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PROTECTED RESERVES",
+   "date": "PRESENT DAY",
+   "narration": "The proboscis monkey can be found in 16 protected areas in Indonesia and Malaysia.",
+   "shots": [
+    {
+     "cue": "protected",
+     "type": "image",
+     "src": "images/ep20261220r309/herd_of_borneo_elephants_out.jpg",
+     "caption": "Wildlife reserve",
+     "sub": "Borneo",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/callithrix_penicillata_marop.jpg",
+   "caption": "Primate facial traits",
+   "sub": "Reference",
+   "move": "left",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "So why does the proboscis monkey have such a large nose? Because in the crowded rainforest canopy, male survival depends on a living megaphone that lets females hear them loud and clear.",
+   "shots": [
+    {
+     "cue": "megaphone",
+     "type": "image",
+     "src": "images/ep20261220r309/primate_speciesdensity.jpg",
+     "caption": "Primate distribution",
+     "sub": "Global map",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/der_naturen_bloeme_jacob_van.jpg",
+   "caption": "Historical illustration",
+   "sub": "Archives",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "Which weird animal adaptation should we map out next? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261220r309/rifle_and_collection_box_of.jpg",
+     "caption": "Museum collection",
+     "sub": "Sarawak Museum",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DEEP TIME IN SUNDALAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Malaysia",
+    "Indonesia",
+    "Brunei"
+   ],
+   "highlight": [
+    "Malaysia",
+    "Indonesia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUNDALAND REGION",
+   "date": "PLEISTOCENE",
+   "narration": "To see how this bizarre primate family tree took root, we have to look back at ancient epochs.",
+   "shots": [
+    {
+     "cue": "epochs",
+     "type": "image",
+     "src": "images/ep20261220r309/eosimiasdb15.jpg",
+     "caption": "Early primate fossil",
+     "sub": "Eocene record",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Malaysia",
+    "Indonesia",
+    "Thailand"
+   ],
+   "highlight": [
+    "Malaysia",
+    "Indonesia"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUNDALAND LANDMASS",
+   "era": 1800,
+   "realm": "Russian Empire",
+   "date": "PLEISTOCENE",
+   "narration": "During the Pleistocene ice ages, Borneo was not an island at all. It was part of a massive landmass called Sundaland.",
+   "shots": [
+    {
+     "cue": "sundaland",
+     "type": "image",
+     "src": "images/ep20261220r309/teilhardinadb15.jpg",
+     "caption": "Primate migration",
+     "sub": "Fossil record",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/map_of_north_borneo_1888.jpg",
+   "caption": "Ancient rainforest",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Danum Valley",
+   "date": "PLEISTOCENE",
+   "narration": "Animals roamed freely between mainland Asia and what is now the dense rainforests of Borneo.",
+   "shots": [
+    {
+     "cue": "borneo",
+     "type": "image",
+     "src": "images/ep20261220r309/malaysia_and_the_pacific_arc.jpg",
+     "caption": "Historical map",
+     "sub": "Archives",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Malaysia",
+    "Indonesia",
+    "Brunei"
+   ],
+   "highlight": [
+    "Malaysia",
+    "Brunei"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ISOLATED BORNEO",
+   "date": "PLEISTOCENE",
+   "narration": "As sea levels rose, the land bridge vanished, trapping these specialized tree-dwellers on isolated riverbanks.",
+   "shots": [
+    {
+     "cue": "riverbanks",
+     "type": "image",
+     "src": "images/ep20261220r309/map_of_north_borneo_1888.jpg",
+     "caption": "Colonial mapping",
+     "sub": "1888 Archive",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/map_of_north_borneo_hongkong.jpg",
+   "caption": "Coastal mangrove",
+   "move": "in",
+   "sub": "Borneo",
+   "date": "PLEISTOCENE",
+   "narration": "They adapted strictly to the flooded coastal swamps and mangroves, drifting away from all their mainland cousins.",
+   "shots": [
+    {
+     "cue": "cousins",
+     "type": "image",
+     "src": "images/ep20261220r309/north_borneo_1906.jpg",
+     "caption": "North Borneo survey",
+     "sub": "1906 Record",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/fires_in_southeast_asia_modi.jpg",
+   "caption": "Male proboscis",
+   "move": "in",
+   "sub": "Kinabatangan River",
+   "date": "PLEISTOCENE",
+   "narration": "That isolation gave evolution room to experiment with extreme features like the male proboscis.",
+   "shots": [
+    {
+     "cue": "proboscis",
+     "type": "image",
+     "src": "images/ep20261220r309/fires_continue_in_southeast.jpg",
+     "caption": "Skeletal evolution",
+     "move": "in",
+     "sub": "Museum anatomy"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/langurs_india.jpg",
+   "caption": "Fragmented forests",
+   "move": "in",
+   "sub": "Sabah logging",
+   "date": "PLEISTOCENE",
+   "narration": "Even more surprising, modern genetic studies suggest unexpected twists might still happen in these shrinking habitats.",
+   "shots": [
+    {
+     "cue": "habitats",
+     "type": "image",
+     "src": "images/ep20261220r309/fires_in_southeast_asia_modi.jpg",
+     "caption": "Regional smoke haze",
+     "sub": "Satellite view",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/langurs_on_a_tree.jpg",
+   "caption": "Mixed primate troop",
+   "sub": "Canopy edge",
+   "move": "right",
+   "date": "PLEISTOCENE",
+   "narration": "Conservationists have spotted rare mixed-species groups where proboscis monkeys and silvery langurs share tight spaces.",
+   "shots": [
+    {
+     "cue": "spaces",
+     "type": "image",
+     "src": "images/ep20261220r309/endangered_dusky_leaf_monkey.jpg",
+     "caption": "Primate neighbor",
+     "sub": "Borneo",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/koh_tarutao_thailand_langur.jpg",
+   "caption": "Dusky leaf monkey",
+   "sub": "Reference",
+   "move": "left",
+   "date": "PLEISTOCENE",
+   "narration": "Some researchers even suspect occasional interspecies breeding due to extreme habitat loss across the island.",
+   "shots": [
+    {
+     "cue": "loss",
+     "type": "image",
+     "src": "images/ep20261220r309/fires_continue_in_southeast.jpg",
+     "caption": "Deforestation pressure",
+     "sub": "Southeast Asia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/gigantopithecus.jpg",
+   "caption": "Specialized skull",
+   "move": "out",
+   "sub": "Paris collection",
+   "date": "PLEISTOCENE",
+   "narration": "But the core mystery remains locked in the skull anatomy of the adult male.",
+   "shots": [
+    {
+     "cue": "male",
+     "type": "image",
+     "src": "images/ep20261220r309/olive_baboon.jpg",
+     "caption": "Adult features",
+     "move": "out",
+     "sub": "Labuk Bay"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIVING MEGAPHONE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/primateairsacs_schematic.jpg",
+   "caption": "Vocal tract schematic",
+   "sub": "Anatomy",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Theories for the extensive length of their nose suggest it may be sexual selection by the females, who prefer louder vocalisations, with the size of the nose increasing the volume of the call.",
+   "shots": [
+    {
+     "cue": "prefer",
+     "type": "image",
+     "src": "images/ep20261220r309/n_borneo_ops_1945.jpg",
+     "caption": "Calling male",
+     "move": "out",
+     "sub": "Kinabatangan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/map_of_north_borneo_hongkong.jpg",
+   "caption": "Nasal bone structure",
+   "move": "out",
+   "sub": "Museum exhibit",
+   "date": "PRESENT DAY",
+   "narration": "Specialized nasal cartilages act as a structural frame, holding the heavy flesh upright during loud calls.",
+   "shots": [
+    {
+     "cue": "calls",
+     "type": "image",
+     "src": "images/ep20261220r309/north_borneo_1906.jpg",
+     "caption": "Portrait in profile",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Borneo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/borneo_file_eared_frog_polyp.jpg",
+   "caption": "Acoustic resonance",
+   "move": "out",
+   "sub": "Study chart",
+   "date": "PRESENT DAY",
+   "narration": "When a male expels air to issue a honk or roar, the massive nose cavity resonates like brass instrument tubing.",
+   "shots": [
+    {
+     "cue": "tubing",
+     "type": "image",
+     "src": "images/ep20261220r309/orangutan_kalimantan.jpg",
+     "caption": "Vocal display",
+     "move": "out",
+     "sub": "Riverbank"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/herd_of_borneo_elephants_out.jpg",
+   "caption": "Female watching",
+   "move": "out",
+   "sub": "Sabah reserve",
+   "date": "PRESENT DAY",
+   "narration": "Females listening from dense foliage use those booming sound waves to gauge male size and dominance.",
+   "shots": [
+    {
+     "cue": "dominance",
+     "type": "image",
+     "src": "images/ep20261220r309/callithrix_penicillata_marop.jpg",
+     "caption": "Dense canopy",
+     "move": "out",
+     "sub": "Danum Valley"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/arachnid_of_borneo.jpg",
+   "caption": "Male in tree",
+   "move": "out",
+   "sub": "Borneo",
+   "date": "PRESENT DAY",
+   "narration": "It is a direct evolutionary bet: invest energy in a gigantic flesh megaphone to win more female attention.",
+   "shots": [
+    {
+     "cue": "attention",
+     "type": "image",
+     "src": "images/ep20261220r309/der_naturen_bloeme_jacob_van.jpg",
+     "caption": "Primate comparison",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Reference"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/northern_plains_gray_langur.jpg",
+   "caption": "Proboscis monkey male",
+   "move": "out",
+   "sub": "Borneo",
+   "date": "PRESENT DAY",
+   "narration": "So why does the proboscis monkey have such a large nose? Because in the dimly lit, crowded canopy of Borneo, a built-in megaphone is the ultimate key to out-shouting rivals and winning mates.",
+   "shots": [
+    {
+     "cue": "mates",
+     "type": "image",
+     "src": "images/ep20261220r309/primates.jpg",
+     "caption": "Borneo sunset",
+     "move": "out",
+     "sub": "Tabin Reserve"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r309/comparative_primate_foot_ana.jpg",
+   "caption": "Sarawak archives",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Museum collection",
+   "date": "PRESENT DAY",
+   "narration": "What weird animal adaptation should we map out next? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261220r309/primate_speciesdensity.jpg",
+     "caption": "Historical charts",
+     "move": "out",
+     "sub": "Archives"
+    }
+   ]
+  }
+ ]
+}

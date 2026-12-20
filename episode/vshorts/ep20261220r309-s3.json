@@ -1,0 +1,43 @@
+{
+ "title": "THE AQUATIC / PRIMATE",
+ "shortTitle": [
+  "THE AQUATIC",
+  "PRIMATE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261220r309/waterfall_in_tabin_wildlife.jpg",
+   "caption": "River habitat",
+   "sub": "Borneo",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Proboscis monkeys are perhaps the most aquatic of all primates.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r309/proboscis_monkey_in_borneo.jpg",
+   "caption": "Webbed feet",
+   "sub": "Borneo",
+   "move": "left",
+   "narration": "They have webbed toes to help them swim across rivers.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "20 m",
+   "label": "Underwater swim distance",
+   "narration": "It is perhaps the most aquatic of the primates and is a fairly good swimmer, capable of swimming up to 20 m underwater.",
+   "shots": [],
+   "bg": "images/ep20261220r309/fires_in_southeast_asia_modi.jpg"
+  }
+ ]
+}
