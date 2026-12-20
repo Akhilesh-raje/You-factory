@@ -662,5 +662,13 @@
   "kind": "needs_user",
   "summary": "The Google OAuth refresh token used by YouTube and Google Drive has expired or been revoked, causing both the YouTube upload and Google Drive archiving steps to fail authentication.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "50644401060",
+  "date": "2026-12-20 15:46",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "needs_user",
+  "summary": "The Google Drive archiving script failed, which typically indicates that the OAuth authentication token has expired or the Google Drive storage limit has been reached.",
+  "action": "opened an issue for you"
  }
 ]
