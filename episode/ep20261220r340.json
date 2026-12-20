@@ -1,0 +1,779 @@
+{
+ "title": "How Did Congo Stop EBOLA Near a City of 17 Million?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/kinshasa_by_night.jpg",
+   "caption": "Kinshasa at night",
+   "sub": "Democratic Republic of the Congo",
+   "move": "in",
+   "date": "20TH CENTURY",
+   "narration": "Imagine a virus so deadly it can kill nine out of every ten people it infects. Now imagine that virus is just a few miles away from a city of about seventeen million people. Polo here. I'm Maya, and this story is actually a masterclass in how to save the world.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Dem. Rep. Congo"
+     ],
+     "highlight": [
+      "Dem. Rep. Congo"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DEM. REP. CONGO"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/2013_boulevard_du_30_juin_ki.jpg",
+   "caption": "Boulevard du 30 Juin",
+   "sub": "Kinshasa, 2013",
+   "move": "out",
+   "old": true,
+   "date": "20TH CENTURY",
+   "narration": "Kinshasa is one of the fastest-growing cities on the planet. It is packed, vibrant, and constantly moving. If the Ebola virus ever truly took hold here, the math is terrifying. With an average mortality rate of about 50%, outbreaks have a significant impact.",
+   "shots": [
+    {
+     "cue": "math",
+     "type": "info",
+     "kind": "bars",
+     "title": "Ebola Mortality Rate",
+     "sub": "Percentage, rounded",
+     "items": [
+      {
+       "label": "Lowest",
+       "value": 25.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Average",
+       "value": 50.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Highest",
+       "value": 90.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/7042_lores_ebola_zaire_cdc_p.jpg",
+   "caption": "Nurses in 1976",
+   "sub": "First reported outbreak",
+   "move": "in",
+   "fit": "contain",
+   "date": "20TH CENTURY",
+   "narration": "But the Democratic Republic of the Congo has a secret weapon. Ever since scientists first documented the virus back in 1976, sub-Saharan Africa has dealt with recurring waves of the illness. They know its tricks. But even with all that experience, how do you stop a virus that hides inside a single drop of blood?",
+   "shots": [
+    {
+     "cue": "blood",
+     "type": "image",
+     "src": "images/ep20261220r340/ebola_virus_virion.jpg",
+     "caption": "Ebola virus virion",
+     "sub": "Microscopic view",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE INVISIBLE ENEMY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/monoclonal_antibodies3.jpg",
+   "caption": "The '6' shape",
+   "move": "in",
+   "sub": "Filamentous particle",
+   "date": "MODERN ERA",
+   "narration": "Under a microscope, the Ebola virus doesn't look like a sphere. It looks like a long, tangled thread. Sometimes it’s shaped like a 'U', or a '6', or even a shepherd's crook. It’s tiny—only about 80 nanometers wide. But it is incredibly efficient at one thing: hijacking your cells.",
+   "shots": [
+    {
+     "cue": "hijacking",
+     "type": "image",
+     "src": "images/ep20261220r340/acp_agence_congolaise_de_pre.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/symptoms_of_ebola.jpg",
+   "caption": "Ebola Symptoms",
+   "sub": "Onset to crisis",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "It starts with a fever, a sore throat, and muscle pain. It feels like the flu. But then, it gets much worse. The virus attacks the liver and kidneys. In about half of all cases, people start to bleed both internally and externally. This can happen from the eyes, the nose, or even old needle punctures.",
+   "shots": [
+    {
+     "cue": "kidneys",
+     "type": "image",
+     "src": "images/ep20261220r340/africa_relief_location_map.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/mode_of_transport_bus_3_at_k.jpg",
+   "caption": "Transport in Kinshasa",
+   "sub": "High density travel",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "The scariest part? The incubation period. A person can carry the virus for anywhere from two days to three weeks without showing a single symptom. Imagine someone catching the virus in a remote village and then boarding a bus to Kinshasa. They feel fine... until they don't.",
+   "shots": [
+    {
+     "cue": "don't",
+     "type": "info",
+     "kind": "compare",
+     "title": "Incubation Period",
+     "items": [
+      {
+       "label": "Typical",
+       "value": "4-10 Days",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Maximum",
+       "value": "21+ Days",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FOREST CONNECTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/cotton_factory_in_nzara_sout.jpg",
+   "caption": "Cotton factory site",
+   "sub": "1976 outbreak origin",
+   "move": "in",
+   "date": "2013-2016",
+   "narration": "Where does this thing come from? Scientists believe the natural host is the fruit bat. Three specific types of bats can carry the virus without ever getting sick. They are the perfect reservoir. They roost in factories, in trees, and near villages.",
+   "shots": [
+    {
+     "cue": "reservoir",
+     "type": "image",
+     "src": "images/ep20261220r340/africa_relief_location_map.jpg",
+     "caption": "Sub-Saharan Africa",
+     "sub": "The virus's home range",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/bushmeat_buschfleisch_ghana.jpg",
+   "caption": "Bushmeat on sale",
+   "sub": "Potential transmission source",
+   "move": "out",
+   "date": "2013-2016",
+   "narration": "Humans often get infected through 'bushmeat'. This includes monkeys, baboons, and even antelopes called duikers. If an animal is infected and a human handles it without protection, the virus jumps. Deforestation is making this worse, bringing wildlife and humans into closer contact than ever before.",
+   "shots": [
+    {
+     "cue": "contact",
+     "type": "map",
+     "focus": [
+      "Dem. Rep. Congo",
+      "Gabon",
+      "Congo"
+     ],
+     "highlight": [
+      "Dem. Rep. Congo",
+      "Gabon",
+      "Congo"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OUTBREAK REGIONS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/ebola_illustration_safe_buri.jpg",
+   "caption": "Safe burial graphic",
+   "sub": "Reducing transmission",
+   "move": "in",
+   "date": "2013-2016",
+   "narration": "Once it’s in a human, the virus spreads through direct contact with body fluids. Blood, vomit, and sweat are the danger zones. It can even survive on surfaces for a few hours. But the real danger happens when people try to care for the sick or bury the dead.",
+   "shots": [
+    {
+     "cue": "dead",
+     "type": "image",
+     "src": "images/ep20261220r340/democratic_republic_of_the_c.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WALL OF PROTECTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/acp_agence_congolaise_de_pre.jpg",
+   "caption": "Kinshasa Press Office",
+   "sub": "Information hub",
+   "move": "out",
+   "date": "2019",
+   "narration": "To save a city like Kinshasa, you need more than just doctors. You need a coordinated wall of medical services. This starts with rapid detection. If someone has a fever, they need a blood test immediately to check for viral RNA. But in a massive city, how do you find everyone they've touched?",
+   "shots": [
+    {
+     "cue": "touched",
+     "type": "image",
+     "src": "images/ep20261220r340/commune_map_of_kinshasa.jpg",
+     "caption": "Kinshasa Communes",
+     "sub": "Tracking the city",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/donna_wood_nurse_and_nhs_ebo.jpg",
+   "caption": "Protective Gear",
+   "sub": "Essential for safety",
+   "move": "in",
+   "date": "2019",
+   "narration": "This is called contact tracing. Health workers have to find every single person the patient met during those 21 days. They also have to use proper protective gear—masks, gowns, and double gloves. Without it, the very people trying to stop the virus become its next victims.",
+   "shots": [
+    {
+     "cue": "victims",
+     "type": "image",
+     "src": "images/ep20261220r340/cdc_worker_incinerates_med_w.jpg",
+     "caption": "Incinerating waste",
+     "sub": "Preventing spread",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/monoclonal_antibodies3.jpg",
+   "caption": "New Treatments",
+   "sub": "FDA approved in 2019/2020",
+   "move": "out",
+   "date": "2019",
+   "narration": "But the biggest breakthrough came in December 2019. That’s when the FDA approved the first Ebola vaccine. It was a game-changer. Vaccination efforts are implemented during outbreaks to help control the spread. So, they used a brilliant strategy called 'Ring Vaccination'.",
+   "shots": [
+    {
+     "cue": "vaccination",
+     "type": "image",
+     "src": "images/ep20261220r340/2013_02_26_17_43_35_ndjili.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RING STRATEGY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/immeuble_du_gouvernement.jpg",
+   "caption": "Government Building",
+   "sub": "Kinshasa",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Think of it like a forest fire. If you can't put out the whole fire, you clear a ring of trees around it so the flames have nowhere to go. In ring vaccination, health workers vaccinate the patient's family, their friends, and their neighbors. Then they vaccinate the neighbors' neighbors.",
+   "shots": [
+    {
+     "cue": "neighbors",
+     "type": "image",
+     "src": "images/ep20261220r340/mode_of_transport_train_insi.jpg",
+     "caption": "Public transit",
+     "sub": "Focus of containment",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/kinshasa_tour_de_l_changeur.jpg",
+   "caption": "Tower of Limete",
+   "sub": "Symbol of the city",
+   "move": "out",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "This creates a human wall of immunity. The virus hits a vaccinated person and stops cold. It can’t jump to the next person. By using this method, health teams in the DRC have managed to snuff out outbreaks before they could explode into the heart of Kinshasa.",
+   "shots": [
+    {
+     "cue": "heart",
+     "type": "image",
+     "src": "images/ep20261220r340/kinshasa_by_night_2376999127.jpg",
+     "caption": "City lights",
+     "sub": "17 million protected",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/congo_river_in_full_flow_at.jpg",
+   "caption": "Congo River",
+   "sub": "Lifeblood of the region",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "It’s a mix of ancient isolation and modern science. They use oral rehydration—just salty, sweet water—to keep people alive while their bodies fight back. And it works. Survival rates are much higher when treatment starts early. The city stays open, the river keeps flowing, and the nightmare is stayed.",
+   "shots": [
+    {
+     "cue": "stayed",
+     "type": "image",
+     "src": "images/ep20261220r340/a_view_of_congo_river_from_k.jpg",
+     "caption": "The Congo River",
+     "sub": "Kinshasa view",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/lum_02.jpg",
+   "caption": "Kinshasa Life",
+   "sub": "Resilient and ready",
+   "move": "out",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "The battle against Ebola isn't over, but the strategy is clear. We protect the people, we trace the contacts, and we build the ring. Do you think we’re finally ready for the next big outbreak? I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261220r340/jupiter_okwess_rudolstadt_05.jpg",
+     "caption": "Congolese Musicians",
+     "sub": "The spirit of the city",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WEAPON INSIDE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/fleuve_congo_kinshasa_8_jpg.jpg",
+   "caption": "Monoclonal antibodies",
+   "move": "in",
+   "sub": "Precision medicine",
+   "date": "MODERN ERA",
+   "narration": "Even with ring vaccination and brave health workers, medical science needed something more powerful to stop the bleeding. They needed precision weapons. Not guns, but molecules designed in a lab to hunt down the virus inside the human body.",
+   "shots": [
+    {
+     "cue": "precision",
+     "type": "image",
+     "src": "images/ep20261220r340/acad_mie_beaux_arts_kinshasa.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/diseased_ebola_2014.jpg",
+   "caption": "Case tracking data",
+   "sub": "Measuring success",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "In October 2020, the United States approved a treatment called Inmazeb. It is a mix of three monoclonal antibodies. These lab-made proteins attach to the virus and block it from entering healthy cells. It turns a death sentence into a fight the body can win.",
+   "shots": [
+    {
+     "cue": "virus",
+     "type": "info",
+     "kind": "compare",
+     "title": "Medical Milestones",
+     "items": [
+      {
+       "label": "First Vaccine",
+       "value": "Dec 2019",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Inmazeb Approval",
+       "value": "Oct 2020",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/2013_02_26_17_43_35_ndjili.jpg",
+   "caption": "Ndili River",
+   "sub": "Kinshasa outskirts",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Timing is everything. If a patient gets supportive care early—like oral rehydration with slightly salty and sweet water—their survival rate jumps dramatically. But wait until the kidneys and liver start failing, and the odds shift completely.",
+   "shots": [
+    {
+     "cue": "survival",
+     "type": "image",
+     "src": "images/ep20261220r340/justin_makangara_rdc_22_jpg.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SURVIVING TRACE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/acad_mie_beaux_arts_kinshasa.jpg",
+   "caption": "Academy of Fine Arts",
+   "sub": "Kinshasa",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "What happens to the people who beat Ebola? They develop antibodies that last for at least ten years. But survival comes with a heavy price. Many deal with ongoing joint pain, vision problems, and severe fatigue long after leaving the hospital.",
+   "shots": [
+    {
+     "cue": "antibodies",
+     "type": "info",
+     "kind": "bars",
+     "title": "Ebola Mortality vs Survival",
+     "sub": "Percentage range",
+     "items": [
+      {
+       "label": "Average Mortality",
+       "value": 50.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Average Survival",
+       "value": 50.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/modern_buildings_on_the_outs.jpg",
+   "caption": "Outskirts of Kinshasa",
+   "sub": "Growing metropolis",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "Even after recovering, the virus can hide in places most medicines can't reach. It can linger in breast milk or survive in semen for more than three months, and in rare cases, over a year. Survivors are told to use condoms for safety.",
+   "shots": [
+    {
+     "cue": "hide",
+     "type": "image",
+     "src": "images/ep20261220r340/eglise_saint_l_opold.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/fleuve_congo_hotel_kinshasa.jpg",
+   "caption": "Congo Hotel",
+   "sub": "Kinshasa skyline",
+   "move": "out",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "Death rates stemming from these viral flare-ups typically range from 25 all the way up to 90 percent. Through relentless contact tracing, rapid ring vaccination, and sheer community grit. Would you trust a lab-made antibody if you caught a deadly virus? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "trust",
+     "type": "map",
+     "focus": [
+      "Dem. Rep. Congo"
+     ],
+     "highlight": [
+      "Dem. Rep. Congo"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CONTAINED"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PERFECT DISGUISE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/bot_039.jpg",
+   "caption": "Kinshasa street life",
+   "sub": "Democratic Republic of the Congo",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Here's the cruel part. Ebola's opening move is a disguise. Fever, sore throat, muscle pain—that could be malaria. It could also be cholera, typhoid, or meningitis. In a city packed with people, every fever is a suspect. So how do you catch it before it spreads?",
+   "shots": [
+    {
+     "cue": "malaria",
+     "type": "info",
+     "kind": "compare",
+     "title": "The Perfect Disguise",
+     "items": [
+      {
+       "label": "Ebola onset",
+       "value": "Flu-like symptoms",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Mistaken for",
+       "value": "4+ other diseases",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/fleuve_03.jpg",
+   "caption": "River life",
+   "sub": "Kinshasa, 2019",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Only one thing settles it: a blood test, hunting for viral RNA, antibodies, or the virus itself. But even the famous 21-day rule has a crack. Models suggest about 5% of cases might take even longer to show symptoms. So tracers keep watching, past the deadline. And the virus? It has one huge weakness.",
+   "shots": [
+    {
+     "cue": "test",
+     "type": "image",
+     "src": "images/ep20261220r340/donna_wood_nurse_and_nhs_ebo.jpg",
+     "caption": "Testing and care",
+     "sub": "NHS medic",
+     "move": "right"
+    },
+    {
+     "cue": "longer",
+     "type": "info",
+     "kind": "compare",
+     "title": "The 21-Day Crack",
+     "items": [
+      {
+       "label": "Most cases",
+       "value": "4-10 days",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Rare cases",
+       "value": "Over 21 days",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/mode_of_transport_bus_3_at_k.jpg",
+   "caption": "Crowded bus",
+   "sub": "Air is not the danger",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "That weakness is the air—or rather, the lack of it. Ebola has never, not once, spread through the air between humans. No documented case, in nature or even in a lab. It needs direct contact with body fluids. So the virus only moves as fast as people touch. And tracers can move faster. But the people touching those fluids pay a price.",
+   "shots": [
+    {
+     "cue": "air",
+     "type": "map",
+     "focus": [
+      "Dem. Rep. Congo"
+     ],
+     "highlight": [
+      "Dem. Rep. Congo"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NO AIRBORNE SPREAD"
+    },
+    {
+     "cue": "touch",
+     "type": "image",
+     "src": "images/ep20261220r340/bot_042.jpg",
+     "caption": "City contact",
+     "sub": "Kinshasa, 2022",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PRICE OF THE RING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/7042_lores_ebola_zaire_cdc_p.jpg",
+   "caption": "Nurses, 1976",
+   "sub": "The first front line",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "Health-care workers face the greatest risk of anyone. And in the places where Ebola hits hardest, the hospitals themselves can betray them. Some treatment centers had no running water. Some hospitals reused hypodermic needles—and the virus spread inside the very buildings built to stop it.",
+   "shots": [
+    {
+     "cue": "needles",
+     "type": "info",
+     "kind": "compare",
+     "title": "Hidden Hospital Risks",
+     "items": [
+      {
+       "label": "Some centers",
+       "value": "No running water",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Some hospitals",
+       "value": "Reused needles",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/cdc_worker_incinerates_med_w.jpg",
+   "caption": "Burning the waste",
+   "sub": "Ebola containment",
+   "move": "out",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "So you protect the protectors. Masks, gowns, gloves, eye protection—and fire. Contaminated equipment gets incinerated. And the dead? They stay infectious. That's why bodies are buried safely or cremated, with respect. During the 2014 epidemic in Guinea, researchers estimate that roughly 69 percent of transmissions stemmed from safely handling deceased victims without protective gear. This is where that number becomes a rescue plan.",
+   "shots": [
+    {
+     "cue": "infectious",
+     "type": "image",
+     "src": "images/ep20261220r340/ebola_illustration_safe_buri.jpg",
+     "caption": "Safe burial",
+     "sub": "CDC guidance",
+     "move": "right"
+    },
+    {
+     "cue": "guinea",
+     "type": "map",
+     "focus": [
+      "Guinea"
+     ],
+     "highlight": [
+      "Guinea"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "69% FROM BURIALS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r340/fleuve_congo_kinshasa_8_jpg.jpg",
+   "caption": "Congo River banks",
+   "sub": "Kinshasa, 2013",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "So here's the answer. No single miracle. A system. Find cases fast. Test the blood. Trace every contact. Treat early. Vaccinate in a ring. Bury the dead safely. Bring the community with you. Outbreaks keep returning. So far, the ring holds. Tell me in the comments: would you line up for the ring vaccine? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "system",
+     "type": "info",
+     "kind": "compare",
+     "title": "The Containment Toolkit",
+     "items": [
+      {
+       "label": "Old tools",
+       "value": "Tracing + safe burial",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "New tools",
+       "value": "Vaccine + antibodies",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "ring",
+     "type": "map",
+     "focus": [
+      "Dem. Rep. Congo"
+     ],
+     "highlight": [
+      "Dem. Rep. Congo"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE RING HOLDS"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261220r340/kinshasa_by_night.jpg",
+     "caption": "Kinshasa at night",
+     "sub": "17 million lights",
+     "move": "in"
+    }
+   ]
+  }
+ ]
+}

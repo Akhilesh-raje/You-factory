@@ -1,0 +1,50 @@
+{
+ "title": "THE BAT RESERVOIR / EBOLA'S HOME",
+ "shortTitle": [
+  "THE BAT RESERVOIR",
+  "EBOLA'S HOME"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261220r340/cotton_factory_in_nzara_sout.jpg",
+   "caption": "Bat roosting site",
+   "sub": "South Sudan",
+   "move": "in",
+   "narration": "Fruit bats are believed to be the natural host of the Ebola virus. They can carry it for years without ever getting sick.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r340/bushmeat_buschfleisch_ghana.jpg",
+   "caption": "Bushmeat",
+   "sub": "The jump to humans",
+   "move": "left",
+   "narration": "Humans get infected through contact with infected wildlife, like monkeys or antelopes, often in recently deforested areas.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Dem. Rep. Congo"
+   ],
+   "highlight": [
+    "Dem. Rep. Congo"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "THE SOURCE",
+   "narration": "See how this jumps from the forest to the city on Polo.",
+   "shots": [],
+   "bg": "images/ep20261220r340/kinshasa_by_night_2376999127.jpg"
+  }
+ ]
+}

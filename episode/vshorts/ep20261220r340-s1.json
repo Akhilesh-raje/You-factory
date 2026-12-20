@@ -1,0 +1,42 @@
+{
+ "title": "90% DEATH RATE / THE EBOLA MATH",
+ "shortTitle": [
+  "90% DEATH RATE",
+  "THE EBOLA MATH"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "narration": "Ebola has a mortality rate that can hit 90% in some outbreaks. On average, about half of the people who catch it don't survive.",
+   "shots": [],
+   "src": "images/ep20261220r340/kinshasa_by_night_2376999127.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r340/symptoms_of_ebola.jpg",
+   "caption": "Ebola symptoms",
+   "sub": "Day 1 to 16",
+   "move": "left",
+   "fit": "contain",
+   "narration": "Death usually happens between 6 and 16 days after the first symptoms appear, often from shock due to fluid loss.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r340/cdc_worker_incinerates_med_w.jpg",
+   "caption": "Stopping the spread",
+   "sub": "Containment",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Check out the full story of how we stop it on Polo.",
+   "shots": []
+  }
+ ]
+}
