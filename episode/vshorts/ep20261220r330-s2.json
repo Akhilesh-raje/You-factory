@@ -1,0 +1,32 @@
+{
+ "title": "THE FAKE NAME / NO PHEASANTS HERE",
+ "shortTitle": [
+  "THE FAKE NAME",
+  "NO PHEASANTS HERE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261220r330/isla_de_los_faisanes_edited.jpg",
+   "caption": "No pheasants",
+   "sub": "Misnamed island",
+   "move": "in",
+   "narration": "Pheasant Island has a secret: there are zero pheasants on it. None. Never have been.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "ILE DES FAISANS = MISTRANSLATION",
+   "narration": "Historians think the name is just a bad translation of a French word for 'toll'. It’s just a tiny, misnamed patch of grass between France and Spain. Catch the full story on Polo.",
+   "shots": [],
+   "bg": "images/ep20261220r330/primer_mapa_impr_s_de_catalu.jpg"
+  }
+ ]
+}

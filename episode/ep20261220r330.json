@@ -1,0 +1,708 @@
+{
+ "title": "Why Do France and Spain SWAP This Island Every 6 Months?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/isla_de_los_faisanes.jpg",
+   "caption": "The world's smallest shared island",
+   "sub": "Bidasoa River",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "Right now, this tiny patch of grass in the middle of a river belongs to France. But in exactly six months, the French flag will come down. The Spanish flag will go up. The entire island will legally change countries.",
+   "shots": [
+    {
+     "cue": "flag",
+     "type": "image",
+     "src": "images/ep20261220r330/traite_pyrenees.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/isla_de_los_faisanes_edited.jpg",
+   "caption": "Pheasant Island",
+   "sub": "Between France and Spain",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "I'm Maya, and this is Polo. This honestly blew my mind. We are looking at Pheasant Island. It is the world's smallest condominium. That is a fancy word for a place where two countries share the keys.",
+   "shots": [
+    {
+     "cue": "condominium",
+     "type": "image",
+     "src": "images/ep20261220r330/ignoto_forse_jean_hardy_luig.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Ruling Schedule",
+   "sub": "Months per year",
+   "items": [
+    {
+     "label": "Spain",
+     "value": 6.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "France",
+     "value": 6.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "Spain takes the lead from February 1st to July 31st. Then, on August 1st, France takes over until January 31st. Its administration alternates between the two nations every six months under the Treaty of the Pyrenees. But why did they decide to share it instead of just drawing a line through the middle?",
+   "shots": [
+    {
+     "cue": "middle",
+     "type": "image",
+     "src": "images/ep20261220r330/irun_isla_de_los_faisanes_so.jpg",
+     "caption": "View from the Spanish side",
+     "sub": "Irun, Spain",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ISLAND OF NO PHEASANTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/txingudi_badia.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "GEOGRAPHY",
+   "narration": "First, let's look at where we are. This island sits in the Bidasoa River. It is only about 200 meters long. That is roughly the size of two football fields. It is also only about 40 meters wide.",
+   "shots": [
+    {
+     "cue": "wide",
+     "type": "image",
+     "src": "images/ep20261220r330/crossing_from_france_to_spai.jpg",
+     "caption": "The river mouth",
+     "move": "in",
+     "sub": "Bay of Txingudi"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/fotografi_av_fuenterrabia_ha.jpg",
+   "caption": "Historical river landscape",
+   "sub": "Near the island",
+   "move": "in",
+   "date": "GEOGRAPHY",
+   "narration": "Here is the funny part. Despite the name, there are no pheasants here. None. Historians think the name was just a bad translation of a French word for 'passing' or 'toll'.",
+   "shots": [
+    {
+     "cue": "translation",
+     "type": "image",
+     "src": "images/ep20261220r330/bb_7326_sncf_sur_le_pont_de.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/isla_de_los_faisanes.jpg",
+   "caption": "No public access",
+   "sub": "Forbidden territory",
+   "move": "out",
+   "date": "GEOGRAPHY",
+   "narration": "The island is uninhabited. You can't even go there. Access is strictly forbidden to the public. Occasionally, it opens for heritage days. Otherwise, only gardeners and cleaners from the local towns are allowed to step foot on it.",
+   "shots": [
+    {
+     "cue": "gardeners",
+     "type": "image",
+     "src": "images/ep20261220r330/irun_isla_de_los_faisanes_so.jpg",
+     "caption": "Maintenance crews only",
+     "sub": "Every 6 months",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/bb_7326_sncf_sur_le_pont_de.jpg",
+   "caption": "Border bridge today",
+   "sub": "Hendaye, France",
+   "move": "in",
+   "date": "GEOGRAPHY",
+   "narration": "The navies of both countries land there every five days just to check on things. It is a lot of security for a tiny, eroding strip of dirt. To understand why they care so much, we have to look at a war that almost destroyed Europe.",
+   "shots": [
+    {
+     "cue": "security",
+     "type": "image",
+     "src": "images/ep20261220r330/primer_mapa_impr_s_de_catalu.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A CONTINENT ON FIRE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EUROPE AT WAR",
+   "era": 1600,
+   "realm": "Ottoman Empire",
+   "date": "17TH CENTURY",
+   "narration": "In the mid-1600s, France and Spain were locked in a brutal struggle. It started during the Thirty Years' War. By 1640, France was helping rebels in Catalonia. Spain hit back by helping rebels in France.",
+   "shots": [
+    {
+     "cue": "catalonia",
+     "type": "image",
+     "src": "images/ep20261220r330/primer_mapa_impr_s_de_catalu.jpg",
+     "caption": "Old map of Catalonia",
+     "sub": "1602",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/fotografi_pyren_erna_fuenter.jpg",
+   "caption": "The Pyrenees landscape",
+   "sub": "Border region",
+   "move": "in",
+   "old": true,
+   "date": "17TH CENTURY",
+   "narration": "It was messy. It was expensive. And both sides were exhausted. By 1658, the French had won a major battle at the Dunes. But a year later, their campaign in Italy failed. Both kings realized they couldn't win a total victory.",
+   "shots": [
+    {
+     "cue": "kings",
+     "type": "image",
+     "src": "images/ep20261220r330/ignoto_forse_jean_hardy_luig.jpg",
+     "caption": "Louis XIV and Philip IV",
+     "sub": "1660",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/traite_pyrenees.jpg",
+   "caption": "The meeting on the island",
+   "sub": "1659",
+   "move": "out",
+   "old": true,
+   "date": "17TH CENTURY",
+   "narration": "They needed a neutral place to talk. Somewhere that didn't belong to just one of them. They chose this tiny island in the river. They met on neutral ground to end the killing—but they ended up planning a wedding that would change history.",
+   "shots": [
+    {
+     "cue": "wedding",
+     "type": "image",
+     "src": "images/ep20261220r330/autob_s_de_la_l_nea_san_seba.jpg",
+     "caption": "Royal union",
+     "move": "in",
+     "sub": "Peace of the Pyrenees"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE 24 CONFERENCES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/procesi_n_de_santa_teresa_po.jpg",
+   "caption": "Mazarin and Haro",
+   "move": "in",
+   "sub": "Pheasant Island",
+   "date": "1659",
+   "narration": "This wasn't just a quick handshake. The two chief ministers, Cardinal Mazarin for France and Luis Méndez de Haro for Spain, met 24 times on Pheasant Island. They spent months arguing over every single village and mountain pass.",
+   "shots": [
+    {
+     "cue": "months",
+     "type": "image",
+     "src": "images/ep20261220r330/tranv_a_cruzado_en_la_esquin.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/isla_de_los_faisanes_edited.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "1659",
+   "narration": "The result was the Treaty of the Pyrenees. France gained a lot of land. They got Roussillon in the south and parts of Flanders in the north. They even fixed a new border along the Pyrenees mountains.",
+   "shots": [
+    {
+     "cue": "mountains",
+     "type": "image",
+     "src": "images/ep20261220r330/fotografi_pyren_erna_fuenter.jpg",
+     "caption": "The Pyrenees border",
+     "sub": "Natural boundary",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/txingudi_badia.jpg",
+   "caption": "The monolith",
+   "move": "out",
+   "sub": "Center of the island",
+   "date": "1659",
+   "narration": "But they left one thing shared. The island itself. The treaty said it would remain a condominium forever. To mark the spot, they built a monolith in the center. It still stands there today, surrounded by trees and quiet river water.",
+   "shots": [
+    {
+     "cue": "center",
+     "type": "image",
+     "src": "images/ep20261220r330/crossing_from_france_to_spai.jpg",
+     "caption": "Commemorative site",
+     "move": "out",
+     "sub": "Treaty of 1659"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/fotografi_av_fuenterrabia_ha.jpg",
+   "caption": "The wedding arrangement",
+   "move": "out",
+   "sub": "Louis XIV and Maria Theresa",
+   "date": "1659",
+   "narration": "The treaty also included a massive royal wedding. King Louis XIV of France would marry Maria Theresa, the daughter of the Spanish King. It was supposed to seal the peace. But the gold was about to become a problem.",
+   "shots": [
+    {
+     "cue": "gold",
+     "type": "info",
+     "kind": "compare",
+     "title": "The Dowry",
+     "items": [
+      {
+       "label": "Settlement",
+       "value": "Promised",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Actual Paid",
+       "value": "$0",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE UNPAID BILL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/autob_s_de_la_l_nea_san_seba.jpg",
+   "caption": "The royal hand-off",
+   "move": "out",
+   "sub": "June 1660",
+   "date": "1660",
+   "narration": "In 1660, the Meeting on the Isle of Pheasants took place where Maria Theresa said farewell to her father. Maria Theresa said goodbye to her father and crossed into France. She had to renounce her claim to the Spanish throne in exchange for a huge monetary settlement.",
+   "shots": [
+    {
+     "cue": "settlement",
+     "type": "image",
+     "src": "images/ep20261220r330/procesi_n_de_santa_teresa_po.jpg",
+     "caption": "Maria Theresa",
+     "move": "out",
+     "sub": "Infanta of Spain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Spanish Economy",
+   "items": [
+    {
+     "label": "Imperial Cost",
+     "value": "High",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Production",
+     "value": "Low",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1660",
+   "narration": "But Spain was broke. They never actually paid the money. Louis XIV used this 'unpaid bill' as an excuse to start another war just a few years later. Honestly, it sounds like a mess. But through all that fighting, the island's weird status survived.",
+   "shots": [
+    {
+     "cue": "survived",
+     "type": "image",
+     "src": "images/ep20261220r330/tranv_a_cruzado_en_la_esquin.jpg",
+     "caption": "Still standing",
+     "move": "out",
+     "sub": "360+ years later"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/traite_pyrenees.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "1660",
+   "narration": "The border was not properly settled until the Treaty of Bayonne was signed in 1856, with its final acts accepted 12 years later. Because the main channel of the river is on the French side, the island is technically an enclave inside Spain. But the six-month swap rules still apply.",
+   "shots": [
+    {
+     "cue": "apply",
+     "type": "image",
+     "src": "images/ep20261220r330/isla_de_los_faisanes.jpg",
+     "caption": "Modern border crossing",
+     "move": "left",
+     "sub": "Hendaye-Irun"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MODERN VICEROYS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/isla_de_los_faisanes_edited.jpg",
+   "caption": "Hondarribia",
+   "move": "left",
+   "sub": "Spanish naval base",
+   "date": "PRESENT DAY",
+   "narration": "And this is the part that gets me. Both countries still appoint official representatives for the island. In Spain, it is the naval commander of Hondarribia. In France, a government officer carries the title of 'Viceroy of Pheasant Island'.",
+   "shots": [
+    {
+     "cue": "naval",
+     "type": "image",
+     "src": "images/ep20261220r330/ignoto_forse_jean_hardy_luig.jpg",
+     "caption": "",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/txingudi_badia.jpg",
+   "caption": "French border side",
+   "move": "left",
+   "sub": "Hendaye",
+   "date": "PRESENT DAY",
+   "narration": "Think about that. France is a Republic. It hasn't had a king for a long time. Yet, it still has a Viceroy for this one tiny patch of river grass. One of the men who held this title was actually the famous writer Pierre Loti.",
+   "shots": [
+    {
+     "cue": "loti",
+     "type": "image",
+     "src": "images/ep20261220r330/irun_isla_de_los_faisanes_so.jpg",
+     "caption": "Loti's domain",
+     "move": "left",
+     "sub": "19th Century"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/crossing_from_france_to_spai.jpg",
+   "caption": "Irun and Hendaye",
+   "move": "left",
+   "sub": "The river border",
+   "date": "PRESENT DAY",
+   "narration": "In reality, the day-to-day work is done by the mayors of the two nearest towns: Irun in Spain and Hendaye in France. They take turns making sure the island doesn't fall apart. But the island is actually shrinking.",
+   "shots": [
+    {
+     "cue": "shrinking",
+     "type": "image",
+     "src": "images/ep20261220r330/bb_7326_sncf_sur_le_pont_de.jpg",
+     "caption": "Eroding banks",
+     "move": "left",
+     "sub": "River force"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE VANISHING BORDER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/primer_mapa_impr_s_de_catalu.jpg",
+   "caption": "Erosion risk",
+   "move": "left",
+   "sub": "Bidasoa River",
+   "date": "FUTURE",
+   "narration": "The river is slowly eroding the banks. Over the centuries, the island has lost a significant amount of its land. Some people wonder if the world's smallest condominium will eventually just wash away into the Atlantic.",
+   "shots": [
+    {
+     "cue": "atlantic",
+     "type": "image",
+     "src": "images/ep20261220r330/fotografi_av_fuenterrabia_ha.jpg",
+     "caption": "River meeting the sea",
+     "move": "left",
+     "sub": "Bay of Biscay"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/fotografi_pyren_erna_fuenter.jpg",
+   "caption": "A living treaty",
+   "move": "left",
+   "sub": "Since 1659",
+   "date": "FUTURE",
+   "narration": "For now, the swap continues. It is a condominium whose administration alternates between France and Spain every six months. It is a reminder that borders aren't always just lines on a map—sometimes, they are a shared responsibility.",
+   "shots": [
+    {
+     "cue": "responsibility",
+     "type": "image",
+     "src": "images/ep20261220r330/autob_s_de_la_l_nea_san_seba.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/procesi_n_de_santa_teresa_po.jpg",
+   "caption": "Crossing the border",
+   "move": "left",
+   "sub": "Euskotren service",
+   "date": "FUTURE",
+   "narration": "Would you want to live in a place that changes countries twice a year? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "map",
+     "type": "image",
+     "src": "images/ep20261220r330/tranv_a_cruzado_en_la_esquin.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ROYAL HEARTBREAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/traite_pyrenees.jpg",
+   "caption": "",
+   "move": "right",
+   "date": "17TH & 18TH CENTURY",
+   "narration": "The island wasn't just for ending wars. It was a place for royal heartbreaks. In 1660, the Spanish princess Maria Theresa stood on this grass to say a final farewell to her father. She was leaving her home forever to become the Queen of France.",
+   "shots": [
+    {
+     "cue": "farewell",
+     "type": "image",
+     "src": "images/ep20261220r330/isla_de_los_faisanes.jpg",
+     "caption": "Old map of the region",
+     "move": "right",
+     "sub": "1602"
+    },
+    {
+     "cue": "queen",
+     "type": "image",
+     "src": "images/ep20261220r330/isla_de_los_faisanes_edited.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Royal Meetings",
+   "sub": "Pheasant Island",
+   "items": [
+    {
+     "label": "1659 Peace",
+     "value": 1.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "1660 Wedding",
+     "value": 1.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "1721 Meeting",
+     "value": 1.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "17TH & 18TH CENTURY",
+   "narration": "But not every island meeting ended in a wedding. In 1721, a young King Louis XV met his intended Spanish bride right here. They were supposed to unite the two crowns. But the marriage was canceled, and the princess was sent back to Spain.",
+   "shots": [
+    {
+     "cue": "intended",
+     "type": "image",
+     "src": "images/ep20261220r330/ignoto_forse_jean_hardy_luig.jpg",
+     "caption": "",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "canceled",
+     "type": "info",
+     "kind": "compare",
+     "title": "1721 Marriage",
+     "items": [
+      {
+       "label": "Planned",
+       "value": "Yes",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Actual",
+       "value": "No",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GUARDED GHOST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/txingudi_badia.jpg",
+   "caption": "Life on the border",
+   "move": "right",
+   "sub": "San Sebastian",
+   "date": "PRESENT DAY",
+   "narration": "Because of this history, the island is treated like a sacred space. Even though it is just empty grass, naval crews from both countries land here every five days. They are the only ones allowed to see the treaty monolith up close.",
+   "shots": [
+    {
+     "cue": "crews",
+     "type": "image",
+     "src": "images/ep20261220r330/irun_isla_de_los_faisanes_so.jpg",
+     "caption": "Local traditions",
+     "move": "right",
+     "sub": "Fuenterrabia"
+    },
+    {
+     "cue": "monolith",
+     "type": "image",
+     "src": "images/ep20261220r330/crossing_from_france_to_spai.jpg",
+     "caption": "Border area",
+     "move": "right",
+     "sub": "Gipuzkoa"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r330/bb_7326_sncf_sur_le_pont_de.jpg",
+   "caption": "",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "The border line actually follows the deepest part of the river, called the thalweg. Since that channel is on the French side, the island sits entirely in Spanish territory. Yet, the six-month swap remains the law of the land today.",
+   "shots": [
+    {
+     "cue": "channel",
+     "type": "image",
+     "src": "images/ep20261220r330/primer_mapa_impr_s_de_catalu.jpg",
+     "caption": "The river channel",
+     "move": "right",
+     "sub": "Bidasoa River"
+    },
+    {
+     "cue": "territory",
+     "type": "image",
+     "src": "images/ep20261220r330/fotografi_av_fuenterrabia_ha.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Control Schedule",
+   "items": [
+    {
+     "label": "Spain",
+     "value": "Feb-July",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "France",
+     "value": "Aug-Jan",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "It is a living fossil of a time when kings met on neutral ground to decide the fate of millions. If you could visit for one day, what would you look for? Let me know in the comments. I'm Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "millions",
+     "type": "image",
+     "src": "images/ep20261220r330/fotografi_pyren_erna_fuenter.jpg",
+     "caption": "The border bridge",
+     "move": "right",
+     "sub": "Hendaye"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261220r330/autob_s_de_la_l_nea_san_seba.jpg",
+     "caption": "Modern crossing",
+     "move": "right",
+     "sub": "Irun"
+    }
+   ]
+  }
+ ]
+}
