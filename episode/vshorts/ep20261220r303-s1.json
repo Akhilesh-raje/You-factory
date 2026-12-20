@@ -1,0 +1,57 @@
+{
+ "title": "WHY IS THIS LAKE / ALWAYS BOILING?",
+ "shortTitle": [
+  "WHY IS THIS LAKE",
+  "ALWAYS BOILING?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261220r303/dominica_boiling_lake.jpg",
+   "caption": "Boiling Lake",
+   "sub": "Dominica",
+   "move": "in",
+   "narration": "Boiling Lake in Dominica spans up to 250 feet across and is constantly boiling like water on a stove.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "FLOODED FUMAROLE",
+   "narration": "It is actually a flooded fumarole perched high above the underground water table.",
+   "shots": [],
+   "bg": "images/ep20261220r303/admiralty_chart_no_956_guade.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r303/morne_trois_pitons_national.jpg",
+   "caption": "Rainforest basin",
+   "sub": "Dominica",
+   "move": "out",
+   "narration": "Rainwater trickles down to underlying magma, while continuous blasts of volcanic steam push boiling water up into the basin.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Dominica"
+   ],
+   "highlight": [
+    "Dominica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "DOMINICA",
+   "narration": "Follow Polo for more wild geography mysteries!",
+   "shots": [],
+   "bg": "images/ep20261220r303/admiralty_chart_no_697_domin.jpg"
+  }
+ ]
+}

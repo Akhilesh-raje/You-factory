@@ -1,0 +1,826 @@
+{
+ "title": "Why Is This Caribbean Lake Constantly BOILING?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/dominica_boiling_lake.jpg",
+   "caption": "The Boiling Lake",
+   "sub": "Morne Trois Pitons",
+   "move": "in",
+   "date": "DOMINICA",
+   "narration": "Deep in a Caribbean rainforest, there is a mountain lake that never stops boiling. Thick grey steam billows out of a churning basin of boiling water up to 250 feet across. I'm Maya, welcome to Polo — and this place honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "rainforest",
+     "type": "image",
+     "src": "images/ep20261220r303/morne_trois_pitons_national.jpg",
+     "caption": "Dense jungle landscape",
+     "sub": "Dominica",
+     "move": "left"
+    },
+    {
+     "cue": "basin",
+     "type": "image",
+     "src": "images/ep20261220r303/dominica_boiling_lake.jpg",
+     "caption": "Churning grey basin",
+     "sub": "Boiling Lake",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Dominica"
+   ],
+   "highlight": [
+    "Dominica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ISLAND OF DOMINICA",
+   "date": "DOMINICA",
+   "narration": "You can smell the acrid sulphur long before you hear the water bubbling. You are standing on a rocky ledge roughly 100 feet above the shore, staring down at a giant natural cauldron. But this isn't an ordinary crater lake.",
+   "shots": [
+    {
+     "cue": "rocky",
+     "type": "image",
+     "src": "images/ep20261220r303/dominica_hiking_path_jpg.jpg",
+     "caption": "Trail through high ridges",
+     "sub": "Morne Trois Pitons",
+     "move": "in"
+    },
+    {
+     "cue": "cauldron",
+     "type": "image",
+     "src": "images/ep20261220r303/1814_thomson_map_of_martiniq.jpg",
+     "caption": "Boiling water surface",
+     "move": "in",
+     "sub": "Dominica"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Dominica",
+    "Saint Lucia",
+    "Barbados"
+   ],
+   "highlight": [
+    "Dominica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EAST OF ROSEAU",
+   "date": "DOMINICA",
+   "narration": "This is Boiling Lake on the island of Dominica, located about 6.5 miles east of the capital city, Roseau. By surface area, it ranks as the second-largest hot lake on the entire planet.",
+   "shots": [
+    {
+     "cue": "capital",
+     "type": "image",
+     "src": "images/ep20261220r303/dominica_botanical_gardens_3.jpg",
+     "caption": "Near Roseau",
+     "sub": "Dominica",
+     "move": "right"
+    },
+    {
+     "cue": "second-largest",
+     "type": "info",
+     "kind": "compare",
+     "title": "Largest Hot Lakes",
+     "items": [
+      {
+       "label": "Frying Pan Lake (NZ)",
+       "value": "#1 Largest",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Boiling Lake (Dominica)",
+       "value": "#2 Largest",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/caribbean_general_map.jpg",
+   "caption": "Lesser Antilles chain",
+   "sub": "Caribbean Sea",
+   "move": "left",
+   "date": "DOMINICA",
+   "narration": "Only Frying Pan Lake in New Zealand's Waimangu Valley is larger. But unlike calm thermal springs, Dominica's lake rolls and churns like water on a hot stove. And for decades, scientists could not even measure its core temperature.",
+   "shots": [
+    {
+     "cue": "thermal",
+     "type": "image",
+     "src": "images/ep20261220r303/freshwater_lake_at_morne_tro.jpg",
+     "caption": "Volcanic terrain",
+     "sub": "Morne Trois Pitons",
+     "move": "out"
+    },
+    {
+     "cue": "stove",
+     "type": "image",
+     "src": "images/ep20261220r303/1780_raynal_and_bonne_map_of.jpg",
+     "caption": "Violently boiling centre",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Dominica"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FIRST EXPEDITION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/admiralty_chart_no_697_domin.jpg",
+   "caption": "Historical chart of Dominica",
+   "sub": "Admiralty Survey",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1870–1875",
+   "narration": "Edmund Watt and Henry Alfred Alford Nicholls, English expatriates in Dominica, documented the lake for the very first time back in 1870. Two Englishmen working in Dominica, Edmund Watt and Henry Alfred Alford Nicholls, stumbled upon the steamy abyss.",
+   "shots": [
+    {
+     "cue": "englishmen",
+     "type": "image",
+     "src": "images/ep20261220r303/1814_thomson_map_of_martiniq.jpg",
+     "caption": "Dominica in 1814",
+     "sub": "John Thomson Map",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "steamy",
+     "type": "image",
+     "src": "images/ep20261220r303/morne_trois_pitons_national.jpg",
+     "caption": "Interior mountain forest",
+     "sub": "Dominica",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/map_of_antigua_barbados_st_k.jpg",
+   "caption": "1888 British chart",
+   "sub": "Dominica & Leeward Islands",
+   "move": "right",
+   "old": true,
+   "date": "1870–1875",
+   "narration": "Government botanist Henry Prestoe teamed up with Nicholls four years later in 1875 to examine this geological oddity. They carried thermometers up the slippery volcanic slopes to see just how hot this water actually was.",
+   "shots": [
+    {
+     "cue": "botanist",
+     "type": "image",
+     "src": "images/ep20261220r303/allamanda_cathartica_in_domi.jpg",
+     "caption": "Flora of Dominica",
+     "sub": "Botanical survey",
+     "move": "in"
+    },
+    {
+     "cue": "thermometers",
+     "type": "image",
+     "src": "images/ep20261220r303/dominica_hiking_path_jpg.jpg",
+     "caption": "Rugged expedition trail",
+     "sub": "Morne Trois Pitons",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Edge Water Temperature",
+   "sub": "Degrees Fahrenheit, 1875",
+   "items": [
+    {
+     "label": "Low Edge",
+     "value": 180.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "High Edge",
+     "value": 197.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Boiling Point",
+     "value": 212.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1870–1875",
+   "narration": "Along the muddy edges, Prestoe recorded temperatures between 180 and 197 degrees Fahrenheit. That is roughly 82 to 92 degrees Celsius — hot enough to inflict catastrophic burns within seconds.",
+   "shots": [
+    {
+     "cue": "degrees",
+     "type": "image",
+     "src": "images/ep20261220r303/map_of_antigua_1888.jpg",
+     "caption": "Greyish-blue thermal water",
+     "move": "in",
+     "sub": "Dominica"
+    },
+    {
+     "cue": "burns",
+     "type": "image",
+     "src": "images/ep20261220r303/middleham_falls_at_morne_tro.jpg",
+     "caption": "National park waters",
+     "sub": "Morne Trois Pitons",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/emerald_pool_dominica_jpg.jpg",
+   "caption": "Inaccessible churning centre",
+   "move": "in",
+   "sub": "Boiling Lake",
+   "date": "1870–1875",
+   "narration": "Yet Prestoe and Nicholls could not measure the centre. It was boiling violently, churning white foam into the air. And getting close was impossible. But the real surprise was what happened five years after their visit.",
+   "shots": [
+    {
+     "cue": "foam",
+     "type": "image",
+     "src": "images/ep20261220r303/10_of_dictionnaire_g_ographi.jpg",
+     "caption": "Runoff waterways",
+     "move": "in",
+     "sub": "Dominica interior"
+    },
+    {
+     "cue": "surprise",
+     "type": "image",
+     "src": "images/ep20261220r303/admiralty_chart_no_956_guade.jpg",
+     "caption": "Survey of the islands",
+     "sub": "West Indies",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE VANISHING LAKE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/1780_raynal_and_bonne_map_of.jpg",
+   "caption": "Antilles archipelago",
+   "sub": "1780 Bonne Map",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1880–2005",
+   "narration": "In the 1870s, the lake was deep and full. Then, in 1880, a phreatic eruption struck the valley. When the dust cleared, the entire lake had vanished.",
+   "shots": [
+    {
+     "cue": "phreatic",
+     "type": "map",
+     "focus": [
+      "Dominica"
+     ],
+     "highlight": [
+      "Dominica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1880 ERUPTION ZONE",
+     "era": 1880,
+     "realm": "Manchu Empire",
+     "date": "1880 CE"
+    },
+    {
+     "cue": "vanished",
+     "type": "image",
+     "src": "images/ep20261220r303/freshwater_lake_at_morne_tro.jpg",
+     "caption": "Empty mountain hollows",
+     "sub": "Dominica",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/hemidactylus_mabouia_dominic.jpg",
+   "caption": "Steam clouds above the basin",
+   "move": "in",
+   "sub": "Boiling Lake",
+   "date": "1880–2005",
+   "narration": "Instead of water, an enormous fountain of scalding steam and liquid shot directly into the sky. It seemed as if someone had pulled a giant plug at the bottom of the basin. And it happened again over a century later.",
+   "shots": [
+    {
+     "cue": "plug",
+     "type": "image",
+     "src": "images/ep20261220r303/10_of_dictionnaire_g_ographi.jpg",
+     "caption": "Volcanic topography",
+     "sub": "Geographic archives",
+     "move": "in"
+    },
+    {
+     "cue": "century",
+     "type": "image",
+     "src": "images/ep20261220r303/caribbean_islands_1835.jpg",
+     "caption": "Historical Caribbean map",
+     "sub": "1835",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "2004–2005 Water Drop",
+   "sub": "Feet below normal level",
+   "items": [
+    {
+     "label": "Normal Level",
+     "value": 0.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "2005 Drop",
+     "value": 33.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1880–2005",
+   "narration": "From December 2004 to April 2005, another phreatic eruption rocked the area. The water level plummeted by about 33 feet, leaving empty mud shelves. But then something incredible happened: the lake refilled in just a single day.",
+   "shots": [
+    {
+     "cue": "shelves",
+     "type": "image",
+     "src": "images/ep20261220r303/the_races_of_man_figure_167.jpg",
+     "caption": "Volcanic slopes",
+     "move": "in",
+     "fit": "contain",
+     "sub": "National Park"
+    },
+    {
+     "cue": "single",
+     "type": "image",
+     "src": "images/ep20261220r303/agostino_brunias_west_indian.jpg",
+     "caption": "Refilled lake basin",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Dominica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/middleham_falls_at_morne_tro.jpg",
+   "caption": "Water drainage in Dominica",
+   "sub": "Trois Pitons",
+   "move": "left",
+   "fit": "contain",
+   "date": "1880–2005",
+   "narration": "Because the body of water empties and fills so quickly, scientists believe a magma chamber below pushes steam upward, keeping the lake elevated above the surrounding water table. Geologists realised the answer lay in the strange, invisible plumbing beneath the rocks.",
+   "shots": [
+    {
+     "cue": "plumbing",
+     "type": "map",
+     "focus": [
+      "Dominica"
+     ],
+     "highlight": [
+      "Dominica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VOLCANIC ARC"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN ENGINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/agostino_brunias_a_leeward_i.jpg",
+   "caption": "Flooded fumarole",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Boiling Lake",
+   "date": "GEOLOGY",
+   "narration": "Technically, Boiling Lake is not a true lake at all. It is a flooded fumarole — an opening in the Earth's crust that emits hot volcanic gases and steam from molten magma sitting far beneath.",
+   "shots": [
+    {
+     "cue": "crust",
+     "type": "image",
+     "src": "images/ep20261220r303/caribbean_islands_bioregion.jpg",
+     "caption": "Caribbean volcanic ridge",
+     "sub": "Bioregion overview",
+     "move": "left"
+    },
+    {
+     "cue": "magma",
+     "type": "image",
+     "src": "images/ep20261220r303/male_carib_lccn93512872.jpg",
+     "caption": "Morne Trois Pitons reserve",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Dominica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/emerald_pool_dominica_jpg.jpg",
+   "caption": "Mountain drainage streams",
+   "sub": "Dominica",
+   "move": "right",
+   "date": "GEOLOGY",
+   "narration": "Heavy tropical rainfall and two small streams constantly drain into this sinkhole-like basin. That cool water trickles down through porous rock fractures until it meets an underlying magmatic intrusion.",
+   "shots": [
+    {
+     "cue": "trickles",
+     "type": "image",
+     "src": "images/ep20261220r303/female_carib_lccn93512873.jpg",
+     "caption": "Heavy mountain runoff",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Morne Trois Pitons"
+    },
+    {
+     "cue": "fractures",
+     "type": "image",
+     "src": "images/ep20261220r303/dominica_turkey_locator.jpg",
+     "caption": "Porous volcanic rock",
+     "move": "in",
+     "sub": "Trail terrain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/isla_catalina_caribbean.jpg",
+   "caption": "Gas pressure churning water",
+   "move": "in",
+   "sub": "Boiling Lake",
+   "date": "GEOLOGY",
+   "narration": "Here is the key: Boiling Lake is actually suspended well above the local water table. A continuous upward blast of high-pressure steam and gas forces water up into the basin, acting like a giant natural pump.",
+   "shots": [
+    {
+     "cue": "table",
+     "type": "map",
+     "focus": [
+      "Dominica",
+      "Saint Lucia"
+     ],
+     "highlight": [
+      "Dominica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUBTERRANEAN PLUMBING"
+    },
+    {
+     "cue": "pump",
+     "type": "image",
+     "src": "images/ep20261220r303/caribbean_island_sunrise_571.jpg",
+     "caption": "Surrounding volcanic ridge",
+     "move": "in",
+     "sub": "Dominica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/caribbean_island_sunrise_570.jpg",
+   "caption": "Volcanic watershed",
+   "move": "in",
+   "sub": "Dominica interior",
+   "date": "GEOLOGY",
+   "narration": "If a small underground shift disrupts that gas flow, the pressure drops. Gravity takes over. The water drains straight down through the porous floor like an emptying bathtub, until steam builds up again and re-floods it.",
+   "shots": [
+    {
+     "cue": "gravity",
+     "type": "image",
+     "src": "images/ep20261220r303/caribbean_island_sunrise_575.jpg",
+     "caption": "Internal fracture lines",
+     "move": "in",
+     "sub": "Geological sketch"
+    },
+    {
+     "cue": "re-floods",
+     "type": "image",
+     "src": "images/ep20261220r303/surviving_native_peoples_of.jpg",
+     "caption": "Full rolling boil",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Dominica"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE VALLEY OF DESOLATION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/ixora_sp_in_dominica_bg_9.jpg",
+   "caption": "Boiling Lake Trail",
+   "move": "in",
+   "sub": "Dominica",
+   "date": "THE TRAIL",
+   "narration": "Reaching this volatile lake is no simple walk. There is no road leading anywhere near it. Hikers face an 8.1-mile, six-hour trek across Morne Trois Pitons National Park, an area covering about 7,000 hectares.",
+   "shots": [
+    {
+     "cue": "six-hour",
+     "type": "map",
+     "focus": [
+      "Dominica",
+      "Montserrat"
+     ],
+     "highlight": [
+      "Dominica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "13 KM HIKING ROUTE"
+    },
+    {
+     "cue": "hectares",
+     "type": "image",
+     "src": "images/ep20261220r303/map_of_antigua_1888.jpg",
+     "caption": "Protected national park",
+     "move": "out",
+     "sub": "7,000 hectares"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/map_of_antigua_barbados_st_k.jpg",
+   "caption": "Titou Gorge region",
+   "move": "out",
+   "sub": "Dominica",
+   "date": "THE TRAIL",
+   "narration": "Part one begins in Laudat by Titou Gorge, ending at Breakfast River where travellers fetch drinking water. The second segment climbs Morne Nicholls—standing 3,168 feet or 966 meters high—and finishes at the summit of the Valley of Desolation.",
+   "shots": [
+    {
+     "cue": "nicholls",
+     "type": "info",
+     "kind": "bars",
+     "title": "Trail Elevation Points",
+     "sub": "Feet above sea level",
+     "items": [
+      {
+       "label": "Morne Nicholls",
+       "value": 3168.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Morne Trois Pitons",
+       "value": 4403.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Morne Diablotins",
+       "value": 4747.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "ends",
+     "type": "image",
+     "src": "images/ep20261220r303/admiralty_chart_no_956_guade.jpg",
+     "caption": "Transition to volcanic zone",
+     "move": "out",
+     "fit": "contain",
+     "sub": "High ridges"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/admiralty_chart_no_697_domin.jpg",
+   "caption": "Valley of Desolation path",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Sulphur vents",
+   "date": "THE TRAIL",
+   "narration": "This is part three: the Valley of Desolation. The air turns thick with sulphur. Boiling mud pots bubble beside your feet, small geysers hiss from fissures, and invisible jets of scalding steam can burn an unwary ankle.",
+   "shots": [
+    {
+     "cue": "mud",
+     "type": "image",
+     "src": "images/ep20261220r303/hemidactylus_mabouia_dominic.jpg",
+     "caption": "Active geothermal venting",
+     "move": "out",
+     "sub": "Valley of Desolation"
+    },
+    {
+     "cue": "ankle",
+     "type": "image",
+     "src": "images/ep20261220r303/caribbean_general_map.jpg",
+     "caption": "Rugged volcanic terrain",
+     "move": "out",
+     "sub": "Dominica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/male_carib_lccn93512872.jpg",
+   "caption": "Dominican heritage",
+   "sub": "Historical portrait",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "THE TRAIL",
+   "narration": "The danger is very real. In 1900, a three-man hiking party was caught by a sudden burst of suffocating volcanic gases. Two men — a visitor and his Dominican guide — were asphyxiated and fell to their deaths.",
+   "shots": [
+    {
+     "cue": "gases",
+     "type": "image",
+     "src": "images/ep20261220r303/the_races_of_man_figure_167.jpg",
+     "caption": "Dense volcanic vapour",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Boiling Lake"
+    },
+    {
+     "cue": "deaths",
+     "type": "image",
+     "src": "images/ep20261220r303/agostino_brunias_west_indian.jpg",
+     "caption": "Dominica coastal and mountain survey",
+     "move": "out",
+     "fit": "contain",
+     "sub": "1900 era"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ROPES, CABLES, AND MAGMA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/agostino_brunias_a_leeward_i.jpg",
+   "caption": "George Kourounis crossing site",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Boiling Lake",
+   "date": "PRESENT DAY",
+   "narration": "Despite the lethal risks, daredevils have tested its limits. On July 6, 2007, Canadian adventurer George Kourounis rigged ropes directly over the cauldron for the television show Angry Planet.",
+   "shots": [
+    {
+     "cue": "ropes",
+     "type": "image",
+     "src": "images/ep20261220r303/caribbean_islands_1835.jpg",
+     "caption": "Cliff rim overlooking lake",
+     "move": "out",
+     "sub": "Morne Trois Pitons"
+    },
+    {
+     "cue": "planet",
+     "type": "image",
+     "src": "images/ep20261220r303/isla_catalina_caribbean.jpg",
+     "caption": "Tropical Caribbean waters",
+     "sub": "Lesser Antilles",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/female_carib_lccn93512873.jpg",
+   "caption": "Violently boiling waters",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Centre basin",
+   "date": "PRESENT DAY",
+   "narration": "Suspended on safety lines directly above the most violently boiling section, he became the first human ever to cross the lake from overhead. He was dangling just feet above water that could cook a person alive.",
+   "shots": [
+    {
+     "cue": "dangling",
+     "type": "image",
+     "src": "images/ep20261220r303/dominica_turkey_locator.jpg",
+     "caption": "Dominica mountain crater",
+     "move": "out",
+     "sub": "Trois Pitons"
+    },
+    {
+     "cue": "cook",
+     "type": "image",
+     "src": "images/ep20261220r303/caribbean_island_sunrise_571.jpg",
+     "caption": "National park waters",
+     "move": "out",
+     "sub": "Dominica"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Reaching Boiling Lake",
+   "items": [
+    {
+     "label": "Foot Trail",
+     "value": "13 km (6 Hours)",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Planned Cable Car",
+     "value": "6.6 km (Direct)",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "Today, getting a glimpse of this wonder might get easier. In 2022, work started on a 6.6-kilometre cable car project featuring 65 cabins, each designed to carry 10 cruise passengers high above the rainforest canopy.",
+   "shots": [
+    {
+     "cue": "cabins",
+     "type": "image",
+     "src": "images/ep20261220r303/caribbean_island_sunrise_570.jpg",
+     "caption": "Rainforest canopy",
+     "move": "out",
+     "sub": "Morne Trois Pitons"
+    },
+    {
+     "cue": "passengers",
+     "type": "map",
+     "focus": [
+      "Dominica",
+      "Saint Lucia"
+     ],
+     "highlight": [
+      "Dominica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CABLE CAR ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r303/caribbean_island_sunrise_575.jpg",
+   "caption": "The Boiling Lake",
+   "move": "out",
+   "sub": "Dominica",
+   "date": "PRESENT DAY",
+   "narration": "So why is this Caribbean lake constantly boiling? Because it is perched atop a natural pressure valve, heated directly by magma and held in place by volcanic gas. Would you dare hike down into the Valley of Desolation? Let me know in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "valve",
+     "type": "image",
+     "src": "images/ep20261220r303/caribbean_islands_bioregion.jpg",
+     "caption": "Edge of the Valley",
+     "move": "out",
+     "sub": "Dominica"
+    },
+    {
+     "cue": "valley",
+     "type": "image",
+     "src": "images/ep20261220r303/surviving_native_peoples_of.jpg",
+     "caption": "Caribbean horizon",
+     "move": "out",
+     "fit": "contain",
+     "sub": "West Indies"
+    }
+   ]
+  }
+ ]
+}
