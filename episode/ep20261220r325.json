@@ -1,0 +1,813 @@
+{
+ "title": "Why Is This Middle Eastern Island's Beach Blood-RED?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/red_shore.jpg",
+   "caption": "The Red Beach of Hormuz",
+   "sub": "Iran",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "If you stand on the shore of Hormuz Island, you might think you're looking at a crime scene. The waves hitting the sand aren't blue or green—they're a deep, shocking crimson. Polo here. I'm Maya, and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "hormuz",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "United Arab Emirates",
+      "Oman"
+     ],
+     "highlight": [
+      "Iran"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STRAIT OF HORMUZ"
+    },
+    {
+     "cue": "crimson",
+     "type": "image",
+     "src": "images/ep20261220r325/hormuz_island_beach.jpg",
+     "caption": "Vivid red waves",
+     "sub": "Strait of Hormuz",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HORMUZ ISLAND",
+   "date": "PRESENT DAY",
+   "narration": "This tiny island in the Persian Gulf covers about 42 km2 (16 sq mi). It's a place where the mountains are purple, the caves are white, and the beaches glitter with metallic compounds. But the strangest part isn't the color of the water.",
+   "shots": [
+    {
+     "cue": "mountains",
+     "type": "image",
+     "src": "images/ep20261220r325/iran_s_rainbow_island.jpg",
+     "caption": "The Rainbow Island",
+     "sub": "Hormuz",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "metallic",
+     "type": "image",
+     "src": "images/ep20261220r325/beach_of_the_sculpture_valle.jpg",
+     "caption": "Glittering sands",
+     "sub": "Sculpture Valley",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/panoramio.jpg",
+   "caption": "Soil used in local life",
+   "sub": "Hormuz Island",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "It’s the fact that the people living here actually eat the soil. They take the red dirt from the hills, mix it into sauces, and serve it on bread. Wait... it gets weirder. To understand why this island is edible, we have to look deep underground.",
+   "shots": [
+    {
+     "cue": "edible",
+     "type": "image",
+     "src": "images/ep20261220r325/empty_hands_sad_fisher_man_f.jpg",
+     "caption": "Local fisherman",
+     "sub": "Hormuz",
+     "move": "right"
+    },
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261220r325/qeshmisland_nasa.jpg",
+     "caption": "Satellite view of the region",
+     "sub": "Persian Gulf",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SALT THAT FLOWS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/hematite.jpg",
+   "caption": "The salt dome from space",
+   "move": "in",
+   "fit": "contain",
+   "sub": "NASA Earth Observatory",
+   "date": "600 MILLION YEARS AG",
+   "narration": "Geologically, Hormuz shouldn't really be an island. It’s actually a salt diapir. Imagine a massive underground bubble of ancient sea salt, about 600 million years old. Because salt is soft and plastic, it doesn't just sit there. Under the weight of the earth, it flows.",
+   "shots": [
+    {
+     "cue": "bubble",
+     "type": "image",
+     "src": "images/ep20261220r325/manganese_dioxide_sample.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "flows",
+     "type": "image",
+     "src": "images/ep20261220r325/iran_s_rainbow_island.jpg",
+     "caption": "Flowing salt formations",
+     "sub": "Hormuz",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Island Age",
+   "sub": "Years",
+   "items": [
+    {
+     "label": "Geological Age",
+     "value": 600000000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Above Water",
+     "value": 50000.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "600 MILLION YEARS AG",
+   "narration": "It squeezes upward like ice in a glacier, pushing through the surface of the Persian Gulf. This salt dome has been above the water for about 50,000 years. As it rose, it brought up a cocktail of minerals from the deep, including massive deposits of iron oxide.",
+   "shots": [
+    {
+     "cue": "glacier",
+     "type": "image",
+     "src": "images/ep20261220r325/hormuz_island_13961110000963.jpg",
+     "caption": "Eroded salt shapes",
+     "sub": "Hormuz Island",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "iron",
+     "type": "image",
+     "src": "images/ep20261220r325/hematite.jpg",
+     "caption": "Hematite (Iron Oxide)",
+     "sub": "Mineral Sample",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/red_shore.jpg",
+   "caption": "Staining the shoreline",
+   "sub": "Hormuz",
+   "move": "right",
+   "fit": "contain",
+   "date": "600 MILLION YEARS AG",
+   "narration": "That iron oxide is what we call red ochre. On Hormuz, the natives call it Golak. It’s so concentrated that it stains everything it touches. But while the rest of the world saw paint, the people of Hormuz saw an ingredient. But how did they realize it was safe to put in a sandwich?",
+   "shots": [
+    {
+     "cue": "golak",
+     "type": "image",
+     "src": "images/ep20261220r325/drei_verschiedene_ockert_ne.jpg",
+     "caption": "Raw ochre pigments",
+     "sub": "Natural Earth",
+     "move": "in"
+    },
+    {
+     "cue": "sandwich",
+     "type": "image",
+     "src": "images/ep20261220r325/panoramio.jpg",
+     "caption": "Culinary red soil",
+     "sub": "Hormuz",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TASTE OF IRON",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/namibie_himba_0717a.jpg",
+   "caption": "Soil prepared for use",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Hormuz Island",
+   "date": "14TH CENTURY",
+   "narration": "In the local cuisine, Golak is used to make a sauce called Surakh. They mix the red soil with salt, orange peel, and small fish. It’s a staple here. Honestly? I didn't believe this either until I saw the recipes. The iron-rich soil gives the food a unique, earthy kick.",
+   "shots": [
+    {
+     "cue": "surakh",
+     "type": "image",
+     "src": "images/ep20261220r325/empty_hands_sad_fisher_man_f.jpg",
+     "caption": "Fishermen provide the fish",
+     "sub": "Hormuz",
+     "move": "right"
+    },
+    {
+     "cue": "earthy",
+     "type": "image",
+     "src": "images/ep20261220r325/hormuz_island_iran_1999_vb_1.jpg",
+     "caption": "Local life in 1999",
+     "sub": "Hormuz",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/hormuz_island_iran_1999_vb_3.jpg",
+   "caption": "The arid coastline",
+   "sub": "Hormuz",
+   "move": "left",
+   "date": "14TH CENTURY",
+   "narration": "Beyond the kitchen, the island is a harsh place. It’s arid and incredibly salty. There’s a local myth about a plant that grows here without fresh water—people say it grew from the tears of Adam. In reality, the island survives on its mangroves, trees that live in the tidal saltwater.",
+   "shots": [
+    {
+     "cue": "tears",
+     "type": "image",
+     "src": "images/ep20261220r325/x.jpg",
+     "caption": "Vegetation on the island",
+     "sub": "Iran",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "mangroves",
+     "type": "image",
+     "src": "images/ep20261220r325/qeshmisland_nasa.jpg",
+     "caption": "Mangrove forests",
+     "sub": "Strait of Hormuz",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran",
+    "India"
+   ],
+   "highlight": [
+    "Portugal",
+    "Iran"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TRADE ROUTES",
+   "era": 1530,
+   "realm": "Ottoman Empire",
+   "date": "14TH CENTURY",
+   "narration": "For centuries, this red speck in the ocean was a prize for empires. Because it sits right in the Strait of Hormuz, whoever controlled the red beach controlled the trade to India. And in 1507, a new power showed up with big guns and a taste for red gold.",
+   "shots": [
+    {
+     "cue": "strait",
+     "type": "image",
+     "src": "images/ep20261220r325/persian_gulf_relief_location.jpg",
+     "caption": "Strategic location",
+     "sub": "Persian Gulf",
+     "move": "left"
+    },
+    {
+     "cue": "1507",
+     "type": "image",
+     "src": "images/ep20261220r325/atlas_de_lazaro_luis_cidade.jpg",
+     "caption": "16th-century map",
+     "sub": "Portuguese Archive",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FORTRESS OF THE RED LADY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/portuguese_castle_on_hormuz.jpg",
+   "caption": "Fort of Our Lady of the Conception",
+   "sub": "Hormuz Island",
+   "move": "right",
+   "date": "16TH CENTURY",
+   "narration": "The Portuguese duke Afonso de Albuquerque captured the island and built a massive stone fortress. They called it the Fort of Our Lady of the Conception. You can still see the ruins today, standing right against the blue water. It was a vital stop for ships heading to Goa or Kishm.",
+   "shots": [
+    {
+     "cue": "fortress",
+     "type": "image",
+     "src": "images/ep20261220r325/fort_of_our_lady_of_the_conc.jpg",
+     "caption": "Portuguese ruins",
+     "sub": "Iran",
+     "move": "in"
+    },
+    {
+     "cue": "goa",
+     "type": "map",
+     "focus": [
+      "India",
+      "Iran"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PORTUGUESE TRADE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran",
+    "Turkey"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SAFAVID EMPIRE",
+   "era": 1600,
+   "realm": "Safavid Empire",
+   "date": "16TH CENTURY",
+   "narration": "But the island was hard to hold. The Ottomans laid siege to it in 1552 under the famous cartographer Piri Reis. Eventually, in 1622, the Persian Shah Abbas the First kicked the Portuguese out for good. He didn't trust the locals, though, so he moved the trade to the mainland.",
+   "shots": [
+    {
+     "cue": "1552",
+     "type": "image",
+     "src": "images/ep20261220r325/atlas_de_lazaro_luis_cidade.jpg",
+     "caption": "Piri Reis era maps",
+     "sub": "16th Century",
+     "move": "right"
+    },
+    {
+     "cue": "mainland",
+     "type": "image",
+     "src": "images/ep20261220r325/bacity_01.jpg",
+     "caption": "Bandar Abbas",
+     "sub": "Mainland Iran",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/hormuz_island_iran_1999_vb_2.jpg",
+   "caption": "Hormuz town in 1999",
+   "sub": "Iran",
+   "move": "left",
+   "date": "16TH CENTURY",
+   "narration": "Hormuz fell into a long sleep. For centuries, its only real exports were rock salt and lumps of iron oxide used as ballast for ships. But while the island was quiet, the world was obsessed with its primary export. Humans have been hunting for this red dirt for 300,000 years.",
+   "shots": [
+    {
+     "cue": "ballast",
+     "type": "image",
+     "src": "images/ep20261220r325/ochrepits_jpg.jpg",
+     "caption": "Iron oxide lumps",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Mineral Sample"
+    },
+    {
+     "cue": "300,000",
+     "type": "image",
+     "src": "images/ep20261220r325/terra_ombra_naturale_umber.jpg",
+     "caption": "Ancient ochre pits",
+     "move": "in",
+     "sub": "Australia"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GLOBAL HUNT FOR RED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/namibie_himba_0717a.jpg",
+   "caption": "Traditional ochre use",
+   "sub": "Namibia",
+   "move": "in",
+   "fit": "contain",
+   "date": "PREHISTORY",
+   "narration": "Ochre is one of the oldest pigments in human history. In Africa, we’ve found evidence of people processing it about 300,000 years ago. Early humans would travel long distances just to find a specific shade of red. It wasn't just paint—it was a symbol of life, death, and rebirth.",
+   "shots": [
+    {
+     "cue": "300,000",
+     "type": "image",
+     "src": "images/ep20261220r325/sentier_des_ocres_1_jpg.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "rebirth",
+     "type": "image",
+     "src": "images/ep20261220r325/maasai_morans.jpg",
+     "caption": "Cultural use of red",
+     "sub": "Africa",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/painted_mindirr.jpg",
+   "caption": "Aboriginal ochre art",
+   "sub": "Australia",
+   "move": "right",
+   "fit": "contain",
+   "date": "PREHISTORY",
+   "narration": "Archaeologists found Neanderthal tools in France that used a mixture of ochre and bitumen to make handles. In Australia, a man was buried 40,000 years ago sprinkled with red ochre. And in Ancient Greece, the red dirt of Hormuz’s cousins had a much more practical—and annoying—use.",
+   "shots": [
+    {
+     "cue": "neanderthal",
+     "type": "image",
+     "src": "images/ep20261220r325/sentier_des_ocres_1_jpg.jpg",
+     "caption": "Ochre deposits",
+     "sub": "France",
+     "move": "in"
+    },
+    {
+     "cue": "greece",
+     "type": "map",
+     "focus": [
+      "Greece",
+      "Turkey"
+     ],
+     "highlight": [
+      "Greece"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT GREECE",
+     "era": 100,
+     "realm": "Roman Empire",
+     "date": "100 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/hellocker_pigment_jpg.jpg",
+   "caption": "Raw pigment",
+   "sub": "Earth Mineral",
+   "move": "out",
+   "date": "PREHISTORY",
+   "narration": "The Greeks called red ochre 'miltos.' When the city assembly was called in Athens, slaves would walk through the market with ropes dipped in wet red paint. If you were loitering instead of attending the meeting, the rope would stain your clothes. You’d be marked as a slacker and forced to pay a fine.",
+   "shots": [
+    {
+     "cue": "slaves",
+     "type": "image",
+     "src": "images/ep20261220r325/goldocker_pigment_jpg.jpg",
+     "caption": "Yellow ochre",
+     "sub": "Pigment",
+     "move": "right"
+    },
+    {
+     "cue": "fine",
+     "type": "info",
+     "kind": "compare",
+     "title": "Pigment Types",
+     "items": [
+      {
+       "label": "Yellow Ochre",
+       "value": "Limonite",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Red Ochre",
+       "value": "Hematite",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PROTECTING THE RAINBOW",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/the_museum_and_gallery_of_dr.jpg",
+   "caption": "Dr. Nadalian Museum",
+   "sub": "Hormuz",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Today, Hormuz Island is becoming a tourist magnet. People come for the 'Rainbow Valley' and the Dr. Nadalian Museum, which showcases art made by local women using these ancient colors. But the popularity of the red beach has a dark side. People are taking the soil.",
+   "shots": [
+    {
+     "cue": "nadalian",
+     "type": "image",
+     "src": "images/ep20261220r325/majara_residence.jpg",
+     "caption": "Modern architecture on Hormuz",
+     "sub": "Iran",
+     "move": "out"
+    },
+    {
+     "cue": "taking",
+     "type": "image",
+     "src": "images/ep20261220r325/hormuz_island_beach.jpg",
+     "caption": "Tourists on the shore",
+     "sub": "Red Beach",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/links_gebrannte_siena_rechts.jpg",
+   "caption": "The fragile coastline",
+   "move": "in",
+   "sub": "Hormuz",
+   "date": "PRESENT DAY",
+   "narration": "The Iranian Department of Environment has had to step in to stop the degradation of the ochre deposits. It took 600 million years for the salt to rise and the iron to rust into this perfect shade of red. If we eat it all or carry it away in jars, it's gone forever.",
+   "shots": [
+    {
+     "cue": "600",
+     "type": "image",
+     "src": "images/ep20261220r325/manganese_dioxide_sample.jpg",
+     "caption": "The island from above",
+     "move": "out",
+     "sub": "Strait of Hormuz"
+    },
+    {
+     "cue": "forever",
+     "type": "image",
+     "src": "images/ep20261220r325/ochrepits_jpg.jpg",
+     "caption": "Preserving the colors",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Hormuz"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/terra_ombra_naturale_umber.jpg",
+   "caption": "The 'Soil Carpet'",
+   "move": "out",
+   "sub": "Hormuz Island",
+   "date": "PRESENT DAY",
+   "narration": "So, would you try a piece of bread flavored with volcanic rust? Or do you think some things are better left on the beach? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261220r325/hormuz_island_iran_1999_vb_1.jpg",
+     "caption": "People of Hormuz",
+     "sub": "Iran",
+     "move": "in"
+    },
+    {
+     "cue": "map",
+     "type": "map",
+     "focus": [
+      "Iran"
+     ],
+     "highlight": [
+      "Iran"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A PAINTER'S PALETTE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/drei_verschiedene_ockert_ne.jpg",
+   "caption": "Natural mineral pigments",
+   "sub": "Hormuz Island",
+   "move": "out",
+   "date": "ANCIENT TIMES",
+   "narration": "While the red beach gets the headlines, the rest of the island looks like a painter’s palette spilled over the hills. You have yellow ochre, which is actually a mineral called limonite. Then there’s the dark, earthy brown known as umber.",
+   "shots": [
+    {
+     "cue": "palette",
+     "type": "image",
+     "src": "images/ep20261220r325/hellocker_pigment_jpg.jpg",
+     "caption": "Light yellow ochre",
+     "sub": "Limonite",
+     "move": "right"
+    },
+    {
+     "cue": "umber",
+     "type": "image",
+     "src": "images/ep20261220r325/persian_gulf_relief_location.jpg",
+     "caption": "Natural umber",
+     "move": "out",
+     "sub": "Earth pigment"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/goldocker_pigment_jpg.jpg",
+   "caption": "Yellow gold ochre",
+   "sub": "Ancient Egypt's choice",
+   "move": "left",
+   "date": "ANCIENT TIMES",
+   "narration": "These colors come from a mix of clay and sand with different amounts of manganese and iron. In ancient Egypt, yellow was the color of the gods. They believed their bones were made of gold, so they used this soil to paint their tombs.",
+   "shots": [
+    {
+     "cue": "manganese",
+     "type": "image",
+     "src": "images/ep20261220r325/the_museum_and_gallery_of_dr.jpg",
+     "caption": "Manganese dioxide",
+     "move": "out",
+     "sub": "Mineral sample"
+    },
+    {
+     "cue": "gold",
+     "type": "info",
+     "kind": "compare",
+     "title": "Pigment Ingredients",
+     "items": [
+      {
+       "label": "Yellow",
+       "value": "Limonite",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Brown",
+       "value": "Manganese",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/x.jpg",
+   "caption": "Stratified mineral layers",
+   "sub": "Rainbow Valley",
+   "move": "in",
+   "fit": "contain",
+   "date": "ANCIENT TIMES",
+   "narration": "But here, the colors aren't just in a jar. They cover the ground in massive, natural stripes. It’s beautiful, but there’s a catch. Some of these minerals, like manganese, are usually things you want to keep out of your body. So why is this soil edible?",
+   "shots": [
+    {
+     "cue": "stripes",
+     "type": "image",
+     "src": "images/ep20261220r325/links_gebrannte_siena_rechts.jpg",
+     "caption": "The multicolored hills",
+     "move": "out",
+     "sub": "Hormuz"
+    },
+    {
+     "cue": "edible",
+     "type": "image",
+     "src": "images/ep20261220r325/bacity_01.jpg",
+     "caption": "Local life on the island",
+     "move": "out",
+     "sub": "Strait of Hormuz"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ISLAND YOU CAN EAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/beach_of_the_sculpture_valle.jpg",
+   "caption": "Local art and culture",
+   "move": "out",
+   "sub": "Dr. Nadalian Museum",
+   "date": "PRESENT DAY",
+   "narration": "The secret is in the processing. The local women know exactly which patches of earth are safe. They don't just grab any handful of dirt. They look for the purest Golak, the iron-rich hematite that has been cleaned by the tide.",
+   "shots": [
+    {
+     "cue": "women",
+     "type": "image",
+     "src": "images/ep20261220r325/hormuz_island_13961110000963.jpg",
+     "caption": "Residents of Hormuz",
+     "move": "out",
+     "sub": "Iran"
+    },
+    {
+     "cue": "hematite",
+     "type": "image",
+     "src": "images/ep20261220r325/portuguese_castle_on_hormuz.jpg",
+     "caption": "Raw hematite",
+     "move": "out",
+     "sub": "Iron Oxide"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/fort_of_our_lady_of_the_conc.jpg",
+   "caption": "The salt-crusted interior",
+   "move": "out",
+   "sub": "Hormuz Island",
+   "date": "PRESENT DAY",
+   "narration": "They turn it into a seasoning that tastes like a mix of salt and iron. It’s a flavor you can't find anywhere else on Earth. It’s a way of life that turns a harsh, salty desert into something that actually sustains the population.",
+   "shots": [
+    {
+     "cue": "seasoning",
+     "type": "image",
+     "src": "images/ep20261220r325/majara_residence.jpg",
+     "caption": "Sienna and burnt sienna",
+     "move": "out",
+     "sub": "Earth tones"
+    },
+    {
+     "cue": "sustains",
+     "type": "image",
+     "src": "images/ep20261220r325/hormuz_island_iran_1999_vb_3.jpg",
+     "caption": "View from the sea",
+     "sub": "1999",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r325/hormuz_island_iran_1999_vb_2.jpg",
+   "caption": "The crimson tide",
+   "move": "out",
+   "sub": "Hormuz",
+   "date": "PRESENT DAY",
+   "narration": "It’s a 600-million-year-old salt bubble that became a spice rack. Would you be brave enough to take a bite of the red beach? Let me know in the comments. I'm Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "bubble",
+     "type": "image",
+     "src": "images/ep20261220r325/painted_mindirr.jpg",
+     "caption": "The salt diapir from space",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Persian Gulf"
+    },
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Iran"
+     ],
+     "highlight": [
+      "Iran"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HORMUZ ISLAND"
+    }
+   ]
+  }
+ ]
+}
