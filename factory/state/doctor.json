@@ -646,5 +646,13 @@
   "kind": "quota",
   "summary": "The YouTube Data API daily upload quota was exceeded while uploading episode ep20261220r305. Three videos were processed before hitting the daily quota limit on the final short.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50622348381",
+  "date": "2026-12-20 12:16",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "The YouTube and Google Drive upload steps failed because the Google OAuth refresh token has expired or been revoked.",
+  "action": "opened an issue for you"
  }
 ]
