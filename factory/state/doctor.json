@@ -697,10 +697,10 @@
  },
  {
   "run": "50660158109",
-  "date": "2026-12-20 18:13",
+  "date": "2026-12-20 18:14",
   "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload and Google Drive archiving steps encountered a temporary network glitch or API rate limit hiccup while processing episode ep20261220r323.",
-  "action": "re-ran the factory once"
+  "kind": "needs_user",
+  "summary": "Google and YouTube OAuth credentials have expired or been revoked, causing both the YouTube upload and Google Drive archiving steps to fail.",
+  "action": "opened an issue for you"
  }
 ]
