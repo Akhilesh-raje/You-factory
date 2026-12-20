@@ -630,5 +630,13 @@
   "kind": "transient",
   "summary": "The Google Drive archive script encountered a temporary network or API timeout while attempting to upload and prune the generated files for episode bharat-ep20261219r268.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50589705198",
+  "date": "2026-12-20 06:24",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "The YouTube OAuth authorization token for the main channel has expired or been revoked, causing all upload attempts to fail across multiple days while other channels continue to work.",
+  "action": "opened an issue for you"
  }
 ]
