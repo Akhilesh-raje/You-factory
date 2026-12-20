@@ -635,8 +635,8 @@
   "run": "50589705198",
   "date": "2026-12-20 06:24",
   "step": "6 Upload to YouTube",
-  "kind": "needs_user",
-  "summary": "The YouTube OAuth authorization token for the main channel has expired or been revoked, causing all upload attempts to fail across multiple days while other channels continue to work.",
-  "action": "opened an issue for you"
+  "kind": "quota",
+  "summary": "The YouTube upload step failed due to hitting a quota limit or rate limit during the batch upload of the main video and its associated shorts.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
