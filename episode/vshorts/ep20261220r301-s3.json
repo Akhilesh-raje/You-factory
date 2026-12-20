@@ -1,0 +1,50 @@
+{
+ "title": "THE UNPLEASANT / VILLAGE",
+ "shortTitle": [
+  "THE UNPLEASANT",
+  "VILLAGE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261220r301/derweze_surroundings_jpg.jpg",
+   "caption": "Darvaza Village",
+   "sub": "",
+   "move": "in",
+   "narration": "In 2004, the President of Turkmenistan ordered an entire village to be destroyed because it looked 'unpleasant' for tourists.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkmenistan"
+   ],
+   "highlight": [
+    "Turkmenistan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "DARVAZA",
+   "narration": "The town of Darvaza was disbanded and wiped out, leaving only the nearby burning crater behind.",
+   "shots": [],
+   "bg": "images/ep20261220r301/darvasa_gas_crater_panorama.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r301/derweze_surroundings_darvaza.jpg",
+   "caption": "Karakum Desert",
+   "sub": "",
+   "move": "out",
+   "narration": "Today, only yurts remain for travelers visiting the fire. Discover why on Polo.",
+   "shots": []
+  }
+ ]
+}

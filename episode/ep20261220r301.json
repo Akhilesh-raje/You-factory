@@ -1,0 +1,525 @@
+{
+ "title": "Why Has This Desert CRATER Been Burning For 50 Years?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/the_door_to_hell.jpg",
+   "caption": "The Door to Hell",
+   "sub": "Darvaza, Turkmenistan",
+   "move": "in",
+   "date": "1971",
+   "narration": "Imagine standing on the edge of a 70-meter pit of fire in the middle of a silent desert. It has been burning since before I was born, and it was never supposed to exist. I'm Maya, this is Polo—and this hole is the result of one of the most expensive math errors in history.",
+   "shots": [
+    {
+     "cue": "silent",
+     "type": "image",
+     "src": "images/ep20261220r301/aderklaa_gasstation_jpg.jpg",
+     "caption": "Karakum Desert",
+     "sub": "Turkmenistan",
+     "move": "left"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Turkmenistan"
+     ],
+     "highlight": [
+      "Turkmenistan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TURKMENISTAN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/glow_of_darvaza_gas_crater_j.jpg",
+   "caption": "Nighttime Glow",
+   "sub": "Karakum Desert",
+   "move": "right",
+   "date": "1971",
+   "narration": "Locals call it the Door to Hell. It’s a glowing orange scar in the Karakum Desert of Turkmenistan that you can see from space at night. For decades, the story of how it got here was a state secret. But the truth is even stranger than the rumors.",
+   "shots": [
+    {
+     "cue": "space",
+     "type": "map",
+     "focus": [
+      "Turkmenistan",
+      "Uzbekistan",
+      "Iran",
+      "Afghanistan"
+     ],
+     "highlight": [
+      "Turkmenistan"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CENTRAL ASIA"
+    },
+    {
+     "cue": "truth",
+     "type": "image",
+     "src": "images/ep20261220r301/inside_darvaza_gas_crater_j.jpg",
+     "caption": "Inside the Crater",
+     "sub": "Darvaza",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/barnettshaledrilling_9323.jpg",
+   "caption": "Drilling Operations",
+   "sub": "File Photo",
+   "move": "out",
+   "fit": "contain",
+   "date": "1971",
+   "narration": "It all started when engineers decided to hunt for oil in a place that didn't want to be found. But they didn't realize they were drilling into a hollow shell.",
+   "shots": [
+    {
+     "cue": "hollow",
+     "type": "image",
+     "src": "images/ep20261220r301/darvaza_gas_crater_j_hennem.jpg",
+     "caption": "The Collapsed Earth",
+     "sub": "Darvaza",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RIG THAT VANISHED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkmenistan"
+   ],
+   "highlight": [
+    "Turkmenistan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ASHGABAT TO DARVAZA",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1971",
+   "narration": "In 1971, the Soviet Union was desperate for energy. They sent a team of geologists into the middle of the desert, about 260 kilometers north of the capital, Ashgabat. They set up a massive drilling rig and started digging. They were looking for oil—but they found a nightmare.",
+   "shots": [
+    {
+     "cue": "rig",
+     "type": "image",
+     "src": "images/ep20261220r301/barnettshaledrilling_9323.jpg",
+     "caption": "Soviet Drilling Site",
+     "sub": "1970s",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "nightmare",
+     "type": "image",
+     "src": "images/ep20261220r301/fires_reduce_in_the_darvaza.jpg",
+     "caption": "The Result",
+     "sub": "Darvaza",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/mud_crater_turkmenistan_darv.jpg",
+   "caption": "Ground Collapse",
+   "sub": "Nearby Mud Crater",
+   "move": "right",
+   "date": "1971",
+   "narration": "The ground beneath the heavy steel rig wasn't solid rock. It was a thin ceiling over a massive, natural-gas cavern. Suddenly, the earth gave way. The entire drilling rig and the camp around it were swallowed by a 30-meter deep sinkhole. No one died in the collapse, but a new danger was rising.",
+   "shots": [
+    {
+     "cue": "swallowed",
+     "type": "info",
+     "kind": "bars",
+     "title": "Crater Dimensions",
+     "sub": "Meters",
+     "items": [
+      {
+       "label": "Width",
+       "value": 70.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Depth",
+       "value": 30.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "danger",
+     "type": "image",
+     "src": "images/ep20261220r301/gas_flame.jpg",
+     "caption": "Gas Leak",
+     "sub": "Natural Methane",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/fire_engines_in_kiev_ukraine.jpg",
+   "caption": "Emergency Response",
+   "sub": "USSR Era",
+   "move": "out",
+   "date": "1971",
+   "narration": "Invisible, poisonous gas began flooding out of the hole. If it reached the nearby village of Darvaza, people would start dying. The engineers had to act fast. They decided to do something that seemed logical at the time: they threw a match into the pit.",
+   "shots": [
+    {
+     "cue": "match",
+     "type": "image",
+     "src": "images/ep20261220r301/gas_flame.jpg",
+     "caption": "Ignition",
+     "sub": "1971",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/the_door_to_hell.jpg",
+   "caption": "Decades of Fire",
+   "sub": "Darvaza",
+   "move": "in",
+   "date": "1971",
+   "narration": "They expected the fire to burn for maybe a few days—just long enough to consume the gas in the cavern. But they had no idea how big the pocket really was. That 'few days' has turned into 55 years. But that's not even the weirdest part of the story.",
+   "shots": [
+    {
+     "cue": "cavern",
+     "type": "image",
+     "src": "images/ep20261220r301/inside_darvaza_gas_crater_j.jpg",
+     "caption": "Endless Fuel",
+     "sub": "Darvaza",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE VANISHING VILLAGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/derweze_surroundings_jpg.jpg",
+   "caption": "Surrounding Desert",
+   "sub": "Darvaza Region",
+   "move": "out",
+   "date": "2004",
+   "narration": "The village of Darvaza sat just a few miles away. Its people were mostly semi-nomadic members of the Teke tribe. For years, they lived with the glow of the crater on their horizon. In 2004, the town was disbanded following the order of the President of Turkmenistan, Saparmurat Niyazov, because \"it was an unpleasant sight for tourists.\" He didn't like what he saw.",
+   "shots": [
+    {
+     "cue": "teke",
+     "type": "image",
+     "src": "images/ep20261220r301/derweze_surroundings_darvaza.jpg",
+     "caption": "Nomadic Life",
+     "sub": "Karakum Desert",
+     "move": "right"
+    },
+    {
+     "cue": "president",
+     "type": "map",
+     "focus": [
+      "Turkmenistan"
+     ],
+     "highlight": [
+      "Turkmenistan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TURKMENISTAN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/derweze_surroundings_jpg.jpg",
+   "caption": "Empty Plains",
+   "sub": "Former Village Site",
+   "move": "left",
+   "date": "2004",
+   "narration": "He declared that the town was an 'unpleasant sight for tourists.' Within days, the entire town was disbanded and destroyed. The people were moved, and the original Darvaza was wiped off the map. It was as if the government wanted the fire to be the only thing left.",
+   "shots": [
+    {
+     "cue": "destroyed",
+     "type": "image",
+     "src": "images/ep20261220r301/methanier_aspher_lngrivers.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "map",
+     "type": "map",
+     "focus": [
+      "Turkmenistan"
+     ],
+     "highlight": [
+      "Turkmenistan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GÖKDEPE DISTRICT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/derweze_surroundings_darvaza.jpg",
+   "caption": "Tourist Yurts",
+   "sub": "Darvaza",
+   "move": "in",
+   "date": "2004",
+   "narration": "But the tourists kept coming anyway. They braved the four-hour drive from Ashgabat on roads with no signs just to stand at the edge. They even built yurts nearby so people could sleep next to the roar of the flames. But what is it actually like at the bottom?",
+   "shots": [
+    {
+     "cue": "signs",
+     "type": "image",
+     "src": "images/ep20261220r301/cooking_with_gas.jpg",
+     "caption": "The Long Road",
+     "move": "in",
+     "sub": "Karakum Desert"
+    },
+    {
+     "cue": "bottom",
+     "type": "image",
+     "src": "images/ep20261220r301/gas_pipeline_odourant_inject.jpg",
+     "caption": "The Pit",
+     "move": "in",
+     "sub": "Darvaza"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIFE IN THE OVEN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/2009_honda_civic_ngv_dc.jpg",
+   "caption": "Extreme Heat",
+   "move": "in",
+   "sub": "Darvaza",
+   "date": "2013",
+   "narration": "In 2013, explorer George Kourounis became the first person to descend into the crater. He didn't just walk in; he had to wear a full-body silver suit made of aluminized fabric and a self-contained breathing apparatus. One wrong move and he'd be baked alive.",
+   "shots": [
+    {
+     "cue": "silver",
+     "type": "image",
+     "src": "images/ep20261220r301/fire_engines_in_kiev_ukraine.jpg",
+     "caption": "Heat Protection",
+     "sub": "Aluminized Gear",
+     "move": "in"
+    },
+    {
+     "cue": "baked",
+     "type": "image",
+     "src": "images/ep20261220r301/manlove_gas_storage_facility.jpg",
+     "caption": "30 Meters Down",
+     "move": "in",
+     "sub": "Darvaza"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/mud_crater_turkmenistan_darv.jpg",
+   "caption": "Soil Samples",
+   "sub": "Darvaza",
+   "move": "out",
+   "date": "2013",
+   "narration": "He was looking for life. And surprisingly, he found it. He collected soil samples that contained bacteria thriving in the extreme heat. It turns out that even in a man-made hell, nature finds a way. But while the science was cool, the environmental cost was getting hot.",
+   "shots": [
+    {
+     "cue": "nature",
+     "type": "image",
+     "src": "images/ep20261220r301/turquoise_lake_crater_turkme.jpg",
+     "caption": "Nearby Life",
+     "sub": "Turquoise Lake Crater",
+     "move": "right"
+    },
+    {
+     "cue": "hot",
+     "type": "image",
+     "src": "images/ep20261220r301/darvasa_gas_crater_panorama.jpg",
+     "caption": "Burning Methane",
+     "move": "in",
+     "sub": "Gas Flare"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE METHANE MONSTER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Methane Emissions",
+   "sub": "kg per hour",
+   "items": [
+    {
+     "label": "Average",
+     "value": 1300.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Peak 2025",
+     "value": 1960.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2022-2025",
+   "narration": "This fire isn't just a tourist attraction. It's a massive environmental disaster. The crater leaks about 1,300 kilograms of methane every single hour. Some years, that number jumps to nearly 2,000 kilograms. Methane is a greenhouse gas that's much more potent than carbon dioxide.",
+   "shots": [
+    {
+     "cue": "potent",
+     "type": "image",
+     "src": "images/ep20261220r301/gateway_generating_station_r.jpg",
+     "caption": "Fossil Fuel Impact",
+     "sub": "California",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/world_natural_gas_production.jpg",
+   "caption": "Gas Production",
+   "sub": "Global Rankings",
+   "move": "right",
+   "date": "2022-2025",
+   "narration": "Turkmenistan has one of the highest levels of methane emissions in the world. Every flame you see is money and energy literally going up in smoke. In 2022, the government finally decided they’d had enough. They announced a plan to extinguish the crater once and for all.",
+   "shots": [
+    {
+     "cue": "smoke",
+     "type": "image",
+     "src": "images/ep20261220r301/bus_natural_gas_in_salamanca.jpg",
+     "caption": "Wasted Energy",
+     "move": "in",
+     "sub": "Methane Burn"
+    },
+    {
+     "cue": "extinguish",
+     "type": "image",
+     "src": "images/ep20261220r301/fires_reduce_in_the_darvaza.jpg",
+     "caption": "Fading Flames",
+     "sub": "2025 Status",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/manlove_gas_storage_facility.jpg",
+   "caption": "Capturing Gas",
+   "sub": "Storage Site",
+   "move": "out",
+   "date": "2022-2025",
+   "narration": "But how do you put out a 70-meter wide fire that’s been burning for half a century? They started drilling new wells nearby to capture the gas before it reaches the crater. And it seems to be working. The heat from the flames has dropped by more than 75% in just the last three years.",
+   "shots": [
+    {
+     "cue": "working",
+     "type": "info",
+     "kind": "compare",
+     "title": "Heat Reduction",
+     "items": [
+      {
+       "label": "2022 Heat",
+       "value": "100%",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "2025 Heat",
+       "value": "25%",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "years",
+     "type": "image",
+     "src": "images/ep20261220r301/residential_natural_gas_bill.jpg",
+     "caption": "The Dying Fire",
+     "move": "in",
+     "sub": "August 2025"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CLOSING THE DOOR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/metanowiec_lng_dostawa_z_usa.jpg",
+   "caption": "Small Fires Remain",
+   "move": "in",
+   "sub": "2025",
+   "date": "PRESENT DAY",
+   "narration": "The Door to Hell is finally closing. By late 2025, the massive fires were reduced to just a few small pockets. Infrared images show the decline is steady. Soon, the glowing orange pit in the Karakum might just be another dark hole in the sand.",
+   "shots": [
+    {
+     "cue": "dark",
+     "type": "image",
+     "src": "images/ep20261220r301/viking_grace_ruissalo_4.jpg",
+     "caption": "The Desert Returns",
+     "move": "in",
+     "sub": "Karakum"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r301/gas_gas_manhole_cover_london.jpg",
+   "caption": "The Final Glow",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Darvaza",
+   "date": "PRESENT DAY",
+   "narration": "It’s a strange end for a place that became a national symbol by accident. A 55-year mistake that turned into a tourist trap, then an environmental villain, and finally a closed case. But that’s the thing about the earth—sometimes, when we punch a hole in it, it takes fifty years to heal. I'm Maya, this was Polo. Would you visit a place like this before it's gone? Let me know in the comments, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "heal",
+     "type": "image",
+     "src": "images/ep20261220r301/metanowiec_lng_dostawa_z_usa.jpg",
+     "caption": "Darvaza Gas Crater",
+     "sub": "Turkmenistan",
+     "move": "in"
+    }
+   ]
+  }
+ ]
+}
