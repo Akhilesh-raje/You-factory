@@ -670,5 +670,13 @@
   "kind": "needs_user",
   "summary": "The Google Drive archiving script failed, which typically indicates that the OAuth authentication token has expired or the Google Drive storage limit has been reached.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "50656425683",
+  "date": "2026-12-20 17:39",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "The YouTube OAuth authorization token for the main channel has expired or been revoked, preventing videos from being uploaded. Every upload attempt on the main channel has failed since the token expired.",
+  "action": "opened an issue for you"
  }
 ]
