@@ -598,5 +598,13 @@
   "kind": "quota",
   "summary": "YouTube's daily upload limit for this channel has been reached (uploadLimitExceeded). Uploads will succeed again once the 24-hour rolling limit resets.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50584134600",
+  "date": "2026-12-20 05:19",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network hiccup or service interruption during the API call, which caused the script to exit prematurely.",
+  "action": "re-ran the factory once"
  }
 ]
