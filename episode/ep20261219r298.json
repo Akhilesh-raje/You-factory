@@ -1,0 +1,940 @@
+{
+ "title": "Why Do These Fishermen CHOKE Their Birds to Catch Fish?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/xingping_guangxi_china.jpg",
+   "caption": "Li River in Guilin",
+   "sub": "Guangxi, China",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "A fisherman rows a narrow bamboo boat out onto the misty water, flanked by towering limestone peaks. He is not holding a rod or a net. He is relying entirely on a bird.",
+   "shots": [
+    {
+     "cue": "boat",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GUILIN, CHINA",
+     "era": 1945,
+     "realm": "China",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "bird",
+     "type": "image",
+     "src": "images/ep20261219r298/cormorant_fishing_in_china.jpg",
+     "caption": "Cormorant on a boat",
+     "sub": "Guilin",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/chinese_cormorant_fisherman.jpg",
+   "caption": "Fisherman with cormorants",
+   "sub": "Yangshuo",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "Before we dive into how this works—I'm Maya, welcome to Polo—let me ask you a strange question. Why would anyone tie a string tight around a cormorant's throat?",
+   "shots": [
+    {
+     "cue": "throat",
+     "type": "image",
+     "src": "images/ep20261219r298/tethered_cormorant_domestica.jpg",
+     "caption": "Tethered cormorant",
+     "sub": "China",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/lijiang_river_fishing.jpg",
+   "caption": "Fishing on the Lijiang",
+   "sub": "Near Yangshuo",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "It sounds cruel. But this ancient partnership has sustained families along the Li River for over one thousand years. And it involves a very specific physical constraint.",
+   "shots": [
+    {
+     "cue": "years",
+     "type": "image",
+     "src": "images/ep20261219r298/liriver.jpg",
+     "caption": "On the Li River",
+     "sub": "Guilin",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NECK SNARE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/phalacrocorax_carbo_ja01.jpg",
+   "caption": "Great cormorant",
+   "sub": "Guilin",
+   "move": "right",
+   "date": "HISTORICAL TRADITION",
+   "narration": "Here is the exact method. The fisherman ties a loose snare right near the base of the bird's throat. But notice the word loose. It is not designed to choke the life out of the animal.",
+   "shots": [
+    {
+     "cue": "loose",
+     "type": "image",
+     "src": "images/ep20261219r298/man_with_cormorant_2.jpg",
+     "caption": "Man with cormorant",
+     "sub": "Li River",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/aogu_wetlands_and_forest_par.jpg",
+   "caption": "Cormorant resting",
+   "sub": "Asia",
+   "move": "left",
+   "date": "HISTORICAL TRADITION",
+   "narration": "The clever design allows the cormorant to swallow small fish without any trouble at all. It needs to eat to stay healthy, after all.",
+   "shots": [
+    {
+     "cue": "small",
+     "type": "image",
+     "src": "images/ep20261219r298/phalacrocorax_brasilianus_ba.jpg",
+     "caption": "Neotropic cormorant",
+     "sub": "Reference",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/fishing_with_cormorants_in_c.jpg",
+   "caption": "Historical cormorant fishing",
+   "sub": "Circa 1894",
+   "move": "right",
+   "old": true,
+   "date": "HISTORICAL TRADITION",
+   "narration": "But when the bird spots a larger catch beneath the river surface, things change instantly. But what happens to the big fish it cannot swallow?",
+   "shots": [
+    {
+     "cue": "larger",
+     "type": "image",
+     "src": "images/ep20261219r298/cormorant_fishing_in_yangshu.jpg",
+     "caption": "Cormorant fishing",
+     "sub": "Yangshuo",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GULLET TRAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/usyou_explaining_ukai_to_cus.jpg",
+   "caption": "Explaining ukai",
+   "sub": "Japan",
+   "move": "left",
+   "date": "TRADITIONAL METHOD",
+   "narration": "The snare blocks larger fish from passing down into the stomach. Instead, those bigger fish are held temporarily in the bird's expandable throat pouch, known as its gullet.",
+   "shots": [
+    {
+     "cue": "gullet",
+     "type": "image",
+     "src": "images/ep20261219r298/guilin_579528340.jpg",
+     "caption": "Guilin landscape",
+     "sub": "China",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/li_river.jpg",
+   "caption": "Locals on the Li River",
+   "sub": "Guangxi Province",
+   "move": "right",
+   "date": "TRADITIONAL METHOD",
+   "narration": "The cormorant surfaces with a huge fish bulging in its throat. The fisherman immediately brings the bird back to the wooden boat.",
+   "shots": [
+    {
+     "cue": "boat",
+     "type": "image",
+     "src": "images/ep20261219r298/the_li_river.jpg",
+     "caption": "Boats on the Li River",
+     "sub": "China",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/guilin_48278561562.jpg",
+   "caption": "River scene",
+   "sub": "Guilin",
+   "move": "left",
+   "date": "TRADITIONAL METHOD",
+   "narration": "With a gentle motion, the fisherman has the bird regurgitate the fish right into a basket. But how do the birds feel about giving up their hard-earned dinner?",
+   "shots": [
+    {
+     "cue": "basket",
+     "type": "image",
+     "src": "images/ep20261219r298/87303_li_river.jpg",
+     "caption": "Li River waters",
+     "sub": "China",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LI RIVER LANDSCAPE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LI RIVER, CHINA",
+   "era": 1945,
+   "realm": "China",
+   "date": "GEOGRAPHY",
+   "narration": "To understand why this happened here, you have to look at the water. The Li River flows 164 kilometres from Xing'an County to Pingle County through northeastern Guangxi.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261219r298/rio_li_guilin.jpg",
+     "caption": "Rio Li Guilin",
+     "sub": "Guilin",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "guangxi",
+     "type": "image",
+     "src": "images/ep20261219r298/panorama_of_guilin.jpg",
+     "caption": "Panorama of Guilin",
+     "sub": "China",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/image_at_the_lijiang_river.jpg",
+   "caption": "Landscape at the Li River",
+   "sub": "Guangxi",
+   "move": "out",
+   "date": "GEOGRAPHY",
+   "narration": "The upper course connects through the ancient Lingqu canal to the Xiang River, creating a vital historical waterway linking the Yangtze valley directly with the Pearl delta.",
+   "shots": [
+    {
+     "cue": "waterway",
+     "type": "image",
+     "src": "images/ep20261219r298/yangshuofromtvtower.jpg",
+     "caption": "Town of Yangshuo",
+     "sub": "Karst peak view",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/li_flussfahrt_160_huegel_201.jpg",
+   "caption": "Boat trip on Li River",
+   "sub": "China",
+   "move": "in",
+   "date": "GEOGRAPHY",
+   "narration": "And the surrounding terrain is extraordinary. Two distinctive types of karst are found, Fengcong, and Fenglin, which have evolved for the past 10–20 million years, within the Cenozoic.",
+   "shots": [
+    {
+     "cue": "fenglin",
+     "type": "image",
+     "src": "images/ep20261219r298/li_flussfahrt_246_huegel_201.jpg",
+     "caption": "River hills",
+     "sub": "China",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GLOBAL ROOTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan",
+    "China"
+   ],
+   "highlight": [
+    "Japan",
+    "China"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ASIA",
+   "era": 1530,
+   "realm": "Ming Chinese Empire",
+   "date": "ANCIENT SPREAD",
+   "narration": "China is not the only place where this happened. In Japan, cormorant fishing is called ukai (鵜飼) in Japanese, and was even used by warlord Oda Nobunaga in 1568 to impress messengers.",
+   "shots": [
+    {
+     "cue": "japan",
+     "type": "image",
+     "src": "images/ep20261219r298/ndl_dc_1301465_utagawa_kunis.jpg",
+     "caption": "Historical print",
+     "sub": "Japan",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Greece"
+   ],
+   "highlight": [
+    "Peru",
+    "Greece"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL SITES",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "ANCIENT SPREAD",
+   "narration": "Similar traditions popped up on Lake Titicaca in Peru with the Uru people, and across Doiran Lake on the border of Greece and North Macedonia.",
+   "shots": [
+    {
+     "cue": "peru",
+     "type": "image",
+     "src": "images/ep20261219r298/trawer_hauling_nets.jpg",
+     "caption": "Fishing nets",
+     "sub": "Archive",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/li_flussfahrt_260_flotte_spi.jpg",
+   "caption": "Li River fleet",
+   "sub": "China",
+   "move": "out",
+   "date": "ANCIENT SPREAD",
+   "narration": "Yet it is only in China that cormorants have been fully domesticated over centuries of close contact. But what is happening to the tradition today?",
+   "shots": [
+    {
+     "cue": "today",
+     "type": "image",
+     "src": "images/ep20261219r298/87400_li_river.jpg",
+     "caption": "Li River view",
+     "sub": "China",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MODERN SHIFT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/87318_li_river.jpg",
+   "caption": "Li River waters",
+   "sub": "Guilin",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Times have changed on the water. Modern commercial fishing methods and motorized trawlers have largely replaced artisan techniques across most of China.",
+   "shots": [
+    {
+     "cue": "trawlers",
+     "type": "image",
+     "src": "images/ep20261219r298/87496_li_river.jpg",
+     "caption": "Li River landscape",
+     "sub": "China",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/xingping_guangxi_china.jpg",
+   "caption": "View from 20 Yuan note",
+   "sub": "Guilin",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "In Guilin, cormorant fishing is no longer a major commercial enterprise. Instead, its primary use today is the tourism industry, keeping an ancient art alive for millions of visitors.",
+   "shots": [
+    {
+     "cue": "tourism",
+     "type": "image",
+     "src": "images/ep20261219r298/liriver.jpg",
+     "caption": "Li river boat",
+     "sub": "Guilin",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/chinese_cormorant_fisherman.jpg",
+   "caption": "Cormorant fisherman",
+   "sub": "Yangshuo",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Drop a comment below and tell me: would you want to witness this tradition in person? I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261219r298/cormorant_fishing_in_china.jpg",
+     "caption": "Cormorant fishing",
+     "sub": "China",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE IMPERIAL CONNECTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GIFU, JAPAN",
+   "era": 1530,
+   "realm": "Ming Chinese Empire",
+   "date": "16TH TO 19TH CENTURY",
+   "narration": "In Japan, this ancient craft gained serious political weight. During the Sengoku period, warlord Oda Nobunaga used cormorant fishing to honor visiting dignitaries with dramatic flair.",
+   "shots": [
+    {
+     "cue": "political",
+     "type": "image",
+     "src": "images/ep20261219r298/ndl_dc_1301465_utagawa_kunis.jpg",
+     "caption": "Ukai woodblock print",
+     "sub": "Japan",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/usyou_explaining_ukai_to_cus.jpg",
+   "caption": "Ukai explanation",
+   "sub": "Gifu Prefecture",
+   "move": "in",
+   "date": "16TH TO 19TH CENTURY",
+   "narration": "In 1568, Nobunaga built a brand-new boat just to host a messenger from Takeda Shingen. Later, Tokugawa Ieyasu enjoyed the same spectacle after the Siege of Osaka.",
+   "shots": [
+    {
+     "cue": "messenger",
+     "type": "image",
+     "src": "images/ep20261219r298/guilin_579528340.jpg",
+     "caption": "Limestone karst",
+     "sub": "Guilin",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/li_flussfahrt_160_huegel_201.jpg",
+   "caption": "River boat trip",
+   "sub": "China",
+   "move": "out",
+   "date": "16TH TO 19TH CENTURY",
+   "narration": "These masters were granted rare privileges. They even began offering ayu sushi directly to the Shogun, moving freely across local rivers under official imperial protection.",
+   "shots": [
+    {
+     "cue": "privileges",
+     "type": "image",
+     "src": "images/ep20261219r298/li_flussfahrt_246_huegel_201.jpg",
+     "caption": "River landscape",
+     "sub": "China",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANSWERING THE QUESTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/phalacrocorax_carbo_ja01.jpg",
+   "caption": "Great cormorant",
+   "sub": "Asia",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "So why tie strings around their necks? To answer our core question: the loose snare stops large fish from going down the gullet without harming the bird.",
+   "shots": [
+    {
+     "cue": "core",
+     "type": "image",
+     "src": "images/ep20261219r298/tethered_cormorant_domestica.jpg",
+     "caption": "Tethered bird",
+     "sub": "China",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/jpg.jpg",
+   "caption": "Cormorant fishing",
+   "move": "in",
+   "sub": "Guilin",
+   "date": "PRESENT DAY",
+   "narration": "It turns a wild hunter into an expert partner for humans, a tradition that survived for over a thousand years along the rivers of Asia.",
+   "shots": [
+    {
+     "cue": "partner",
+     "type": "image",
+     "src": "images/ep20261219r298/man_with_cormorant_2.jpg",
+     "caption": "Fisherman and bird",
+     "sub": "Li River",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/rio_li_guilin.jpg",
+   "caption": "Yangshuo fisherman",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Guangxi",
+   "date": "PRESENT DAY",
+   "narration": "Would you ever try artisan fishing like this? Drop your thoughts in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "thoughts",
+     "type": "image",
+     "src": "images/ep20261219r298/panorama_of_guilin.jpg",
+     "caption": "Li River view",
+     "move": "out",
+     "sub": "Guilin"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE IMPERIAL FISHERMEN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GIFU, JAPAN",
+   "era": 1530,
+   "realm": "Ming Chinese Empire",
+   "date": "13TH TO 19TH CENTURY",
+   "narration": "In Japan, the practice reached the highest levels of government. The Emperor appointed official masters called Imperial Fishermen.",
+   "shots": [
+    {
+     "cue": "highest",
+     "type": "image",
+     "src": "images/ep20261219r298/image_at_the_lijiang_river.jpg",
+     "caption": "Ukai print",
+     "move": "out",
+     "sub": "Japan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/yangshuofromtvtower.jpg",
+   "caption": "Imperial fisherman",
+   "move": "out",
+   "sub": "Gifu",
+   "date": "13TH TO 19TH CENTURY",
+   "narration": "These masters worked exclusively for the Imperial Household Agency on the Nagara River in Gifu Prefecture. This specific branch of the tradition has run uninterrupted for thirteen centuries.",
+   "shots": [
+    {
+     "cue": "nagara",
+     "type": "image",
+     "src": "images/ep20261219r298/trawer_hauling_nets.jpg",
+     "caption": "River valley",
+     "move": "out",
+     "sub": "Japan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/lijiang_river_fishing.jpg",
+   "caption": "River banks",
+   "move": "out",
+   "sub": "Asia",
+   "date": "13TH TO 19TH CENTURY",
+   "narration": "Before the nineteenth century, the emperor issued special decrees protecting these exact waters. But did other cultures across the globe develop similar bonds with birds?",
+   "shots": [
+    {
+     "cue": "waters",
+     "type": "image",
+     "src": "images/ep20261219r298/phalacrocorax_brasilianus_ba.jpg",
+     "caption": "Water view",
+     "move": "out",
+     "sub": "China"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANDEAN CONNECTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LAKE TITICACA, PERU",
+   "era": 1945,
+   "realm": "China",
+   "date": "FIFTH CENTURY TO PRE",
+   "narration": "Far away in South America, a completely different group of people adopted the technique. The Uru people use cormorants for fishing on Lake Titicaca in Peru.",
+   "shots": [
+    {
+     "cue": "america",
+     "type": "image",
+     "src": "images/ep20261219r298/jpg.jpg",
+     "caption": "Net fishing",
+     "move": "out",
+     "sub": "Archive"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/the_li_river.jpg",
+   "caption": "Neotropic cormorant",
+   "move": "out",
+   "sub": "Peru",
+   "date": "FIFTH CENTURY TO PRE",
+   "narration": "Some claims suggest cormorant fishing occurred in Peru as early as the fifth century. That would place it one hundred years earlier than the earliest written records in Japan.",
+   "shots": [
+    {
+     "cue": "century",
+     "type": "image",
+     "src": "images/ep20261219r298/aogu_wetlands_and_forest_par.jpg",
+     "caption": "Cormorant resting",
+     "sub": "South America",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/li_flussfahrt_260_flotte_spi.jpg",
+   "caption": "River fleet",
+   "sub": "Guilin",
+   "move": "in",
+   "date": "FIFTH CENTURY TO PRE",
+   "narration": "Though historians still debate the exact timeline of the Peruvian practice, the mechanical principle remained identical across oceans. But how did European rivers adopt the method?",
+   "shots": [
+    {
+     "cue": "timeline",
+     "type": "image",
+     "src": "images/ep20261219r298/87400_li_river.jpg",
+     "caption": "Li River",
+     "sub": "China",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EUROPEAN WATERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/li_river.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "16TH TO 19TH CENTURY",
+   "narration": "In Europe, cormorant fishing found a temporary home during the sixteenth and seventeenth centuries. Kings and nobles in England and France kept trained birds for sport.",
+   "shots": [
+    {
+     "cue": "centuries",
+     "type": "image",
+     "src": "images/ep20261219r298/fishing_with_cormorants_in_c.jpg",
+     "caption": "Historical illustration",
+     "sub": "Europe",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/guilin_48278561562.jpg",
+   "caption": "Great cormorant",
+   "move": "out",
+   "sub": "England",
+   "date": "16TH TO 19TH CENTURY",
+   "narration": "The trend faded, but it made a surprising comeback in the nineteenth century. Francis Henry Salvin reintroduced the practice in England with public displays and fisheries exhibitions.",
+   "shots": [
+    {
+     "cue": "comeback",
+     "type": "image",
+     "src": "images/ep20261219r298/cormorant_fishing_in_yangshu.jpg",
+     "caption": "Cormorant handler",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Archive"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/87318_li_river.jpg",
+   "caption": "River water",
+   "move": "out",
+   "sub": "Doiran Lake",
+   "date": "16TH TO 19TH CENTURY",
+   "narration": "This second phase of European cormorant fishing lasted until about 1890 before fading out completely. Yet in the Balkans, the tradition managed to survive.",
+   "shots": [
+    {
+     "cue": "balkans",
+     "type": "image",
+     "src": "images/ep20261219r298/87496_li_river.jpg",
+     "caption": "Lake shore",
+     "move": "out",
+     "sub": "Greece"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Greece"
+   ],
+   "highlight": [
+    "Greece"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DOIRAN LAKE",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "16TH TO 19TH CENTURY",
+   "narration": "On Doiran Lake, sitting right on the border of Greece and North Macedonia, traditional fishermen still practice bird-assisted fishing today. What makes these birds so uniquely suited for this?",
+   "shots": [
+    {
+     "cue": "still",
+     "type": "image",
+     "src": "images/ep20261219r298/87303_li_river.jpg",
+     "caption": "Border lake",
+     "move": "out",
+     "sub": "Balkans"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PERFECT HUNTER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/rio_li_guilin.jpg",
+   "caption": "Drying wings",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Asia",
+   "date": "BIOLOGY AND DOMESTIC",
+   "narration": "Cormorants are natural diving machines. Unlike most waterbirds, their feathers are not entirely waterproof, which helps them sink quickly and chase agile fish underwater.",
+   "shots": [
+    {
+     "cue": "diving",
+     "type": "image",
+     "src": "images/ep20261219r298/panorama_of_guilin.jpg",
+     "caption": "Cormorant underwater hunter",
+     "move": "left",
+     "sub": "Guilin"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/image_at_the_lijiang_river.jpg",
+   "caption": "Domesticated cormorant",
+   "move": "left",
+   "sub": "China",
+   "date": "BIOLOGY AND DOMESTIC",
+   "narration": "In China, selective breeding over a thousand years fully domesticated the great cormorant. They respond to commands and return to the boat without needing any tether at all sometimes.",
+   "shots": [
+    {
+     "cue": "domesticated",
+     "type": "image",
+     "src": "images/ep20261219r298/phalacrocorax_carbo_ja01.jpg",
+     "caption": "Fisherman and bird",
+     "move": "left",
+     "sub": "Yangshuo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/yangshuofromtvtower.jpg",
+   "caption": "Cormorant care",
+   "move": "left",
+   "sub": "Guilin",
+   "date": "BIOLOGY AND DOMESTIC",
+   "narration": "They are treated with immense honor and protected by local communities. But why is this ancient livelihood disappearing so fast right now?",
+   "shots": [
+    {
+     "cue": "honor",
+     "type": "image",
+     "src": "images/ep20261219r298/trawer_hauling_nets.jpg",
+     "caption": "Trained bird",
+     "move": "left",
+     "sub": "Japan"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL VERDICT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/lijiang_river_fishing.jpg",
+   "caption": "Neck snare close-up",
+   "move": "left",
+   "sub": "Li River",
+   "date": "PRESENT DAY",
+   "narration": "To answer our core question: fishermen tie strings around their necks not to harm the birds, but to create a clever physical barrier that saves the biggest catch for humans.",
+   "shots": [
+    {
+     "cue": "barrier",
+     "type": "image",
+     "src": "images/ep20261219r298/phalacrocorax_brasilianus_ba.jpg",
+     "caption": "Snare detail",
+     "move": "left",
+     "sub": "China"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/jpg.jpg",
+   "caption": "Modern trawler",
+   "move": "left",
+   "sub": "China",
+   "date": "PRESENT DAY",
+   "narration": "Today, southwest China is the only place where artisan cormorant fishing still hangs on commercially. Everywhere else, modern motorized trawlers have taken over the rivers.",
+   "shots": [
+    {
+     "cue": "commercial",
+     "type": "image",
+     "src": "images/ep20261219r298/tethered_cormorant_domestica.jpg",
+     "caption": "River traffic",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Guilin"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261219r298/liriver.jpg",
+   "caption": "Li River karst peak",
+   "move": "left",
+   "sub": "Guilin",
+   "date": "PRESENT DAY",
+   "narration": "Tourism now keeps the art alive on the misty waters of Guilin. Would you want to ride a bamboo boat down the Li River and watch these birds dive? Drop your thoughts in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261219r298/the_li_river.jpg",
+     "caption": "Guilin sunset",
+     "move": "left",
+     "sub": "China"
+    }
+   ]
+  }
+ ]
+}
