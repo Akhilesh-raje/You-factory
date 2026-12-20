@@ -1,0 +1,49 @@
+{
+ "title": "THE ONLY DUCK / THAT BRAVES EDDIES",
+ "shortTitle": [
+  "THE ONLY DUCK",
+  "THAT BRAVES EDDIES"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261220r335/saltstraumen_current_in_norw.jpg",
+   "caption": "Swirling rapids",
+   "sub": "Saltstraumen",
+   "move": "in",
+   "narration": "Eider ducks are the only birds on Earth capable of diving into Norway's Saltstraumen maelstrom.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "5 m",
+   "label": "Vortex Depth",
+   "narration": "Any other bird caught in these five-meter-deep whirlpools would be dragged straight down by the undertow.",
+   "shots": [],
+   "bg": "images/ep20261220r335/saltstraumen_no_nb_digifoto.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r335/gorey_harbour_at_low_tide_jp.jpg",
+   "caption": "Intertidal mussels",
+   "sub": "Bedrock food source",
+   "move": "out",
+   "narration": "Eiders dive directly into the torrent to rip mussels off the rocky bedrock beneath the churning rapids.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Subscribe to Polo",
+   "narration": "Catch the full breakdown of Saltstraumen's wildest secrets on Polo.",
+   "shots": [],
+   "bg": "images/ep20261220r335/saltstraumen_b_rvasstindene.jpg"
+  }
+ ]
+}

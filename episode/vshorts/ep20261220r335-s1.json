@@ -1,0 +1,49 @@
+{
+ "title": "400M TONS OF SEA / ONE 150-METER GAP",
+ "shortTitle": [
+  "400M TONS OF SEA",
+  "ONE 150-METER GAP"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261220r335/saltstraumen.jpg",
+   "caption": "Saltstraumen current",
+   "sub": "Bodø, Norway",
+   "move": "in",
+   "narration": "Four hundred million cubic meters of seawater slam through a gap just one hundred and fifty meters wide every six hours.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "110B",
+   "label": "Gallons of Seawater",
+   "narration": "That is one hundred and ten billion gallons forced between outer Saltfjorden and the massive Skjerstad Fjord.",
+   "shots": [],
+   "bg": "images/ep20261220r335/saltstraumen_no_nb_digifoto.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r335/saltstraumen_current_in_norw.jpg",
+   "caption": "Violent eddies",
+   "sub": "Peak flow",
+   "move": "out",
+   "narration": "It produces maelstroms ten meters wide and five meters deep, with currents clocking up to forty kilometers per hour.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Full story on Polo",
+   "narration": "To hear the full story of the world's most violent marine choke point, check out Polo.",
+   "shots": [],
+   "bg": "images/ep20261220r335/saltstraumen_b_rvasstindene.jpg"
+  }
+ ]
+}

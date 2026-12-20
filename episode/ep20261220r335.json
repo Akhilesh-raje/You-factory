@@ -1,0 +1,892 @@
+{
+ "title": "Why Does the WORLD'S STRONGEST Whirlpool Spin Every 6 Hours?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/saltstraumen.jpg",
+   "caption": "Saltstraumen current",
+   "sub": "Bodø, Norway",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Four hundred million cubic meters of ocean water are forced through a gap just one hundred and fifty meters wide. That is one hundred and ten billion gallons slamming through a rocky crack every six hours. I'm Maya, welcome to Polo—and this raw hydraulic power honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "slamming",
+     "type": "image",
+     "src": "images/ep20261220r335/saltstraumen_current_in_norw.jpg",
+     "caption": "Churning current",
+     "sub": "Strait crossing",
+     "move": "left"
+    },
+    {
+     "cue": "power",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ARCTIC NORWAY STRAIT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/salt_stommen_norway_from_sch.jpg",
+   "caption": "Historical illustration",
+   "sub": "Published 1837",
+   "move": "right",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "You are looking at Saltstraumen, just ten kilometers southeast of Bodø in northern Norway. Here, between the islands of Straumøya and Knaplundsøya, the ocean churns into giant funnels called maelstroms. Some reach ten meters across and plunge five meters straight down into the black water.",
+   "shots": [
+    {
+     "cue": "islands",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland"
+     ],
+     "highlight": [
+      "Finland"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BODØ REGION"
+    },
+    {
+     "cue": "plunge",
+     "type": "image",
+     "src": "images/ep20261220r335/saltstraumen_b_rvasstindene.jpg",
+     "caption": "Saltstraumen rapids",
+     "sub": "Nordland county",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/saltstraumbrua_02.jpg",
+   "caption": "Saltstraumen bridge",
+   "sub": "Highway 17",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "One source claims the water reaches speeds of forty kilometers per hour at peak flow. Standing on the modern bridge above, you can hear a low, rumbling roar rising from the depths. But how does ordinary sea water produce a force violent enough to tear boats apart?",
+   "shots": [
+    {
+     "cue": "bridge",
+     "type": "image",
+     "src": "images/ep20261220r335/saltstraumen_60_kirche_2019.jpg",
+     "caption": "Strait bridge view",
+     "sub": "Bodø municipality",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "roar",
+     "type": "info",
+     "kind": "compare",
+     "title": "Choke Point Scale",
+     "items": [
+      {
+       "label": "Strait Width",
+       "value": "150 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Volume / 6 hrs",
+       "value": "400M m³",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/the_earth_seen_from_apollo_1.jpg",
+   "caption": "Earth from space",
+   "sub": "Apollo 17",
+   "move": "left",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "The secret doesn't start in the channel at all. It begins hundreds of thousands of kilometers away, deep in space—and it locks this entire fjord into an unending six-hour duel.",
+   "shots": [
+    {
+     "cue": "space",
+     "type": "image",
+     "src": "images/ep20261220r335/solar_system.jpg",
+     "caption": "Planetary mechanics",
+     "sub": "NASA montage",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "duel",
+     "type": "map",
+     "focus": [
+      "Sweden"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTH ATLANTIC BASIN"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE COSMIC TUG",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/high_tide_sun_moon_same_side.jpg",
+   "caption": "Syzygy alignment",
+   "sub": "New Moon tide",
+   "move": "in",
+   "date": "LUNAR CYCLE",
+   "narration": "Every single day, ocean tides rise and fall because the Moon and Sun exert gravitational pull on our spinning planet. Because the Moon orbits Earth in the same direction Earth rotates, a complete tidal lunar day takes about twenty-four hours and fifty minutes.",
+   "shots": [
+    {
+     "cue": "rotates",
+     "type": "image",
+     "src": "images/ep20261220r335/tide_terms.jpg",
+     "caption": "Tidal terminology",
+     "sub": "Reference diagram",
+     "move": "left"
+    },
+    {
+     "cue": "minutes",
+     "type": "image",
+     "src": "images/ep20261220r335/high_tide_sun_moon_opposite.jpg",
+     "caption": "Full Moon alignment",
+     "sub": "Spring tide setup",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/low_tide_sun_moon_90_degrees.jpg",
+   "caption": "Quadrature alignment",
+   "sub": "Quarter Moon",
+   "move": "right",
+   "date": "LUNAR CYCLE",
+   "narration": "That cycle splits into two high waters and two low waters every day, known as a semi-diurnal tide. The main driver is called the M2 tidal constituent, repeating roughly every twelve hours and twenty-five minutes. Twice a month, the Earth, Moon, and Sun snap into a straight line.",
+   "shots": [
+    {
+     "cue": "repeating",
+     "type": "image",
+     "src": "images/ep20261220r335/low_tide_sun_moon_270_degree.jpg",
+     "caption": "Third quarter",
+     "sub": "Neap tide phase",
+     "move": "in"
+    },
+    {
+     "cue": "snap",
+     "type": "info",
+     "kind": "compare",
+     "title": "Tidal Cycle Drivers",
+     "items": [
+      {
+       "label": "M2 Period",
+       "value": "~12.4 hrs",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Lunar Day",
+       "value": "~24.8 hrs",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/atlantic_coast_at_low_tide_b.jpg",
+   "caption": "Coastal low tide",
+   "sub": "Open ocean basin",
+   "move": "out",
+   "date": "LUNAR CYCLE",
+   "narration": "When that line forms, solar gravity reinforces lunar gravity, unleashing maximum tidal range known as a spring tide. Seven days later, at quarter moon, their angles cancel out, creating milder neap tides. Out on the open coast, this rise and fall is calm and gradual.",
+   "shots": [
+    {
+     "cue": "spring",
+     "type": "image",
+     "src": "images/ep20261220r335/negative_low_tide_at_ocean_b.jpg",
+     "caption": "Extreme low tide",
+     "sub": "Pacific shoreline",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "gradual",
+     "type": "image",
+     "src": "images/ep20261220r335/intertide_zonation_at_kalalo.jpg",
+     "caption": "Intertidal zone",
+     "sub": "Exposed shelf",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/gorey_harbour_at_low_tide_jp.jpg",
+   "caption": "Harbour at low tide",
+   "sub": "Calm coastal drainage",
+   "move": "left",
+   "date": "LUNAR CYCLE",
+   "narration": "Beaches slowly submerge. Harbors quietly empty out and fill back up. But when that gigantic planetary wave rolls into northern Norway, it hits an unexpected geological trap that changes everything.",
+   "shots": [
+    {
+     "cue": "rolls",
+     "type": "image",
+     "src": "images/ep20261220r335/waves_in_pacifica_1.jpg",
+     "caption": "Incoming ocean surge",
+     "sub": "Tidal swelling",
+     "move": "out"
+    },
+    {
+     "cue": "trap",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COASTAL INLETS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TRAPPED SEA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Finland"
+   ],
+   "highlight": [
+    "Finland"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SKJERSTAD FJORD ENTRANCE",
+   "date": "HYDRODYNAMICS",
+   "narration": "Just outside lies the outer Saltfjorden, opening into the wide Atlantic. But tucked right behind the mountains sits the Skjerstad Fjord, a massive inland body of water. To fill this giant basin, the rising Atlantic tide has only one main entrance: a narrow corridor three kilometers long.",
+   "shots": [
+    {
+     "cue": "basin",
+     "type": "image",
+     "src": "images/ep20261220r335/saltstraumen_no_nb_digifoto.jpg",
+     "caption": "Saltstraumen narrows",
+     "sub": "Bodø district",
+     "move": "left"
+    },
+    {
+     "cue": "corridor",
+     "type": "image",
+     "src": "images/ep20261220r335/bangchuidao_island_jpg.jpg",
+     "caption": "Narrow sea pass",
+     "sub": "Rocky strait",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Water Level Imbalance",
+   "items": [
+    {
+     "label": "Height Gap",
+     "value": "Up to 1.0 m",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Strait Width",
+     "value": "150 m",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "HYDRODYNAMICS",
+   "narration": "Think about trying to fill a bathtub through a drinking straw. This slim waterway links outer Saltfjorden with the expansive Skjerstad Fjord, sparking a surge as tidal waters rush in to top it up. The result is wild: the sea level outside becomes up to one meter higher than the water inside.",
+   "shots": [
+    {
+     "cue": "large",
+     "type": "image",
+     "src": "images/ep20261220r335/saltstraumen.jpg",
+     "caption": "Swirling currents",
+     "sub": "Saltstraumen",
+     "move": "in"
+    },
+    {
+     "cue": "higher",
+     "type": "image",
+     "src": "images/ep20261220r335/saltstraumen_current_in_norw.jpg",
+     "caption": "Rushing surge",
+     "sub": "Tidal bottleneck",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/st_tte_ved_saltstraumen_nb_b.jpg",
+   "caption": "Monument at strait",
+   "sub": "Historic vantage",
+   "move": "out",
+   "old": true,
+   "date": "HYDRODYNAMICS",
+   "narration": "Gravity does what gravity must. That one-meter drop transforms the entire channel into a raging saltwater slide. Water accelerates dramatically, curling against the rocky submerged walls and spinning into fierce vortices ten meters wide. The Norwegian Pilot records detailed data on how this monster actually moves.",
+   "shots": [
+    {
+     "cue": "slide",
+     "type": "info",
+     "kind": "bars",
+     "title": "Pilot Current Speeds",
+     "sub": "knots (km/h)",
+     "items": [
+      {
+       "label": "Inflow max",
+       "value": 7.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Outflow max",
+       "value": 8.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Peak claim",
+       "value": 21.6,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "records",
+     "type": "image",
+     "src": "images/ep20261220r335/carta_marina.jpg",
+     "caption": "Carta Marina chart",
+     "sub": "Scandinavian waters",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/saltstraumbrua_02.jpg",
+   "caption": "Night on the strait",
+   "sub": "Tidal reversal",
+   "move": "left",
+   "date": "HYDRODYNAMICS",
+   "narration": "The greatest southbound rush happens about one and a quarter hours before high tide at Bodø, hitting roughly seven knots, or thirteen kilometers per hour. It stays above six knots for hours. But then, as high tide passes outside, the whole direction flips.",
+   "shots": [
+    {
+     "cue": "thirteen",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OUTER SALTFJORDEN"
+    },
+    {
+     "cue": "flips",
+     "type": "image",
+     "src": "images/ep20261220r335/salt_stommen_norway_from_sch.jpg",
+     "caption": "Engraving of vortex",
+     "sub": "Historical archive",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/saltstraumen_b_rvasstindene.jpg",
+   "caption": "Mountain backdrop",
+   "sub": "Skjerstad drainage",
+   "move": "in",
+   "date": "HYDRODYNAMICS",
+   "narration": "Now the fjord is full, while the outer ocean drops! About four and a half hours after high tide, water blasts back out toward the sea at over eight knots—more than fifteen kilometers per hour. And this brutal cycle repeats every single day. Yet, surprisingly, this maelstrom hasn't always been here.",
+   "shots": [
+    {
+     "cue": "blasts",
+     "type": "image",
+     "src": "images/ep20261220r335/saltstraumen_60_kirche_2019.jpg",
+     "caption": "Looking down the strait",
+     "sub": "Saltstraumen",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "here",
+     "type": "image",
+     "src": "images/ep20261220r335/saltstraumen_no_nb_digifoto.jpg",
+     "caption": "Historic channel view",
+     "sub": "Nordland",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE 10,000-YEAR TRAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/lenvik_museum_bjorelvnes_gis.jpg",
+   "caption": "Northern museum landscape",
+   "sub": "Arctic coast",
+   "move": "right",
+   "date": "GEOLOGICAL ORIGINS",
+   "narration": "Wait... it gets stranger. If you sailed through here four thousand years ago, you wouldn't find a raging maelstrom at all. Saltstraumen as we know it has only existed for about two to three thousand years. The reason? The very ground beneath northern Norway has been rising.",
+   "shots": [
+    {
+     "cue": "existed",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland"
+     ],
+     "highlight": [
+      "Finland"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FENNOSCANDIAN SHIELD"
+    },
+    {
+     "cue": "rising",
+     "type": "image",
+     "src": "images/ep20261220r335/st_tte_ved_saltstraumen_nb_b.jpg",
+     "caption": "Bedrock memorial",
+     "sub": "Saltstraumen shoreline",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden"
+   ],
+   "highlight": [
+    "Sweden"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLACIAL REBOUND ZONE",
+   "date": "GEOLOGICAL ORIGINS",
+   "narration": "During the last ice age, colossal glaciers crushed the Earth's crust down. When the heavy ice melted, the land slowly rebounded upward in a process called post-glacial rebound. As the seafloor rose, a wide, open sea passage steadily grew shallower and narrower.",
+   "shots": [
+    {
+     "cue": "rebounded",
+     "type": "image",
+     "src": "images/ep20261220r335/the_earth_seen_from_apollo_1.jpg",
+     "caption": "Global ice legacy",
+     "sub": "Crustal deformation",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "narrower",
+     "type": "image",
+     "src": "images/ep20261220r335/bangchuidao_island_jpg.jpg",
+     "caption": "Rocky constriction",
+     "sub": "Shallow channel",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/carta_marina.jpg",
+   "caption": "Carta Marina detail",
+   "sub": "Northern currents",
+   "move": "left",
+   "old": true,
+   "date": "GEOLOGICAL ORIGINS",
+   "narration": "Eventually, the gap shrank to just one hundred and fifty meters, choking the tidal flow and birthing the maelstrom. The name itself speaks of its power: straum means 'water flow', while ancient roots like salpt signify a ferocious, strong stream. But humans knew this place long before.",
+   "shots": [
+    {
+     "cue": "shrank",
+     "type": "info",
+     "kind": "compare",
+     "title": "Maelstrom Timeline",
+     "items": [
+      {
+       "label": "Hunter camp",
+       "value": "~10,000 yrs ago",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Current formed",
+       "value": "~2-3,000 yrs ago",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "humans",
+     "type": "image",
+     "src": "images/ep20261220r335/solar_system.jpg",
+     "caption": "Early coastal path",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Bodø area"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/lenvik_museum_bjorelvnes_gis.jpg",
+   "caption": "Coastal settlement region",
+   "sub": "Northern heritage",
+   "move": "in",
+   "date": "GEOLOGICAL ORIGINS",
+   "narration": "Archaeologists uncovered the remains of a ten-thousand-year-old hunter settlement right here on the rocks. It is the oldest known trace of human settlement in Bodø, and among the oldest ever found in Norway. Why would ancient people build camp on the edge of the ice beside lethal whirlpools?",
+   "shots": [
+    {
+     "cue": "hunter",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STONE AGE SITES"
+    },
+    {
+     "cue": "lethal",
+     "type": "image",
+     "src": "images/ep20261220r335/intertide_zonation_at_kalalo.jpg",
+     "caption": "Turbulent strait",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Ancient hunting ground"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MONSTERS IN THE DEEP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/waves_in_pacifica_1.jpg",
+   "caption": "Marine ecosystem",
+   "move": "out",
+   "sub": "Tidal feeding grounds",
+   "date": "NATURE & WILDLIFE",
+   "narration": "The exact same violent churn that makes Saltstraumen dangerous also turns it into an all-you-can-eat buffet. Millions of tons of churning water dredge up nutrients, pulling in massive schools of fish. Saithe, cod, wolffish, rose fish, and halibut gather here in staggering numbers.",
+   "shots": [
+    {
+     "cue": "buffet",
+     "type": "image",
+     "src": "images/ep20261220r335/negative_low_tide_at_ocean_b.jpg",
+     "caption": "Nutrient surge",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Fish habitat"
+    },
+    {
+     "cue": "numbers",
+     "type": "image",
+     "src": "images/ep20261220r335/gorey_harbour_at_low_tide_jp.jpg",
+     "caption": "Deepwater churn",
+     "move": "out",
+     "sub": "Marine bounty"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Saltstraumen Record Catch",
+   "sub": "coalfish weight",
+   "items": [
+    {
+     "label": "Kilograms",
+     "value": 22.7,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Pounds",
+     "value": 50.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "NATURE & WILDLIFE",
+   "narration": "The local specialty is coalfish. In fact, anglers from all over the world travel here to cast their lines from the rocky banks. The largest documented coalfish ever caught on a fishing rod came out of this exact whirlpool current: a monster weighing twenty-two point seven kilograms, or fifty pounds!",
+   "shots": [
+    {
+     "cue": "anglers",
+     "type": "image",
+     "src": "images/ep20261220r335/atlantic_coast_at_low_tide_b.jpg",
+     "caption": "Rocky banks",
+     "move": "out",
+     "sub": "Saltstraumen channel"
+    },
+    {
+     "cue": "monster",
+     "type": "image",
+     "src": "images/ep20261220r335/high_tide_sun_moon_same_side.jpg",
+     "caption": "Shoreline near Bodø",
+     "move": "out",
+     "sub": "Fishing grounds"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/low_tide_sun_moon_270_degree.jpg",
+   "caption": "Shoreline birds",
+   "move": "out",
+   "sub": "Coastal foraging",
+   "date": "NATURE & WILDLIFE",
+   "narration": "And it is not just humans braving the rapids. Sea birds flock to the churning surface to feast. But if most birds dive straight into a ten-meter vortex, the violent downward undertow pulls them under. Remarkably, one creature evolved to master this chaos.",
+   "shots": [
+    {
+     "cue": "undertow",
+     "type": "image",
+     "src": "images/ep20261220r335/high_tide_sun_moon_opposite.jpg",
+     "caption": "Whirlpool center",
+     "move": "out",
+     "sub": "Vortex suction"
+    },
+    {
+     "cue": "chaos",
+     "type": "image",
+     "src": "images/ep20261220r335/low_tide_sun_moon_90_degrees.jpg",
+     "caption": "Coastal flats",
+     "move": "out",
+     "sub": "Feeding grounds"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/tide_terms.jpg",
+   "caption": "Bridge across strait",
+   "move": "out",
+   "sub": "Overhead perspective",
+   "date": "NATURE & WILDLIFE",
+   "narration": "Eider ducks are the only birds capable of diving down into this powerful stream, ripping mussels right off the bedrock while surviving the underwater whirlpools. But what happens if you actually try to sail a boat across?",
+   "shots": [
+    {
+     "cue": "mussels",
+     "type": "image",
+     "src": "images/ep20261220r335/saltstraumen.jpg",
+     "caption": "Mussel-rich rocks",
+     "move": "left",
+     "sub": "Marine habitat"
+    },
+    {
+     "cue": "sail",
+     "type": "image",
+     "src": "images/ep20261220r335/solar_system.jpg",
+     "caption": "Boats near the eddy",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Historic depiction"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RIDING THE SLACK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/intertide_zonation_at_kalalo.jpg",
+   "caption": "Dangerous channel",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Saltstraumen",
+   "date": "THE SLACK WINDOW",
+   "narration": "For centuries, entering Saltstraumen at the wrong hour meant catastrophe. The maelstrom would catch wooden rudders, spin hulls out of control, and drag ships sideways. But every six hours, nature offers a fleeting truce called slack water.",
+   "shots": [
+    {
+     "cue": "catastrophe",
+     "type": "image",
+     "src": "images/ep20261220r335/waves_in_pacifica_1.jpg",
+     "caption": "Vortex pulling water",
+     "move": "left",
+     "sub": "1837 illustration"
+    },
+    {
+     "cue": "slack",
+     "type": "image",
+     "src": "images/ep20261220r335/saltstraumbrua_02.jpg",
+     "caption": "Slack water diagram",
+     "move": "left",
+     "sub": "Turn of the tide"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/the_earth_seen_from_apollo_1.jpg",
+   "caption": "Calm water window",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Saltstraumen view",
+   "date": "THE SLACK WINDOW",
+   "narration": "When the incoming high tide finally fills Skjerstad Fjord, the water levels on both sides level out. For a brief window, the current stops dead. The roaring funnels vanish. The strait turns glassy and completely navigable. Captains watch their tide tables down to the exact minute.",
+   "shots": [
+    {
+     "cue": "vanish",
+     "type": "image",
+     "src": "images/ep20261220r335/negative_low_tide_at_ocean_b.jpg",
+     "caption": "Quiet water passage",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Safe passage"
+    },
+    {
+     "cue": "minute",
+     "type": "image",
+     "src": "images/ep20261220r335/gorey_harbour_at_low_tide_jp.jpg",
+     "caption": "Bridge vantage",
+     "move": "left",
+     "sub": "Slack water"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/st_tte_ved_saltstraumen_nb_b.jpg",
+   "caption": "Vortices reforming",
+   "move": "left",
+   "sub": "Reversed current",
+   "date": "THE SLACK WINDOW",
+   "narration": "Linger too long, though, and the Atlantic tide outside starts ebbing. That one-meter cliff re-forms in reverse, and four hundred million cubic meters of water begin tearing through all over again. Strong winds or mountain runoff can even shift the exact timing, catching the careless off guard.",
+   "shots": [
+    {
+     "cue": "cliff",
+     "type": "info",
+     "kind": "compare",
+     "title": "Tidal Reversal",
+     "items": [
+      {
+       "label": "Inflow (South)",
+       "value": "~7 knots",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Outflow (North)",
+       "value": ">8 knots",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "guard",
+     "type": "image",
+     "src": "images/ep20261220r335/atlantic_coast_at_low_tide_b.jpg",
+     "caption": "Re-emerging maelstrom",
+     "move": "left",
+     "sub": "Strait rapids"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r335/bangchuidao_island_jpg.jpg",
+   "caption": "Sun, Moon, and Earth",
+   "move": "left",
+   "sub": "The driving engine",
+   "date": "THE SLACK WINDOW",
+   "narration": "So why does the world's strongest whirlpool spin every six hours? A powerful rush forms as the rising sea floods Skjerstad Fjord, squeezing through a passage measuring about 150 meters from side to side. Would you dare take a boat across during slack tide? Tell me in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "fjord",
+     "type": "image",
+     "src": "images/ep20261220r335/saltstraumen_no_nb_digifoto.jpg",
+     "caption": "The Saltstraumen strait",
+     "move": "left",
+     "sub": "Nordland, Norway"
+    },
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ARCTIC HIGHWAY 17"
+    }
+   ]
+  }
+ ]
+}

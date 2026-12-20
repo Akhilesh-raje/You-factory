@@ -1,0 +1,48 @@
+{
+ "title": "THE 1-METER CLIFF / OCEAN WATERFALL",
+ "shortTitle": [
+  "THE 1-METER CLIFF",
+  "OCEAN WATERFALL"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "The ocean outside this Norwegian strait actually becomes one meter higher than the fjord inside.",
+   "type": "photo",
+   "src": "images/ep20261220r335/saltstraumen_no_nb_digifoto.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r335/saltstraumbrua_02.jpg",
+   "caption": "Saltstraumen bottleneck",
+   "sub": "Strait width 150m",
+   "move": "left",
+   "narration": "The current is created when the tide tries to fill Skjerstad Fjord, and the height difference between the sea level and the fjord inside can be up to about 1 m.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r335/salt_stommen_norway_from_sch.jpg",
+   "caption": "Historic current view",
+   "sub": "Published 1837",
+   "move": "out",
+   "old": true,
+   "narration": "Gravity forces the ocean downward in a roaring surge that reverses direction twice every day.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Explore more on Polo",
+   "narration": "Discover how planetary tides create this hydraulic monster over on Polo.",
+   "shots": [],
+   "bg": "images/ep20261220r335/saltstraumen_b_rvasstindene.jpg"
+  }
+ ]
+}
