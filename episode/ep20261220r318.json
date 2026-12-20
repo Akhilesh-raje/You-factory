@@ -1,0 +1,1050 @@
+{
+ "title": "How Do Scientists Plan to BRING BACK the Woolly Mammoth?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/huia_buller.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "2026",
+   "narration": "A private biotechnology company in Texas is spending hundreds of millions of dollars to bring dead animals back to life. I'm Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "texas",
+     "type": "image",
+     "src": "images/ep20261220r318/200805231215_wollhaarmammut.jpg",
+     "caption": "Woolly mammoth skull",
+     "sub": "North Sea",
+     "move": "left"
+    },
+    {
+     "cue": "life",
+     "type": "image",
+     "src": "images/ep20261220r318/ice_age_fauna_of_northern_sp.jpg",
+     "caption": "Ice Age fauna",
+     "sub": "Pleistocene",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ARCTIC TUNDRA",
+   "date": "2026",
+   "narration": "Colossal Biosciences reached a staggering valuation of over twenty billion dollars. But their goal isn't just archiving old DNA. They want living, breathing hybrid animals walking across the Arctic tundra.",
+   "shots": [
+    {
+     "cue": "valuation",
+     "type": "info",
+     "kind": "compare",
+     "title": "Total Funding",
+     "items": [
+      {
+       "label": "Seed Round",
+       "value": "$15 Million",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Total Raised",
+       "value": "$435 Million",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "tundra",
+     "type": "image",
+     "src": "images/ep20261220r318/somnitelnaya_2_2014_08_19.jpg",
+     "caption": "Wrangel Island relicts",
+     "sub": "Chukchi Sea",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "REWRITING THE CODE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/cuvier_elephant_jaw.jpg",
+   "caption": "Elephant and mammoth jaw",
+   "sub": "Cuvier 1798",
+   "move": "out",
+   "old": true,
+   "date": "2015",
+   "narration": "How do you build a creature that hasn't walked the earth for thousands of years? You start with its closest living relative. For the woolly mammoth, that is the Asian elephant.",
+   "shots": [
+    {
+     "cue": "relative",
+     "type": "image",
+     "src": "images/ep20261220r318/elephants_by_the_water_75686.jpg",
+     "caption": "Asian elephants",
+     "sub": "Water dip",
+     "move": "right"
+    },
+    {
+     "cue": "elephant",
+     "type": "map",
+     "focus": [
+      "India",
+      "China"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ASIAN ELEPHANT RANGE"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "DNA Similarity",
+   "sub": "Percentage match",
+   "items": [
+    {
+     "label": "Mammoth vs Elephant",
+     "value": 99.6,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Human vs Chimpanzee",
+     "value": 98.8,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2015",
+   "narration": "The woolly mammoth and the Asian elephant share about ninety-nine percent of the same DNA. Harvard geneticist George Church realized something incredible. You only need to change a fraction of that code.",
+   "shots": [
+    {
+     "cue": "harvard",
+     "type": "image",
+     "src": "images/ep20261220r318/dodo_1_jpg.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "code",
+     "type": "image",
+     "src": "images/ep20261220r318/mammoth_wool.jpg",
+     "caption": "Mammoth hair strands",
+     "sub": "Vienna Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CRISPR TOOL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/adams_mammoth_vienna.jpg",
+   "caption": "Adams mammoth skeleton",
+   "sub": "Vienna Natural History Museum",
+   "move": "in",
+   "date": "2021",
+   "narration": "In two thousand and twelve, George Church helped pioneer the CRISPR-Cas9 gene editing tool. It acts like molecular scissors. It allows scientists to cut and paste specific pieces of genetic code.",
+   "shots": [
+    {
+     "cue": "pioneer",
+     "type": "image",
+     "src": "images/ep20261220r318/dima_the_woolly_mammoth_calf.jpg",
+     "caption": "Dima the mammoth calf",
+     "sub": "St. Petersburg",
+     "move": "left"
+    },
+    {
+     "cue": "scissors",
+     "type": "image",
+     "src": "images/ep20261220r318/lyuba_the_mummified_baby_mam.jpg",
+     "caption": "Lyuba mummified baby",
+     "sub": "Frozen specimen",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/woolly_mammoth_model_royal_b.jpg",
+   "caption": "Woolly mammoth model",
+   "sub": "Victoria, Canada",
+   "move": "right",
+   "old": true,
+   "date": "2021",
+   "narration": "Church's lab zeroed in on sixty crucial genes. These genes control things like a high-domed skull, thick layers of insulating fat, and five different types of shaggy hair to survive freezing temperatures.",
+   "shots": [
+    {
+     "cue": "genes",
+     "type": "image",
+     "src": "images/ep20261220r318/carved_19th_century_eskimo_m.jpg",
+     "caption": "Carved mammoth tusk",
+     "sub": "Yukon, Alaska",
+     "move": "in"
+    },
+    {
+     "cue": "temperatures",
+     "type": "image",
+     "src": "images/ep20261220r318/mammuthus_primigenius.jpg",
+     "caption": "Mammuthus primigenius",
+     "sub": "Illustration",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SURROGATES AND ARTIFICIAL WOMBS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/mammuthus_size_comparison.jpg",
+   "caption": "Mammoth size comparison",
+   "sub": "Species scale",
+   "move": "out",
+   "date": "2025",
+   "narration": "Once you edit the cell, how do you grow the animal? Colossal plans to use Asian and African elephants as surrogates. But they are also developing artificial elephant wombs lined with uterine tissue.",
+   "shots": [
+    {
+     "cue": "surrogates",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Kenya"
+     ],
+     "highlight": [
+      "Kenya"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AFRICAN ELEPHANT HABITAT"
+    },
+    {
+     "cue": "tissue",
+     "type": "image",
+     "src": "images/ep20261220r318/cross_sections_of_african_el.jpg",
+     "caption": "Tusk cross sections",
+     "sub": "Laboratory analysis",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/martha_last_passenger_pigeon.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "2025",
+   "narration": "They have set a bold target. The company states it wants to produce its first woolly mammoth hybrid calves by two thousand and twenty-eight. But not everyone in the scientific community agrees.",
+   "shots": [
+    {
+     "cue": "target",
+     "type": "image",
+     "src": "images/ep20261220r318/km_altsteinzeit_mammut.jpg",
+     "caption": "Paleolithic mammoth carving",
+     "sub": "Austria",
+     "move": "out"
+    },
+    {
+     "cue": "agrees",
+     "type": "image",
+     "src": "images/ep20261220r318/siegsdorfer_mammut.jpg",
+     "caption": "Siegsdorf mammoth",
+     "sub": "Fossil display",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DE-EXTINCTION DEBATE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/homotherium_cub_mummified_he.jpg",
+   "caption": "Frozen mummy head",
+   "sub": "Sakha Republic, Russia",
+   "move": "in",
+   "date": "2026",
+   "narration": "Critics have accused the company of exaggerating its claims and engaging in science by press conference. When Colossal announced the birth of gene-edited wolf pups, independent experts pushed back hard.",
+   "shots": [
+    {
+     "cue": "conference",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MELBOURNE LAB PARTNERSHIP"
+    },
+    {
+     "cue": "hard",
+     "type": "image",
+     "src": "images/ep20261220r318/pyrenean_ibex.jpg",
+     "caption": "Extinct Spanish Tur",
+     "sub": "Historical plate",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/quagga_hifi.jpg",
+   "caption": "Quagga at Regent's Park Zoo",
+   "sub": "London, 1870",
+   "move": "right",
+   "old": true,
+   "date": "2026",
+   "narration": "Specialists pointed out that editing a few genes in a living animal does not truly bring back an extinct species. Whether they succeed or not, the science of cloning has changed forever. What animal would you want to see brought back? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "forever",
+     "type": "image",
+     "src": "images/ep20261220r318/boltunov_mammoth.jpg",
+     "caption": "Adams mammoth restoration",
+     "sub": "Historical copy",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261220r318/27_deuxmamouthsgravureaudoig.jpg",
+     "caption": "Chauvet Cave mammoth engraving",
+     "sub": "Pont d'Arc",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PICKLED SKULL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TASMANIA",
+   "date": "2024",
+   "narration": "The mammoth gets the headlines. But Colossal's strangest project started with a jar. In twenty twenty-four, the company rebuilt the Tasmanian tiger's entire genetic code — about ninety-nine point nine percent accurate — from one skull. One skull, pickled for a hundred and ten years. It became the most complete ancient genome of any species known to date.",
+   "shots": [
+    {
+     "cue": "jar",
+     "type": "image",
+     "src": "images/ep20261220r318/musmaclearismit.jpg",
+     "caption": "Preserved extinct specimen",
+     "sub": "1887",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "skull",
+     "type": "image",
+     "src": "images/ep20261220r318/the_model_of_steller_s_sea_c.jpg",
+     "caption": "Extinct species reconstruction",
+     "sub": "Nagoya museum",
+     "move": "in"
+    },
+    {
+     "cue": "date",
+     "type": "image",
+     "src": "images/ep20261220r318/martha_last_passenger_pigeon.jpg",
+     "caption": "Martha, last passenger pigeon",
+     "sub": "1912",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/khar_nuur_altai.jpg",
+   "caption": "Remote wilderness",
+   "sub": "Khar Nuur, Altai",
+   "move": "out",
+   "date": "2024",
+   "narration": "Then it got stranger. Three months later, the company sequenced the thylacine's complete genome. It also built a prototype artificial uterus — and used it to grow single-cell marsupial embryos more than halfway through pregnancy. Why does that matter? A thylacine is a marsupial. Tech built for it could help other marsupial conservation too.",
+   "shots": [
+    {
+     "cue": "uterus",
+     "type": "info",
+     "kind": "compare",
+     "title": "Artificial Uterus",
+     "items": [
+      {
+       "label": "Embryos grown",
+       "value": "Halfway through pregnancy",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Live joey",
+       "value": "Not yet",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "marsupial",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RELEASE HABITAT"
+    },
+    {
+     "cue": "conservation",
+     "type": "image",
+     "src": "images/ep20261220r318/bufo_periglenes2_cropped.jpg",
+     "caption": "Golden toad, extinct",
+     "sub": "2010",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MELBOURNE LAB",
+   "date": "2024",
+   "narration": "In twenty twenty-five, Colossal and the University of Melbourne created vital stem cells for the thylacine. Their estimate? Back in the wild in as little as eight years. The plan: raise joeys in captivity, observe them, then release them into Tasmania. Colossal even opened its first lab outside the US — led by scientist Andrew Pask.",
+   "shots": [
+    {
+     "cue": "estimate",
+     "type": "info",
+     "kind": "compare",
+     "title": "Colossal Timelines",
+     "items": [
+      {
+       "label": "Thylacine to wild",
+       "value": "~8 years",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Mammoth calves",
+       "value": "By 2028",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "joeys",
+     "type": "image",
+     "src": "images/ep20261220r318/mammoth_house_replica_jpg.jpg",
+     "caption": "Replica shelter",
+     "sub": "Mammoth exhibit, Japan",
+     "move": "in"
+    },
+    {
+     "cue": "pask",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COLOSSAL AUSTRALIA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/dodo_1_jpg.jpg",
+   "caption": "Dodo reconstruction",
+   "sub": "Oxford museum",
+   "move": "out",
+   "fit": "contain",
+   "date": "2024",
+   "narration": "Birds are a different puzzle. For the dodo — extinct since the sixteen hundreds — Colossal formed a special genomics group led by chief scientist Beth Shapiro. The trick: pair dodo DNA with the Nicobar pigeon, the dodo's closest living relative, and grow chimeric chicks. Chicks that could carry dodo traits.",
+   "shots": [
+    {
+     "cue": "puzzle",
+     "type": "map",
+     "focus": [
+      "India",
+      "Thailand"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NICOBAR ISLANDS"
+    },
+    {
+     "cue": "relative",
+     "type": "image",
+     "src": "images/ep20261220r318/conuropsis_carolinensis_caro.jpg",
+     "caption": "Carolina parakeet, extinct",
+     "sub": "Field Museum",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "chicks",
+     "type": "image",
+     "src": "images/ep20261220r318/huia_buller.jpg",
+     "caption": "Huia, extinct New Zealand bird",
+     "sub": "Buller illustration",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "New Zealand"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MOA COUNTRY",
+   "date": "2024",
+   "narration": "Then came the moa, a giant extinct bird of New Zealand. In twenty twenty-five, Colossal announced a revival project with Peter Jackson, Canterbury Museum, and Ngāi Tahu. Local scientists called it unrealistic. One zoologist said it had, quote, 'nothing much to do with solving the global extinction crisis' — and more to do with fundraising coverage. Colossal rejected that.",
+   "shots": [
+    {
+     "cue": "moa",
+     "type": "image",
+     "src": "images/ep20261220r318/ivory_billedwoodpeckernhmlon.jpg",
+     "caption": "Ivory-billed woodpeckers",
+     "sub": "London museum",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "project",
+     "type": "image",
+     "src": "images/ep20261220r318/loewenmensch1.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "unrealistic",
+     "type": "image",
+     "src": "images/ep20261220r318/la_fuite_devant_le_mammouth.jpg",
+     "caption": "The flight before the mammoth",
+     "sub": "Painting",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/musmaclearismit.jpg",
+   "caption": "Rodent specimen study",
+   "sub": "1887",
+   "move": "out",
+   "old": true,
+   "date": "2024",
+   "narration": "And before the famous wolf pups, there were woolly mice. In March twenty twenty-five, Colossal revealed gene-edited mice with long, shaggy, tawny fur — mutations inspired by mammoths. Some experts shrugged. This, they said, was mouse genetics, not a breakthrough in de-extinction. But something bigger was coming.",
+   "shots": [
+    {
+     "cue": "mice",
+     "type": "info",
+     "kind": "compare",
+     "title": "Woolly Mouse",
+     "items": [
+      {
+       "label": "Mammoth traits",
+       "value": "Shaggy tawny fur",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Actual mammoth DNA",
+       "value": "Not needed",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "experts",
+     "type": "image",
+     "src": "images/ep20261220r318/molaire_de_mammouth_font_de.jpg",
+     "caption": "Mammoth molar fossil",
+     "sub": "Haute-Saône, France",
+     "move": "in"
+    },
+    {
+     "cue": "coming",
+     "type": "image",
+     "src": "images/ep20261220r318/spear_thrower_carved_as_a_ma.jpg",
+     "caption": "Spear thrower carved as mammoth",
+     "sub": "About 12,500 years old",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/a_berezovka_foly_v_lgye_mamu.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2024",
+   "narration": "In April twenty twenty-five, Colossal announced the birth of three pups: Romulus, Remus, and Khaleesi. The company called them dire wolves — animals extinct for over ten thousand years. The world's press went wild. So how do you make one?",
+   "shots": [
+    {
+     "cue": "pups",
+     "type": "image",
+     "src": "images/ep20261220r318/mammuthus_primigenius_fraasi.jpg",
+     "caption": "Ancient skeleton cast",
+     "sub": "Steinheim, Germany",
+     "move": "right"
+    },
+    {
+     "cue": "wolves",
+     "type": "image",
+     "src": "images/ep20261220r318/mammuthus_jeffersonii.jpg",
+     "caption": "Extinct Ice Age species",
+     "sub": "Museum specimen",
+     "move": "in"
+    },
+    {
+     "cue": "wild",
+     "type": "image",
+     "src": "images/ep20261220r318/ice_age_fauna_of_northern_sp.jpg",
+     "caption": "Ice Age fauna",
+     "sub": "Late Pleistocene",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TWENTY EDITS FROM A DIRE WOLF",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/homotherium_cub_mummified_he.jpg",
+   "caption": "Frozen ancient carnivore head",
+   "sub": "Sakha Republic, 2020",
+   "move": "out",
+   "date": "2025",
+   "narration": "Colossal's team read the dire wolf genome from two ancient remains: a thirteen-thousand-year-old tooth and a seventy-two-thousand-year-old ear bone. Then they took blood from ordinary gray wolves, rewrote fourteen genes in the cells, and made forty-five engineered embryos. Two surrogate hound mixes carried them. Here's the catch. No ancient dire wolf DNA was actually spliced in.",
+   "shots": [
+    {
+     "cue": "remains",
+     "type": "info",
+     "kind": "compare",
+     "title": "Ancient Samples",
+     "items": [
+      {
+       "label": "Tooth",
+       "value": "~13,000 years old",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Ear bone",
+       "value": "~72,000 years old",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "embryos",
+     "type": "info",
+     "kind": "bars",
+     "title": "The Dire Wolf Build",
+     "sub": "Count",
+     "items": [
+      {
+       "label": "Genes rewritten",
+       "value": 14.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Traits claimed",
+       "value": 20.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Engineered ova",
+       "value": 45.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "catch",
+     "type": "image",
+     "src": "images/ep20261220r318/a_berezovka_foly_v_lgye_mamu.jpg",
+     "caption": "Excavated ancient remains",
+     "sub": "Berezovka, 1901",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/quagga_hifi.jpg",
+   "caption": "The quagga, extinct",
+   "sub": "London, 1870",
+   "move": "out",
+   "old": true,
+   "date": "2025",
+   "narration": "So what are they, really? The pups are gray wolves with edited genes — edits chosen to give them dire wolf-looking traits. Independent experts were blunt. These animals, one said, are 'not a dire wolf under any definition of a species ever.'",
+   "shots": [
+    {
+     "cue": "really",
+     "type": "info",
+     "kind": "compare",
+     "title": "What Is It?",
+     "items": [
+      {
+       "label": "Dire wolf DNA inside",
+       "value": "None",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Edited gray wolf",
+       "value": "Yes",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "blunt",
+     "type": "image",
+     "src": "images/ep20261220r318/female_face_ivory_carving_do.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "definition",
+     "type": "image",
+     "src": "images/ep20261220r318/pyrenean_ibex.jpg",
+     "caption": "Extinct wild ox",
+     "sub": "1898 plate",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Switzerland"
+   ],
+   "highlight": [
+    "Switzerland"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IUCN VERDICT",
+   "date": "2025",
+   "narration": "The IUCN's canid specialists — the world's top wolf scientists — ruled the pups are neither dire wolves nor true proxies. Creating lookalikes, they said, doesn't change an extinct species' status, could even threaten living gray wolves, and 'will not restore ecosystem function.' Their verdict: the project 'does not contribute to conservation.'",
+   "shots": [
+    {
+     "cue": "specialists",
+     "type": "image",
+     "src": "images/ep20261220r318/elephants_by_the_water_75686.jpg",
+     "caption": "Living relatives matter",
+     "sub": "Elephants by water",
+     "move": "right"
+    },
+    {
+     "cue": "lookalikes",
+     "type": "info",
+     "kind": "compare",
+     "title": "IUCN Ruling",
+     "items": [
+      {
+       "label": "Dire wolves",
+       "value": "No",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Proxies for them",
+       "value": "Also no",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "conservation",
+     "type": "image",
+     "src": "images/ep20261220r318/ivory_billedwoodpeckernhmlon.jpg",
+     "caption": "Species still fighting",
+     "sub": "London museum",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/woolly_mammoth_model_royal_b.jpg",
+   "caption": "A model, not the animal",
+   "sub": "Victoria, Canada",
+   "move": "out",
+   "old": true,
+   "date": "2025",
+   "narration": "And here's the twist. Colossal's own chief scientist, Beth Shapiro, agreed in public. The pups are simply, quote, 'grey wolves with twenty edits.' She admitted it's impossible to bring back an organism identical to a species that used to be alive. Even the name 'dire wolves,' she said, is a colloquialism — not science.",
+   "shots": [
+    {
+     "cue": "agreed",
+     "type": "image",
+     "src": "images/ep20261220r318/boomerang_from_ob_azowa_cave.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "edits",
+     "type": "info",
+     "kind": "compare",
+     "title": "The Pups",
+     "items": [
+      {
+       "label": "Gray wolf genes",
+       "value": "~All",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Dire wolf genome",
+       "value": "Not used",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "colloquialism",
+     "type": "image",
+     "src": "images/ep20261220r318/female_face_ivory_carving_do.jpg",
+     "caption": "Ancient ivory face",
+     "sub": "Dolní Věstonice",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/cuvier_elephant_jaw.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "2025",
+   "narration": "Then came the hardest hit. In twenty twenty-six, The New York Times reported the male pups carried only about five edits — not twenty — and those came from known dog genetics, not the dire wolf genome. A reporting team also found a pup born with abnormal conditions, and another that died ten days after birth — none of it disclosed at the time. Colossal called the claims 'categorically false' — but refused a full genetic breakdown, calling it proprietary.",
+   "shots": [
+    {
+     "cue": "hit",
+     "type": "info",
+     "kind": "compare",
+     "title": "Gene Edits Claimed vs Reported",
+     "items": [
+      {
+       "label": "Colossal claim",
+       "value": "20 edits",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Times reporting",
+       "value": "About 5",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "disclosed",
+     "type": "image",
+     "src": "images/ep20261220r318/siegsdorfer_mammut.jpg",
+     "caption": "What remains uncovered",
+     "sub": "Siegsdorf fossil",
+     "move": "in"
+    },
+    {
+     "cue": "proprietary",
+     "type": "image",
+     "src": "images/ep20261220r318/mammoth_wool.jpg",
+     "caption": "Specimens keep secrets",
+     "sub": "Vienna museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/200805231215_wollhaarmammut.jpg",
+   "caption": "Not gone yet",
+   "move": "out",
+   "sub": "London museum",
+   "date": "2025",
+   "narration": "So here's the honest answer to this whole story. Nobody has brought an extinct species back — and Colossal's own scientists say an identical copy is impossible. But the tools built along the way are very real. First-ever stem cell lines for elephants. A vaccine effort for a herpesvirus that kills young Asian elephants. And a Biovault freezing tissue from the vaquita, the Sumatran rhino, the ivory-billed woodpecker — species that are not gone yet.",
+   "shots": [
+    {
+     "cue": "answer",
+     "type": "info",
+     "kind": "compare",
+     "title": "The Real Score",
+     "items": [
+      {
+       "label": "Extinct species revived",
+       "value": "Zero",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Endangered species helped",
+       "value": "Many",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "vaccine",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ASIAN ELEPHANT RANGE"
+    },
+    {
+     "cue": "biovault",
+     "type": "image",
+     "src": "images/ep20261220r318/conuropsis_carolinensis_caro.jpg",
+     "caption": "Lost colors, warning",
+     "sub": "Field Museum",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261220r318/lyuba_the_mummified_baby_mam.jpg",
+   "caption": "Lyuba, frozen baby mammoth",
+   "sub": "Specimen",
+   "move": "out",
+   "date": "2025",
+   "narration": "One spin-off even found a microbe, X-32, that can break down plastic in about twenty-two months — leaving only carbon dioxide, water, and biomass. That's the real legacy so far: not resurrection, but the sharpest genetic tools ever built, pointed at animals still alive. So here's my question for you: if a calf walks out of an artificial womb in twenty twenty-eight, is it a mammoth — or an elephant wearing a coat? Tell me in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "microbe",
+     "type": "info",
+     "kind": "compare",
+     "title": "",
+     "items": [
+      {
+       "label": "",
+       "value": "",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "",
+       "value": "",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
