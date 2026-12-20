@@ -1,0 +1,50 @@
+{
+ "title": "BUILT LIKE TANKS: / THE 1932 EMU WAR",
+ "shortTitle": [
+  "BUILT LIKE TANKS:",
+  "THE 1932 EMU WAR"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261220r320/dromaius_novaehollandiae_hea.jpg",
+   "caption": "Tough as tanks",
+   "sub": "Major Meredith's report",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Australian soldiers officially reported that wild emus could face machine guns with the invulnerability of tanks.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "48 km/h",
+   "label": "Emu top sprint speed",
+   "narration": "Major Meredith was stunned by their stamina. Emus sprinted at nearly fifty kilometres per hour, shook off bullets, and posted six-foot tall sentinel lookouts to warn each flock.",
+   "shots": [],
+   "bg": "images/ep20261220r320/sydney_au_darling_harbour_20.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO",
+   "narration": "Curious how an army lost to birds? Check out the full breakdown on Polo!",
+   "shots": [],
+   "bg": "images/ep20261220r320/tom_roberts_shearing_the_ram.jpg"
+  }
+ ]
+}
