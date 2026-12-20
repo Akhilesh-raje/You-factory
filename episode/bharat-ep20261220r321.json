@@ -1,0 +1,946 @@
+{
+ "title": "Minus 179 Degree Par JEEVAN? Shani Ke Chand Titan Ka Sach",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/titan_globe.jpg",
+   "caption": "Shani Ka Sabse Bada Chand",
+   "sub": "Cassini mosaic",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "हमारे सोलर सिस्टम में एक ऐसी जगह है जहाँ आसमान से पानी नहीं, बल्कि पेट्रोल जैसी लिक्विड मीथेन की बूंदें बरसती हैं! मैं हूँ मीरा, पोलो हिंदी में आपका स्वागत है... और इस फ्रीजिंग चाँद की सच्चाई ने मुझे सच में हैरान कर दिया। हम बात कर रहे हैं शनि के सबसे बड़े चाँद, टाइटन की।",
+   "shots": [
+    {
+     "cue": "बूंदें",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/saturn_global_view_from_cass.jpg",
+     "caption": "Shani Grah Aur Titan",
+     "sub": "Cassini spacecraft",
+     "move": "left"
+    },
+    {
+     "cue": "मुझे",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/earth_and_titan_to_scale_in.jpg",
+     "caption": "Earth Aur Titan Ka Size",
+     "sub": "Scale comparison",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Surface Liquid Presence",
+   "items": [
+    {
+     "label": "Earth",
+     "value": "Liquid Water",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Titan",
+     "value": "Liquid Hydrocarbons",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "सोचिए जहाँ का तापमान minus 179 degree Celsius रहता है, वहाँ भला जीवन का कोई निशान कैसे हो सकता है? पर सच ये है कि अर्थ के बाद पूरे सोलर सिस्टम में अगर कहीं सतह पर स्थिर लिक्विड मौजूद है, तो वो सिर्फ टाइटन है। पर सवाल ये है कि वहाँ आखिर बहता क्या है?",
+   "shots": [
+    {
+     "cue": "अर्थ",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/the_earth_seen_from_apollo_1.jpg",
+     "caption": "Blue Marble Earth",
+     "sub": "Apollo 17",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "सिर्फ",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/habitability_solar_system.jpg",
+     "caption": "Habitability Chart",
+     "sub": "Solar System bodies",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Diameter Comparison (km)",
+   "items": [
+    {
+     "label": "Mercury",
+     "value": "4,879 km",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Titan",
+     "value": "5,150 km",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "टाइटन आम चाँद जैसा बिल्कुल नहीं है। इसका डायमीटर मरकरी प्लेनेट से लगभग 6 percent बड़ा है, लेकिन इसका वज़न मरकरी से आधे से भी कम है क्योंकि ये भारी लोहे के बजाय ज़्यादातर बर्फ और चट्टानों से बना है। और सबसे बड़ा ट्विस्ट इसका आसमान है...",
+   "shots": [
+    {
+     "cue": "लेकिन",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/earth_moon.jpg",
+     "caption": "Earth's Moon",
+     "sub": "Apollo 8 view",
+     "move": "right"
+    },
+    {
+     "cue": "बजाय",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/solar_system_true_color.jpg",
+     "caption": "True Color Solar System",
+     "sub": "Planetary comparison",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Surface Atmospheric Pressure",
+   "items": [
+    {
+     "label": "Earth",
+     "value": "1.00 atm",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Titan",
+     "value": "1.45 atm",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "पूरे सोलर सिस्टम में टाइटन अकेला ऐसा चाँद है जिसका अपना बेहद डेंस एटमॉस्फियर है। यहाँ का सरफेस प्रेशर अर्थ से लगभग 1.45 गुना ज़्यादा है! यानी अगर आप वहाँ खड़े हों, तो हवा का दबाव आपको धरती के समुद्र के करीब 5 मीटर नीचे जैसा महसूस होगा।",
+   "shots": [
+    {
+     "cue": "सरफेस",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/titan_earth_polarclouds_2014.jpg",
+     "caption": "Titan Thick Atmosphere",
+     "sub": "NASA infrared",
+     "move": "out"
+    },
+    {
+     "cue": "दबाव",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/solar_system_orrery_outer_pl.jpg",
+     "caption": "Outer Planets Orbit",
+     "sub": "Orrery model",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PEHLI KHOJ AUR NARANGI SMOG",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/caspar_netscher_christiaan_h.jpg",
+   "caption": "Christiaan Huygens",
+   "sub": "Portrait 1671",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1655 - 1980",
+   "narration": "ये कहानी शुरू हुई साल 1655 में, जब डच एस्ट्रोनॉमर Christiaan Huygens ने अपने हाथ से बनाए टेलिस्कोप से शनि के इर्द-गिर्द घूमती एक चीज़ देखी। उन्होंने इसे 'Saturni Luna' नाम दिया, पर 1847 में John Herschel ने ग्रीक देवताओं के नाम पर इसे 'टाइटन' पुकारा।",
+   "shots": [
+    {
+     "cue": "herschel",
+     "type": "map",
+     "focus": [
+      "South Africa"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CAPE OBSERVATIONS"
+    },
+    {
+     "cue": "'टाइटन'",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/solar_system_pia00545.jpg",
+     "caption": "Planetary System",
+     "sub": "NASA montage",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco"
+   ],
+   "highlight": [
+    "Spain"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ASTRONOMER COMAS I SOLA",
+   "date": "1655 - 1980",
+   "narration": "सदियों तक ये सिर्फ एक बिंदु था। फिर 1903 में Josep Comas i Solà ने देखा कि टाइटन के किनारे बीच से ज़्यादा धुंधले दिखते हैं—जिसे लिम्ब डार्केनिंग कहते हैं। ये पहला सबूत था कि इस चाँद के पास एक मोटा एटमॉस्फियर है, जो इसके राज़ छुपाए बैठा था।",
+   "shots": [
+    {
+     "cue": "टाइटन",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/outer_solar_system.jpg",
+     "caption": "Outer Solar System",
+     "sub": "Orbit map",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "चाँद",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/jupiter_family.jpg",
+     "caption": "Jupiter and Moons",
+     "sub": "Voyager imagery",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/titan_globe.jpg",
+   "caption": "Orange Atmospheric Haze",
+   "sub": "Titan global view",
+   "move": "out",
+   "fit": "contain",
+   "date": "1655 - 1980",
+   "narration": "November 1980 में नासा का Voyager 1 इसके बेहद करीब से गुज़रा। सबको उम्मीद थी कि सतह दिखेगी, लेकिन कैमरे में सिर्फ एक मोटी, नारंगी रंग की धुंध आई। ये स्मॉग इतनी घनी थी कि इसने 200 किलोमीटर ऊपर तक पूरे चाँद को ढका हुआ था।",
+   "shots": [
+    {
+     "cue": "voyager",
+     "type": "map",
+     "focus": [
+      "Germany",
+      "Italy"
+     ],
+     "highlight": [
+      "Germany",
+      "United Kingdom"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EUROPEAN SCIENTISTS"
+    },
+    {
+     "cue": "धुंध",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/chaotic_clouds_of_jupiter.jpg",
+     "caption": "Gas Clouds in Space",
+     "sub": "NASA exploration",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Titan Lower Atmosphere (%)",
+   "sub": "percentage by volume",
+   "items": [
+    {
+     "label": "Nitrogen",
+     "value": 95.1,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Methane",
+     "value": 4.9,
+     "color": "#b83227"
+    },
+    {
+     "label": "Hydrogen & Others",
+     "value": 0.1,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1655 - 1980",
+   "narration": "Voyager के डेटा ने एक बड़ा खुलासा किया: टाइटन की हवा में 95 से 98 percent नाइट्रोजन है, बिल्कुल हमारी अर्थ की तरह! बाकी बची मीथेन गैस को सूरज की अल्ट्रावॉयलेट रोशनी तोड़कर कॉम्प्लेक्स ऑर्गेनिक केमिकल्स और नारंगी धुंध बना रही थी।",
+   "shots": [
+    {
+     "cue": "percent",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/methanimine_2d.jpg",
+     "caption": "Organic Molecules",
+     "sub": "Chemical structure",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "सूरज",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/solar_system.jpg",
+     "caption": "Solar System Exploration",
+     "sub": "JPL archive",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CASSINI KA RADAR AUR HUYGENS KI LANDING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/saturn_global_view_from_cass.jpg",
+   "caption": "Cassini Orbiting Saturn",
+   "sub": "Saturnian arrival 2004",
+   "move": "in",
+   "date": "2004 - 2005",
+   "narration": "इस पर्दे को हटाने के लिए साल 2004 में Cassini स्पेसक्राफ्ट शनि तक पहुँचा। इस बार उनके पास स्पेशल रडार और इन्फ्रारेड इंस्ट्रूमेंट्स थे, जो इस मोटी धुंध के पार देख सकते थे। और जो रडार ने दिखाया, उसने स्पेस साइंस की पूरी समझ ही बदल दी!",
+   "shots": [
+    {
+     "cue": "उनके",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Switzerland",
+      "Austria"
+     ],
+     "highlight": [
+      "Italy"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CASSINI RADAR TEAM"
+    },
+    {
+     "cue": "सकते",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/hubble_s_decade_long_views_o.jpg",
+     "caption": "Outer Planets Survey",
+     "sub": "Hubble observations",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/titan_earth_polarclouds_2014.jpg",
+   "caption": "Atmospheric Descent",
+   "sub": "Titan stratosphere",
+   "move": "right",
+   "date": "2004 - 2005",
+   "narration": "January 14, 2005 को Cassini ने अपने साथी 'Huygens' प्रोब को टाइटन के एटमॉस्फियर में छोड़ दिया। ये मानव इतिहास में अर्थ से सबसे दूर किसी सतह पर की गई लैंडिंग थी! जैसे ही Huygens बादलों से नीचे उतरा, उसने वो तस्वीरें भेजीं जो किसी ने सोची नहीं थीं।",
+   "shots": [
+    {
+     "cue": "huygens",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DEEP SPACE TRACKING"
+    },
+    {
+     "cue": "तस्वीरें",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/151990main_elec_dust_storm_l.jpg",
+     "caption": "Descent Surface Imaging",
+     "sub": "Planetary probe view",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/pia18417.jpg",
+   "caption": "Titan Surface and Interior",
+   "sub": "Artist rendering",
+   "move": "out",
+   "date": "2004 - 2005",
+   "narration": "नीचे पहाड़ियों से बहकर आती हुई काली नदियों के रास्ते दिख रहे थे, जो एक बड़े मैदान की तरफ जा रहे थे। जब Huygens उतरा, तो वहाँ बर्फ के गोल पत्थर बिखरे पड़े थे! ठीक वैसे ही पत्थर जैसे हमारी नदियों के बहाव से घिसकर गोल हो जाते हैं।",
+   "shots": [
+    {
+     "cue": "huygens",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/europa_volcanism.jpg",
+     "caption": "Icy Terrains in Space",
+     "sub": "Surface comparisons",
+     "move": "right"
+    },
+    {
+     "cue": "जैसे",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/earth_and_titan_to_scale_in.jpg",
+     "caption": "Earth and Titan Contrast",
+     "sub": "Planetary scale",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Measured Maximum Depths",
+   "items": [
+    {
+     "label": "Ligeia Mare",
+     "value": "~200 meters",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Ontario Lacus",
+     "value": "~90 meters",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2004 - 2005",
+   "narration": "वहाँ का तापमान इतना कम है कि पानी पत्थर जैसा सख्त हो चुका है, पर नदियों में लिक्विड मीथेन और इथेन बह रहा है! Cassini ने उत्तरी ध्रुव के पास विशाल समुद्रों की खोज की—जैसे Kraken Mare और Ligeia Mare, जो मीथेन से लबालब भरे थे।",
+   "shots": [
+    {
+     "cue": "kraken",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/methanimine_3d_balls.jpg",
+     "caption": "Hydrocarbon Molecules",
+     "sub": "3D chemical model",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "लबालब",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/solar_system_orrery_outer_pl.jpg",
+     "caption": "Outer Moon Systems",
+     "sub": "Orbital dynamic",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "METHANE KA CHAKRA AUR CHHUPA HUA SAMUNDA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Ligeia Mare Composition (%)",
+   "sub": "by volume",
+   "items": [
+    {
+     "label": "Methane (CH4)",
+     "value": 71.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Ethane (C2H6)",
+     "value": 12.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Dissolved N2",
+     "value": 17.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2006 - 2013",
+   "narration": "रडार डेटा से पता चला कि Ligeia Mare करीब 200 मीटर गहरा है और इसमें 71 percent लिक्विड मीथेन है। सोचिए, जैसे अर्थ पर वॉटर साइकिल चलता है, ठीक वैसा ही 'मीथेन साइकिल' टाइटन पर चल रहा है—बादल, बारिश और नदियाँ!",
+   "shots": [
+    {
+     "cue": "इसमें",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/the_earth_seen_from_apollo_1.jpg",
+     "caption": "Earth's Water Cycle",
+     "sub": "Apollo 17 archive",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "वैसा",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/methanimine_2d.jpg",
+     "caption": "Simple Organic Compound",
+     "sub": "Chemical bonding",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/pia18417.jpg",
+   "caption": "Titan Subsurface Structure",
+   "sub": "Ice crust and ocean",
+   "move": "right",
+   "date": "2006 - 2013",
+   "narration": "लेकिन यहाँ एक पहेली है। सूरज की रोशनी को 50 million साल के अंदर टाइटन की सारी मीथेन खत्म कर देनी चाहिए थी। तो फिर अरबों सालों बाद भी ये कहाँ से आ रही है? वैज्ञानिकों का मानना है कि ये इसके अंदरूनी हिस्से से बाहर निकल रही है।",
+   "shots": [
+    {
+     "cue": "मीथेन",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka",
+      "Maldives"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ISRO SPACE HORIZONS"
+    },
+    {
+     "cue": "वैज्ञानिकों",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/habitability_solar_system.jpg",
+     "caption": "Ocean Worlds in Solar System",
+     "sub": "Comparative habitability",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/europa_volcanism.jpg",
+   "caption": "Subsurface Ocean Activity",
+   "sub": "Cryovolcanic evidence",
+   "move": "out",
+   "date": "2006 - 2013",
+   "narration": "Cassini के ग्रैविटी ऑब्जर्वेशन्स बताते हैं कि टाइटन की बर्फीली सतह के नीचे एक विशाल सब-सरफेस ओशन मौजूद है! इस पानी में अमोनिया घुला है, जिसकी वजह से ये minus 97 degree Celsius जैसी कड़ाके की ठंड में भी जमने के बजाय लिक्विड रहता है।",
+   "shots": [
+    {
+     "cue": "सबसरफेस",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/methanimine_3d_balls.jpg",
+     "caption": "Nitrogen and Carbon Compounds",
+     "sub": "Molecular model",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "degree",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/03_outer_solar_sysyem_lofe03.jpg",
+     "caption": "Outer Solar System Worlds",
+     "sub": "Astrobiology study",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/pia19856_plutocharon_newhori.jpg",
+   "caption": "Geological Formations",
+   "sub": "Planetary peaks and craters",
+   "move": "left",
+   "date": "2006 - 2013",
+   "narration": "Doom Mons जैसे पहाड़ और Sotra Patera जैसी गहराइयाँ इशारा करती हैं कि यहाँ 'क्रायोवॉल्केनो' यानी बर्फीले ज्वालामुखी हो सकते हैं। और इसी बीच, September 2013 में Cassini ने एक ऐसा केमिकल ढूँढा जिसने सबको चौंका दिया—प्रोपीन गैस!",
+   "shots": [
+    {
+     "cue": "यहाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/crab_nebula.jpg",
+     "caption": "Cosmic Chemistry",
+     "sub": "Hubble imagery",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "cassini",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/solar_system_true_color.jpg",
+     "caption": "Chemical Diversity",
+     "sub": "Solar System bodies",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "JEEVAN KE ASLI TUKDE AUR DRAGONFLY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/tssm_project.jpg",
+   "caption": "Prebiotic Organic Chemistry",
+   "move": "in",
+   "sub": "Building blocks of life",
+   "date": "2013 - PRESENT",
+   "narration": "ये वही केमिकल है जो धरती पर प्लास्टिक बनाने के काम आता है, और पहली बार किसी दूसरे चाँद पर मिला था। इसके साथ ही वहाँ 'थोलिन्स' और कॉम्प्लेक्स हाइड्रोकार्बन्स भी मिले, जिन्हें वैज्ञानिकों ने जीवन की बुनियादी ईंटें यानी बिल्डिंग ब्लॉक्स माना है।",
+   "shots": [
+    {
+     "cue": "किसी",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/earth_moon.jpg",
+     "caption": "Earth System",
+     "sub": "Apollo perspective",
+     "move": "left"
+    },
+    {
+     "cue": "मिले",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/caspar_netscher_christiaan_h.jpg",
+     "caption": "Organic Molecules",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Prebiotic structures"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/solar_system.jpg",
+   "caption": "Conditions for Life",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Astrobiology research",
+   "date": "2013 - PRESENT",
+   "narration": "हैरानी की बात ये है कि July 2025 की एक नई स्टडी के मुताबिक, टाइटन के मीथेन समुद्रों में 'वेसिकल्स' यानी सेल जैसी झिल्लियाँ बन सकती हैं! यानी बिना पानी के भी वहाँ जीवन शुरू होने के शुरुआती संकेत मिल सकते हैं, जो एक बहुत बड़ी खोज है।",
+   "shots": [
+    {
+     "cue": "मीथेन",
+     "type": "map",
+     "focus": [
+      "Ireland"
+     ],
+     "highlight": [
+      "United Kingdom"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ASTROBIOLOGY LABS"
+    },
+    {
+     "cue": "वहाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/crab_nebula.jpg",
+     "caption": "Hydrocarbon Liquid Ocean",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Interior interaction"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/tssm_project.jpg",
+   "caption": "Future Titan Exploration",
+   "sub": "Mission architecture",
+   "move": "out",
+   "date": "2013 - PRESENT",
+   "narration": "इसी पहेली को सुलझाने के लिए नासा के भविष्य के मिशन तैयार हो रहे हैं। टाइटन का एटमॉस्फियर धरती से 4 गुना ज़्यादा घना है, जो उड़ने वाले प्रोब्स के लिए एकदम सही है। जब ये वहाँ पहुँचेंगे, तो वो इसकी ऑर्गेनिक केमिस्ट्री और मीथेन के रिज़र्व की गहराई से जाँच करेंगे।",
+   "shots": [
+    {
+     "cue": "धरती",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/jupiter_family.jpg",
+     "caption": "Targeting Titan",
+     "move": "out",
+     "sub": "Cassini flyby view"
+    },
+    {
+     "cue": "वहाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/solar_system_pia00545.jpg",
+     "caption": "Frontiers of Exploration",
+     "sub": "JPL montage",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/pia19856_plutocharon_newhori.jpg",
+   "caption": "Two Worlds with Liquids",
+   "move": "out",
+   "sub": "Earth and Titan",
+   "date": "2013 - PRESENT",
+   "narration": "टाइटन हमें सिखाता है कि जीवन के लिए सिर्फ पानी ही ज़रूरी नहीं है। एक फ्रीजिंग चाँद पर भी लिक्विड और कार्बन का ऐसा अनोखा तालमेल हो सकता है। क्या आपको लगता है कि टाइटन पर एलियन लाइफ मिल सकती है? कमेंट्स में ज़रूर बताएँ। मैं हूँ मीरा, ये था पोलो हिंदी—मिलते हैं अगले राज़ के साथ!",
+   "shots": [
+    {
+     "cue": "लिक्विड",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/chaotic_clouds_of_jupiter.jpg",
+     "caption": "Saturn and Distant Titan",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Cassini mosaic"
+    },
+    {
+     "cue": "सकती",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/outer_solar_system.jpg",
+     "caption": "The Endless Cosmos",
+     "move": "out",
+     "sub": "Planetary system"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RETILA MAIDAAN AUR BARFILI DHUNDH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/151990main_elec_dust_storm_l.jpg",
+   "caption": "Titan Ke Retile Maidaan",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Dune fields mapping",
+   "date": "GEOLOGICAL AGE",
+   "narration": "टाइटन के इक्वेटोरियल इलाकों में विशाल रेत के टीले हैं, जिन्हें 'सैंड सीज़' कहा जाता है। ये ड्यून्स 100 किलोमीटर से भी लंबी हो सकती हैं! पर ये रेत हमारी धरती जैसी सिलिकेट पत्थर की नहीं, बल्कि जमी हुई ऑर्गेनिक चीज़ों की है।",
+   "shots": [
+    {
+     "cue": "ड्यून्स",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Libya",
+      "Egypt"
+     ],
+     "highlight": [
+      "Algeria"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SAND DUNE SCALE"
+    },
+    {
+     "cue": "धरती",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/03_outer_solar_sysyem_lofe03.jpg",
+     "caption": "Organic Sand Particles",
+     "move": "out",
+     "sub": "Atmospheric sediment"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Dune Dimensions",
+   "sub": "meters/km",
+   "items": [
+    {
+     "label": "Dune Height",
+     "value": 130.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Dune Width (km)",
+     "value": 2.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "GEOLOGICAL AGE",
+   "narration": "ये रेत आसमान से गिरे ऑर्गेनिक पार्टिकल्स हैं, जो हवाओं के साथ उड़ते रहते हैं। हैरानी की बात ये है कि टाइटन पर इम्पैक्ट क्रेटर्स बहुत कम हैं, जिसका मतलब है कि इसकी सतह बहुत 'यंग' है और लगातार बदल रही है।",
+   "shots": [
+    {
+     "cue": "हैं।",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/hubble_s_decade_long_views_o.jpg",
+     "caption": "Wind Driven Processes",
+     "move": "out",
+     "sub": "Planetary winds"
+    },
+    {
+     "cue": "जिसका",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/earth_moon.jpg",
+     "caption": "Impact Crater Scarcity",
+     "move": "left",
+     "sub": "Young surface evidence"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/titan_globe.jpg",
+   "caption": "Active Surface Reshaping",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Cryovolcanic activity",
+   "date": "GEOLOGICAL AGE",
+   "narration": "इसकी सतह सिर्फ 100 million से 1 billion साल पुरानी है। मीथेन की बारिश और बर्फीले ज्वालामुखियों का बहाव पुराने गड्ढों को भर देता है, जिससे ये चाँद हमेशा जवान बना रहता है। लेकिन क्या हम कभी इन झीलों में तैर पाएंगे?",
+   "shots": [
+    {
+     "cue": "बर्फीले",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/caspar_netscher_christiaan_h.jpg",
+     "caption": "Methane Rainfall",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Titan weather"
+    },
+    {
+     "cue": "हमेशा",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/crab_nebula.jpg",
+     "caption": "Liquid Frontiers",
+     "move": "left",
+     "fit": "contain",
+     "sub": "JPL exploration"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AGLI MANZIL AUR TITAN KA SACH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/solar_system.jpg",
+   "caption": "Proposed Titan Explorer",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Balloon and lander concept",
+   "date": "FUTURE MISSIONS",
+   "narration": "भविष्य के लिए कई आइडियाज़ हैं, जैसे इन मीथेन समुद्रों में तैरने वाले लैंडर्स भेजना। रिसर्च बताती है कि यहाँ के बड़े समुद्र आपस में 'हाइड्रॉलिकली कनेक्टेड' हो सकते हैं, यानी वो एक-दूसरे से जुड़े हुए हैं और उनकी गहराई 200 मीटर तक हो सकती है!",
+   "shots": [
+    {
+     "cue": "बताती",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland"
+     ],
+     "highlight": [
+      "Norway"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LIGEIA MARE ANALOGY"
+    },
+    {
+     "cue": "एकदूसरे",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/jupiter_family.jpg",
+     "caption": "Exploring Giant Moons",
+     "move": "left",
+     "sub": "Hubble survey"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Earth vs Titan Cycles",
+   "items": [
+    {
+     "label": "Earth Cycle",
+     "value": "Water (H2O)",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Titan Cycle",
+     "value": "Methane (CH4)",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "FUTURE MISSIONS",
+   "narration": "तो टाइटन पर आखिर बहता क्या है? इसका जवाब है लिक्विड मीथेन और इथेन का एक पूरा चक्र। Minus 179 degree पर भी ये मून पूरे सोलर सिस्टम की सबसे 'Earth-like' जगह है, जहाँ आज भी नदियाँ और समंदर मौजूद हैं।",
+   "shots": [
+    {
+     "cue": "पूरा",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/tssm_project.jpg",
+     "caption": "The Water World",
+     "move": "left",
+     "sub": "Apollo 17"
+    },
+    {
+     "cue": "सबसे",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/the_earth_seen_from_apollo_1.jpg",
+     "caption": "Methane Seas",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Surface liquid"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261220r321/methanimine_3d_balls.jpg",
+   "caption": "The Future of Humanity",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Interplanetary reach",
+   "date": "FUTURE MISSIONS",
+   "narration": "क्या आपको लगता है कि इंसान कभी टाइटन पर अपनी कॉलोनी बसा पाएगा? कमेंट्स में बताएँ। मैं हूँ मीरा, और आप देख रहे थे पोलो हिंदी। सब्सक्राइब कीजिए पोलो हिंदी को हर रोज़ एक नयी कहानी के लिए।",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/pia18417.jpg",
+     "caption": "Two Worlds Compared",
+     "move": "left",
+     "sub": "Earth and Titan"
+    },
+    {
+     "cue": "हिंदी।",
+     "type": "image",
+     "src": "images/bharat-ep20261220r321/titan_earth_polarclouds_2014.jpg",
+     "caption": "Polo Hindi",
+     "move": "left",
+     "sub": "Explore the unknown"
+    }
+   ]
+  }
+ ]
+}

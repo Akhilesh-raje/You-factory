@@ -1,0 +1,42 @@
+{
+ "title": "TITAN PAR JEEVAN / CHEMICAL TUKDE?",
+ "shortTitle": [
+  "TITAN PAR JEEVAN",
+  "CHEMICAL TUKDE?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r321/methanimine_3d_balls.jpg",
+   "caption": "Prebiotic Chemistry",
+   "sub": "Cell precursors",
+   "move": "in",
+   "fit": "contain",
+   "narration": "July 2025 ki ek nayi NASA study ke mutabiq Titan ke hydrocarbon samundaron mein living cells ke precursors ban sakte hain!",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Cell Precursor Vesicles",
+   "narration": "Scientists ne dekha ki wahan cell jaise vesicles banne ke poore aasaar hain, jo jeevan ki buniyad hain.",
+   "shots": [],
+   "bg": "images/bharat-ep20261220r321/europa_volcanism.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r321/pia18417.jpg",
+   "caption": "Interior Ocean",
+   "sub": "Titan cross section",
+   "move": "out",
+   "narration": "Bina paani ke bhi organic jeevan panap sakta hai! Is hairan kar dene wali khoj ko Polo Hindi par samjhein.",
+   "shots": []
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "title": "EARTH SE BHI GHANI / HAWA KA CHAND",
+ "shortTitle": [
+  "EARTH SE BHI GHANI",
+  "HAWA KA CHAND"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r321/earth_and_titan_to_scale_in.jpg",
+   "caption": "Earth vs Titan",
+   "sub": "Atmosphere and size",
+   "move": "in",
+   "narration": "Poore Solar System mein Titan akela aisa moon hai jiska atmosphere Earth se bhi zyada dense hai!",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "1.45 atm",
+   "label": "Surface Pressure",
+   "narration": "Titan par satah ka dabav Earth se lagbhag 1.45 times zyada hai, jisme troposphere mein 95.1 percent nitrogen maujood hai.",
+   "shots": [],
+   "bg": "images/bharat-ep20261220r321/europa_volcanism.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r321/titan_earth_polarclouds_2014.jpg",
+   "caption": "Titan Dense Haze",
+   "sub": "Stratosphere",
+   "move": "out",
+   "narration": "Isi ghane parde ne sadiyon tak iske samundaron ko chupaye rakha. Aise hi raazon ke liye Polo Hindi dekhiye!",
+   "shots": []
+  }
+ ]
+}

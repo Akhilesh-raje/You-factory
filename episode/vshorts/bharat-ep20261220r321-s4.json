@@ -1,0 +1,43 @@
+{
+ "title": "TITAN PAR UDEGA / NASA KA DRONE",
+ "shortTitle": [
+  "TITAN PAR UDEGA",
+  "NASA KA DRONE"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r321/tssm_project.jpg",
+   "caption": "Dragonfly Project",
+   "sub": "Exploration drone",
+   "move": "in",
+   "narration": "July 2028 mein Dragonfly mission launch hone wala hai jo Titan par ek large drone ki tarah udegi.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "July 2028",
+   "label": "Mission Launch",
+   "narration": "Is Dragonfly drone mission ka maqsad Titan ke moti hawa mein ud kar prebiotic chemicals ki talaash karna hai.",
+   "shots": [],
+   "bg": "images/bharat-ep20261220r321/europa_volcanism.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r321/titan_globe.jpg",
+   "caption": "Destination Titan",
+   "sub": "Cassini flyby",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Mid-2030s mein Titan pahunch kar ye alien chemistry ke raaz kholega. Poori video Polo Hindi par live hai!",
+   "shots": []
+  }
+ ]
+}

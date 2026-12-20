@@ -1,0 +1,43 @@
+{
+ "title": "TITAN PAR METHANE / KI BAARISH AUR NADIYAN",
+ "shortTitle": [
+  "TITAN PAR METHANE",
+  "KI BAARISH AUR NADIYAN"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r321/titan_globe.jpg",
+   "caption": "Titan Atmosphere",
+   "sub": "Cassini view",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Shani ke chand Titan par badalon se paani nahi, balki liquid methane aur ethane barasti hai!",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "-179°C",
+   "label": "Surface Temperature",
+   "narration": "Minus 179 degree Celsius par wahan ka paani pathar ki tarah sakht barf ban jata hai, aur methane behti hai.",
+   "shots": [],
+   "bg": "images/bharat-ep20261220r321/europa_volcanism.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261220r321/saturn_global_view_from_cass.jpg",
+   "caption": "Saturn and Titan",
+   "sub": "Cassini",
+   "move": "out",
+   "narration": "Wahan Ligeia Mare jaise samundar hain jo 200 meter gehre hain. Poori kahani Polo Hindi par dekhein!",
+   "shots": []
+  }
+ ]
+}
