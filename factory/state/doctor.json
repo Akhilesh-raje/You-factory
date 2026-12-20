@@ -689,10 +689,10 @@
  },
  {
   "run": "50658114263",
-  "date": "2026-12-20 17:54",
+  "date": "2026-12-20 17:57",
   "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube upload failed, likely because the daily API quota (quotaExceeded) was reached while attempting to upload a long-form video and three shorts in a single run.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+  "kind": "needs_user",
+  "summary": "The YouTube and Google OAuth authorization token has expired or been revoked, causing upload and archive steps to fail immediately.",
+  "action": "opened an issue for you"
  }
 ]
