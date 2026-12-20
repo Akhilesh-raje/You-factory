@@ -603,8 +603,8 @@
   "run": "50584134600",
   "date": "2026-12-20 05:19",
   "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step failed due to a temporary network hiccup or service interruption during the API call, which caused the script to exit prematurely.",
-  "action": "re-ran the factory once"
+  "kind": "quota",
+  "summary": "The YouTube Data API daily upload quota has been exceeded. The factory attempted to upload a high volume of videos (over 15 episodes detected in the output logs), which surpasses the 10,000-unit daily limit.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
