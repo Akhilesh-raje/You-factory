@@ -614,5 +614,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step or the subsequent Google Drive archiving step failed with an exit code 1, which is typically caused by a temporary network timeout or API glitch when interacting with Google services.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50586984775",
+  "date": "2026-12-20 05:52",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The archive step encountered a temporary network timeout or API glitch while uploading to Google Drive. A re-run of the workflow should complete successfully.",
+  "action": "re-ran the factory once"
  }
 ]
