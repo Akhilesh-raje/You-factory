@@ -558,5 +558,13 @@
   "kind": "transient",
   "summary": "The pipeline encountered a temporary Wikimedia Commons API rate-limit error ('cirrussearch-too-busy-error') and intermittent LLM free-tier rate limits (HTTP 429 and JSON parsing issues), which caused text generation to fall short of the required word count.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50557410632",
+  "date": "2026-12-20 00:21",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step experienced a temporary network or infrastructure timeout while communicating with the YouTube Data API.",
+  "action": "re-ran the factory once"
  }
 ]
