@@ -1,0 +1,43 @@
+{
+ "title": "LOST 98% / OF ITS RANGE",
+ "shortTitle": [
+  "LOST 98%",
+  "OF ITS RANGE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261220r339/the_range_of_the_gharial.jpg",
+   "caption": "Historical range",
+   "sub": "",
+   "move": "in",
+   "narration": "Gharials once thrived across every major river from Pakistan to Myanmar.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "2%",
+   "label": "Remaining range",
+   "narration": "By 1976, its global range had decreased to only 2% of its historical range.",
+   "shots": [],
+   "bg": "images/ep20261220r339/riparian_ecosystem_on_the_ba.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r339/gharial_crocodiles_conservat.jpg",
+   "caption": "Breeding center",
+   "sub": "",
+   "move": "out",
+   "old": true,
+   "narration": "Today they survive in critical numbers only through captive-breeding programs.",
+   "shots": []
+  }
+ ]
+}

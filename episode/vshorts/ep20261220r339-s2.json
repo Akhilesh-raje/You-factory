@@ -1,0 +1,50 @@
+{
+ "title": "110 TEETH / MADE FOR FISH",
+ "shortTitle": [
+  "110 TEETH",
+  "MADE FOR FISH"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261220r339/gavial_skeleton.jpg",
+   "caption": "Articulated skeleton",
+   "sub": "",
+   "move": "in",
+   "narration": "The gharial has one hundred and ten sharp, interlocking teeth.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r339/gavialis_gangeticus.jpg",
+   "caption": "Narrow snout",
+   "sub": "",
+   "move": "left",
+   "narration": "Its extraordinarily long and narrow snout cuts through water with zero drag.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "RIVER HABITAT",
+   "narration": "It is the most aquatic of all living crocodilians.",
+   "shots": [],
+   "bg": "images/ep20261220r339/riparian_ecosystem_on_the_ba.jpg"
+  }
+ ]
+}

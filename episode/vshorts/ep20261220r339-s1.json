@@ -1,0 +1,42 @@
+{
+ "title": "THE POT ON / ITS NOSE",
+ "shortTitle": [
+  "THE POT ON",
+  "ITS NOSE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261220r339/gharial_at_kamatibaug.jpg",
+   "caption": "Ghara snout",
+   "sub": "",
+   "move": "in",
+   "narration": "Adult male gharials grow a hollow clay pot on their snout.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261220r339/gavialis_gangeticus_gharial.jpg",
+   "caption": "Nasal protuberance",
+   "sub": "",
+   "move": "left",
+   "narration": "It is called a ghara, and it turns the snout into an acoustic megaphone.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "75 m",
+   "label": "Sound travel distance",
+   "narration": "The male blows bubbles and buzzes to call mates across rushing rivers.",
+   "shots": [],
+   "bg": "images/ep20261220r339/riparian_ecosystem_on_the_ba.jpg"
+  }
+ ]
+}
