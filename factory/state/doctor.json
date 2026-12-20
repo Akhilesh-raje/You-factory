@@ -566,5 +566,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step experienced a temporary network or infrastructure timeout while communicating with the YouTube Data API.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50558801173",
+  "date": "2026-12-20 00:33",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step experienced a temporary network hiccup or API rate limit while attempting to upload the long-form video and its shorts, which typically resolves on a retry.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
