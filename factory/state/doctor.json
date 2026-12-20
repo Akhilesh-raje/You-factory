@@ -582,5 +582,13 @@
   "kind": "transient",
   "summary": "The YouTube upload script encountered a temporary network glitch or server error during execution, causing the upload and subsequent archive step to fail.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50571512281",
+  "date": "2026-12-20 02:52",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network hiccup or service timeout while communicating with the YouTube Data API. Re-running the workflow or waiting for the next scheduled run should resolve the issue.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
