@@ -710,5 +710,13 @@
   "kind": "quota",
   "summary": "The YouTube Data API daily quota (10,000 units) was likely exceeded. Since each upload costs 1,600 units and the logs show multiple videos being processed for both 'main' and 'bharat' channels on the same day, the limit was hit.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50698520781",
+  "date": "2026-12-21 00:19",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step or the subsequent Google Drive archival script encountered a temporary network issue or API timeout while communicating with Google services.",
+  "action": "re-ran the factory once"
  }
 ]
