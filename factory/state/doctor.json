@@ -1,13 +1,5 @@
 [
  {
-  "run": "49163523650",
-  "date": "2026-12-13 21:32",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated run failed because the free Gemini models and OpenRouter models repeatedly hit rate limits (HTTP 429) and quota exhaustion errors, resulting in zero valid YouTube Shorts generated.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "49233487694",
   "date": "2026-12-14 08:37",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The pipeline failed due to a combination of temporary upstream issues: Wikimedia Commons searches returned 'cirrussearch-too-busy-error' and free AI models experienced HTTP 503 and rate-limiting errors.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50902737876",
+  "date": "2026-12-21 21:51",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network hiccup or API timeout while transmitting episode 'ep20261221r387'. Retrying the workflow run should succeed.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
