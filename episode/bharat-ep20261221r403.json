@@ -1,0 +1,640 @@
+{
+ "title": "Zameen Ke Itne Niche Ye Mehal Jaise KUWE Kisne Banaye?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/chand_baori_abhaneri.jpg",
+   "caption": "Chand Baori stepwell",
+   "sub": "Abhaneri, Rajasthan",
+   "move": "in",
+   "date": "7TH TO 19TH CENTURY",
+   "narration": "ज़मीन से नीचे उतरते जाइए... और आपको महलों जैसे खंभे, नक्काशीदार दीवारें और अंत में ठंडा पानी मिलेगा। ये कोई महल नहीं, बल्कि भारत की प्राचीन बावलियाँ हैं। मैं हूँ मीरा, और आज Polo Hindi पर हम जान रहे हैं उस इंजीनियरिंग को जो रेगिस्तान के बीच पानी बचाती थी।",
+   "shots": [
+    {
+     "cue": "महलों",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WESTERN INDIA"
+    },
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/toorji_ka_jhalra_toorji_s_st.jpg",
+     "caption": "Toorji Ka Jhalra",
+     "sub": "Jodhpur",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/agrasen_ki_baoli_in_new_delh.jpg",
+   "caption": "Agrasen Ki Baoli",
+   "sub": "New Delhi",
+   "move": "right",
+   "fit": "contain",
+   "date": "7TH TO 19TH CENTURY",
+   "narration": "इनकी बनावट ऐसी है कि सूरज की तेज धूप ज़मीन के अंदर तक पहुँच ही नहीं पाती। जब बाहर का तापमान आसमान छू रहा हो, तो इन सीढ़ियों के पास ठंडक रहती है। लोग यहाँ सिर्फ पानी भरने नहीं आते थे, बल्कि गर्मियों में आराम करने भी बैठते थे।",
+   "shots": [
+    {
+     "cue": "धूप",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/3_step_stepwell.jpg",
+     "caption": "Panna Meena ka Kund",
+     "sub": "Amber, Rajasthan",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "प्राचीन काल और सम्राट अशोक",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/rani_ki_vav_02.jpg",
+   "caption": "Rani ki Vav",
+   "sub": "Patan, Gujarat",
+   "move": "left",
+   "date": "MAURYAN ERA",
+   "narration": "क्या यह तकनीक रातों-रात पैदा हुई थी? बिल्कुल नहीं। धौलाविरा के प्राचीन अवशेषों में भी सीढ़ियों वाले बड़े वाटर टैंक मिलते हैं। मोहनजो-दामो के ग्रेट बाथ में भी दोनों दिशाओं में सीढ़ियाँ बनी हुई थीं। यानी पानी को सहजने का यह हुनर सदियों पुराना है।",
+   "shots": [
+    {
+     "cue": "धौलाविरा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANOTHER SITE",
+     "era": 400,
+     "realm": "Gupta Empire",
+     "date": "400 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/rudabai_stepwell.jpg",
+   "caption": "Rudabai Stepwell",
+   "sub": "Adalaj, Gujarat",
+   "move": "right",
+   "date": "MAURYAN ERA",
+   "narration": "सम्राट अशोक के शिलालेखों में भी इसका जिक्र मिलता है। अशोक ने लिखवाया था कि यात्रियों की सुविधा के लिए मुख्य सड़कों पर हर आठ कोस यानी करीब 33.5 किलोमीटर पर कुएं और सीढ़ियां बनवाई गईं। लेकिन अशोक ने खुद यह भी माना कि यह उनसे पहले के राजाओं की भी स्थापित प्रथा थी।",
+   "shots": [
+    {
+     "cue": "करीब",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ROADS & WELLS",
+     "era": 100,
+     "realm": "Kushan Empire",
+     "date": "100 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "कैसे बनती थी एक बावली",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/dada_harir_stepwell_ahmedaba.jpg",
+   "caption": "Dada Harir Plan",
+   "sub": "Ahmedabad",
+   "move": "left",
+   "date": "MEDIEVAL ERA",
+   "narration": "इंजीनियरिंग का कमाल देखिए। बिल्डर ज़मीन में बहुत गहरे गड्ढे खोदते थे ताकि सालभर भूजल मिलता रहे। इन दीवारों पर पत्थरों के ब्लॉक बिना किसी सीमेंट या मोर्टार के जोड़े जाते थे। पानी तक पहुँचने के लिए लंबी सीढ़ियों का जाल बिछाया जाता था।",
+   "shots": [
+    {
+     "cue": "गड्ढे",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/bansilalpet_stepwell_11.jpg",
+     "caption": "Bansilalpet Stepwell",
+     "sub": "Hyderabad",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/multi_storey_stepwell.jpg",
+   "caption": "Multi-storey stepwell",
+   "sub": "Maharashtra",
+   "move": "right",
+   "fit": "contain",
+   "date": "MEDIEVAL ERA",
+   "narration": "संरचना दो हिस्सों में बंटी होती थी। पहला था एक लंबवत शाफ्ट जिससे रस्सी और बाल्टी से पानी खींचा जाता था। दूसरा हिस्सा था झुका हुआ सीढ़ीदार मार्ग, जो सीधे पानी के स्तर तक ले जाता था। कुछ बड़ी बावलियों में फारसी पहिये यानी पर्शियन व्हील भी लगाए गए, जिन्हें बैलों की मदद से चलाया जाता था।",
+   "shots": [
+    {
+     "cue": "शाफ्ट",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/amazing_huge_stepwell.jpg",
+     "caption": "Stepwell in Parbhani",
+     "sub": "Maharashtra",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "नाम और अलग-अलग क्षेत्र",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/baoli_ghaus_ali_shah_farrukh.jpg",
+   "caption": "Baoli Ghaus Ali Shah",
+   "sub": "Haryana",
+   "move": "left",
+   "date": "REGIONAL VARIATIONS",
+   "narration": "देश के अलग-अलग हिस्सों में इन्हें अलग नामों से पुकारा जाता है। हिंदी पट्टी में इन्हें बावड़ी, बावरी, बावरी, बाओली या बावली कहते हैं। गुजरात और मारवाड़ में इन्हें वाव या वावड़ी कहा जाता है।",
+   "shots": [
+    {
+     "cue": "बावड़ी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "REGIONAL NAMES",
+     "era": 1600,
+     "realm": "Safavid Empire",
+     "date": "1600 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/shravanabelagola2007_05.jpg",
+   "caption": "Shravanabelagola",
+   "sub": "Karnataka",
+   "move": "right",
+   "date": "REGIONAL VARIATIONS",
+   "narration": "कन्नड़ भाषी क्षेत्रों में इन्हें कल्याणी या पुष्करणी कहा जाता है। मराठी में इन्हें बारव कहते हैं और भोजपुरी में डिगीनार। नाम भले ही अलग हों, लेकिन सबका मकसद एक ही था—सूखे के समय पानी की एक-एक बूंद बचाना।",
+   "shots": [
+    {
+     "cue": "कल्याणी",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/candi_tikus.jpg",
+     "caption": "Candi Tikus",
+     "sub": "Java",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सांस्कृतिक और सामाजिक केंद्र",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/chandbaori.jpg",
+   "caption": "Chand Baori",
+   "sub": "Abhaneri",
+   "move": "left",
+   "date": "PEAK CONSTRUCTION",
+   "narration": "बावलियां सिर्फ पानी का स्रोत नहीं थीं। ये गाँव के सामाजिक जीवन का दिल थीं। यहाँ धार्मिक अनुष्ठान होते थे, त्यौहार मनाए जाते थे और लोग आपस में मिलते-जुलते थे। खासकर महिलाओं का इनसे गहरा नाता था क्योंकि पानी वही लाती थीं।",
+   "shots": [
+    {
+     "cue": "धार्मिक",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/northwestern_india_rajasthan.jpg",
+     "caption": "Rajput painting",
+     "sub": "Northwestern India",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/baoli_at_rohtas_fort.jpg",
+   "caption": "Baoli at Rohtas Fort",
+   "sub": "Pakistan",
+   "move": "right",
+   "date": "PEAK CONSTRUCTION",
+   "narration": "कई बावलियों के पास मंदिर बने हुए थे या उनके भीतर ही देवी-देवताओं की मूर्तियां स्थापित थीं। गुजरात से लेकर राजस्थान और दिल्ली तक, मुस्लिम शासनकाल में भी इनका निर्माण जारी रहा। मुगल बादशाहों ने इस संस्कृति को बढ़ावा दिया और इनके वास्तुशिल्प से प्रेरित होकर अपने बागों में फव्वारे और रिफ्लेक्टिंग पूल बनवाए।",
+   "shots": [
+    {
+     "cue": "मुगल",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India",
+      "Pakistan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MUGHAL ERA",
+     "era": 1600,
+     "realm": "Safavid Empire",
+     "date": "1600 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ब्रिटिश राज और आज का सच",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/modhera_sun_temple_and_reser.jpg",
+   "caption": "Modhera stepwell",
+   "sub": "Gujarat",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN REVIVAL",
+   "narration": "फिर आया ब्रिटिश राज। अंग्रेजों को बावलियों का पानी और उनकी साफ-सफाई रास नहीं आई। उन्हें लगा कि खुला पानी बीमारियों की वजह बन सकता है। उन्होंने इन पारंपरिक जल स्रोतों को बंद करके पाइप और पंप सिस्टम लगवा दिए।",
+   "shots": [
+    {
+     "cue": "अंग्रेजों",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/annals_and_antiquities_of_ra.jpg",
+     "caption": "Annals of Rajasthan",
+     "sub": "Historical text",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/aerial_view_of_chand_baori.jpg",
+   "caption": "Aerial view of Chand Baori",
+   "sub": "Rajasthan",
+   "move": "right",
+   "date": "MODERN REVIVAL",
+   "narration": "लेकिन आज, जब भारत के कई हिस्सों में पानी का गंभीर संकट खड़ा हो रहा है, तो पुरानी भूल सुधारी जा रही है। 2016 में शुरू हुए स्टेपवेल एटलस जैसे प्रोजेक्ट्स ने देश भर में हजारों बावलियों को मैप किया है। कई जगहों पर इन्हें फिर से साफ करके जीवित किया गया है।",
+   "shots": [
+    {
+     "cue": "संकट",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STEPWELL ATLAS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/chand_baori_with_clouds.jpg",
+   "caption": "Chand Baori clouds",
+   "sub": "Rajasthan",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN REVIVAL",
+   "narration": "तो अगली बार जब आप किसी प्राचीन बावलियों की सीढ़ियों को देखें, तो याद रखिए—यह सिर्फ पत्थर की नक्काशी नहीं, बल्कि सदियों पुरानी इंजीनियरिंग का जीता-जागता सबूत है। मैं हूँ मीरा, यह था Polo Hindi। क्या आपने कभी किसी बावलियों को करीब से देखा है? हमें कमेंट्स में जरूर बताइए। मिलते हैं अगली वीडियो में!",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/this_palace_is_a_fine_exampl.jpg",
+     "caption": "Rajput architecture",
+     "sub": "Palace",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "भूमिगत वास्तुकला के अजूबे",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/chand_baori_perspective_pano.jpg",
+   "caption": "Chand Baori panorama",
+   "sub": "Abhaneri",
+   "move": "right",
+   "date": "ARCHITECTURAL MARVEL",
+   "narration": "इन बावलियों की बनावट सिर्फ पानी बचाने के लिए नहीं थी, बल्कि यह अद्भुत वास्तुकला का नमूना भी थीं। राजस्थान के बूंदी शहर में चले जाइए। वहाँ अकेले साठ से ज्यादा बावलियां मौजूद हैं। रानी जी की बावरी इसका सबसे शानदार उदाहरण है।",
+   "shots": [
+    {
+     "cue": "बूंदी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BUNDI BAOLIS",
+     "era": 1700,
+     "realm": "Ottoman Empire",
+     "date": "1700 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/architectural_stone_grillwor.jpg",
+   "caption": "Stone grillwork",
+   "sub": "North India",
+   "move": "left",
+   "fit": "contain",
+   "date": "ARCHITECTURAL MARVEL",
+   "narration": "तीन मंजिला इस बावरी के खंभों पर की गई नक्काशी और मेहराब देखते ही बनते हैं। कारीगरों ने इंसानी शरीर के अनुपात को ध्यान में रखकर इनकी डिजाइन तैयार की थी। यही वजह है कि ये देखने में किसी भव्य मंदिर जैसी लगती हैं।",
+   "shots": [
+    {
+     "cue": "नक्काशी",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/chand_baori_03.jpg",
+     "caption": "Chand Baori details",
+     "sub": "Rajasthan",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/abaneri_chand_baori_pn_20131.jpg",
+   "caption": "Chand Baori north view",
+   "sub": "Rajasthan",
+   "move": "right",
+   "fit": "contain",
+   "date": "ARCHITECTURAL MARVEL",
+   "narration": "गुजरात के पाटन में स्थित रानी की वाव को देखिए। यूनेस्को वर्ल्ड हेरिटेज साइट यह बावली उल्टे मंदिर जैसी है, जो ज़मीन के भीतर सात मंजिलों तक नीचे उतरती है। इसकी दीवारों पर भगवान विष्णु के अवतारों और अप्सराओं की सैकड़ों मूर्तियां उकेरी गई हैं।",
+   "shots": [
+    {
+     "cue": "पाटन",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RANI KI VAV"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "पाकिस्तान और सीमा पार बावलियां",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/chand_baori_07.jpg",
+   "caption": "Chand Baori steps",
+   "sub": "Abhaneri",
+   "move": "left",
+   "date": "PAKISTAN AND BEYOND",
+   "narration": "क्या यह हुनर सिर्फ भारत तक सीमित था? बिल्कुल नहीं। पाकिस्तान के कई इलाकों में आज भी मुगल काल की बावलियां मौजूद हैं। खैरियान में बहार वाली बावली हो या झेलम के पास प्रसिद्ध रोहतास फोर्ट की बावली, इतिहास हर तरफ फैला है।",
+   "shots": [
+    {
+     "cue": "पाकिस्तान",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan"
+     ],
+     "highlight": [
+      "Pakistan"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CROSS BORDER",
+     "era": 1600,
+     "realm": "Safavid Empire",
+     "date": "1600 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/small_pond_on_the_west_branc.jpg",
+   "caption": "Pond branch",
+   "sub": "Historical site",
+   "move": "right",
+   "date": "PAKISTAN AND BEYOND",
+   "narration": "रोहतास किले की इस बावली में उतरने के लिए करीब तीन सौ सीढ़ियां बनाई गई हैं ताकि सिपाही और यात्री आसानी से पानी तक पहुँच सकें। बिना मसाले के जोड़े गए पत्थरों की मजबूती आज भी वैसी ही है जैसी सदियों पहले थी।",
+   "shots": [
+    {
+     "cue": "सीढ़ियां",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/baoli_at_rohtas_fort.jpg",
+     "caption": "Rohtas Fort baoli",
+     "sub": "Pakistan",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/bansilalpet_stepwell_11.jpg",
+   "caption": "Bansilalpet Stepwell",
+   "sub": "Hyderabad",
+   "move": "left",
+   "date": "PAKISTAN AND BEYOND",
+   "narration": "तो सवाल यह है कि क्या ये प्राचीन जल मंदिर फिर से हमारी प्यास बुझा सकते हैं? हैदराबाद के बंसीलालपेट स्टेपwell को ही देख लीजिए। कभी कचरे से भरा यह कुआँ हाल ही में पूरी तरह साफ किया गया और आज यह फिर से भूजल को रिचार्ज कर रहा है।",
+   "shots": [
+    {
+     "cue": "बंसीलालपेट",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "REVIVED WELLS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/chand_baori_step_well_at_abh.jpg",
+   "caption": "Chand Baori ASI monument",
+   "sub": "Abhaneri",
+   "move": "right",
+   "date": "PAKISTAN AND BEYOND",
+   "narration": "सैकड़ों साल पुरानी यह इंजीनियरिंग आज भी हमें सिखाती है कि प्रकृति के साथ तालमेल कैसे बिठाया जाता है। मैं हूँ मीरा, यह था Polo Hindi। क्या आपके शहर के आसपास भी कोई भूमीगत जल स्रोत है? हमें कमेंट्स में जरूर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/floor_plan_of_navalakha_temp.jpg",
+     "caption": "Navalakha floor plan",
+     "sub": "Gujarat",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "राजा और संतों की कहानियाँ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/jachchakibaori.jpg",
+   "caption": "Jaccha ki baori",
+   "sub": "Hindaun city",
+   "move": "left",
+   "date": "17TH CENTURY LEGENDS",
+   "narration": "इन बावलियों के साथ सिर्फ पानी की कहानी नहीं जुड़ी है, बल्कि इनके पीछे स्थानीय इतिहास और किंवदंतियाँ भी गहरी दबी हैं। राजस्थान के हिंडौन शहर में स्थित जच्चा की बावरी को ही देख लीजिए। यह इस इलाके का सबसे बड़ा प्राचीन ऐतिहासिक लैंडमार्क है।",
+   "shots": [
+    {
+     "cue": "हिंडौन",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAJASTHAN BAORIS",
+     "era": 1700,
+     "realm": "Manchu Empire",
+     "date": "1700 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/the_typical_rajput_architect.jpg",
+   "caption": "Rajput architecture",
+   "sub": "Rajasthan",
+   "move": "right",
+   "date": "17TH CENTURY LEGENDS",
+   "narration": "कहा जाता है कि इन संरचनाओं का निर्माण सिर्फ प्यास बुझाने के लिए नहीं, बल्कि राजाओं और सम्राटों द्वारा अपनी जनता के प्रति धर्म और कर्तव्य निभाने के लिए किया गया था। हर एक सीढ़ी और हर एक खंभे के पीछे एक पूरा समाज काम करता था।",
+   "shots": [
+    {
+     "cue": "कर्तव्य",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/agrasen_ki_baoli_in_new_delh.jpg",
+     "caption": "Chand Baori stepwell",
+     "sub": "Abhaneri",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "वास्तुकला का भविष्य और निष्कर्ष",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/multi_storey_stepwell.jpg",
+   "caption": "Multi-storey stepwell",
+   "sub": "Maharashtra",
+   "move": "left",
+   "fit": "contain",
+   "date": "THE WATER FUTURE",
+   "narration": "तो क्या इन पुरानी संरचनाओं से आज की पीढ़ियों को कोई सीख मिलती है? जवाब है, बिल्कुल। जब आधुनिक बोरवेल सूख जाते हैं और टैंकरों पर निर्भरता बढ़ती है, तब ये ज़मीन के अंदर छिपे पानी के विशाल भंडार हमारी आँखें खोलते हैं।",
+   "shots": [
+    {
+     "cue": "बोरवेल",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WATER RESERVES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r403/amazing_huge_stepwell.jpg",
+   "caption": "Parbhani stepwell",
+   "sub": "Maharashtra",
+   "move": "right",
+   "date": "THE WATER FUTURE",
+   "narration": "बिना सीमेंट के पत्थरों को जोड़कर सदियों तक भूकंप झेलने वाली यह तकनीक साबित करती है कि हमारे पूर्वज प्रकृति के सबसे बड़े इंजीनियर थे। क्या हमें अपनी पुरानी जल प्रणालियों को फिर से ज़िंदा करना चाहिए? हमें कमेंट्स में जरूर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "तकनीक",
+     "type": "image",
+     "src": "images/bharat-ep20261221r403/chand_baori_step_well_at_abh.jpg",
+     "caption": "Chand Baori monument",
+     "sub": "Abhaneri",
+     "move": "in"
+    }
+   ]
+  }
+ ]
+}
