@@ -32,7 +32,10 @@ for n, j in enumerate(todo, 1):
     for s in sents:
         ex, cfg = LIVE if (s.endswith(("?", "!")) or "..." in s or "…" in s) else CALM
         torch.manual_seed(zlib.crc32(s.encode()))
-        w = m.generate(s, language_id=j.get("lang", "hi"), audio_prompt_path=ref, exaggeration=ex, cfg_weight=cfg)
+        try:
+            w = m.generate(s, language_id=j.get("lang", "hi"), audio_prompt_path=ref, exaggeration=ex, cfg_weight=cfg)
+        except IndexError:
+            w = torch.zeros((1, int(m.sr * 0.5)), dtype=torch.float32)
         parts += [w.squeeze(0).numpy().astype("float32"), np.zeros(int(m.sr * 0.12), "float32")]
     wav = np.concatenate(parts[:-1]) if parts else np.zeros(1, "float32")
     sf.write(out / f"{j['key']}.wav", wav, m.sr)
