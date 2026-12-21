@@ -1,13 +1,5 @@
 [
  {
-  "run": "49122915549",
-  "date": "2026-12-13 15:03",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The video renderer failed because it could not find an image file named 'x.jpg' in the episode folder. This indicates that the episode metadata contains a malformed or placeholder image reference that was never actually generated or downloaded.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/21 - auto-merged and re-ran"
- },
- {
   "run": "49125205579",
   "date": "2026-12-13 15:26",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or API glitch while publishing the episode and shorts. A simple re-run of the workflow should complete the upload successfully.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50738224860",
+  "date": "2026-12-21 06:14",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The quality gate rejected the generated episode because the word count (221) fell below the required range (937-2392) due to multiple free LLM failures and Wikimedia search rate limits ('cirrussearch-too-busy-error') during the extension and repair rounds.",
+  "action": "re-ran the factory once"
  }
 ]
