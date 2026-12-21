@@ -1,13 +1,5 @@
 [
  {
-  "run": "49141836140",
-  "date": "2026-12-13 17:56",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The build failed because the quality check detected 93 missing images and malformed filenames like 'undefined.jpg'. This indicates a logic error in the script that generates the episode's visual cues and asset names.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/35 - auto-merged and re-ran"
- },
- {
   "run": "49143554128",
   "date": "2026-12-13 18:04",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The workflow failed because the free Gemini LLM endpoint returned a temporary HTTP 503 service unavailable error, and the fallback OpenRouter free models were temporarily rate-limited or unavailable.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50836613726",
+  "date": "2026-12-21 16:24",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "All available free-tier Gemini and OpenRouter LLMs failed due to 429 rate limits, HTTP 404 model deprecations, or quota exhaustion while attempting to find a topic.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
