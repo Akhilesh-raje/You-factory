@@ -1,0 +1,599 @@
+{
+ "title": "Nadi Ke Darwazewale Kachhue Ko Bachane Ki JUNG Kyun Chhidi Hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r373/indian_flap_shell_turtle.jpg",
+   "caption": "फ्लैपशेल कछुआ",
+   "sub": "Madras Crocodile Bank",
+   "move": "in",
+   "date": "1975-1995",
+   "narration": "सोचिए एक कछुआ जो डरते ही अपने पैरों पर खुद की त्वचा के फ्लैप बंद कर लेता है - जैसे घर के दरवाज़े। यही कछुआ आज उत्तर भारत की नदियों में अपनी जंग लड़ रहा है - और जंग छिड़ी है मिथकों से। मैं हूँ मीरा, आप देख रहे हैं Polo Hindi - और ये कहानी सच में अजीब है।",
+   "shots": [
+    {
+     "cue": "फ्लैप",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/lissemys_punctata_andersoni.jpg",
+     "caption": "उत्तरी फ्लैपशेल",
+     "sub": "Rajaji National Park, Uttarakhand",
+     "move": "left"
+    },
+    {
+     "cue": "दरवाज़े",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/indian_flapshell_turtle_with.jpg",
+     "caption": "खोल के नीचे",
+     "sub": "2017",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India",
+    "Bangladesh"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CITES 1975",
+   "date": "1975-1995",
+   "narration": "1975 में बांग्लादेश के कहने पर इसे CITES की Appendix I में डाला गया - विलुप्ति के सबसे ख़तरनाक दर्जे पर। फिर 1983 में समीक्षा में पता चला कि इस दर्जे का कोई सबूत ही नहीं। ये तो भारत का सबसे आम जलीय कछुआ निकला। विलुप्त प्रजातियों की लिस्ट से हटा दिया गया - लेकिन CITES पर दर्जा वहीं रहा, 1995 में Appendix II पर उतरा।",
+   "shots": [
+    {
+     "cue": "बांग्लादेश",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/lissemys_punctata_88503116.jpg",
+     "caption": "आम कछुआ",
+     "sub": "2020",
+     "move": "in"
+    },
+    {
+     "cue": "1995",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/indian_softshell_turtle_nils.jpg",
+     "caption": "नदी का कछुआ",
+     "sub": "Chambal, Madhya Pradesh",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r373/dogan_subplan100117_0331_ipb.jpg",
+   "caption": "नरम खोल वाला",
+   "sub": "juvenile, West Java",
+   "move": "out",
+   "date": "1975-1995",
+   "narration": "तो सवाल ये है - आम कछुआ संकट में क्यों है? जवाब शुरू होता है एक मिथक से। दक्षिण एशिया में माना जाता है कि कछुए का मांस और अंडे शक्तिवर्धक होते हैं। इसी मिथक पर तस्करी का पूरा बाज़ार खड़ा है। लेकिन इस कछुए के शरीर में छिपा है एक और राज़ - चलिए देखते हैं।",
+   "shots": [
+    {
+     "cue": "मिथक",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Nepal",
+      "Sri Lanka",
+      "Myanmar"
+     ],
+     "highlight": [
+      "India",
+      "Bangladesh"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "मिथक का बाज़ार"
+    },
+    {
+     "cue": "तस्करी",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/leith_s_softshell_turtle_nil.jpg",
+     "caption": "सॉफ्टशेल कछुआ",
+     "sub": "Kaveri River",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "नरम और सख़्त के बीच",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r373/indian_flap_shell_turtle.jpg",
+   "caption": "फ्लैप बंद",
+   "sub": "Madras Crocodile Bank",
+   "move": "left",
+   "date": "SPECIES TODAY",
+   "narration": "इसका नाम है इंडियन फ्लैपशेल टर्टल - फ्लैप मतलब दरवाज़े जैसे पर्दे। पेट की तरफ प्लास्ट्रॉन पर दो बड़े फ्लैप पिछले पैरों पर बंद हो जाते हैं, पूंछ पर एक छोटा। पैर अंदर खींचते ही ये फ्लैप उन्हें ढक लेते हैं। ये फ्लैप शिकारियों से कितनी रक्षा करते हैं - अब तक साफ़ नहीं। और सबसे बड़ी बात - ये नरम खोल वाले और सख़्त खोल वाले कछुओं के बीच की इवोल्यूशनरी कड़ी है।",
+   "shots": [
+    {
+     "cue": "प्लास्ट्रॉन",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/leaf_turtle_cyclemys_species.jpg",
+     "caption": "सख़्त खोल वाला",
+     "sub": "forest stream",
+     "move": "out"
+    },
+    {
+     "cue": "इवोल्यूशनरी",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/leith_s_softshell_turtle_nil.jpg",
+     "caption": "नरम खोल वाला",
+     "sub": "Kaveri River",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r373/indian_flapshell_turtle_with.jpg",
+   "caption": "मादा बड़ी",
+   "sub": "2017",
+   "move": "in",
+   "date": "SPECIES TODAY",
+   "narration": "आकार में नर छोटा - करीब 23 सेंटीमीटर तक। मादा बड़ी - 35 सेंटीमीटर तक। खोल यानी कैरापेस 240 से 370 मिलीमीटर तक लंबा। सिर बड़ा, नाक छोटी और मोटी, जबड़े चिकने, पंजे भारी। पूंछ दोनों में बहुत छोटी। ये कछुआ सर्वाहारी है - मेंढक, घोंघे, झींगे, पौधे, फल, बीज - सब खाता है।",
+   "shots": [
+    {
+     "cue": "मिलीमीटर",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/lissemys_punctata_88503116.jpg",
+     "caption": "खोल ऊपर से",
+     "sub": "2020",
+     "move": "left"
+    },
+    {
+     "cue": "सर्वाहारी",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/lissemys_punctata_andersoni.jpg",
+     "caption": "एंडरसोनी",
+     "sub": "Rajaji National Park",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Pakistan",
+    "India",
+    "Sri Lanka",
+    "Nepal",
+    "Bangladesh",
+    "Myanmar"
+   ],
+   "highlight": [
+    "India",
+    "Pakistan",
+    "Bangladesh",
+    "Nepal",
+    "Sri Lanka",
+    "Myanmar"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "फैलाव",
+   "date": "SPECIES TODAY",
+   "narration": "ये कछुआ पाकिस्तान से लेकर म्यांमार तक फैला है - भारत की झीलों और नदियों में आम। श्रीलंका, नेपाल, बांग्लादेश - सिंधु और गंगा के पानी में। म्यांमार में इरावदी और सालवीन नदियों तक। अंडमान-निकोबार में भी पहुँच गया है। उत्तर में एक अलग सबस्पीशीज़ है - एंडरसोनी - राजाजी नेशनल पार्क से लेकर नेपाल-पाकिस्तान तक।",
+   "shots": [
+    {
+     "cue": "म्यांमार",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/headwatersganges1.jpg",
+     "caption": "गंगा के उद्गम",
+     "sub": "Himalayan headwaters map",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "राजाजी",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/bhagirathi_river_at_gangotri.jpg",
+     "caption": "भागीरथी, गंगोत्री",
+     "sub": "Uttarakhand",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "राजस्थान तालाब",
+   "date": "SPECIES TODAY",
+   "narration": "लेकिन सबसे हैरान करने वाली जगह है राजस्थान के रेगिस्तानी तालाब। यहाँ हर साल सूखे की गर्मियों में सैकड़ों कछुए मारे जाते हैं। सूखा इनका दुश्मन है - लेकिन इनके पास एक जादू भी है, वो आगे आएगा। पहले देखिए इनका प्यार - सबसे अजीब कोर्टशिप।",
+   "shots": [
+    {
+     "cue": "सैकड़ों",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/gangesvalley_plain.jpg",
+     "caption": "गंगा का मैदान",
+     "sub": "old map",
+     "move": "right"
+    },
+    {
+     "cue": "प्यार",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/varanasiganga.jpg",
+     "caption": "जोड़ा",
+     "move": "in",
+     "sub": "2017"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "पंद्रह मिनट का प्यार",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r373/florican_1781.jpg",
+   "caption": "कोर्टशिप",
+   "move": "in",
+   "fit": "contain",
+   "sub": "2017",
+   "date": "MONSOON",
+   "narration": "मादा 2-3 साल की उम्र में प्रजनन के लिए तैयार। नर शुरू करता है - अपनी गर्दन और पैर फैलाकर मादा के खोल को सहलाता है। अगर मादा मान जाए तो दोनों सिर हिलाते हैं - ऊपर-नीचे, तीन-चार बार। फिर मादा तल पर बैठती है और नर ऊपर चढ़ता है। अंत में नर पकड़ छोड़कर उल्टी दिशा में घूम जाता है - और दोनों 15 मिनट तक जुड़े रहते हैं। इस दौरान मादा नर को घसीटते हुए घुमा सकती है!",
+   "shots": [
+    {
+     "cue": "सहलाता",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/kumbh_mela2001_jpg.jpg",
+     "caption": "नर और मादा",
+     "move": "in",
+     "sub": "2020"
+    },
+    {
+     "cue": "घसीटते",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/dogan_subplan100117_0331_ipb.jpg",
+     "caption": "नरम खोल",
+     "sub": "juvenile",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "मॉनसून घोंसले",
+   "date": "MONSOON",
+   "narration": "अंडे देने का मौसम इलाके के हिसाब से बदलता है - आमतौर पर देर से गर्मी से मॉनसून तक, यानी जून से नवंबर। दलदली जगहें, धूप वाली मिट्टी - वहीं अंडे गड़े जाते हैं। एक साल में दो-तीन बार अंडे, हर बार 2 से 16 अंडे। मिट्टी में दबे अंडे सुरक्षित रहते हैं - लेकिन बड़े कछुओं पर जो गुज़र रही है, वो अंडों से भी ख़तरनाक है।",
+   "shots": [
+    {
+     "cue": "मॉनसून",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/lower_ganges_in_lakshmipur_b.jpg",
+     "caption": "पद्मा नदी",
+     "sub": "Bangladesh",
+     "move": "left"
+    },
+    {
+     "cue": "16",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/hardinge_bridge_bangladesh_4.jpg",
+     "caption": "अंडे देने वाली",
+     "move": "in",
+     "sub": "Rajaji National Park"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "मांस का मिथक",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India",
+    "Bangladesh"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "मांस का बाज़ार",
+   "date": "1980S-2020S",
+   "narration": "दक्षिण एशिया के कई इलाकों में कछुए और उनके अंडे प्रोटीन का ज़रिया माने जाते हैं। और एक आम मिथक - कछुए का मांस और अंडे शक्तिवर्धक होते हैं। बांग्लादेश और भारत में ये कछुआ औरों से बड़ा है - मांस ज़्यादा। नतीजा - मांस की कीमत बढ़ी, और संरक्षण की कोशिशों ने कीमत और ऊपर चढ़ा दी। ज़्यादा कीमत मतलब ज़्यादा तस्करी - अंतरराष्ट्रीय स्तर पर भी।",
+   "shots": [
+    {
+     "cue": "शक्तिवर्धक",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/hardinge_bridge_bangladesh_4.jpg",
+     "caption": "हार्डिंग ब्रिज",
+     "sub": "Bangladesh, 2007",
+     "move": "in"
+    },
+    {
+     "cue": "कीमत",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/devprayag_confluence_of_bhag.jpg",
+     "caption": "मांस वाला",
+     "move": "in",
+     "sub": "Madras Crocodile Bank"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r373/indian_softshell_turtle_nils.jpg",
+   "caption": "चंबल का कछुआ",
+   "sub": "Madhya Pradesh",
+   "move": "out",
+   "date": "1980S-2020S",
+   "narration": "और खोल का मिथक तो और गहरा है। माना जाता है कि खोल का चूरा पारंपरिक दवा बनता है - पाउडर मिलाकर। साइंस कहता है - कोई सबूत नहीं, कोई असर साबित नहीं। फिर भी ये मिथक तस्करों के लिए वरदान है - इसी से वो कछुओं को बेच पाते हैं। मिथक न मारे, तो मारते हैं बांध और गंदगी।",
+   "shots": [
+    {
+     "cue": "चूरा",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/gangaterracottaahichchhatra.jpg",
+     "caption": "गंगा देवी",
+     "sub": "terracotta, Ahichchhatra",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "तस्करों",
+     "type": "map",
+     "focus": [
+      "India",
+      "Bangladesh",
+      "Nepal"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "तस्करी रूट"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "नदी पर कब्ज़ा",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r373/headworks_ganges_canal_harid.jpg",
+   "caption": "गंगा नहर, हरिद्वार",
+   "sub": "1860",
+   "move": "left",
+   "old": true,
+   "date": "MODERN",
+   "narration": "कछुए का घर है नदियों का उथला, शांत पानी - जहाँ रेत या कीचड़ हो, वहाँ गड़ता है। बांध और बैराज बनने से पानी का बहाव बदला, किनारों पर खेती फैली, गंदगी बढ़ी। ये तीनों इस कछुए के लिए सीधा ख़तरा हैं। 1854 में बनी गंगा नहर 500 मील से ज़्यादा लंबी थी - पानी मोड़ने का पहला बड़ा हस्तक्षेप।",
+   "shots": [
+    {
+     "cue": "बैराज",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/devprayag_confluence_of_bhag.jpg",
+     "caption": "देवप्रयाग संगम",
+     "sub": "गंगा का जन्म",
+     "move": "out"
+    },
+    {
+     "cue": "ख़तरा",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/gangesvalley_plain.jpg",
+     "caption": "गंगा का मैदान",
+     "sub": "old map",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r373/varanasiganga.jpg",
+   "caption": "वाराणसी में गंगा",
+   "sub": "2005",
+   "move": "in",
+   "date": "MODERN",
+   "narration": "ये कछुआ जिस गंगा में तैरता है, वो करीब 2,525 किमी लंबी है - उत्तराखंड के हिमालय से बंगाल की खाड़ी तक। इसका बेसिन ग्यारह राज्यों में फैला है - पंजाब, हरियाणा से लेकर पश्चिम बंगाल तक। वाराणसी के पास मानव मल से फेकल कोलिफॉर्म बैक्टीरिया सरकारी लिमिट से 100 गुना ज़्यादा है। गंगा एक्शन प्लान को नाकाम माना गया - भ्रष्टाचार, लापरवाही, ख़राब प्लानिंग, धार्मिक अधिकारियों का साथ न मिलना।",
+   "shots": [
+    {
+     "cue": "कोलिफॉर्म",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/kumbh_mela2001_jpg.jpg",
+     "caption": "कुंभ मेला",
+     "sub": "2001",
+     "move": "left"
+    },
+    {
+     "cue": "एक्शन",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/gangadhara.jpg",
+     "caption": "गंगाधारा",
+     "sub": "Guler painting",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r373/gavialis_gangeticus_zoo_prah.jpg",
+   "caption": "घड़ियाल",
+   "sub": "zoo Praha",
+   "move": "right",
+   "date": "MODERN",
+   "narration": "गंगा में करीब 140 मछलियाँ और 90 उभयचर हैं - और घड़ियाल और दक्षिण एशियाई नदी डॉल्फिन जैसे गंभीर रूप से संकटग्रस्त जीव भी। ये कछुआ उसी नदी का हिस्सा है। और देखिए उल्टा - ये कछुआ खुद नदी साफ़ करता है - घोंघे, कीड़े और मरे जानवरों के टुकड़े खाकर प्रदूषण घटाता है। जो नदी को साफ़ करता है, वही मारा जा रहा है।",
+   "shots": [
+    {
+     "cue": "डॉल्फिन",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/ganges_brahmaputra_meghna_ba.jpg",
+     "caption": "गंगा-ब्रह्मपुत्र-मेघना",
+     "sub": "drainage basins map",
+     "move": "in"
+    },
+    {
+     "cue": "प्रदूषण",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/goddessgangaintribhangawithr.jpg",
+     "caption": "खोल के फ्लैप",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Rajaji National Park"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India",
+    "Bangladesh"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "फरक्का बैराज",
+   "date": "MODERN",
+   "narration": "1975 में फरक्का बैराज बना - कोलकाता बंदरगाह को गाद से बचाने के लिए। बांग्लादेश में पानी की कमी और खारापन की चिंता बढ़ी। 1996 में हुआ गंगा जल बंटवारा संधि - 30 साल का इंतज़ाम। पर मार्च 1997 में बांग्लादेश में गंगा का बहाव सबसे निचले स्तर पर आ गया - 180 क्यूबिक मीटर प्रति सेकंड। नदी पर इंसान का कब्ज़ा बढ़ता गया - और कछुए का घर सिकुड़ता गया।",
+   "shots": [
+    {
+     "cue": "खारापन",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/lower_ganges_in_lakshmipur_b.jpg",
+     "caption": "पद्मा नदी",
+     "sub": "Bangladesh",
+     "move": "right"
+    },
+    {
+     "cue": "1997",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/shiva_bearing_the_descent_of.jpg",
+     "caption": "हार्डिंग ब्रिज",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Bangladesh"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सूखे का जादू",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "160 दिन सूखा",
+   "date": "MODERN",
+   "narration": "अब वो जादू। सूखे में ये कछुआ गड़ता है और पानी वाले गड्ढे से गड्ढे चलता है। पैर ढकने वाले फ्लैप ही सूखे में काम आते हैं - नमी बचाते हैं। कई कछुए मर जाते हैं, लेकिन कुछ 160 दिन तक ज़िंदा बचे रहने की रिपोर्ट है - एस्टिवेशन, यानी सूखे की नींद। इतना जादू होने पर भी राजस्थान के तालाबों में हर सूखे में सैकड़ों मरते हैं।",
+   "shots": [
+    {
+     "cue": "गड्ढे",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/green_turtle_lakshadweep.jpg",
+     "caption": "संगम",
+     "move": "in",
+     "sub": "Devprayag"
+    },
+    {
+     "cue": "एस्टिवेशन",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/green_turtle_kadmat.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Pakistan",
+    "Bangladesh",
+    "Nepal"
+   ],
+   "highlight": [
+    "India",
+    "Bangladesh"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "जंग का मैदान",
+   "date": "MODERN",
+   "narration": "तो जवाब साफ़ है - ये कछुआ आम है, पर जंग छिड़ी है मिथकों से - मांस और खोल का काला बाज़ार। बांध, खेती और गंदगी ने उसका घर सिकोड़ा। राजस्थान के तालाबों में हर सूखे में सैकड़ों मरते हैं। और उल्टा ये कछुआ नदी को साफ़ रखता है - इसीलिए इसे बचाने की जंग असल में हमारे पानी की जंग है। आपकी नदी में कछुआ दिखा है कभी? कमेंट में बताइए। मैं हूँ मीरा, ये था Polo Hindi - रोज़ नई कहानी के लिए सब्सक्राइब करें, मिलते हैं अगली कहानी में।",
+   "shots": [
+    {
+     "cue": "काला",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/turtle_herbivory_lakshadweep.jpg",
+     "caption": "बचाओ जंग",
+     "move": "in",
+     "sub": "Madras Crocodile Bank"
+    },
+    {
+     "cue": "सब्सक्राइब",
+     "type": "image",
+     "src": "images/bharat-ep20261221r373/bhagirathi_river_at_gangotri.jpg",
+     "caption": "अगली कहानी",
+     "move": "out",
+     "sub": "2020"
+    }
+   ]
+  }
+ ]
+}
