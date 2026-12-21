@@ -1,13 +1,5 @@
 [
  {
-  "run": "49488309781",
-  "date": "2026-12-15 07:48",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The automated run failed because the free LLM APIs returned rate-limit errors (HTTP 429), malformed JSON responses, and Wikimedia Commons encountered temporary search overloads.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "49543548020",
   "date": "2026-12-15 14:09",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The workflow run failed because Wikimedia Commons encountered temporary API busy errors and free LLM providers intermittently failed to return valid JSON during the episode repair and extension steps.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50913841815",
+  "date": "2026-12-21 22:53",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated run failed because all available free-tier LLM providers (Gemini and OpenRouter) returned HTTP 429 rate limit or quota exceeded errors while trying to write the episode.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
