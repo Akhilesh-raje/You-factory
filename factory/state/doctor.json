@@ -782,5 +782,13 @@
   "kind": "transient",
   "summary": "The workflow failed because Wikimedia Commons' search API returned a temporary 'too busy' error ('cirrussearch-too-busy-error'), followed by intermittent LLM JSON formatting errors during the automated writing stage.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50726329004",
+  "date": "2026-12-21 04:27",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "Wikimedia Commons search failed with a temporary 'cirrussearch-too-busy-error' overload error, preventing the pipeline from collecting enough photos for the episode.",
+  "action": "re-ran the factory once"
  }
 ]
