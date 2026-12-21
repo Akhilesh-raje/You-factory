@@ -1,0 +1,649 @@
+{
+ "title": "Why Is There a PERFECT CIRCLE in the Middle of the Sea?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/great_blue_hole_belize_aster.jpg",
+   "caption": "The Great Blue Hole",
+   "sub": "Belize",
+   "move": "in",
+   "fit": "contain",
+   "date": "2018",
+   "narration": "In the dark, toxic depths of a perfect blue circle, explorers found something they didn't expect: the remains of people who had been missing for years. I'm Maya, and this is Polo—this story honestly blew my mind because it starts on dry land thousands of years ago.",
+   "shots": [
+    {
+     "cue": "explorers",
+     "type": "image",
+     "src": "images/ep20261221r387/lighthouse_reef_belize.jpg",
+     "caption": "Lighthouse Reef from space",
+     "sub": "NASA",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "remains",
+     "type": "image",
+     "src": "images/ep20261221r387/sinkhole.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/caye_caulker_belize_barrier.jpg",
+   "caption": "Belize Barrier Reef",
+   "sub": "Caribbean Sea",
+   "move": "right",
+   "date": "2018",
+   "narration": "If you fly over the coast of Belize today, you see a deep ink-blue void carved into the turquoise reef. It’s about 318 meters across. That’s nearly the length of three football fields. It looks like a giant used a hole punch on the planet. But this isn't just a hole.",
+   "shots": [
+    {
+     "cue": "318",
+     "type": "info",
+     "kind": "compare",
+     "title": "Width Comparison",
+     "items": [
+      {
+       "label": "Great Blue Hole",
+       "value": "318m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Football Field",
+       "value": "100m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "punch",
+     "type": "image",
+     "src": "images/ep20261221r387/caye_caulker_split_belize_ae.jpg",
+     "caption": "The Split, Caye Caulker",
+     "sub": "Belize",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/the_earth_seen_from_apollo_1.jpg",
+   "caption": "The Blue Marble",
+   "sub": "1972",
+   "move": "out",
+   "fit": "contain",
+   "date": "2018",
+   "narration": "For most of its existence, this famous landmark wasn't in the ocean at all. It was a massive, dry cave system sitting high above the waves. To understand how it got here, we have to travel back to a time when the world was a much colder place.",
+   "shots": [
+    {
+     "cue": "dry",
+     "type": "image",
+     "src": "images/ep20261221r387/gouffre_v_hdr.jpg",
+     "caption": "Ancient cave interior",
+     "sub": "Karst formation",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ICE AGE CAVE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belize",
+    "Guatemala",
+    "Mexico"
+   ],
+   "highlight": [
+    "Belize"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CARIBBEAN BASIN",
+   "date": "153,000 YEARS AGO",
+   "narration": "Scientists examined the site's stalactites and discovered they developed across distinct ice age periods—specifically 153,000, 66,000, 60,000, and 15,000 years back—at times when ocean waters dropped dramatically. The area around Belize was a limestone plateau. Rainwater soaked into the ground and dissolved the rock, creating huge hollow spaces. This is a process called karst dissolution. It’s how most of the world’s giant caves are born.",
+   "shots": [
+    {
+     "cue": "dissolved",
+     "type": "image",
+     "src": "images/ep20261221r387/subsurface_erosion_of_soil_i.jpg",
+     "caption": "Water eroding limestone",
+     "sub": "Geological process",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "karst",
+     "type": "image",
+     "src": "images/ep20261221r387/chinch_n_dolina_c1991.jpg",
+     "caption": "Karst sinkhole",
+     "sub": "Spain",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/oman2_056_8479895991.jpg",
+   "caption": "Cave stalactites",
+   "sub": "Dry formation",
+   "move": "right",
+   "date": "153,000 YEARS AGO",
+   "narration": "Inside these dry caves, water dripped from the ceiling for thousands of years. It left behind minerals that built up into stalactites—those giant stone icicles. We know this because scientists found them at the bottom of the Blue Hole. These spikes can only grow in the air, never underwater.",
+   "shots": [
+    {
+     "cue": "icicles",
+     "type": "info",
+     "kind": "bars",
+     "title": "Formation Events",
+     "sub": "Years Ago",
+     "items": [
+      {
+       "label": "Phase 1",
+       "value": 153000.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Phase 2",
+       "value": 66000.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Phase 4",
+       "value": 15000.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/public_lands_institute_wesle.jpg",
+   "caption": "Limestone layers",
+   "sub": "Indiana, USA",
+   "move": "left",
+   "date": "153,000 YEARS AGO",
+   "narration": "But there is something very strange about these stone spikes. They aren't hanging straight down. When Jacques Cousteau visited in 1971, he saw they were tilted by about five degrees. And that tilt tells a story of a massive geological shift that happened right under the sea floor.",
+   "shots": [
+    {
+     "cue": "tilted",
+     "type": "image",
+     "src": "images/ep20261221r387/dead_sea_sinkhole_by_david_s.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GREAT COLLAPSE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/alapahariver2002.jpg",
+   "caption": "Water entering a cave",
+   "sub": "Florida",
+   "move": "right",
+   "date": "15,000 YEARS AGO",
+   "narration": "By studying the cave's mineral deposits, researchers determined that growth occurred in waves around 153,000, 66,000, 60,000, and 15,000 years in the past. The ocean began to rise. The water rushed into the cave system, flooding the tunnels and filling the massive chambers. But the roof of the cave was made of heavy limestone, and it couldn't handle the pressure.",
+   "shots": [
+    {
+     "cue": "into",
+     "type": "map",
+     "focus": [
+      "Belize"
+     ],
+     "highlight": [
+      "Belize"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RISING SEAS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/december_giant_sinkhole_coll.jpg",
+   "caption": "A sudden collapse",
+   "sub": "Alabama, 1972",
+   "move": "left",
+   "date": "15,000 YEARS AGO",
+   "narration": "Eventually, the ceiling gave way. The entire roof collapsed into the depths, leaving behind a perfectly circular opening. This is what geologists call a cover-collapse sinkhole. On land, these can be terrifying disasters that swallow cars or houses in seconds. Here, it created a marine masterpiece.",
+   "shots": [
+    {
+     "cue": "sinkhole",
+     "type": "image",
+     "src": "images/ep20261221r387/sinkhole.jpg",
+     "caption": "Urban sinkhole",
+     "sub": "Georgia, USA",
+     "move": "out"
+    },
+    {
+     "cue": "seconds",
+     "type": "image",
+     "src": "images/ep20261221r387/dead_sea_sinkhole_by_david_s.jpg",
+     "caption": "Dead Sea sinkhole",
+     "sub": "Israel",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/07_imotski_crveno_jezero_1.jpg",
+   "caption": "Deep sinkhole walls",
+   "sub": "Croatia",
+   "move": "in",
+   "fit": "contain",
+   "date": "15,000 YEARS AGO",
+   "narration": "The hole is about 124 meters deep today. Spanning a nearly perfect circle, this massive sinkhole measures 318 m (1,043 ft) wide and plunges down 124 m (407 ft). Because it's so deep and protected by the surrounding atoll, the water inside doesn't mix much. And that has created a deadly environment that hasn't changed for centuries.",
+   "shots": [
+    {
+     "cue": "protected",
+     "type": "image",
+     "src": "images/ep20261221r387/hog_wallow_kentucky_aerial_i.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TOXIC FOG",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/belize_caye_caulker_205.jpg",
+   "caption": "Caye Caulker",
+   "sub": "Belize",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "If you dive down to about 91 meters, the scenery changes. The clear blue water disappears. You hit a thick, swirling layer of hydrogen sulfide. It looks like a purple-black fog floating in the dark. It’s beautiful, but it’s also a sign that things are about to get very quiet.",
+   "shots": [
+    {
+     "cue": "91",
+     "type": "image",
+     "src": "images/ep20261221r387/caye_caulker_belize_aerial_2.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "fog",
+     "type": "image",
+     "src": "images/ep20261221r387/gouffre_v_hdr.jpg",
+     "caption": "Darkness below",
+     "sub": "Cave system",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/hog_wallow_kentucky_aerial_i.jpg",
+   "caption": "A pock-marked landscape",
+   "sub": "Kentucky, USA",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Below that layer, there is no oxygen. The water is anoxic. That means no fish can survive there. No plants grow. No light reaches the bottom. It’s a dead zone. Down on the seafloor, the submersible crew located the remains of two divers—lost from a group of three missing explorers—and alerted officials in Belize.",
+   "shots": [
+    {
+     "cue": "anoxic",
+     "type": "image",
+     "src": "images/ep20261221r387/lighthouse_reef_belize.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/great_blue_hole_belize_aster.jpg",
+   "caption": "The Great Blue Hole",
+   "sub": "Top view",
+   "move": "right",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "But the lack of oxygen also means something else: things don't rot. The bottom of the Blue Hole is like a giant freezer. It preserves everything that falls in. When the submarine mission reached the floor, they found the bodies of two divers who had been missing for years.",
+   "shots": [
+    {
+     "cue": "freezer",
+     "type": "image",
+     "src": "images/ep20261221r387/the_earth_seen_from_apollo_1.jpg",
+     "caption": "The reef edge",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Belize"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A MARINE TIME CAPSULE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/caye_caulker_belize_aerial_2.jpg",
+   "caption": "Caye Caulker aerial",
+   "sub": "Belize",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "The crew decided to leave the divers there, making the hole a permanent underwater tomb. Today, the Great Blue Hole is a UNESCO World Heritage site. It’s a place where you can see the Earth's history written in the ledges of the rock, marking every time the sea level rose or fell.",
+   "shots": [
+    {
+     "cue": "tomb",
+     "type": "image",
+     "src": "images/ep20261221r387/caye_caulker_belize_barrier.jpg",
+     "caption": "The Barrier Reef",
+     "sub": "World Heritage",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/belize_caye_caulker_205.jpg",
+   "caption": "Tropical waters",
+   "sub": "Belize",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "On the surface, the rim is full of life. You’ll find reef sharks, groupers, and colorful parrotfish swimming in the shallow coral. It’s a vibrant, living world just a few meters away from a silent, toxic graveyard. It’s one of the most extreme contrasts on the planet.",
+   "shots": [
+    {
+     "cue": "sharks",
+     "type": "image",
+     "src": "images/ep20261221r387/alapahariver2002.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/07_imotski_crveno_jezero_1.jpg",
+   "caption": "The Blue Hole",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Belize",
+   "date": "MODERN ERA",
+   "narration": "So, why is there a perfect circle in the sea? Tests on the cave's hanging stalactites reveal they developed across multiple Quaternary glacial stages when the ocean stood far lower. Would you be brave enough to dive past the toxic layer? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "would",
+     "type": "image",
+     "src": "images/ep20261221r387/chinch_n_dolina_c1991.jpg",
+     "caption": "Lighthouse Reef",
+     "move": "out",
+     "sub": "Caribbean"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TILTED GIANTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/oman2_056_8479895991.jpg",
+   "caption": "Submerged stalactites",
+   "sub": "Lighthouse Reef",
+   "move": "right",
+   "date": "1971",
+   "narration": "But the stalactites don't just prove the cave was once dry. They reveal a secret about the Earth’s crust. Sailing aboard the Calypso in 1971, he mapped the underwater abyss, gathering evidence that proved it originated as classic karst limestone. The giant stone spikes were tilted by about five degrees. This wasn't a mistake in how they grew.",
+   "shots": [
+    {
+     "cue": "crust",
+     "type": "image",
+     "src": "images/ep20261221r387/public_lands_institute_wesle.jpg",
+     "caption": "Limestone layers",
+     "sub": "Geological record",
+     "move": "in"
+    },
+    {
+     "cue": "five",
+     "type": "image",
+     "src": "images/ep20261221r387/subsurface_erosion_of_soil_i.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/december_giant_sinkhole_coll.jpg",
+   "caption": "Underground erosion",
+   "move": "out",
+   "sub": "Karst process",
+   "date": "1971",
+   "narration": "It means the entire limestone plateau beneath the ocean actually shifted. The ground tilted, and the stalactites moved with it. Only then did the cave stay still long enough for the current formations to take hold. It’s concrete proof that the land itself moved, not just the rising sea levels.",
+   "shots": [
+    {
+     "cue": "shifted",
+     "type": "map",
+     "focus": [
+      "Belize"
+     ],
+     "highlight": [
+      "Belize"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GEOLOGICAL SHIFT"
+    },
+    {
+     "cue": "proof",
+     "type": "image",
+     "src": "images/ep20261221r387/caye_caulker_split_belize_ae.jpg",
+     "caption": "Ancient cave walls",
+     "move": "out",
+     "sub": "France"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Formation Timeline",
+   "sub": "Years Ago",
+   "items": [
+    {
+     "label": "Phase 1",
+     "value": 153000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Phase 2",
+     "value": 66000.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Phase 4",
+     "value": 15000.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1971",
+   "narration": "This movement happened between the different phases of the cave's life. Drilling data reveals that growth occurred across separate epochs, dating back roughly 153,000, 66,000, 60,000, and 15,000 years. Each layer of stone is a timestamp. But while Belize has the most famous hole, this process is happening everywhere.",
+   "shots": [
+    {
+     "cue": "samples",
+     "type": "image",
+     "src": "images/ep20261221r387/sinkhole.jpg",
+     "caption": "Limestone core",
+     "move": "left",
+     "sub": "Spain"
+    },
+    {
+     "cue": "everywhere",
+     "type": "image",
+     "src": "images/ep20261221r387/dead_sea_sinkhole_by_david_s.jpg",
+     "caption": "The Blue Marble",
+     "move": "left",
+     "sub": "1972"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GLOBAL TRAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/lighthouse_reef_belize.jpg",
+   "caption": "Red Lake sinkhole",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Croatia",
+   "date": "PRESENT DAY",
+   "narration": "The world is covered in these pockmarks. In China, the Xiaozhai Tiankeng drops a massive 662 meters into the Earth. In Mexico, the Zacatón sinkhole is filled with water heated by volcanoes. These aren't just random pits. They are part of a global landscape called karst, where the ground is literally dissolving.",
+   "shots": [
+    {
+     "cue": "662",
+     "type": "info",
+     "kind": "compare",
+     "title": "World's Deepest",
+     "items": [
+      {
+       "label": "Xiaozhai Tiankeng",
+       "value": "662m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Great Blue Hole",
+       "value": "124m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "karst",
+     "type": "image",
+     "src": "images/ep20261221r387/the_earth_seen_from_apollo_1.jpg",
+     "caption": "Karst landscape",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Kentucky, USA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/alapahariver2002.jpg",
+   "caption": "Urban collapse",
+   "move": "left",
+   "sub": "Georgia, USA",
+   "date": "PRESENT DAY",
+   "narration": "Whether it’s a blue hole in the Caribbean or a sudden collapse in a city parking lot, the cause is always the same. Water eats away at carbonate rock like limestone or salt. It creates a hidden void that stays invisible until the surface finally loses its support. Then, it's a sudden, catastrophic drop.",
+   "shots": [
+    {
+     "cue": "carbonate",
+     "type": "image",
+     "src": "images/ep20261221r387/07_imotski_crveno_jezero_1.jpg",
+     "caption": "River entering ground",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Florida"
+    },
+    {
+     "cue": "invisible",
+     "type": "image",
+     "src": "images/ep20261221r387/chinch_n_dolina_c1991.jpg",
+     "caption": "The Golly Hole",
+     "move": "left",
+     "sub": "Alabama, 1972"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/gouffre_v_hdr.jpg",
+   "caption": "The Great Blue Hole",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Belize",
+   "date": "PRESENT DAY",
+   "narration": "The Great Blue Hole is the most perfect version of this. It's a circular scar left behind when a massive cave roof finally gave up. It’s a 124-meter-deep window into a world that used to be dry land. It reminds us that the map we see today is only temporary. It shows that the ocean is always waiting to reclaim the land.",
+   "shots": [
+    {
+     "cue": "gave",
+     "type": "image",
+     "src": "images/ep20261221r387/oman2_056_8479895991.jpg",
+     "caption": "Dead Sea sinkhole",
+     "move": "left",
+     "sub": "Israel"
+    },
+    {
+     "cue": "reclaim",
+     "type": "image",
+     "src": "images/ep20261221r387/subsurface_erosion_of_soil_i.jpg",
+     "caption": "Lighthouse Reef",
+     "move": "left",
+     "fit": "contain",
+     "sub": "NASA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r387/december_giant_sinkhole_coll.jpg",
+   "caption": "Belize Barrier Reef",
+   "move": "left",
+   "sub": "UNESCO Site",
+   "date": "PRESENT DAY",
+   "narration": "If you had a submarine, would you risk the toxic fog to see the bottom for yourself? Tell me in the comments. I'm Polo. See you on the next map. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261221r387/great_blue_hole_belize_aster.jpg",
+     "caption": "Tropical Belize",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Caribbean"
+    },
+    {
+     "cue": "subscribe",
+     "type": "image",
+     "src": "images/ep20261221r387/hog_wallow_kentucky_aerial_i.jpg",
+     "caption": "The Great Blue Hole",
+     "move": "left",
+     "sub": "Subscribe to Polo"
+    }
+   ]
+  }
+ ]
+}
