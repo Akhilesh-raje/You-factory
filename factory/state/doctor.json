@@ -1,13 +1,5 @@
 [
  {
-  "run": "48993930399",
-  "date": "2026-12-12 15:58",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "bug",
-  "summary": "The script is generating invalid Wikimedia thumbnail URLs that lack the required width suffix, causing the server to reject 37 out of 38 image requests with HTTP 400 errors.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/11 - auto-merged and re-ran"
- },
- {
   "run": "49077183754",
   "date": "2026-12-13 07:21",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube Data API daily quota has been exceeded. The workflow attempted to upload multiple episodes (r342, r351, r359, and bharat-r357) on the same day, which surpassed the standard 10,000-unit daily limit.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50738476026",
+  "date": "2026-12-21 06:08",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The Google Drive archive script encountered a temporary network timeout or API error while uploading or pruning files for episode bharat-ep20261220r327.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
