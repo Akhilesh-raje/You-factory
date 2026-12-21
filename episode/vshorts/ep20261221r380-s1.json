@@ -1,0 +1,45 @@
+{
+ "title": "33,000 RESIDENTS / ZERO SUNLIGHT",
+ "shortTitle": [
+  "33,000 RESIDENTS",
+  "ZERO SUNLIGHT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261221r380/kowloon_walled_city_1989_aer.jpg",
+   "caption": "Dense concrete block",
+   "sub": "Kowloon in 1989",
+   "move": "in",
+   "narration": "In the 1980s, over 33,000 people lived in Kowloon Walled City, crammed into an area of just six and a half acres.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261221r380/streets_in_kowloon_walled_ci.jpg",
+   "caption": "Dark alley grid",
+   "sub": "One metre wide",
+   "move": "left",
+   "narration": "Builders stacked 300 high-rises so close together that alleyways shrank to one metre wide, blocking out the sun completely.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261221r380/kowloon_walled_city_1991.jpg",
+   "caption": "Windowless high-rises",
+   "sub": "1991 tower blocks",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "narration": "Residents lived entirely under fluorescent tubes, navigating upper bridges without touching the floor. Head to Polo for the full story.",
+   "shots": []
+  }
+ ]
+}

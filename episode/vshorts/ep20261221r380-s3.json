@@ -1,0 +1,51 @@
+{
+ "title": "A TREATY GLITCH / CREATED A CITY",
+ "shortTitle": [
+  "A TREATY GLITCH",
+  "CREATED A CITY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261221r380/the_convention_for_the_exten.jpg",
+   "caption": "1898 Treaty",
+   "sub": "Convention text",
+   "move": "in",
+   "old": true,
+   "narration": "When Britain leased Hong Kong's New Territories in 1898, one six-acre fort was intentionally left under Chinese control.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "DIPLOMATIC NO-MAN'S-LAND",
+   "narration": "After British troops pushed the garrison out, neither Britain nor China would assert day-to-day authority over the site.",
+   "shots": [],
+   "bg": "images/ep20261221r380/victorian_era_rml_side.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261221r380/kowloon_walled_city_1989_aer.jpg",
+   "caption": "Ungoverned metropolis",
+   "sub": "Born from a treaty loophole",
+   "move": "out",
+   "narration": "That tiny diplomatic grey zone allowed 300 unregulated high-rises to grow in plain sight. Hear the full story on Polo.",
+   "shots": []
+  }
+ ]
+}

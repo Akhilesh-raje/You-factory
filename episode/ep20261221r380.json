@@ -1,0 +1,1284 @@
+{
+ "title": "Why Did 33,000 People Squeeze Into ONE Block?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_walled_city_1989_aer.jpg",
+   "caption": "Kowloon Walled City",
+   "sub": "Aerial view in 1989",
+   "move": "in",
+   "date": "1987",
+   "narration": "In 1987, an estimated 33,000 people lived crammed inside an area of just six and a half acres. I'm Maya, welcome to Polo — and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "acres",
+     "type": "image",
+     "src": "images/ep20261221r380/kowloon_walled_city_1991.jpg",
+     "caption": "Dense high-rise blocks",
+     "sub": "Kowloon City, 1991",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "mind",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HONG KONG ENCLAVE"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Kowloon Density",
+   "items": [
+    {
+     "label": "People per sq km",
+     "value": "~1,255,000",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Total area",
+     "value": "2.6 hectares",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1987",
+   "narration": "That density worked out to roughly 1.2 million residents per square kilometre, making it the most densely populated spot on the planet.",
+   "shots": [
+    {
+     "cue": "densely",
+     "type": "image",
+     "src": "images/ep20261221r380/streets_in_kowloon_walled_ci.jpg",
+     "caption": "Labyrinth street plan",
+     "sub": "1980s map",
+     "move": "in"
+    },
+    {
+     "cue": "planet",
+     "type": "image",
+     "src": "images/ep20261221r380/kwc_1975.jpg",
+     "caption": "Rising skyline",
+     "sub": "South side, 1975",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_walled_city_kowloon.jpg",
+   "caption": "Interconnected high-rises",
+   "sub": "Photo by Paul Rudolph",
+   "move": "out",
+   "date": "1987",
+   "narration": "Over 300 buildings were packed shoulder to shoulder with no architects, no fire escapes, and almost no sunlight hitting the ground. But how on earth did a sovereign island of anarchy appear right in the heart of British Hong Kong?",
+   "shots": [
+    {
+     "cue": "sunlight",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KOWLOON PENINSULA"
+    },
+    {
+     "cue": "anarchy",
+     "type": "image",
+     "src": "images/ep20261221r380/kowloon_peninsula_from_lion.jpg",
+     "caption": "Kowloon Peninsula",
+     "sub": "Lion Rock Summit view",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TREATY LOOPHOLE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SONG DYNASTY SALT OUTPOST",
+   "era": 1000,
+   "realm": "Song Empire",
+   "date": "1898",
+   "narration": "The story really begins with an old military outpost dating back to the Song dynasty, set up centuries earlier to oversee the salt trade.",
+   "shots": [
+    {
+     "cue": "earlier",
+     "type": "image",
+     "src": "images/ep20261221r380/yongtai_fortress.jpg",
+     "caption": "Ancient coastal fortress",
+     "sub": "Historic military layout",
+     "move": "out"
+    },
+    {
+     "cue": "trade",
+     "type": "image",
+     "src": "images/ep20261221r380/kowloon_walled_city_early_st.jpg",
+     "caption": "Walled outpost model",
+     "sub": "Museum reconstruction",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/opium_war_museum.jpg",
+   "caption": "Qing coastal defenses",
+   "sub": "Humen Museum",
+   "move": "in",
+   "date": "1898",
+   "narration": "After Britain took Hong Kong Island in 1842, Qing dynasty officials decided they needed a proper garrison nearby to keep watch over colonial expansion. So by 1847, Chinese workers had built thick stone walls around a coastal fort.",
+   "shots": [
+    {
+     "cue": "colonial",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "QING COASTAL GARRISON",
+     "era": 1880,
+     "realm": "Manchu Empire",
+     "date": "1880 CE"
+    },
+    {
+     "cue": "fort",
+     "type": "image",
+     "src": "images/ep20261221r380/image_kowloon_walled_city_so.jpg",
+     "caption": "South Gate remains",
+     "sub": "Built in 1847",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/the_convention_for_the_exten.jpg",
+   "caption": "1898 Convention Treaty",
+   "sub": "Text of the agreement",
+   "move": "right",
+   "old": true,
+   "date": "1898",
+   "narration": "Then came 1898. Britain signed a 99-year lease for the New Territories under the Convention for the Extension of Hong Kong Territory. But Chinese negotiators insisted on one crucial exception.",
+   "shots": [
+    {
+     "cue": "convention",
+     "type": "image",
+     "src": "images/ep20261221r380/map_of_the_convention_for_th.jpg",
+     "caption": "1898 Territory Map",
+     "sub": "British lease boundary",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "exception",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EXCLUDED WALLED CITY",
+     "era": 1880,
+     "realm": "Manchu Empire",
+     "date": "1880 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kwc_yamen1_jpg.jpg",
+   "caption": "Administrative Yamen",
+   "sub": "Chinese official offices",
+   "move": "out",
+   "date": "1898",
+   "narration": "China retained its jurisdiction over the walled city, keeping its officials inside as long as they did not disrupt colonial defence. But that compromise unravelled in under a year.",
+   "shots": [
+    {
+     "cue": "colonial",
+     "type": "image",
+     "src": "images/ep20261221r380/kowloon_peninsula_colony_of.jpg",
+     "caption": "Kowloon colonial map",
+     "sub": "Peninsula boundary",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "year",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BORDER STANDOFF"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HANDS-OFF STANDOFF",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BRITISH TROOPS ADVANCE",
+   "date": "1899–1948",
+   "narration": "In April 1899, British governor Henry Blake suspected Chinese soldiers were aiding resistance. British troops stormed the fort, but the garrison had already vanished, leaving only a mandarin and 150 residents.",
+   "shots": [
+    {
+     "cue": "troops",
+     "type": "image",
+     "src": "images/ep20261221r380/x.jpg",
+     "caption": "Fort gate ruins",
+     "sub": "Qing stone masonry",
+     "move": "out"
+    },
+    {
+     "cue": "residents",
+     "type": "image",
+     "src": "images/ep20261221r380/victoria_city_and_kowloon_19.jpg",
+     "caption": "Kowloon in 1915",
+     "sub": "Survey map of the area",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kwc_yamen1_jpg.jpg",
+   "caption": "Old people's home",
+   "sub": "Former yamen office",
+   "move": "in",
+   "date": "1899–1948",
+   "narration": "When the Qing dynasty collapsed in 1912, the succeeding Republic of China maintained its legal claim. Britain tried evicting squatters in 1933, but Chinese protests stopped them in their tracks.",
+   "shots": [
+    {
+     "cue": "squatters",
+     "type": "info",
+     "kind": "bars",
+     "title": "Walled City Population",
+     "sub": "Recorded residents",
+     "items": [
+      {
+       "label": "1898",
+       "value": 700.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "1933",
+       "value": 436.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "1947",
+       "value": 2000.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "tracks",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DIPLOMATIC DEADLOCK",
+     "era": 1945,
+     "realm": "China",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_walled_city_early_st.jpg",
+   "caption": "The lost wall",
+   "sub": "Four-metre stone enclosure",
+   "move": "right",
+   "date": "1899–1948",
+   "narration": "During World War II, occupying Japanese forces pulled down the four-metre stone walls to use the blocks to expand nearby Kai Tak Airport. The defensive fortress was gone, leaving wide-open dirt.",
+   "shots": [
+    {
+     "cue": "airport",
+     "type": "map",
+     "focus": [
+      "China",
+      "Japan"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KAI TAK AIRPORT EXPANSION",
+     "era": 1945,
+     "realm": "China",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "dirt",
+     "type": "image",
+     "src": "images/ep20261221r380/2024_12_28_remnants_of_the_s.jpg",
+     "caption": "Dismantled stone foundations",
+     "sub": "Preserved gateway blocks",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NO-MAN'S-LAND STATUS",
+   "era": 1945,
+   "realm": "China",
+   "date": "1899–1948",
+   "narration": "After 1945, refugees fleeing the Chinese Civil War poured in. By 1948, the British Foreign Office decided to accept the principle of Chinese jurisdiction, while China agreed not to exercise it in practice. The enclave had become nobody's land.",
+   "shots": [
+    {
+     "cue": "office",
+     "type": "image",
+     "src": "images/ep20261221r380/the_convention_for_the_exten.jpg",
+     "caption": "Diplomatic documents",
+     "sub": "1948 memoranda",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "practice",
+     "type": "image",
+     "src": "images/ep20261221r380/kwc_1975.jpg",
+     "caption": "Uncontrolled growth",
+     "sub": "Early vertical buildup",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE 14-STOREY MONOLITH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_walled_city_park_01.jpg",
+   "caption": "Concrete replacement",
+   "move": "in",
+   "sub": "Tower rise after fires",
+   "date": "1960S–1980S",
+   "narration": "In January 1950, a catastrophic fire swept through the wooden settlement, destroying over 2,500 huts and leaving 17,000 people homeless. But instead of abandoning the site, builders began stacking concrete.",
+   "shots": [
+    {
+     "cue": "homeless",
+     "type": "info",
+     "kind": "compare",
+     "title": "1950 Fire Toll",
+     "items": [
+      {
+       "label": "Huts destroyed",
+       "value": "2,500+",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "People displaced",
+       "value": "~17,000",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "concrete",
+     "type": "image",
+     "src": "images/ep20261221r380/kowloon_walled_city_kowloon.jpg",
+     "caption": "Modular building boom",
+     "sub": "Post-fire towers",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_walled_city_1991.jpg",
+   "caption": "Precarious towers",
+   "sub": "Interconnected upper floors",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1960S–1980S",
+   "narration": "By the 1960s, unregulated developers were throwing up modular high-rises directly on top of older foundations. They built upward without safety inspections, civil engineers, or blueprints.",
+   "shots": [
+    {
+     "cue": "developers",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "UNREGULATED METROPOLIS"
+    },
+    {
+     "cue": "blueprints",
+     "type": "image",
+     "src": "images/ep20261221r380/streets_in_kowloon_walled_ci.jpg",
+     "caption": "Chaotic alley maze",
+     "sub": "Footprint of 300 towers",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_walled_city_1989_aer.jpg",
+   "caption": "Flight path ceiling",
+   "sub": "14-storey maximum height",
+   "move": "right",
+   "date": "1960S–1980S",
+   "narration": "There was only one hard ceiling: Kai Tak Airport was positioned 800 metres south of the city, imposing a height restriction of 13 to 14 storeys on the buildings.",
+   "shots": [
+    {
+     "cue": "airport",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KAI TAK FLIGHT CORRIDOR"
+    },
+    {
+     "cue": "height",
+     "type": "image",
+     "src": "images/ep20261221r380/japanese_street_fashion_in_t.jpg",
+     "caption": "Rooftop antennas",
+     "move": "in",
+     "sub": "Beneath landing aircraft"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/cyber_kowloon_walled_city_01.jpg",
+   "caption": "Dark alleyways",
+   "move": "in",
+   "fit": "contain",
+   "sub": "One to two metres across",
+   "date": "1960S–1980S",
+   "narration": "Below those rooftops, the buildings grew so close together that alleyways narrowed to one or two metres wide. Fluorescent tubes hummed all day because daylight never reached the ground floor.",
+   "shots": [
+    {
+     "cue": "tubes",
+     "type": "info",
+     "kind": "compare",
+     "title": "Alleyway Width",
+     "items": [
+      {
+       "label": "Average width",
+       "value": "1-2 metres",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Building height",
+       "value": "13-14 floors",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "daylight",
+     "type": "image",
+     "src": "images/ep20261221r380/kowloon_walled_city_park_ove.jpg",
+     "caption": "Windowless interior canyons",
+     "move": "in",
+     "sub": "Perpetual shade below"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIFE INSIDE THE SHADOW",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_walled_city_2019_03.jpg",
+   "caption": "Triad corridors",
+   "move": "in",
+   "sub": "Crime haven before raids",
+   "date": "1970S–1980S",
+   "narration": "For years, triad syndicates like the 14K and Sun Yee On exploited the legal vacuum to run gambling parlours, brothels, and opium dens. Police refused to step inside unless they moved in large squads.",
+   "shots": [
+    {
+     "cue": "parlours",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRIAD CONTROL ZONE"
+    },
+    {
+     "cue": "squads",
+     "type": "image",
+     "src": "images/ep20261221r380/sz_shenzhen_longhua_guanlan.jpg",
+     "caption": "Dense residential fortress",
+     "move": "in",
+     "fit": "contain",
+     "sub": "South facade in 1975"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Police Crackdown 1973-74",
+   "sub": "Raids and arrests",
+   "items": [
+    {
+     "label": "Raids conducted",
+     "value": 3500.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Arrests made",
+     "value": 2500.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1970S–1980S",
+   "narration": "That finally broke between 1973 and 1974, when police launched more than 3,500 raids, arrested over 2,500 people, and seized 1,800 kilograms of drugs.",
+   "shots": [
+    {
+     "cue": "arrested",
+     "type": "image",
+     "src": "images/ep20261221r380/kowloon_s_gate_reborn_in_sec.jpg",
+     "caption": "Policed alleys",
+     "move": "in",
+     "sub": "Post-crackdown era"
+    },
+    {
+     "cue": "drugs",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CRIME UNDER CONTROL"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/taku_fort_2006.jpg",
+   "caption": "Bustling micro-economy",
+   "move": "in",
+   "sub": "Workshops and storefronts",
+   "date": "1970S–1980S",
+   "narration": "With crime driven down, normal life thrived. Unlicensed dentists and doctors treated patients without fear of prosecution, while small factories churned out fish balls, noodles, and plastic goods.",
+   "shots": [
+    {
+     "cue": "prosecution",
+     "type": "image",
+     "src": "images/ep20261221r380/hk_kowloon_view_2006.jpg",
+     "caption": "Community center",
+     "move": "in",
+     "sub": "Preserved historic yamen"
+    },
+    {
+     "cue": "plastic",
+     "type": "image",
+     "src": "images/ep20261221r380/victorian_era_rml_side.jpg",
+     "caption": "300 factory-towers",
+     "move": "in",
+     "sub": "Self-sustaining city"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/barbershop_quartet_at_victor.jpg",
+   "caption": "Caged rooftop balconies",
+   "move": "in",
+   "sub": "Maximizing 23-sq-metre units",
+   "date": "1970S–1980S",
+   "narration": "A typical apartment was just 23 square metres. So families adapted: caged balconies pushed outward, children studied on rooftops, and an interconnected upper labyrinth meant someone could walk north to south without touching ground.",
+   "shots": [
+    {
+     "cue": "rooftops",
+     "type": "info",
+     "kind": "compare",
+     "title": "Apartment Living",
+     "items": [
+      {
+       "label": "Typical unit size",
+       "value": "23 sq metres",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Municipal pipes",
+       "value": "8 total",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "ground",
+     "type": "image",
+     "src": "images/ep20261221r380/kowloon_city_government_offi.jpg",
+     "caption": "Sky-bridge pathways",
+     "move": "in",
+     "sub": "Multi-level walkway network"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE $350 MILLION EXIT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_peninsula_panoramio.jpg",
+   "caption": "Cramped living conditions",
+   "move": "in",
+   "sub": "Sanitation strains in 1991",
+   "date": "1987–PRESENT",
+   "narration": "Yet only eight municipal pipes supplied tap water to 33,000 residents, open drainage smelled terrible, and living standards lagged behind the rest of Hong Kong.",
+   "shots": [
+    {
+     "cue": "pipes",
+     "type": "info",
+     "kind": "bars",
+     "title": "Water Infrastructure",
+     "sub": "Municipal pipes for 33k people",
+     "items": [
+      {
+       "label": "City supply pipes",
+       "value": 8.0,
+       "color": "#d4a843"
+      }
+     ]
+    },
+    {
+     "cue": "lagged",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China",
+      "United Kingdom"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1984 JOINT DECLARATION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/victorian_era_hotel_panorami.jpg",
+   "caption": "Final years before razing",
+   "move": "in",
+   "sub": "Government buyout phase",
+   "date": "1987–PRESENT",
+   "narration": "In 1987, both Britain and China finally agreed to tear it down. The Hong Kong government paid 2.7 billion Hong Kong dollars — about 350 million US dollars — in compensation to clear the site.",
+   "shots": [
+    {
+     "cue": "dollars",
+     "type": "info",
+     "kind": "compare",
+     "title": "Compensation Cost",
+     "items": [
+      {
+       "label": "Total payout",
+       "value": "$350 million",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Per resident",
+       "value": "~$10,600",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "clear",
+     "type": "image",
+     "src": "images/ep20261221r380/image_kowloon_walled_city_so.jpg",
+     "caption": "Site of demolition",
+     "sub": "1993 demolition zone",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_walled_city_park_01.jpg",
+   "caption": "Kowloon Walled City Park",
+   "sub": "Opened in December 1995",
+   "move": "right",
+   "date": "1987–PRESENT",
+   "narration": "Wrecking crews worked from March 1993 to April 1994, smashing 300 towers into rubble. In December 1995, Kowloon Walled City Park opened in its place, preserving the central Qing yamen and South Gate foundations.",
+   "shots": [
+    {
+     "cue": "rubble",
+     "type": "image",
+     "src": "images/ep20261221r380/2024_12_28_remnants_of_the_s.jpg",
+     "caption": "Excavated South Gate",
+     "sub": "Preserved granite lintel",
+     "move": "in"
+    },
+    {
+     "cue": "yamen",
+     "type": "image",
+     "src": "images/ep20261221r380/279_of_the_story_of_the_pala.jpg",
+     "caption": "Restored Qing Yamen",
+     "move": "in",
+     "sub": "Park centre monument"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_walled_city_park_ove.jpg",
+   "caption": "Park gardens today",
+   "sub": "Reclaimed green space",
+   "move": "out",
+   "date": "1987–PRESENT",
+   "narration": "What would you have done if you had lived in an ungoverned city without rules or daylight? Tell me in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "rules",
+     "type": "image",
+     "src": "images/ep20261221r380/the_peninsula_hotel_kowloon.jpg",
+     "caption": "The lost city",
+     "move": "in",
+     "sub": "1989 aerial perspective"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEE YOU ON THE NEXT MAP"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ROOFTOP SOCIETY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_city_government_offi.jpg",
+   "caption": "Municipal administration",
+   "sub": "Kowloon City District",
+   "move": "left",
+   "date": "1960S–1980S",
+   "narration": "Beneath the sensational headlines of crime syndicates, the real heartbeat of the enclave was a self-organizing community. In 1963, when colonial officials tried clearing shacks in a city corner, residents fought back by forming an anti-demolition committee, laying the groundwork for an active neighbourhood kaifong association.",
+   "shots": [
+    {
+     "cue": "clearing",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1963 DEMOLITION DISPUTE"
+    },
+    {
+     "cue": "association",
+     "type": "image",
+     "src": "images/ep20261221r380/hk_kowloon_view_2006.jpg",
+     "caption": "Dense Kowloon district",
+     "sub": "Urban settlement",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_walled_city_2019_03.jpg",
+   "caption": "Temple grounds site",
+   "sub": "Historical enclave footprint",
+   "move": "in",
+   "date": "1960S–1980S",
+   "narration": "Everyday survival relied on a tight domestic network. Wives ran households while grandmothers watched over grandchildren and neighbouring kids together in communal rooms. Spiritual life thrived too, with residents gathering at the Fuk Tak and Tin Hau temples to practice a vibrant blend of Buddhist, Taoist, and animist beliefs.",
+   "shots": [
+    {
+     "cue": "communal",
+     "type": "info",
+     "kind": "compare",
+     "title": "Community Structure",
+     "items": [
+      {
+       "label": "Families in 1950",
+       "value": "~3,500",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Residents in 1987",
+       "value": "~33,000",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "beliefs",
+     "type": "image",
+     "src": "images/ep20261221r380/sandstone_victorian_era_chur.jpg",
+     "caption": "Religious gathering spaces",
+     "sub": "Community faith centres",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/kowloon_peninsula_from_lion.jpg",
+   "caption": "Kowloon skyline view",
+   "sub": "Looking over the enclave",
+   "move": "right",
+   "date": "1960S–1980S",
+   "narration": "High above the dark, dripping alleys, the rooftops became the settlement's collective backyard. Parents came up for fresh air, escaping cramped twenty-three-square-metre flats, while kids finished homework beside tangled clotheslines, water tanks, and television aerials. A maze of ladders allowed people to scramble between adjoining roofs without ever descending.",
+   "shots": [
+    {
+     "cue": "flats",
+     "type": "info",
+     "kind": "compare",
+     "title": "Living Density",
+     "items": [
+      {
+       "label": "Apartment size",
+       "value": "23 sq metres",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Total buildings",
+       "value": "300 towers",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "ladders",
+     "type": "image",
+     "src": "images/ep20261221r380/kowloon_peninsula_panoramio.jpg",
+     "caption": "Roofscape heights",
+     "sub": "Kowloon peninsula",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Public Utilities",
+   "sub": "Provided municipal connections",
+   "items": [
+    {
+     "label": "Water pipes",
+     "value": 8.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Mail delivery",
+     "value": 1.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1960S–1980S",
+   "narration": "Inside this ungoverned pocket, people also carved out essential services that colonial Hong Kong refused to license. Cheap medical clinics and unlicensed dental surgeries filled the ground corridors. While the government stayed out, it quietly delivered mail and ran municipal pipes to keep basic life from collapsing entirely.",
+   "shots": [
+    {
+     "cue": "surgeries",
+     "type": "image",
+     "src": "images/ep20261221r380/shanhai_anman_hotel_and_kowl.jpg",
+     "caption": "Commercial storefronts",
+     "sub": "Unregulated enterprise",
+     "move": "right"
+    },
+    {
+     "cue": "pipes",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CIVIC SERVICES COMPROMISE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/cyber_kowloon_walled_city_01.jpg",
+   "caption": "Cyberpunk aesthetic",
+   "sub": "Virtual reconstruction",
+   "move": "left",
+   "fit": "contain",
+   "date": "1960S–1980S",
+   "narration": "This vertical hive captured global imagination before the bulldozers arrived. In 1993, film crews used the deserted corridors to shoot scenes for the action movie Crime Story. Its claustrophobic alleys, jury-rigged wiring, and stacked concrete went on to inspire legendary cyberpunk films, video games, and dystopian novels.",
+   "shots": [
+    {
+     "cue": "story",
+     "type": "image",
+     "src": "images/ep20261221r380/japanese_street_fashion_in_t.jpg",
+     "caption": "Urban pop culture influence",
+     "sub": "Dystopian aesthetic",
+     "move": "out"
+    },
+    {
+     "cue": "novels",
+     "type": "image",
+     "src": "images/ep20261221r380/kowloon_s_gate_reborn_in_sec.jpg",
+     "caption": "Virtual world recreation",
+     "sub": "Second Life Kowloon",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANATOMY OF A LOOPHOLE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/map_of_the_convention_for_th.jpg",
+   "caption": "1898 boundary map",
+   "sub": "Lease of the New Territories",
+   "move": "in",
+   "old": true,
+   "date": "1898–1994",
+   "narration": "So how did this six-acre lawless pocket exist inside a British crown colony for almost a century? It all boiled down to a single diplomatic clause drafted in 1898. When Britain leased the New Territories for ninety-nine years, Qing negotiators firmly demanded that China keep sovereign jurisdiction over the old fort.",
+   "shots": [
+    {
+     "cue": "century",
+     "type": "image",
+     "src": "images/ep20261221r380/french_british_colonial_twil.jpg",
+     "caption": "Colonial treaty borders",
+     "sub": "East Asia empires",
+     "move": "left"
+    },
+    {
+     "cue": "fort",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1898 EXCLUSION CLAUSE",
+     "era": 1880,
+     "realm": "Manchu Empire",
+     "date": "1880 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/x.jpg",
+   "caption": "Qing fort remains",
+   "sub": "South gate masonry",
+   "move": "right",
+   "date": "1898–1994",
+   "narration": "The treaty allowed Chinese officials to remain inside, provided they did not interfere with British military defence. But after British soldiers raided the compound in 1899, those officials fled. When the Qing dynasty collapsed in 1912, the new Republic of China inherited the fort's sovereign claim on paper.",
+   "shots": [
+    {
+     "cue": "fled",
+     "type": "image",
+     "src": "images/ep20261221r380/victoria_city_and_kowloon_19.jpg",
+     "caption": "Colonial map 1915",
+     "sub": "Marked as Chinese Town",
+     "move": "in"
+    },
+    {
+     "cue": "paper",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "REPUBLIC OF CHINA CLAIM",
+     "era": 1914,
+     "realm": "Manchu Empire",
+     "date": "1914 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/006_the_world_and_china_befo.jpg",
+   "caption": "Modern Chinese sovereignty",
+   "sub": "National Museum exhibit",
+   "move": "out",
+   "date": "1898–1994",
+   "narration": "After World War Two, thousands of refugees escaped the Chinese Civil War and settled inside the broken fort. After an attempt to drive them out in 1948, the British adopted a hands-off policy in most matters concerning the walled city. Neither government wanted a diplomatic war over a tiny patch of land, resulting in a bizarre, deliberate stalemate.",
+   "shots": [
+    {
+     "cue": "attempt",
+     "type": "image",
+     "src": "images/ep20261221r380/007_artifacts_of_opium_war_e.jpg",
+     "caption": "Diplomatic history exhibits",
+     "sub": "Museum of Chinese resistance",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "stalemate",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China",
+      "United Kingdom"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COLD WAR STALEMATE",
+     "era": 1945,
+     "realm": "China",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "The Diplomatic Fudge",
+   "items": [
+    {
+     "label": "De jure power",
+     "value": "China",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "De facto rule",
+     "value": "Nobody",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1898–1994",
+   "narration": "In 1948, the British Foreign Office formalized the unspoken compromise: Britain accepted Chinese jurisdiction in theory, while China agreed never to enforce it in practice. Because neither power would send judges, police, or building inspectors, the enclave blossomed into an architectural free-for-all where thirty-three thousand people lived completely outside the law.",
+   "shots": [
+    {
+     "cue": "inspectors",
+     "type": "image",
+     "src": "images/ep20261221r380/kowloon_peninsula_colony_of.jpg",
+     "caption": "Kowloon enclave boundary",
+     "sub": "Colonial administrative map",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "law",
+     "type": "info",
+     "kind": "bars",
+     "title": "Peak Population 1987",
+     "sub": "Recorded residents",
+     "items": [
+      {
+       "label": "1898 fort",
+       "value": 700.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "1947 squatter town",
+       "value": 2000.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "1987 high-rise city",
+       "value": 33000.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r380/008_weapons_of_opium_war.jpg",
+   "caption": "Kowloon Walled City Park",
+   "move": "in",
+   "sub": "Site today",
+   "date": "1898–1994",
+   "narration": "A single sentence in an imperial treaty created history's densest urban anomaly, erased only when the lease neared its end. In 1987, the joint decision to demolish the walled city was announced following an estimated 33,000 residents being surveyed. Tell me in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "end",
+     "type": "image",
+     "src": "images/ep20261221r380/opium_war_museum_11483_humen.jpg",
+     "caption": "Gardens over concrete",
+     "move": "in",
+     "sub": "Preserved park grounds"
+    },
+    {
+     "cue": "announced",
+     "type": "image",
+     "src": "images/ep20261221r380/sz_shenzhen_longhua_guanlan.jpg",
+     "caption": "Modern metropolis border",
+     "sub": "Hong Kong-Shenzhen border",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "subscribe",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO: THE WALLED CITY"
+    }
+   ]
+  }
+ ]
+}

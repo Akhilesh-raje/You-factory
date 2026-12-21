@@ -1,0 +1,50 @@
+{
+ "title": "THE 14-STOREY / AIRPORT CEILING",
+ "shortTitle": [
+  "THE 14-STOREY",
+  "AIRPORT CEILING"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261221r380/kwc_1975.jpg",
+   "caption": "14-storey skyline",
+   "sub": "South facade in 1975",
+   "move": "in",
+   "narration": "Construction in the city went unregulated, and a height restriction of 13 to 14 storeys had been imposed due to the flight path of planes.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "KAI TAK AIRPORT CORRIDOR",
+   "narration": "The reason? Kai Tak Airport sat just 800 metres south, sending commercial aircraft roaring directly over apartment rooftops.",
+   "shots": [],
+   "bg": "images/ep20261221r380/victorian_era_rml_side.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261221r380/kowloon_walled_city_kowloon.jpg",
+   "caption": "Rooftop antennas",
+   "sub": "Under flight path",
+   "move": "out",
+   "narration": "Any higher, and planes would have clipped the television antennas. Discover how this lawless city survived on Polo.",
+   "shots": []
+  }
+ ]
+}
