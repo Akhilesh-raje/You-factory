@@ -1,13 +1,5 @@
 [
  {
-  "run": "49725527665",
-  "date": "2026-12-16 05:40",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "transient",
-  "summary": "The Remotion render failed because it could not load the image 'xu_ben_streams_and_mountains.jpg' from the local development server during chunk rendering. Re-running the workflow will resume from the failed chunk and typically succeed once the server/asset resolves correctly.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "49728239414",
   "date": "2026-12-16 06:00",
   "step": "2 Research, write, fact-check, quality gate",
@@ -794,6 +786,14 @@
  {
   "run": "50926702809",
   "date": "2026-12-21 23:50",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50927951371",
+  "date": "2026-12-21 23:58",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
