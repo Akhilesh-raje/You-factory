@@ -750,5 +750,13 @@
   "kind": "transient",
   "summary": "The workflow run failed because the free LLM and Wikimedia search APIs encountered temporary rate limits, busy errors, and invalid JSON responses during the episode writing and word-count repair process. A re-run will likely succeed.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50717901033",
+  "date": "2026-12-21 03:43",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow failed because Wikimedia Commons returned a 'too busy' error and free LLM extension requests intermittently failed or returned malformed JSON during the writing and quality gate checks. Re-running the action will usually succeed once service loads normalize.",
+  "action": "re-ran the factory once"
  }
 ]
