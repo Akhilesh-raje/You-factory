@@ -1,13 +1,5 @@
 [
  {
-  "run": "49134502356",
-  "date": "2026-12-13 16:58",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "bug",
-  "summary": "The episode generation script crashed due to a missing 'shorts' key in the episode dictionary when attempting to run the fact-checking step.",
-  "action": "couldn't produce a safe fix ('old' text found 0x in factory/write_episode.py (must be exactly once)); opened an issue"
- },
- {
   "run": "49137371828",
   "date": "2026-12-13 17:08",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "All configured free Gemini and OpenRouter LLM providers returned rate-limit (429) or quota errors during the topic search step, preventing the workflow from generating video ideas.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50822933945",
+  "date": "2026-12-21 15:00",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The Wikimedia image search and the Gemini AI service were both temporarily overloaded and returned server errors (503 and 'too busy'), causing the script to fail after exhausting all fallback options.",
+  "action": "re-ran the factory once"
  }
 ]
