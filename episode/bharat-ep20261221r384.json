@@ -1,0 +1,694 @@
+{
+ "title": "Sahara Ke Neeche Itna Pani Kahan Se Aya? | LIBYA Ka Mega Project",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Libya",
+    "Egypt",
+    "Chad",
+    "Sudan"
+   ],
+   "highlight": [
+    "Libya"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SAHARA DESERT",
+   "date": "1953",
+   "narration": "इमेजिन करिए, आप सहारा डेजर्ट के बीचों-बीच खड़े हैं जहाँ दूर-दूर तक सिर्फ जलती हुई रेत है। लेकिन आपके पैरों के ठीक 500 मीटर नीचे, करोड़ों लीटर मीठा पानी बह रहा है। मैं हूँ मीरा, और पोलो हिंदी के आज के एपिसोड में हम एक ऐसे प्रोजेक्ट की बात करेंगे जिसने पूरी दुनिया को चौंका दिया था।",
+   "shots": [
+    {
+     "cue": "मीठा",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/mmr_13.jpg",
+     "caption": "Pipes ki khudaai",
+     "sub": "1988",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r384/libyagreatmanmaderiver.jpg",
+   "caption": "Project ki shuruat",
+   "sub": "1987",
+   "move": "out",
+   "date": "1953",
+   "narration": "ये कोई कुदरती नदी नहीं है, बल्कि इंसानों का बनाया हुआ दुनिया का सबसे बड़ा इरिगेशन नेटवर्क है। इसे 'ग्रेट मैन-मेड रिवर' कहा जाता है। लेकिन सवाल ये है कि इतने सूखे देश के पास इतना पानी आया कहाँ से? और इसे बनाने के लिए सहारा की रेत के नीचे 2,800 किलोमीटर लंबी पाइप्स कैसे बिछाई गईं?",
+   "shots": [
+    {
+     "cue": "पाइप्स",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/manmaderiverlibya_7a.jpg",
+     "caption": "Badi pipes ka transport",
+     "sub": "1988",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "OIL NAHI, PANI MILA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Libya"
+   ],
+   "highlight": [
+    "Libya"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "OIL SEARCH 1953",
+   "date": "1950S",
+   "narration": "कहानी शुरू होती है 1953 में, जब लीबिया के दक्षिण में इंजीनियर तेल की तलाश कर रहे थे। तेल तो मिला, लेकिन उसके साथ कुछ और भी मिला जिसने लीबिया की किस्मत बदल दी। उन्हें ज़मीन के नीचे पानी का एक बहुत बड़ा भंडार मिला जिसे 'नूबियन सैंडस्टोन एक्विफर' कहते हैं।",
+   "shots": [
+    {
+     "cue": "भंडार",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/tripolitania_eyalet_ottoman.jpg",
+     "caption": "Purana Libya map",
+     "sub": "1795",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r384/grandomarmukhtar_aster_20060.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "1950S",
+   "narration": "ये कोई मामूली पानी नहीं था। ये 'फॉसिल वाटर' था, जो आखिरी आइस एज के दौरान ज़मीन के नीचे जमा हो गया था। यानी ये पानी हज़ारों साल पुराना है और ये खुद को दोबारा नहीं भर सकता। लेकिन लीबिया के लिए ये किसी सोने की खान से कम नहीं था, क्योंकि उनके शहरों में पानी की भारी कमी थी।",
+   "shots": [
+    {
+     "cue": "सोने",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/costa_della_tripolitania_191.jpg",
+     "caption": "Libya ki coast line",
+     "sub": "1912",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GADDAFI KA ZIDDI SAPNA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r384/the_great_man_river_builder.jpg",
+   "caption": "Muammar Gaddafi",
+   "sub": "1985",
+   "move": "in",
+   "date": "1984",
+   "narration": "1960 के दशक के आखिर में इस पानी को उत्तर के शहरों तक पहुँचाने का प्लान बना। लेकिन काम शुरू हुआ 1984 में। लीबिया के लीडर मुअम्मर गद्दाफी ने इसे 'दुनिया का आठवां अजूबा' कहा था। उन्होंने तय किया कि वो अपनी जनता को सस्ता पानी देंगे, और वो भी बिना किसी विदेशी बैंक से लोन लिए।",
+   "shots": [
+    {
+     "cue": "लोन",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/great_manmade_river_libya.jpg",
+     "caption": "Currency par project",
+     "sub": "2008",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Project Cost vs Loans",
+   "items": [
+    {
+     "label": "Total Cost",
+     "value": "$25 Billion",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Foreign Loans",
+     "value": "$0",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1984",
+   "narration": "सोचिए, 25 बिलियन डॉलर का प्रोजेक्ट और एक भी रुपया उधार नहीं! गद्दाफी सरकार ने खुद इसकी फंडिंग की। साउथ कोरिया की डोंग आह कंसोर्टियम कंपनी को इसका ठेका दिया गया। पाइप्स बनाने के लिए इटली से स्टील मंगवाया गया और लीबिया के ब्रेगा पोर्ट पर सामान उतरने लगा।",
+   "shots": [
+    {
+     "cue": "इटली",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Libya"
+     ],
+     "highlight": [
+      "Italy",
+      "Libya"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRADE ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ENGINEERING KA KARISHMA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Daily Water Supply",
+   "sub": "Cubic Meters",
+   "items": [
+    {
+     "label": "GMRP Supply",
+     "value": 6500000.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "1990S",
+   "narration": "इंजीनियरिंग का लेवल देखिए—1,300 से ज़्यादा कुएँ खोदे गए, जिनमें से कई 500 मीटर से भी गहरे थे। पाइप्स का नेटवर्क इतना बड़ा था कि इसकी कुल लंबाई 2,820 किलोमीटर तक पहुँच गई। हर दिन यहाँ से 65 लाख क्यूबिक मीटर पानी शहरों की तरफ भेजा जाने लगा।",
+   "shots": [
+    {
+     "cue": "लंबाई",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/manmaderiverlibya_5.jpg",
+     "caption": "Pipe construction",
+     "sub": "1988",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r384/grandomarmukhtar_aster_20060.jpg",
+   "caption": "Omar Mukhtar Reservoir",
+   "sub": "2006",
+   "move": "out",
+   "fit": "contain",
+   "date": "1990S",
+   "narration": "एक और अजीब बात! स्पेन के एक इंजीनियर एंटोनियो इबनेज़ डी अल्बा ने यहाँ 50,000 आर्टिफीसियल खजूर के पेड़ लगाए। ये पेड़ असली नहीं थे, बल्कि पानी को कंडेंस करने के लिए बनाए गए थे। इसमें 1 बिलियन यूरो का इन्वेस्टमेंट किया गया था ताकि रेगिस्तान में पानी को बचाया जा सके।",
+   "shots": [
+    {
+     "cue": "खजूर",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/gmmrp_great_man_made_river_p.jpg",
+     "caption": "Desert battle slogan",
+     "sub": "Libya",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "YUDDH AUR BARBADI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Libya"
+   ],
+   "highlight": [
+    "Libya"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "2011 CONFLICT",
+   "date": "2011-2020",
+   "narration": "लेकिन फिर सब कुछ बदलने लगा। 2011 के सिविल वॉर के दौरान, नाटो के एयर स्ट्राइक ने ब्रेगा में पाइप बनाने वाली फैक्ट्री को तबाह कर दिया। नाटो का दावा था कि वहाँ रॉकेट लॉन्चर छिपे थे, लेकिन इसके सबूत बहुत कम थे। धीरे-धीरे ये शानदार प्रोजेक्ट जंग की भेंट चढ़ने लगा।",
+   "shots": [
+    {
+     "cue": "फैक्ट्री",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/tripolitania_map.jpg",
+     "caption": "Tripolitania region",
+     "sub": "2010",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r384/tripolitania_vilayet_ottoman.jpg",
+   "caption": "Historical context",
+   "sub": "1900",
+   "move": "out",
+   "date": "2011-2020",
+   "narration": "दूसरे सिविल वॉर के दौरान, 479 में से 101 कुओं को तोड़ दिया गया। अप्रैल 2020 में तो एक हथियारबंद गुट ने पानी के कंट्रोल स्टेशन पर ही कब्ज़ा कर लिया, जिससे त्रिपोली के 20 लाख लोगों का पानी कट गया। जो प्रोजेक्ट लोगों की प्यास बुझाने के लिए था, वो अब जंग का हथियार बन चुका था।",
+   "shots": [
+    {
+     "cue": "हथियार",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/map_of_tripolitania_republic.jpg",
+     "caption": "Regional instability",
+     "sub": "2023",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KAB TAK CHALEGA?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Water Life Expectancy",
+   "items": [
+    {
+     "label": "Optimistic",
+     "value": "1,000 Years",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Pessimistic",
+     "value": "60 Years",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "FUTURE",
+   "narration": "अब सबसे बड़ा सवाल—ये पानी कब तक चलेगा? कुछ एक्सपर्ट्स कहते हैं कि ये 1,000 साल तक चल सकता है, लेकिन कुछ का मानना है कि 60 से 100 साल में ये सूख जाएगा। क्योंकि ये पानी दोबारा नहीं भर रहा, लीबिया के पास वक्त बहुत कम है।",
+   "shots": [
+    {
+     "cue": "सूख",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/north_african_thekla_s_lark.jpg",
+     "caption": "Desert wildlife",
+     "sub": "Tunisia",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r384/ottoman_tripolitania_eyalet.jpg",
+   "caption": "Libya geography",
+   "sub": "Historical",
+   "move": "out",
+   "fit": "contain",
+   "date": "FUTURE",
+   "narration": "हैरानी की बात ये है कि इस सिस्टम से पानी निकालना समंदर के पानी को साफ करने यानी डिसेलिनेशन से 10 गुना सस्ता पड़ता है। पर क्या सिर्फ सस्ता होना काफी है अगर वो खत्म होने वाला हो? आपको क्या लगता है, क्या लीबिया को समंदर के पानी पर शिफ्ट हो जाना चाहिए? कमेंट्स में बताइए। मैं हूँ मीरा, ये था पोलो हिंदी—सब्सक्राइब करना मत भूलना, मिलते हैं अगले मैप पर!",
+   "shots": [
+    {
+     "cue": "सस्ता",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/african_wild_dog_at_working.jpg",
+     "caption": "Regional nature",
+     "sub": "South Africa",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PIPES KA PATAAL LOK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r384/manmaderiverlibya_7a.jpg",
+   "caption": "Vishaal pipes ka transport",
+   "sub": "1988",
+   "move": "in",
+   "date": "1984-1996",
+   "narration": "रेगिस्तान के नीचे पानी पहुँचाना कोई छोटा काम नहीं था। इसके लिए जो पाइप्स इस्तेमाल हुईं, वो इतनी बड़ी थीं कि एक-एक पाइप के अंदर से पूरा ट्रक गुज़र सकता है। इन पाइप्स को बनाने के लिए लीबिया ने ब्रेगा और सरिर में अपनी खुद की विशाल फैक्ट्रियां खड़ी कीं। ये दुनिया की सबसे बड़ी 'प्री-स्ट्रेस्ड कंक्रीट सिलेंडर' पाइप्स थीं।",
+   "shots": [
+    {
+     "cue": "ट्रक",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/manmaderiverlibya_5.jpg",
+     "caption": "Pipe manufacturing unit",
+     "sub": "1988",
+     "move": "left"
+    },
+    {
+     "cue": "फैक्ट्रियां",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/libyagreatmanmaderiver.jpg",
+     "caption": "Factory construction",
+     "sub": "1987",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy",
+    "Libya",
+    "Australia"
+   ],
+   "highlight": [
+    "Italy",
+    "Libya"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL LOGISTICS",
+   "date": "1984-1996",
+   "narration": "इन पाइप्स के अंदर हज़ारों किलोमीटर लंबा मज़बूत स्टील वायर लगा था, जो खास तौर पर इटली के मिलान और नेपल्स की कंपनी 'रेडाएली टेक्ना' (Redaelli Tecna) से मँगवाया गया था। सोचिए, एक-एक पाइप का वज़न कई हाथियों के बराबर था! इनको जंग से बचाने के लिए ऑस्ट्रेलिया की एक कंपनी, AMAC कोरोज़न प्रोटेक्शन ने खास तकनीक दी ताकि ये ज़मीन के नीचे सालों-साल टिकी रहें।",
+   "shots": [
+    {
+     "cue": "हाथियों",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/mmr_13.jpg",
+     "caption": "Pipes ki gehraai",
+     "sub": "1988",
+     "move": "in"
+    },
+    {
+     "cue": "ऑस्ट्रेलिया",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/de_wildt_cheetah_and_wildlif.jpg",
+     "caption": "Transporting steel-reinforced pipes",
+     "move": "in",
+     "sub": "1988"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Excavation Scale",
+   "sub": "Million Cubic Meters",
+   "items": [
+    {
+     "label": "Phase 1 Excavation",
+     "value": 85.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "1984-1996",
+   "narration": "फेज़ 1 के दौरान ही 8.5 करोड़ क्यूबिक मीटर मिट्टी खोदी गई—ये इतनी मिट्टी है जिससे कई ऊँचे पहाड़ बन सकते हैं। इस महा-प्रोजेक्ट को मुमकिन बनाने के लिए साउथ कोरिया की 'डोंग आह कंसोर्टियम' कंपनी के हज़ारों वर्कर्स ने दिन-रात काम किया। गद्दाफी का सपना था कि लीबिया को अनाज के लिए किसी और देश के सामने हाथ न फैलाना पड़े।",
+   "shots": [
+    {
+     "cue": "पहाड़",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/dewildt_cheetah_and_wildlife.jpg",
+     "caption": "Trench digging work",
+     "move": "in",
+     "sub": "1988"
+    },
+    {
+     "cue": "कोरिया",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/the_great_man_river_builder.jpg",
+     "caption": "Gaddafi's vision",
+     "sub": "1985",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r384/gmmrp_great_man_made_river_p.jpg",
+   "caption": "Desert battle for water",
+   "sub": "Libya",
+   "move": "left",
+   "date": "1984-1996",
+   "narration": "लेकिन गद्दाफी सिर्फ पाइप्स बिछाकर नहीं रुकना चाहते थे। उन्हें डर था कि रेगिस्तान की झुलसती गर्मी पानी को सोख लेगी। इसीलिए उन्होंने स्पेन के एक जीनियस इंजीनियर, एंटोनियो इबनेज़ डी अल्बा को बुलाया। एंटोनियो ने एक ऐसा आइडिया दिया जो सुनने में किसी साइंस-फिक्शन फिल्म जैसा लगता है। उन्होंने रेगिस्तान में 50,000 'आर्टिफीसियल खजूर के पेड़' लगाने का प्लान बनाया।",
+   "shots": [
+    {
+     "cue": "गर्मी",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/great_manmade_river_libya.jpg",
+     "caption": "Reservoir in the heat",
+     "move": "out",
+     "sub": "Satellite View"
+    },
+    {
+     "cue": "खजूर",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/north_african_thekla_s_lark.jpg",
+     "caption": "Sahara Desert environment",
+     "sub": "Tunisia",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Artificial Palm Project",
+   "items": [
+    {
+     "label": "Number of Trees",
+     "value": "50,000",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Total Investment",
+     "value": "1 Billion Euros",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1984-1996",
+   "narration": "ये पेड़ प्लास्टिक के नहीं थे, बल्कि एक हाई-टेक कंडेंसेशन सिस्टम थे। इनका काम था हवा की नमी को सोखकर उसे पानी की बूंदों में बदलना। इस एक अनोखे प्रोजेक्ट पर गद्दाफी सरकार ने 1 बिलियन यूरो खर्च कर दिए! लेकिन क्या ये करोड़ों के नकली पेड़ वाकई रेगिस्तान की प्यास बुझा पाए? या फिर ये सिर्फ एक तानाशाह की ज़िद थी जिसने लीबिया की दौलत को खतरे में डाल दिया?",
+   "shots": [
+    {
+     "cue": "नमी",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/tripolitania_map.jpg",
+     "caption": "Grand Omar Mukhtar Reservoir",
+     "move": "out",
+     "fit": "contain",
+     "sub": "2006"
+    },
+    {
+     "cue": "दौलत",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/tripolitania_eyalet_ottoman.jpg",
+     "caption": "Project on 20 Dinar note",
+     "move": "out",
+     "sub": "2008"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAHARA KA BHAVISHYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Libya",
+    "Egypt",
+    "Sudan",
+    "Chad"
+   ],
+   "highlight": [
+    "Libya",
+    "Egypt",
+    "Sudan",
+    "Chad"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NUBIAN AQUIFER SYSTEM",
+   "date": "FUTURE",
+   "narration": "ग्रेट मैन-मेड रिवर की सबसे चौंकाने वाली बात इसका पानी है। ये कोई बारिश या पिघलती बर्फ का पानी नहीं है, बल्कि 'फॉसिल वॉटर' है। ये पानी तब ज़मीन के नीचे जमा हुआ था जब आखिरी आइस एज चल रही थी और सहारा का रेगिस्तान असल में एक हरा-भरा जंगल था। नूबियन सैंडस्टोन एक्विफर नाम का ये भंडार इतना बड़ा है कि इसमें चार देशों का पानी समाया है।",
+   "shots": [
+    {
+     "cue": "वॉटर'",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/tripolitania_vilayet_ottoman.jpg",
+     "caption": "Desert ecosystem",
+     "move": "out",
+     "sub": "North Africa"
+    },
+    {
+     "cue": "हराभरा",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/de_wildt_cheetah_and_wildlif.jpg",
+     "caption": "Regional history",
+     "move": "out",
+     "sub": "1900"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Water Dependence",
+   "sub": "Libya Fresh Water",
+   "items": [
+    {
+     "label": "GMRP Supply",
+     "value": 70.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Other Sources",
+     "value": 30.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "FUTURE",
+   "narration": "लीबिया अपनी ज़रूरत का 70% ताज़ा पानी इसी सिस्टम से लेता है। यहाँ 1,300 से ज़्यादा कुएँ हैं, जिनमें से ज़्यादातर 500 मीटर से भी गहरे हैं। 1990 से UNESCO भी लीबिया के इंजीनियर्स को इस सिस्टम को चलाने की ट्रेनिंग दे रहा है। लेकिन यहाँ एक बहुत बड़ा 'कैच' है। ये पानी दोबारा नहीं भरेगा। एक बार ये खत्म हुआ, तो लीबिया फिर से प्यासा हो जाएगा।",
+   "shots": [
+    {
+     "cue": "गहरे",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/dewildt_cheetah_and_wildlife.jpg",
+     "caption": "Deep well excavation",
+     "move": "out",
+     "sub": "1988"
+    },
+    {
+     "cue": "ट्रेनिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/ottoman_tripolitania_eyalet.jpg",
+     "caption": "Engineering technicalities",
+     "move": "out",
+     "fit": "contain",
+     "sub": "1988"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "How long will it last?",
+   "items": [
+    {
+     "label": "Optimistic View",
+     "value": "1,000 Years",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Pessimistic View",
+     "value": "60 Years",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "FUTURE",
+   "narration": "अगर हम 2007 की रफ्तार से पानी निकालें, तो शायद ये 1,000 साल तक चल जाए। लेकिन बढ़ती आबादी और जंग की वजह से ये अनुमान बदल रहे हैं। कुछ एक्सपर्ट्स का मानना है कि ये सिर्फ 60 से 100 साल में खत्म हो सकता है। 2011 में जब नाटो ने ब्रेगा की फैक्ट्री पर बमबारी की, तो उन्होंने दावा किया कि वहाँ हथियार छिपे थे। लेकिन उस हमले ने लीबिया के भविष्य पर एक गहरा ज़ख्म छोड़ दिया।",
+   "shots": [
+    {
+     "cue": "अनुमान",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/costa_della_tripolitania_191.jpg",
+     "caption": "Tripolitania region",
+     "move": "out",
+     "sub": "2010"
+    },
+    {
+     "cue": "हथियार",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/map_of_tripolitania_republic.jpg",
+     "caption": "Conflict zones",
+     "sub": "2023",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r384/african_wild_dog_at_working.jpg",
+   "caption": "Regional instability",
+   "move": "out",
+   "sub": "Historical Context",
+   "date": "FUTURE",
+   "narration": "पाइप्स की मरम्मत करना अब बहुत मुश्किल हो गया है। 2014 से 2020 के बीच चले दूसरे सिविल वॉर के दौरान पश्चिमी हिस्से के 479 कुओं में से 101 को तोड़ दिया गया। अप्रैल 2020 में एक हथियारबंद गुट ने पानी की सप्लाई रोक दी, जिससे त्रिपोली के 20 लाख लोग प्यासे रह गए। यूनाइटेड नेशंस ने इसे एक गंभीर मानवीय संकट करार दिया है।",
+   "shots": [
+    {
+     "cue": "मरम्मत",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/libyagreatmanmaderiver.jpg",
+     "caption": "Damaged pipeline logistics",
+     "move": "left",
+     "sub": "1988"
+    },
+    {
+     "cue": "संकट",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/grandomarmukhtar_aster_20060.jpg",
+     "caption": "Impact on environment",
+     "move": "left",
+     "fit": "contain",
+     "sub": "South Africa"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Cost Comparison",
+   "items": [
+    {
+     "label": "GMRP Water",
+     "value": "10% Cost",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Desalination",
+     "value": "100% Cost",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "FUTURE",
+   "narration": "हैरानी की बात ये है कि इस सिस्टम से पानी निकालना समंदर के पानी को साफ करने यानी 'डिसेलिनेशन' से 10 गुना सस्ता पड़ता है। पर क्या सिर्फ सस्ता होना काफी है अगर वो खत्म होने वाला हो? क्या लीबिया को अब सोलर एनर्जी और डिसेलिनेशन की तरफ मुड़ना चाहिए? आपको क्या लगता है, क्या गद्दाफी का ये सपना लीबिया के लिए वरदान था या एक बोझ? कमेंट्स में अपनी राय ज़रूर दीजिए। मैं हूँ मीरा, और आप देख रहे थे पोलो हिंदी। सब्सक्राइब करना मत भूलना, मिलते हैं अगले मैप पर! Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "सस्ता",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/manmaderiverlibya_5.jpg",
+     "caption": "Economic impact",
+     "move": "left",
+     "sub": "2008"
+    },
+    {
+     "cue": "वरदान",
+     "type": "image",
+     "src": "images/bharat-ep20261221r384/manmaderiverlibya_7a.jpg",
+     "caption": "Legacy of the project",
+     "move": "left",
+     "sub": "1985"
+    }
+   ]
+  }
+ ]
+}
