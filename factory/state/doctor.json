@@ -1,13 +1,5 @@
 [
  {
-  "run": "49124185844",
-  "date": "2026-12-13 15:41",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "Remotion render aborted because the local image file 'real_cuerpo_de_ingenieros_cr.jpg' was missing or failed to load from localhost:3000, and the video component does not gracefully handle missing image errors.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/24 - auto-merged and re-ran"
- },
- {
   "run": "49128982480",
   "date": "2026-12-13 15:48",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The Wikimedia Commons search API experienced temporary rate-limiting and busy errors ('cirrussearch-too-busy-error'), which subsequently caused downstream LLM parsing errors and failure to generate the required Shorts.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "50748952440",
+  "date": "2026-12-21 07:23",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload script encountered a temporary error or network glitch when trying to publish the video and shorts, causing the script to exit with code 1.",
   "action": "re-ran the factory once"
  }
 ]
