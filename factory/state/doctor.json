@@ -1,13 +1,5 @@
 [
  {
-  "run": "49566552056",
-  "date": "2026-12-15 18:08",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "transient",
-  "summary": "The Remotion render failed because a local image asset failed to load within chunk 2, but this is typically a transient file server or server-side browser loading glitch that resolves upon resume or re-running the workflow step.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "49610900087",
   "date": "2026-12-15 18:42",
   "step": "2 Research, write, fact-check, quality gate",
@@ -795,6 +787,14 @@
   "run": "50922768128",
   "date": "2026-12-21 23:27",
   "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50924203020",
+  "date": "2026-12-21 23:40",
+  "step": "2 Research, write, fact-check, quality gate",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
