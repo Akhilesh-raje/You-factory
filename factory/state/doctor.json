@@ -1,13 +1,5 @@
 [
  {
-  "run": "49144839681",
-  "date": "2026-12-13 18:30",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "OpenRouter's free daily quota was exhausted ('free-models-per-day' HTTP 429), leaving the script without viable fallback LLMs when Gemini returned malformed JSON.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "49144825232",
   "date": "2026-12-13 18:39",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The workflow run failed because of temporary Wikimedia Commons API timeouts ('cirrussearch-too-busy-error') and transient LLM errors during script execution.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50899254534",
+  "date": "2026-12-21 21:21",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube channel has reached its daily upload limit, triggering a 'uploadLimitExceeded' error from the YouTube Data API.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
