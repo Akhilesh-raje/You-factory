@@ -793,10 +793,10 @@
  },
  {
   "run": "50762440604",
-  "date": "2026-12-21 09:02",
+  "date": "2026-12-21 09:04",
   "step": "6 Upload to YouTube",
   "kind": "needs_user",
-  "summary": "Both the YouTube upload and Google Drive archival scripts failed simultaneously, which typically indicates that the Google OAuth refresh token has expired or been revoked.",
+  "summary": "The YouTube authentication token for the 'main' channel has likely expired or been revoked, as uploads for this channel have been failing for several days while other channels (like 'bharat') continue to work.",
   "action": "opened an issue for you"
  }
 ]
