@@ -758,5 +758,13 @@
   "kind": "transient",
   "summary": "The workflow failed because Wikimedia Commons returned a 'too busy' error and free LLM extension requests intermittently failed or returned malformed JSON during the writing and quality gate checks. Re-running the action will usually succeed once service loads normalize.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50722387576",
+  "date": "2026-12-21 03:51",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube Data API returned an 'uploadLimitExceeded' error because the channel has reached its daily video upload quota limit.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
