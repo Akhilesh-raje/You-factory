@@ -1,13 +1,5 @@
 [
  {
-  "run": "49147087513",
-  "date": "2026-12-13 18:41",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The episode generation failed because the final script length of 906 words fell just slightly short of the quality gate's minimum word count threshold (937 words) after several repair and extension attempts.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "49151016885",
   "date": "2026-12-13 19:31",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step and subsequent archive script failed due to an intermittent network timeout or temporary API connectivity glitch when contacting Google services.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50902615700",
+  "date": "2026-12-21 21:37",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step or the subsequent archive script encountered a temporary network hiccup or API rate limit during execution. Retrying the workflow should resolve the issue.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
