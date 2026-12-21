@@ -774,5 +774,13 @@
   "kind": "transient",
   "summary": "The automated step failed due to a combination of temporary Wikimedia Commons search busy errors and repeated quality gate length rejections, eventually leading to a short-generation failure that will self-correct on the next retry.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50723999749",
+  "date": "2026-12-21 04:14",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow failed because Wikimedia Commons' search API returned a temporary 'too busy' error ('cirrussearch-too-busy-error'), followed by intermittent LLM JSON formatting errors during the automated writing stage.",
+  "action": "re-ran the factory once"
  }
 ]
