@@ -1,13 +1,5 @@
 [
  {
-  "run": "48987163808",
-  "date": "2026-12-12 14:47",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "bug",
-  "summary": "The Wikimedia Commons search helper assumes the API response always contains a 'query' key, causing a KeyError when the API returns an error or unexpected response structure.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/10 - auto-merged and re-ran"
- },
- {
   "run": "48993930399",
   "date": "2026-12-12 15:58",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "7 Archive to Google Drive (one folder per video) and prune",
   "kind": "transient",
   "summary": "The Google Drive API archive step experienced a temporary network timeout or rate limit hiccup while uploading and pruning files for episode bharat-ep20261220r321.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "50737473862",
+  "date": "2026-12-21 05:56",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network issue or API timeout while transmitting episode ep20261221r342 and its associated shorts.",
   "action": "re-ran the factory once"
  }
 ]
