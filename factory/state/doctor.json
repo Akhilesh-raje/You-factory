@@ -1,13 +1,5 @@
 [
  {
-  "run": "49247568763",
-  "date": "2026-12-14 09:03",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The map generation script crashed with a TypeError because the translation parameter ('tx') evaluated to None when processing a map view.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/42 - auto-merged and re-ran"
- },
- {
   "run": "49254204365",
   "date": "2026-12-14 09:52",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "transient",
   "summary": "The YouTube upload step experienced a temporary network or API timeout failure while attempting to publish the scheduled videos.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "50907976475",
+  "date": "2026-12-21 22:15",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow encountered temporary Wikimedia API rate-limiting errors (\"cirrussearch-too-busy-error\") and downstream LLM service availability issues (503 errors and overloaded free models), which eventually caused malformed JSON responses and a missing scenes key during fact-checking.",
   "action": "re-ran the factory once"
  }
 ]
