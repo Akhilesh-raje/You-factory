@@ -1,13 +1,5 @@
 [
  {
-  "run": "49559051642",
-  "date": "2026-12-15 14:45",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The episode generation failed because free LLM endpoints intermittently timed out and failed (HTTP 503 errors and empty responses), resulting in a truncated script length (424 words instead of the required 937–2392 range) during the quality gate check.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "49566552056",
   "date": "2026-12-15 18:08",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -794,6 +786,14 @@
  {
   "run": "50919157298",
   "date": "2026-12-21 23:10",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50922768128",
+  "date": "2026-12-21 23:27",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
