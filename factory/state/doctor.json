@@ -1,13 +1,5 @@
 [
  {
-  "run": "49129919483",
-  "date": "2026-12-13 15:58",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The episode generation process produced a script where nearly all image references are 'undefined.jpg', causing the validation check to fail.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/26 - auto-merged and re-ran"
- },
- {
   "run": "49130940001",
   "date": "2026-12-13 16:17",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "transient",
   "summary": "The YouTube upload step encountered a temporary execution failure during the pipeline run, but since the core API call and network components are standard, retrying the workflow should succeed.",
+  "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50750920433",
+  "date": "2026-12-21 07:49",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step experienced a temporary network or API timeout while transmitting video segments, resulting in an exit code 1 which also interrupted the Google Drive archiving step.",
   "action": "already a retry - waiting for the next scheduled run"
  }
 ]
