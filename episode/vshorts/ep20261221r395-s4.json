@@ -1,0 +1,43 @@
+{
+ "title": "COMB TEETH / FOR GROOMING",
+ "shortTitle": [
+  "COMB TEETH",
+  "FOR GROOMING"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261221r395/cynocephalus_volans_brehm188.jpg",
+   "caption": "Unique anatomy",
+   "sub": "",
+   "move": "in",
+   "old": true,
+   "narration": "The Colugo has one of the strangest sets of teeth in the animal kingdom: they are shaped like combs.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "20 Tines per Tooth",
+   "narration": "Each incisor is comb-like in shape with up to 20 tines on each tooth, analogous in function to the incisor suite in strepsirrhines, which is used for grooming.",
+   "shots": [],
+   "bg": "images/ep20261221r395/indonesian_jungle_prague_zoo.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261221r395/colugo_s_claw.jpg",
+   "caption": "Evolutionary tools",
+   "sub": "",
+   "move": "out",
+   "fit": "contain",
+   "narration": "It's a specialized tool found in almost no other mammal. Discover why they evolved this way on Polo.",
+   "shots": []
+  }
+ ]
+}

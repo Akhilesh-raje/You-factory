@@ -1,0 +1,488 @@
+{
+ "title": "Why This 'FLYING' Primate Never Actually Flies",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/colugo_galeopterus_variegatu.jpg",
+   "caption": "The Sunda Colugo",
+   "sub": "Singapore",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "Imagine an animal that can travel as far as 70 m from one tree to another without losing much altitude, with a Malayan colugo having been observed traveling about 150 m in one glide. Polo here. I'm Maya, and this creature honestly blew my mind because it's been lying to us with its name for centuries.",
+   "shots": [
+    {
+     "cue": "altitude",
+     "type": "image",
+     "src": "images/ep20261221r395/csiro_scienceimage_3827_trop.jpg",
+     "caption": "The rainforest canopy",
+     "sub": "Southeast Asia",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261221r395/colugo_cynocephalus_variegat.jpg",
+     "caption": "A master of disguise",
+     "sub": "Bako NP, Malaysia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Malaysia",
+    "Indonesia",
+    "Philippines",
+    "Thailand",
+    "Myanmar"
+   ],
+   "highlight": [
+    "Malaysia",
+    "Indonesia",
+    "Philippines"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COLUGO HABITAT",
+   "date": "PRESENT DAY",
+   "narration": "People call it the flying lemur, but here is the catch: it doesn't fly, and it definitely isn't a lemur. It is actually a Colugo. And in the dense jungles of Southeast Asia, it has developed a way of moving that makes every other gliding mammal look like an amateur.",
+   "shots": [
+    {
+     "cue": "lemur",
+     "type": "image",
+     "src": "images/ep20261221r395/cynocephalus_volans_brehm188.jpg",
+     "caption": "Philippine Colugo",
+     "sub": "1883 Illustration",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "dense",
+     "type": "image",
+     "src": "images/ep20261221r395/lush_tropical_foliage_in_the.jpg",
+     "caption": "Rainforest understorey",
+     "sub": "Sundaland",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Gliding Distance",
+   "items": [
+    {
+     "label": "Flying Squirrel",
+     "value": "50m",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Colugo",
+     "value": "150m",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "While a flying squirrel might manage a decent jump, the Colugo can travel the length of one and a half football fields in a single go. But how do you stay in the air that long when you weigh as much as a bag of sugar? The answer is written in their very skin.",
+   "shots": [
+    {
+     "cue": "sugar",
+     "type": "image",
+     "src": "images/ep20261221r395/galeopterus_variegatus_47692.jpg",
+     "caption": "Lightweight build",
+     "sub": "Myanmar",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SKIN WING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/patagium_flying_squirrel_psf.jpg",
+   "caption": "Comparing membranes",
+   "sub": "Gliding mechanics",
+   "move": "in",
+   "date": "80 MILLION YEARS AGO",
+   "narration": "Biologists put these animals in their own special order called Dermoptera. In Ancient Greek, that literally means 'skin wing'. And when you see one spread out, you understand why. Their skin membrane, or patagium, is the most extensive of any mammal on Earth.",
+   "shots": [
+    {
+     "cue": "spread",
+     "type": "image",
+     "src": "images/ep20261221r395/sunda_flying_lemur.jpg",
+     "caption": "The massive patagium",
+     "sub": "Indonesia",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/philippine_flying_lemur_at_t.jpg",
+   "caption": "Total body coverage",
+   "sub": "Albuquerque Sanctuary",
+   "move": "out",
+   "fit": "contain",
+   "date": "80 MILLION YEARS AGO",
+   "narration": "It doesn't just run between their legs. It goes from the neck to the very tips of their fingers, and all the way to the end of their tail. Even the spaces between their toes are webbed. When they leap, they reach lengths of 35 to 40 cm and basically turn into a living kite.",
+   "shots": [
+    {
+     "cue": "kite",
+     "type": "image",
+     "src": "images/ep20261221r395/cynocephalus_volans_58339590.jpg",
+     "caption": "Philippine Colugo",
+     "sub": "Dermoptera",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/colugo_s_claw.jpg",
+   "caption": "Sharp, non-opposable claws",
+   "sub": "Close-up",
+   "move": "in",
+   "fit": "contain",
+   "date": "80 MILLION YEARS AGO",
+   "narration": "But here is the weird part. Evolution gave them this incredible 'wing', but it forgot to give them a way to climb back up efficiently. Because they lack opposable thumbs, they can't grab branches like a monkey. Instead, they have to hop up the bark like a glitchy robot.",
+   "shots": [
+    {
+     "cue": "monkey",
+     "type": "image",
+     "src": "images/ep20261221r395/indonesian_jungle_prague_zoo.jpg",
+     "caption": "Macaque exhibit",
+     "sub": "Prague Zoo",
+     "move": "left"
+    },
+    {
+     "cue": "robot",
+     "type": "image",
+     "src": "images/ep20261221r395/pavilion_of_indonesian_jungl.jpg",
+     "caption": "Vertical climbing",
+     "sub": "Zoo habitat",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PRIMATE COUSIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/cynocephalus_volans_brehm188.jpg",
+   "caption": "Dog-like features",
+   "sub": "Taxonomy",
+   "move": "right",
+   "old": true,
+   "date": "80 MILLION YEARS AGO",
+   "narration": "If they aren't lemurs, what are they? For a long time, scientists were stumped. Their heads look like tiny dogs, which is why their family name, Cynocephalidae, means 'dog-headed'. But DNA testing recently dropped a bombshell on the tree of life.",
+   "shots": [
+    {
+     "cue": "bombshell",
+     "type": "image",
+     "src": "images/ep20261221r395/malay_archipelago_map_wallac.jpg",
+     "caption": "Wallace's research",
+     "sub": "1869 Map",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Indonesia",
+    "Australia"
+   ],
+   "highlight": [
+    "Indonesia",
+    "Malaysia"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANCIENT LINEAGE",
+   "date": "80 MILLION YEARS AGO",
+   "narration": "Colugos are actually the closest living relatives to primates. That means they are more closely related to you and me than they are to squirrels or bats. The ancestors of the colugos are estimated to split from other mammals about 80 million years ago and just... stayed in the trees.",
+   "shots": [
+    {
+     "cue": "ancestor",
+     "type": "image",
+     "src": "images/ep20261221r395/tupaia_tana_j_smit.jpg",
+     "caption": "Early mammal relative",
+     "sub": "1876",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/colugo_cynocephalus_variegat.jpg",
+   "caption": "Grooming behavior",
+   "sub": "Sarawak, Malaysia",
+   "move": "right",
+   "date": "80 MILLION YEARS AGO",
+   "narration": "They even have specialized comb-like teeth with up to 20 tines on each one. They use these for grooming their fur, just like some lemurs do. It is a classic case of nature coming up with the same brilliant idea twice. But their parenting? That is totally unique.",
+   "shots": [
+    {
+     "cue": "parenting",
+     "type": "image",
+     "src": "images/ep20261221r395/sunda_flying_lemur.jpg",
+     "caption": "Mother and young",
+     "sub": "Indonesia",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE POUCH THAT ISN'T",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/pink_wing_flying_fish.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "A newborn Colugo is tiny. It weighs only about 35 grams. To put that in perspective, that is less than a single golf ball. They are born underdeveloped, almost like a kangaroo, but Colugos aren't marsupials. They are placental mammals like us.",
+   "shots": [
+    {
+     "cue": "kangaroo",
+     "type": "image",
+     "src": "images/ep20261221r395/the_malay_archipelago_sago_w.jpg",
+     "caption": "Life in the archipelago",
+     "sub": "1869",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/draco_taeniopterus_gunther_1.jpg",
+   "caption": "The skin pouch",
+   "move": "in",
+   "sub": "Parenting hack",
+   "date": "PRESENT DAY",
+   "narration": "So how do you keep a tiny, helpless baby safe while you are hurtling through the air in the tropical forests of Southeast Asia? The mother Colugo gets creative. She curls her tail up and folds her skin membrane into a warm, secure hammock. It acts as a 'quasi-pouch' for the first six months.",
+   "shots": [
+    {
+     "cue": "hammock",
+     "type": "image",
+     "src": "images/ep20261221r395/colugo_galeopterus_variegatu.jpg",
+     "caption": "Hidden baby",
+     "sub": "Singapore",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/csiro_scienceimage_3830_trop.jpg",
+   "caption": "Night foraging",
+   "sub": "Rainforest canopy",
+   "move": "left",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "The baby clings to her belly for dear life while she glides from tree to tree looking for food. They spend their nights eating leaves, shoots, and sap. It sounds peaceful, but in the Philippines, there is a giant watching them from above.",
+   "shots": [
+    {
+     "cue": "giant",
+     "type": "image",
+     "src": "images/ep20261221r395/csiro_scienceimage_3731_trop.jpg",
+     "caption": "Forest giants",
+     "sub": "Queensland context",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE EAGLE'S MENU",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Philippine Eagle Diet",
+   "sub": "By volume",
+   "items": [
+    {
+     "label": "Colugos",
+     "value": 90.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Other",
+     "value": 10.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "Meet the Philippine eagle. It is one of the largest and most powerful birds on the planet. And it has a very specific taste in food. In some areas, Colugos make up about 90% of this eagle's entire diet. It is a brutal game of hide and seek.",
+   "shots": [
+    {
+     "cue": "eagle",
+     "type": "image",
+     "src": "images/ep20261221r395/jungle_lake_at_the_entrance.jpg",
+     "caption": "Palawan habitat",
+     "sub": "Philippines",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/malay_archipelago_papilio_co.jpg",
+   "caption": "Perfect camouflage",
+   "move": "in",
+   "sub": "Tree bark",
+   "date": "PRESENT DAY",
+   "narration": "During the day, Colugos try to disappear. They tuck themselves into tree holes or cling to bark, using their mottled fur to blend in perfectly with the moss and lichen. But as soon as the sun goes down, they have to move to find enough nutrients in the leaves they eat.",
+   "shots": [
+    {
+     "cue": "nutrients",
+     "type": "image",
+     "src": "images/ep20261221r395/tropical_canopy_mosaic.jpg",
+     "caption": "Fibrous leaves",
+     "sub": "Colugo diet",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/sundaland_landscapes_jpg.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "They travel about 1.7 kilometers every single night. In a forest where the trees are tall and widely spaced, gliding isn't just a party trick—it is the only way to survive without descending to the forest floor, where even more predators are waiting.",
+   "shots": [
+    {
+     "cue": "predators",
+     "type": "image",
+     "src": "images/ep20261221r395/borneo_ecoregions_relief_map.jpg",
+     "caption": "Borneo Lowlands",
+     "sub": "Survival zone",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAST GLIDERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Philippines",
+    "Malaysia",
+    "Indonesia"
+   ],
+   "highlight": [
+    "Philippines"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THREATENED RANGE",
+   "date": "PRESENT DAY",
+   "narration": "Today, there are only two species of Colugo left on Earth: the Sunda and the Philippine. They are the last of an ancient line that has survived for 80 million years. But they are facing a threat that gliding can't fix: the disappearing rainforest.",
+   "shots": [
+    {
+     "cue": "ancient",
+     "type": "image",
+     "src": "images/ep20261221r395/chart_of_the_malay_archipela.jpg",
+     "caption": "Historical range",
+     "sub": "1618 Map",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/dense_tropical_forest_canopy.jpg",
+   "caption": "Vanishing canopy",
+   "sub": "Habitat loss",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "Lowland forests are being cleared, and these animals are still hunted for their meat and fur. In 1996, the Philippine species was declared vulnerable. It has since been downlisted to least-concern, but the pressure from habitat loss hasn't stopped.",
+   "shots": [
+    {
+     "cue": "pressure",
+     "type": "image",
+     "src": "images/ep20261221r395/limestone_cliffs_at_the_entr.jpg",
+     "caption": "Fragmented forests",
+     "sub": "Palawan",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/tropical_canopy_under_cloudy.jpg",
+   "caption": "Life in the clouds",
+   "sub": "Canopy living",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "So, why did they evolve to glide up to about 150 meters? Because in a world of giants and predators, the safest place to be is exactly where no one else can reach you—suspended in the air between two worlds. It is the ultimate survival strategy for an animal that refuses to follow the rules.",
+   "shots": [
+    {
+     "cue": "else",
+     "type": "image",
+     "src": "images/ep20261221r395/galeopterus_variegatus_47692.jpg",
+     "caption": "The Sunda Colugo",
+     "sub": "Final view",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r395/malay_archipelago_map_with_t.jpg",
+   "caption": "Polo: Exploring the world",
+   "sub": "See you next time",
+   "move": "right",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "If you could glide up to 150 meters to avoid your morning commute, would you do it? I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you on the next map.",
+   "shots": []
+  }
+ ]
+}

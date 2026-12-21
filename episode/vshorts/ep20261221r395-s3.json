@@ -1,0 +1,41 @@
+{
+ "title": "THE EAGLE'S / FAVORITE SNACK",
+ "shortTitle": [
+  "THE EAGLE'S",
+  "FAVORITE SNACK"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "narration": "In the Philippines, the colugo makes up about 90% of the critically endangered Philippine eagle's diet.",
+   "shots": [],
+   "src": "images/ep20261221r395/indonesian_jungle_prague_zoo.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261221r395/colugo_cynocephalus_variegat.jpg",
+   "caption": "Can you see it?",
+   "sub": "",
+   "move": "left",
+   "narration": "It's the Colugo, a gliding mammal that spends its days perfectly camouflaged against tree bark.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261221r395/philippine_flying_lemur_at_t.jpg",
+   "caption": "The hunted",
+   "sub": "",
+   "move": "out",
+   "fit": "contain",
+   "narration": "But once they glide at night, they become targets for the world's most powerful raptors. See the full map on Polo.",
+   "shots": []
+  }
+ ]
+}
