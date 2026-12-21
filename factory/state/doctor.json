@@ -1,13 +1,5 @@
 [
  {
-  "run": "49233487694",
-  "date": "2026-12-14 08:37",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The episode generation failed the quality gate because the free AI models returned responses that were too short across all retry attempts. Rerunning the workflow should succeed when the AI models return complete drafts.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "49243647990",
   "date": "2026-12-14 08:48",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network hiccup or API timeout while transmitting episode 'ep20261221r387'. Retrying the workflow run should succeed.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50902425231",
+  "date": "2026-12-21 21:53",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The pipeline failed due to a combination of temporary Wikimedia Commons search errors ('too busy') and rate-limiting/parsing issues across free LLM providers during script generation. Re-running the workflow should resolve the issue once services recover.",
+  "action": "re-ran the factory once"
  }
 ]
