@@ -1,13 +1,5 @@
 [
  {
-  "run": "49144353468",
-  "date": "2026-12-13 18:13",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The rendering and quality check step failed because scene image assets were not generated or correctly assigned, resulting in missing images (undefined.jpg) throughout the episode.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/36 - auto-merged and re-ran"
- },
- {
   "run": "49144839681",
   "date": "2026-12-13 18:30",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube API rejected the upload because the channel has exceeded its daily video upload limit (quotaExceeded / uploadLimitExceeded).",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50861665849",
+  "date": "2026-12-21 18:42",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow run failed because of temporary Wikimedia Commons API timeouts ('cirrussearch-too-busy-error') and transient LLM errors during script execution.",
+  "action": "re-ran the factory once"
  }
 ]
