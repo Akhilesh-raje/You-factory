@@ -793,10 +793,10 @@
  },
  {
   "run": "50905126326",
-  "date": "2026-12-21 22:02",
+  "date": "2026-12-21 22:03",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload step experienced a temporary network error or API timeout while processing the long-form video and associated shorts, which caused the script to exit with code 1.",
+  "summary": "The YouTube upload step experienced a temporary network or API timeout failure while attempting to publish the scheduled videos.",
   "action": "re-ran the factory once"
  }
 ]
