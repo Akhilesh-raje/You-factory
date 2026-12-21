@@ -1,0 +1,964 @@
+{
+ "title": "Registan Mein 4000 Saal Pehle Paani Bachane Ka JADU?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/ivc_major_sites_2.jpg",
+   "caption": "Indus Valley map",
+   "sub": "2600 BCE",
+   "move": "in",
+   "fit": "contain",
+   "date": "2600 BCE",
+   "narration": "सोचिए... आप कच्छ के उस रेगिस्तान में खड़े हैं जहाँ सालों तक एक बूंद बारिश नहीं गिरती, और फिर भी वहाँ एक विशाल महानगर बसा था।",
+   "shots": [
+    {
+     "cue": "साल",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GUJARAT DESERT",
+     "era": 1600,
+     "realm": "Ottoman Empire",
+     "date": "1600 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/dholavira_site_24.jpg",
+   "caption": "Dholavira ruins",
+   "sub": "Gujarat",
+   "move": "out",
+   "date": "2600 BCE",
+   "narration": "मैं हूँ मीरा, और Polo Hindi पर आज हम बात कर रहे हैं उसी प्राचीन धोलावीरा की, जो हर कल्पना को मात देता है।",
+   "shots": [
+    {
+     "cue": "प्राचीन",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/historic_heritage_sites_of_g.jpg",
+     "caption": "Gujarat heritage",
+     "sub": "Kutch",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/map_of_gujarat_showing_khirs.jpg",
+   "caption": "Gujarat map",
+   "sub": "Khirsara site",
+   "move": "in",
+   "fit": "contain",
+   "date": "2600 BCE",
+   "narration": "बात हो रही है गुजरात के खदीर बेट द्वीप पर बसे उस शहर की, जिसे हड़प्पा सभ्यता के पाँच सबसे बड़े महानगरों में गिना जाता है।",
+   "shots": [
+    {
+     "cue": "जिसे",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/ivc_major_sites_2.jpg",
+     "caption": "Major IVC sites",
+     "sub": "Ancient India",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/dholavira_site_24.jpg",
+   "caption": "Ancient ruins",
+   "sub": "Dholavira",
+   "move": "out",
+   "date": "2600 BCE",
+   "narration": "लेकिन रेगिस्तान के बीचों-बीच इस आबादी ने पानी की कमी को कैसे हराया? उत्तर आपको हैरान कर देगा।",
+   "shots": [
+    {
+     "cue": "हराया",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/well_at_ancient_harappan_cit.jpg",
+     "caption": "Ancient well",
+     "sub": "Castle",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MANSAR AUR MANHAR KA KHEL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/indusvalleyseals_jpg.jpg",
+   "caption": "River basins",
+   "move": "in",
+   "sub": "IVC",
+   "date": "2500 BCE",
+   "narration": "धोलावीरा कोई साधारण बस्ती नहीं थी; यह शहर उत्तर में मानसर और दक्षिण में मनहर—इन दो मौसमी नदियों के बीच फैला हुआ था।",
+   "shots": [
+    {
+     "cue": "मानसर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MANSAR & MANHAR",
+     "era": 1600,
+     "realm": "Ottoman Empire",
+     "date": "1600 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/coach_driver_indus_01.jpg",
+   "caption": "Stream beds",
+   "move": "in",
+   "sub": "Dholavira",
+   "date": "2500 BCE",
+   "narration": "जब भी मानसून की बारिश होती थी, तो ये नदियाँ कुछ ही पलों में तेज सैलाब बनकर बहने लगती थीं।",
+   "shots": [
+    {
+     "cue": "सैलाब",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/the_drainage_system_at_lotha.jpg",
+     "caption": "Drainage system",
+     "sub": "Lothal",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/harappan_indus_valley_balanc.jpg",
+   "caption": "Weights and measures",
+   "sub": "National Museum",
+   "move": "in",
+   "date": "2500 BCE",
+   "narration": "लेकिन यहाँ के दूरदर्शी इंजीनियरों ने इन तूफानों को अपनी कमजोरी नहीं, बल्कि जीवनरेखा बना लिया।",
+   "shots": [
+    {
+     "cue": "इंजीनियरों",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/mohenjo_daro.jpg",
+     "caption": "Mohenjo-daro ruins",
+     "sub": "Pakistan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/well_at_ancient_harappan_cit.jpg",
+   "caption": "Stone structure",
+   "sub": "Dholavira",
+   "move": "out",
+   "date": "2500 BCE",
+   "narration": "उन्होंने इन धाराओं के रास्ते में बड़े-बड़े चेक डैम खड़े कर दिए ताकि पानी को रोका जा सके।",
+   "shots": [
+    {
+     "cue": "डैम",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/another_view_of_granary_and.jpg",
+     "caption": "Stone masonry",
+     "move": "in",
+     "sub": "Dholavira"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ROCK-CUT RESERVOIRS KA JAADU",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/alexander_cunningham_of_the.jpg",
+   "caption": "Reservoirs",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Dholavira",
+   "date": "2400 BCE",
+   "narration": "यहीं से शुरू होता है असली खेल: धोलावीरा के लोगों ने ढलान का फायदा उठाकर और जीवित चट्टानों को काटकर 16 से ज्यादा विशाल जलाशय खोद डाले।",
+   "shots": [
+    {
+     "cue": "उठाकर",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/reclining_mouflon_met_dt2527.jpg",
+     "caption": "Stone cut well",
+     "move": "in",
+     "sub": "Castle"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/met_1984_482_237872.jpg",
+   "caption": "Stone sculpture",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Indus",
+   "date": "2400 BCE",
+   "narration": "इनमें से कई वाटर रिजर्वॉयर सीधे ठोस चट्टानों के भीतर लंबवत तराश कर बनाए गए थे।",
+   "shots": [
+    {
+     "cue": "चट्टानों",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/harappa_13_grey_stone_male_d.jpg",
+     "caption": "Stone male torso",
+     "sub": "National Museum",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/poids_cubiques_harapp_ens_bm.jpg",
+   "caption": "Cubical weights",
+   "sub": "Mohenjo-daro",
+   "move": "in",
+   "date": "2400 BCE",
+   "narration": "आप सोचिए... The text does not mention modern machines or raise this specific question about precise cutting.",
+   "shots": [
+    {
+     "cue": "raise",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/harappan_indus_valley_balanc.jpg",
+     "caption": "Balance and weights",
+     "sub": "Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/cemetery_h_pottery.jpg",
+   "caption": "Stone reservoir",
+   "move": "in",
+   "sub": "Dholavira",
+   "date": "2400 BCE",
+   "narration": "इनकी विशालता का अंदाजा इसी बात से लगता है कि ये जलाशय लगभग 7 मीटर गहरे और 79 मीटर तक लंबे थे।",
+   "shots": [
+    {
+     "cue": "जलाशय",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/mohenjo_daro.jpg",
+     "caption": "Great Bath area",
+     "sub": "Mohenjo-daro",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "UNDERGROUND DRAINS KA RAHASYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/the_drainage_system_at_lotha.jpg",
+   "caption": "Drainage",
+   "sub": "Lothal",
+   "move": "in",
+   "date": "2300 BCE",
+   "narration": "पानी सिर्फ बड़े पैमाने पर जमा ही नहीं होता था, बल्कि उसे शहर तक पहुँचाने का भी एक गजब का नेटवर्क था।",
+   "shots": [
+    {
+     "cue": "पहुँचाने",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/clevelandart_1973_160.jpg",
+     "caption": "Channels",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Dholavira"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/clevelandart_1973_161.jpg",
+   "caption": "Underground structure",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Castle",
+   "date": "2300 BCE",
+   "narration": "किले यानी सिटेडल के अंदर भूमिगत नाले इतने शानदार थे कि एक पूरा इंसान उनमें आसानी से सीधा चलकर निकल सके।",
+   "shots": [
+    {
+     "cue": "इंसान",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/valle_dell_indo_barca_a_form.jpg",
+     "caption": "Ruins layout",
+     "move": "in",
+     "sub": "Pakistan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/dancing_girl_of_mohenjo_daro.jpg",
+   "caption": "Drainage system",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Ancient site",
+   "date": "2300 BCE",
+   "narration": "और सबसे खास बात? गंदे पानी और पीने के पानी के रास्ते पूरी तरह और सख्ती से अलग रखे गए थे।",
+   "shots": [
+    {
+     "cue": "अलग",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/harappan_carnelian_and_terra.jpg",
+     "caption": "Beads and pottery",
+     "sub": "Mohenjo-daro",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/cemetery_h_pottery.jpg",
+   "caption": "Pottery urns",
+   "sub": "New Delhi",
+   "move": "out",
+   "old": true,
+   "date": "2300 BCE",
+   "narration": "घरेलू गंदा पानी सड़कों के किनारे बने टैंकों और सोक पिट में जाता था, जबकि बारिश का शुद्ध पानी सीधे जलाशयों में उतरता था।",
+   "shots": [
+    {
+     "cue": "जाता",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/stamp_seal_and_modern_impres.jpg",
+     "caption": "Reservoir view",
+     "move": "in",
+     "sub": "Dholavira"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BEADS, WEIGHTS AUR SIGNBOARD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/clevelandart_1973_160.jpg",
+   "caption": "Small stone seals",
+   "sub": "Museum",
+   "move": "in",
+   "fit": "contain",
+   "date": "2200 BCE",
+   "narration": "धोलावीरा सिर्फ जल प्रबंधन का उस्ताद नहीं था, बल्कि यह प्राचीन दुनिया में व्यापार और बारीक दस्तकारी का भी बहुत बड़ा केंद्र था।",
+   "shots": [
+    {
+     "cue": "केंद्र",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/indusvalleyseals_jpg.jpg",
+     "caption": "Indus seals",
+     "sub": "British Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/harappan_carnelian_and_terra.jpg",
+   "caption": "Carnelian beads",
+   "sub": "Mohenjo-daro",
+   "move": "out",
+   "date": "2200 BCE",
+   "narration": "यहाँ खुदाई में 12,000 से ज्यादा कीमती मनके मिले हैं, जिन्हें तराशने के लिए एर्नेस्टाइट नाम के बेहद कठोर पत्थर के ड्रिल बिट्स इस्तेमाल होते थे।",
+   "shots": [
+    {
+     "cue": "ड्रिल",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/etched_carnelian_bead_of_the.jpg",
+     "caption": "Etched carnelian bead",
+     "sub": "Mohenjo-daro",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/harappan_indus_valley_inscri.jpg",
+   "caption": "Inscribed seal",
+   "sub": "National Museum",
+   "move": "in",
+   "date": "2200 BCE",
+   "narration": "और उत्तरी दरवाजे के साइड रूम में मिला वह प्रसिद्ध साइनबोर्ड, जिस पर इंडस लिपि के 10 बड़े अक्षर जड़े हुए थे—जो आज भी एक रहस्य है।",
+   "shots": [
+    {
+     "cue": "साइनबोर्ड",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/seals_from_harappan_era.jpg",
+     "caption": "Harappan seals",
+     "sub": "Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/disha_kaka_boat_with_directi.jpg",
+   "caption": "Map of sites",
+   "move": "in",
+   "sub": "IVC",
+   "date": "2200 BCE",
+   "narration": "लेकिन वक्त के साथ, इस इलाके में धीरे-धीरे सूखे और जलवायु के बदलाव ने इस महान सभ्यता को यहाँ से पलायन करने पर मजबूर कर दिया।",
+   "shots": [
+    {
+     "cue": "मजबूर",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/oiseau_a_tete_de_belier_mont.jpg",
+     "caption": "Dholavira site",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Gujarat"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAHI JAWAB",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/constitution_page1_rammanoha.jpg",
+   "caption": "Ancient reservoirs",
+   "move": "in",
+   "sub": "Dholavira",
+   "date": "2100 BCE",
+   "narration": "तो सवाल ये था कि धोलावीरा के लोगों ने रेगिस्तान के बीचों-बीच पानी बचाने का कौन सा बेजोड़ चमत्कार किया था?",
+   "shots": [
+    {
+     "cue": "चमत्कार",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/dice_mohenjodaro_eamd25.jpg",
+     "caption": "Stone well",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Castle"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/cicular_houses_dholavira.jpg",
+   "caption": "Civilization map",
+   "move": "in",
+   "sub": "IVC",
+   "date": "2100 BCE",
+   "narration": "The text states that the inhabitants created sixteen or more reservoirs and check dams to manage water in the arid environment.",
+   "shots": [
+    {
+     "cue": "check",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/historic_heritage_sites_of_g.jpg",
+     "caption": "Gujarat heritage",
+     "sub": "Kutch",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/bronze_age_ivc_trade_route.jpg",
+   "caption": "Dholavira",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Gujarat",
+   "date": "2100 BCE",
+   "narration": "आपको क्या लगता है, क्या आज की आधुनिक तकनीक इन प्राचीन हरप्पन इंजीनियरों से जल संरक्षण की कोई सीख ले सकती है? नीचे कमेंट्स में ज़रूर बताइए।",
+   "shots": [
+    {
+     "cue": "सीख",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/1687_sanson_rossi_map_of_asi.jpg",
+     "caption": "Ruins",
+     "move": "in",
+     "sub": "Pakistan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/harappa_seals_nm_india_02_jp.jpg",
+   "caption": "Map overview",
+   "move": "in",
+   "sub": "Polo Hindi",
+   "date": "2100 BCE",
+   "narration": "मैं हूँ मीरा, यह था Polo Hindi—रोज़ एक नया इतिहास, एक नया सवाल। सब्सक्राइब कीजिए, और मिलते हैं अगली वीडियो में!",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/indus_cylinder_seal_with_elo.jpg",
+     "caption": "Dholavira end",
+     "move": "in",
+     "sub": "Gujarat"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BEADS, WEIGHTS AUR TRADE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/clevelandart_1973_161.jpg",
+   "caption": "Seal with string hole",
+   "sub": "Museum",
+   "move": "in",
+   "fit": "contain",
+   "date": "2150 BCE",
+   "narration": "धोलावीरा के लोग सिर्फ पानी बचाने में माहिर नहीं थे, बल्कि वे सुदूर इलाकों से व्यापार करने वाले माहिर कारीगर भी थे।",
+   "shots": [
+    {
+     "cue": "सुदूर",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/indus_cylinder_seal_with_elo.jpg",
+     "caption": "Indus seal in Louvre",
+     "sub": "Mesopotamia",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/dancing_girl_of_mohenjo_daro.jpg",
+   "caption": "Harappan seals",
+   "sub": "National Museum",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "2150 BCE",
+   "narration": "यहाँ की कार्यशालाओं में लगभग 1,600 खास ड्रिल बिट्स मिले हैं, जिनमें से 99 प्रतिशत से ज्यादा सिर्फ एर्नेस्टाइट पत्थर के बने थे।",
+   "shots": [
+    {
+     "cue": "ड्रिल",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/etched_carnelian_bead_of_the.jpg",
+     "caption": "Carnelian bead",
+     "sub": "Mohenjo-daro",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/indus_valley_civilization_gi.jpg",
+   "caption": "Beads and pottery",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Mohenjo-daro",
+   "date": "2150 BCE",
+   "narration": "इनकी बेजोड़ मजबूती के कारण ही कारीगर कारनेलियन और जैस्पर जैसे कठोर रत्नों में बारीक छेद करके मनके तैयार कर पाते थे।",
+   "shots": [
+    {
+     "cue": "मनके",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/harappan_seals_indus_valley.jpg",
+     "caption": "Balance scales",
+     "move": "in",
+     "sub": "Museum"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Iraq"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANCIENT TRADE ROUTE",
+   "era": 1600,
+   "realm": "Safavid Empire",
+   "date": "2150 BCE",
+   "narration": "ये कीमती मनके लंबी दूरी के व्यापार मार्गों से मेसोपोटामिया तक निर्यात किए जाते थे, जहाँ आज के इराक के लोग इन्हें खरीदते थे।",
+   "shots": [
+    {
+     "cue": "इराक",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/bronze_age_ivc_trade_route.jpg",
+     "caption": "Trade routes",
+     "sub": "Bronze Age",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/poids_cubiques_harapp_ens_bm.jpg",
+   "caption": "Cubical weights",
+   "sub": "Mohenjo-daro",
+   "move": "in",
+   "date": "2150 BCE",
+   "narration": "लेकिन इस भारी-भरकम व्यापार के लिए सटीक वजन और माप के पैमानों की भी सख्त जरूरत रही होगी।",
+   "shots": [
+    {
+     "cue": "वजन",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/dice_mohenjodaro_eamd25.jpg",
+     "caption": "Terracotta dice",
+     "sub": "Mohenjo-daro",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAHI JAWAB AUR VIRASAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/constitution_page1_rammanoha.jpg",
+   "caption": "Zebu bull motif",
+   "sub": "Constitution page",
+   "move": "out",
+   "date": "2000 BCE",
+   "narration": "धोलावीरा में लगभग एक हजार अलग-अलग वजन तौलने के पत्थर मिले हैं, जिनमें स्थानीय सीप से लेकर बलुआ पत्थर तक शामिल हैं।",
+   "shots": [
+    {
+     "cue": "सीप",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/indus_valley_civilization_se.jpg",
+     "caption": "IVC seals",
+     "sub": "Museum",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/harappan_indus_valley_inscri.jpg",
+   "caption": "Elephant seal",
+   "sub": "British Museum",
+   "move": "in",
+   "date": "2000 BCE",
+   "narration": "इनका आधार मूल्य लगभग 13.6 ग्राम था, जो बाइनरी और दशमलव दोनों प्रणालियों में सटीकता से काम करता था।",
+   "shots": [
+    {
+     "cue": "दशमलव",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/stamp_seal_and_modern_impres.jpg",
+     "caption": "Stone stamp seal",
+     "sub": "Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/elephant_harappan_seal_bm.jpg",
+   "caption": "Dholavira site",
+   "move": "in",
+   "sub": "Gujarat",
+   "date": "2000 BCE",
+   "narration": "तो सवाल ये था कि धोलावीरा के इंजीनियरों ने रेगिस्तान की भीषण प्यास और पानी की कमी की इस चुनौती को कैसे मात दी थी?",
+   "shots": [
+    {
+     "cue": "चुनौती",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/terracotta_buffalos_pre_hara.jpg",
+     "caption": "Gujarat ruins",
+     "move": "in",
+     "sub": "Kutch"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/coach_driver_indus_01.jpg",
+   "caption": "Ancient well",
+   "move": "out",
+   "sub": "Castle",
+   "date": "2000 BCE",
+   "narration": "The text states that they built check dams across the Manhar and Mansar streams and created sixteen or more reservoirs.",
+   "shots": [
+    {
+     "cue": "manhar",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/another_view_of_granary_and.jpg",
+     "caption": "IVC Map",
+     "move": "out",
+     "sub": "Ancient India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/alexander_cunningham_of_the.jpg",
+   "caption": "Dholavira ruins",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Gujarat",
+   "date": "2000 BCE",
+   "narration": "क्या आज के आधुनिक महानगरों को भी इन प्राचीन जल प्रबंधकों से शहरों को बचाने का कोई सबक सीखना चाहिए? नीचे कमेंट्स में ज़रूर लिखिए।",
+   "shots": [
+    {
+     "cue": "लिखिए",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/reclining_mouflon_met_dt2527.jpg",
+     "caption": "Ruins overview",
+     "move": "out",
+     "sub": "Pakistan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/met_1984_482_237872.jpg",
+   "caption": "Polo Hindi map",
+   "move": "out",
+   "fit": "contain",
+   "sub": "End",
+   "date": "2000 BCE",
+   "narration": "मैं हूँ मीरा, और यह था Polo Hindi। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/valle_dell_indo_barca_a_form.jpg",
+     "caption": "Dholavira final",
+     "move": "out",
+     "sub": "Gujarat"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NAGARI YOJANA AUR STHAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/cicular_houses_dholavira.jpg",
+   "caption": "Circular houses",
+   "sub": "Dholavira",
+   "move": "out",
+   "date": "1950 BCE",
+   "narration": "लेकिन क्या आप जानते हैं कि धोलावीरा का पूरा शहरी नक्शा बाकी हड़प्पा बस्तियों से बिल्कुल अलग क्यों दिखाई देता है?",
+   "shots": [
+    {
+     "cue": "अलग",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/harappa_13_grey_stone_male_d.jpg",
+     "caption": "Heritage site",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Gujarat"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/disha_kaka_boat_with_directi.jpg",
+   "caption": "Stone architecture",
+   "move": "out",
+   "sub": "Dholavira",
+   "date": "1950 BCE",
+   "narration": "जहाँ हड़प्पा और मोहनजोदड़ो की ज्यादातर इमारतें ईंटों से बनी थीं, वहीं धोलावीरा की हर मुख्य दीवार तराशे हुए पत्थरों से खड़ी की गई थी।",
+   "shots": [
+    {
+     "cue": "पत्थरों",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/oiseau_a_tete_de_belier_mont.jpg",
+     "caption": "Stone well",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Castle"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/1687_sanson_rossi_map_of_asi.jpg",
+   "caption": "City layout",
+   "move": "out",
+   "sub": "Ruins",
+   "date": "1950 BCE",
+   "narration": "पूरे शहर को एक पक्की ज्यामितीय योजना के तहत तीन हिस्सों—सिटेडल, मध्य नगर और निचले नगर में विभाजित किया गया था।",
+   "shots": [
+    {
+     "cue": "योजना",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/harappa_seals_nm_india_02_jp.jpg",
+     "caption": "IVC Map",
+     "move": "out",
+     "sub": "Ancient India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/seals_from_harappan_era.jpg",
+   "caption": "Drainage system",
+   "move": "out",
+   "sub": "Lothal",
+   "date": "1950 BCE",
+   "narration": "और इन खास इलाकों की सुरक्षा के लिए मजबूत दोहरी दीवारें और फाटकों का ऐसा जाल बुना गया था जो किसी भी हमले को रोक सके।",
+   "shots": [
+    {
+     "cue": "बुना",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/indus_valley_civilization_gi.jpg",
+     "caption": "Fortifications",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Dholavira"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANTIM SAHI JAWAB AUR VIRASAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/harappan_seals_indus_valley.jpg",
+   "caption": "Desert region",
+   "move": "out",
+   "sub": "Kutch",
+   "date": "1800 BCE",
+   "narration": "तो सवाल ये था कि चार हज़ार साल पहले रेगिस्तान के बीचों-बीच बसे इस अनोखे शहर ने मानसूनी पानी की एक-एक बूंद को कैसे सहेजा था?",
+   "shots": [
+    {
+     "cue": "सहेजा",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/indus_valley_civilization_se.jpg",
+     "caption": "Ancient ruins",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Dholavira"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/map_of_gujarat_showing_khirs.jpg",
+   "caption": "Stone reservoirs",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Castle",
+   "date": "1800 BCE",
+   "narration": "जवाब है—मानसर और मनहर नदियों पर बनाए गए वे नायाब चेक डैम और जीवित चट्टानों को काटकर बनाए गए सोलह विशाल जलाशय।",
+   "shots": [
+    {
+     "cue": "जलाशय",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/elephant_harappan_seal_bm.jpg",
+     "caption": "Gujarat heritage",
+     "move": "out",
+     "sub": "Kutch"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/terracotta_buffalos_pre_hara.jpg",
+   "caption": "Ruins layout",
+   "move": "out",
+   "sub": "Pakistan",
+   "date": "1800 BCE",
+   "narration": "क्या आज के आधुनिक महानगरों को भी इन प्राचीन हरप्पन इंजीनियरों से जल संचयन का यह पाठ अपनी डायरी में लिख लेना चाहिए?",
+   "shots": [
+    {
+     "cue": "पाठ",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/indusvalleyseals_jpg.jpg",
+     "caption": "Ancient drains",
+     "move": "left",
+     "sub": "Lothal"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/coach_driver_indus_01.jpg",
+   "caption": "Dholavira site",
+   "move": "left",
+   "sub": "Gujarat",
+   "date": "1800 BCE",
+   "narration": "अपने विचार नीचे कमेंट्स में ज़रूर लिखिए।",
+   "shots": [
+    {
+     "cue": "लिखिए",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/the_drainage_system_at_lotha.jpg",
+     "caption": "IVC overview",
+     "move": "left",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r398/ivc_major_sites_2.jpg",
+   "caption": "Final view",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Dholavira",
+   "date": "1800 BCE",
+   "narration": "मैं हूँ मीरा, और यह था Polo Hindi। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261221r398/mohenjo_daro.jpg",
+     "caption": "Polo Hindi end",
+     "move": "left",
+     "sub": "Map"
+    }
+   ]
+  }
+ ]
+}
