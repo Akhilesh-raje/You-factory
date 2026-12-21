@@ -1,13 +1,5 @@
 [
  {
-  "run": "49137371828",
-  "date": "2026-12-13 17:08",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The check step failed because visual cues across all scenes referenced 'undefined.jpg' instead of valid image filenames. This indicates a bug in cue generation or episode building where image properties are undefined.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/32 - auto-merged and re-ran"
- },
- {
   "run": "49138297225",
   "date": "2026-12-13 17:24",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The Wikimedia image search and the Gemini AI service were both temporarily overloaded and returned server errors (503 and 'too busy'), causing the script to fail after exhausting all fallback options.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50828341816",
+  "date": "2026-12-21 15:09",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "All free AI model providers (Gemini and OpenRouter) returned rate limit or quota exhaustion errors during topic generation, causing the step to fail.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
