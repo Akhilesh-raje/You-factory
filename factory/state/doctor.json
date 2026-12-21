@@ -1,13 +1,5 @@
 [
  {
-  "run": "49140148162",
-  "date": "2026-12-13 17:40",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The check step failed because the scene assets generated undefined image filenames (`missing image undefined.jpg`), indicating that the pipeline failed to map or assign visual assets to the scene cues correctly before rendering.",
-  "action": "couldn't produce a safe fix ('old' text found 0x in scripts/pipeline.mjs (must be exactly once)); opened an issue"
- },
- {
   "run": "49141836140",
   "date": "2026-12-13 17:56",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -798,5 +790,13 @@
   "kind": "needs_user",
   "summary": "The Google Drive archive step failed because the authentication token or OAuth credentials required for Google Drive API access have expired, been revoked, or are misconfigured.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "50837705695",
+  "date": "2026-12-21 16:20",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow failed because the free Gemini LLM endpoint returned a temporary HTTP 503 service unavailable error, and the fallback OpenRouter free models were temporarily rate-limited or unavailable.",
+  "action": "re-ran the factory once"
  }
 ]
