@@ -726,5 +726,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or infrastructure interruption during the API request.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50714297961",
+  "date": "2026-12-21 02:40",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step or the subsequent Google Drive archival script encountered a temporary network or API glitch during execution. Re-running the workflow or job will likely succeed.",
+  "action": "re-ran the factory once"
  }
 ]
