@@ -1,13 +1,5 @@
 [
  {
-  "run": "49254204365",
-  "date": "2026-12-14 09:52",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The Wikimedia search API was overloaded ('too busy'), which prevented the research phase from acquiring visual context. This lack of data caused the subsequent AI generation steps to fail the requirement of producing 4 short-form video segments.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "49265723821",
   "date": "2026-12-14 11:07",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The workflow encountered temporary Wikimedia API rate-limiting errors (\"cirrussearch-too-busy-error\") and downstream LLM service availability issues (503 errors and overloaded free models), which eventually caused malformed JSON responses and a missing scenes key during fact-checking.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50905945499",
+  "date": "2026-12-21 22:24",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The Hindi voice generation failed due to a mathematical error in the TTS engine, and the script then crashed because it tried to exit using a library ('sys') that wasn't imported.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/97 - auto-merged and re-ran"
  }
 ]
