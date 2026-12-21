@@ -10,7 +10,7 @@ Word timings come straight from Kokoro. Output: public/audio/<name>/scene-N.mp3 
 Voices: bm_lewis, bm_george, bm_fable, bm_daniel (British male), am_michael, am_adam (US male),
 bf_emma, af_heart (female). Pin a choice with "localVoice" / "localSpeed" in the script JSON.
 """
-import argparse, json, os, re, subprocess, pathlib, zlib
+import argparse, json, os, re, subprocess, pathlib, sys, zlib
 import numpy as np
 import soundfile as sf
 # espeak-ng (used by Kokoro for unusual words) cannot read its data from a very long folder path (it resolves
