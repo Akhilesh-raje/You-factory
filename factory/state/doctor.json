@@ -1,13 +1,5 @@
 [
  {
-  "run": "49543548020",
-  "date": "2026-12-15 14:09",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The render failed because a specific image asset (kitlv_88204_unknown_entrance.jpg) was missing from the local public directory, causing a 404 error during the Remotion rendering process.",
-  "action": "couldn't produce a safe fix ('list' object has no attribute 'get'); opened an issue"
- },
- {
   "run": "49559051642",
   "date": "2026-12-15 14:45",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "quota",
   "summary": "The automated run failed because all available free-tier LLM providers (Gemini and OpenRouter) returned HTTP 429 rate limit or quota exceeded errors while trying to write the episode.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50919384137",
+  "date": "2026-12-21 23:05",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "All free AI language models (Gemini and OpenRouter fallback endpoints) hit HTTP 429 quota exhaustion limits. The workflow will succeed once daily rate limits reset.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
