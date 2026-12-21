@@ -1,0 +1,991 @@
+{
+ "title": "Why These Elephants DIG 2 Meters Deep for Water",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Namibia",
+    "Angola"
+   ],
+   "highlight": [
+    "Namibia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KUNENE REGION",
+   "era": 1945,
+   "realm": "India",
+   "date": "PRESENT DAY",
+   "narration": "Picture a land so dry that the earth cracks open under the sun. Yet here, the largest land animal on Earth somehow thrives without a drop of rain for months. I'm Maya, welcome to Polo — and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "dry",
+     "type": "image",
+     "src": "images/ep20261221r351/earth_from_space_namibian_la.jpg",
+     "caption": "Arid Namibian landscape",
+     "sub": "Kunene Region",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "thrives",
+     "type": "image",
+     "src": "images/ep20261221r351/tracking_elephants_across_na.jpg",
+     "caption": "Wide open arid lands",
+     "sub": "Northwestern Namibia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/016a_desert_adapted_elephant.jpg",
+   "caption": "Desert-adapted elephant",
+   "sub": "Damaraland",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "These are not ordinary bush elephants. These specialized pachyderms feature enlarged paws for trekking massive nocturnal distances of up to seventy kilometers seeking out distant springs. But how do they find something that is completely invisible from the surface?",
+   "shots": [
+    {
+     "cue": "kilometers",
+     "type": "image",
+     "src": "images/ep20261221r351/desert_elephants_loxodonta_a.jpg",
+     "caption": "Feeding on bark",
+     "sub": "Damaraland",
+     "move": "in"
+    },
+    {
+     "cue": "surface",
+     "type": "image",
+     "src": "images/ep20261221r351/view_from_lodge_3690394962.jpg",
+     "caption": "Torra Conservancy",
+     "sub": "Damaraland",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FINDING THE HIDDEN RIVER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/desert_elephants_in_the_huab.jpg",
+   "caption": "Huab River bed",
+   "sub": "Namibia",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "The secret lies beneath the dry sand. Ephemeral rivers like the Hoanib and the Huab look completely parched on top. But underground, ancient riverbeds still hold water trapped deep down.",
+   "shots": [
+    {
+     "cue": "sand",
+     "type": "image",
+     "src": "images/ep20261221r351/093_desert_adapted_elephants.jpg",
+     "caption": "Cuddling elephants",
+     "sub": "Damaraland",
+     "move": "right"
+    },
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261221r351/kunene_region_namibia_panora.jpg",
+     "caption": "Kunene panorama",
+     "sub": "Namibia",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/178_male_african_bush_elepha.jpg",
+   "caption": "Male bush elephant",
+   "sub": "Etosha National Park",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "A mature male consumes roughly 250 kilos of vegetation daily alongside 160 liters of fluid, yet manages seventy-two hours completely parched. When ponds vanish, they turn to memory. They march across traditional paths, knowing precisely where to stop.",
+   "shots": [
+    {
+     "cue": "litres",
+     "type": "info",
+     "kind": "bars",
+     "title": "Daily Water Needed",
+     "sub": "Liters per adult bull",
+     "items": [
+      {
+       "label": "Desert Bull",
+       "value": 160.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Fodder (kg)",
+       "value": 250.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "paths",
+     "type": "image",
+     "src": "images/ep20261221r351/079_herd_of_african_bush_ele.jpg",
+     "caption": "Herd drinking",
+     "sub": "Etosha National Park",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DIGGING THE WELLS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/desert_elephant_loxodonta_af.jpg",
+   "caption": "Guarding sleeping baby",
+   "sub": "Namibia",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "And then they start to dig. Using their powerful trunks and wide feet, they scoop away dry sand down to depths of two meters. They scrape out deep wells right inside the empty riverbed.",
+   "shots": [
+    {
+     "cue": "trunks",
+     "type": "image",
+     "src": "images/ep20261221r351/016b_desert_adapted_elephant.jpg",
+     "caption": "Dust bathing",
+     "sub": "Damaraland",
+     "move": "left"
+    },
+    {
+     "cue": "meters",
+     "type": "image",
+     "src": "images/ep20261221r351/016c_desert_adapted_elephant.jpg",
+     "caption": "Dust spraying",
+     "sub": "Damaraland",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/004_desert_adapted_baby_elep.jpg",
+   "caption": "Desert baby elephants",
+   "sub": "Damaraland",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "Water slowly seeps up through the sand into the hole they made. It is an engineering feat born entirely of survival. But this ancient routine is facing a brand new test.",
+   "shots": [
+    {
+     "cue": "hole",
+     "type": "image",
+     "src": "images/ep20261221r351/african_elephant_baby_walk_2.jpg",
+     "caption": "Baby elephant walking",
+     "sub": "Okaukuejo waterhole",
+     "move": "in"
+    },
+    {
+     "cue": "test",
+     "type": "image",
+     "src": "images/ep20261221r351/okapare_onganda_homestead_mu.jpg",
+     "caption": "Home and habitat",
+     "sub": "Namibia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PEOPLE AND GIANTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Namibia"
+   ],
+   "highlight": [
+    "Namibia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KUNENE POPULATION",
+   "era": 1945,
+   "realm": "India",
+   "date": "PRESENT DAY",
+   "narration": "Following Namibia's independence, many new residents moved into the Kunene Region. The population grew, and people built gardens, planted orchards, and drilled boreholes for their own communities.",
+   "shots": [
+    {
+     "cue": "independence",
+     "type": "image",
+     "src": "images/ep20261221r351/namibie_himba_0705a.jpg",
+     "caption": "Young Himba person",
+     "sub": "Namibia",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "gardens",
+     "type": "image",
+     "src": "images/ep20261221r351/dsc06828_epupa_falls_kunene.jpg",
+     "caption": "Epupa Falls",
+     "sub": "Kunene Region",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Kunene Elephant Count",
+   "sub": "Historical estimates",
+   "items": [
+    {
+     "label": "Early 20th C.",
+     "value": 3000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "By 2013",
+     "value": 600.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "Many new arrivals had no prior experience living alongside wild elephants. The total elephant population in Kunene dropped significantly through the 20th century, bottoming out before conservation efforts pushed numbers back up to about 600.",
+   "shots": [
+    {
+     "cue": "experience",
+     "type": "image",
+     "src": "images/ep20261221r351/101_african_bush_elephant_fa.jpg",
+     "caption": "Bush elephant face close-up",
+     "sub": "Etosha National Park",
+     "move": "out"
+    },
+    {
+     "cue": "600",
+     "type": "image",
+     "src": "images/ep20261221r351/elephants_in_chobe_national.jpg",
+     "caption": "African elephants",
+     "sub": "Chobe National Park",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MIND OF THE DESERT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/elephant_art_2266723284.jpg",
+   "caption": "Elephant art and skill",
+   "sub": "Namibia",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Think about their brains. An elephant brain weighs about 5 kilograms and packs roughly 257 billion neurons. That memory is what keeps family groups alive across harsh seasons in Damaraland.",
+   "shots": [
+    {
+     "cue": "neurons",
+     "type": "info",
+     "kind": "compare",
+     "title": "Brain Power",
+     "items": [
+      {
+       "label": "Human Neurons",
+       "value": "~86 Billion",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Elephant Neurons",
+       "value": "~257 Billion",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "damaraland",
+     "type": "image",
+     "src": "images/ep20261221r351/skaln_malby_twylefontein_pan.jpg",
+     "caption": "Twyfelfontein rock art",
+     "sub": "Kunene Region",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/139_southern_yellow_billed_h.jpg",
+   "caption": "Yellow-billed hornbill",
+   "sub": "Damaraland",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "They feed on drought-tolerant plants like camel thorn and myrrh bushes, walking all night when the temperature drops. What other ancient survival tricks are hidden in the world's most extreme deserts? Let me know in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "bushes",
+     "type": "image",
+     "src": "images/ep20261221r351/rosy_faced_lovebird_agaporni.jpg",
+     "caption": "Rosy-faced lovebird",
+     "sub": "Erongo",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261221r351/087_rosy_faced_lovebird_coup.jpg",
+     "caption": "Lovebird couple",
+     "sub": "Damaraland",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MALI MIGRATION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mali",
+    "Namibia"
+   ],
+   "highlight": [
+    "Mali"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GOURMA REGION",
+   "era": 1945,
+   "realm": "India",
+   "date": "PRESENT DAY",
+   "narration": "Namibia is not the only place where giants walk the sand. Far across the continent in Mali, another group of desert elephants faces an even more grueling test of endurance. These are the last remaining desert elephants of the Gourma region, surviving just south of the Niger River loop near Timbuktu.",
+   "shots": [
+    {
+     "cue": "continent",
+     "type": "image",
+     "src": "images/ep20261221r351/flamenco_com_n_phoenicopteru.jpg",
+     "caption": "Greater flamingo habitat",
+     "sub": "Walvis Bay",
+     "move": "right"
+    },
+    {
+     "cue": "timbuktu",
+     "type": "image",
+     "src": "images/ep20261221r351/elephant_kruger_2003.jpg",
+     "caption": "Mopane woodland elephant",
+     "sub": "Kruger National Park",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/okapare_onganda_homestead_mu.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "About 400 elephants make an incredible 300-mile annual loop across the desert. They walk up to 35 miles a single day in search of vanishing water holes. How do they survive when temperatures soar and surface water completely disappears for months on end?",
+   "shots": [
+    {
+     "cue": "loop",
+     "type": "image",
+     "src": "images/ep20261221r351/elephants_in_chobe_national.jpg",
+     "caption": "African elephants",
+     "sub": "Chobe National Park",
+     "move": "out"
+    },
+    {
+     "cue": "disappears",
+     "type": "image",
+     "src": "images/ep20261221r351/african_bush_elephants_loxod.jpg",
+     "caption": "Mother and baby elephant",
+     "sub": "Matetsi Safari Area",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/white_fronted_bee_eater_mero.jpg",
+   "caption": "White-fronted bee-eater",
+   "sub": "Linyanti River",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "During the scorching daytime hours, these elusive animals seclude themselves entirely under Acacia trees. They stay completely still to conserve every drop of moisture in their massive bodies. They only emerge to feed and drink under the cover of the cool desert night.",
+   "shots": [
+    {
+     "cue": "acacia",
+     "type": "image",
+     "src": "images/ep20261221r351/malachite_kingfisher_corytho.jpg",
+     "caption": "Malachite kingfisher",
+     "sub": "Okavango River",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "night",
+     "type": "image",
+     "src": "images/ep20261221r351/rosy_faced_lovebird_agaporni.jpg",
+     "caption": "Rosy-faced lovebird",
+     "sub": "Erongo",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/083_blue_wildebeest_dust_bat.jpg",
+   "caption": "Blue wildebeest dust bathing",
+   "sub": "Kalahari Desert",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "The nomadic Touareg people share this harsh range with the herds. They have lived alongside the giants for generations with remarkable tolerance. They watch the elephants browse the topmost foliage of trees while camels take the sides and goats nibble near the base.",
+   "shots": [
+    {
+     "cue": "tolerance",
+     "type": "image",
+     "src": "images/ep20261221r351/104_juvenile_south_african_o.jpg",
+     "caption": "Immature ostrich",
+     "sub": "Kalahari Desert",
+     "move": "in"
+    },
+    {
+     "cue": "base",
+     "type": "image",
+     "src": "images/ep20261221r351/106_angolan_giraffe_walking.jpg",
+     "caption": "Angolan giraffe",
+     "sub": "Kalahari Desert",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ULTIMATE TEST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/113_cape_ground_squirrel_sta.jpg",
+   "caption": "Cape ground squirrel",
+   "sub": "Kalahari Desert",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "But modern life is closing in on these ancient migration routes. People are building permanent huts, planting gardens, and growing fodder grass right at the edges of traditional water ponds. This creates direct competition for the scarce liquid resources.",
+   "shots": [
+    {
+     "cue": "gardens",
+     "type": "image",
+     "src": "images/ep20261221r351/075_white_rhinoceros_mother.jpg",
+     "caption": "White rhinoceros and baby",
+     "sub": "Kalahari Desert",
+     "move": "right"
+    },
+    {
+     "cue": "resources",
+     "type": "image",
+     "src": "images/ep20261221r351/081_white_rhinoceros_male_in.jpg",
+     "caption": "White rhinoceros male",
+     "sub": "Kalahari Desert",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/079_herd_of_african_bush_ele.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "When a severe drought struck in 1983, the Malian government had to truck in water just to keep the elephants alive. Rainfall dropped again years later, forcing adult elephants to dig deep into the dry earth for subterranean water. But a heartbreaking tragedy struck the youngest calves.",
+   "shots": [
+    {
+     "cue": "subterranean",
+     "type": "image",
+     "src": "images/ep20261221r351/162_rosy_faced_lovebird_in_f.jpg",
+     "caption": "Rosy-faced lovebird in flight",
+     "sub": "Damaraland",
+     "move": "out"
+    },
+    {
+     "cue": "calves",
+     "type": "image",
+     "src": "images/ep20261221r351/164_rosy_faced_lovebird_coup.jpg",
+     "caption": "Lovebird couple taking off",
+     "sub": "Damaraland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/165_dusky_sunbird_in_damaral.jpg",
+   "caption": "Dusky sunbird",
+   "sub": "Damaraland",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "The baby elephants had trunks too short to reach the water hidden deep down in those vertical shafts. They began dying of thirst before conservation charities could step in to save them. It proved just how razor-thin the margin for survival really is in the desert.",
+   "shots": [
+    {
+     "cue": "trunks",
+     "type": "image",
+     "src": "images/ep20261221r351/wet_season_in_namibia_and_an.jpg",
+     "caption": "Satellite view of rainfall",
+     "sub": "NASA MODIS",
+     "move": "left"
+    },
+    {
+     "cue": "survival",
+     "type": "image",
+     "src": "images/ep20261221r351/178_male_african_bush_elepha.jpg",
+     "caption": "Male bush elephant",
+     "sub": "Etosha National Park",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Namibia",
+    "Mali"
+   ],
+   "highlight": [
+    "Namibia",
+    "Mali"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DESERT ELEPHANT RANGES",
+   "era": 1945,
+   "realm": "India",
+   "date": "PRESENT DAY",
+   "narration": "So why does this African desert elephant walk miles to dig for underground water? Because their ancestral memory is the only map that still works when the surface world turns to dust. What animal adaptation blows your mind the most? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "dust",
+     "type": "image",
+     "src": "images/ep20261221r351/tracking_elephants_across_na.jpg",
+     "caption": "Wide open arid lands",
+     "sub": "Northwestern Namibia",
+     "move": "in"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261221r351/016a_desert_adapted_elephant.jpg",
+     "caption": "Desert-adapted elephant",
+     "sub": "Damaraland",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NIGHT ROADS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/093_desert_adapted_elephants.jpg",
+   "caption": "Cuddling desert elephants",
+   "sub": "Damaraland",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Here's a detail almost everyone misses. Desert elephant families are tiny - one mother and her offspring, or two sisters and their young. Some groups live in the Hoarusib valley. One group never leaves the Hoanib River at all. The rest travel between the two rivers. And that's where it gets extreme.",
+   "shots": [
+    {
+     "cue": "misses",
+     "type": "image",
+     "src": "images/ep20261221r351/101_african_bush_elephant_fa.jpg",
+     "caption": "Elephant face close-up",
+     "sub": "Etosha National Park",
+     "move": "right"
+    },
+    {
+     "cue": "offspring",
+     "type": "image",
+     "src": "images/ep20261221r351/african_bush_elephants_loxod.jpg",
+     "caption": "Mother and baby",
+     "sub": "Matetsi Safari Area",
+     "move": "in"
+    },
+    {
+     "cue": "extreme",
+     "type": "image",
+     "src": "images/ep20261221r351/view_from_lodge_3690394962.jpg",
+     "caption": "Arid conservancy land",
+     "sub": "Torra Conservancy",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Namibia"
+   ],
+   "highlight": [
+    "Namibia"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "43-MILE NIGHT TREK",
+   "date": "PRESENT DAY",
+   "narration": "The trip between the Hoarusib and the Hoanib is 43 miles long. These elephants usually cover it in a single night. That's no accident. Night is when the temperature drops - the only bearable time to be on the move. By sunrise, they've crossed the open desert and reached the river. But the bulls don't travel with family at all.",
+   "shots": [
+    {
+     "cue": "43",
+     "type": "info",
+     "kind": "compare",
+     "title": "One Night, One Trek",
+     "items": [
+      {
+       "label": "Distance",
+       "value": "43 miles",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Time",
+       "value": "1 night",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "night",
+     "type": "image",
+     "src": "images/ep20261221r351/african_elephant_baby_walk_2.jpg",
+     "caption": "Baby ambling along",
+     "sub": "Okaukuejo waterhole",
+     "move": "in"
+    },
+    {
+     "cue": "sunrise",
+     "type": "image",
+     "src": "images/ep20261221r351/desert_elephants_in_the_huab.jpg",
+     "caption": "Elephants in riverbed",
+     "sub": "Huab River",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/elephant_kruger_2003.jpg",
+   "caption": "Lone bull elephant",
+   "sub": "Mopane woodland",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Adult bulls don't do family life. They roam alone over vast areas - one traveled between Skeleton Coast National Park and Etosha National Park in just a few months. The desert reshaped their bodies: broader feet, longer legs, smaller frames. In the Hoanib area, a third of the females even grow no tusks. But the strangest chapter came with a war.",
+   "shots": [
+    {
+     "cue": "months",
+     "type": "map",
+     "focus": [
+      "Namibia"
+     ],
+     "highlight": [
+      "Namibia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SKELETON COAST TO ETOSHA"
+    },
+    {
+     "cue": "bodies",
+     "type": "image",
+     "src": "images/ep20261221r351/desert_elephants_loxodonta_a.jpg",
+     "caption": "Desert elephant feeding",
+     "sub": "Damaraland",
+     "move": "in"
+    },
+    {
+     "cue": "tusks",
+     "type": "image",
+     "src": "images/ep20261221r351/desert_elephant_loxodonta_af.jpg",
+     "caption": "Female guarding baby",
+     "sub": "Namibia",
+     "move": "left"
+    },
+    {
+     "cue": "war",
+     "type": "map",
+     "focus": [
+      "Namibia",
+      "Angola"
+     ],
+     "highlight": [
+      "Namibia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FLED NORTH FOR SAFETY"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Namibia",
+    "Angola"
+   ],
+   "highlight": [
+    "Namibia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RETURN TO THE UGAB",
+   "date": "PRESENT DAY",
+   "narration": "During Namibia's war for independence, the desert elephants migrated north, away from the danger. Seeking refuge during the liberation conflict, these herds headed upward before coming back to the Ugab waterway around the middle of the nineties. Then luck arrived: abundant rains in 1995 and 1996 revived the desert environment. The elephants expanded south to the Ugab River and reclaimed their old ground. But elephants that never stop moving are hard to protect. Half a continent away, Mali found that out.",
+   "shots": [
+    {
+     "cue": "danger",
+     "type": "image",
+     "src": "images/ep20261221r351/earth_from_space_namibian_la.jpg",
+     "caption": "Empty desert terrain",
+     "sub": "Namibia",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "rains",
+     "type": "image",
+     "src": "images/ep20261221r351/wet_season_in_namibia_and_an.jpg",
+     "caption": "Rain seen from orbit",
+     "sub": "NASA MODIS",
+     "move": "left"
+    },
+    {
+     "cue": "reclaimed",
+     "type": "image",
+     "src": "images/ep20261221r351/kunene_region_namibia_panora.jpg",
+     "caption": "River valley panorama",
+     "sub": "Kunene Region",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "mali",
+     "type": "map",
+     "focus": [
+      "Mali",
+      "Burkina Faso"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GOURMA ELEPHANT RANGE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MEMORY IS THE MAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mali",
+    "Burkina Faso"
+   ],
+   "highlight": [
+    "Mali"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GPS-COLLARED ROUTES",
+   "date": "PRESENT DAY",
+   "narration": "How do you protect an animal that never stops moving? In Mali, the WILD Foundation and Save the Elephants teamed up with the government. They fitted some elephants with GPS collars. The collars revealed the exact corridors the herds walk each year. So new human settlements can now be planned away from those routes.",
+   "shots": [
+    {
+     "cue": "collars",
+     "type": "image",
+     "src": "images/ep20261221r351/namibie_himba_0705a.jpg",
+     "caption": "Herd at waterhole",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Etosha National Park"
+    },
+    {
+     "cue": "corridors",
+     "type": "image",
+     "src": "images/ep20261221r351/106_angolan_giraffe_walking.jpg",
+     "caption": "Long walk across sand",
+     "sub": "Kalahari Desert",
+     "move": "out"
+    },
+    {
+     "cue": "settlements",
+     "type": "image",
+     "src": "images/ep20261221r351/elephant_art_2266723284.jpg",
+     "caption": "Homestead in the bush",
+     "move": "out",
+     "sub": "Namibia"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mali",
+    "Burkina Faso"
+   ],
+   "highlight": [
+    "Mali"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "VILLAGE ELEPHANT ALERTS",
+   "date": "PRESENT DAY",
+   "narration": "In 1997, a local initiative called Les Amis des Éléphants tried something smarter. Villagers get told when the elephants are expected to arrive. Locals can work as guides and earn income from eco-tourism. The giants stopped being a problem and started being a paycheck. Which brings us back to the question we started with.",
+   "shots": [
+    {
+     "cue": "told",
+     "type": "image",
+     "src": "images/ep20261221r351/skaln_malby_twylefontein_pan.jpg",
+     "caption": "Young herder of the region",
+     "move": "out",
+     "sub": "Namibia"
+    },
+    {
+     "cue": "guides",
+     "type": "image",
+     "src": "images/ep20261221r351/dsc06828_epupa_falls_kunene.jpg",
+     "caption": "Safari lodge view",
+     "move": "out",
+     "sub": "Damaraland"
+    },
+    {
+     "cue": "paycheck",
+     "type": "image",
+     "src": "images/ep20261221r351/004_desert_adapted_baby_elep.jpg",
+     "caption": "Desert tourist country",
+     "move": "out",
+     "sub": "Epupa Falls"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r351/016b_desert_adapted_elephant.jpg",
+   "caption": "Baby learning the desert",
+   "move": "out",
+   "sub": "Damaraland",
+   "date": "PRESENT DAY",
+   "narration": "So why does this African desert elephant walk miles to dig for underground water? Because in the desert, water hides. The rivers are sand on top and life underneath. You can't see the way - you have to remember it. Mothers pass the paths, the wells, the timing down to their calves. Memory is the only map that works out here.",
+   "shots": [
+    {
+     "cue": "hides",
+     "type": "image",
+     "src": "images/ep20261221r351/016c_desert_adapted_elephant.jpg",
+     "caption": "Dust-coated desert elephant",
+     "move": "out",
+     "sub": "Damaraland"
+    },
+    {
+     "cue": "underneath",
+     "type": "image",
+     "src": "images/ep20261221r351/malachite_kingfisher_corytho.jpg",
+     "caption": "Digging stance in sand",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Namibia"
+    },
+    {
+     "cue": "calves",
+     "type": "image",
+     "src": "images/ep20261221r351/white_fronted_bee_eater_mero.jpg",
+     "caption": "Calf beside its mother",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Okaukuejo waterhole"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Namibia",
+    "Mali"
+   ],
+   "highlight": [
+    "Namibia",
+    "Mali"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TWO DESERT SURVIVORS",
+   "date": "PRESENT DAY",
+   "narration": "Here's what I can't stop thinking about. These elephants survived poachers, a war, and the driest country imaginable - on memory alone. Now here's my question for you: if your survival depended on one memory, what would it be? Tell me in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "poachers",
+     "type": "image",
+     "src": "images/ep20261221r351/flamenco_com_n_phoenicopteru.jpg",
+     "caption": "Ancient elephant rock art",
+     "move": "out",
+     "sub": "Twyfelfontein"
+    },
+    {
+     "cue": "memory",
+     "type": "image",
+     "src": "images/ep20261221r351/075_white_rhinoceros_mother.jpg",
+     "caption": "Elephant country from above",
+     "move": "out",
+     "sub": "Northwestern Namibia"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261221r351/081_white_rhinoceros_male_in.jpg",
+     "caption": "The desert walker",
+     "move": "out",
+     "sub": "Damaraland"
+    }
+   ]
+  }
+ ]
+}

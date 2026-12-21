@@ -1,0 +1,38 @@
+{
+ "title": "WALKING 70 KM / AT NIGHT",
+ "shortTitle": [
+  "WALKING 70 KM",
+  "AT NIGHT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Desert elephants may walk up to 70 kilometers in a single night to find water.",
+   "type": "photo",
+   "src": "images/ep20261221r351/079_herd_of_african_bush_ele.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261221r351/093_desert_adapted_elephants.jpg",
+   "caption": "Desert elephants",
+   "sub": "Damaraland",
+   "move": "left",
+   "narration": "They travel when temperatures drop to conserve every drop of moisture.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Watch on Polo",
+   "narration": "Head over to Polo for the full breakdown of how they do it.",
+   "shots": [],
+   "bg": "images/ep20261221r351/106_angolan_giraffe_walking.jpg"
+  }
+ ]
+}
