@@ -1,0 +1,821 @@
+{
+ "title": "Why Do These ELEPHANTS Use Plants as MEDICINE?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/loxodontacyclotis.jpg",
+   "caption": "Pregnant forest elephant",
+   "sub": "Congo",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "Imagine being pregnant for nearly two years. Zoopharmacognosy is a behaviour in which non-human animals self-medicate by selecting and ingesting or topically applying plants, soils and insects. For an African elephant, the end of that journey is exhausting. But right before the birth, some of these mothers do something strange. Polo here. I'm Maya, and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "topically",
+     "type": "image",
+     "src": "images/ep20261221r383/elephant_loxodonta_africana.jpg",
+     "caption": "African bush elephant",
+     "sub": "South Africa",
+     "move": "left"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Kenya",
+      "Tanzania",
+      "Uganda"
+     ],
+     "highlight": [
+      "Kenya"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EAST AFRICA"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kenya"
+   ],
+   "highlight": [
+    "Kenya"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KENYA",
+   "date": "MODERN DAY",
+   "narration": "In Kenya, researchers watched a pregnant elephant walk miles away from her usual feeding grounds. She wasn't looking for her favorite grass or a water hole. She was looking for a very specific tree from the Boraginaceae family. She didn't just snack on it. She ate the whole thing.",
+   "shots": [
+    {
+     "cue": "boraginaceae",
+     "type": "image",
+     "src": "images/ep20261221r383/elephant_scratching_on_a_tre.jpg",
+     "caption": "Elephant near trees",
+     "sub": "Namibia",
+     "move": "in"
+    },
+    {
+     "cue": "whole",
+     "type": "image",
+     "src": "images/ep20261221r383/african_elephant_loxodonta_a.jpg",
+     "caption": "Elephant feeding",
+     "sub": "Kruger NP",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/endorois_ogiek_peoples_of_ke.jpg",
+   "caption": "People of Kenya",
+   "sub": "Nairobi",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "A few days later, she gave birth to a healthy calf. It turns out, Kenyan women brew a tea from that exact same tree to induce labor. The elephant wasn't just hungry. She was self-medicating. But how could a four-ton animal know which plant holds the right chemicals?",
+   "shots": [
+    {
+     "cue": "induce",
+     "type": "image",
+     "src": "images/ep20261221r383/bonobo_01.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "chemicals",
+     "type": "image",
+     "src": "images/ep20261221r383/bull_elephants_small.jpg",
+     "caption": "African bull elephants",
+     "sub": "Ngorongoro",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SCIENCE OF ZOOPHARMACOGNOSY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/blankmastodon.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "20TH CENTURY",
+   "narration": "This isn't just a lucky guess. Scientists call this behavior zoopharmacognosy. The name comes from the Greek words for animal, drug, and knowledge. It’s the study of how non-human animals select plants, soils, or even insects to treat themselves. It sounds like science fiction, doesn't it?",
+   "shots": [
+    {
+     "cue": "greek",
+     "type": "info",
+     "kind": "bars",
+     "title": "Greek Roots",
+     "sub": "Etymology",
+     "items": [
+      {
+       "label": "Zoon",
+       "value": 1.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Pharmacon",
+       "value": 1.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Gnosis",
+       "value": 1.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "fiction",
+     "type": "image",
+     "src": "images/ep20261221r383/bonobo_01.jpg",
+     "caption": "Bonobo in the wild",
+     "sub": "Congo",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/loxodonta_africana_cyclotis.jpg",
+   "caption": "Elephant skulls",
+   "sub": "Museum Exhibit",
+   "move": "in",
+   "date": "20TH CENTURY",
+   "narration": "For a long time, researchers were skeptical. They thought these were just coincidences. But in 1978, a scientist named Janzen suggested that herbivores might actually benefit from the secondary metabolites in their food. These are chemicals plants use to defend themselves, but in the right dose, they are medicine.",
+   "shots": [
+    {
+     "cue": "coincidences",
+     "type": "image",
+     "src": "images/ep20261221r383/african_bush_elephant_skull.jpg",
+     "caption": "Elephant skull",
+     "sub": "Oklahoma City",
+     "move": "left"
+    },
+    {
+     "cue": "dose",
+     "type": "image",
+     "src": "images/ep20261221r383/loxodonta_africana_molar_of.jpg",
+     "caption": "Elephant molar",
+     "sub": "Milan",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Methods of Healing",
+   "sub": "Techniques",
+   "items": [
+    {
+     "label": "Ingestion",
+     "value": 100.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Deglutition",
+     "value": 100.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Topical",
+     "value": 100.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "20TH CENTURY",
+   "narration": "Animals use these in three ways. They can swallow them, which is ingestion. They can chew them without swallowing, which is deglutition. Or they can rub them on their skin, known as topical application. And wait until you see how some animals use insects as a living bandage.",
+   "shots": [
+    {
+     "cue": "rub",
+     "type": "image",
+     "src": "images/ep20261221r383/elephant_scratching_on_a_tre.jpg",
+     "caption": "Skin care",
+     "sub": "Etosha",
+     "move": "in"
+    },
+    {
+     "cue": "bandage",
+     "type": "image",
+     "src": "images/ep20261221r383/wood_ant_mound.jpg",
+     "caption": "Wood ant mound",
+     "sub": "Forest",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE APE’S JUNGLE PHARMACY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/ivory_trade.jpg",
+   "caption": "Primate medicine",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Central Africa",
+   "date": "MODERN DAY",
+   "narration": "Take chimpanzees. They are master pharmacists. When they feel sick with parasites, they seek out the Aspilia plant. But they don't chew the leaves. They roll them around in their mouths for about 25 seconds and swallow them whole, like a capsule. It’s incredibly deliberate.",
+   "shots": [
+    {
+     "cue": "aspilia",
+     "type": "map",
+     "focus": [
+      "Tanzania",
+      "Uganda",
+      "Rwanda"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHIMP HABITAT"
+    },
+    {
+     "cue": "capsule",
+     "type": "image",
+     "src": "images/ep20261221r383/mammuthus_trogontherii122db.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/elephant_skeleton.jpg",
+   "caption": "Internal structures",
+   "sub": "Skeleton exhibit",
+   "move": "left",
+   "date": "MODERN DAY",
+   "narration": "Inside the gut, the leaves do something physical. They are covered in tiny, spiky hairs called trichomes. These hairs act like hooks. They snag parasitic worms like Oesophagostomum stephanostomum and drag them out of the body. The chimps use the plant as a physical tool to clean their insides.",
+   "shots": [
+    {
+     "cue": "trichomes",
+     "type": "image",
+     "src": "images/ep20261221r383/parrots_at_a_clay_lick_tambo.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "worms",
+     "type": "image",
+     "src": "images/ep20261221r383/loxodonta_africana_molar_of.jpg",
+     "caption": "Grinding teeth",
+     "sub": "Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Indonesia",
+    "Malaysia"
+   ],
+   "highlight": [
+    "Indonesia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUMATRA",
+   "date": "MODERN DAY",
+   "narration": "But it gets even more advanced. In 2022, researchers saw a Sumatran orangutan named Rakus with a nasty open wound on his face. He didn't just leave it. He chewed up a vine called Fibraurea tinctoria and applied the paste directly to the cut. This vine is antibacterial and anti-inflammatory.",
+   "shots": [
+    {
+     "cue": "rakus",
+     "type": "image",
+     "src": "images/ep20261221r383/elephant_african_mask.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "paste",
+     "type": "image",
+     "src": "images/ep20261221r383/indian_elephant_white_backgr.jpg",
+     "caption": "Orangutan relative",
+     "move": "in",
+     "sub": "Rainforest"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/barytherium_gravedb1.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "Within five days, the wound was closed. A few weeks later, it was just a small scar. Rakus had essentially performed surgery on himself using a painkiller he found in the forest. But primates aren't the only ones. Wait until you hear what Alaskan bears do before they go to sleep.",
+   "shots": [
+    {
+     "cue": "surgery",
+     "type": "image",
+     "src": "images/ep20261221r383/elephant_african_mask.jpg",
+     "caption": "Healing traditions",
+     "sub": "Ivory Coast",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "sleep",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "United States of America"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ALASKA"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BEARS, DOLPHINS, AND BIRDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/m_nster_hafen_ehem_sch_ttvor.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "Alaskan brown bears have a serious problem with tapeworms. These parasites thrive on the nutrients in the bear's gut. To fix this before hibernation, the bears swallow Carex leaves whole. These rough leaves actually lacerate the tapeworms' heads, forcing them to be expelled. It's a brutal but effective purge.",
+   "shots": [
+    {
+     "cue": "tapeworms",
+     "type": "image",
+     "src": "images/ep20261221r383/mammuthus_trogontherii122db.jpg",
+     "caption": "Ancient bear relative era",
+     "sub": "Steppe Mammoth",
+     "move": "right"
+    },
+    {
+     "cue": "purge",
+     "type": "image",
+     "src": "images/ep20261221r383/m_nster_roggenmarkt_nasensch.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/blankmastodon.jpg",
+   "caption": "North American wildlife",
+   "sub": "Prehistoric",
+   "move": "left",
+   "date": "MODERN DAY",
+   "narration": "They also use Osha roots, which they mix with saliva to make a paste. They rub this into their fur to repel insects. The Navajo people actually say they learned to use this 'bear root' for infections by watching the bears. It’s a direct link between animal medicine and human history.",
+   "shots": [
+    {
+     "cue": "saliva",
+     "type": "image",
+     "src": "images/ep20261221r383/palaeoloxodon_namadicus_bpk.jpg",
+     "caption": "Self-grooming",
+     "move": "in",
+     "sub": "Wild"
+    },
+    {
+     "cue": "watching",
+     "type": "image",
+     "src": "images/ep20261221r383/ndorobo_man.jpg",
+     "caption": "Ogiek hunter",
+     "sub": "Kenya",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia",
+    "Indonesia",
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "INDO-PACIFIC",
+   "date": "MODERN DAY",
+   "narration": "Even in the ocean, dolphins join in. Indo-Pacific bottlenose dolphins have been seen rubbing their skin against specific corals and sponges. When scientists tested those corals, they found antibacterial and hormonal compounds. The dolphins were basically using the reef as a skin clinic. But how do they learn this?",
+   "shots": [
+    {
+     "cue": "sponges",
+     "type": "image",
+     "src": "images/ep20261221r383/parrots_at_a_clay_lick_tambo.jpg",
+     "caption": "Animals at clay lick",
+     "sub": "Amazon",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "clinic",
+     "type": "image",
+     "src": "images/ep20261221r383/kruger_national_park_za_elef.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE OGIEK AND THE ELEPHANT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/endorois_ogiek_peoples_of_ke.jpg",
+   "caption": "Ogiek community",
+   "sub": "Kenya",
+   "move": "right",
+   "date": "21ST CENTURY",
+   "narration": "This brings us back to those elephants in Kenya and the Ogiek people. The Ogiek are traditional hunter-gatherers who have lived in the Mau Forest for centuries. They are masters of the forest's secrets. They have watched elephants use these plants for generations, confirming what science is only now proving.",
+   "shots": [
+    {
+     "cue": "mau",
+     "type": "map",
+     "focus": [
+      "Kenya"
+     ],
+     "highlight": [
+      "Kenya"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MAU FOREST"
+    },
+    {
+     "cue": "secrets",
+     "type": "image",
+     "src": "images/ep20261221r383/various_exhibits_at_the_nair.jpg",
+     "caption": "Ogiek traditional hut",
+     "sub": "Nairobi Museum",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/an_african_man_blowing_a_hor.jpg",
+   "caption": "Ogiek cultural ritual",
+   "sub": "Nairobi",
+   "move": "out",
+   "fit": "contain",
+   "date": "21ST CENTURY",
+   "narration": "The Boraginaceae tree isn't just a random plant. It contains specific chemicals that trigger uterine contractions. African elephants apparently self-medicate to induce labour by chewing on the leaves of a particular tree from the family Boraginaceae. The Ogiek respect this connection, seeing the elephant not just as an animal, but as a fellow knowledgeable being of the forest.",
+   "shots": [
+    {
+     "cue": "contractions",
+     "type": "image",
+     "src": "images/ep20261221r383/loxodontacyclotis.jpg",
+     "caption": "Elephant mask",
+     "move": "out",
+     "sub": "West Africa"
+    },
+    {
+     "cue": "ogiek",
+     "type": "image",
+     "src": "images/ep20261221r383/kruger_national_park_za_elef.jpg",
+     "caption": "Elephant in riverbed",
+     "sub": "South Africa",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/ivory_trade.jpg",
+   "caption": "Protest for land rights",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Kenya 2024",
+   "date": "21ST CENTURY",
+   "narration": "But there's a conflict. As land rights become a struggle, this ancient knowledge is at risk. If the Ogiek lose their forest, we lose the human link to how elephants stay healthy. It makes you wonder—if elephants can find medicine, what else are they teaching us that we've forgotten to notice?",
+   "shots": [
+    {
+     "cue": "struggle",
+     "type": "image",
+     "src": "images/ep20261221r383/bull_elephants_small.jpg",
+     "caption": "Historical ivory trade",
+     "move": "out",
+     "sub": "1880"
+    },
+    {
+     "cue": "notice",
+     "type": "image",
+     "src": "images/ep20261221r383/indian_elephant_white_backgr.jpg",
+     "caption": "Elephant illustration",
+     "sub": "Historical",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "IS IT INSTINCT OR LEARNING?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Sheep Study",
+   "sub": "Success Rate",
+   "items": [
+    {
+     "label": "Trained",
+     "value": 90.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Control",
+     "value": 33.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "How do they know which plant to pick? Is it just instinct? Scientists tested this with domestic sheep. They gave the sheep food that made them feel sick, like grain or tannins. Then, they offered them three different medicines. The sheep that had been 'trained' to recognize the cure picked the right one every time.",
+   "shots": [
+    {
+     "cue": "tannins",
+     "type": "image",
+     "src": "images/ep20261221r383/elephant_skeleton.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "time",
+     "type": "image",
+     "src": "images/ep20261221r383/loxodonta_africana_cyclotis.jpg",
+     "caption": "Learning primate",
+     "move": "out",
+     "sub": "Congo"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Mice Choice",
+   "items": [
+    {
+     "label": "Enriched Cage",
+     "value": "Low Drug Use",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Standard Cage",
+     "value": "High Drug Use",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "This proves animals can learn to medicate through trial and error. They remember what made them feel better. Even laboratory mice, when they feel anxious or depressed, will choose to drink water laced with anti-anxiety medication over plain water. They are actively trying to change how they feel.",
+   "shots": [
+    {
+     "cue": "anxious",
+     "type": "image",
+     "src": "images/ep20261221r383/african_bush_elephant_skull.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "over",
+     "type": "image",
+     "src": "images/ep20261221r383/wood_ant_mound.jpg",
+     "caption": "Clay for detoxification",
+     "move": "out",
+     "sub": "Peru"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FOREST PHARMACY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/african_elephant_loxodonta_a.jpg",
+   "caption": "Elephant in the wild",
+   "sub": "South Africa",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "From the spiky leaves that hook parasites to the labor-inducing trees of Kenya, the wild is more than just a place to find food. It’s a massive, living pharmacy. Every time we watch an elephant or a chimpanzee, we’re seeing millions of years of biological wisdom in action.",
+   "shots": [
+    {
+     "cue": "pharmacy",
+     "type": "image",
+     "src": "images/ep20261221r383/palaeoloxodon_namadicus_bpk.jpg",
+     "caption": "Extinct elephant relative",
+     "sub": "Palaeoloxodon",
+     "move": "right"
+    },
+    {
+     "cue": "wisdom",
+     "type": "image",
+     "src": "images/ep20261221r383/elephant_loxodonta_africana.jpg",
+     "caption": "Elephants in swamp",
+     "move": "out",
+     "sub": "Congo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/barytherium_gravedb1.jpg",
+   "caption": "Elephant interaction",
+   "move": "out",
+   "sub": "Tanzania",
+   "date": "MODERN DAY",
+   "narration": "So, next time you see an animal eating something strange, don't just assume it's a snack. It might be a prescription. What's the most surprising animal behavior you've ever heard of? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "snack",
+     "type": "image",
+     "src": "images/ep20261221r383/m_nster_hafen_ehem_sch_ttvor.jpg",
+     "caption": "Elephant at waterhole",
+     "move": "out",
+     "sub": "Namibia"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "Kenya",
+      "Congo",
+      "Indonesia"
+     ],
+     "highlight": [
+      "Kenya"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLOBAL PHARMACY"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE INSECT OINTMENT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/m_nster_roggenmarkt_nasensch.jpg",
+   "caption": "Wood ant mound",
+   "move": "out",
+   "sub": "Forest habitat",
+   "date": "MODERN DAY",
+   "narration": "Some animals don't use plants at all. Over 200 species of songbirds practice a behavior called anting. They pick up ants and rub them directly onto their feathers. The ants spray formic acid as a defense. But for the bird, it's a natural pesticide. This acid kills feather lice on contact.",
+   "shots": [
+    {
+     "cue": "rub",
+     "type": "image",
+     "src": "images/ep20261221r383/an_african_man_blowing_a_hor.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "contact",
+     "type": "image",
+     "src": "images/ep20261221r383/ndorobo_man.jpg",
+     "caption": "Animal-insect connection",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Traditional art"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/various_exhibits_at_the_nair.jpg",
+   "caption": "Biological study",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Museum archive",
+   "date": "MODERN DAY",
+   "narration": "Great bustards take it even further. They eat toxic blister beetles containing a chemical called cantharidin. It’s risky. Too many beetles can kill the bird. But the right dose clears out parasites from their digestive system. It might even make the males more attractive during mating season. But how do they balance the risk?",
+   "shots": [
+    {
+     "cue": "cantharidin",
+     "type": "image",
+     "src": "images/ep20261221r383/bonobo_01.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL ANSWER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/blankmastodon.jpg",
+   "caption": "Clay lick detoxification",
+   "move": "left",
+   "sub": "Amazon Basin",
+   "date": "MODERN DAY",
+   "narration": "The answer lies in a mix of evolution and individual learning. Like the parrots that eat clay to absorb toxins from seeds, these animals have discovered a global pharmacy. They aren't just eating. They are managing their health with precision. They learn from their own bodies and remember what works.",
+   "shots": [
+    {
+     "cue": "toxins",
+     "type": "image",
+     "src": "images/ep20261221r383/loxodontacyclotis.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "works",
+     "type": "image",
+     "src": "images/ep20261221r383/ivory_trade.jpg",
+     "caption": "Biological structures",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Osteology exhibit"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r383/mammuthus_trogontherii122db.jpg",
+   "caption": "Evolutionary lineage",
+   "move": "left",
+   "sub": "Ancient relative",
+   "date": "MODERN DAY",
+   "narration": "Whether it’s an elephant inducing labor or a bird using living chemicals, the wild is a medicine cabinet. They know what to pick because millions of years of survival taught them how. Which of these animal doctors surprised you the most? I'm Polo. See you on the next map. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "labor",
+     "type": "image",
+     "src": "images/ep20261221r383/bull_elephants_small.jpg",
+     "caption": "African elephant",
+     "move": "left",
+     "sub": "South Africa"
+    },
+    {
+     "cue": "which",
+     "type": "map",
+     "focus": [
+      "Kenya",
+      "Congo",
+      "Peru"
+     ],
+     "highlight": [
+      "Kenya"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WORLD OF MEDICINE"
+    }
+   ]
+  }
+ ]
+}
