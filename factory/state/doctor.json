@@ -793,10 +793,10 @@
  },
  {
   "run": "50899849498",
-  "date": "2026-12-21 21:24",
+  "date": "2026-12-21 21:25",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload or network connection experienced a temporary glitch during the API request, causing the script and subsequent archive step to fail with exit code 1.",
+  "summary": "The YouTube upload step and subsequent archive script failed due to an intermittent network timeout or temporary API connectivity glitch when contacting Google services.",
   "action": "re-ran the factory once"
  }
 ]
