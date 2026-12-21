@@ -1,13 +1,5 @@
 [
  {
-  "run": "49133553398",
-  "date": "2026-12-13 16:31",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The episode generation logic failed to assign valid image filenames, resulting in 'undefined.jpg' references across all scenes. This indicates a systematic failure in the visual selection or image fetching logic.",
-  "action": "couldn't produce a safe fix ('old' text found 0x in scripts/check.ts (must be exactly once)); opened an issue"
- },
- {
   "run": "49133034612",
   "date": "2026-12-13 16:52",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "quota",
   "summary": "YouTube Data API daily quota (10,000 units/day) has been exceeded due to multiple video and Short upload attempts today.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50818957339",
+  "date": "2026-12-21 14:23",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube Data API daily upload limit (10,000 units) has been exceeded. Each video upload costs approximately 1,600 units, and the logs show multiple videos were processed today.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
