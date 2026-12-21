@@ -1,13 +1,5 @@
 [
  {
-  "run": "49144825232",
-  "date": "2026-12-13 18:39",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "bug",
-  "summary": "The script failed the quality gate because it was too short. The logic to extend the content failed repeatedly due to a non-existent model name (Gemini 2.5-flash-lite returning 404) and JSON formatting errors from other free models.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/37 - auto-merged and re-ran"
- },
- {
   "run": "49147087513",
   "date": "2026-12-13 18:41",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube channel has reached its daily upload limit, triggering a 'uploadLimitExceeded' error from the YouTube Data API.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50899849498",
+  "date": "2026-12-21 21:24",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload or network connection experienced a temporary glitch during the API request, causing the script and subsequent archive step to fail with exit code 1.",
+  "action": "re-ran the factory once"
  }
 ]
