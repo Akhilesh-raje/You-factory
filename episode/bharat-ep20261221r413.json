@@ -1,0 +1,1133 @@
+{
+ "title": "December Ki Raat Aasman Se Barish Kyun Hoti Hai? | Ursids",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/meteor_shower_calendar_2021.jpg",
+   "caption": "December night sky",
+   "sub": "Modern Era",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "December ki sabse lambhi raaton mein aasmaan se aisi barish hoti hai jo paani ki nahi, balki pathar aur dhool ki hoti hai! Main hoon Meera, aur Polo Hindi par aaj hum dekhenge ki yeh sab kaise hota hai.",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/earth_moon.jpg",
+     "caption": "Night sky view",
+     "move": "in",
+     "sub": "Astronomy"
+    },
+    {
+     "cue": "hota",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NIGHT SKY VIEW",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/perseid_meteor_shower_293865.jpg",
+   "caption": "Meteor streak in sky",
+   "sub": "Annual shower",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Har saal December 17 se 25 ke beech, sardi ke mausam mein, ek khaas meteor shower shuru hota hai. Iska naam hai Ursids, aur iske peeche chhipa hai ek bahut purana cosmic raaz.",
+   "shots": [
+    {
+     "cue": "ursids",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/2016_meteor.jpg",
+     "caption": "Bright meteor",
+     "sub": "Night observation",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/refracting_telescope_timer_b.jpg",
+   "caption": "Historic telescope",
+   "sub": "19th century",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "Sochye zara... zameen se hazaron kilometer upar space mein kya chal raha hai? William F. Denning ne 20vi sadi ke shuruat mein inka pata lagaya tha, lekin inke peeche ki kahani bahut lambi hai.",
+   "shots": [
+    {
+     "cue": "denning",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/georgetown_observatory_drawi.jpg",
+     "caption": "Observatory drawing",
+     "sub": "Old astronomy",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "COMET TUTTLE KA PICHA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/67p_churyumov_gerasimenko_ro.jpg",
+   "caption": "Comet close up",
+   "sub": "Space mission",
+   "move": "right",
+   "fit": "contain",
+   "date": "20TH CENTURY",
+   "narration": "In sabhi shooting stars ki jad hai ek comet mein, jiska naam hai 8P/Tuttle. Jab ek comet suraj ke paas se guzarta hai, toh uski barf pighalne lagti hai.",
+   "shots": [
+    {
+     "cue": "suraj",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/hyakutake_color.jpg",
+     "caption": "Comet in night sky",
+     "sub": "Deep space",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/solar_system.jpg",
+   "caption": "Solar system bodies",
+   "sub": "JPL montage",
+   "move": "left",
+   "fit": "contain",
+   "date": "20TH CENTURY",
+   "narration": "Fred Whipple نے 1951 mein bataya tha ki comets 'dirty snowballs' ki tarah hote hain. Inmein barf ke sath pathar aur dhool ke kan bhi faste hote hain jo space mein bikhar jaate hain.",
+   "shots": [
+    {
+     "cue": "sath",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/earth_moon.jpg",
+     "caption": "Earth and Moon",
+     "sub": "Apollo mission",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ORBITAL PATH",
+   "date": "20TH CENTURY",
+   "narration": "Yeh chhote kan ek lambi stream bana lete hain, jise dust trail kehte hain. Jab zameen ghumte hue is trail se gujarti hai, toh hume aasmaan mein meteors dikhte hain.",
+   "shots": [
+    {
+     "cue": "trail",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/in_the_photo_there_is_one_pe.jpg",
+     "caption": "Perseid meteor",
+     "sub": "Bog view",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "JUPITER KA KHEL AUR RESONANCE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/astronomical_observatory_at.jpg",
+   "caption": "Observatory building",
+   "sub": "Fiji observation",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Lekin Ursid meteor shower har saal ek jaisa nahi hota. Dr. A. Bečvář ne 1945 mein achanak 169 meteors prati ghante record kiye the! Itna bada outburst kaise hua?",
+   "shots": [
+    {
+     "cue": "bečvář",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/south_african_astronomical_o.jpg",
+     "caption": "South African observatory",
+     "sub": "Historical site",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Finland",
+    "Germany"
+   ],
+   "highlight": [
+    "Finland"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ORBITAL RESONANCE",
+   "date": "MODERN ERA",
+   "narration": "Peter Jenniskens aur Esko Lyytinen ne pata lagaya ki jab comet Tuttle apne aphelion par hota hai, tab kuch meteoroids Jupiter ke 7/6 orbital resonance mein fas jaate hain!",
+   "shots": [
+    {
+     "cue": "resonance",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/tokyo_astronomical_observato.jpg",
+     "caption": "Tokyo observatory",
+     "sub": "Research",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/lunar_eclipse_over_the_night.jpg",
+   "caption": "Lunar alignment",
+   "sub": "Shymkent",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Jupiter ka gravity in particles ko ek jagah ikattha kar deta hai. Jab earth us clotted dust stream se takrati hai, toh aasmaan mein achanak meteors ki baadh aa jaati hai.",
+   "shots": [
+    {
+     "cue": "gravity",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/crab_nebula.jpg",
+     "caption": "Hubble Crab Nebula",
+     "sub": "Deep space",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RADIANT POINT KA RAHASYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China",
+    "Mongolia"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RADIANT POINT",
+   "era": 1945,
+   "realm": "China",
+   "date": "MODERN ERA",
+   "narration": "Aakhir yeh saare meteors aate kahan se dikhte hain? Inka radiant point Ursa Minor constellation ke paas, Kochab star ke kareeb hota hai.",
+   "shots": [
+    {
+     "cue": "kochab",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/a_zodial_sphere_and_celectia.jpg",
+     "caption": "Celestial globe",
+     "sub": "Peking Observatory",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/018_human_looking_at_the_sta.jpg",
+   "caption": "Stargazing view",
+   "sub": "Switzerland",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Perspective ki wajah se, parallel chalne wale yeh particles ek hi point se aate hue lagte hain, jaise train ki do patriyan door jaakar ek ho jaati hain.",
+   "shots": [
+    {
+     "cue": "patriyan",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/aurora_and_perseids.jpg",
+     "caption": "Aurora and meteors",
+     "sub": "Germany",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/pink_aurora_with_three_tiny.jpg",
+   "caption": "Small meteors in sky",
+   "sub": "Aurora display",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Norman W. McLeod ne bataya tha ki Ursids ek bahut compact stream hai. Agar aapko yeh dekhna hai, toh peak time ke 12 ghante ke andar hi dekhna hoga!",
+   "shots": [
+    {
+     "cue": "compact",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/pink_aurora_with_two_small_p.jpg",
+     "caption": "Meteors with aurora",
+     "sub": "Night view",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ABLATION AUR ZAMEEN PAR KYA HOTA HAI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/psm_v18_d201_shower_of_perse.jpg",
+   "caption": "Perseid shower engraving",
+   "sub": "1880s",
+   "move": "left",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "Zyadatar meteoroids ek ret ke dane se bhi chhote hote hain. Jab yeh 70 se 110 kilometer ki unchai par earth ke atmosphere mein ghuste hain, toh hawa ki rargar se garam ho jaate hain.",
+   "shots": [
+    {
+     "cue": "atmosphere",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/midsummer_night_brings_sprit.jpg",
+     "caption": "Observatory night sky",
+     "sub": "La Silla",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/leonid_meteor_storm_1833.jpg",
+   "caption": "Leonid Meteor Storm 1833",
+   "sub": "Historical print",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "Inka temperature lagbhag 1800 Kelvin tak pahunch jata hai aur yeh pighal kar roshni chhorte hain. Is process ko ablation kehte hain, aur isse pehle ki yeh zameen ko chhuein, sab khatam ho jata hai.",
+   "shots": [
+    {
+     "cue": "ablation",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/earth_sol63a_ufo_a067r1.jpg",
+     "caption": "First meteor on Mars",
+     "sub": "Rover Spirit",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/meteor_shower_in_the_chilean.jpg",
+   "caption": "Eta Aquariids meteor",
+   "sub": "Chilean sky",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Toh अगली baar jab aap December ki sardi mein raat ko aasmaan dekhein, yaad rakhiye ki aap Jupiter aur ek purane comet ke beech ke cosmic dance ko dekh rahe hain. Main hoon Meera, Polo Hindi par — aapko yeh kahani kaisi lagi, comments mein zaroor bataiye aur subscribe kijiye agle map ke liye!",
+   "shots": [
+    {
+     "cue": "dance",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/the_observatory_showing_armi.jpg",
+     "caption": "Armillary sphere",
+     "sub": "China mission",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ITIHAS AUR PURANE RECORDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/istambul_observatory_in_1577.jpg",
+   "caption": "Old observatory",
+   "sub": "Historical view",
+   "move": "right",
+   "old": true,
+   "date": "ANCIENT AND MODERN E",
+   "narration": "Kya aapko pata hai ki meteor showers ko samajhne ka safar kitna purana hai? Spartan observers ne 1200 BCE mein hi aisi ghatnayen dekh li thi.",
+   "shots": [
+    {
+     "cue": "spartan",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/astronomical_observatory_at.jpg",
+     "caption": "Observatory site",
+     "sub": "Research",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/the_observatory_showing_armi.jpg",
+   "caption": "Armillary instruments",
+   "sub": "Ancient China",
+   "move": "out",
+   "old": true,
+   "date": "ANCIENT AND MODERN E",
+   "narration": "China, Japan, aur Korea ke ancient archives mein iske detailed records milte hain. Medieval Arabs ke liye toh meteor showers good omens maane jaate the!",
+   "shots": [
+    {
+     "cue": "archives",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/a_zodial_sphere_and_celectia.jpg",
+     "caption": "Celestial globe",
+     "sub": "Peking",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "arabs",
+     "type": "map",
+     "focus": [
+      "Saudi Arabia",
+      "Egypt"
+     ],
+     "highlight": [
+      "Saudi Arabia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MEDIEVAL ARABIA",
+     "era": 800,
+     "realm": "Abbasid Caliphate",
+     "date": "800 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/georgetown_observatory_drawi.jpg",
+   "caption": "Georgetown Observatory",
+   "sub": "Old drawing",
+   "move": "left",
+   "old": true,
+   "date": "ANCIENT AND MODERN E",
+   "narration": "Yahan tak ki August 1583 mein ek meteor shower ko Timbuktu manuscripts mein Mahmud Kati ne bhi darj kiya tha. Lyrids sabse purana continuously recorded event hai.",
+   "shots": [
+    {
+     "cue": "timbuktu",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/refracting_telescope_timer_b.jpg",
+     "caption": "Telescope detail",
+     "sub": "History",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "lyrids",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHINA RECORDS",
+     "era": 1530,
+     "realm": "Ming Chinese Empire",
+     "date": "1530 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LAVOISIER AUR CHLADNI KI BAHAS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/south_african_astronomical_o.jpg",
+   "caption": "Observatory view",
+   "sub": "South Africa",
+   "move": "in",
+   "old": true,
+   "date": "18TH CENTURY",
+   "narration": "Lekin science ke liye yeh sab manna aasan nahi tha! 1789 mein Antoine Lavoisier ne apni chemistry textbook mein ek ajeeb sa vichar rakha.",
+   "shots": [
+    {
+     "cue": "lavoisier",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/tokyo_astronomical_observato.jpg",
+     "caption": "Tokyo observatory",
+     "sub": "Science",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "vichar",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/solar_system.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/crab_nebula.jpg",
+   "caption": "Planetary montage",
+   "move": "out",
+   "fit": "contain",
+   "sub": "JPL space",
+   "date": "18TH CENTURY",
+   "narration": "Unka sochna tha ki zameen se uthne wali dhool bijli ki chamak se jud kar aag ke gole ban jaati hai. Yeh us dauran sabse favorite theory ban gayi thi.",
+   "shots": [
+    {
+     "cue": "dhool",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/leonid_meteor_storm_1833.jpg",
+     "caption": "Crab Nebula",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Hubble"
+    },
+    {
+     "cue": "theory",
+     "type": "map",
+     "focus": [
+      "Germany"
+     ],
+     "highlight": [
+      "Germany"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EUROPEAN DEBATE",
+     "era": 1800,
+     "realm": "Russian Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/hyakutake_color.jpg",
+   "caption": "Comet Hyakutake",
+   "sub": "Deep space",
+   "move": "out",
+   "date": "18TH CENTURY",
+   "narration": "Lekin 1794 mein Ernst Chladni ne sab kuch badal diya. Unhone kaha ki meteors space se aate hain, aur iske liye iron meteorites ke saboot pesh kiye.",
+   "shots": [
+    {
+     "cue": "chladni",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/67p_churyumov_gerasimenko_ro.jpg",
+     "caption": "Comet surface",
+     "sub": "Rosetta",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "saboot",
+     "type": "map",
+     "focus": [
+      "Germany",
+      "Poland"
+     ],
+     "highlight": [
+      "Germany"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GERMAN SCIENCE",
+     "era": 1800,
+     "realm": "Russian Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NEWTON KA VIRODH AUR 1833 KA TOOFAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/psm_v18_d201_shower_of_perse.jpg",
+   "caption": "Earth rising",
+   "move": "out",
+   "sub": "Apollo 8",
+   "date": "19TH CENTURY",
+   "narration": "Shuru mein is par kisi ko yakeen nahi hua! Alexander von Humboldt tak ne iska virodh kiya, kyunki yeh Isaac Newton ke is statement ke khilaf tha...",
+   "shots": [
+    {
+     "cue": "humboldt",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/lunar_eclipse_over_the_night.jpg",
+     "caption": "Lunar eclipse",
+     "sub": "Shymkent",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "newton",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/earth_sol63a_ufo_a067r1.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/meteor_shower_calendar_2021.jpg",
+   "caption": "Leonid Storm 1833",
+   "move": "out",
+   "fit": "contain",
+   "sub": "North America",
+   "date": "19TH CENTURY",
+   "narration": "...ki planets ke chalne ke liye space ka bilkul khali hona zaroori hai! Lekin 1833 ke November mein aisi ghatna hui jisne sabka nazariya hila kar rakh diya.",
+   "shots": [
+    {
+     "cue": "khali",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/meteor_shower_in_the_chilean.jpg",
+     "caption": "Tokyo facility",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Astronomy"
+    },
+    {
+     "cue": "1833",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/istambul_observatory_in_1577.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/in_the_photo_there_is_one_pe.jpg",
+   "caption": "Perseid shower",
+   "move": "out",
+   "sub": "1880s print",
+   "date": "19TH CENTURY",
+   "narration": "North America mein 9 ghante ke andar lagbhag 2 lakh se zyada meteors barse! American scientist Denison Olmsted ne pehli baar sahi explanation diya.",
+   "shots": [
+    {
+     "cue": "barse",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/2016_meteor.jpg",
+     "caption": "Observatory sketch",
+     "move": "out",
+     "fit": "contain",
+     "sub": "19th century"
+    },
+    {
+     "cue": "olmsted",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/perseid_meteor_shower_293865.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "COMETS AUR METEORS KA RISHTA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/018_human_looking_at_the_sta.jpg",
+   "caption": "Perseid meteor",
+   "move": "out",
+   "sub": "Estonia bog",
+   "date": "19TH CENTURY",
+   "narration": "Olmsted ne bataya ki yeh meteors space mein maujood particles ka ek cloud hain jo Leo constellation se radiate hote hain. Lekin yeh saal-dar-saal kyun aate hain?",
+   "shots": [
+    {
+     "cue": "cloud",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/aurora_and_perseids.jpg",
+     "caption": "Aurora and meteors",
+     "sub": "Norderney",
+     "move": "right"
+    },
+    {
+     "cue": "constellation",
+     "type": "map",
+     "focus": [
+      "Italy"
+     ],
+     "highlight": [
+      "Italy"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ITALIAN ASTRONOMY",
+     "era": 1800,
+     "realm": "Russian Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/pink_aurora_with_three_tiny.jpg",
+   "caption": "Tiny meteors",
+   "sub": "Aurora display",
+   "move": "left",
+   "date": "19TH CENTURY",
+   "narration": "1866 mein Italian astronomer Giovanni Schiaparelli ne letters ke zariye sabit kiya ki Leonid meteor shower aur Comet Tempel ka orbit ek hi hai!",
+   "shots": [
+    {
+     "cue": "schiaparelli",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/pink_aurora_with_two_small_p.jpg",
+     "caption": "Meteors with pink glow",
+     "sub": "Sky view",
+     "move": "out"
+    },
+    {
+     "cue": "orbit",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Germany"
+     ],
+     "highlight": [
+      "Italy"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ORBITAL MATCH",
+     "era": 1800,
+     "realm": "Russian Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/midsummer_night_brings_sprit.jpg",
+   "caption": "La Silla Observatory",
+   "sub": "ESO sky",
+   "move": "in",
+   "date": "19TH CENTURY",
+   "narration": "Biela's Comet ke tukde hone aur Edmund Weiss ki predictions ne is baat par Mohar laga di ki comets hi meteor streams ke asli janmdata hain.",
+   "shots": [
+    {
+     "cue": "predictions",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/earth_moon.jpg",
+     "caption": "Fiji observatory",
+     "move": "left",
+     "sub": "Klotz report"
+    },
+    {
+     "cue": "janmdata",
+     "type": "map",
+     "focus": [
+      "Germany"
+     ],
+     "highlight": [
+      "Germany"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GERMAN CALCULATIONS",
+     "era": 1800,
+     "realm": "Russian Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "JUPITER KA GRAAVITY AUR MODERN SCIENCE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/solar_system.jpg",
+   "caption": "Refracting telescope",
+   "move": "left",
+   "fit": "contain",
+   "sub": "London 1825",
+   "date": "MODERN ERA",
+   "narration": "1890s mein Stoney aur Downing ne Jupiter ke gravity ka use karke dust ki position calculate karne ki koshish ki. Lekin computers ke bina yeh bahut mushkil tha.",
+   "shots": [
+    {
+     "cue": "stoney",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/crab_nebula.jpg",
+     "caption": "Tokyo Observatory",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Archive"
+    },
+    {
+     "cue": "mushkil",
+     "type": "map",
+     "focus": [
+      "Germany"
+     ],
+     "highlight": [
+      "United Kingdom"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GRAVITATIONAL MATH",
+     "era": 1914,
+     "realm": "German Empire",
+     "date": "1914 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/leonid_meteor_storm_1833.jpg",
+   "caption": "South African Observatory",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Historical",
+   "date": "MODERN ERA",
+   "narration": "1981 mein Donald K. Yeomans ne Leonids aur comet Tempel-Tuttle ke history ko review kiya. Aur 1985 mein Kazan State University ke scientists ne sahi years identify kiye.",
+   "shots": [
+    {
+     "cue": "yeomans",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/hyakutake_color.jpg",
+     "caption": "Georgetown drawing",
+     "move": "left",
+     "sub": "19th century"
+    },
+    {
+     "cue": "kazan",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/psm_v18_d201_shower_of_perse.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/earth_sol63a_ufo_a067r1.jpg",
+   "caption": "Meteor during Perseid",
+   "move": "left",
+   "sub": "2016 maximum",
+   "date": "MODERN ERA",
+   "narration": "Aaj Peter Jenniskens aur Jérémie Vaubaillon jaise scientists har saal advanced computing se in dust trails ki sateek predictions karte hain!",
+   "shots": [
+    {
+     "cue": "jenniskens",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/refracting_telescope_timer_b.jpg",
+     "caption": "Meteor calendar",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Modern era"
+    },
+    {
+     "cue": "predictions",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/67p_churyumov_gerasimenko_ro.jpg",
+     "caption": "",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/meteor_shower_calendar_2021.jpg",
+   "caption": "Perseid meteor streak",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Night view",
+   "date": "MODERN ERA",
+   "narration": "Toh Ursids ho ya Leonids, har meteor shower ke peeche arbo saalon ka cosmic itihas aur physics chhipi hai. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "arbo",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/istambul_observatory_in_1577.jpg",
+     "caption": "Eta Aquariids meteor",
+     "move": "left",
+     "sub": "Chile"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CHAND AUR DOOSRE PLANETS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/meteor_shower_in_the_chilean.jpg",
+   "caption": "Earth rising from Moon",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Apollo 8",
+   "date": "MODERN ERA",
+   "narration": "Kya aisi hi barish doosre grahon par bhi hoti hai? Kyunki earth ke paas hi rehne wala chand bhi inhi meteor showers se guzarta hai!",
+   "shots": [
+    {
+     "cue": "chand",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/the_observatory_showing_armi.jpg",
+     "caption": "Lunar eclipse alignment",
+     "move": "left",
+     "sub": "Shymkent"
+    },
+    {
+     "cue": "guzarta",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/a_zodial_sphere_and_celectia.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/in_the_photo_there_is_one_pe.jpg",
+   "caption": "Planetary bodies montage",
+   "move": "left",
+   "sub": "JPL",
+   "date": "MODERN ERA",
+   "narration": "Lekin chand ke paas atmosphere nahi hai, isliye wahan meteors jalne ke bajaye seedha impact karte hain aur uska sodium tail bada ho jata hai.",
+   "shots": [
+    {
+     "cue": "atmosphere",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/2016_meteor.jpg",
+     "caption": "Crab Nebula",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Hubble"
+    },
+    {
+     "cue": "sodium",
+     "type": "map",
+     "focus": [
+      "China",
+      "Japan"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LUNAR IMPACTS",
+     "era": 1945,
+     "realm": "China",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/perseid_meteor_shower_293865.jpg",
+   "caption": "Observatory in Fiji",
+   "move": "left",
+   "sub": "Klotz report",
+   "date": "MODERN ERA",
+   "narration": "NASA ka Marshall Space Flight Center aaj bhi chand par hone wale in impacts ko lagataar track karta hai. Har solar system body ki apni kahani hai.",
+   "shots": [
+    {
+     "cue": "hone",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/georgetown_observatory_drawi.jpg",
+     "caption": "South African Observatory",
+     "move": "left",
+     "sub": "History"
+    },
+    {
+     "cue": "kahani",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SPACE DATABASES",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MARS PAR PEHLA METEOR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/south_african_astronomical_o.jpg",
+   "caption": "First meteor on Mars",
+   "move": "left",
+   "sub": "Rover Spirit",
+   "date": "MODERN ERA",
+   "narration": "Aur baat karein Mars ki, toh wahan ki patli hawa earth ki upper atmosphere se milti-julti hai. Wahan bhi meteor showers hote hain!",
+   "shots": [
+    {
+     "cue": "mars",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/018_human_looking_at_the_sta.jpg",
+     "caption": "Tokyo Observatory",
+     "move": "left",
+     "sub": "Archive"
+    },
+    {
+     "cue": "hawa",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/pink_aurora_with_three_tiny.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/pink_aurora_with_two_small_p.jpg",
+   "caption": "Comet Hyakutake view",
+   "move": "left",
+   "sub": "Space",
+   "date": "MODERN ERA",
+   "narration": "7 March 2004 ko Mars Exploration Rover Spirit ne ek aisi streak record ki, jo comet Wiseman-Skiff se jude meteor shower ka hissa thi.",
+   "shots": [
+    {
+     "cue": "spirit",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/aurora_and_perseids.jpg",
+     "caption": "Comet 67P close up",
+     "move": "left",
+     "sub": "Rosetta"
+    },
+    {
+     "cue": "streak",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/midsummer_night_brings_sprit.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261221r413/lunar_eclipse_over_the_night.jpg",
+   "caption": "Perseid meteor streak",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Night view",
+   "date": "MODERN ERA",
+   "narration": "Toh chahe zameen ho ya Mars, space ke yeh dust trails arbo saalon se yatra kar rahe hain. Aapko kaun sa meteor shower sabse zyada pasand hai, hume comments mein bataiye. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "yatra",
+     "type": "image",
+     "src": "images/bharat-ep20261221r413/astronomical_observatory_at.jpg",
+     "caption": "Meteor calendar view",
+     "move": "left",
+     "sub": "Calendar"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  }
+ ]
+}

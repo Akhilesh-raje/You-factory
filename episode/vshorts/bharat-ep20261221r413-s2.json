@@ -1,0 +1,45 @@
+{
+ "title": "COMET TUTTLE KA / KAHAN SE AATE HAIN",
+ "shortTitle": [
+  "COMET TUTTLE KA",
+  "KAHAN SE AATE HAIN"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261221r413/67p_churyumov_gerasimenko_ro.jpg",
+   "caption": "Comet close up",
+   "sub": "Rosetta",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Comet 8P/Tuttle jab suraj ke paas se guzarta hai, tab uski barf pighal kar space mein dhool aur pathar ke kan chhord deti hai!",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261221r413/solar_system.jpg",
+   "caption": "Solar system",
+   "sub": "JPL",
+   "move": "left",
+   "fit": "contain",
+   "narration": "Fred Whipple ne bataya tha ki comets dirty snowballs hote hain. Yeh dust trails poori orbit mein fail jaati hain.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261221r413/in_the_photo_there_is_one_pe.jpg",
+   "caption": "Perseid meteor",
+   "sub": "Bog view",
+   "move": "out",
+   "narration": "Jab zameen is trail se takrati hai, toh aasmaan roshan ho jata hai. Full story ke liye Polo Hindi subscribe karein!",
+   "shots": []
+  }
+ ]
+}
