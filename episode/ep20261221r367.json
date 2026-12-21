@@ -1,0 +1,1170 @@
+{
+ "title": "Why Do These Squirrels Stand Like STATUES?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/spermophilus_citellus_3_tk.jpg",
+   "caption": "Statue still",
+   "sub": "Czech Republic, 2021",
+   "move": "in",
+   "old": true,
+   "date": "TODAY",
+   "narration": "In a pasture in Hungary, a rodent the size of a brown rat rises onto its back legs and freezes like a statue. I'm Maya, welcome to Polo — and this pose makes no sense. Standing up makes you easier to see. Birds of prey hunt from the sky. So why would the smallest thing in the grass stand taller?",
+   "shots": [
+    {
+     "cue": "welcome",
+     "type": "image",
+     "src": "images/ep20261221r367/european_souslik_spermophilu.jpg",
+     "caption": "The pose itself",
+     "sub": "Slovakia, 2024",
+     "move": "left"
+    },
+    {
+     "cue": "prey",
+     "type": "map",
+     "focus": [
+      "Hungary",
+      "Serbia",
+      "Romania",
+      "Bulgaria"
+     ],
+     "highlight": [
+      "Hungary"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HUNGARIAN PASTURE"
+    },
+    {
+     "cue": "taller",
+     "type": "image",
+     "src": "images/ep20261221r367/european_ground_squirrel_spe.jpg",
+     "caption": "Three hundred grams",
+     "sub": "Feeding on mullein seeds",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/spotted_souslik_spermophilus.jpg",
+   "caption": "Sentinel on duty",
+   "sub": "Poland, 2024",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "Here's what that statue is actually doing. It's a lookout — a sentinel. The moment it spots trouble, it lets out a piercing whistle, and every squirrel in the colony dives underground. One standing animal guards them all. But that still doesn't explain the pose. For that, you need to see the world from grass level.",
+   "shots": [
+    {
+     "cue": "whistle",
+     "type": "image",
+     "src": "images/ep20261221r367/european_souslik_spermophilu.jpg",
+     "caption": "Alarm posture",
+     "sub": "Slovakia, 2024",
+     "move": "left"
+    },
+    {
+     "cue": "colony",
+     "type": "map",
+     "focus": [
+      "Hungary",
+      "Serbia",
+      "Romania",
+      "Bulgaria"
+     ],
+     "highlight": [
+      "Hungary",
+      "Serbia",
+      "Romania",
+      "Bulgaria",
+      "Greece",
+      "Slovakia",
+      "Austria",
+      "Czechia",
+      "Moldova",
+      "Ukraine",
+      "Poland",
+      "Turkey"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUSLIK COUNTRY"
+    },
+    {
+     "cue": "level",
+     "type": "image",
+     "src": "images/ep20261221r367/dry_grassland_on_acid_sand_n.jpg",
+     "caption": "World at grass level",
+     "sub": "Somogy County, Hungary",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/grassland_hungary_panoramio.jpg",
+   "caption": "Short-grass world",
+   "sub": "Hungary grassland",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "Because here's the twist: this animal evolved for open country — short grass, wide views. Tall grass, which you'd think would be perfect cover, is exactly what gets a suslik killed. Once you understand that, the statue pose stops looking brave and starts looking like genius. Let me show you what I mean.",
+   "shots": [
+    {
+     "cue": "cover",
+     "type": "image",
+     "src": "images/ep20261221r367/orienteering_control_point_o.jpg",
+     "caption": "Kept short by grazing",
+     "sub": "Vértes, Hungary",
+     "move": "left"
+    },
+    {
+     "cue": "killed",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_suslicus_384911.jpg",
+     "caption": "Coarser grass, different cousin",
+     "sub": "Speckled suslik, Russia",
+     "move": "out"
+    },
+    {
+     "cue": "genius",
+     "type": "image",
+     "src": "images/ep20261221r367/asia_minor_ground_squirrel.jpg",
+     "caption": "Same trick, Anatolia",
+     "sub": "Turkey, 2022",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MEET THE SUSLIK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/european_ground_squirrel_spe.jpg",
+   "caption": "The seed-lover itself",
+   "sub": "Eating mullein seeds",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "Say hello to the European ground squirrel — the suslik. About twenty centimetres long, about three hundred grams, yellowish-grey fur with faint spots. Its everyday name comes from Russian. Its scientific name, Spermophilus, means 'seed-lover'. And unlike voles or gerbils, it works the day shift. Bold choice for something near the bottom of the food chain.",
+   "shots": [
+    {
+     "cue": "grams",
+     "type": "info",
+     "kind": "bars",
+     "title": "ADULT WEIGHT",
+     "sub": "grams",
+     "items": [
+      {
+       "label": "Lightest",
+       "value": 240.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Heaviest",
+       "value": 340.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "russian",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_major_203118180.jpg",
+     "caption": "Steppe cousin",
+     "sub": "Russet ground squirrel",
+     "move": "out"
+    },
+    {
+     "cue": "shift",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_relictus_in_ert.jpg",
+     "caption": "Daylight worker",
+     "sub": "Relict suslik, Uzbekistan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Hungary",
+    "Romania",
+    "Serbia",
+    "Bulgaria",
+    "Austria"
+   ],
+   "highlight": [
+    "Hungary",
+    "Serbia",
+    "Romania",
+    "Bulgaria",
+    "Greece",
+    "Slovakia",
+    "Austria",
+    "Czechia",
+    "Moldova",
+    "Ukraine",
+    "Poland",
+    "Turkey"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ONE SPECIES, WHOLE REGION",
+   "date": "TODAY",
+   "narration": "It lives across a huge slice of Europe — Hungary, Serbia, Romania, Bulgaria, Greece, Slovakia, Austria, all the way up to Poland and over into Ukraine and Turkey. But pull up a map and you'll notice something odd. The Carpathian Mountains cut that range clean in two. Two populations, split by a wall of rock.",
+   "shots": [
+    {
+     "cue": "poland",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Slovakia",
+      "Ukraine"
+     ],
+     "highlight": [
+      "Poland",
+      "Slovakia",
+      "Ukraine"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTH TO POLAND"
+    },
+    {
+     "cue": "carpathian",
+     "type": "map",
+     "focus": [
+      "Romania",
+      "Ukraine",
+      "Slovakia"
+     ],
+     "highlight": [
+      "Romania"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CARPATHIANS SPLIT IT"
+    },
+    {
+     "cue": "rock",
+     "type": "image",
+     "src": "images/ep20261221r367/x.jpg",
+     "caption": "Walls change everything",
+     "sub": "Caucasus foothills",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/spermophilus_citellus_3_tk.jpg",
+   "caption": "Eyes placed high",
+   "sub": "Czech Republic, 2021",
+   "move": "in",
+   "old": true,
+   "date": "TODAY",
+   "narration": "Now look at its face. Those big dark eyes sit high on its head — almost on top. That's not an accident. High eyes mean the suslik can peek over the grass line while barely exposing itself. It's basically carrying a periscope. And that's your first real clue to the statue pose.",
+   "shots": [
+    {
+     "cue": "periscope",
+     "type": "image",
+     "src": "images/ep20261221r367/nsthornedgopher_hlmwh_rbh13.jpg",
+     "caption": "Periscope up",
+     "move": "in",
+     "sub": "Slovakia, 2024"
+    },
+    {
+     "cue": "pose",
+     "type": "image",
+     "src": "images/ep20261221r367/asia_minor_ground_squirrel.jpg",
+     "caption": "Cousins do it too",
+     "sub": "Turkey, 2022",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/spermophilus_suslicus_384911.jpg",
+   "caption": "The lookalike",
+   "sub": "Speckled suslik, Russia",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "Quick field-guide tip, because there's a lookalike. In eastern Poland and beyond lives the speckled ground squirrel — dark brown fur, clear white spots, a thin tail, and a taste for coarser vegetation. The European suslik is yellower, bushier-tailed, and pickier about short turf. If the grass is rough and the squirrel looks dotted — different animal.",
+   "shots": [
+    {
+     "cue": "tail",
+     "type": "image",
+     "src": "images/ep20261221r367/spotted_souslik_spermophilus.jpg",
+     "caption": "Bushy by comparison",
+     "sub": "Poland, 2024",
+     "move": "in"
+    },
+    {
+     "cue": "turf",
+     "type": "image",
+     "src": "images/ep20261221r367/orienteering_control_point_o.jpg",
+     "caption": "Proper suslik turf",
+     "sub": "Vértes, Hungary",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PERISCOPE TRICK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/pteromysgrandiswolf.jpg",
+   "caption": "Periscope: on",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Slovakia, 2024",
+   "date": "TODAY",
+   "narration": "So why stand? Because in short grass, the suslik's world runs on one rule: see first, live. From two legs, those high-set eyes clear the grass and sweep the horizon — fox, weasel, cat, hawk. On all fours, it's blind at exactly the moment it needs eyes most. Standing isn't showing off. It's switching the periscope on.",
+   "shots": [
+    {
+     "cue": "fox",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_erythrogenys_39.jpg",
+     "caption": "Ground threats too",
+     "sub": "Red-cheeked suslik, Russia",
+     "move": "right"
+    },
+    {
+     "cue": "periscope",
+     "type": "image",
+     "src": "images/ep20261221r367/archibald_thorburn_dormice_1.jpg",
+     "caption": "Full height",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Czech Republic, 2021"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "HOURS ABOVE GROUND",
+   "sub": "per day, Bulgaria study",
+   "items": [
+    {
+     "label": "Mid-summer",
+     "value": 11.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Early autumn",
+     "value": 7.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "TODAY",
+   "narration": "Researchers in Bulgaria tracked susliks through entire summer days. Mid-summer, they spent about eleven hours above ground, and over half of that was foraging. But woven through everything else — sitting, grooming, digging — was one constant activity: vigilance. Standing up. Scanning. Watching. The statue pose isn't a quirk. It's a job with shifts.",
+   "shots": [
+    {
+     "cue": "foraging",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_fulvus_baikonur.jpg",
+     "caption": "Half the day: food",
+     "move": "in",
+     "sub": "Feeding on seeds"
+    },
+    {
+     "cue": "vigilance",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_erythrogenys_12.jpg",
+     "caption": "The other job",
+     "move": "in",
+     "sub": "Poland, 2024"
+    },
+    {
+     "cue": "shifts",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_fulvus_baikonur.jpg",
+     "caption": "Everyone takes a turn",
+     "sub": "Yellow suslik, Kazakhstan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/grassland_hungary_panoramio.jpg",
+   "caption": "When the view closes",
+   "sub": "Hungary grassland",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "And here's the part that flips what you'd assume. You'd think tall, dense grass would protect a small rodent, right? For a suslik, it's the opposite. Dense vegetation blinds it — and blind is exactly how its predators like it. Steppe eagles, imperial eagles, polecats: they all get an easier hunt when the grass grows high. The suslik needs to see.",
+   "shots": [
+    {
+     "cue": "opposite",
+     "type": "image",
+     "src": "images/ep20261221r367/dry_grassland_on_acid_sand_n.jpg",
+     "caption": "This is safety",
+     "sub": "Somogy County, Hungary",
+     "move": "right"
+    },
+    {
+     "cue": "eagles",
+     "type": "map",
+     "focus": [
+      "Bulgaria",
+      "Serbia",
+      "Greece"
+     ],
+     "highlight": [
+      "Bulgaria",
+      "Serbia",
+      "Greece"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EAGLE COUNTRY"
+    },
+    {
+     "cue": "see",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_pygmaeus_588148.jpg",
+     "caption": "Eyes out, always",
+     "sub": "Little suslik, 2017",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ONE WHISTLE SAVES ALL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/nsthornedgopher_hlmwh_rbh13.jpg",
+   "caption": "Eyes on the sky",
+   "move": "out",
+   "sub": "Poland, 2024",
+   "date": "TODAY",
+   "narration": "So the colony turns watching into a team sport. While most susliks feed, a few act as sentinels — standing statues, eyes on the sky. One piercing whistle, and everyone nearby dives for cover. Not a bark, not a squeak — a shrill alarm call that cuts across the whole pasture. One animal sees. Everyone survives.",
+   "shots": [
+    {
+     "cue": "whistle",
+     "type": "image",
+     "src": "images/ep20261221r367/pteromysgrandiswolf.jpg",
+     "caption": "The alarm call",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Slovakia, 2024"
+    },
+    {
+     "cue": "pasture",
+     "type": "image",
+     "src": "images/ep20261221r367/archibald_thorburn_dormice_1.jpg",
+     "caption": "One call, whole pasture",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Vértes, Hungary"
+    },
+    {
+     "cue": "survives",
+     "type": "map",
+     "focus": [
+      "Hungary",
+      "Serbia",
+      "Romania",
+      "Bulgaria"
+     ],
+     "highlight": [
+      "Hungary",
+      "Serbia",
+      "Romania",
+      "Bulgaria",
+      "Greece"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WHISTLE NETWORK"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/x.jpg",
+   "caption": "Bolt-hole country",
+   "move": "out",
+   "sub": "Somogy County, Hungary",
+   "date": "TODAY",
+   "narration": "And the whistle is only half the plan. Scattered across its home range, the suslik digs unbranched bolt holes — emergency exits, nothing fancy, just deep enough to vanish into. Its main burrow is bigger: a branching tunnel system up to two metres underground, with several entrances. The statue isn't gambling. It has an escape route mapped out.",
+   "shots": [
+    {
+     "cue": "exits",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_erythrogenys_12.jpg",
+     "caption": "Never far from a hole",
+     "sub": "Red-cheeked suslik, Russia",
+     "move": "right"
+    },
+    {
+     "cue": "metres",
+     "type": "info",
+     "kind": "bars",
+     "title": "MAIN BURROW DEPTH",
+     "sub": "metres",
+     "items": [
+      {
+       "label": "Tunnel depth",
+       "value": 2.0,
+       "color": "#d4a843"
+      }
+     ]
+    },
+    {
+     "cue": "route",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_major_203118180.jpg",
+     "caption": "Home base below",
+     "move": "out",
+     "sub": "Czech Republic, 2021"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/spermophilus_pygmaeus_588148.jpg",
+   "caption": "Next generation",
+   "move": "out",
+   "sub": "Feeding on seeds",
+   "date": "TODAY",
+   "narration": "And in spring, the stakes double. After hibernation ends, mating happens in April or May. About twenty-six days later, five to eight blind, naked pups are born deep in the burrow. Their eyes open at about four weeks. Their mother feeds them for six weeks, and soon after, they're out — standing in the grass like their parents, learning the sky.",
+   "shots": [
+    {
+     "cue": "burrow",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_erythrogenys_39.jpg",
+     "caption": "Nursery grassland",
+     "move": "out",
+     "sub": "Hungary"
+    },
+    {
+     "cue": "weeks",
+     "type": "info",
+     "kind": "bars",
+     "title": "GROWING UP FAST",
+     "sub": "weeks",
+     "items": [
+      {
+       "label": "Eyes open",
+       "value": 4.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Mother feeds them",
+       "value": 6.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "sky",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_relictus_in_ert.jpg",
+     "caption": "Born to stand",
+     "move": "out",
+     "sub": "Turkey, 2022"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/nsthornedgopher_hlmwh_rbh13.jpg",
+   "caption": "Who mows this?",
+   "move": "left",
+   "sub": "Hungary grassland",
+   "date": "TODAY",
+   "narration": "Which raises a question nobody asks: who keeps the grass short? A suslik can't mow. It needs open, cropped turf to dig in — and left alone, European fields grow tall, then scrubby, then wooded. The suslik's whole survival system depends on something else doing the trimming. And the answer is one of my favourite twists in this story.",
+   "shots": [
+    {
+     "cue": "turf",
+     "type": "image",
+     "src": "images/ep20261221r367/pteromysgrandiswolf.jpg",
+     "caption": "Cropped and diggable",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Somogy County, Hungary"
+    },
+    {
+     "cue": "twists",
+     "type": "map",
+     "focus": [
+      "Hungary",
+      "Austria",
+      "Czechia"
+     ],
+     "highlight": [
+      "Hungary",
+      "Austria",
+      "Czechia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GRASSLANDS NEED HELPERS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHO MOWS THE GRASS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/archibald_thorburn_dormice_1.jpg",
+   "caption": "Grazed, not mowed",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Vértes, Hungary",
+   "date": "TODAY",
+   "narration": "The landscapers are herds. Wild grazers once cropped the Eurasian steppe, and later, livestock kept the pastures short. Susliks cope even with heavy overgrazing — bare ground suits them fine. That's how upside-down this animal is: too much grass is the disaster. Where the big grazing animals go, the statue has a home.",
+   "shots": [
+    {
+     "cue": "livestock",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_fulvus_baikonur.jpg",
+     "caption": "Pasture kept short",
+     "move": "left",
+     "sub": "Somogy County, Hungary"
+    },
+    {
+     "cue": "overgrazing",
+     "type": "image",
+     "src": "images/ep20261221r367/european_ground_squirrel_spe.jpg",
+     "caption": "Even bare ground works",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Open steppe country"
+    },
+    {
+     "cue": "home",
+     "type": "image",
+     "src": "images/ep20261221r367/x.jpg",
+     "caption": "Right at home",
+     "move": "left",
+     "sub": "Poland, 2024"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/spermophilus_citellus_3_tk.jpg",
+   "caption": "Lawn-dweller",
+   "move": "left",
+   "sub": "Slovakia, 2024",
+   "date": "TODAY",
+   "narration": "Which explains something bizarre. Today, susliks live in places no one expects: sports fields, parks, lawns, railway embankments, road verges — anywhere humans keep the grass short. The genus even counts airports among its habitats. And at Budapest's international airport, susliks were living right by the runways. Remember that. It matters in a minute.",
+   "shots": [
+    {
+     "cue": "embankments",
+     "type": "image",
+     "src": "images/ep20261221r367/asia_minor_ground_squirrel.jpg",
+     "caption": "Any short turf works",
+     "move": "left",
+     "sub": "Hungary"
+    },
+    {
+     "cue": "airport",
+     "type": "map",
+     "focus": [
+      "Hungary",
+      "Slovakia",
+      "Austria"
+     ],
+     "highlight": [
+      "Hungary"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BUDAPEST AIRPORT COLONY"
+    },
+    {
+     "cue": "minute",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_erythrogenys_12.jpg",
+     "caption": "Runway neighbours",
+     "move": "left",
+     "sub": "Feeding on seeds"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Poland",
+    "Hungary"
+   ],
+   "highlight": [
+    "Poland"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "REINTRODUCED, 2005",
+   "date": "TODAY",
+   "narration": "Because here's the payoff. The suslik had gone locally extinct in Germany and Poland — ploughed, built over, grown over. In 2005, it was reintroduced to the wild in Poland. And some of those new Polish susliks? Sourced from the Budapest airport colony. An airport helped bring the species back to a country. I couldn't make this up.",
+   "shots": [
+    {
+     "cue": "germany",
+     "type": "map",
+     "focus": [
+      "Germany",
+      "Poland",
+      "Czechia"
+     ],
+     "highlight": [
+      "Germany",
+      "Poland"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LOCALLY EXTINCT"
+    },
+    {
+     "cue": "sourced",
+     "type": "map",
+     "focus": [
+      "Hungary",
+      "Poland"
+     ],
+     "highlight": [
+      "Hungary",
+      "Poland"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BUDAPEST TO POLAND"
+    },
+    {
+     "cue": "airport",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_major_203118180.jpg",
+     "caption": "Airport stock",
+     "move": "left",
+     "sub": "Czech Republic, 2021"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DEEP TIME, DEEP SLEEP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkey",
+    "Hungary",
+    "Romania"
+   ],
+   "highlight": [
+    "Turkey"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CLOSEST COUSINS: ANATOLIA",
+   "date": "226,000 YEARS AGO",
+   "narration": "Zoom out, and the statue has family everywhere. Eighteen Spermophilus species straddle the Eurasian steppe belt, from Central Europe all the way to Manchuria. Its closest relatives are the Anatolian and Taurus ground squirrels, down in Turkey. Most species are small. The yellow ground squirrel, though, can hit two kilograms before winter — nearly seven times our statue.",
+   "shots": [
+    {
+     "cue": "manchuria",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_pygmaeus_588148.jpg",
+     "caption": "Steppe-belt family",
+     "move": "left",
+     "sub": "Relict suslik, Uzbekistan"
+    },
+    {
+     "cue": "kilograms",
+     "type": "info",
+     "kind": "compare",
+     "title": "FAMILY WEIGHTS",
+     "items": [
+      {
+       "label": "European suslik",
+       "value": "~300 g",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Yellow suslik, pre-winter",
+       "value": "up to 2 kg",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "nearly",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_suslicus_384911.jpg",
+     "caption": "The heavyweight cousin",
+     "move": "left",
+     "sub": "Baikonur, Kazakhstan"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkey",
+    "Greece",
+    "Bulgaria"
+   ],
+   "highlight": [
+    "Turkey"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "YARIMBURGAZ CAVE",
+   "date": "226,000 YEARS AGO",
+   "narration": "This statue has deep roots. The oldest remains attributed to it come from Yarımburgaz Cave in Turkey, about 226,000 years old. And during the ice ages, the suslik was stuck in southeastern Europe, mostly south of the Danube. Why? Because its close cousin, a now-extinct ground squirrel, held Central Europe. The suslik couldn't move in until the cousin disappeared.",
+   "shots": [
+    {
+     "cue": "danube",
+     "type": "map",
+     "focus": [
+      "Bulgaria",
+      "Serbia",
+      "Romania"
+     ],
+     "highlight": [
+      "Bulgaria",
+      "Serbia",
+      "Greece"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ICE-AGE REFUGE"
+    },
+    {
+     "cue": "central",
+     "type": "map",
+     "focus": [
+      "Hungary",
+      "Austria",
+      "Slovakia"
+     ],
+     "highlight": [
+      "Hungary",
+      "Austria",
+      "Czechia",
+      "Slovakia",
+      "Poland"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COUSIN'S TERRITORY"
+    },
+    {
+     "cue": "disappeared",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_erythrogenys_39.jpg",
+     "caption": "Its nearest living kin",
+     "move": "left",
+     "sub": "Speckled suslik, Russia"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Hungary",
+    "Poland",
+    "Austria"
+   ],
+   "highlight": [
+    "Hungary",
+    "Austria",
+    "Czechia",
+    "Slovakia",
+    "Poland"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FARMERS OPENED THE NORTH",
+   "date": "226,000 YEARS AGO",
+   "narration": "That cousin died out in the early Holocene — and the suslik expanded into Central Europe, possibly helped along by Neolithic farmers and their livestock clearing the land. Think about that. Farmers mowing the ancient steppe basically rolled out the red carpet. The statue followed the herds — and never left.",
+   "shots": [
+    {
+     "cue": "holocene",
+     "type": "map",
+     "focus": [
+      "Bulgaria",
+      "Serbia",
+      "Greece"
+     ],
+     "highlight": [
+      "Bulgaria",
+      "Serbia",
+      "Greece"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE OLD REFUGE"
+    },
+    {
+     "cue": "herds",
+     "type": "image",
+     "src": "images/ep20261221r367/european_souslik_spermophilu.jpg",
+     "caption": "Cleared, grazed, perfect",
+     "move": "left",
+     "sub": "Somogy County, Hungary"
+    },
+    {
+     "cue": "left",
+     "type": "image",
+     "src": "images/ep20261221r367/spotted_souslik_spermophilus.jpg",
+     "caption": "It stayed",
+     "move": "left",
+     "sub": "Slovakia, 2024"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/spermophilus_relictus_in_ert.jpg",
+   "caption": "Before the long sleep",
+   "move": "left",
+   "sub": "Czech Republic, 2021",
+   "date": "226,000 YEARS AGO",
+   "narration": "But the statue's strangest stillness isn't standing — it's sleeping. The suslik hibernates from autumn to March, sealed into a burrow chamber. Its body temperature falls to about two degrees Celsius. Its heart slows to a few beats per minute. By spring, it has burned through about ninety percent of its stored fat. Two poses, one animal: frozen awake, frozen asleep.",
+   "shots": [
+    {
+     "cue": "celsius",
+     "type": "info",
+     "kind": "compare",
+     "title": "BODY TEMPERATURE",
+     "items": [
+      {
+       "label": "Hibernating",
+       "value": "~2°C",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "",
+       "value": "",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "minute",
+     "type": "info",
+     "kind": "bars",
+     "title": "WINTER FAT",
+     "sub": "share of stored fat",
+     "items": [
+      {
+       "label": "Burned by spring",
+       "value": 90.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Left over",
+       "value": 10.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "asleep",
+     "type": "image",
+     "src": "images/ep20261221r367/orienteering_control_point_o.jpg",
+     "caption": "Sealed in below",
+     "move": "left",
+     "sub": "Little suslik, 2017"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAST STATUES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Hungary",
+    "Bulgaria",
+    "Serbia"
+   ],
+   "highlight": [
+    "Hungary",
+    "Bulgaria",
+    "Serbia",
+    "Romania",
+    "Greece"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DOWN 30% IN A DECADE",
+   "date": "TODAY",
+   "narration": "Now the hard part. The suslik is endangered. Over the last ten years, its population has dropped by more than thirty percent. And the reasons are exactly what you'd expect by now: grassland ploughed into fields, planted into forest, or abandoned — so grass grows tall and scrub moves in. Roads have sliced colonies apart, too. For most wildlife, abandonment is relief. For the statue, it's a death sentence.",
+   "shots": [
+    {
+     "cue": "thirty",
+     "type": "info",
+     "kind": "bars",
+     "title": "POPULATION, LAST DECADE",
+     "sub": "percent change",
+     "items": [
+      {
+       "label": "Change",
+       "value": 30.0,
+       "color": "#d4a843"
+      }
+     ]
+    },
+    {
+     "cue": "abandoned",
+     "type": "image",
+     "src": "images/ep20261221r367/dry_grassland_on_acid_sand_n.jpg",
+     "caption": "The quiet killer",
+     "move": "left",
+     "sub": "Grass growing over"
+    },
+    {
+     "cue": "sentence",
+     "type": "image",
+     "src": "images/ep20261221r367/grassland_hungary_panoramio.jpg",
+     "caption": "Running out of turf",
+     "move": "left",
+     "sub": "Poland, 2024"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/nsthornedgopher_hlmwh_rbh13.jpg",
+   "caption": "The watchtower",
+   "move": "right",
+   "sub": "Czech Republic, 2021",
+   "date": "TODAY",
+   "narration": "So — why do European ground squirrels stand like statues? Because everything about them is built for open ground. Day-shift hours. Eyes set high. A whistle that warns the whole colony. Bolt holes within sprinting distance. Standing up isn't showing off — it's the only move that lets a small, day-active animal see danger coming across a sea of short grass. The statue is a watchtower.",
+   "shots": [
+    {
+     "cue": "whistle",
+     "type": "image",
+     "src": "images/ep20261221r367/pteromysgrandiswolf.jpg",
+     "caption": "The warning system",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Slovakia, 2024"
+    },
+    {
+     "cue": "watchtower",
+     "type": "map",
+     "focus": [
+      "Hungary",
+      "Serbia",
+      "Romania",
+      "Bulgaria"
+     ],
+     "highlight": [
+      "Hungary",
+      "Serbia",
+      "Romania",
+      "Bulgaria",
+      "Greece",
+      "Slovakia",
+      "Austria",
+      "Czechia",
+      "Moldova",
+      "Ukraine",
+      "Poland",
+      "Turkey"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WHERE THE STATUES STAND"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r367/archibald_thorburn_dormice_1.jpg",
+   "caption": "Eight to ten years",
+   "move": "right",
+   "fit": "contain",
+   "sub": "Feeding on seeds",
+   "date": "TODAY",
+   "narration": "One last thing: a suslik can live eight to ten years — shockingly long for a rodent this small. Tell me in the comments: have you ever spotted a standing sentinel in the wild? I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261221r367/spermophilus_fulvus_baikonur.jpg",
+     "caption": "Ever seen one stand?",
+     "move": "right",
+     "sub": "Red-cheeked suslik, Russia"
+    },
+    {
+     "cue": "next",
+     "type": "map",
+     "focus": [
+      "Hungary",
+      "Serbia",
+      "Romania",
+      "Bulgaria"
+     ],
+     "highlight": [
+      "Hungary",
+      "Serbia",
+      "Romania",
+      "Bulgaria"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEE YOU ON THE NEXT MAP"
+    }
+   ]
+  }
+ ]
+}

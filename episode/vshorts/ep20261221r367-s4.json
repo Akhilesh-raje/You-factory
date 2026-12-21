@@ -1,0 +1,42 @@
+{
+ "title": "WHY TALL GRASS / KILLS THIS SQUIRREL",
+ "shortTitle": [
+  "WHY TALL GRASS",
+  "KILLS THIS SQUIRREL"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261221r367/grassland_hungary_panoramio.jpg",
+   "caption": "Looks safe. Isn't.",
+   "sub": "Hungary grassland",
+   "move": "in",
+   "narration": "Tall grass should be perfect cover for a small rodent, right? Not for the suslik. Dense vegetation blinds it — and blind is exactly how eagles and polecats like their prey. It can only survive where grass stays short.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261221r367/dry_grassland_on_acid_sand_n.jpg",
+   "caption": "Proper suslik turf",
+   "sub": "Somogy County, Hungary",
+   "move": "left",
+   "narration": "So when pastures are abandoned and scrub grows back, susliks vanish — even though nobody hunted them. The grass itself did it.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "-30%",
+   "label": "population, last ten years",
+   "narration": "That's why the species is endangered — down more than thirty percent in a decade. Full story on Polo.",
+   "shots": [],
+   "bg": "images/ep20261221r367/european_souslik_spermophilu.jpg"
+  }
+ ]
+}
