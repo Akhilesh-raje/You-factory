@@ -1,13 +1,5 @@
 [
  {
-  "run": "49125205579",
-  "date": "2026-12-13 15:26",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The render failed because a specific image asset was missing or unreachable on the local server. The pipeline's 'check' step failed to verify that all required images were successfully downloaded before starting the render.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/22 - auto-merged and re-ran"
- },
- {
   "run": "49127681632",
   "date": "2026-12-13 15:39",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The quality gate rejected the generated episode because the word count (221) fell below the required range (937-2392) due to multiple free LLM failures and Wikimedia search rate limits ('cirrussearch-too-busy-error') during the extension and repair rounds.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "50741282419",
+  "date": "2026-12-21 06:36",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow failed because Wikimedia Commons search returned busy errors and free LLM calls experienced intermittent parsing/timeout failures during script execution.",
   "action": "re-ran the factory once"
  }
 ]
