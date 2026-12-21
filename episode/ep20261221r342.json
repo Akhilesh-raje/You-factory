@@ -1,0 +1,915 @@
+{
+ "title": "Why Do 222 People Live on the World's LONELIEST ISLAND?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/tristanfromspace.jpg",
+   "caption": "Tristan from space",
+   "sub": "South Atlantic",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "The most remote inhabited place on Earth has no airport. No airstrip, no runway—the only way in or out is by ship, six days from Cape Town across open ocean. I'm Maya, welcome to Polo—and this one honestly blew my mind. As of September 2026, the main island had about 222 permanent inhabitants, all holding British citizenship.",
+   "shots": [
+    {
+     "cue": "ship",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina",
+      "Brazil",
+      "Namibia",
+      "Uruguay",
+      "Angola"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CAPE TOWN ROUTE"
+    },
+    {
+     "cue": "ocean",
+     "type": "image",
+     "src": "images/ep20261221r342/view_on_tristan_da_cunha.jpg",
+     "caption": "Open ocean",
+     "sub": "Tristan",
+     "move": "out"
+    },
+    {
+     "cue": "222",
+     "type": "image",
+     "src": "images/ep20261221r342/settlement_on_tristan_708908.jpg",
+     "caption": "The settlement",
+     "sub": "Edinburgh of the Seven Seas",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/tristan_map.jpg",
+   "caption": "Island group",
+   "sub": "South Atlantic",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "This is Tristan da Cunha—volcanic islands in the South Atlantic, part of a British Overseas Territory alongside Saint Helena and Ascension. The main island is about 11 kilometres across, 98 square kilometres in all. Gough and Inaccessible Island next door are wildlife reserves with nobody home—except a South African weather crew on Gough. So how did anyone end up living here?",
+   "shots": [
+    {
+     "cue": "alongside",
+     "type": "image",
+     "src": "images/ep20261221r342/fernbush_plant_communities_d.jpg",
+     "caption": "Tree ferns",
+     "sub": "Tristan",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "kilometres",
+     "type": "image",
+     "src": "images/ep20261221r342/tristan_da_cunha_british_ove.jpg",
+     "caption": "Territory map",
+     "sub": "British Overseas Territory",
+     "move": "out"
+    },
+    {
+     "cue": "gough",
+     "type": "image",
+     "src": "images/ep20261221r342/gough_and_inaccessible_islan.jpg",
+     "caption": "Wildlife reserves",
+     "sub": "Gough and Inaccessible",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Argentina",
+    "South Africa",
+    "Brazil",
+    "Uruguay"
+   ],
+   "highlight": [
+    "Argentina"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CRUISE ROUTE",
+   "date": "PRESENT DAY",
+   "narration": "Getting here means a six-day crossing from Cape Town. Some cruises leave from Ushuaia, Argentina instead—either way, days of open ocean. That's why it's called the most remote inhabited place on Earth. Who looks at that map and says yes?",
+   "shots": [
+    {
+     "cue": "ushuaia",
+     "type": "map",
+     "focus": [
+      "Argentina"
+     ],
+     "highlight": [
+      "Argentina"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "USHUAIA"
+    },
+    {
+     "cue": "remote",
+     "type": "image",
+     "src": "images/ep20261221r342/tristanfromspace.jpg",
+     "caption": "From space",
+     "sub": "South Atlantic",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SEEN, NAMED, SKIPPED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Argentina",
+    "Brazil"
+   ],
+   "highlight": [
+    "Portugal"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1506 VOYAGE",
+   "date": "1506–1792",
+   "narration": "Portuguese explorer Tristão da Cunha sighted these islands in 1506. Rough seas stopped him landing, so he named the main island after himself and sailed on. Some sources say a Portuguese ship finally landed in 1520 for water. Either way, nobody stayed. For centuries Tristan's story was: spotted, named, skipped.",
+   "shots": [
+    {
+     "cue": "landed",
+     "type": "image",
+     "src": "images/ep20261221r342/british_empire_1897.jpg",
+     "caption": "Age of sail",
+     "sub": "circa 1897",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "nobody",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina",
+      "Brazil",
+      "Namibia"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EMPTY OCEAN"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Argentina",
+    "Brazil"
+   ],
+   "highlight": [
+    "Netherlands"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1643 LANDING",
+   "date": "1506–1792",
+   "narration": "The first undisputed landing came on 7 February 1643, from the Dutch East India ship Heemstede. The Dutch returned four more times in 25 years and drew the first rough charts in 1656. In 1767 a French corvette made the first full survey and found fresh water at a great waterfall. Still no settlers.",
+   "shots": [
+    {
+     "cue": "charts",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina",
+      "Brazil",
+      "Namibia"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FIRST CHARTS 1656"
+    },
+    {
+     "cue": "waterfall",
+     "type": "image",
+     "src": "images/ep20261221r342/view_on_tristan_da_cunha.jpg",
+     "caption": "Big Watron",
+     "sub": "waterfall noted 1767",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Argentina",
+    "Brazil"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BRABANT ISLANDS 1777",
+   "date": "1506–1792",
+   "narration": "In 1777 an Austrian company captain hoisted the flag of the Holy Roman Empire and named the islands the Brabant Islands—no settlement followed. In 1792 Britain's first ambassador to China checked Tristan, Amsterdam and St Paul as convict settlements. His verdict: none suitable. The island stayed empty—until an American claimed it as his own.",
+   "shots": [
+    {
+     "cue": "ambassador",
+     "type": "image",
+     "src": "images/ep20261221r342/lm_aubert_du_petit_thouars_1.jpg",
+     "caption": "Early visitor",
+     "sub": "18th century",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "american",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina"
+     ],
+     "highlight": [
+      "United States of America"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FROM SALEM"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CASTAWAYS WHO STAYED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Argentina",
+    "Brazil"
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ISLANDS OF REFRESHMENT",
+   "date": "1810–1824",
+   "narration": "In December 1810, Jonathan Lambert of Salem, Massachusetts arrived with two other men—a fourth joined later. He declared the islands his private property and renamed them the Islands of Refreshment. By 1812 three of the four were dead. The survivor, Thomas Currie, an Italian sailor, stayed on as a farmer. Britain had other plans for Tristan.",
+   "shots": [
+    {
+     "cue": "dead",
+     "type": "image",
+     "src": "images/ep20261221r342/settlement_on_tristan_708908.jpg",
+     "caption": "Empty shore",
+     "sub": "Tristan",
+     "move": "left"
+    },
+    {
+     "cue": "farmer",
+     "type": "image",
+     "src": "images/ep20261221r342/potato_patches_tristan_da_cu.jpg",
+     "caption": "First fields",
+     "sub": "Tristan",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/british_empire_1897.jpg",
+   "caption": "British red",
+   "sub": "circa 1897",
+   "move": "right",
+   "old": true,
+   "date": "1810–1824",
+   "narration": "In August 1816 Britain annexed the islands and sent a garrison—mainly to stop anyone using Tristan as a base to rescue Napoleon from Saint Helena. The garrison left in November 1817. But not everyone left. Corporal William Glass stayed behind and became the nucleus of a permanent population. And shipwrecks kept adding to his family tree.",
+   "shots": [
+    {
+     "cue": "napoleon",
+     "type": "map",
+     "focus": [
+      "Saint Helena",
+      "South Africa",
+      "Brazil"
+     ],
+     "highlight": [
+      "Saint Helena"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAPOLEON GUARD"
+    },
+    {
+     "cue": "glass",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina"
+     ],
+     "highlight": [
+      "United Kingdom"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANNEXED 1816"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/phylica_arborea_jpg.jpg",
+   "caption": "Stranded view",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Tristan",
+   "date": "1810–1824",
+   "narration": "Castaways kept washing up. In 1824 the artist Augustus Earle was stranded eight months when his ship sailed without him in a storm. Before being rescued that November, he taught neighborhood kids and painted until he ran out of materials. Stranded artists, wrecked sailors—Tristan kept them all. The next castaway changed his name—and ran the island.",
+   "shots": [
+    {
+     "cue": "children",
+     "type": "image",
+     "src": "images/ep20261221r342/st_joseph_s_catholic_church.jpg",
+     "caption": "Schoolhouse church",
+     "sub": "Tristan",
+     "move": "right"
+    },
+    {
+     "cue": "name",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina"
+     ],
+     "highlight": [
+      "Netherlands"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FROM KATWIJK"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FOUR NAMES, ONE ISLAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/tristan_da_cunha_longboats_i.jpg",
+   "caption": "Longboats",
+   "sub": "Tristan",
+   "move": "left",
+   "date": "1836–1892",
+   "narration": "In 1836 the schooner Emily wrecked offshore. One survivor, Dutch fisherman Pieter Groen, stayed, married, and changed his name to Peter Green. By 1865 he was the community's spokesman—its governor. By 1856 the island already counted 97 residents. Then came the day the sea took almost every man at once.",
+   "shots": [
+    {
+     "cue": "governor",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina"
+     ],
+     "highlight": [
+      "Netherlands"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PETER GREEN"
+    },
+    {
+     "cue": "residents",
+     "type": "image",
+     "src": "images/ep20261221r342/veronica_agrestis_ef.jpg",
+     "caption": "97 people",
+     "move": "in",
+     "fit": "contain",
+     "sub": "1856"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/st_joseph_s_catholic_church.jpg",
+   "caption": "St Mary's plaque",
+   "sub": "Tristan",
+   "move": "in",
+   "date": "1836–1892",
+   "narration": "The sailing vessel West Riding was travelling from Bristol toward Sydney when it neared the landmass on November twenty-seventh, 1885. Trading chances were rare, so nearly every able-bodied man rowed out to trade despite rough seas. The lifeboat was never seen again. Fifteen men were lost, leaving an island of widows. A plaque in St Mary's Church still remembers them. Who filled the empty chairs? Two Italian sailors.",
+   "shots": [
+    {
+     "cue": "lifeboat",
+     "type": "image",
+     "src": "images/ep20261221r342/tristan_da_cunha_longboats_i.jpg",
+     "caption": "Last seen",
+     "sub": "27 Nov 1885",
+     "move": "left"
+    },
+    {
+     "cue": "widows",
+     "type": "image",
+     "src": "images/ep20261221r342/pelargonium_cucullatum_03.jpg",
+     "caption": "Island of widows",
+     "move": "in",
+     "fit": "contain",
+     "sub": "1885"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy",
+    "South Africa",
+    "Argentina",
+    "Brazil"
+   ],
+   "highlight": [
+    "Italy"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FROM CAMOGLI",
+   "date": "1836–1892",
+   "narration": "In 1892 the Italian brig Italia caught fire with a cargo of coal and beached on the east shore. Two crew members—Andrea Repetto and Gaetano Lavarello, from the Ligurian town of Camogli—stayed and started families. Glass, Green, Repetto, Lavarello: four names that still run through the island today.",
+   "shots": [
+    {
+     "cue": "families",
+     "type": "image",
+     "src": "images/ep20261221r342/tristan_da_cunha_mabel_clark.jpg",
+     "caption": "Family house",
+     "sub": "Tristan",
+     "move": "in"
+    },
+    {
+     "cue": "names",
+     "type": "image",
+     "src": "images/ep20261221r342/nesocichla_eremita_smit.jpg",
+     "caption": "Island thrush",
+     "sub": "1881 illustration",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THEY SAID NO TO LEAVING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Argentina",
+    "Brazil"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EVACUATION OFFER 1907",
+   "date": "1906–1936",
+   "narration": "After years of hardship since the 1880s and a brutal winter in 1906, Britain offered to evacuate everyone in 1907. The Tristanians held a meeting and refused—even though Britain warned it couldn't promise future help. They voted to stay, alone. Staying meant doing everything themselves.",
+   "shots": [
+    {
+     "cue": "refused",
+     "type": "image",
+     "src": "images/ep20261221r342/sonchus_asper_michad.jpg",
+     "caption": "The vote",
+     "move": "in",
+     "fit": "contain",
+     "sub": "1907"
+    },
+    {
+     "cue": "themselves",
+     "type": "image",
+     "src": "images/ep20261221r342/potato_patches_tristan_da_cu.jpg",
+     "caption": "Potato patches",
+     "sub": "Tristan",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/curtis_s_botanical_magazine.jpg",
+   "caption": "Dry year crops",
+   "move": "in",
+   "fit": "contain",
+   "sub": "1906",
+   "date": "1906–1936",
+   "narration": "Shipwreck survivor Gaetano Lavarello turned his carpentry skills into longboats that could reach Inaccessible Island for food—albatrosses, shearwaters, penguins. In 1906 dry weather ruined potato crops and killed an estimated 400 head of cattle. The community did not starve. Potato patches and longboats: that was the economy. Ships barely came at all.",
+   "shots": [
+    {
+     "cue": "longboats",
+     "type": "image",
+     "src": "images/ep20261221r342/supermarket_tristan_da_cunha.jpg",
+     "caption": "Lavarello's boats",
+     "move": "in",
+     "sub": "Tristan"
+    },
+    {
+     "cue": "cattle",
+     "type": "image",
+     "src": "images/ep20261221r342/phylica_arborea_jpg.jpg",
+     "caption": "Open grazing",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Tristan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/tristan_map.jpg",
+   "caption": "St Joseph's Church",
+   "move": "out",
+   "sub": "built 1995",
+   "date": "1906–1936",
+   "narration": "Significant changes occurred in 1908 when the Glass brothers came back and wed two sisters from Ireland named Elizabeth and Agnes Smith. They brought teaching and the Roman Catholic faith to the island—one reason St Joseph's Church stands there today.",
+   "shots": [
+    {
+     "cue": "faith",
+     "type": "map",
+     "focus": [
+      "Ireland",
+      "South Africa",
+      "Argentina"
+     ],
+     "highlight": [
+      "Ireland"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FROM IRELAND"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Argentina",
+    "Brazil",
+    "Namibia"
+   ],
+   "highlight": [
+    "South Africa"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NO SHIPS 1909–1919",
+   "date": "1906–1936",
+   "narration": "No ship called between 1909 and 1919. The islanders didn't even learn World War I had ended until HMS Yarmouth stopped by to tell them. In 1936 the whole census was 167 people, 185 cattle, 42 horses. Then World War II turned Tristan into a secret listening post.",
+   "shots": [
+    {
+     "cue": "census",
+     "type": "image",
+     "src": "images/ep20261221r342/veronica_agrestis_ef.jpg",
+     "caption": "167 people",
+     "move": "out",
+     "fit": "contain",
+     "sub": "1936"
+    },
+    {
+     "cue": "secret",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina",
+      "Brazil",
+      "Uruguay"
+     ],
+     "highlight": [
+      "Argentina"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "U-BOAT WATERS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SECRET STATION, THEN FIRE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Argentina",
+    "Brazil"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HMS ATLANTIC ISLE",
+   "date": "1939–1963",
+   "narration": "The Royal Navy commissioned the island as HMS Atlantic Isle—a stone frigate, a ship that never sails. Its secret signals station listened for German U-boats in the South Atlantic. The new weather and radio stations brought Tristan its first school, hospital, and cash-based general store. Between 1950 and 1953, the territory was governed for the initial time by a colonial official holding the title of administrator.",
+   "shots": [
+    {
+     "cue": "u-boats",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina",
+      "Brazil",
+      "Uruguay"
+     ],
+     "highlight": [
+      "Argentina"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LISTENING POST"
+    },
+    {
+     "cue": "store",
+     "type": "image",
+     "src": "images/ep20261221r342/supermarket_tristan_da_cunha.jpg",
+     "caption": "General store",
+     "sub": "Tristan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/tristan_da_cunha_mabel_clark.jpg",
+   "caption": "Guest house",
+   "sub": "Tristan",
+   "move": "in",
+   "date": "1939–1963",
+   "narration": "While travelling aboard the Dutch vessel Willem Ruys in 1954, author Robert Heinlein heard from the skipper that inhabited places don't get much more remote, with very few vessels ever calling there. In 1957 Prince Philip arrived aboard the royal yacht Britannia. Following a visit by Prince Alfred in 1867, the sole village was given the new title Edinburgh of the Seven Seas to mark the occasion. Everyone living there had to flee when a vent on Queen Mary's Peak blew in 1961.",
+   "shots": [
+    {
+     "cue": "heinlein",
+     "type": "map",
+     "focus": [
+      "Brazil",
+      "South Africa",
+      "Argentina"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RIO TO CAPE TOWN"
+    },
+    {
+     "cue": "only",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina",
+      "Brazil"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "QUEEN MARY'S PEAK"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/lm_aubert_du_petit_thouars_1.jpg",
+   "caption": "The volcano",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Queen Mary's Peak",
+   "date": "1939–1963",
+   "narration": "On 10 October 1961 a parasitic cone of Queen Mary's Peak erupted right beside Edinburgh of the Seven Seas. All 264 islanders fled in open boats to Nightingale Island, picked up next day by a Dutch passenger ship. Britain gave them army camps and new lives in Hampshire. A Royal Society expedition checked the settlement a year later—it had survived. Most families returned in 1963.",
+   "shots": [
+    {
+     "cue": "264",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina",
+      "Brazil"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EVACUATION 1961"
+    },
+    {
+     "cue": "returned",
+     "type": "image",
+     "src": "images/ep20261221r342/pelargonium_cucullatum_03.jpg",
+     "caption": "Home again",
+     "move": "out",
+     "fit": "contain",
+     "sub": "1963"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LONELIEST ISLAND, ONLINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Argentina",
+    "Brazil"
+   ],
+   "highlight": [
+    "South Africa"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CYCLONE 2001",
+   "date": "2001–TODAY",
+   "narration": "In May 2001 an extratropical cyclone hit with winds up to 190 kilometres an hour. Structures were severely damaged and numerous cattle killed, prompting emergency aid from Britain. Even disasters come with twists.",
+   "shots": [
+    {
+     "cue": "cattle",
+     "type": "image",
+     "src": "images/ep20261221r342/sonchus_asper_michad.jpg",
+     "caption": "After the storm",
+     "move": "out",
+     "fit": "contain",
+     "sub": "2001"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/fernbush_plant_communities_d.jpg",
+   "caption": "Supermarket",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Tristan",
+   "date": "2001–TODAY",
+   "narration": "In 2005 Tristan got its own postcode—TDCU 1ZZ—just so residents could order goods online. Earlier development provided the community with medical facilities, an educational center, and a store that accepted currency. In 2008 fire destroyed generators and the factory; new generators were installed in March 2008 and a new factory opened in 2009.",
+   "shots": [
+    {
+     "cue": "postcode",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Argentina"
+     ],
+     "highlight": [
+      "United Kingdom"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TDCU 1ZZ"
+    },
+    {
+     "cue": "factory",
+     "type": "image",
+     "src": "images/ep20261221r342/tristan_da_cunha_british_ove.jpg",
+     "caption": "Rebuilt",
+     "move": "out",
+     "sub": "2009"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/gough_and_inaccessible_islan.jpg",
+   "caption": "Nightingale",
+   "sub": "oil spill 2011",
+   "move": "right",
+   "fit": "contain",
+   "date": "2001–TODAY",
+   "narration": "Roughly two hundred twenty-two permanent residents lived on the primary island, which sits a six-day boat ride away from Cape Town. The slick threatened rockhopper penguins—and Nightingale has no fresh water, so the penguins were shipped to Tristan to be cleaned. As of September 2026, the main island had about 222 permanent inhabitants, all of whom hold British citizenship.",
+   "shots": [
+    {
+     "cue": "penguins",
+     "type": "image",
+     "src": "images/ep20261221r342/nesocichla_eremita_smit.jpg",
+     "caption": "Cleaned here",
+     "sub": "Tristan",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "september",
+     "type": "image",
+     "src": "images/ep20261221r342/curtis_s_botanical_magazine.jpg",
+     "caption": "Still home",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Tristan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/british_empire_1897.jpg",
+   "caption": "The loneliest home",
+   "move": "left",
+   "sub": "Tristan",
+   "date": "2001–TODAY",
+   "narration": "Because it's home. Founded by castaways who stayed, emptied twice by disaster, refilled by people who chose it back. They refused evacuation in 1907. They returned after the volcano in 1963. Roughly two hundred twenty-two permanent residents lived on the primary island, which sits a six-day boat ride away from Cape Town. What would you miss most, six days from the nearest shop?",
+   "shots": [
+    {
+     "cue": "1907",
+     "type": "image",
+     "src": "images/ep20261221r342/phylica_arborea_jpg.jpg",
+     "caption": "They stayed",
+     "move": "left",
+     "fit": "contain",
+     "sub": "1907"
+    },
+    {
+     "cue": "1963",
+     "type": "image",
+     "src": "images/ep20261221r342/tristan_map.jpg",
+     "caption": "They came back",
+     "move": "left",
+     "sub": "1963"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r342/veronica_agrestis_ef.jpg",
+   "caption": "See you next map",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Polo",
+   "date": "2001–TODAY",
+   "narration": "Tell me in the comments—I'm Maya, this was Polo. Subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": []
+  }
+ ]
+}

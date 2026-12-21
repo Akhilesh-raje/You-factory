@@ -1,0 +1,52 @@
+{
+ "title": "MAIL FROM NOWHERE / A LETTER FROM NOWHERE",
+ "shortTitle": [
+  "MAIL FROM NOWHERE",
+  "A LETTER FROM NOWHERE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261221r342/tristan_da_cunha_mabel_clark.jpg",
+   "caption": "Heinlein's stop",
+   "sub": "1954",
+   "move": "in",
+   "narration": "In 1954, Tristan da Cunha was visited by the Dutch ship Willem Ruys, carrying science fiction writer Robert A. Heinlein. The captain told him it was the most isolated inhabited spot on Earth, and ships rarely visited.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil",
+    "South Africa",
+    "Argentina"
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "RIO TO CAPE TOWN",
+   "narration": "Heinlein mailed a letter from there to L. Ron Hubbard—just for the curiosity value of the postmark. Even the crew bought penguins during the visit.",
+   "shots": [],
+   "bg": "images/ep20261221r342/view_on_tristan_da_cunha.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261221r342/settlement_on_tristan_708908.jpg",
+   "caption": "Full story",
+   "sub": "Polo",
+   "move": "out",
+   "narration": "The island of Tristan da Cunha is considered to be the most remote inhabited place with about 222 inhabitants. It's all on Polo.",
+   "shots": []
+  }
+ ]
+}
