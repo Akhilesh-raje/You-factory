@@ -1,13 +1,5 @@
 [
  {
-  "run": "49077183754",
-  "date": "2026-12-13 07:21",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The video render failed because it could not find a specific image file (south_india_medieval_period_.jpg). This happened because the 'images' generation step was missing from the pipeline command, or the filename was incorrectly formatted with a trailing underscore.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/19 - auto-merged and re-ran"
- },
- {
   "run": "49122915549",
   "date": "2026-12-13 15:03",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -797,6 +789,14 @@
   "step": "7 Archive to Google Drive (one folder per video) and prune",
   "kind": "transient",
   "summary": "The Google Drive archive script encountered a temporary network timeout or API error while uploading or pruning files for episode bharat-ep20261220r327.",
+  "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50739037461",
+  "date": "2026-12-21 06:08",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network or API glitch while publishing the episode and shorts. A simple re-run of the workflow should complete the upload successfully.",
   "action": "already a retry - waiting for the next scheduled run"
  }
 ]
