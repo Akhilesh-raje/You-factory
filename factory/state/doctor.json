@@ -1,13 +1,5 @@
 [
  {
-  "run": "49130937013",
-  "date": "2026-12-13 16:22",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The validation check failed because visual assets were missing, resulting in 'missing image undefined.jpg' errors during the pipeline execution.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/28 - auto-merged and re-ran"
- },
- {
   "run": "49133553398",
   "date": "2026-12-13 16:31",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -798,5 +790,13 @@
   "kind": "needs_user",
   "summary": "The YouTube authentication token for the 'main' channel has likely expired or been revoked, as uploads for this channel have been failing for several days while other channels (like 'bharat') continue to work.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "50797442744",
+  "date": "2026-12-21 12:25",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "YouTube Data API daily quota (10,000 units/day) has been exceeded due to multiple video and Short upload attempts today.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
