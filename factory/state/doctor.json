@@ -1,13 +1,5 @@
 [
  {
-  "run": "49265723821",
-  "date": "2026-12-14 11:07",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "Gemini experienced temporary service issues (HTTP 503) and generated malformed JSON responses, causing the free LLM retry fallback to fail.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "49488309781",
   "date": "2026-12-15 07:48",
   "step": "2 Research, write, fact-check, quality gate",
@@ -792,11 +784,19 @@
   "action": "re-ran the factory once"
  },
  {
+  "run": "50905945499",
+  "date": "2026-12-21 22:24",
+  "step": "4 Voice + render (resumable, retries stuck chunks)",
+  "kind": "bug",
+  "summary": "The Hindi voice generation failed due to a mathematical error in the TTS engine, and the script then crashed because it tried to exit using a library ('sys') that wasn't imported.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/97 - auto-merged and re-ran"
+ },
+ {
   "run": "50907928912",
   "date": "2026-12-21 22:25",
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
-  "summary": "The workflow failed during the episode writing stage because Wikimedia Commons search returned rate limit errors ('cirrussearch-too-busy-error') and the free Gemini models intermittently returned malformed JSON during content expansion, leading to word count gate failures.",
+  "summary": "The workflow run failed because Wikimedia Commons encountered temporary API busy errors and free LLM providers intermittently failed to return valid JSON during the episode repair and extension steps.",
   "action": "re-ran the factory once"
  }
 ]
