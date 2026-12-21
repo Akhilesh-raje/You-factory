@@ -790,5 +790,13 @@
   "kind": "transient",
   "summary": "Wikimedia Commons search failed with a temporary 'cirrussearch-too-busy-error' overload error, preventing the pipeline from collecting enough photos for the episode.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "50736667129",
+  "date": "2026-12-21 05:52",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The Google Drive API archive step experienced a temporary network timeout or rate limit hiccup while uploading and pruning files for episode bharat-ep20261220r321.",
+  "action": "re-ran the factory once"
  }
 ]
