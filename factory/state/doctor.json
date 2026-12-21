@@ -1,13 +1,5 @@
 [
  {
-  "run": "49243647990",
-  "date": "2026-12-14 08:48",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "Remotion failed to render chunk 1 because a referenced image file ('nomad_children_doing_homewor.jpg') could not be loaded from the local server. The image component does not gracefully handle missing images or failed loads, causing the entire video render to crash.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/41 - auto-merged and re-ran"
- },
- {
   "run": "49247568763",
   "date": "2026-12-14 09:03",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The pipeline failed due to a combination of temporary Wikimedia Commons search errors ('too busy') and rate-limiting/parsing issues across free LLM providers during script generation. Re-running the workflow should resolve the issue once services recover.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "50905126326",
+  "date": "2026-12-21 22:02",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step experienced a temporary network error or API timeout while processing the long-form video and associated shorts, which caused the script to exit with code 1.",
   "action": "re-ran the factory once"
  }
 ]
