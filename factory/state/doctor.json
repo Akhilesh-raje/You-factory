@@ -1,13 +1,5 @@
 [
  {
-  "run": "49143554128",
-  "date": "2026-12-13 18:04",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "transient",
-  "summary": "The pipeline failed during the 'check' step because generated image files were missing or undefined for multiple scenes. Retrying the pipeline or re-running asset generation should resolve the issue.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "49141540259",
   "date": "2026-12-13 18:08",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "1 Find topic",
   "kind": "quota",
   "summary": "All available free-tier Gemini and OpenRouter LLMs failed due to 429 rate limits, HTTP 404 model deprecations, or quota exhaustion while attempting to find a topic.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50845339682",
+  "date": "2026-12-21 16:33",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "All available free Gemini and OpenRouter LLM models hit quota limits or rate-limiting errors during the topic search step.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
