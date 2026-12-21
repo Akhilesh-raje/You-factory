@@ -742,5 +742,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed mid-execution due to a temporary network or API glitch while attempting to publish episode ep20261220r340.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50715808989",
+  "date": "2026-12-21 02:59",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow run failed because the free LLM and Wikimedia search APIs encountered temporary rate limits, busy errors, and invalid JSON responses during the episode writing and word-count repair process. A re-run will likely succeed.",
+  "action": "re-ran the factory once"
  }
 ]
