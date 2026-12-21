@@ -1,13 +1,5 @@
 [
  {
-  "run": "49130940001",
-  "date": "2026-12-13 16:17",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The episode generation process produced a JSON file where image references are 'undefined', causing the validation script to fail when checking for 'undefined.jpg'.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/27 - auto-merged and re-ran"
- },
- {
   "run": "49130937013",
   "date": "2026-12-13 16:22",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step experienced a temporary network or API timeout while transmitting video segments, resulting in an exit code 1 which also interrupted the Google Drive archiving step.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50762440604",
+  "date": "2026-12-21 09:02",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "Both the YouTube upload and Google Drive archival scripts failed simultaneously, which typically indicates that the Google OAuth refresh token has expired or been revoked.",
+  "action": "opened an issue for you"
  }
 ]
