@@ -1,13 +1,5 @@
 [
  {
-  "run": "49151016885",
-  "date": "2026-12-13 19:31",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The automated episode generation failed because multiple free LLM endpoints returned malformed JSON or failed to respond during text generation and expansion rounds, causing word counts to fall outside the acceptable range.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "49163523650",
   "date": "2026-12-13 21:32",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step or the subsequent archive script encountered a temporary network hiccup or API rate limit during execution. Retrying the workflow should resolve the issue.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "50901857047",
+  "date": "2026-12-21 21:42",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The pipeline failed due to a combination of temporary upstream issues: Wikimedia Commons searches returned 'cirrussearch-too-busy-error' and free AI models experienced HTTP 503 and rate-limiting errors.",
+  "action": "re-ran the factory once"
  }
 ]
