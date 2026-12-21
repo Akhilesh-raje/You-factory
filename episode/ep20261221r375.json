@@ -1,0 +1,981 @@
+{
+ "title": "Why Does This Canadian Lake Turn Into POLKA DOTS?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/spotted_lake.jpg",
+   "caption": "POLKA DOTS ON A LAKE",
+   "sub": "Spotted Lake, Highway 3",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Just off Highway 3 northwest of Osoyoos in BC's Similkameen Valley sits Spotted Lake, a salty, closed-basin alkali body of water. Most of the year it looks ordinary. Then summer arrives, most of the water evaporates, and the lakebed fills with hundreds of coloured circles — green, blue, yellow, rust. Polka dots on a lake. I'm Maya, welcome to Polo — and this one blew my mind.",
+   "shots": [
+    {
+     "cue": "ordinary",
+     "type": "image",
+     "src": "images/ep20261221r375/winter_morning_at_okanagan_l.jpg",
+     "caption": "LOOKS ORDINARY",
+     "sub": "Okanagan Lake, winter",
+     "move": "left"
+    },
+    {
+     "cue": "evaporates",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OSOYOOS"
+    },
+    {
+     "cue": "circles",
+     "type": "image",
+     "src": "images/ep20261221r375/canada_british_columbia_reli.jpg",
+     "caption": "WHERE IT SITS",
+     "sub": "British Columbia, Canada",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/gateway_to_ktlil_x_spotted_l.jpg",
+   "caption": "MEDICINE LAKE GATEWAY",
+   "sub": "Ktlil'x, Spotted Lake",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "The Syilx Okanagan people have called it Kłlil'xᵂ for centuries. English signs say Spotted Lake. It's a sacred site — a medicine lake thought to provide therapeutic waters. Every summer evaporation turns it into a mineral mosaic. So why does intense summer evaporation expose hundreds of mineral-rich pools? That's the question.",
+   "shots": [
+    {
+     "cue": "centuries",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SYILX TERRITORY"
+    },
+    {
+     "cue": "therapeutic",
+     "type": "image",
+     "src": "images/ep20261221r375/cusheon_lake_in_the_early_mo.jpg",
+     "caption": "STILL WATER",
+     "sub": "Salt Spring Island, BC",
+     "move": "out"
+    },
+    {
+     "cue": "evaporation",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ENDORHEIC BASIN"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BRITISH COLUMBIA",
+   "date": "PRESENT DAY",
+   "narration": "The short answer is chemistry plus desert. But the full story runs from Epsom salt to World War One ammunition to a $720,000 lake buyback. Start with what's dissolved in the water — this lake is basically a mineral warehouse.",
+   "shots": [
+    {
+     "cue": "ammunition",
+     "type": "image",
+     "src": "images/ep20261221r375/aberdeen_sternwheeler.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "buyback",
+     "type": "image",
+     "src": "images/ep20261221r375/fintry_waterfall_jpg.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "warehouse",
+     "type": "image",
+     "src": "images/ep20261221r375/magnesium_sulfate_crystals.jpg",
+     "caption": "MINERAL CRYSTALS",
+     "sub": "Magnesium sulfate in solution",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MINERAL SOUP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SALINE ALKALI LAKE",
+   "date": "PRESENT DAY",
+   "narration": "Spotted Lake is saline, endorheic and alkali. Endorheic means water flows in but never flows out to the sea — the only exit is evaporation. Saline and alkali mean dissolved salts and minerals, lots of them. Whatever the water carries in, the summer sun leaves behind.",
+   "shots": [
+    {
+     "cue": "exit",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NO OUTLET"
+    },
+    {
+     "cue": "salts",
+     "type": "image",
+     "src": "images/ep20261221r375/field_of_wildflowers_in_wrin.jpg",
+     "caption": "DRY VALLEY FLOOR",
+     "sub": "Wrinkly Face Provincial Park",
+     "move": "out"
+    },
+    {
+     "cue": "behind",
+     "type": "image",
+     "src": "images/ep20261221r375/bear_creek_provincial_park_c.jpg",
+     "caption": "SUMMER DRY",
+     "sub": "Central Okanagan",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/magnesium_sulfate_crystals.jpg",
+   "caption": "EPSOM CRYSTALS",
+   "sub": "Magnesium sulfate",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "What's dissolved? Dense deposits of magnesium sulfate. Calcium and sodium sulphates. High concentrations of eight other minerals. Even lower amounts of silver and titanium — silver and titanium, sitting in a lake. Most lakes hold a little mineral soup. This one is a chemical warehouse.",
+   "shots": [
+    {
+     "cue": "calcium",
+     "type": "image",
+     "src": "images/ep20261221r375/horseshoe_bend_tc_27_09_2012.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "titanium",
+     "type": "image",
+     "src": "images/ep20261221r375/mcintyre_bluff1.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "warehouse",
+     "type": "image",
+     "src": "images/ep20261221r375/cusheon_lake_in_the_early_mo.jpg",
+     "caption": "QUIET WATER",
+     "sub": "Salt Spring Island",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/calm_winter_afternoon_at_oka.jpg",
+   "caption": "CRYSTALLIZING",
+   "move": "in",
+   "sub": "Magnesium sulfate",
+   "date": "PRESENT DAY",
+   "narration": "The star is magnesium sulfate, MgSO4 — Epsom salt. White crystals, easily dissolved in water. Its heptahydrate form is the Epsom salt in your bathroom cabinet, with household uses from bath salts to clinical care. Here it crystallizes in summer and drives the spot colours. Worldwide its main job is agriculture, fixing magnesium-poor soil; by the mid-1970s the world made about 2.3 million tons a year, rising to roughly 2.6 million tons by 2024.",
+   "shots": [
+    {
+     "cue": "heptahydrate",
+     "type": "image",
+     "src": "images/ep20261221r375/moon_rises_over_darke_lake_o.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "agriculture",
+     "type": "image",
+     "src": "images/ep20261221r375/kelowna_vineyards_114204.jpg",
+     "caption": "SOIL WORK",
+     "sub": "Vineyards near Kelowna",
+     "move": "out"
+    },
+    {
+     "cue": "tons",
+     "type": "image",
+     "src": "images/ep20261221r375/winter_morning_over_kalamalk.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DESERT ENGINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/mcintyre_bluff1.jpg",
+   "caption": "DRY VALLEY",
+   "sub": "McIntyre Bluff, Highway 97",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Now the location. Spotted Lake sits in the southern Okanagan, one of the hottest, driest corners of Canada. South of Kelowna the climate is semi-arid: hot dry summers, cool winters. Average daytime temperature around 15 degrees Celsius — the warmest in Canada. Kelowna serves as the geographic dividing line separating the arid southern region from the wetter northern territory.",
+   "shots": [
+    {
+     "cue": "semi-arid",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEMI-ARID SOUTH"
+    },
+    {
+     "cue": "15",
+     "type": "image",
+     "src": "images/ep20261221r375/oregon_grape_flowering_in_th.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "transition",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KELOWNA ZONE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RAIN SHADOW",
+   "date": "PRESENT DAY",
+   "narration": "Why so dry? Because the Cascade Mountains sit to the southwest, the entire valley rests securely within their rain shadow. Storms dump their rain on the mountains and arrive over the valley empty-handed. South of Kelowna is the second driest region in Canada outside the Arctic. Only the Thompson River Valley west of Kamloops is drier.",
+   "shots": [
+    {
+     "cue": "dump",
+     "type": "image",
+     "src": "images/ep20261221r375/pacific_northwest_flood_of_1.jpg",
+     "caption": "STORMS ELSEWHERE",
+     "sub": "Pacific Northwest, 1996",
+     "move": "left"
+    },
+    {
+     "cue": "second",
+     "type": "image",
+     "src": "images/ep20261221r375/summer_afternoon_at_the_edge.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "kamloops",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THOMPSON VALLEY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/oregon_grape_flowering_in_th.jpg",
+   "caption": "DRY SHRUBLAND",
+   "sub": "Skaha Bluffs Park",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Areas near Osoyoos and Oliver even claim part of Canada's only desert — the southern Okanagan is the country's only xeric shrubland ecosystem, dotted with ponderosa pine and low grasses. Aim that desert sun at a shallow endorheic lake and most of its water evaporates over the summer. The minerals stay behind. Now watch what the lakebed does.",
+   "shots": [
+    {
+     "cue": "desert",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CANADA'S ONLY DESERT?"
+    },
+    {
+     "cue": "pine",
+     "type": "image",
+     "src": "images/ep20261221r375/early_autumn_in_knox_mountai.jpg",
+     "caption": "PINE FOREST",
+     "sub": "Knox Mountain Park",
+     "move": "out"
+    },
+    {
+     "cue": "lakebed",
+     "type": "image",
+     "src": "images/ep20261221r375/spotted_lake.jpg",
+     "caption": "THE LAKEBED",
+     "sub": "Spotted Lake, summer",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CIRCLES AND WALKWAYS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/peaceful_summer_afternoon_ov.jpg",
+   "caption": "THE SPOTS APPEAR",
+   "move": "in",
+   "sub": "Spotted Lake",
+   "date": "SUMMER",
+   "narration": "As the water level drops, large spots appear across the lakebed. Each spot is a pool, coloured by two things: the mineral composition beneath it, and how much rain fell that season. A wet year paints different dots than a dry year. The lake repaints itself every summer.",
+   "shots": [
+    {
+     "cue": "pool",
+     "type": "image",
+     "src": "images/ep20261221r375/summer_afternoon_at_the_edge.jpg",
+     "caption": "STILL POOLS",
+     "sub": "Cameron Lake",
+     "move": "left"
+    },
+    {
+     "cue": "rain",
+     "type": "image",
+     "src": "images/ep20261221r375/pacific_northwest_flood_of_1.jpg",
+     "caption": "RAIN ELSEWHERE",
+     "sub": "Pacific Northwest, 1996",
+     "move": "out"
+    },
+    {
+     "cue": "repaints",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEW DOTS EACH YEAR"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/walden_pond_massachusetts_on.jpg",
+   "caption": "CRYSTAL PATHS",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Magnesium sulfate",
+   "date": "SUMMER",
+   "narration": "In summer magnesium sulfate crystallizes — a major contributor to spot colour. Meanwhile the remaining minerals harden into natural walkways around and between the spots. Mineral paths the lake builds itself, so you could walk between the pools without sinking into mud.",
+   "shots": [
+    {
+     "cue": "harden",
+     "type": "image",
+     "src": "images/ep20261221r375/birdhouses_on_sidney_spit_si.jpg",
+     "caption": "HARD GROUND",
+     "sub": "Sidney Spit, low tide",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "mud",
+     "type": "image",
+     "src": "images/ep20261221r375/peaceful_summer_afternoon_ov.jpg",
+     "caption": "SOFT GROUND",
+     "sub": "Nickel Plate Lake",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/gateway_to_ktlil_x_spotted_l.jpg",
+   "caption": "SACRED SIGN",
+   "sub": "Ktlil'x gateway",
+   "move": "in",
+   "date": "SUMMER",
+   "narration": "But this lake was never just a photo stop. For the people who named it, the water itself mattered. Next: the sacred side — and the war.",
+   "shots": [
+    {
+     "cue": "sacred",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SYILX OKANAGAN"
+    },
+    {
+     "cue": "war",
+     "type": "image",
+     "src": "images/ep20261221r375/dynamic_mobile_steel_sculptu.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MEDICINE LAKE, WAR METAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/sidney_spit_sidney_island_br.jpg",
+   "caption": "MEDICINE LAKE",
+   "move": "in",
+   "sub": "Ktlil'x gateway",
+   "date": "1914-1918",
+   "narration": "Long before Highway 3, the Syilx people of the Okanagan Valley revered this place. For centuries it's been thought to provide therapeutic waters. An entrance sign continues to acknowledge the site as a sacred healing water source for the Okanagan Syilx community. At the height of Okanagan culture, around 3,000 years ago, an estimated 12,000 people lived in this valley and its surroundings.",
+   "shots": [
+    {
+     "cue": "12,000",
+     "type": "image",
+     "src": "images/ep20261221r375/tower_in_uptown_saanich_brit.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "surroundings",
+     "type": "image",
+     "src": "images/ep20261221r375/ogden_point_breakwater_victo.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/dynamic_mobile_steel_sculptu.jpg",
+   "caption": "STEEL AND METAL",
+   "sub": "Sculpture, 1979",
+   "move": "right",
+   "date": "1914-1918",
+   "narration": "Then World War One. During past industrial efforts, the various mineral deposits extracted from Spotted Lake went toward making munitions. The healing lake became a war factory. Same minerals, two very different jobs — medicine, then munitions.",
+   "shots": [
+    {
+     "cue": "ammunition",
+     "type": "image",
+     "src": "images/ep20261221r375/roof_above_entrance_to_victo.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "munitions",
+     "type": "image",
+     "src": "images/ep20261221r375/strathcona_hotel_victoria_br.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SMITH FAMILY LAND",
+   "date": "1914-1918",
+   "narration": "Ownership eventually shifted to the Ernest Smith Family, who managed the property for roughly four decades. In 1979 Smith tried to build a spa at the lake. The First Nations pushed back hard. What happened next changed who owns the dots.",
+   "shots": [
+    {
+     "cue": "spa",
+     "type": "image",
+     "src": "images/ep20261221r375/detail_of_the_central_branch.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "owns",
+     "type": "image",
+     "src": "images/ep20261221r375/british_columbia_parliament.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BUYBACK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/pacific_northwest_trail.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2001",
+   "narration": "In October 2001 the First Nations struck a deal. The purchase covered 22 hectares, which equals 54 acres, at a final cost of $720,000. They put in about 20 percent of the cost themselves. The Indian Affairs Department paid the remainder.",
+   "shots": [
+    {
+     "cue": "54",
+     "type": "image",
+     "src": "images/ep20261221r375/bomb_cyclone_pacific_northwe.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "about",
+     "type": "image",
+     "src": "images/ep20261221r375/pacific_northwest_fall_mushr.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "remainder",
+     "type": "image",
+     "src": "images/ep20261221r375/pacific_northwest_naval_air.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/calm_winter_afternoon_at_oka.jpg",
+   "caption": "FENCED SHORE",
+   "sub": "Okanagan Mountain Park",
+   "move": "left",
+   "date": "2001",
+   "narration": "Think about that: a community buying back a lake. For the Syilx it was never just water — it was a sacred medicine lake nearly turned into a spa. Today a fence keeps visitors back, and a roadside sign explains why. The lake can be viewed from behind that fence.",
+   "shots": [
+    {
+     "cue": "fence",
+     "type": "image",
+     "src": "images/ep20261221r375/winter_morning_over_kalamalk.jpg",
+     "caption": "VIEW FROM EDGE",
+     "sub": "Kalamalka Lake",
+     "move": "out"
+    },
+    {
+     "cue": "sign",
+     "type": "image",
+     "src": "images/ep20261221r375/aberdeen_sternwheeler.jpg",
+     "caption": "ROADSIDE SIGN",
+     "move": "out",
+     "sub": "Ktlil'x gateway"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/fintry_waterfall_jpg.jpg",
+   "caption": "LOOK, DON'T TOUCH",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Spotted Lake, Highway 3",
+   "date": "2001",
+   "narration": "The sign calls it a cultural and ecologically sensitive area, a traditional medicine lake. The fence protects the lake from public access and shields owners from liability. You can see the dots from the highway shoulder. You just can't touch them.",
+   "shots": [
+    {
+     "cue": "sensitive",
+     "type": "image",
+     "src": "images/ep20261221r375/horseshoe_bend_tc_27_09_2012.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "liability",
+     "type": "image",
+     "src": "images/ep20261221r375/canada_british_columbia_reli.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "shoulder",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HIGHWAY 3 VIEWPOINT"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANSWER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE FULL CHAIN",
+   "date": "PRESENT DAY",
+   "narration": "So why does this Canadian lake turn into polka dots? Chain it together. A shallow endorheic lake where water only leaves by evaporation. Sitting in Canada's warmest, driest valley, in the Cascade rain shadow. Loaded with magnesium sulfate and a dozen other minerals. Summer sun evaporates most of the water, minerals concentrate and crystallize into circles, and colours bloom by mineral and rainfall. Evaporation is the artist. The minerals are the paint.",
+   "shots": [
+    {
+     "cue": "crystallize",
+     "type": "image",
+     "src": "images/ep20261221r375/winter_morning_at_okanagan_l.jpg",
+     "caption": "CRYSTALS FORM",
+     "move": "out",
+     "sub": "Magnesium sulfate"
+    },
+    {
+     "cue": "artist",
+     "type": "image",
+     "src": "images/ep20261221r375/moon_rises_over_darke_lake_o.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "paint",
+     "type": "image",
+     "src": "images/ep20261221r375/bear_creek_provincial_park_c.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/kelowna_vineyards_114204.jpg",
+   "caption": "WINE COUNTRY",
+   "sub": "Vineyards near Kelowna",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "And the canvas never stays the same. Spot colour depends on mineral composition and seasonal precipitation, so every summer the lake paints fresh dots. Meanwhile the Syilx bands are sovereign nations today, with tourism and resource economies; their August gathering near Vernon celebrates Syilx life and culture. Even the wine country leans Syilx: the Osoyoos Indian Reserve leases land to vineyards that grow 40 percent of the wine grapes used in the Okanagan.",
+   "shots": [
+    {
+     "cue": "precipitation",
+     "type": "image",
+     "src": "images/ep20261221r375/pacific_northwest_fall_mushr.jpg",
+     "caption": "WET SEASONS",
+     "sub": "Pacific Northwest",
+     "move": "left"
+    },
+    {
+     "cue": "sovereign",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OKANAGAN NATION ALLIANCE"
+    },
+    {
+     "cue": "40",
+     "type": "image",
+     "src": "images/ep20261221r375/walden_pond_massachusetts_on.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/field_of_wildflowers_in_wrin.jpg",
+   "caption": "PICK A POOL",
+   "move": "out",
+   "sub": "Spotted Lake",
+   "date": "PRESENT DAY",
+   "narration": "Here's my question for the comments: if you could step onto those mineral walkways, which coloured pool would you check first? Tell me below. I'm Maya — this was Polo. Subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "walkways",
+     "type": "image",
+     "src": "images/ep20261221r375/early_autumn_in_knox_mountai.jpg",
+     "caption": "PATHS BETWEEN",
+     "move": "out",
+     "sub": "Darke Lake"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "STEAMBOATS AND TRAILS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/birdhouses_on_sidney_spit_si.jpg",
+   "caption": "STERNWHEELER DAYS",
+   "move": "out",
+   "fit": "contain",
+   "sub": "SS Aberdeen, Okanagan Lake",
+   "date": "1800-1930",
+   "narration": "Before the highway came the steamboats. Until the 1930s, sternwheelers like the SS Aberdeen linked Okanagan Lake to the transcontinental railway. They hauled fruit, passengers, and gear across the water, keeping the valley connected long before cars arrived.",
+   "shots": [
+    {
+     "cue": "sternwheelers",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OKANAGAN LAKE STEAMERS"
+    },
+    {
+     "cue": "passengers",
+     "type": "image",
+     "src": "images/ep20261221r375/sidney_spit_sidney_island_br.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "arrived",
+     "type": "image",
+     "src": "images/ep20261221r375/tower_in_uptown_saanich_brit.jpg",
+     "caption": "VALLEY ROUTES",
+     "move": "out",
+     "fit": "contain",
+     "sub": "British Columbia"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/ogden_point_breakwater_victo.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "1800-1930",
+   "narration": "Fur traders had carved the first major tracks through here back in 1811. Later the 1858 Fraser Canyon Gold Rush brought prospectors marching up the Okanagan Trail. Some tried staking claims in the south, finding copper and gold near Fairview.",
+   "shots": [
+    {
+     "cue": "prospectors",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OKANAGAN TRAIL"
+    },
+    {
+     "cue": "claims",
+     "type": "image",
+     "src": "images/ep20261221r375/roof_above_entrance_to_victo.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "fairview",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTH OKANAGAN MINING"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DEEP MINERAL SECRETS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/strathcona_hotel_victoria_br.jpg",
+   "caption": "RARE METALS",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Silver and titanium traces",
+   "date": "PRESENT DAY",
+   "narration": "What else hides in these waters? The lake contains small amounts of silver and titanium alongside its massive doses of magnesium sulfate. That bizarre mix sits in a closed desert basin where every drop of summer sun bakes the liquid away.",
+   "shots": [
+    {
+     "cue": "titanium",
+     "type": "image",
+     "src": "images/ep20261221r375/detail_of_the_central_branch.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "basin",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ENDORHEIC BASIN"
+    },
+    {
+     "cue": "away",
+     "type": "image",
+     "src": "images/ep20261221r375/british_columbia_parliament.jpg",
+     "caption": "DESERT SUN",
+     "move": "out",
+     "sub": "Southern Okanagan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261221r375/pacific_northwest_trail.jpg",
+   "caption": "THE POLKA DOTS",
+   "move": "out",
+   "sub": "Spotted Lake, BC",
+   "date": "PRESENT DAY",
+   "narration": "So why does Spotted Lake become a polka-dot wonderland? Intense desert evaporation concentrates dissolved minerals into crusty rings, while the summer sun hardens the leftover salts into natural stone pathways. Chemistry creates the polka dots. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "rings",
+     "type": "image",
+     "src": "images/ep20261221r375/bomb_cyclone_pacific_northwe.jpg",
+     "caption": "SALT CRUST",
+     "move": "out",
+     "sub": "Magnesium sulfate"
+    },
+    {
+     "cue": "pathways",
+     "type": "image",
+     "src": "images/ep20261221r375/pacific_northwest_naval_air.jpg",
+     "caption": "PROTECTED SHORE",
+     "move": "out",
+     "sub": "Ktlil'x gateway"
+    },
+    {
+     "cue": "every",
+     "type": "image",
+     "src": "images/ep20261221r375/aberdeen_sternwheeler.jpg",
+     "caption": "SUBSCRIBE TO POLO",
+     "move": "left",
+     "sub": "New story every day"
+    }
+   ]
+  }
+ ]
+}
