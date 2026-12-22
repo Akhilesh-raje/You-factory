@@ -760,43 +760,43 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "50996090718",
-  "date": "2026-12-22 07:18",
+  "run": "50995928973",
+  "date": "2026-12-22 07:16",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "50997480926",
-  "date": "2026-12-22 07:24",
+  "run": "50996725880",
+  "date": "2026-12-22 07:22",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue"
+ },
+ {
+  "run": "50997878680",
+  "date": "2026-12-22 07:28",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "50998952242",
-  "date": "2026-12-22 07:32",
+  "run": "50999657084",
+  "date": "2026-12-22 07:37",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "51000298836",
-  "date": "2026-12-22 07:41",
+  "run": "51000635287",
+  "date": "2026-12-22 07:43",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
- },
- {
-  "run": "51001044944",
-  "date": "2026-12-22 07:42",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "All the free AI models the factory depends on were out of budget at the same time — Google Gemini's free daily quota is used up (429 'quota exceeded' on four models) and OpenRouter's free models are rate-limited upstream (429) — so step 1 had no working LLM left to pick a topic and crashed. Two Gemini models in the fallback list are also deprecated (404) and one OpenRouter model requires tools it wasn't given (400), which shrank the pool further, but the failure itself is free-tier quota exhaustion, not bad code or bad credentials.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
