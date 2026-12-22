@@ -1,0 +1,51 @@
+{
+ "title": "GECKOS ON DUTY / NIGHT SHIFT",
+ "shortTitle": [
+  "GECKOS ON DUTY",
+  "NIGHT SHIFT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261222r686/adenium_obesum_socotra_is.jpg",
+   "caption": "Island flora",
+   "sub": "Socotra",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Who pollinates the dragon blood tree flowers? It's not bees—it's geckos working the night shift.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Yemen"
+   ],
+   "highlight": [
+    "Yemen"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SOCOTRA ISLAND",
+   "narration": "Three endemic gecko species feed on the flower nectar across the rocky plateaus of Socotra.",
+   "shots": [],
+   "bg": "images/ep20261222r686/frankinsence_bottle_trees_so.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261222r686/cave_system_socotra_island_1.jpg",
+   "caption": "Limestone cave",
+   "sub": "Socotra",
+   "move": "out",
+   "narration": "Discover more wild secrets of island ecosystems on Polo.",
+   "shots": []
+  }
+ ]
+}

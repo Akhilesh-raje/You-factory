@@ -1,0 +1,42 @@
+{
+ "title": "STOLEN SEEDLINGS / GOAT THREAT",
+ "shortTitle": [
+  "STOLEN SEEDLINGS",
+  "GOAT THREAT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261222r686/socotra_dracaena_cinnabari_t.jpg",
+   "caption": "Goats and trees",
+   "sub": "Socotra",
+   "move": "in",
+   "narration": "Climate change and hungry goats are slowly destroying the future of the Socotra dragon tree.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "45%",
+   "label": "Habitat Reduction by 2080",
+   "narration": "Increasingly arid environments are predicted to cause a 45 percent reduction in the available habitat for D. cinnabari by 2080.",
+   "shots": [],
+   "bg": "images/ep20261222r686/frankinsence_bottle_trees_so.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261222r686/botany_team_26794277603.jpg",
+   "caption": "Conservation team",
+   "sub": "Fieldwork",
+   "move": "out",
+   "narration": "Local conservationists are now watering saplings by hand. Check out Polo for the full story.",
+   "shots": []
+  }
+ ]
+}
