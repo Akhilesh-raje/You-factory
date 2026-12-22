@@ -1,0 +1,825 @@
+{
+ "title": "Why Does This Fox-Like Animal Have STILTS for Legs?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/lobo_guar_andando.jpg",
+   "caption": "Legs that keep going",
+   "sub": "Brazil",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "This is the tallest wild dog on Earth. It has a red fox's coat, a fox's ears, a fox's face — and then legs that just keep going. I'm Maya, and when I first saw a photo of this animal, I genuinely thought it was edited. It wasn't. South America really built this.",
+   "shots": [
+    {
+     "cue": "coat",
+     "type": "image",
+     "src": "images/ep20261222r679/chrysocyon_brachyurus_205682.jpg",
+     "caption": "The fox-red coat",
+     "sub": "2014",
+     "move": "left"
+    },
+    {
+     "cue": "edited",
+     "type": "image",
+     "src": "images/ep20261222r679/maned_wolf_10542455354.jpg",
+     "caption": "Not photoshopped",
+     "sub": "2013",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil",
+    "Argentina",
+    "Paraguay",
+    "Bolivia",
+    "Peru",
+    "Uruguay"
+   ],
+   "highlight": [
+    "Brazil",
+    "Argentina",
+    "Paraguay",
+    "Bolivia",
+    "Peru"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MANED WOLF COUNTRY",
+   "date": "TODAY",
+   "narration": "It stands up to 110 centimeters at the shoulder — the tallest of any wild canid alive. And yet it weighs only about 23 kilograms. All that height, hung on a frame light enough to trot through grass. Its whole range wraps around the heart of South America.",
+   "shots": [
+    {
+     "cue": "centimeters",
+     "type": "image",
+     "src": "images/ep20261222r679/chrysocyon_brachyurus.jpg",
+     "caption": "110 cm at the shoulder",
+     "sub": "Cologne Zoo, 2006",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "frame",
+     "type": "image",
+     "src": "images/ep20261222r679/maned_wolf_11_beardsley_zoo.jpg",
+     "caption": "Light frame, long legs",
+     "sub": "Beardsley Zoo",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/charles_hamilton_smith_maned.jpg",
+   "caption": "1837: total confusion",
+   "sub": "Charles Hamilton Smith",
+   "move": "out",
+   "old": true,
+   "date": "TODAY",
+   "narration": "And here's the part that broke scientists' brains for a century: it's called the maned wolf, but it's not a wolf. It's painted like a fox, but it's not a fox either. Not a coyote. Not a jackal. So what on Earth is it?",
+   "shots": [
+    {
+     "cue": "century",
+     "type": "image",
+     "src": "images/ep20261222r679/the_zoology_of_the_voyage_of.jpg",
+     "caption": "Canids, classified",
+     "sub": "Voyage of the Beagle, 1839",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "jackal",
+     "type": "image",
+     "src": "images/ep20261222r679/the_geography_of_mammals_189.jpg",
+     "caption": "The canid family map",
+     "sub": "1899",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NOT A FOX EITHER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/charles_hamilton_smith_aguar.jpg",
+   "caption": "'Aguara, dog of the woods'",
+   "sub": "Charles Hamilton Smith, 1837",
+   "move": "left",
+   "old": true,
+   "date": "1815",
+   "narration": "In 1815, a German zoologist named Johann Illiger described the species — and filed it under Canis. With the wolves. Then another naturalist took one look at that red coat and reclassified it as Vulpes. With the foxes. It kept bouncing between the two shelves like nobody could decide.",
+   "shots": [
+    {
+     "cue": "illiger",
+     "type": "image",
+     "src": "images/ep20261222r679/maned_wolf_chrysocyon_brachy.jpg",
+     "caption": "The bones scientists studied",
+     "sub": "Museum specimen",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "vulpes",
+     "type": "image",
+     "src": "images/ep20261222r679/erl_uterungen_zur_fauna_bras.jpg",
+     "caption": "A true fox, for comparison",
+     "sub": "1856",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/charles_hamilton_smith_maned.jpg",
+   "caption": "'Maned Wolf,' 1837",
+   "sub": "Charles Hamilton Smith",
+   "move": "in",
+   "old": true,
+   "date": "1815",
+   "narration": "The man who ended the argument was Charles Hamilton Smith, in 1839. His solution? Give up on wolves and foxes entirely. He created a brand-new genus for this one animal: Chrysocyon — ancient Greek for 'golden dog.' And it's still in a genus all by itself. One species. No relatives close enough to share the shelf.",
+   "shots": [
+    {
+     "cue": "genus",
+     "type": "map",
+     "focus": [
+      "Brazil",
+      "Argentina",
+      "Paraguay",
+      "Bolivia",
+      "Peru"
+     ],
+     "highlight": [
+      "Brazil",
+      "Argentina",
+      "Paraguay",
+      "Bolivia",
+      "Peru"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ONE SPECIES, WHOLE RANGE"
+    },
+    {
+     "cue": "itself",
+     "type": "image",
+     "src": "images/ep20261222r679/aguara1.jpg",
+     "caption": "'Golden dog'",
+     "sub": "Uruguay breeding station",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/maned_wolf_11_beardsley_zoo.jpg",
+   "caption": "Look at the eyes",
+   "sub": "Beardsley Zoo",
+   "move": "right",
+   "date": "1815",
+   "narration": "And the science says he was right. Real foxes have those distinctive almond-shaped pupils — the maned wolf doesn't. Early blood-protein tests linked it to none of the living canids studied. And with 76 chromosomes, it can't even breed with wolves, foxes or dogs. It's not on anyone's branch. It's its own tree.",
+   "shots": [
+    {
+     "cue": "pupils",
+     "type": "image",
+     "src": "images/ep20261222r679/chrysocyon_brachyurus_205682.jpg",
+     "caption": "Not a fox's eyes",
+     "sub": "2014",
+     "move": "in"
+    },
+    {
+     "cue": "chromosomes",
+     "type": "image",
+     "src": "images/ep20261222r679/riga_zoo_28044040426.jpg",
+     "caption": "76 chromosomes, no cousins",
+     "sub": "Riga Zoo, 2016",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/dusicyon_australis_white_bac.jpg",
+   "caption": "Falkland Islands wolf",
+   "sub": "Keulemans illustration",
+   "move": "out",
+   "old": true,
+   "date": "1815",
+   "narration": "So who are its relatives? Its closest known relation was the Falkland Islands wolf, an animal that's now extinct. DNA says they share an ancestor from about seven million years back. Its closest living relative is the bush dog. And that's the whole list. Which makes the stilts even weirder. Why would a loner need legs like that?",
+   "shots": [
+    {
+     "cue": "extinct",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "Uruguay"
+     ],
+     "highlight": [
+      "Argentina"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FALKLAND ISLANDS WOLF"
+    },
+    {
+     "cue": "bush",
+     "type": "image",
+     "src": "images/ep20261222r679/the_zoology_of_the_voyage_of.jpg",
+     "caption": "Canids of South America",
+     "sub": "Voyage of the Beagle, 1839",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BUILT FOR GRASS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil",
+    "Paraguay",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE CERRADO",
+   "date": "THE CERRADO",
+   "narration": "For that, you have to see where it lives. This is the Cerrado — Brazil's enormous tropical savanna, a sea of grass dotted with bushes and scattered trees. Grass taller than the animals that live in it. Down at ground level, the Cerrado is a maze with the lights off.",
+   "shots": [
+    {
+     "cue": "savanna",
+     "type": "image",
+     "src": "images/ep20261222r679/pasto_do_cerrado_mineiro_ao.jpg",
+     "caption": "Cerrado grassland",
+     "sub": "Minas Gerais, Brazil",
+     "move": "out"
+    },
+    {
+     "cue": "taller",
+     "type": "image",
+     "src": "images/ep20261222r679/biome_transition_brazilian_s.jpg",
+     "caption": "Grass country",
+     "sub": "Bahia, Brazil",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/lobo_guar_andando.jpg",
+   "caption": "The periscope",
+   "sub": "Brazil, 2013",
+   "move": "in",
+   "date": "THE CERRADO",
+   "narration": "The maned wolf's answer was to grow up. Those endless legs are almost certainly an adaptation to the tall grasslands — a periscope. Standing at full height, it can see over the grass while its prey can't see it. It's the tallest wild canid on the planet, and every centimeter of that height belongs to the grass.",
+   "shots": [
+    {
+     "cue": "adaptation",
+     "type": "image",
+     "src": "images/ep20261222r679/chrysocyon_brachyurus.jpg",
+     "caption": "Built to see over grass",
+     "sub": "Cologne Zoo, 2006",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "centimeter",
+     "type": "image",
+     "src": "images/ep20261222r679/central_brazil_cerrado_lands.jpg",
+     "caption": "An ocean of grass",
+     "sub": "Central Brazil",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/maned_wolf_10542455354.jpg",
+   "caption": "Ears like satellite dishes",
+   "sub": "2013",
+   "move": "right",
+   "date": "THE CERRADO",
+   "narration": "The legs brought friends: giant ears. Eighteen centimeters long, swiveling like satellite dishes, listening for rodents moving under the grass. It hunts alone, between sundown and midnight. When it hears something, it taps the ground with a front foot to scare the prey into moving — then pounces. Roughly one hunt in five succeeds.",
+   "shots": [
+    {
+     "cue": "rodents",
+     "type": "image",
+     "src": "images/ep20261222r679/paisagem_1.jpg",
+     "caption": "What hides in the grass",
+     "sub": "Minas Gerais reserve",
+     "move": "in"
+    },
+    {
+     "cue": "pounces",
+     "type": "image",
+     "src": "images/ep20261222r679/riga_zoo_28044040426.jpg",
+     "caption": "One hunt in five",
+     "sub": "Riga Zoo",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/lobo_guar_urinating_on_tree.jpg",
+   "caption": "Talking in scent",
+   "sub": "Brazil",
+   "move": "out",
+   "date": "THE CERRADO",
+   "narration": "And it does all this alone. No pack, ever — the maned wolf is the loner of the big canids. A mated pair shares a territory of about 30 square kilometers, and even they barely hang out. Instead, they talk in scent: urine marks along every hunting path. And when words are needed, it roar-barks across the grass.",
+   "shots": [
+    {
+     "cue": "territory",
+     "type": "map",
+     "focus": [
+      "Brazil",
+      "Paraguay",
+      "Argentina"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "30 KM² TERRITORY"
+    },
+    {
+     "cue": "words",
+     "type": "image",
+     "src": "images/ep20261222r679/lobo_guar_no_santu_rio_do_ca.jpg",
+     "caption": "Calling at night",
+     "sub": "Caraça, Brazil",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FRUIT GARDENER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/flickr_jo_o_de_deus_medeiros.jpg",
+   "caption": "The wolf apple",
+   "sub": "Brasília, Brazil",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "Now, the twist nobody sees coming. The tallest hunting dog on Earth mostly eats... fruit. The wolf apple — a tomato-like fruit — can make up 40 to 90 percent of its diet, and it's the one food it seeks out all year. Researchers have logged 301 different foods for this species. 116 plants. 178 animals. It's a hunter that prefers salad.",
+   "shots": [
+    {
+     "cue": "apple",
+     "type": "image",
+     "src": "images/ep20261222r679/flor_do_cerrado_cigana_calli.jpg",
+     "caption": "Cerrado produce",
+     "sub": "Brazil",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "foods",
+     "type": "info",
+     "kind": "bars",
+     "title": "WHAT IT EATS",
+     "sub": "recorded food items",
+     "items": [
+      {
+       "label": "Plants",
+       "value": 116.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Animals",
+       "value": 178.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/paisagem_2.jpg",
+   "caption": "Ant country",
+   "sub": "Minas Gerais reserve",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "And it repays the plants — with ants. The maned wolf deliberately defecates on the nests of leafcutter ants. The ants haul that dung into their fungus farms as fertilizer — and toss the seeds out onto their refuse piles. And those discarded seeds sprout at a much higher rate. A wolf, a fruit, and an ant colony, running a nursery together.",
+   "shots": [
+    {
+     "cue": "nests",
+     "type": "image",
+     "src": "images/ep20261222r679/biome_transition_brazilian_s.jpg",
+     "caption": "The Cerrado floor",
+     "sub": "Bahia, Brazil",
+     "move": "left"
+    },
+    {
+     "cue": "seeds",
+     "type": "image",
+     "src": "images/ep20261222r679/paisagem3.jpg",
+     "caption": "Where new trees start",
+     "sub": "Minas Gerais",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/maehnenwolf_urinierend_chrys.jpg",
+   "caption": "The 'skunk wolf'",
+   "sub": "Munich, 2014",
+   "move": "right",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "Oh — and its pee smells like cannabis. Genuinely. The compound is probably a pyrazine, the same chemical family that scents hops. Police were once called to the Rotterdam Zoo to hunt for a suspected cannabis smoker. They found the maned wolves. The nickname stuck: the skunk wolf.",
+   "shots": [
+    {
+     "cue": "cannabis",
+     "type": "image",
+     "src": "images/ep20261222r679/lobo_guar_urinating_on_tree.jpg",
+     "caption": "Marking the territory",
+     "sub": "Brazil",
+     "move": "in"
+    },
+    {
+     "cue": "rotterdam",
+     "type": "image",
+     "src": "images/ep20261222r679/aguara1.jpg",
+     "caption": "The culprit, probably",
+     "sub": "Uruguay station",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BORN BLACK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/guara_wolf_heart_chrysocyon.jpg",
+   "caption": "Pups happen here",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Uruguay breeding station",
+   "date": "PUP SEASON",
+   "narration": "And the weirdness starts at birth. Maned wolf pups are born completely black — about 450 grams each, eyes sealed shut, in litters of two to six. For ten weeks they stay dark as coal. Then the red fades in, and they turn into mini stilt-foxes. A red fox giving birth to little shadows.",
+   "shots": [
+    {
+     "cue": "black",
+     "type": "image",
+     "src": "images/ep20261222r679/sc_ne_uit_ballet_roodkapje_e.jpg",
+     "caption": "Black legs, red body",
+     "move": "in",
+     "sub": "2014"
+    },
+    {
+     "cue": "coal",
+     "type": "image",
+     "src": "images/ep20261222r679/lontra_neotropical_ou_lontra.jpg",
+     "caption": "The final look",
+     "move": "in",
+     "sub": "Cologne Zoo, 2006"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/paisagem3.jpg",
+   "caption": "Almost never seen",
+   "sub": "Minas Gerais, Brazil",
+   "move": "left",
+   "date": "PUP SEASON",
+   "narration": "And a rare few stay black forever. Fully black adults — melanistic maned wolves — exist, but they're so rare that the first one ever photographed was caught by a camera trap in northern Minas Gerais in 2013. That's 198 years after science first described the species. Almost nobody has ever seen one.",
+   "shots": [
+    {
+     "cue": "melanistic",
+     "type": "image",
+     "src": "images/ep20261222r679/maned_wolf_chrysocyon_brachy.jpg",
+     "caption": "The dark variant",
+     "sub": "Museum specimen",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "minas",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MINAS GERAIS, BRAZIL"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil",
+    "Argentina",
+    "Bolivia",
+    "Paraguay",
+    "Peru"
+   ],
+   "highlight": [
+    "Brazil",
+    "Argentina",
+    "Bolivia",
+    "Paraguay",
+    "Peru"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PLEISTOCENE SURVIVOR",
+   "date": "PUP SEASON",
+   "narration": "This animal has already survived one end of the world. It's the only large South American canid that made it through the late Pleistocene extinctions — the wave that wiped out most of the continent's giant mammals. About 15,000 years ago, the whole species squeezed through a genetic bottleneck. Every maned wolf today descends from that small crowd of survivors.",
+   "shots": [
+    {
+     "cue": "extinctions",
+     "type": "image",
+     "src": "images/ep20261222r679/the_geography_of_mammals_189.jpg",
+     "caption": "The mammals that vanished",
+     "sub": "1899",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "bottleneck",
+     "type": "image",
+     "src": "images/ep20261222r679/guara_wolf_heart_chrysocyon.jpg",
+     "caption": "One thin bloodline",
+     "sub": "Anatomical specimen",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil"
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LAGOA SANTA",
+   "date": "PUP SEASON",
+   "narration": "And the fossils say something else. Every maned wolf fossil ever found comes from one spot: Lagoa Santa, in the Brazilian highlands of Minas Gerais. That's likely where the entire species evolved. It survived an extinction wave, ice ages, jaguars... and then it met the one thing it couldn't outrun. Us.",
+   "shots": [
+    {
+     "cue": "fossils",
+     "type": "image",
+     "src": "images/ep20261222r679/a_history_of_land_mammals_in.jpg",
+     "caption": "Dug up in the 1800s",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Voyage of the Beagle, 1839"
+    },
+    {
+     "cue": "jaguars",
+     "type": "image",
+     "src": "images/ep20261222r679/neotropical_river_otter.jpg",
+     "caption": "The old neighbors",
+     "move": "in",
+     "sub": "1913"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAST GOLDEN DOG",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil",
+    "Argentina",
+    "Paraguay",
+    "Bolivia",
+    "Peru",
+    "Uruguay"
+   ],
+   "highlight": [
+    "Brazil",
+    "Argentina",
+    "Paraguay",
+    "Bolivia",
+    "Peru",
+    "Uruguay"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "A SHRINKING MAP",
+   "date": "TODAY",
+   "narration": "Because today, the grass itself is disappearing. The maned wolf is listed as near threatened worldwide — and vulnerable in Brazil, where most of them live. Cars hit them on rural roads. Domestic dogs pass them deadly diseases. In Uruguay, they're nearly gone already. The stilt fox is running out of savanna.",
+   "shots": [
+    {
+     "cue": "vulnerable",
+     "type": "image",
+     "src": "images/ep20261222r679/neotropical_river_otter_impo.jpg",
+     "caption": "What's left of the grass",
+     "move": "in",
+     "sub": "Bahia, Brazil"
+    },
+    {
+     "cue": "uruguay",
+     "type": "map",
+     "focus": [
+      "Uruguay",
+      "Argentina",
+      "Brazil"
+     ],
+     "highlight": [
+      "Uruguay"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEARLY GONE HERE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/sc_ne_uit_ballet_roodkapje_e.jpg",
+   "caption": "The wolf, framed",
+   "sub": "Ballet poster, Netherlands",
+   "move": "left",
+   "old": true,
+   "date": "TODAY",
+   "narration": "And people were part of the problem too. In parts of Brazil, maned wolves were once killed for their eyes — folk belief said they were good-luck charms. Farmers blamed them for killing cattle and sheep, which turned out to be false. This shy, fruit-eating ghost was hunted for crimes it never committed.",
+   "shots": [
+    {
+     "cue": "eyes",
+     "type": "image",
+     "src": "images/ep20261222r679/neotropical_otter_lontra_lon.jpg",
+     "caption": "Worth nothing but wonder",
+     "move": "in",
+     "sub": "2013"
+    },
+    {
+     "cue": "shy",
+     "type": "image",
+     "src": "images/ep20261222r679/cachoeira_santa_b_rbara_02.jpg",
+     "caption": "A ghost, up close",
+     "move": "in",
+     "sub": "Riga Zoo, 2016"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/lobo_guar_no_santu_rio_do_ca.jpg",
+   "caption": "Caraça, after dark",
+   "sub": "Santuário do Caraça",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "But there's hope — and some of it is wild. In 2011, a female maned wolf hit by a truck was treated at Zoo Brasília with stem cells. The first time in history that stem cells healed a wild animal's injuries. And at a sanctuary called Caraça, wild maned wolves walk out of the dark almost every night — right past the people who come to see them.",
+   "shots": [
+    {
+     "cue": "truck",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ZOO BRASÍLIA, 2011"
+    },
+    {
+     "cue": "sanctuary",
+     "type": "image",
+     "src": "images/ep20261222r679/flickr_jo_o_de_deus_medeiros.jpg",
+     "caption": "Still walking the grass",
+     "move": "out",
+     "sub": "Brazil, 2013"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/maehnenwolf_urinierend_chrys.jpg",
+   "caption": "One of a kind",
+   "move": "out",
+   "fit": "contain",
+   "sub": "2014",
+   "date": "TODAY",
+   "narration": "So let's answer it properly. Why the stilts? To see over the Cerrado's sea of tall grass — a periscope built over millions of years. And the fox face? Sheer coincidence. Evolution dressed a lone golden dog in a fox's clothes. There is nothing else like it on the planet.",
+   "shots": [
+    {
+     "cue": "periscope",
+     "type": "map",
+     "focus": [
+      "Brazil",
+      "Paraguay",
+      "Argentina",
+      "Bolivia",
+      "Peru"
+     ],
+     "highlight": [
+      "Brazil",
+      "Paraguay",
+      "Argentina",
+      "Bolivia",
+      "Peru"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE GRASS DID IT"
+    },
+    {
+     "cue": "coincidence",
+     "type": "image",
+     "src": "images/ep20261222r679/erl_uterungen_zur_fauna_bras.jpg",
+     "caption": "Same paint job, no relation",
+     "sub": "1856",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r679/dusicyon_australis_white_bac.jpg",
+   "caption": "Still out there",
+   "move": "out",
+   "sub": "Caraça, Brazil",
+   "date": "TODAY",
+   "narration": "One species. One genus. Seven million years on its own branch — and it's still here, roar-barking over the grass. Would you recognize one crossing a dark road? Tell me in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "roar-barking",
+     "type": "map",
+     "focus": [
+      "Brazil",
+      "Argentina",
+      "Paraguay",
+      "Bolivia",
+      "Peru"
+     ],
+     "highlight": [
+      "Brazil",
+      "Argentina",
+      "Paraguay",
+      "Bolivia",
+      "Peru"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WHERE TO LISTEN"
+    }
+   ]
+  }
+ ]
+}
