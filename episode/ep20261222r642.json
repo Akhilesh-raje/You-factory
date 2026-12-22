@@ -1,0 +1,1125 @@
+{
+ "title": "Why Does This Alpine Giant Eat Almost Pure BONE?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/gipeto_adulto.jpg",
+   "caption": "Bearded vulture in flight",
+   "sub": "Gran Paradiso National Park",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Eighty-five percent of this giant bird's diet is not meat. It is solid bone. I'm Maya, and I found out how this happens—and it gets much stranger.",
+   "shots": [
+    {
+     "cue": "bone",
+     "type": "image",
+     "src": "images/ep20261222r642/bearded_vulture_catalan_pyre.jpg",
+     "caption": "Catalan Pyrenees",
+     "sub": "Spain",
+     "move": "left"
+    },
+    {
+     "cue": "happens",
+     "type": "map",
+     "focus": [
+      "Switzerland",
+      "Italy"
+     ],
+     "highlight": [
+      "France",
+      "Spain"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE ALPS AND PYRENEES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/bartgeier_gypaetus_barbatus.jpg",
+   "caption": "Portrait of bearded vulture",
+   "sub": "Switzerland",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Meet the bearded vulture. Other scavengers take the meat and leave the skeleton behind. This bird takes the skeleton.",
+   "shots": [
+    {
+     "cue": "skeleton",
+     "type": "image",
+     "src": "images/ep20261222r642/gypaetus_barbatus_bearded_vu.jpg",
+     "caption": "Juvenile bearded vulture",
+     "sub": "Berlin",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "STOMACH ACID LIKE ACID",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Stomach Acid Strength",
+   "items": [
+    {
+     "label": "Human Stomach",
+     "value": "pH 1.5 - 3.5",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Bearded Vulture",
+     "value": "pH 1",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "How do you digest a femur? With stomach acid estimated at a blazing pH of one. That is strong enough to melt metal.",
+   "shots": [
+    {
+     "cue": "femur",
+     "type": "image",
+     "src": "images/ep20261222r642/gypaetus_barbatus_natural_hi.jpg",
+     "caption": "Specimen in museum",
+     "sub": "University of Pisa",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Bone Digestion Time",
+   "sub": "Hours",
+   "items": [
+    {
+     "label": "Large Bone",
+     "value": 24.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Soft Tissue",
+     "value": 4.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "Large bones dissolve in about twenty-four hours. A slow-churning stomach helps grind down the calcium. But getting the bones is the hard part.",
+   "shots": [
+    {
+     "cue": "calcium",
+     "type": "image",
+     "src": "images/ep20261222r642/san_mauricio_lake.jpg",
+     "caption": "Pyrenees mountains",
+     "sub": "Aigüestortes",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BONE-SMASHING DROP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/pyrenees_aerial.jpg",
+   "caption": "Aerial Pyrenees",
+   "sub": "Mountain range",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "When a bone is too big to swallow, the bird simply takes flight. It carries heavy ribs and legs up to one hundred fifty meters into the air.",
+   "shots": [
+    {
+     "cue": "flight",
+     "type": "image",
+     "src": "images/ep20261222r642/010e_wild_bearded_vulture_in.jpg",
+     "caption": "In flight searching for food",
+     "sub": "Alps",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/gavarnie_cirque_jpg.jpg",
+   "caption": "Cirque de Gavarnie",
+   "sub": "Hautes-Pyrénées",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Then it drops them onto the rocks below. The impact smashes the bone into bite-sized pieces, exposing the rich marrow inside.",
+   "shots": [
+    {
+     "cue": "rocks",
+     "type": "image",
+     "src": "images/ep20261222r642/gentau_pic_du_midi_ossau.jpg",
+     "caption": "Lake Gentau",
+     "sub": "Ossau",
+     "move": "in"
+    },
+    {
+     "cue": "marrow",
+     "type": "image",
+     "src": "images/ep20261222r642/gypa_te_barbu_mhnt.jpg",
+     "caption": "Vulture egg collection",
+     "sub": "Sardinia",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY PAINT THE FEATHERS ORANGE?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/african_bearded_vulture_leso.jpg",
+   "caption": "African Bearded Vulture",
+   "sub": "Lesotho",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "That is not all. Wild adults have striking rust-orange chests. But it is not natural plumage. They paint themselves.",
+   "shots": [
+    {
+     "cue": "plumage",
+     "type": "image",
+     "src": "images/ep20261222r642/gypaetus_barbatus_ssp_meridi.jpg",
+     "caption": "African subspecies",
+     "sub": "iNaturalist",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/bearded_vulture_mykolayiv_ua.jpg",
+   "caption": "Bearded Vulture",
+   "sub": "Mykolayiv",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "They deliberately seek out iron-rich mud and dust-bathe in it. They even transfer the orange tint directly onto their own eggs.",
+   "shots": [
+    {
+     "cue": "mud",
+     "type": "image",
+     "src": "images/ep20261222r642/gypaetus_barbatus_hemachalan.jpg",
+     "caption": "Vulture egg",
+     "sub": "Himalayas",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A NEAR-THREATENED GIANT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Switzerland",
+    "Austria"
+   ],
+   "highlight": [
+    "Spain",
+    "France",
+    "Switzerland"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EUROPEAN MOUNTAIN RANGES",
+   "date": "MODERN ERA",
+   "narration": "By the early twentieth century, hunters and poison nearly wiped them out in Europe. Restoration projects brought them back to the Alps and Pyrenees.",
+   "shots": [
+    {
+     "cue": "europe",
+     "type": "image",
+     "src": "images/ep20261222r642/1_auswilderung_von_bartgeier.jpg",
+     "caption": "Reintroduced birds Bavaria and Wally",
+     "sub": "Alps",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/gypaetusbarbatusiucnver2018.jpg",
+   "caption": "IUCN distribution map",
+   "sub": "Global Range",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Today, the global population sits at about twelve hundred to fifteen hundred individuals. A fragile crown for a master of the high crags.",
+   "shots": [
+    {
+     "cue": "crags",
+     "type": "image",
+     "src": "images/ep20261222r642/pedraforca_polleg_superior_1.jpg",
+     "caption": "Pedraforca summit",
+     "sub": "Pyrenees",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL VERDICT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/picdumidi.jpg",
+   "caption": "Pic du Midi Observatory",
+   "sub": "Pyrenees",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "From a diet of pure bone to cosmetic mud baths, this bird plays by its own rules. What mountain creature would you want us to map next? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261222r642/toulouse_vue_sur_les_pyr_n_e.jpg",
+     "caption": "View of the Pyrenees",
+     "sub": "Toulouse",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANCIENT NEST SECRETS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/baretous_piemont_pyreneen.jpg",
+   "caption": "Vallée de Baretous",
+   "sub": "Pyrenees",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "These birds build massive structures of thick branches. A single nest can measure up to two and a half meters across. But what lies inside them is even wilder.",
+   "shots": [
+    {
+     "cue": "branches",
+     "type": "image",
+     "src": "images/ep20261222r642/20080824_ib_n_de_barrancs.jpg",
+     "caption": "Pyrenean peaks",
+     "sub": "Benasque",
+     "move": "left"
+    },
+    {
+     "cue": "wilder",
+     "type": "image",
+     "src": "images/ep20261222r642/lac_ansabere01_aspe_4643_201.jpg",
+     "caption": "Ansabere lake",
+     "sub": "French Pyrenees",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/marbres_des_pyrenees.jpg",
+   "caption": "Pyrenean marble quarry",
+   "sub": "Spain",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Because pairs use the exact same nest for centuries, generations stack up debris. Archaeologists carbon-dated objects found deep in a Spanish nest.",
+   "shots": [
+    {
+     "cue": "centuries",
+     "type": "image",
+     "src": "images/ep20261222r642/gavarnie_recti_small_wikimed.jpg",
+     "caption": "Cirque of Gavarnie",
+     "sub": "South France",
+     "move": "in"
+    },
+    {
+     "cue": "objects",
+     "type": "image",
+     "src": "images/ep20261222r642/mont_dore_puy_de_sancy17_jpg.jpg",
+     "caption": "Massif du Sancy",
+     "sub": "Auvergne",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Nest Object Timeline",
+   "items": [
+    {
+     "label": "Oldest Items",
+     "value": "13th Century",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Newest Items",
+     "value": "19th Century",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "They pulled out old leather shoes dating all the way back to the thirteenth century. The birds had been collecting human trash for hundreds of years.",
+   "shots": [
+    {
+     "cue": "century",
+     "type": "image",
+     "src": "images/ep20261222r642/four_solaire_001.jpg",
+     "caption": "Solar furnace of Odeillo",
+     "sub": "Font-Romeu",
+     "move": "right"
+    },
+    {
+     "cue": "years",
+     "type": "image",
+     "src": "images/ep20261222r642/calotriton_asper_1_mhnt.jpg",
+     "caption": "Pyrenean brook salamander",
+     "sub": "High Altitude",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MASTER OF HIGH CRAGS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Switzerland",
+    "China",
+    "India"
+   ],
+   "highlight": [
+    "China",
+    "India",
+    "Switzerland"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL MOUNTAIN RANGES",
+   "date": "MODERN ERA",
+   "narration": "Survival up here requires incredible endurance. They live above two thousand meters in Europe and reach heights of seventy-five hundred meters in the Himalayas.",
+   "shots": [
+    {
+     "cue": "endurance",
+     "type": "image",
+     "src": "images/ep20261222r642/bovins_estive_pic_du_midi_os.jpg",
+     "caption": "Summer pasture",
+     "sub": "Pyrenees",
+     "move": "out"
+    },
+    {
+     "cue": "himalayas",
+     "type": "image",
+     "src": "images/ep20261222r642/the_matterhorn_as_seen_from.jpg",
+     "caption": "The Matterhorn",
+     "sub": "Zermatt",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Flight Elevation Records",
+   "sub": "Meters",
+   "items": [
+    {
+     "label": "Observed Flight",
+     "value": 7300.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Living Altitude",
+     "value": 7500.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "They can even fly at heights where commercial airliners cruise. But their entire existence hinges on finding those scattered, sun-bleached bones.",
+   "shots": [
+    {
+     "cue": "cruise",
+     "type": "image",
+     "src": "images/ep20261222r642/argentavis_magnificens.jpg",
+     "caption": "Reconstruction of giant bird",
+     "sub": "Ancient Era",
+     "move": "left"
+    },
+    {
+     "cue": "bones",
+     "type": "image",
+     "src": "images/ep20261222r642/le_mangeur_de_serpents.jpg",
+     "caption": "Secretary Bird plate",
+     "sub": "Archive",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/gipeto_adulto.jpg",
+   "caption": "Bearded vulture soaring",
+   "sub": "Gran Paradiso",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "So why does this bird trade meat for bone? Because a skeleton never spoils, waiting patiently for months until the vulture arrives. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "bone",
+     "type": "image",
+     "src": "images/ep20261222r642/bartgeier_gypaetus_barbatus.jpg",
+     "caption": "Close-up portrait",
+     "sub": "Goldau",
+     "move": "in"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261222r642/picdumidi.jpg",
+     "caption": "Pic du Midi Observatory",
+     "sub": "Pyrenees",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SEVEN YEARS OF BONE SCHOOL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/gypaetus_barbatus_bearded_vu.jpg",
+   "caption": "Juvenile bearded vulture",
+   "sub": "Tierpark Berlin",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Here's what nobody tells you: the bone-smashing drop is not instinct. It's a learned skill, and young birds need up to seven years of practice to master it. Early attempts smash on soft ground instead of rock, and the meal is wasted. Once it clicks, though, the bird gets very picky.",
+   "shots": [
+    {
+     "cue": "instinct",
+     "type": "image",
+     "src": "images/ep20261222r642/010e_wild_bearded_vulture_in.jpg",
+     "caption": "Hunting for bones",
+     "sub": "Wild Alps",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "wasted",
+     "type": "image",
+     "src": "images/ep20261222r642/gavarnie_cirque_jpg.jpg",
+     "caption": "Cirque de Gavarnie",
+     "sub": "Hautes-Pyrénées",
+     "move": "in"
+    },
+    {
+     "cue": "picky",
+     "type": "image",
+     "src": "images/ep20261222r642/gypaetus_barbatus_natural_hi.jpg",
+     "caption": "Museum specimen",
+     "sub": "University of Pisa",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Bone Menu",
+   "items": [
+    {
+     "label": "Favoured bones",
+     "value": "Tibias & tarsals",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Swallowed whole",
+     "value": "Lamb femur",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "Picky about bones, of all things. These birds favor long, fatty leg bones - tibias and tarsals - because they hold more oleic acid and richer marrow. Small bones simply don't pay as well. The perfect bone gets swallowed whole, anything up to the size of a lamb's femur. Bigger than that? It flies.",
+   "shots": [
+    {
+     "cue": "marrow",
+     "type": "image",
+     "src": "images/ep20261222r642/bearded_vulture_mykolayiv_ua.jpg",
+     "caption": "Bearded vulture",
+     "sub": "Mykolayiv",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "femur",
+     "type": "image",
+     "src": "images/ep20261222r642/gentau_pic_du_midi_ossau.jpg",
+     "caption": "Lake Gentau",
+     "sub": "Pic du Midi",
+     "move": "in"
+    },
+    {
+     "cue": "flies",
+     "type": "image",
+     "src": "images/ep20261222r642/pyrenees_aerial.jpg",
+     "caption": "Aerial Pyrenees",
+     "sub": "Mountain range",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Carry Load",
+   "sub": "Kilograms",
+   "items": [
+    {
+     "label": "Heaviest bone flown",
+     "value": 4.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Adult bird weight",
+     "value": 6.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "And it flies with shocking loads. A bearded vulture weighs about five to eight kilograms. Yet it can carry a bone over four kilograms and ten centimeters thick - nearly equal to its own body weight - straight up to one hundred fifty meters. But bones are not the only thing it drops.",
+   "shots": [
+    {
+     "cue": "kilograms",
+     "type": "image",
+     "src": "images/ep20261222r642/african_bearded_vulture_leso.jpg",
+     "caption": "African bearded vulture",
+     "sub": "Lesotho",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "weight",
+     "type": "image",
+     "src": "images/ep20261222r642/the_matterhorn_as_seen_from.jpg",
+     "caption": "The Matterhorn",
+     "sub": "Zermatt",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "drops",
+     "type": "image",
+     "src": "images/ep20261222r642/mont_dore_puy_de_sancy17_jpg.jpg",
+     "caption": "Massif du Sancy",
+     "sub": "Auvergne",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/bearded_vulture_catalan_pyre.jpg",
+   "caption": "Catalan Pyrenees",
+   "sub": "Spain",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "This vulture also hunts. In some places tortoises are a favorite - flown up and dropped to crack the shell, sometimes nearly as heavy as the bird itself. It seizes marmots, hares, rock hyraxes, and once a sixty-two-centimeter monitor lizard. But the strangest kills happen without a single talon touch.",
+   "shots": [
+    {
+     "cue": "tortoises",
+     "type": "image",
+     "src": "images/ep20261222r642/le_mangeur_de_serpents.jpg",
+     "caption": "Raptor archive plate",
+     "sub": "1799",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "lizard",
+     "type": "image",
+     "src": "images/ep20261222r642/san_mauricio_lake.jpg",
+     "caption": "Sant Maurici lake",
+     "sub": "Aigüestortes",
+     "move": "in"
+    },
+    {
+     "cue": "touch",
+     "type": "image",
+     "src": "images/ep20261222r642/gypaetus_barbatus_ssp_meridi.jpg",
+     "caption": "African subspecies",
+     "sub": "iNaturalist",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Switzerland",
+    "Italy",
+    "Austria"
+   ],
+   "highlight": [
+    "Switzerland",
+    "Austria"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ALPS HUNTING GROUNDS",
+   "date": "MODERN ERA",
+   "narration": "Ibex, wild goats, and chamois have been found dead at the base of cliffs - battered by a vulture's wings until they lost their footing. Some look like accidents, both parties startling each other on the rocks. Humans were anecdotally reported killed the same way. Unconfirmed - and biologists agree it would be an accident. The reputation stuck anyway.",
+   "shots": [
+    {
+     "cue": "cliffs",
+     "type": "image",
+     "src": "images/ep20261222r642/pedraforca_polleg_superior_1.jpg",
+     "caption": "Pedraforca summit",
+     "sub": "Pyrenees",
+     "move": "right"
+    },
+    {
+     "cue": "accidents",
+     "type": "image",
+     "src": "images/ep20261222r642/gavarnie_recti_small_wikimed.jpg",
+     "caption": "Cirque of Gavarnie",
+     "sub": "South France",
+     "move": "in"
+    },
+    {
+     "cue": "anyway",
+     "type": "image",
+     "src": "images/ep20261222r642/baretous_piemont_pyreneen.jpg",
+     "caption": "Vallée de Baretous",
+     "sub": "Night shot",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany",
+    "Austria",
+    "Romania",
+    "Israel",
+    "Ethiopia"
+   ],
+   "highlight": [
+    "Germany",
+    "Romania",
+    "Israel"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FEAR FOLLOWED THE BIRD",
+   "date": "MODERN ERA",
+   "narration": "That reputation has a name. German speakers called it the lammergeier - literally the lamb-vulture - from the old belief that it attacks lambs. The fear was contagious. Romania's last Carpathian birds were shot in 1927. Israel lost its breeding birds by 1981. So where does a bone-eater still thrive, completely unbothered?",
+   "shots": [
+    {
+     "cue": "lammergeier",
+     "type": "image",
+     "src": "images/ep20261222r642/gypaetus_barbatus_hemachalan.jpg",
+     "caption": "Vulture egg",
+     "sub": "Himalayas",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "1927",
+     "type": "image",
+     "src": "images/ep20261222r642/marbres_des_pyrenees.jpg",
+     "caption": "Pyrenean marble quarry",
+     "sub": "Roman era",
+     "move": "in"
+    },
+    {
+     "cue": "unbothered",
+     "type": "image",
+     "src": "images/ep20261222r642/toulouse_vue_sur_les_pyr_n_e.jpg",
+     "caption": "Pyrenees from Toulouse",
+     "sub": "Zoom view",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ethiopia",
+    "Kenya",
+    "Tanzania",
+    "Sudan"
+   ],
+   "highlight": [
+    "Ethiopia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ETHIOPIAN STRONGHOLD",
+   "date": "MODERN ERA",
+   "narration": "At garbage dumps. In Ethiopia, bearded vultures crowd the refuse tips outside small towns, living almost entirely off human waste - and thriving. Ethiopia holds an estimated fourteen hundred to twenty-two hundred breeding pairs, the strongest population on Earth. The bone specialist, it turns out, is really an opportunist. And that's the key to the whole answer.",
+   "shots": [
+    {
+     "cue": "dumps",
+     "type": "image",
+     "src": "images/ep20261222r642/accipiter_gentilisaap045ca.jpg",
+     "caption": "Juvenile in hand",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Berlin"
+    },
+    {
+     "cue": "pairs",
+     "type": "image",
+     "src": "images/ep20261222r642/gypaetusbarbatusiucnver2018.jpg",
+     "caption": "IUCN range map",
+     "sub": "Global",
+     "move": "in"
+    },
+    {
+     "cue": "answer",
+     "type": "image",
+     "src": "images/ep20261222r642/argentavis_magnificens.jpg",
+     "caption": "Giant bird reconstruction",
+     "sub": "Prehistoric flyer",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY BONE BEATS MEAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/accipiter_gentilisaap045ca.jpg",
+   "caption": "Hawk family portrait",
+   "sub": "Goshawk watercolor",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "So here's the full answer to our question - and it starts with a twist. The bearded vulture isn't truly a vulture at all. Its closest living relative is the Egyptian vulture, and it's barely closer to other vultures than to ordinary hawks. It's a hawk-shaped giant that took over the one food nobody else wanted.",
+   "shots": [
+    {
+     "cue": "twist",
+     "type": "image",
+     "src": "images/ep20261222r642/20080824_ib_n_de_barrancs.jpg",
+     "caption": "African bearded vulture",
+     "move": "out",
+     "sub": "iNaturalist"
+    },
+    {
+     "cue": "relative",
+     "type": "image",
+     "src": "images/ep20261222r642/bovins_estive_pic_du_midi_os.jpg",
+     "caption": "Raptor archive plate",
+     "move": "out",
+     "sub": "1799"
+    },
+    {
+     "cue": "wanted",
+     "type": "image",
+     "src": "images/ep20261222r642/four_solaire_001.jpg",
+     "caption": "Lake Gentau",
+     "move": "out",
+     "sub": "Pyrenees"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Energy by Weight",
+   "items": [
+    {
+     "label": "Fresh meat",
+     "value": "100%",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Fresh bone",
+     "value": "~108%",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "That food is bone, and bone is secretly the richest part of a carcass. Fresh bones hold about one hundred eight percent of the energy of fresh meat, weight for weight. One hundred forty grams of dry bone carries the protein of one hundred eleven grams of muscle. The leftovers are the jackpot.",
+   "shots": [
+    {
+     "cue": "carcass",
+     "type": "image",
+     "src": "images/ep20261222r642/gypa_te_barbu_mhnt.jpg",
+     "caption": "Mountain cattle",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Pyrenees pasture"
+    },
+    {
+     "cue": "energy",
+     "type": "image",
+     "src": "images/ep20261222r642/lac_ansabere01_aspe_4643_201.jpg",
+     "caption": "Solar furnace",
+     "move": "out",
+     "sub": "Odeillo"
+    },
+    {
+     "cue": "jackpot",
+     "type": "image",
+     "src": "images/ep20261222r642/calotriton_asper_1_mhnt.jpg",
+     "caption": "Aerial Pyrenees",
+     "move": "out",
+     "sub": "Mountain range"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/1_auswilderung_von_bartgeier.jpg",
+   "caption": "High Pyrenean lake",
+   "move": "out",
+   "sub": "Benasque",
+   "date": "MODERN ERA",
+   "narration": "And unlike meat, bone never spoils. A skeleton on a mountainside dries out and shields itself from bacteria. Wolves, insects, and microbes strip the soft parts in days - and months later, the bearded vulture returns for what's left. Every other scavenger's trash is its pantry. A stomach at pH one does the rest.",
+   "shots": [
+    {
+     "cue": "spoils",
+     "type": "image",
+     "src": "images/ep20261222r642/accipiter_gentilisaap045ca.jpg",
+     "caption": "Vulture egg collection",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Sardinia"
+    },
+    {
+     "cue": "pantry",
+     "type": "image",
+     "src": "images/ep20261222r642/picdumidi.jpg",
+     "caption": "Ansabere lake",
+     "move": "left",
+     "sub": "French Pyrenees"
+    },
+    {
+     "cue": "rest",
+     "type": "image",
+     "src": "images/ep20261222r642/gavarnie_cirque_jpg.jpg",
+     "caption": "Skeleton specialist",
+     "move": "left",
+     "sub": "University of Pisa"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/gypaetus_barbatus_bearded_vu.jpg",
+   "caption": "Rust-orange adult",
+   "move": "left",
+   "sub": "Lesotho",
+   "date": "MODERN ERA",
+   "narration": "Then there's the orange paint. Remember, that rust color isn't in the feathers - it's iron-rich mud, rubbed on deliberately, and it's thought to be cosmetic. The bird even stains its own eggs with it. A bone-eater that wears makeup. But the real question is whether the species can outlast its old enemies.",
+   "shots": [
+    {
+     "cue": "mud",
+     "type": "image",
+     "src": "images/ep20261222r642/20080824_ib_n_de_barrancs.jpg",
+     "caption": "Orange-plumaged adult",
+     "move": "left",
+     "sub": "Mykolayiv"
+    },
+    {
+     "cue": "eggs",
+     "type": "image",
+     "src": "images/ep20261222r642/baretous_piemont_pyreneen.jpg",
+     "caption": "Tinted vulture egg",
+     "move": "left",
+     "sub": "Himalaya"
+    },
+    {
+     "cue": "enemies",
+     "type": "image",
+     "src": "images/ep20261222r642/gavarnie_recti_small_wikimed.jpg",
+     "caption": "Vallée de Baretous",
+     "move": "left",
+     "sub": "Pyrenees night"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Switzerland",
+    "Austria"
+   ],
+   "highlight": [
+    "United Kingdom",
+    "Sweden",
+    "Switzerland"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE WANDERERS RETURN",
+   "date": "MODERN ERA",
+   "narration": "The early signs say yes. One reintroduced Alpine bird, nicknamed Vigo, crossed France in 2020 and turned up over England's Peak District. Sweden logged its first confirmed sighting in 2022. The wanderers are scouting old territory again.",
+   "shots": [
+    {
+     "cue": "vigo",
+     "type": "image",
+     "src": "images/ep20261222r642/bovins_estive_pic_du_midi_os.jpg",
+     "caption": "Reintroduced Alpine birds",
+     "move": "left",
+     "sub": "Bavaria and Wally"
+    },
+    {
+     "cue": "2020",
+     "type": "image",
+     "src": "images/ep20261222r642/gentau_pic_du_midi_ossau.jpg",
+     "caption": "Massif du Sancy",
+     "move": "left",
+     "sub": "Auvergne"
+    },
+    {
+     "cue": "again",
+     "type": "image",
+     "src": "images/ep20261222r642/four_solaire_001.jpg",
+     "caption": "Wild bird in flight",
+     "move": "left",
+     "sub": "Searching for food"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/gypa_te_barbu_mhnt.jpg",
+   "caption": "Bearded vulture",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Catalan Pyrenees",
+   "date": "MODERN ERA",
+   "narration": "So add it all up. This bird eats bones because bone is richer than meat, keeps for months, and has almost no competitors. It paints itself orange with iron-rich mud - a cosmetic coat it even gives its eggs. One bird, two of the strangest habits in the mountains. Not bad for a hawk in vulture's clothing.",
+   "shots": [
+    {
+     "cue": "months",
+     "type": "image",
+     "src": "images/ep20261222r642/gypaetus_barbatus_hemachalan.jpg",
+     "caption": "Cirque de Gavarnie",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Hautes-Pyrénées"
+    },
+    {
+     "cue": "eggs",
+     "type": "image",
+     "src": "images/ep20261222r642/mont_dore_puy_de_sancy17_jpg.jpg",
+     "caption": "Vulture egg",
+     "move": "left",
+     "sub": "Sardinia"
+    },
+    {
+     "cue": "clothing",
+     "type": "image",
+     "src": "images/ep20261222r642/le_mangeur_de_serpents.jpg",
+     "caption": "Global range map",
+     "move": "left",
+     "fit": "contain",
+     "sub": "IUCN 2018"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r642/lac_ansabere01_aspe_4643_201.jpg",
+   "caption": "View of the Pyrenees",
+   "move": "left",
+   "sub": "Toulouse",
+   "date": "MODERN ERA",
+   "narration": "In Iran, people knew this bird long before science did - they called it Homa, a bird straight out of mythology. Which strange animal should Polo map next? Tell me in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "homa",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "Turkey"
+     ],
+     "highlight": [
+      "Iran"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HOME OF THE HOMA"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261222r642/bearded_vulture_catalan_pyre.jpg",
+     "caption": "Pedraforca summit",
+     "move": "left",
+     "sub": "Pyrenees"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261222r642/the_matterhorn_as_seen_from.jpg",
+     "caption": "Pic du Midi Observatory",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Pyrenees"
+    }
+   ]
+  }
+ ]
+}
