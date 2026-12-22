@@ -1,0 +1,893 @@
+{
+ "title": "Gir Ke Sher: Ek Hi Jungle Mein Kaise Bache?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/asiatic_male_lion_in_gir_for.jpg",
+   "caption": "Male in afternoon light",
+   "sub": "Gir Forest",
+   "move": "in",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "उन्नीसवीं सदी के अंत तक, भारत के इस सबसे ताकतवर शिकारी का वजूद सिर्फ एक दर्जन जानवरों पर आटका था। मैं हूँ मीरा, और पोलो हिंदी में आपका स्वागत है—यह कहानी है उस कगार की, जहाँ से वापसी नामुमकिन लग रही थी।",
+   "shots": [
+    {
+     "cue": "शिकारी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/britishmuseumassyrianlionhun.jpg",
+     "caption": "Assyrian lion hunt relief",
+     "sub": "Historical",
+     "move": "left"
+    },
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/lioness_gir_10_jan_2014_ajt.jpg",
+     "caption": "Asiatic lion female",
+     "sub": "Gir National Park",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/shah_jahan_hunting_lions_at.jpg",
+   "caption": "Mughal era lion hunt",
+   "sub": "17th Century",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "कभी ये शेर ग्रीस से लेकर ईरान और मध्य भारत तक खुले घूमते थे। लेकिन फिर ब्रिटिश अधिकारियों और राजाओं के भारी शिकार ने सब बदल दिया। 1857 के विद्रोह के दौरान ही एक ब्रिटिश अफसर ने 300 शेर अकेले मार गिराए थे।",
+   "shots": [
+    {
+     "cue": "ईरान",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/lion_of_babylon.jpg",
+     "caption": "Lion of Babylon",
+     "sub": "Iraq",
+     "move": "in"
+    },
+    {
+     "cue": "दिया।",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/british_indian_empire_1909_i.jpg",
+     "caption": "British Indian Empire map",
+     "sub": "1909",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GIR FOREST REFUGE",
+   "date": "19TH CENTURY",
+   "narration": "नतीजा ये निकला कि सन् 1880 आते-आते पूरे भारत में सिर्फ लगभग 12 शेर बचे। और वे सभी एक ही जगह पर थे—जूनागढ़ रियासत के जंगलों में।",
+   "shots": [
+    {
+     "cue": "बचे।",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/uparkot_fort_of_junagadh.jpg",
+     "caption": "Uparkot Fort",
+     "sub": "Junagadh",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "गिर का अभ्यारण्य",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/map_guj_nat_parks_sanctuary.jpg",
+   "caption": "Gir National Park Sanctuary",
+   "sub": "Gujarat",
+   "move": "in",
+   "date": "20TH CENTURY",
+   "narration": "इन आखिरी बचे शेरों को बचाने का श्रेय जूनागढ़ के नवाब को जाता है जिन्होंने इन्हें अपने निजी शिकारगाह में शरण दी। लेकिन क्या इतने छोटे दायरे से प्रजाति बच सकती थी?",
+   "shots": [
+    {
+     "cue": "शिकारगाह",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/asiatic_lions_mating_in_gir.jpg",
+     "caption": "Mating Lions in Gir",
+     "sub": "Gir Forest",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1965 SANCTUARY",
+   "era": 1965,
+   "realm": "India",
+   "date": "20TH CENTURY",
+   "narration": "साल 1965 में Saurashtra के गिर जंगल के 1,412 वर्ग किलोमीटर इलाके को आधिकारिक तौर पर शेर अभ्यारण्य घोषित कर दिया गया। इसके भीतर इंसानी गतिविधियों पर रोक लगा दी गई, सिवाय स्थानीय मालधारी समुदाय के चरागाह अधिकारों के।",
+   "shots": [
+    {
+     "cue": "इलाके",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/asiatic_lioness_with_around.jpg",
+     "caption": "Lioness with cub",
+     "sub": "Gir",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/asian_lions_feeding_on_kill.jpg",
+   "caption": "Lions feeding on kill",
+   "sub": "Gir Forest",
+   "move": "in",
+   "date": "20TH CENTURY",
+   "narration": "जंगल से मवेशियों के हटने के बाद वहाँ का पर्यावरण तेज़ी से सुधरा। हिरणों और चीतलों की संख्या हजारों में पहुँच गई, जिससे शेरों को भरपूर शिकार मिलने लगा।",
+   "shots": [
+    {
+     "cue": "पर्यावरण",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/lions_gir5_cropped.jpg",
+     "caption": "Gir Forest Landscape",
+     "sub": "Gujarat",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "बढ़ती आबादी का संकट",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "ASIATIC LION POPULATION",
+   "sub": "Count in Gujarat",
+   "items": [
+    {
+     "label": "2010",
+     "value": 411.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "2017",
+     "value": 650.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "2025",
+     "value": 891.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "शेरों की संख्या 2010 में 411 से बढ़कर 2015 में 523 और 2023 तक 674 हो गई। हालिया 2025 के सर्वे में यह संख्या बढ़कर 891 तक पहुँच चुकी है।",
+   "shots": [
+    {
+     "cue": "सर्वे",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/panthera_leo_persica_kachchh.jpg",
+     "caption": "Female Asiatic Lion",
+     "sub": "Kachchh",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RANGE EXPANSION",
+   "date": "PRESENT DAY",
+   "narration": "लेकिन इस कामयाबी के साथ एक नया संकट भी पैदा हो गया। जगह कम पड़ने लगी, और लगभग एक तिहाई शेर अब संरक्षित क्षेत्र से बाहर इंसानी बस्तियों के पास रहने लगे हैं।",
+   "shots": [
+    {
+     "cue": "संकट",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/panthera_leo_persica_tierpar.jpg",
+     "caption": "Asiatic lion in Berlin",
+     "sub": "Captive",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/p_l_leo_p_l_melanochaita_2.jpg",
+   "caption": "Comparison of lions",
+   "sub": "Reference",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "मवेशियों के शिकार पर मुआविजे को लेकर टकराव बढ़े हैं, और कभी-कभी ट्रेन की पटरी पर हादसों में इनकी जान भी जाती है।",
+   "shots": [
+    {
+     "cue": "हादसों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/2019_03_29_12_02_54_ilce_650.jpg",
+     "caption": "Wildlife reserve view",
+     "sub": "Archive",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सुरक्षित भविष्य की तलाश",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RELOCATION SITES",
+   "date": "FUTURE OUTLOOK",
+   "narration": "बायोलॉजिस्ट्स का मानना है कि सभी शेरों का एक ही जगह होना खतरनाक है। कोई बीमारी या महामारी पूरी प्रजाति को एक बार में खत्म कर सकती है।",
+   "shots": [
+    {
+     "cue": "महामारी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/lion_reintron_sites_in_india.jpg",
+     "caption": "Reintroduction sites map",
+     "sub": "India",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/asiatic_male_lion_in_gir_for.jpg",
+   "caption": "Male lion resting",
+   "sub": "Gir",
+   "move": "out",
+   "fit": "contain",
+   "date": "FUTURE OUTLOOK",
+   "narration": "मध्य प्रदेश के पालपुर-कुनो अभ्यारण्य को दूसरा घर बनाने के लिए तैयार किया गया, हालांकि कानूनी और राजनीतिक खींचतान के बीच आज भी असली लड़ाई इन शेरों के भविष्य को सुरक्षित रखने की है।",
+   "shots": [
+    {
+     "cue": "भविष्य",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/asiatic_lioness_with_around.jpg",
+     "caption": "Lioness and cub",
+     "sub": "Gir",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GIR FOREST HOME",
+   "date": "FUTURE OUTLOOK",
+   "narration": "सोचिए ज़रा... जिस प्रजाति के सिर्फ 12 प्राणी बचे थे, वह आज 890 से ज्यादा का सफर तय कर चुकी है। आपको क्या लगता है, क्या शेरों को दूसरे राज्यों में बसाना चाहिए या उन्हें सिर्फ गुजरात तक सीमित रखना चाहिए? नीचे कमेंट्स में बताइए। मैं हूँ मीरा, यह था पोलो हिंदी—रोज़ एक नई कहानी के लिए सब्सक्राइब करें, और अगली मैप पर मिलते हैं!",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/lions_gir5_cropped.jpg",
+     "caption": "Gir landscape",
+     "sub": "Gujarat",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "जेनेटिक रहस्य और भविष्य",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/p_l_leo_p_l_melanochaita_2.jpg",
+   "caption": "Asian and African lions",
+   "sub": "Comparison",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN SCIENCE",
+   "narration": "विज्ञान भी इन शेरों के बारे में एक हैरान करने वाला सच बताता है। अफ्रीकी शेरों के मुकाबले एशियाई शेरों की आनुवंशिक विविधता काफी कम है।",
+   "shots": [
+    {
+     "cue": "करने",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/panthera_leo_persica_tierpar.jpg",
+     "caption": "Captive lion",
+     "sub": "Berlin",
+     "move": "right"
+    },
+    {
+     "cue": "विविधता",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/panthera_leo_persica_kachchh.jpg",
+     "caption": "Kachchh lioness",
+     "sub": "Gujarat",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GENETIC BOTTLENECK",
+   "date": "MODERN SCIENCE",
+   "narration": "यह उस 'फाउंडर इफेक्ट' का नतीजा है जब 20वीं सदी की शुरुआत में पूरी आबादी सिमटकर सिर्फ 12 शेरों पर आ गई थी। सभी आज के शेर उन्हीं के वंशज हैं।",
+   "shots": [
+    {
+     "cue": "नतीजा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/sarnath_capital.jpg",
+     "caption": "Gir male lion",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Gujarat"
+    },
+    {
+     "cue": "वंशज",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/asiatic_lions_mating_in_gir.jpg",
+     "caption": "Lions mating",
+     "sub": "Gir",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/lioness_gir_10_jan_2014_ajt.jpg",
+   "caption": "Belly skin fold detail",
+   "sub": "Gir Park",
+   "move": "in",
+   "date": "MODERN SCIENCE",
+   "narration": "इनकी एक और खास पहचान इनके पेट के नीचे लटकती हुई त्वचा की एक लंबी तय है, जो अफ्रीकी शेरों में आम तौर पर नहीं पाई जाती।",
+   "shots": [
+    {
+     "cue": "पहचान",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/india_british_raj_recuit_lit.jpg",
+     "caption": "Lioness resting",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Gir"
+    },
+    {
+     "cue": "पाई",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/asian_lions_feeding_on_kill.jpg",
+     "caption": "Feeding lions",
+     "sub": "Gir",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/british_raj.jpg",
+   "caption": "Male mane detail",
+   "move": "in",
+   "sub": "Gir Forest",
+   "date": "MODERN SCIENCE",
+   "narration": "नर शेरों की दाढ़ी और अयाल भी अफ्रीकी शेरों से छोटी और कम घनी होती है, जिससे उनके कान हमेशा साफ दिखाई देते हैं।",
+   "shots": [
+    {
+     "cue": "अयाल",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/india_or_british_raj_in_brit.jpg",
+     "caption": "Comparison view",
+     "move": "in",
+     "sub": "Reference"
+    },
+    {
+     "cue": "दिखाई",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/2019_03_29_12_02_54_ilce_650.jpg",
+     "caption": "Reserve view",
+     "sub": "Archive",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/map_guj_nat_parks_sanctuary.jpg",
+   "caption": "Wildlife monitoring",
+   "move": "out",
+   "sub": "Archive",
+   "date": "MODERN SCIENCE",
+   "narration": "साल 2018 में कैनाइन डिस्टेंपर वायरस की वजह से तंजानिया के सेरेंगुटी में कई शेर मारे गए थे, और वही खतरा गिर के शेरों पर भी मंडराया जब 25 शेर अचानक मृत मिले।",
+   "shots": [
+    {
+     "cue": "वायरस",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/lion_reintron_sites_in_india.jpg",
+     "caption": "Reintroduction map",
+     "sub": "India",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "मंडराया",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/britishmuseumassyrianlionhun.jpg",
+     "caption": "Sanctuary map",
+     "move": "out",
+     "sub": "Gujarat"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KUNO VS GIR DEBATE",
+   "date": "MODERN SCIENCE",
+   "narration": "यही वजह है कि सुप्रीम कोर्ट के आदेश के बावजूद शेरों को मध्य प्रदेश के कुनो पालपुर भेजने पर आज भी राज्य सरकारों के बीच खींचतान जारी है।",
+   "shots": [
+    {
+     "cue": "आदेश",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/shah_jahan_hunting_lions_at.jpg",
+     "caption": "Kuno site map",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Madhya Pradesh"
+    },
+    {
+     "cue": "खींचतान",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/sarnath_capital.jpg",
+     "caption": "Male lion",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Gir"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/lion_of_babylon.jpg",
+   "caption": "Lioness and cub",
+   "move": "out",
+   "sub": "Gir National Park",
+   "date": "MODERN SCIENCE",
+   "narration": "क्या एक ही जगह पर इन सबको रखना सही है या इन्हें दूसरे राज्यों में बसाना जरूरी है? अपने विचार कमेंट्स में ज़रूर लिखिए।",
+   "shots": [
+    {
+     "cue": "रखना",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/british_indian_empire_1909_i.jpg",
+     "caption": "Gir landscape",
+     "move": "out",
+     "sub": "Gujarat"
+    },
+    {
+     "cue": "विचार",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/india_british_raj_recuit_lit.jpg",
+     "caption": "Mating lions",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Gir"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI",
+   "date": "MODERN SCIENCE",
+   "narration": "मैं हूँ मीरा, यह था पोलो हिंदी। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/british_raj.jpg",
+     "caption": "Final male lion",
+     "move": "out",
+     "sub": "Gir"
+    },
+    {
+     "cue": "हिंदी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/india_or_british_raj_in_brit.jpg",
+     "caption": "Lioness in Gir",
+     "move": "out",
+     "sub": "Gujarat"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सांस्कृतिक प्रतीक और इतिहास",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/uparkot_fort_of_junagadh.jpg",
+   "caption": "Ancient lion depiction",
+   "move": "out",
+   "sub": "Bhimbetka",
+   "date": "ANCIENT ROOTS",
+   "narration": "भारतीय संस्कृति में शेर सिर्फ एक जानवर नहीं, बल्कि ताकत और सत्ता का सबसे बड़ा प्रतीक रहा है। मध्य प्रदेश के भीमबेटका रॉक शेल्टर में इसके कम से कम 30,000 साल पुराने शैलचित्र मिलते हैं।",
+   "shots": [
+    {
+     "cue": "प्रतीक",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/map_guj_nat_parks_sanctuary.jpg",
+     "caption": "Sarnath Lion Capital",
+     "move": "left",
+     "sub": "250 BCE"
+    },
+    {
+     "cue": "शैलचित्र",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/panthera_leo_persica_kachchh.jpg",
+     "caption": "Asiatic male lion",
+     "move": "left",
+     "sub": "Gir Forest"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/britishmuseumassyrianlionhun.jpg",
+   "caption": "Lion Capital of Ashoka",
+   "move": "left",
+   "sub": "Sarnath",
+   "date": "ANCIENT ROOTS",
+   "narration": "सम्राट अशोक द्वारा सारनाथ में स्थापित किया गया सिंह स्तंभ आज हमारे देश का राजकीय प्रतीक है। इस स्तंभ के चार शेर आज भी भारत की ताकत और सुरक्षा की गवाही देते हैं।",
+   "shots": [
+    {
+     "cue": "स्तंभ",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/shah_jahan_hunting_lions_at.jpg",
+     "caption": "Uparkot Fort",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Junagadh"
+    },
+    {
+     "cue": "गवाही",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/lion_reintron_sites_in_india.jpg",
+     "caption": "Gir lioness",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Gujarat"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Sri Lanka"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SIMHALA REGION",
+   "date": "ANCIENT ROOTS",
+   "narration": "यहाँ तक कि संस्कृत में शेर को 'सिंह' कहा जाता है, जो हिन्दू कैलेंडर के बारह महीनों में से एक का नाम भी है। राशिचक्र की 'सिंह' राशि भी इसी ताकतवर जानवर के नाम पर है।",
+   "shots": [
+    {
+     "cue": "महीनों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/panthera_leo_persica_tierpar.jpg",
+     "caption": "Lions in Gir",
+     "move": "left",
+     "sub": "Gujarat"
+    },
+    {
+     "cue": "राशि",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/sarnath_capital.jpg",
+     "caption": "Kachchh lioness",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Gujarat"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/lioness_gir_10_jan_2014_ajt.jpg",
+   "caption": "Lion motif sculpture",
+   "move": "left",
+   "sub": "Ancient Art",
+   "date": "ANCIENT ROOTS",
+   "narration": "श्रीलंका का नाम भी इसी से जुड़ा है—'सिंहलद्विप' यानी शेरों का द्वीप। देश के राष्ट्रीय ध्वज और प्रतीक पर भी सुनहरे शेर की आकृति दर्ज है जो तलवार पकड़े हुए है।",
+   "shots": [
+    {
+     "cue": "द्वीप",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/lion_of_babylon.jpg",
+     "caption": "Lion comparison",
+     "move": "left",
+     "sub": "Reference"
+    },
+    {
+     "cue": "तलवार",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/asiatic_lions_mating_in_gir.jpg",
+     "caption": "Feeding lions",
+     "move": "left",
+     "sub": "Gir"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Singapore"
+   ],
+   "highlight": [
+    "Singapore"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SINGAPORE ORIGIN",
+   "date": "ANCIENT ROOTS",
+   "narration": "सिंगापुर का नाम भी मलय और संस्कृत के शब्दों से मिलकर बना है, जिसका अर्थ है 'सिंहों का शहर'। प्राचीन वास्तुकला से लेकर आधुनिक राष्ट्रीय प्रतीकों तक, शेर की छाप हर तरफ है।",
+   "shots": [
+    {
+     "cue": "शहर",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/asiatic_male_lion_in_gir_for.jpg",
+     "caption": "Lioness with cub",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Gir"
+    },
+    {
+     "cue": "छाप",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/2019_03_29_12_02_54_ilce_650.jpg",
+     "caption": "Gir landscape",
+     "move": "left",
+     "sub": "Gujarat"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "प्राकृतिक संघर्ष और अस्तित्व",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GIR EXPANSION",
+   "date": "ECOLOGICAL REALITY",
+   "narration": "लेकिन इतिहास के पन्नों से निकलकर यह जानवर आज एक अलग ही हकीकत का सामना कर रहा है। जब शेरों की आबादी बढ़ी, तो उनका दायरा भी गिर के जंगलों से बाहर फैल गया।",
+   "shots": [
+    {
+     "cue": "हकीकत",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/p_l_leo_p_l_melanochaita_2.jpg",
+     "caption": "Sanctuary map",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Gujarat"
+    },
+    {
+     "cue": "दायरा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/asian_lions_feeding_on_kill.jpg",
+     "caption": "Captive Asiatic lion",
+     "move": "left",
+     "sub": "Berlin"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/asiatic_lioness_with_around.jpg",
+   "caption": "Wildlife monitoring",
+   "move": "left",
+   "sub": "Archive",
+   "date": "ECOLOGICAL REALITY",
+   "narration": "आज लगभग एक तिहाई शेर संरक्षित क्षेत्र से बाहर अमरेली और भावनगर जैसे जिलों में इंसानों के पास रह रहे हैं। वे रात के वक्त खेतों और बस्तियों का रुख करते हैं।",
+   "shots": [
+    {
+     "cue": "जिलों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/lions_gir5_cropped.jpg",
+     "caption": "Male lion in light",
+     "move": "left",
+     "sub": "Gir"
+    },
+    {
+     "cue": "बस्तियों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/british_indian_empire_1909_i.jpg",
+     "caption": "Lioness near villages",
+     "move": "left",
+     "sub": "Gujarat"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/india_british_raj_recuit_lit.jpg",
+   "caption": "Reintroduction map",
+   "move": "left",
+   "fit": "contain",
+   "sub": "India",
+   "date": "ECOLOGICAL REALITY",
+   "narration": "गाँव वाले अपने मवेशियों को बचाने के लिए कड़े कदम उठाते हैं, और कई बार बिजली के तारों से टकराव या रेल की पटरियों पर हादसों में शेरों की जान चली जाती है।",
+   "shots": [
+    {
+     "cue": "कदम",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/british_raj.jpg",
+     "caption": "Lion feeding",
+     "move": "left",
+     "sub": "Gir"
+    },
+    {
+     "cue": "हादसों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/india_or_british_raj_in_brit.jpg",
+     "caption": "Lioness and cub",
+     "move": "left",
+     "sub": "Gir"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r665/uparkot_fort_of_junagadh.jpg",
+   "caption": "Mating lions in Gir",
+   "move": "left",
+   "sub": "Gujarat",
+   "date": "ECOLOGICAL REALITY",
+   "narration": "इसके बावजूद, भारत के इन आखिरी शेरों ने साबित कर दिया है कि अगर इच्छाशक्ति हो, तो विनाश के कगार पर खड़ी प्रजाति को भी वापस लाया जा सकता है।",
+   "shots": [
+    {
+     "cue": "इच्छाशक्ति",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/map_guj_nat_parks_sanctuary.jpg",
+     "caption": "Kachchh lion",
+     "move": "right",
+     "sub": "Gujarat"
+    },
+    {
+     "cue": "प्रजाति",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/panthera_leo_persica_kachchh.jpg",
+     "caption": "Strong male lion",
+     "move": "right",
+     "sub": "Gir"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GIR FOREST HOME",
+   "date": "ECOLOGICAL REALITY",
+   "narration": "सोचिए ज़रा... जिन 12 शेरों से कहानी शुरू हुई थी, उनकी संख्या आज लगभग 891 तक पहुँच चुकी है। क्या आपको लगता है कि भविष्य में इन्हें दूसरे राज्यों में बसाना सुरक्षित होगा? नीचे कमेंट्स में ज़रूर बताइए। मैं हूँ मीरा, यह था पोलो हिंदी। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/britishmuseumassyrianlionhun.jpg",
+     "caption": "Gir landscape",
+     "move": "right",
+     "sub": "Gujarat"
+    },
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r665/shah_jahan_hunting_lions_at.jpg",
+     "caption": "Final male lion",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Gir"
+    }
+   ]
+  }
+ ]
+}

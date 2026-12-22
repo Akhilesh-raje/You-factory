@@ -1,0 +1,38 @@
+{
+ "title": "इंसानी बस्तियों / जंगल से बाहर निकले",
+ "shortTitle": [
+  "इंसानी बस्तियों",
+  "जंगल से बाहर निकले"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "गिर के शेरों की आबादी इतनी बढ़ गई है कि अब लगभग एक तिहाई शेर संरक्षित जंगल से बाहर इंसानी बस्तियों के पास रहने लगे हैं।",
+   "type": "photo",
+   "src": "images/bharat-ep20261222r665/2019_03_29_12_02_54_ilce_650.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261222r665/panthera_leo_persica_kachchh.jpg",
+   "caption": "Lion in Kachchh",
+   "sub": "Gujarat",
+   "move": "left",
+   "narration": "अमरेली और भावनगर तक फैले इन इलाकों में शेर तटीय इलाकों और गाँवों के पास घूमते हुए देखे जाते हैं।",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Human-Wildlife Conflict",
+   "narration": "क्या शेरों का इंसानी इलाकों में पहुँचना एक खतरा है? पूरी और सच्ची कहानी के लिए Polo Hindi का पूरा वीडियो देखें!",
+   "shots": [],
+   "bg": "images/bharat-ep20261222r665/india_or_british_raj_in_brit.jpg"
+  }
+ ]
+}
