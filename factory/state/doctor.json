@@ -1,13 +1,5 @@
 [
  {
-  "run": "50588126753",
-  "date": "2026-12-20 06:07",
-  "step": "7 Archive to Google Drive (one folder per video) and prune",
-  "kind": "transient",
-  "summary": "The Google Drive archive script encountered a temporary network or API timeout while attempting to upload and prune the generated files for episode bharat-ep20261219r268.",
-  "action": "already a retry - waiting for the next scheduled run"
- },
- {
   "run": "50589705198",
   "date": "2026-12-20 06:24",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The factory burned through its free daily AI allowance: every live Gemini model returned 429 'quota exceeded' (the free-tier per-day limit), and the OpenRouter free backups were all rate-limited at the same moment, so there was no model left to pick a topic. It should recover on its own when the daily quota resets; separately, the fallback list contains dead weight worth cleaning up (two retired Gemini models 404, and the 'toolcall' model can never answer a plain prompt).",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50979446920",
+  "date": "2026-12-22 05:30",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
  }
 ]
