@@ -1,13 +1,5 @@
 [
  {
-  "run": "50586984775",
-  "date": "2026-12-20 05:52",
-  "step": "7 Archive to Google Drive (one folder per video) and prune",
-  "kind": "transient",
-  "summary": "The archive step encountered a temporary network timeout or API glitch while uploading to Google Drive. A re-run of the workflow should complete successfully.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50588126753",
   "date": "2026-12-20 06:07",
   "step": "7 Archive to Google Drive (one folder per video) and prune",
@@ -792,11 +784,19 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "50977829090",
-  "date": "2026-12-22 05:21",
+  "run": "50977434187",
+  "date": "2026-12-22 05:17",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50978812246",
+  "date": "2026-12-22 05:25",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "The factory burned through its free daily AI allowance: every live Gemini model returned 429 'quota exceeded' (the free-tier per-day limit), and the OpenRouter free backups were all rate-limited at the same moment, so there was no model left to pick a topic. It should recover on its own when the daily quota resets; separately, the fallback list contains dead weight worth cleaning up (two retired Gemini models 404, and the 'toolcall' model can never answer a plain prompt).",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
