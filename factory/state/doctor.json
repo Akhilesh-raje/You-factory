@@ -1,13 +1,5 @@
 [
  {
-  "run": "50750920433",
-  "date": "2026-12-21 07:49",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step experienced a temporary network or API timeout while transmitting video segments, resulting in an exit code 1 which also interrupted the Google Drive archiving step.",
-  "action": "already a retry - waiting for the next scheduled run"
- },
- {
   "run": "50762440604",
   "date": "2026-12-21 09:04",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube API returned an 'uploadLimitExceeded' error because the channel has exceeded its daily video upload quota.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51107451642",
+  "date": "2026-12-22 17:13",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow step failed due to temporary HTTP 503 service unavailable errors, rate limits (HTTP 429) from free LLM and OpenRouter providers, and a Wikimedia Commons search timeout. These external API hiccups caused downstream JSON parsing and token failures.",
+  "action": "re-ran the factory once"
  }
 ]
