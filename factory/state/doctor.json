@@ -1,13 +1,5 @@
 [
  {
-  "run": "50505529700",
-  "date": "2026-12-19 15:47",
-  "step": "7 Archive to Google Drive (one folder per video) and prune",
-  "kind": "needs_user",
-  "summary": "The Google Drive archival failed, likely because the Google Drive API is not enabled, the folder ID is missing in the channel configuration, or the OAuth token lacks the required permissions for Drive access.",
-  "action": "opened an issue for you"
- },
- {
   "run": "50515711359",
   "date": "2026-12-19 17:25",
   "step": "6 Upload to YouTube",
@@ -795,6 +787,14 @@
   "run": "50950847571",
   "date": "2026-12-22 02:20",
   "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50946732237",
+  "date": "2026-12-22 02:29",
+  "step": "2 Research, write, fact-check, quality gate",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
