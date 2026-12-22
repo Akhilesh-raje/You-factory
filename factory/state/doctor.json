@@ -792,11 +792,11 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "51002979038",
-  "date": "2026-12-22 08:01",
-  "step": "2 Research, write, fact-check, quality gate",
+  "run": "51004412392",
+  "date": "2026-12-22 08:02",
+  "step": "1 Find topic",
   "kind": "quota",
-  "summary": "The daily free usage limits for all configured AI models (Gemini and OpenRouter) have been exhausted. The system cannot generate the script until the quotas reset or additional API capacity is added.",
+  "summary": "The automated system has exhausted the daily free usage limits for all configured AI models (Gemini and OpenRouter). The workflow cannot proceed until these quotas reset or additional API keys are provided.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
