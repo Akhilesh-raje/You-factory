@@ -796,7 +796,7 @@
   "date": "2026-12-22 19:40",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload step failed mid-execution due to a temporary network or API glitch while publishing the long-form video and shorts.",
+  "summary": "The YouTube upload step failed due to a temporary network or API glitch while attempting to upload the long-form video and its associated shorts, which can be resolved by re-running the workflow.",
   "action": "re-ran the factory once"
  }
 ]
