@@ -1,13 +1,5 @@
 [
  {
-  "run": "50660158109",
-  "date": "2026-12-20 18:14",
-  "step": "6 Upload to YouTube",
-  "kind": "needs_user",
-  "summary": "Google and YouTube OAuth credentials have expired or been revoked, causing both the YouTube upload and Google Drive archiving steps to fail.",
-  "action": "opened an issue for you"
- },
- {
   "run": "50661588223",
   "date": "2026-12-20 18:24",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50991996096",
+  "date": "2026-12-22 06:47",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "Every free AI writing model the factory tried was out of quota or rate-limited at the same time: Google Gemini's free daily limit is used up (HTTP 429 \"You exceeded your current quota\" on three models) and OpenRouter's free models are temporarily rate-limited upstream (429). Two old Gemini model names are discontinued (404) and one model was called without its required tools array (400), but those didn't cause the failure — the run died because all free fallbacks were unavailable at once, which is a rate-limit problem, not a code mistake.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
