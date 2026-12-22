@@ -1,0 +1,731 @@
+{
+ "title": "Siberian Permafrost: Barf Pighalne Par Zameen Se Kya Nikla?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/choris_tschuktschen.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "साइबेरिया की इस अनंत बर्फ के नीचे एक ऐसी दुनिया दबी है, जो हज़ारों सालों से वैसी की वैसी ही है। मैं हूँ मीरा, और आज हम बात करेंगे उस ज़मीन की जो अब पिघल रही है।",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/kem_004.jpg",
+     "caption": "Siberian landscape",
+     "sub": "Siberia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/digging_in_permafrost.jpg",
+   "caption": "Digging in permafrost",
+   "sub": "Arctic region",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "इसे परफ़्रॉस्ट कहते हैं। यानी ऐसी ज़मीन या मिट्टी जो लगातार दो साल या उससे ज़्यादा समय तक 0 डिग्री सेल्सियस से नीचे जमी रहती है।",
+   "shots": [
+    {
+     "cue": "डिग्री",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/permafrost_pattern.jpg",
+     "caption": "Permafrost crack pattern",
+     "sub": "High Arctic",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/ice_wedge_hg.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "सोचिए ज़रा... कुछ परफ़्रॉस्ट तो करीब 700,000 साल से लगातार जमे हुए हैं। इनकी गहराई सतह से डेढ़ हज़ार मीटर नीचे तक जाती है!",
+   "shots": [
+    {
+     "cue": "गहराई",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/permafrost_stone_rings_hg.jpg",
+     "caption": "Stone rings of permafrost",
+     "sub": "Svalbard",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "आइस एज के अवशेष",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/beaufort_permafrost2_jpg.jpg",
+   "caption": "Thawing Arctic permafrost",
+   "sub": "Arctic Ocean",
+   "move": "out",
+   "date": "ICE AGE",
+   "narration": "लेकिन अब ग्लोबल वार्मिंग की वजह से यह प्राचीन ज़मीन पिघल रही है। और जैसे-जैसे बर्फ हटती है, आइस एज के अनमोल राज़ बाहर आने लगते हैं।",
+   "shots": [
+    {
+     "cue": "ग्लोबल",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/climate_change_icon.jpg",
+     "caption": "Climate change concept",
+     "sub": "Global",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/mammuthus_primigenius.jpg",
+   "caption": "Woolly mammoth illustration",
+   "sub": "Pleistocene",
+   "move": "in",
+   "old": true,
+   "date": "ICE AGE",
+   "narration": "वैज्ञानिकों को यहाँ ऐसे जीव मिले हैं जो हज़ारों साल पहले विलुप्त हो चुके थे। ऊनी मैमथ, यानी वूली मैमथ के कंकाल और उनके शरीर के हिस्से बिल्कुल सुरक्षित मिले हैं।",
+   "shots": [
+    {
+     "cue": "मैमथ",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/200805231215_wollhaarmammut.jpg",
+     "caption": "Mammoth skull",
+     "sub": "North Sea",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/carved_19th_century_eskimo_m.jpg",
+   "caption": "Carved mammoth tusk",
+   "sub": "Yukon",
+   "move": "out",
+   "date": "ICE AGE",
+   "narration": "इनकी खाल, बाल और यहाँ तक कि पेट का खाना भी वैसा ही बचा मिला है जैसा हज़ारों साल पहले था। यह इतिहास की एक खुली हुई किताब जैसा है।",
+   "shots": [
+    {
+     "cue": "इतिहास",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/cuvier_elephant_jaw.jpg",
+     "caption": "Fossil jaw comparison",
+     "sub": "Historical",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ज़मीन के नीचे का खतरा",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/permafrost_soil_flow_hg.jpg",
+   "caption": "Solifluction on permafrost",
+   "sub": "Svalbard",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "पर यह सिर्फ पुरानी हड्डियों के मिलने की कहानी नहीं है। इसमें एक बहुत बड़ा खतरा भी छिपा है। ज़मीन के पिघलने से उसका ढांचा कमजोर हो जाता है।",
+   "shots": [
+    {
+     "cue": "खतरा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/permafrost_revealed_by_coast.jpg",
+     "caption": "Coastal erosion",
+     "sub": "Arctic Plain",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/kuznetsk_alatau_3.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "रूस के बड़े शहर जैसे याकुत्स्क और नोरिल्स्क इसी परफ़्रॉस्ट पर बने हैं। जब ज़मीन पिघलती है, तो इमारतें और सड़कें धंसने लगती हैं।",
+   "shots": [
+    {
+     "cue": "हैं।",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/khabarovsk_transfiguration_c.jpg",
+     "caption": "Russian cityscape",
+     "sub": "Khabarovsk",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/storflaket_jpg.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "अनुमान है कि इस सदी के मध्य तक, ऐसी सत्तर प्रतिशत बुनियादी संरचनाएँ खतरे में आ सकती हैं। और इस पर अरबों डॉलर का खर्च आ सकता है।",
+   "shots": [
+    {
+     "cue": "सदी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/hjort_2018_permafrost_infras.jpg",
+     "caption": "Infrastructure risk analysis",
+     "sub": "Research",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "कार्बन का बम",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/peat_plateau_complex.jpg",
+   "caption": "Peat plateau complex",
+   "sub": "Northwest Territories",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "इससे भी बड़ा डर कार्बन का है। हज़ारों सालों से इस जमी हुई मिट्टी में मृत पौधे और जीव दबे हुए थे, जो पूरी तरह सड़ नहीं पाए थे।",
+   "shots": [
+    {
+     "cue": "कार्बन",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/storflaket_jpg.jpg",
+     "caption": "Permafrost peatbog border",
+     "sub": "Sweden",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/permafrost_thaw_ponds_in_hud.jpg",
+   "caption": "Permafrost thaw ponds",
+   "sub": "Hudson Bay",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "अब जब ज़मीन पिघल रही है, तो बैक्टीरिया सक्रिय हो रहे हैं। वे इस मलबे को सड़ा रहे हैं, जिससे भारी मात्रा में कार्बन डाइऑक्साइड और मीथेन गैस निकल रही है।",
+   "shots": [
+    {
+     "cue": "मीथेन",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/schuur_2022_permafrost_carbo.jpg",
+     "caption": "Permafrost carbon literature",
+     "sub": "Study",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/polygons_in_padjelanta.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "सोचिए, उत्तरी ध्रुव के इन इलाकों में लगभग चौदह सौ से सोलह सौ बिलियन टन कार्बन छिपा है। यह इंसानी इतिहास के कुल उत्सर्जन से कई गुना ज़्यादा है।",
+   "shots": [
+    {
+     "cue": "उत्सर्जन",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/schuur_2022_century_scale_pe.jpg",
+     "caption": "Century scale carbon scenarios",
+     "sub": "Research",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "आगे क्या होगा?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/langer_2023_thawed_pollution.jpg",
+   "caption": "Thawed pollution study",
+   "sub": "Arctic research",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "क्या ज़मीन के पिघलने से कोई प्राचीन वायरस भी वापस आ सकता है? वैज्ञानिकों का मानना है कि इसका खतरा कम है, लेकिन प्रदूषण और पारा ज़रूर फैल रहा है।",
+   "shots": [
+    {
+     "cue": "वायरस",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/langer_2023_alaska_distribut.jpg",
+     "caption": "Alaska distribution map",
+     "sub": "Research",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/massive_ice_retrogressive_th.jpg",
+   "caption": "Massive ground ice cliff",
+   "sub": "Siberia",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "हज़ारों साइट्स ऐसी हैं जहाँ पुराना कचरा और प्राकृतिक पारे के भंडार दबे हैं। बर्फ पिघलने से यह सब पर्यावरण में घुल रहा है।",
+   "shots": [
+    {
+     "cue": "पर्यावरण",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/permafrost_in_herschel_islan.jpg",
+     "caption": "Thawing permafrost",
+     "sub": "Herschel Island",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/pict4417sykhus_jpg.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "साइबेरिया की बर्फ सिर्फ एक मौसम का हिस्सा नहीं, बल्कि हमारे ग्रह के इतिहास की तिजोरी है। और अब वह तिजोरी खुल रही है। मैं हूँ मीरा, पोल हिंदी पर। बताइए, आपको क्या लगता है, इस बर्फ के पिघलने से हमारे भविष्य पर क्या असर पड़ेगा? नीचे कमेंट्स में लिखिए। चैनल को सब्सक्राइब करें, और मिलते हैं अगले नज़ारे में।",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/kuysumy_mountains_and_torgas.jpg",
+     "caption": "Siberian mountains",
+     "sub": "Siberia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ज़मीन के नीचे का इतिहास",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/ice_wedge_hg.jpg",
+   "caption": "Ice wedge in Svalbard",
+   "sub": "Arctic",
+   "move": "out",
+   "date": "ICE AGE",
+   "narration": "लेकिन रुकिए... यह कहानी सिर्फ आज के मौसम या भविष्य के खतरों पर खत्म नहीं होती। जब हम परफ़्रॉस्ट के इतिहास में और गहराई तक उतरते हैं, तो हमें पता चलता है कि यह ज़मीन सिर्फ मिट्टी नहीं, बल्कि हज़ारों सालों के मौसम के बदलावों का एक जीवंत रिकॉर्ड है।",
+   "shots": [
+    {
+     "cue": "इतिहास",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/kuznetsk_alatau_3.jpg",
+     "caption": "Siberian landscape sunset",
+     "sub": "Siberia",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Russia",
+    "Canada"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANCIENT PERMAFROST EXTENT",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "ICE AGE",
+   "narration": "लाखों साल पहले जब आइस एज अपनी चरम सीमा पर थी, तब यह जमी हुई दुनिया आज के मुकाबले बहुत बड़े इलाके में फैली हुई थी। यूरोप के बड़े हिस्से से लेकर एशिया और उत्तरी अमेरिका तक, हर तरफ बर्फ और परफ़्रॉस्ट का साम्राज्य था।",
+   "shots": [
+    {
+     "cue": "साम्राज्य",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/sayedi_2020_post_lgm_permafr.jpg",
+     "caption": "Post LGM permafrost evolution",
+     "sub": "Research",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/coulombe_2019_ground_ice_dia.jpg",
+   "caption": "Ground ice diagram",
+   "sub": "Geology",
+   "move": "out",
+   "fit": "contain",
+   "date": "ICE AGE",
+   "narration": "वैज्ञानिक आज भी बोरहोल यानी ज़मीन में गहरे छेद करके तापमान मापते हैं। इससे उन्हें पता चलता है कि प्लीस्टोसीन युग के दौरान गहराई में बनी ठंडक आज भी हफ्तों या सदियों पुरानी परतों में सुरक्षित है।",
+   "shots": [
+    {
+     "cue": "तापमान",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/k_e_vonbaer_1840_03.jpg",
+     "caption": "Von Baer permafrost limit",
+     "sub": "Historical map",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/permafrost_stone_rings_hg.jpg",
+   "caption": "Stone rings of permafrost",
+   "sub": "Svalbard",
+   "move": "in",
+   "date": "ICE AGE",
+   "narration": "और यह सिर्फ सूखी मिट्टी नहीं है। इस परफ़्रॉस्ट के भीतर पानी की विशाल परतें भी जमी हुई हैं। जब बर्फ और मिट्टी का अनुपात बदलता है, तो ज़मीन के अंदर अजीबोगरीब आकृतियाँ बनने लगती हैं।",
+   "shots": [
+    {
+     "cue": "आकृतियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/polygons_in_padjelanta.jpg",
+     "caption": "Patterned ground polygons",
+     "sub": "Sweden",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "बर्फ के पिघलने का सच",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/beaufort_permafrost2_jpg.jpg",
+   "caption": "Coastal erosion on Beaufort Sea",
+   "sub": "Arctic Ocean",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "तो क्या इस पूरी बर्फ के पिघलने से हमारी दुनिया पूरी तरह बदल जाएगी? सच्चाई यह है कि यह बदलाव बहुत तेज़ी से हो रहा है और इसके असर से बचना नामुमकिन सा लगता है।",
+   "shots": [
+    {
+     "cue": "सच्चाई",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/permafrost_in_herschel_islan.jpg",
+     "caption": "Thawing on Herschel Island",
+     "sub": "Arctic",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/kamchatka_brown_bear_near_dv.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "जैसे-जैसे तापमान बढ़ता है, एक्टिव लेयर मोटी होती जाती है। आर्कटिक के कुछ हिस्सों में यह परत पिछले कुछ दशकों में कई सेंटीमीटर गहरी हो चुकी है, जिससे पूरा इकोसिस्टम हिल गया है।",
+   "shots": [
+    {
+     "cue": "परत",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/map_siberian_route_english.jpg",
+     "caption": "Peatbog border thawing",
+     "move": "in",
+     "sub": "Sweden"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/injection_ice_in_a_pingo.jpg",
+   "caption": "Injection ice in a pingo",
+   "sub": "Mackenzie Delta",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "यहाँ तक कि सुदूर इलाकों में बने पाल्सा और पिंगो जैसी बर्फ की पहाड़ियां भी पिघलकर ढह रही हैं। ज़मीन के नीचे छिपा पानी बह जाता है और पीछे छूट जाता है दलदल और धंसी हुई मिट्टी का एक वीरान मंज़र।",
+   "shots": [
+    {
+     "cue": "पहाड़ियां",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/peat_plateau_complex.jpg",
+     "caption": "Peat plateau complex",
+     "sub": "Northwest Territories",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/kamchatka_volcano_koryaksky.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "यही इस पूरी कहानी का सबसे बड़ा सवाल है। क्या हम इस अनमोल और खतरनाक ज़मीन को संभाल पाएंगे? नीचे कमेंट्स में जरूर बताइए कि आपको क्या लगता है। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "सवाल",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/camel1111111_01.jpg",
+     "caption": "Volcano Koryaksky",
+     "move": "in",
+     "sub": "Kamchatka"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "जीवों का नया संसार",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/kamchatka_brown_bear_near_dv.jpg",
+   "caption": "Brown bear in Siberia",
+   "sub": "Kamchatka",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "लेकिन क्या आपने सोचा है कि इस जमी हुई मिट्टी के भीतर केवल मृत अवशेष ही हैं? असल में, परफ़्रॉस्ट के भीतर एक पूरा सूक्ष्म संसार सक्रिय रहता है।",
+   "shots": [
+    {
+     "cue": "संसार",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/camel1111111_01.jpg",
+     "caption": "Bactrian camel in Altai",
+     "sub": "Altai",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/schuur_2022_permafrost_carbo.jpg",
+   "caption": "Permafrost research data",
+   "sub": "Science",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "वैज्ञानिकों ने जब प्राचीन नमूनों की डीएनए जाँच की, तो उन्हें बैक्टीरिया और फंगस की ऐसी प्रजातियाँ मिलीं जो हज़ारों सालों से बिना किसी हलचल के सो रही थीं।",
+   "shots": [
+    {
+     "cue": "जाँच",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/langer_2023_alaska_distribut.jpg",
+     "caption": "Alaska distribution map",
+     "sub": "Research",
+     "move": "out"
+    },
+    {
+     "cue": "प्रजातियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/langer_2023_thawed_pollution.jpg",
+     "caption": "Thawed pollution study",
+     "sub": "Arctic",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "समय का चक्र",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/ran_2022_qtp_permafrost_dama.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "इन सूक्ष्म जीवों में बेहद कम तापमान में जीने की खास क्षमता होती है। ये ऑक्सीजन के बिना भी जीवित रह सकते हैं और सुप्त अवस्था में समय बिताते हैं।",
+   "shots": [
+    {
+     "cue": "क्षमता",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/permafrost_revealed_by_coast.jpg",
+     "caption": "Coastal permafrost layer",
+     "sub": "Arctic",
+     "move": "left"
+    },
+    {
+     "cue": "जीवित",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/massive_ice_retrogressive_th.jpg",
+     "caption": "Massive ground ice cliff",
+     "sub": "Siberia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/climate_change_icon.jpg",
+   "caption": "Climate change feedback",
+   "sub": "Global",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "लेकिन जैसे ही बर्फ पिघलती है और तापमान बढ़ता है, यह सोया हुआ जीवन अचानक जाग जाता है। और फिर शुरू होता है कार्बन चक्र का वह खतरनाक खेल जो पूरी दुनिया को प्रभावित करता है।",
+   "shots": [
+    {
+     "cue": "बर्फ",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/topographic30deg_n30e120.jpg",
+     "caption": "Thawing Arctic coast",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Arctic Ocean"
+    },
+    {
+     "cue": "चक्र",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/schuur_2022_century_scale_pe.jpg",
+     "caption": "Carbon emission scenarios",
+     "sub": "Research",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "भविष्य की चेतावनी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Russia"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL WARMING LIMITS",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "MODERN ERA",
+   "narration": "तो क्या इस बढ़ते खतरे को रोकने का कोई उपाय बाकी है? वैज्ञानिकों का कहना है कि ग्लोबल वार्मिंग को सीमित करना ही एकमात्र रास्ता है।",
+   "shots": [
+    {
+     "cue": "उपाय",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/hjort_2018_permafrost_infras.jpg",
+     "caption": "Infrastructure risk map",
+     "sub": "Research",
+     "move": "right"
+    },
+    {
+     "cue": "रास्ता",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/pict4417sykhus_jpg.jpg",
+     "caption": "Building on piles",
+     "sub": "Svalbard",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/kuysumy_mountains_and_torgas.jpg",
+   "caption": "Siberian mountains view",
+   "sub": "Siberia",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "यदि हम तापमान को तय सीमा से नीचे रख पाएँ, तो परफ़्रॉस्ट का एक बड़ा हिस्सा बचाया जा सकता है। वरना ज़मीन के नीचे दबी यह प्राचीन ठंडक हमेशा के लिए गायब हो जाएगी।",
+   "shots": [
+    {
+     "cue": "सीमा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/kem_004.jpg",
+     "caption": "Siberian wilderness",
+     "sub": "Siberia",
+     "move": "out"
+    },
+    {
+     "cue": "गायब",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/digging_in_permafrost.jpg",
+     "caption": "Digging frozen soil",
+     "sub": "Arctic",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "हमारी अनकही कहानी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/kamchatka_volcano_koryaksky.jpg",
+   "caption": "Volcano Koryaksky view",
+   "sub": "Kamchatka",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "साइबेरिया की यह जमी हुई ज़मीन सिर्फ भूगोल का एक साधारण हिस्सा नहीं है। यह हमारे ग्रह के अतीत का आईना और भविष्य की चेतावनी दोनों है।",
+   "shots": [
+    {
+     "cue": "आईना",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/panthera_tigris_altaica_13_b.jpg",
+     "caption": "Siberian sunset landscape",
+     "move": "in",
+     "sub": "Siberia"
+    },
+    {
+     "cue": "चेतावनी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/permafrost_pattern.jpg",
+     "caption": "Permafrost crack pattern",
+     "sub": "High Arctic",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r663/choris_tschuktschen.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "क्या हम इस चेतावनी को समय रहते समझ पाएँगे? नीचे कमेंट्स में जरूर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "समझ",
+     "type": "image",
+     "src": "images/bharat-ep20261222r663/permafrost_soil_flow_hg.jpg",
+     "caption": "Chukchi family drawing",
+     "move": "out",
+     "sub": "Bering Strait"
+    }
+   ]
+  }
+ ]
+}

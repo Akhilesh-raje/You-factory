@@ -1,0 +1,40 @@
+{
+ "title": "खतरे में शहर / धंस रही है ज़मीन",
+ "shortTitle": [
+  "खतरे में शहर",
+  "धंस रही है ज़मीन"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261222r663/pict4417sykhus_jpg.jpg",
+   "caption": "Building on piles",
+   "sub": "Svalbard",
+   "move": "in",
+   "narration": "रूस के बड़े शहर जमी हुई ज़मीन पर बने हैं। परफ़्रॉस्ट पिघलने से इनका ढांचा खतरे में है!",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "70%",
+   "label": "At Risk",
+   "narration": "70% इंफ्रास्ट्रक्चर पर संकट आ सकता है।",
+   "shots": [],
+   "bg": "images/bharat-ep20261222r663/kamchatka_volcano_koryaksky.jpg"
+  },
+  {
+   "type": "text",
+   "text": "Polo Hindi",
+   "narration": "देखते रहिए Polo Hindi!",
+   "shots": [],
+   "bg": "images/bharat-ep20261222r663/camel1111111_01.jpg"
+  }
+ ]
+}
