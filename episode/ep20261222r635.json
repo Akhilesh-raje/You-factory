@@ -1,0 +1,734 @@
+{
+ "title": "Why Did a 50,000-Man ARMY Vanish in the Sahara?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/cambyses_ii_lost_army.jpg",
+   "caption": "The vanishing Persian force",
+   "sub": "19th century engraving",
+   "move": "in",
+   "old": true,
+   "date": "524 BC",
+   "narration": "Imagine fifty thousand soldiers—enough to fill a modern football stadium—marching into the desert and simply ceasing to exist. No bodies, no armor, and zero survivors. Polo here. I’m Maya, and this story is one of history’s greatest 'how is this possible' moments.",
+   "shots": [
+    {
+     "cue": "stadium",
+     "type": "info",
+     "kind": "compare",
+     "title": "Army Scale",
+     "items": [
+      {
+       "label": "Persian Force",
+       "value": "50,000",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Modern Stadium",
+       "value": "50,000",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "survivors",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Libya"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WESTERN DESERT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/persian_warriors_from_berlin.jpg",
+   "caption": "Achaemenid soldiers",
+   "sub": "Pergamon Museum",
+   "move": "right",
+   "date": "524 BC",
+   "narration": "In about 525 BC, these men were supposedly sent by Cambyses II to subjugate the Oracle of Amun. They were sent on a mission of revenge into the heart of the Sahara. But they never reached their target, and for two thousand years, the world thought the sand simply ate them. But the truth is way more calculated.",
+   "shots": [
+    {
+     "cue": "revenge",
+     "type": "image",
+     "src": "images/ep20261222r635/ancient_egypt_198_1800698478.jpg",
+     "caption": "The harsh Sahara dunes",
+     "sub": "Western Desert",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "calculated",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Libya"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE SEARCH AREA"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE KING OF KINGS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/meeting_between_cambyses_ii.jpg",
+   "caption": "Cambyses II in Egypt",
+   "sub": "19th century art",
+   "move": "out",
+   "old": true,
+   "date": "530-522 BC",
+   "narration": "The man who sent them was Cambyses II. He was the son of Cyrus the Great, the guy who basically invented the Persian Empire. Cambyses had big shoes to fill, so he decided to conquer the one place his father hadn't: Egypt. He didn't just want to rule it; he wanted to own its soul.",
+   "shots": [
+    {
+     "cue": "cyrus",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "Iraq",
+      "Egypt",
+      "Turkey"
+     ],
+     "highlight": [
+      "Iran",
+      "Iraq",
+      "Egypt",
+      "Turkey"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ACHAEMENID EMPIRE",
+     "era": -500,
+     "realm": "Achaemenid Empire",
+     "date": "500 BCE"
+    },
+    {
+     "cue": "soul",
+     "type": "image",
+     "src": "images/ep20261222r635/ancient_egypt_198_1800859959.jpg",
+     "caption": "Ancient Egyptian temple",
+     "sub": "Luxor",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/louvres_antiquites_egyptienn.jpg",
+   "caption": "The Sacred Apis Bull",
+   "sub": "Louvre Museum",
+   "move": "left",
+   "fit": "contain",
+   "date": "530-522 BC",
+   "narration": "At the Battle of Pelusium, Cambyses used a trick that sounds like a legend but might be true. He knew the Egyptians worshipped cats as sacred. So, he reportedly put cats, dogs, and sheep in his front lines. The Egyptians were so terrified of accidentally killing a cat and angering their gods that they stopped fighting. Memphis fell, and Cambyses became Pharaoh.",
+   "shots": [
+    {
+     "cue": "sacred",
+     "type": "image",
+     "src": "images/ep20261222r635/set_god.jpg",
+     "caption": "The God Set",
+     "sub": "Ancient carving",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "pharaoh",
+     "type": "image",
+     "src": "images/ep20261222r635/oordeel_van_cambyses_gevange.jpg",
+     "caption": "The judgment of Cambyses",
+     "sub": "16th century painting",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ORACLE'S INSULT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/siwa_oasis_temple_of_the_ora.jpg",
+   "caption": "Temple of the Oracle",
+   "sub": "Siwa Oasis",
+   "move": "in",
+   "date": "524 BC",
+   "narration": "But being Pharaoh wasn't enough. Deep in the desert, at the Siwa Oasis, sat the Oracle of Amun. This was the most famous fortune-teller in the ancient world. When Cambyses asked about his future, the Oracle didn't give him the answer he wanted. It supposedly told him his empire was doomed. This made Cambyses furious.",
+   "shots": [
+    {
+     "cue": "amun",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_butte.jpg",
+     "caption": "The landscape of Siwa",
+     "sub": "Egypt",
+     "move": "left"
+    },
+    {
+     "cue": "furious",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MARCH TO SIWA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/through_bible_lands_notes_of.jpg",
+   "caption": "Caravan in the desert",
+   "sub": "19th century sketch",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "524 BC",
+   "narration": "He supposedly sent an army of 50,000 men to threaten the Oracle of Amun at the Siwa Oasis. They left from Thebes, carrying enough water and food for a weeks-long trek. They made it seven days into the desert, to a place called the 'Island of the Blessed.' And then... nothing. They vanished from history.",
+   "shots": [
+    {
+     "cue": "thebes",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THEBES TO SIWA"
+    },
+    {
+     "cue": "blessed",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_outskirts_libyan.jpg",
+     "caption": "The edge of the oasis",
+     "sub": "Libyan Desert",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RED SKY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/siwa_oasis_western_desert_eg.jpg",
+   "caption": "Sand over the Western Desert",
+   "sub": "Egypt",
+   "move": "out",
+   "date": "524 BC",
+   "narration": "The Greek historian Herodotus wrote the only account we have of their end. He says a 'wind from the south' rose up—a catastrophic sandstorm known today as a Khamsin. It was so powerful it supposedly buried the entire army while they were sitting down to eat their midday meal. They had supposedly been sent by Cambyses II and were never seen again after becoming engulfed in a sandstorm.",
+   "shots": [
+    {
+     "cue": "khamsin",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_sahara_desert_egy.jpg",
+     "caption": "The Great Sand Sea",
+     "sub": "Egypt",
+     "move": "right"
+    },
+    {
+     "cue": "meal",
+     "type": "info",
+     "kind": "bars",
+     "title": "Khamsin Wind Speed",
+     "sub": "km/h",
+     "items": [
+      {
+       "label": "Normal Wind",
+       "value": 15.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Khamsin Peak",
+       "value": 100.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/siwa_oasis_houses_in_the_des.jpg",
+   "caption": "Ruins in the sand",
+   "sub": "Siwa",
+   "move": "left",
+   "date": "524 BC",
+   "narration": "But modern geologists have a problem with this. While a sandstorm can kill people, burying 50,000 men so completely that not a single shield or canteen is found for 2,500 years? That’s almost physically impossible. The desert is a graveyard, but it usually leaves clues behind. So, explorers started digging.",
+   "shots": [
+    {
+     "cue": "shield",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_aftans_lake.jpg",
+     "caption": "Salt lakes of Siwa",
+     "sub": "Egypt",
+     "move": "out"
+    },
+    {
+     "cue": "digging",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EXPEDITION ROUTES"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CHASING SHADOWS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/siwa_oasis_homes_may_2007.jpg",
+   "caption": "Old Siwa homes",
+   "sub": "2007",
+   "move": "in",
+   "date": "1933-2009",
+   "narration": "In the 1930s, British officers and adventurers like László Almásy—the real-life inspiration for 'The English Patient'—searched the dunes. In 1983, a massive expedition with ground-penetrating radar and ultra-light planes scanned 100 square kilometers. They found 500 burial mounds, but they were 1,000 years too old. The Persian army was still missing.",
+   "shots": [
+    {
+     "cue": "radar",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_cleopatra_s_bath.jpg",
+     "caption": "Cleopatra's Pool",
+     "sub": "Siwa Oasis",
+     "move": "left"
+    },
+    {
+     "cue": "mounds",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BAHARIYA OASIS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/tribute_bearers_the_ethiopia.jpg",
+   "caption": "Persian-era artifacts",
+   "sub": "Persepolis reliefs",
+   "move": "right",
+   "date": "1933-2009",
+   "narration": "Then, in 2009, two Italian brothers claimed they found it. They reported finding bronze weapons, a silver bracelet, and a mass of human bones. But there was a catch. They didn't publish their findings in a science journal; they put them in a documentary. The Egyptian government called their claims 'misleading' and banned them from digging. The mystery went cold again.",
+   "shots": [
+    {
+     "cue": "bracelet",
+     "type": "image",
+     "src": "images/ep20261222r635/darius_in_parse_jpg.jpg",
+     "caption": "Darius the Great",
+     "sub": "Persepolis",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "cold",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_butte.jpg",
+     "caption": "The silent desert",
+     "sub": "Western Desert",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET PHARAOH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DAKHLA OASIS AMBUSH",
+   "date": "2015",
+   "narration": "Wait... it gets stranger. In 2015, Professor Olaf Kaper from the Netherlands proposed a theory that changes everything. He argues the army wasn't killed by sand. They were killed by people. Specifically, a rebel Egyptian pharaoh named Petubastis III. He thinks Petubastis ambushed the Persians at the Dakhla Oasis and wiped them out.",
+   "shots": [
+    {
+     "cue": "kaper",
+     "type": "image",
+     "src": "images/ep20261222r635/ancient_egypt_198_1800698478.jpg",
+     "caption": "Desert excavation",
+     "sub": "Egypt",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "wiped",
+     "type": "image",
+     "src": "images/ep20261222r635/persian_warriors_from_berlin.jpg",
+     "caption": "Persian infantry",
+     "sub": "Ancient carving",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/darius_in_parse_jpg.jpg",
+   "caption": "Darius the Great",
+   "sub": "Achaemenid King",
+   "move": "left",
+   "fit": "contain",
+   "date": "2015",
+   "narration": "But why would history record a sandstorm instead of a battle? Kaper believes it was the world's first massive government cover-up. When the next Persian King, Darius the Great, finally crushed the Egyptian rebellion, he didn't want anyone to remember that a local pharaoh had defeated 50,000 Persians. So, he blamed the wind. It was a PR move that lasted two millennia.",
+   "shots": [
+    {
+     "cue": "rebellion",
+     "type": "image",
+     "src": "images/ep20261222r635/oordeel_van_cambyses_gevange.jpg",
+     "caption": "Persian justice",
+     "sub": "16th century",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "wind",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_western_desert_eg.jpg",
+     "caption": "The shifting dunes",
+     "sub": "Sahara",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FATE OF CAMBYSES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/meeting_between_cambyses_ii.jpg",
+   "caption": "The end of Cambyses",
+   "sub": "Historical painting",
+   "move": "in",
+   "old": true,
+   "date": "522 BC",
+   "narration": "As for Cambyses himself, his end was just as strange. Shortly after his army vanished, he had to rush back to Persia to stop a revolt. On the way, he accidentally stabbed himself in the thigh with his own dagger. The wound turned gangrenous, and he died three weeks later. Historians still argue if it was an accident or something else.",
+   "shots": [
+    {
+     "cue": "thigh",
+     "type": "image",
+     "src": "images/ep20261222r635/louvres_antiquites_egyptienn.jpg",
+     "caption": "The Apis Bull cult",
+     "sub": "Memphis",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "weeks",
+     "type": "map",
+     "focus": [
+      "Syria",
+      "Iran"
+     ],
+     "highlight": [
+      "Syria"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HAMĀ, SYRIA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/siwa_oasis_aftans_lake.jpg",
+   "caption": "Sunset at Siwa",
+   "sub": "Egypt",
+   "move": "right",
+   "date": "522 BC",
+   "narration": "Ancient Egyptians believed it was divine justice. They said he was wounded in the exact same spot where he had supposedly stabbed their sacred Apis bull. Whether by sand, by ambush, or by a cursed dagger, the army of Cambyses remains one of the desert's greatest secrets. What do you think? Could a sandstorm really hide 50,000 men? I’m Maya, this was Polo—subscribe for a new story every day, and I’ll see you in the next one.",
+   "shots": [
+    {
+     "cue": "justice",
+     "type": "image",
+     "src": "images/ep20261222r635/set_god.jpg",
+     "caption": "God of the desert",
+     "sub": "Ancient Egypt",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "secrets",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_houses_in_the_des.jpg",
+     "caption": "The lost city",
+     "sub": "Siwa",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SMUGGLED PLANE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/cambyses_ii_lost_army.jpg",
+   "caption": "Excavating the dunes",
+   "move": "out",
+   "sub": "Western Desert",
+   "date": "1983",
+   "narration": "But the search for the army didn't just involve digging in the sand. In 1983, an American journalist named Gary Chafetz led a massive mission with ground-penetrating radar. He had twenty geologists and even an ultra-light aircraft to spot things from the air. They found 500 burial mounds, but the lab results were a total shock. The bones inside were from 1500 BC—a thousand years before Cambyses was even born. But then, they found a cave.",
+   "shots": [
+    {
+     "cue": "radar",
+     "type": "info",
+     "kind": "compare",
+     "title": "Chafetz Mission",
+     "items": [
+      {
+       "label": "Budget",
+       "value": "$250,000",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Geologists",
+       "value": "20",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "mounds",
+     "type": "info",
+     "kind": "bars",
+     "title": "Burial Date Gap",
+     "sub": "Years BC",
+     "items": [
+      {
+       "label": "Cambyses Army",
+       "value": 525.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Found Bones",
+       "value": 1500.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "cave",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SITRA OASIS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/tribute_bearers_the_ethiopia.jpg",
+   "caption": "The desert at Sitra",
+   "move": "out",
+   "sub": "Egypt",
+   "date": "1983",
+   "narration": "Deep inside a cave at the Sitra Oasis, they found something even weirder: a carved stone sphinx. It looked like it was made by Persians, suggesting they really were out there. But Chafetz’s mission ended in a jail cell. He was arrested for 'smuggling' his own plane into Egypt. To get out, he had to donate the aircraft to the government. Today, that plane is in a Cairo museum, but the sign says it’s an Israeli spy plane. The mystery remained buried.",
+   "shots": [
+    {
+     "cue": "sphinx",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_homes_may_2007.jpg",
+     "caption": "Ancient desert formations",
+     "move": "out",
+     "sub": "Western Desert"
+    },
+    {
+     "cue": "cell",
+     "type": "image",
+     "src": "images/ep20261222r635/through_bible_lands_notes_of.jpg",
+     "caption": "The edge of the Sahara",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Egypt"
+    },
+    {
+     "cue": "museum",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_outskirts_libyan.jpg",
+     "caption": "The path to Siwa",
+     "sub": "Libyan Desert",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DESERT'S LAST WORD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/ancient_egypt_198_1800859959.jpg",
+   "caption": "Remains of the era",
+   "move": "out",
+   "sub": "Persepolis",
+   "date": "2000-2015",
+   "narration": "In the year 2000, oil prospectors found more clues: old textiles and metal fragments that looked like weapons. But the Egyptian government went silent about the find. This silence is exactly what Professor Kaper thinks happened 2,500 years ago. He believes the 'Lost Army' wasn't lost at all. They were slaughtered in an ambush by the Egyptian rebel Petubastis III. It wasn't nature that killed them; it was a revolution. But why would a King lie?",
+   "shots": [
+    {
+     "cue": "metal",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_temple_of_the_ora.jpg",
+     "caption": "Achaemenid weaponry",
+     "move": "out",
+     "sub": "Pergamon Museum"
+    },
+    {
+     "cue": "kaper",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DAKHLA OASIS"
+    },
+    {
+     "cue": "revolution",
+     "type": "image",
+     "src": "images/ep20261222r635/siwa_oasis_sahara_desert_egy.jpg",
+     "caption": "Resistance to Persia",
+     "move": "out",
+     "sub": "Historical art"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r635/siwa_oasis_cleopatra_s_bath.jpg",
+   "caption": "Darius the Great",
+   "move": "out",
+   "sub": "Achaemenid King",
+   "date": "2000-2015",
+   "narration": "Because for the Persian Empire, losing 50,000 men to a local rebel was embarrassing. When Darius the Great took over, he likely invented the sandstorm story to delete the rebel's victory from history. He wanted the world to think only a god-like storm could stop a Persian army. It was the ultimate propaganda. So, do you think the army is still out there under the dunes, or was the whole thing a giant ancient cover-up? Tell me in the comments. I’m Polo. See you on the next map. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "darius",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan",
+      "Iran"
+     ],
+     "highlight": [
+      "Egypt",
+      "Sudan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NUBIAN CAMPAIGN",
+     "era": -500,
+     "realm": "Achaemenid Empire",
+     "date": "500 BCE"
+    },
+    {
+     "cue": "propaganda",
+     "type": "image",
+     "src": "images/ep20261222r635/louvres_antiquites_egyptienn.jpg",
+     "caption": "The shifting sand",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Egypt"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261222r635/persian_warriors_from_berlin.jpg",
+     "caption": "The Oracle's secret",
+     "move": "left",
+     "sub": "Siwa Oasis"
+    }
+   ]
+  }
+ ]
+}
