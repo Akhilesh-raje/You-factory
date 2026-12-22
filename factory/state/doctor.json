@@ -792,11 +792,11 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "51004412392",
-  "date": "2026-12-22 08:02",
+  "run": "51004086152",
+  "date": "2026-12-22 08:05",
   "step": "1 Find topic",
   "kind": "quota",
-  "summary": "The automated system has exhausted the daily free usage limits for all configured AI models (Gemini and OpenRouter). The workflow cannot proceed until these quotas reset or additional API keys are provided.",
+  "summary": "The Gemini API request limit was exhausted across all configured free Gemini models, and the fallback OpenRouter free models were also rate-limited.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
