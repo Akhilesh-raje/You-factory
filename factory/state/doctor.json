@@ -1,13 +1,5 @@
 [
  {
-  "run": "50723999749",
-  "date": "2026-12-21 04:14",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow failed because Wikimedia Commons' search API returned a temporary 'too busy' error ('cirrussearch-too-busy-error'), followed by intermittent LLM JSON formatting errors during the automated writing stage.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50726329004",
   "date": "2026-12-21 04:27",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The Gemini API request limit was exhausted across all configured free Gemini models, and the fallback OpenRouter free models were also rate-limited.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51003946879",
+  "date": "2026-12-22 09:08",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network or API hiccup while attempting to upload the long-form video and its corresponding shorts.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
