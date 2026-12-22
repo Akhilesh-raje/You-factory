@@ -1,13 +1,5 @@
 [
  {
-  "run": "50598552591",
-  "date": "2026-12-20 08:07",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube Data API daily upload quota was exceeded while uploading episode ep20261220r305. Three videos were processed before hitting the daily quota limit on the final short.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50622348381",
   "date": "2026-12-20 12:16",
   "step": "6 Upload to YouTube",
@@ -794,6 +786,14 @@
  {
   "run": "50981549995",
   "date": "2026-12-22 05:44",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50982236471",
+  "date": "2026-12-22 05:49",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
