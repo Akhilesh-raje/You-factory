@@ -1,0 +1,49 @@
+{
+ "title": "THE CURRENT THAT / WHY ANTARCTICA TURNED",
+ "shortTitle": [
+  "THE CURRENT THAT",
+  "WHY ANTARCTICA TURNED"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Antarctica used to sit warmer, linked to neighbors by land bridges. Then the Tasmanian Seaway opened about 33.5 million years ago, and the Drake Passage followed — estimates range from 20 to 40 million years ago, and scientists still argue.",
+   "type": "photo",
+   "src": "images/ep20261222r654/densitydrivencirculation.jpg",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Argentina",
+    "South Africa",
+    "Australia"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "CUT OFF FROM HEAT",
+   "narration": "With land bridges gone, a current circled the continent and cut Antarctica off from warm ocean heat. Many researchers credit that isolation with freezing Antarctica and cooling the whole planet.",
+   "shots": [],
+   "bg": "images/ep20261222r654/flow_from_the_antarctic_circ.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261222r654/glacier_and_explorer.jpg",
+   "caption": "ICE EXPLODED",
+   "sub": "Antarctica",
+   "move": "out",
+   "narration": "Ice sheets exploded. The trap was set — full story on Polo.",
+   "shots": []
+  }
+ ]
+}

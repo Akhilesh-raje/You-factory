@@ -1,0 +1,865 @@
+{
+ "title": "Why Does the World's STRONGEST Current TRAP Ships?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/antarctic_circumpolar_curren.jpg",
+   "caption": "ONE CURRENT, NO BANKS",
+   "sub": "NASA/JPL-Caltech",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "There's an ocean current so powerful it circles an entire continent without touching land once. It moves up to 150 times more water than all the world's rivers combined — and it's the reason Antarctica stays frozen solid. I'm Maya, welcome to Polo — and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "circles",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CIRCLES ANTARCTICA"
+    },
+    {
+     "cue": "rivers",
+     "type": "image",
+     "src": "images/ep20261222r654/geography_world_map.jpg",
+     "caption": "EVERY RIVER ON EARTH",
+     "sub": "1771",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261222r654/captainjamescookportrait.jpg",
+     "caption": "OLD SAILORS KNEW",
+     "sub": "1775",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Argentina",
+    "South Africa",
+    "Australia"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WEST WIND DRIFT",
+   "date": "TODAY",
+   "narration": "So what is it? The Antarctic Circumpolar Current — old sailors called it the West Wind Drift. Seen from the South Pole it flows clockwise, west to east, around Antarctica. Its average flow is about 137 million cubic meters per second, maybe more. That makes it the largest ocean current on Earth.",
+   "shots": [
+    {
+     "cue": "clockwise",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CLOCKWISE FROM THE POLE"
+    },
+    {
+     "cue": "137",
+     "type": "image",
+     "src": "images/ep20261222r654/icefishuk.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "largest",
+     "type": "image",
+     "src": "images/ep20261222r654/antarctica_map.jpg",
+     "caption": "BIGGEST ON EARTH",
+     "sub": "Antarctica map",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/southern_ocean_2_jpg.jpg",
+   "caption": "NO LAND TO STOP IT",
+   "sub": "Southern Ocean",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "Why doesn't anything stop it? Every other current eventually slams into a continent and piles up. Not this one — no landmass connects with Antarctica, so the water just keeps circling. And by circling, it keeps warm ocean water away from the continent. That's a huge reason Antarctica still wears its ice sheet.",
+   "shots": [
+    {
+     "cue": "landmass",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NO LANDMASS AT ALL"
+    },
+    {
+     "cue": "ice",
+     "type": "image",
+     "src": "images/ep20261222r654/glacier_and_explorer.jpg",
+     "caption": "THE ICE STAYS",
+     "sub": "Antarctica",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TRAPPED BETWEEN WIND AND WATER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/james_weddell_expedition.jpg",
+   "caption": "ROUNDING THE HORN",
+   "sub": "Weddell expedition",
+   "move": "right",
+   "old": true,
+   "date": "16TH–19TH CENTURY",
+   "narration": "Sailors have known this current for centuries, and here's its trick: going west to east, it speeds you up like a highway. Going east to west? Brutal — mostly because of the howling westerly winds that drive it. Jack London wrote a whole story about fighting it, Make Westing. And the trouble leading up to the mutiny on the Bounty shows how hopeless it could feel.",
+   "shots": [
+    {
+     "cue": "westerly",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HOWLING WESTERLIES"
+    },
+    {
+     "cue": "bounty",
+     "type": "image",
+     "src": "images/ep20261222r654/1922_world_map.jpg",
+     "caption": "THE CLIPPER ROUTE",
+     "sub": "1922",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/1794_samuel_dunn_wall_map_of.jpg",
+   "caption": "FASTEST WAY AROUND",
+   "sub": "1794",
+   "move": "out",
+   "old": true,
+   "date": "16TH–19TH CENTURY",
+   "narration": "But flip the direction and it's the fastest sailing route around the world. Eastbound clippers rode the current past three continental capes — Cape Agulhas in Africa, South East Cape in Australia, Cape Horn in South America — and set records doing it. Same current. Opposite direction. Opposite world.",
+   "shots": [
+    {
+     "cue": "agulhas",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Australia",
+      "Argentina"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THREE CAPES"
+    },
+    {
+     "cue": "records",
+     "type": "image",
+     "src": "images/ep20261222r654/1806_cary_map_of_asia_polyne.jpg",
+     "caption": "CLIPPERS RACING",
+     "sub": "1806",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/drake2_jpg.jpg",
+   "caption": "WAVES TOP 40 FEET",
+   "sub": "Drake Passage",
+   "move": "left",
+   "date": "16TH–19TH CENTURY",
+   "narration": "The trap's jaws are the Drake Passage, between South America and Antarctica. The current squeezes through the narrowest choke point around the continent, meeting no resistance from any landmass. Waves there top 40 feet — twelve meters. Sailors call it the most powerful convergence of seas.",
+   "shots": [
+    {
+     "cue": "choke",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NARROWEST CHOKE POINT"
+    },
+    {
+     "cue": "convergence",
+     "type": "image",
+     "src": "images/ep20261222r654/waves_in_pacifica_1.jpg",
+     "caption": "SEAS COLLIDE",
+     "sub": "storm sea",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/drakep1_jpg.jpg",
+   "caption": "INTO THE PASSAGE",
+   "sub": "Akademik Ioffe",
+   "move": "in",
+   "date": "16TH–19TH CENTURY",
+   "narration": "Spanish maps still call it the Mar de Hoces, Sea of Hoces, after Francisco de Hoces, blown south from the Strait of Magellan in 1525. He and his crew vanished. In 1578 Francis Drake got blown even farther south in a tempest: Marigold was lost, Elizabeth turned back, and only the Golden Hind pushed through, proving open water south of America.",
+   "shots": [
+    {
+     "cue": "hoces",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MAR DE HOCES"
+    },
+    {
+     "cue": "golden",
+     "type": "image",
+     "src": "images/ep20261222r654/polar_regions_exploration_19.jpg",
+     "caption": "DRAKE'S FLEET",
+     "sub": "1911 map",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/hourglas_dolphin_crop.jpg",
+   "caption": "FIRST TO ROW IT",
+   "sub": "Drake Passage",
+   "move": "right",
+   "date": "16TH–19TH CENTURY",
+   "narration": "In 1616 Willem Schouten became the first to sail around Cape Horn and through the passage. And on December 25, 2019, six rowers crossed it — the first people ever to row the Drake Passage. Their story became the documentary The Impossible Row.",
+   "shots": [
+    {
+     "cue": "schouten",
+     "type": "image",
+     "src": "images/ep20261222r654/drake4_jpg.jpg",
+     "caption": "CAPE HORN 1616",
+     "sub": "albatross",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "rowers",
+     "type": "image",
+     "src": "images/ep20261222r654/drake3_jpg.jpg",
+     "caption": "SIX ROWERS",
+     "sub": "whales",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NUMBERS BEHIND THE TRAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/drake_passage_profile_hg.jpg",
+   "caption": "THREE FRONTS",
+   "sub": "Drake Passage profile",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "The current runs in ribbons called fronts. Three wrap the planet: the Subantarctic Front, the Polar Front, and the Southern ACC Front, with warmer subtropical water walled off farther north. The northern boundary is the Subantarctic Front's edge — the most northerly water that still squeezes through Drake Passage.",
+   "shots": [
+    {
+     "cue": "polar",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLAR FRONT"
+    },
+    {
+     "cue": "subtropical",
+     "type": "image",
+     "src": "images/ep20261222r654/limit_of_oceans_and_seas_2nd.jpg",
+     "caption": "WARM WATER WALL",
+     "sub": "1937 IHO map",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/flow_from_the_antarctic_circ.jpg",
+   "caption": "135 TIMES ALL RIVERS",
+   "sub": "GODAS 2020",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "Most of the water rides in the middle two fronts. At Drake Passage the total is about 135 sverdrups — roughly 135 times the flow of all the world's rivers combined. Add a little more in the Indian Ocean, and south of Tasmania it reaches around 147 sverdrups. At that point it's probably the largest current on the planet.",
+   "shots": [
+    {
+     "cue": "tasmania",
+     "type": "map",
+     "focus": [
+      "Australia",
+      "Argentina",
+      "South Africa"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTH OF TASMANIA"
+    },
+    {
+     "cue": "147",
+     "type": "image",
+     "src": "images/ep20261222r654/endurance_trapped_in_pack_ic.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/densitydrivencirculation.jpg",
+   "caption": "WINDS PUSH IT",
+   "sub": "circulation diagram",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "What drives it? Relentless westerly winds. Over continents, wind piles surface water against land until it stops. Here there's no land, so the ocean balances itself with eddies — the sea's version of storms — and deep return flows. Over Macquarie Ridge south of New Zealand, the current still moves at about 4 kilometers an hour.",
+   "shots": [
+    {
+     "cue": "eddies",
+     "type": "image",
+     "src": "images/ep20261222r654/experiments_opening_drake_pa.jpg",
+     "caption": "EDDIES LIKE STORMS",
+     "sub": "Drake experiment",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "macquarie",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "New Zealand"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MACQUARIE RIDGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/antarctic_krill_euphausia_su.jpg",
+   "caption": "KRILL EXPLOSION",
+   "sub": "Euphausia superba",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "Where the current's cold water meets warmer subantarctic water is the Antarctic Convergence. Cold and warm collide, nutrients well up, and the sea explodes with phytoplankton, copepods, and krill. That feeds fish, whales, seals, penguins, albatrosses — one of the richest food chains on Earth.",
+   "shots": [
+    {
+     "cue": "convergence",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANTARCTIC CONVERGENCE"
+    },
+    {
+     "cue": "albatrosses",
+     "type": "image",
+     "src": "images/ep20261222r654/s2004341153052_l2_hchl_malvi.jpg",
+     "caption": "FEEDS EVERYONE",
+     "sub": "Falkland Current",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "HOW THE TRAP WAS BUILT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia",
+    "Argentina",
+    "South Africa"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TASMANIAN SEAWAY",
+   "date": "33 MILLION YEARS AGO",
+   "narration": "So when did the trap get built? Most researchers point to the Eocene–Oligocene boundary, tens of millions of years ago. Antarctica used to be linked to its neighbors by land bridges. When the Tasmanian Seaway opened between East Antarctica and Australia, water began flowing through about 33.5 million years ago.",
+   "shots": [
+    {
+     "cue": "bridges",
+     "type": "image",
+     "src": "images/ep20261222r654/1811_freycinet_map.jpg",
+     "caption": "OLD LAND BRIDGES",
+     "sub": "1811",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "33.5",
+     "type": "image",
+     "src": "images/ep20261222r654/2008_south_pole_marker_1.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/a_new_map_of_africk_shewing.jpg",
+   "caption": "DRAKE OPENS",
+   "sub": "1700 map",
+   "move": "left",
+   "old": true,
+   "date": "33 MILLION YEARS AGO",
+   "narration": "Then the Drake Passage opened between South America and the Antarctic Peninsula — and here scientists still argue. Estimates range from 20 to 40 million years ago, and some sediment evidence says it could have been open even earlier, before 34 million years ago.",
+   "shots": [
+    {
+     "cue": "argue",
+     "type": "image",
+     "src": "images/ep20261222r654/edmond_halley_1656_1742_astr.jpg",
+     "caption": "STILL ARGUING",
+     "sub": "Halley",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "34",
+     "type": "image",
+     "src": "images/ep20261222r654/earth_day_flag.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/bourgeois_2022_southern_ocea.jpg",
+   "caption": "PLANET COOLS",
+   "sub": "Southern Ocean uptake",
+   "move": "in",
+   "date": "33 MILLION YEARS AGO",
+   "narration": "With the land bridges gone and a current circling the continent, Antarctica got cut off from warm ocean heat. Many researchers credit that isolation with freezing Antarctica and cooling the whole planet in the Eocene. Ocean models show the open passages cooled sea surface temperatures by several degrees — though falling CO2 played a big role too.",
+   "shots": [
+    {
+     "cue": "isolation",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CUT OFF FROM HEAT"
+    },
+    {
+     "cue": "co2",
+     "type": "image",
+     "src": "images/ep20261222r654/earth_day_flag.jpg",
+     "caption": "CO2 MATTERED TOO",
+     "sub": "Earth flag",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/burton_island_atka_and_glaci.jpg",
+   "caption": "ICE SHEETS EXPLODE",
+   "sub": "icebreakers",
+   "move": "right",
+   "date": "33 MILLION YEARS AGO",
+   "narration": "The Drake Passage itself opened when Antarctica split from South America — plate tectonics again, somewhere between 49 and 17 million years ago. Once ocean currents wrapped the continent completely, Antarctica could no longer receive heat from warmer regions. Ice sheets exploded. The trap was set.",
+   "shots": [
+    {
+     "cue": "tectonics",
+     "type": "image",
+     "src": "images/ep20261222r654/manganknolle.jpg",
+     "caption": "PLATES MOVED",
+     "sub": "manganese nodule",
+     "move": "in"
+    },
+    {
+     "cue": "heat",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HEAT BLOCKED"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIFE INSIDE THE TRAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/icefishuk.jpg",
+   "caption": "ICE BLOOMS",
+   "sub": "icefish larva",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "Inside the trap, life runs on ice. Antarctic sea ice shrinks to its lowest in February and March, peaks in August and September — satellites have watched since 1973. As ice melts, nutrients well up and blooms explode: first algae on the ice, then diatoms. Krill graze them, and krill bring the whales.",
+   "shots": [
+    {
+     "cue": "satellites",
+     "type": "image",
+     "src": "images/ep20261222r654/the_shrinking_southern_ocean.jpg",
+     "caption": "WATCHED SINCE 1973",
+     "sub": "satellite map",
+     "move": "right"
+    },
+    {
+     "cue": "diatoms",
+     "type": "image",
+     "src": "images/ep20261222r654/killer_whale_tipe_b.jpg",
+     "caption": "KRILL FEED WHALES",
+     "sub": "type B killer whale",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/onykia_ingens_384_mm_ml.jpg",
+   "caption": "CARBON SINKS",
+   "sub": "deep sea squid",
+   "move": "left",
+   "old": true,
+   "date": "TODAY",
+   "narration": "The blooms even lock away carbon. Phytoplankton breathe it in as they grow; when they die and sink, the carbon can rest in seafloor sediments for thousands of years. Scientists estimate this natural sink pulls about 3.5 million tonnes of carbon out of the ocean each year — equal to around 12.8 million tonnes of carbon dioxide.",
+   "shots": [
+    {
+     "cue": "sediments",
+     "type": "image",
+     "src": "images/ep20261222r654/japan_factory_ship_nisshin_m.jpg",
+     "caption": "STORED FOR AGES",
+     "sub": "fin whales",
+     "move": "out"
+    },
+    {
+     "cue": "12.8",
+     "type": "image",
+     "src": "images/ep20261222r654/australia_s_official_interpr.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/endurance_trapped_in_pack_ic.jpg",
+   "caption": "SHIPWORMS BLOCKED",
+   "sub": "Endurance in pack ice",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "Here's a twist: the current that traps ships also guards them. It blocks wood-boring shipworms from reaching wrecks like Ernest Shackleton's Endurance, trapped in Antarctic pack ice. Cold, current-swept water keeps old wooden ships intact.",
+   "shots": [
+    {
+     "cue": "shipworms",
+     "type": "image",
+     "src": "images/ep20261222r654/australia_s_official_interpr.jpg",
+     "caption": "NO BORERS HERE",
+     "sub": "Australia map",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "intact",
+     "type": "image",
+     "src": "images/ep20261222r654/2008_south_pole_marker_1.jpg",
+     "caption": "KEPT INTACT",
+     "sub": "South Pole marker",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/limit_of_oceans_and_seas_1st.jpg",
+   "caption": "CORALS NOURISHED",
+   "sub": "1937 IHO map",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "And it feeds deep-sea life. In 2008, nineteen scientists sailed to eight seamounts on the Macquarie Ridge to study the current's effects. They found cold-water corals nourished by it — and warned that damage to them would last a long time, because this current shapes climate and underwater life across the planet.",
+   "shots": [
+    {
+     "cue": "corals",
+     "type": "image",
+     "src": "images/ep20261222r654/southern_ocean_2_jpg.jpg",
+     "caption": "COLD-WATER CORALS",
+     "sub": "Southern Ocean",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TRAP IS FAILING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/flow_from_the_antarctic_circ.jpg",
+   "caption": "IT OSCILLATES",
+   "sub": "GODAS 2020",
+   "move": "left",
+   "date": "2024",
+   "narration": "The current isn't fixed. Scientists track the Antarctic Circumpolar Wave, a slow oscillation that shakes climate across the southern hemisphere, and the Antarctic Oscillation, which shifts where Antarctic winds blow. Some trends even suggested the current's transport grew over the past two decades.",
+   "shots": [
+    {
+     "cue": "wave",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CIRCUMPOLAR WAVE"
+    },
+    {
+     "cue": "decades",
+     "type": "image",
+     "src": "images/ep20261222r654/antarctic_circumpolar_curren.jpg",
+     "caption": "GROWING?",
+     "sub": "NASA/JPL-Caltech",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/james_weddell_expedition.jpg",
+   "caption": "WEDDELL SHRINKS",
+   "sub": "Weddell expedition",
+   "move": "in",
+   "old": true,
+   "date": "2024",
+   "narration": "But in 2024, the State of the Cryosphere report dropped bad news: the current has become weaker, and by 2050 it may lose 20 percent of its strength, with widespread impacts on ocean circulation and climate. The Weddell Sea Bottom Water has already lost 30 percent of its volume in 32 years.",
+   "shots": [
+    {
+     "cue": "2050",
+     "type": "image",
+     "src": "images/ep20261222r654/captainjamescookportrait.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "30",
+     "type": "image",
+     "src": "images/ep20261222r654/1922_world_map.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/the_shrinking_southern_ocean.jpg",
+   "caption": "CURRENTS SLOWING",
+   "sub": "satellite map",
+   "move": "right",
+   "date": "2024",
+   "narration": "UNESCO says there's growing scientific consensus that melting Greenland and Antarctic ice sheets may be slowing important currents at both poles — with potentially dire consequences: a much colder northern Europe, greater sea-level rise along the U.S. East Coast. A 2025 study in Environmental Research Letters bolstered the findings.",
+   "shots": [
+    {
+     "cue": "consensus",
+     "type": "image",
+     "src": "images/ep20261222r654/bourgeois_2022_southern_ocea.jpg",
+     "caption": "GROWING CONSENSUS",
+     "sub": "Southern Ocean",
+     "move": "in"
+    },
+    {
+     "cue": "2025",
+     "type": "image",
+     "src": "images/ep20261222r654/limit_of_oceans_and_seas_2nd.jpg",
+     "caption": "2025 STUDY",
+     "sub": "IHO map",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Argentina",
+    "South Africa",
+    "Australia"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE WALL AROUND ANTARCTICA",
+   "date": "2024",
+   "narration": "So why does the strongest current on Earth trap ships? Because nothing stops it. No landmass breaks the westerly winds or the water they push, so the current runs west to east around Antarctica at up to 150 times all the world's rivers. Sail west against it — around Cape Horn, say — and you fight current and wind at once, for weeks. The same unbroken ring seals Antarctica off from warm water, keeping the continent frozen. One current: the trap for ships, the wall for a continent.",
+   "shots": [
+    {
+     "cue": "cape",
+     "type": "image",
+     "src": "images/ep20261222r654/drake_passage_profile_hg.jpg",
+     "caption": "FIGHTING THE HORN",
+     "sub": "Drake Passage profile",
+     "move": "right"
+    },
+    {
+     "cue": "ring",
+     "type": "image",
+     "src": "images/ep20261222r654/antarctica_map.jpg",
+     "caption": "THE UNBROKEN RING",
+     "sub": "Antarctica map",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r654/geography_world_map.jpg",
+   "caption": "ONE MORE MAP",
+   "move": "out",
+   "sub": "Polo",
+   "date": "2024",
+   "narration": "If you could ask this current one question, what would it be? Drop it in the comments — I read them all. I'm Maya, this was Polo — subscribe for a new story every day. See you on the next map.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261222r654/waves_in_pacifica_1.jpg",
+     "caption": "DROP IT BELOW",
+     "move": "out",
+     "sub": "South Pole"
+    }
+   ]
+  }
+ ]
+}

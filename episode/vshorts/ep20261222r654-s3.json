@@ -1,0 +1,42 @@
+{
+ "title": "THE BLOOM THAT / WHY ANTARCTIC PLANKTON",
+ "shortTitle": [
+  "THE BLOOM THAT",
+  "WHY ANTARCTIC PLANKTON"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261222r654/antarctic_krill_euphausia_su.jpg",
+   "caption": "BLOOMS SINK",
+   "sub": "krill",
+   "move": "in",
+   "narration": "Phytoplankton blooms in the Southern Ocean breathe carbon in as they grow. When they die and sink, the carbon can rest in seafloor sediments for thousands of years.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "12.8",
+   "label": "MILLION TONNES CO2",
+   "narration": "This natural carbon sink pulls about 3.5 million tonnes of carbon from the ocean each year — equal to around 12.8 million tonnes of carbon dioxide.",
+   "shots": [],
+   "bg": "images/ep20261222r654/densitydrivencirculation.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261222r654/southern_ocean_2_jpg.jpg",
+   "caption": "QUIET SINK",
+   "sub": "Southern Ocean",
+   "move": "out",
+   "narration": "One current, quietly burying a continent's worth of carbon. Full story on Polo.",
+   "shots": []
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "title": "THE 40-FOOT TRAP / WHY SHIPS FEAR DRAKE",
+ "shortTitle": [
+  "THE 40-FOOT TRAP",
+  "WHY SHIPS FEAR DRAKE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261222r654/drake2_jpg.jpg",
+   "caption": "40-FOOT WAVES",
+   "sub": "Drake Passage",
+   "move": "in",
+   "narration": "Waves top 40 feet here — twelve meters. Sailors call the Drake Passage the most powerful convergence of seas, because the Antarctic Circumpolar Current meets no resistance from any landmass.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Argentina",
+    "South Africa",
+    "Australia"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "MAR DE HOCES",
+   "narration": "In 1525 Francisco de Hoces got blown south from the Strait of Magellan and vanished with his crew. Spanish maps still call it the Mar de Hoces.",
+   "shots": [],
+   "bg": "images/ep20261222r654/densitydrivencirculation.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261222r654/drake4_jpg.jpg",
+   "caption": "FIRST TO ROW",
+   "sub": "albatross",
+   "move": "out",
+   "fit": "contain",
+   "narration": "In 1616 Willem Schouten finally sailed around Cape Horn first. And on December 25, 2019, six rowers crossed it — the first ever. Their story became The Impossible Row.",
+   "shots": []
+  }
+ ]
+}
