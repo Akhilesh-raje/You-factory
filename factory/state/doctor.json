@@ -796,7 +796,7 @@
   "date": "2026-12-22 20:30",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload or archiving step experienced a temporary network glitch or API timeout during the upload of episode ep20261222r655.",
+  "summary": "The YouTube upload step or subsequent drive archive command experienced a temporary network timeout or API glitch during execution. Re-running the workflow or job should allow it to complete successfully.",
   "action": "re-ran the factory once"
  }
 ]
