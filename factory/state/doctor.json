@@ -1,13 +1,5 @@
 [
  {
-  "run": "50545354829",
-  "date": "2026-12-19 22:33",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The episode generation failed because Wikimedia Commons search experienced temporary CirrusSearch busy errors and free LLM attempts produced incomplete or out-of-range word counts during script extension and quality checks.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50548475458",
   "date": "2026-12-19 22:51",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -797,6 +789,14 @@
   "step": "1 Find topic",
   "kind": "quota",
   "summary": "The factory burned through its free AI allowance for the day: every Gemini model replied 'you exceeded your current quota' (429) and all the backup free OpenRouter models were rate-limited, so the topic-picking step had no AI service left to ask. It will recover on its own when the daily quotas reset (Gemini resets at midnight Pacific); adding a paid or extra API key would stop repeats.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50964411922",
+  "date": "2026-12-22 03:50",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "YouTube rejected the upload because the channel has reached its daily video upload limit. The upload limit automatically resets after 24 hours.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
