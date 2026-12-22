@@ -1,13 +1,5 @@
 [
  {
-  "run": "50717901033",
-  "date": "2026-12-21 03:43",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow failed because Wikimedia Commons returned a 'too busy' error and free LLM extension requests intermittently failed or returned malformed JSON during the writing and quality gate checks. Re-running the action will usually succeed once service loads normalize.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50722387576",
   "date": "2026-12-21 03:51",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51001044944",
+  "date": "2026-12-22 07:42",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "All the free AI models the factory depends on were out of budget at the same time — Google Gemini's free daily quota is used up (429 'quota exceeded' on four models) and OpenRouter's free models are rate-limited upstream (429) — so step 1 had no working LLM left to pick a topic and crashed. Two Gemini models in the fallback list are also deprecated (404) and one OpenRouter model requires tools it wasn't given (400), which shrank the pool further, but the failure itself is free-tier quota exhaustion, not bad code or bad credentials.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
