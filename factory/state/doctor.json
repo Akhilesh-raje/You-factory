@@ -1,13 +1,5 @@
 [
  {
-  "run": "50741282419",
-  "date": "2026-12-21 06:36",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow failed because Wikimedia Commons search returned busy errors and free LLM calls experienced intermittent parsing/timeout failures during script execution.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50744186977",
   "date": "2026-12-21 07:11",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The automated run failed due to a combination of temporary Wikimedia Commons search timeouts, rate-limiting on OpenRouter free models, and a malformed LLM JSON response from Gemini during episode drafting.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51098612333",
+  "date": "2026-12-22 15:56",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The archive step failed due to a temporary network hiccup or Google Drive API timeout during upload, which typically succeeds on a retry.",
   "action": "re-ran the factory once"
  }
 ]
