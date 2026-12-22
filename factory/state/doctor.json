@@ -1,13 +1,5 @@
 [
  {
-  "run": "50535424194",
-  "date": "2026-12-19 20:56",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The automated video generation run failed because free LLM endpoints returned malformed JSON during the text extension phase, combined with temporary Wikimedia search server timeouts.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50538716529",
   "date": "2026-12-19 21:05",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -794,6 +786,14 @@
  {
   "run": "50959839322",
   "date": "2026-12-22 03:23",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50960852262",
+  "date": "2026-12-22 03:31",
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
