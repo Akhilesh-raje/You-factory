@@ -1,0 +1,719 @@
+{
+ "title": "Why Do Polar Bears Keep INVADING Iceland?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Iceland"
+   ],
+   "highlight": [
+    "Iceland"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ICELAND",
+   "date": "PRESENT DAY",
+   "narration": "Every few years, a polar bear walks ashore in Iceland. It didn't swim there — it rode a raft of sea ice, hundreds of miles from home. And the island waiting for it is a habitat where it cannot survive. I'm Maya, welcome to Polo — and honestly? This one blew my mind.",
+   "shots": [
+    {
+     "cue": "ashore",
+     "type": "image",
+     "src": "images/ep20261222r637/olav_altar_frontal_replica_v.jpg",
+     "caption": "Old church, Vestmannaeyjar",
+     "sub": "Iceland, 2014",
+     "move": "left"
+    },
+    {
+     "cue": "island",
+     "type": "image",
+     "src": "images/ep20261222r637/photograph_of_arctic_explora.jpg",
+     "caption": "Arctic exploration display",
+     "sub": "",
+     "move": "right"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261222r637/nordic_art_nouveau_decorativ.jpg",
+     "caption": "Nordic windows",
+     "sub": "2013",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iceland"
+   ],
+   "highlight": [
+    "Iceland"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE DRIFT",
+   "date": "PRESENT DAY",
+   "narration": "Scientists call an animal like that a vagrant — an individual that turns up well outside its normal range. Some just say accidental. The causes are poorly understood, split into two buckets: internal ones, like a navigation error. External ones, like severe weather. So which one put a bear on Iceland's beach — bad navigation, or bad weather?",
+   "shots": [
+    {
+     "cue": "range",
+     "type": "image",
+     "src": "images/ep20261222r637/1835_murray_map_of_the_arcti.jpg",
+     "caption": "Arctic, mapped",
+     "sub": "John Murray, 1835",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "weather",
+     "type": "image",
+     "src": "images/ep20261222r637/am_sandauhafen_nordic_odysse.jpg",
+     "caption": "Ship at Hansaport",
+     "sub": "Hamburg, 2019",
+     "move": "right"
+    },
+    {
+     "cue": "beach",
+     "type": "image",
+     "src": "images/ep20261222r637/bergh_richard_nordic_summer.jpg",
+     "caption": "Nordic summer evening",
+     "sub": "1899–1900",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BIRDS THAT OVERSHOOT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ireland"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SPRING OVERSHOOTS",
+   "date": "PRESENT DAY",
+   "narration": "Birds are the champions of getting lost. In spring, many species migrate north to breed — and inexperienced younger adults often keep going, right past their normal breeding range, ending up further north than they should. Birders call them spring overshoots. The bird overshot its destination, like a plane that forgot to land.",
+   "shots": [
+    {
+     "cue": "breed",
+     "type": "image",
+     "src": "images/ep20261222r637/1828_british_arctic_explorat.jpg",
+     "caption": "Arctic exploration map",
+     "sub": "1828",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "overshot",
+     "type": "image",
+     "src": "images/ep20261222r637/blyth_s_reed_warbler_in_baru.jpg",
+     "caption": "Reed warbler",
+     "sub": "West Bengal, India",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Thailand",
+    "Vietnam",
+    "Malaysia",
+    "Indonesia"
+   ],
+   "highlight": [
+    "Thailand"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WHERE THEY SHOULD BE",
+   "date": "PRESENT DAY",
+   "narration": "Autumn is weirder. Some young birds skip their usual wintering grounds and take incorrect courses. Siberian passerines that should winter in Southeast Asia turn up in Northwest Europe — Arctic warblers in Britain, for instance. Instead of flying south-east, they flew north-west. Reverse migration. Why? Unknown. Best guess: a genetic mutation, or some anomaly in the bird's magnetic senses.",
+   "shots": [
+    {
+     "cue": "britain",
+     "type": "image",
+     "src": "images/ep20261222r637/great_shearwater_specimen_as.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "magnetic",
+     "type": "image",
+     "src": "images/ep20261222r637/blyth_s_reed_warbler_in_baru.jpg",
+     "caption": "Reed warbler",
+     "sub": "West Bengal, India",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BLOWN OFF COURSE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ireland",
+    "Iceland"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ACROSS THE ATLANTIC",
+   "date": "PRESENT DAY",
+   "narration": "Other birds get shoved off course by storms and high winds. Some North American birds get blown clean across the Atlantic to Europe. Some get blown out to sea until they're physically exhausted — then they land on a ship. And the ship carries them to its destination. A bird meant for one continent ends up crossing an ocean on a cruise liner.",
+   "shots": [
+    {
+     "cue": "ship",
+     "type": "image",
+     "src": "images/ep20261222r637/am_sandauhafen_nordic_odysse.jpg",
+     "caption": "Ship at Hansaport",
+     "sub": "Hamburg, 2019",
+     "move": "in"
+    },
+    {
+     "cue": "continent",
+     "type": "image",
+     "src": "images/ep20261222r637/great_shearwater_specimen_as.jpg",
+     "caption": "Shearwater specimen",
+     "sub": "Sleeping Bear Dunes, 2012",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r637/photograph_of_arctic_explora.jpg",
+   "caption": "Arctic exploration display",
+   "sub": "",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "And vagrant birds attract serious attention. Birders will travel great distances just to see one. Amateurs identifying and tracking them is a form of citizen science — and scientists say it can be of great value for research. Getting lost, it turns out, is worth watching.",
+   "shots": [
+    {
+     "cue": "distances",
+     "type": "image",
+     "src": "images/ep20261222r637/nordic_art_nouveau_decorativ.jpg",
+     "caption": "Nordic windows",
+     "sub": "2013",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "INSECTS ADRIFT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MIGRANT ROADS",
+   "date": "PRESENT DAY",
+   "narration": "Insects get lost too — butterflies, moths and dragonflies are the best-studied. Here's the pattern: vagrancy is highly correlated with migration. Species that migrate are the ones that wander. Dragonflies in the genus Tramea have elongated hindwings built for long gliding flights — which also makes them prone to vagrancy.",
+   "shots": [
+    {
+     "cue": "migration",
+     "type": "image",
+     "src": "images/ep20261222r637/lynx_kitten.jpg",
+     "caption": "Lynx kitten",
+     "sub": "",
+     "move": "left"
+    },
+    {
+     "cue": "gliding",
+     "type": "image",
+     "src": "images/ep20261222r637/lynx_lynx_4_jpg.jpg",
+     "caption": "Eurasian lynx",
+     "sub": "Skåne Zoo, 2009",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ireland"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EUROPEAN PONDS",
+   "date": "PRESENT DAY",
+   "narration": "Even North American dragonflies make it to Europe. Anax junius individuals have been reported anomalously in Europe during autumn, when strong westerly winds redirect their migration routes. A dragonfly built for North American skies, drifting over European ponds.",
+   "shots": [
+    {
+     "cue": "westerly",
+     "type": "image",
+     "src": "images/ep20261222r637/elephant_seal_south_africa_3.jpg",
+     "caption": "Elephant seal",
+     "sub": "Onrus Beach, 2024",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MAMMALS GONE ROGUE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r637/arctic_exploration_ice.jpg",
+   "caption": "Elephant seal",
+   "move": "in",
+   "sub": "Onrus Beach, 2024",
+   "date": "PRESENT DAY",
+   "narration": "Mammals do it too — bats, pinnipeds, beluga whales, manatees, cougars, and more. Migrating bats get blown off course by unfavorable winds or extreme weather. Nomadic Antarctic and sub-Antarctic seal species have been observed on temperate islands in the South Atlantic.",
+   "shots": [
+    {
+     "cue": "cougars",
+     "type": "image",
+     "src": "images/ep20261222r637/lynx_lynx_4_jpg.jpg",
+     "caption": "Eurasian lynx",
+     "sub": "Skåne Zoo, 2009",
+     "move": "out"
+    },
+    {
+     "cue": "nomadic",
+     "type": "map",
+     "focus": [
+      "Saint Helena"
+     ],
+     "highlight": [
+      "Saint Helena"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEAL ROADS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Saint Helena"
+   ],
+   "highlight": [
+    "Saint Helena"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LEOPARD SEALS?",
+   "date": "PRESENT DAY",
+   "narration": "Leopard seals breed on Antarctic ice banks. Yet they've been seen as far north as Gough Island — and Tristan da Cunha, way out in the South Atlantic. A predator built for Antarctica, hauling out on volcanic islands thousands of miles off course.",
+   "shots": [
+    {
+     "cue": "antarctica",
+     "type": "image",
+     "src": "images/ep20261222r637/arctic_exploration_ice.jpg",
+     "caption": "Arctic ice from above",
+     "sub": "NASA IceBridge",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mexico"
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WRONG OCEAN",
+   "date": "PRESENT DAY",
+   "narration": "Male beluga whales breed inside the Arctic circle. Yet they turn up as vagrant groups in sub-Arctic waters — and one sole vagrant went further, reported off the shore of Baja California, Mexico. One whale, one ocean, completely wrong address.",
+   "shots": [
+    {
+     "cue": "baja",
+     "type": "image",
+     "src": "images/ep20261222r637/bergh_richard_nordic_summer.jpg",
+     "caption": "Nordic summer evening",
+     "sub": "1899–1900",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Puerto Rico"
+   ],
+   "highlight": [
+    "Puerto Rico"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MANATEE ROADS",
+   "date": "PRESENT DAY",
+   "narration": "Manatees from small, local Puerto Rican populations have shown up in the U.S. Virgin Islands — several times. One manatee, nicknamed Chessie, made repeated northward journeys for several summers. Scientists suspect destination-directed vagrancy: he knew where he was going. He just kept going somewhere else first.",
+   "shots": [
+    {
+     "cue": "chessie",
+     "type": "image",
+     "src": "images/ep20261222r637/lynx_kitten.jpg",
+     "caption": "Lynx kitten",
+     "sub": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Indonesia"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TREE RAFTS",
+   "date": "PRESENT DAY",
+   "narration": "The wildest cases are small mammals crossing oceans. At least one mole, shrew, monkey, civet, lemur and rat has reached a new continent — riding vegetation mats or uprooted tree rafts. How do they survive weeks with little food or water? They lower their metabolic activity. Battery saver mode until land appears.",
+   "shots": [
+    {
+     "cue": "metabolic",
+     "type": "image",
+     "src": "images/ep20261222r637/elephant_seal_south_africa_3.jpg",
+     "caption": "Elephant seal",
+     "sub": "Onrus Beach, 2024",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "REPTILES AND PASSERS-BY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CROC VAGRANT",
+   "date": "PRESENT DAY",
+   "narration": "Reptiles get lost too — sea turtles, snakes like Pelamis platura, crocodilians, probably lizards as well. It's widespread. But the champion is the saltwater crocodile: individuals recorded in odd places like Fiji, Iwo Jima, even the Sea of Japan. A croc built for mangrove swamps, cruising past Japanese islands.",
+   "shots": [
+    {
+     "cue": "fiji",
+     "type": "image",
+     "src": "images/ep20261222r637/nordic_bronze_age_swords_and.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r637/1835_murray_map_of_the_arcti.jpg",
+   "caption": "Bronze Age swords",
+   "move": "out",
+   "sub": "Nordic, 2023",
+   "date": "PRESENT DAY",
+   "narration": "Even plants go vagrant. Botanists use the word for a plant growing far outside its usual range — especially north of it — with the sense that it's temporary. In New Zealand, scientists defined vagrant species as taxa whose presence is naturally transitory: they show up, fail to establish themselves, and vanish. Plants just passing through.",
+   "shots": [
+    {
+     "cue": "transitory",
+     "type": "image",
+     "src": "images/ep20261222r637/olav_altar_frontal_replica_v.jpg",
+     "caption": "Nordic summer evening",
+     "move": "out",
+     "sub": "1899–1900"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LONELIEST ACCIDENT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r637/1828_british_arctic_explorat.jpg",
+   "caption": "Shearwater specimen",
+   "move": "out",
+   "sub": "Sleeping Bear Dunes, 2012",
+   "date": "PRESENT DAY",
+   "narration": "So what happens to vagrants? Hard truth first: many vagrant birds do not survive. The shearwater found dead on a Michigan beach in 2012 was one. But if enough individuals wander to a new area, they can establish new populations. And once a population settles, a sustained lack of gene flow can lead to speciation — a brand-new species.",
+   "shots": [
+    {
+     "cue": "populations",
+     "type": "image",
+     "src": "images/ep20261222r637/nordic_bronze_age_swords_and.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r637/great_shearwater_specimen_as.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Think isolated oceanic islands. Hawaiian honeycreepers and Darwin's finches both descend from landbirds blown out to sea. One bird's fatal accident, repeated across generations, becomes whole families of new species. Vagrancy isn't just getting lost — it's evolution's delivery service.",
+   "shots": [
+    {
+     "cue": "honeycreepers",
+     "type": "image",
+     "src": "images/ep20261222r637/elephant_seal_south_africa_3.jpg",
+     "caption": "Reed warbler",
+     "move": "left",
+     "sub": "West Bengal, India"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iceland"
+   ],
+   "highlight": [
+    "Iceland"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE DRIFT",
+   "date": "PRESENT DAY",
+   "narration": "So why do polar bears keep 'invading' Iceland? They're not invading. They're vagrants — animals carried hundreds of miles off course by drifting sea ice and their own navigation errors, pushed by severe weather. Iceland sits in the drift's path. When they arrive, they find a habitat where they cannot survive. The bear on the beach isn't an invader. It's the loneliest accident in nature.",
+   "shots": [
+    {
+     "cue": "invader",
+     "type": "image",
+     "src": "images/ep20261222r637/lynx_kitten.jpg",
+     "caption": "Old church, Vestmannaeyjar",
+     "move": "left",
+     "sub": "Iceland, 2014"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r637/lynx_lynx_4_jpg.jpg",
+   "caption": "Nordic summer evening",
+   "move": "left",
+   "sub": "1899–1900",
+   "date": "PRESENT DAY",
+   "narration": "Here's my question for you: if you were that bear, would you ride the ice back out to sea — or take your chances on land? Drop it in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261222r637/1835_murray_map_of_the_arcti.jpg",
+     "caption": "Nordic windows",
+     "move": "left",
+     "sub": "2013"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ICE FLOE HIGHWAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iceland",
+    "Greenland"
+   ],
+   "highlight": [
+    "Greenland"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE ARCTIC CONVEYOR",
+   "date": "PRESENT DAY",
+   "narration": "Let's zoom in on how that ice raft actually works. Arctic sea ice acts like a massive conveyor belt, shifting constantly with polar winds and ocean currents. A polar bear hunting seals on a drifting floe can drift for weeks without realizing the ice is moving south toward warmer waters.",
+   "shots": [
+    {
+     "cue": "conveyor",
+     "type": "image",
+     "src": "images/ep20261222r637/olav_altar_frontal_replica_v.jpg",
+     "caption": "Arctic ice shelf",
+     "move": "left",
+     "sub": "NASA IceBridge"
+    },
+    {
+     "cue": "waters",
+     "type": "image",
+     "src": "images/ep20261222r637/nordic_art_nouveau_decorativ.jpg",
+     "caption": "Arctic map",
+     "move": "left",
+     "sub": "John Murray, 1835"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iceland"
+   ],
+   "highlight": [
+    "Iceland"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "STRANDED ASHORE",
+   "date": "PRESENT DAY",
+   "narration": "By the time the ice melts or grinds against a rocky northern shore, the bear steps off onto foreign land. It didn't make a navigation mistake. The entire floor beneath its paws was moving. But what happens next to an apex predator stranded on an island with no seals?",
+   "shots": [
+    {
+     "cue": "land",
+     "type": "image",
+     "src": "images/ep20261222r637/1828_british_arctic_explorat.jpg",
+     "caption": "Icelandic coast",
+     "move": "left",
+     "sub": "Vestmannaeyjar"
+    },
+    {
+     "cue": "seals",
+     "type": "image",
+     "src": "images/ep20261222r637/am_sandauhafen_nordic_odysse.jpg",
+     "caption": "Seal on beach",
+     "move": "left",
+     "sub": "Onrus Beach, 2024"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHEN WORLDS COLLIDE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iceland"
+   ],
+   "highlight": [
+    "Iceland"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE ICE EDGE",
+   "date": "PRESENT DAY",
+   "narration": "Here is the exact answer to why polar bears in Iceland are such a rare puzzle. Iceland sits right at the southern edge where drift ice occasionally arrives from Greenland. The bear steps off the ice into a land populated by humans, sheep, and zero ringed seals.",
+   "shots": [
+    {
+     "cue": "puzzle",
+     "type": "image",
+     "src": "images/ep20261222r637/arctic_exploration_ice.jpg",
+     "caption": "Arctic display",
+     "move": "left"
+    },
+    {
+     "cue": "seals",
+     "type": "image",
+     "src": "images/ep20261222r637/photograph_of_arctic_explora.jpg",
+     "caption": "Eurasian lynx",
+     "move": "left",
+     "sub": "Skåne Zoo, 2009"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iceland",
+    "Greenland"
+   ],
+   "highlight": [
+    "Iceland"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DENMARK STRAIT",
+   "date": "PRESENT DAY",
+   "narration": "Without its natural hunting grounds on frozen sea ice, the wandering bear cannot catch enough food to survive long-term in the wild there. It is biology's ultimate mismatch: a magnificent traveler arriving in the wrong world entirely. Would you try to swim back north across the open Denmark Strait? Drop your thoughts in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "mismatch",
+     "type": "image",
+     "src": "images/ep20261222r637/nordic_bronze_age_swords_and.jpg",
+     "caption": "Nordic summer",
+     "move": "left",
+     "fit": "contain",
+     "sub": "1899–1900"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261222r637/bergh_richard_nordic_summer.jpg",
+     "caption": "Nordic windows",
+     "move": "left",
+     "sub": "2013"
+    }
+   ]
+  }
+ ]
+}
