@@ -1,13 +1,5 @@
 [
  {
-  "run": "50518046050",
-  "date": "2026-12-19 17:47",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube channel has reached its daily video upload limit imposed by YouTube, resulting in an uploadLimitExceeded error.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50519028624",
   "date": "2026-12-19 17:57",
   "step": "6 Upload to YouTube",
@@ -784,16 +776,24 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "50954959355",
-  "date": "2026-12-22 02:49",
+  "run": "50954788208",
+  "date": "2026-12-22 02:46",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "50956586444",
-  "date": "2026-12-22 02:58",
+  "run": "50956102727",
+  "date": "2026-12-22 02:54",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50957347314",
+  "date": "2026-12-22 03:02",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
