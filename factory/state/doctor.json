@@ -1,13 +1,5 @@
 [
  {
-  "run": "50453628184",
-  "date": "2026-12-19 06:32",
-  "step": "6 Upload to YouTube",
-  "kind": "needs_user",
-  "summary": "The YouTube upload failed because the OAuth refresh token has likely expired. This is common for Google Cloud projects in 'Testing' mode, which enforces a 7-day token expiration.",
-  "action": "opened an issue for you"
- },
- {
   "run": "50455324716",
   "date": "2026-12-19 06:49",
   "step": "6 Upload to YouTube",
@@ -795,6 +787,14 @@
   "run": "50941148820",
   "date": "2026-12-22 01:20",
   "step": "2 Research, write, fact-check, quality gate",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50942697183",
+  "date": "2026-12-22 01:29",
+  "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
