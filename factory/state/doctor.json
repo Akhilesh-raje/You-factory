@@ -1,13 +1,5 @@
 [
  {
-  "run": "50450132792",
-  "date": "2026-12-19 05:56",
-  "step": "7 Archive to Google Drive (one folder per video) and prune",
-  "kind": "needs_user",
-  "summary": "The Google Drive API refresh token has expired (likely due to the 7-day limit for apps in 'Testing' status), preventing the archival of video files.",
-  "action": "opened an issue for you"
- },
- {
   "run": "50452437533",
   "date": "2026-12-19 06:19",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50940559202",
+  "date": "2026-12-22 01:10",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "All configured free Gemini and OpenRouter LLM providers returned rate limit (429), quota exceeded, or not found errors during topic generation.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
