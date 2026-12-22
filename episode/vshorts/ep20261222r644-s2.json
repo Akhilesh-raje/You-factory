@@ -1,0 +1,44 @@
+{
+ "title": "THE DOOMSDAY VAULT / SAVING EVERY SEED",
+ "shortTitle": [
+  "THE DOOMSDAY VAULT",
+  "SAVING EVERY SEED"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261222r644/svalbard_global_seed_vault_l.jpg",
+   "caption": "The Seed Vault",
+   "sub": "",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Deep inside an Arctic mountain sits the Global Seed Vault, holding a backup of every crop on Earth.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "-18°C",
+   "label": "STORAGE TEMP",
+   "narration": "The Svalbard Global Seed Vault was established to preserve crop diversity as a safeguard against disasters.",
+   "shots": [],
+   "bg": "images/ep20261222r644/longyearbyen_sykehus_2022.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261222r644/climate_change_icon.jpg",
+   "caption": "Arctic warming",
+   "sub": "",
+   "move": "out",
+   "fit": "contain",
+   "narration": "But the town outside is warming faster than anywhere else. Learn why on Polo.",
+   "shots": []
+  }
+ ]
+}

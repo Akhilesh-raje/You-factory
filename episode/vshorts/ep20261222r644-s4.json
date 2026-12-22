@@ -1,0 +1,39 @@
+{
+ "title": "ARCTIC WARFARE / BATTLE FOR COAL",
+ "shortTitle": [
+  "ARCTIC WARFARE",
+  "BATTLE FOR COAL"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261222r644/longyearbyen_sykehus_2022.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261222r644/longyearbyen_1924_coal_plant.jpg",
+   "caption": "Surviving ruins",
+   "sub": "",
+   "move": "left",
+   "narration": "Only four buildings survived the fire. The miners had to rebuild everything from scratch after the war.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261222r644/taubanen_longyeabyen_06.jpg",
+   "caption": "Post-war rebuild",
+   "sub": "",
+   "move": "out",
+   "fit": "contain",
+   "narration": "It’s one of the most remote battlefields in history. Discover the rest on Polo.",
+   "shots": []
+  }
+ ]
+}

@@ -1,0 +1,525 @@
+{
+ "title": "Why Is It ILLEGAL to Die in This Town?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/longyearbyen_main_street_jpg.jpg",
+   "caption": "Longyearbyen main street",
+   "sub": "Svalbard, Norway",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "If you live in this Arctic town and you get seriously ill, the government will put you on a plane and fly you away immediately. You aren't being exiled. You're being saved from breaking the town's most famous rule: it is illegal to die here.",
+   "shots": [
+    {
+     "cue": "plane",
+     "type": "image",
+     "src": "images/ep20261222r644/digging_in_permafrost.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/longyearbyen_panorama_july20.jpg",
+   "caption": "The northernmost town",
+   "sub": "Svalbard",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "I'm Maya, and this is Polo—and the reason for this law is actually terrifying. We are in Longyearbyen, the capital and largest settled area of Svalbard, with a population of about 2,400–2,800. It is the northernmost town on Earth, and it sits on a layer of permafrost that never melts.",
+   "shots": [
+    {
+     "cue": "permafrost",
+     "type": "image",
+     "src": "images/ep20261222r644/digging_in_permafrost.jpg",
+     "caption": "Frozen ground",
+     "sub": "Svalbard",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/ice_wedge_hg.jpg",
+   "caption": "Ground ice",
+   "sub": "Longyearbyen",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "In most places, when a body is buried, nature takes its course and everything breaks down. But here, the ground is a giant freezer. In 1950, it was discovered that the bodies buried in the local graveyard were failing to decompose because of the permafrost. But the lack of rot wasn't the problem.",
+   "shots": [
+    {
+     "cue": "problem",
+     "type": "image",
+     "src": "images/ep20261222r644/coulombe_2019_ground_ice_dia.jpg",
+     "caption": "Permafrost layers",
+     "sub": "Scientific diagram",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GHOST IN THE SOIL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/longyearbyen_outskirts.jpg",
+   "caption": "The old graveyard area",
+   "sub": "Svalbard",
+   "move": "out",
+   "fit": "contain",
+   "date": "1918",
+   "narration": "During 1918, the Spanish flu claimed eleven lives within Longyear City. It killed eleven people almost instantly. They were buried in a small graveyard at the foot of the mountains. Decades later, scientists realized something horrifying: because the bodies never decomposed, the virus might still be alive inside them.",
+   "shots": [
+    {
+     "cue": "alive",
+     "type": "image",
+     "src": "images/ep20261222r644/langer_2023_thawed_pollution.jpg",
+     "caption": "Pathogen risk",
+     "sub": "Arctic research",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/massive_ice_retrogressive_th.jpg",
+   "caption": "Thawing ice",
+   "sub": "Arctic coast",
+   "move": "in",
+   "date": "1918",
+   "narration": "When researchers finally exhumed the bodies in the late nineties, they found the Spanish Flu virus was perfectly preserved. If the permafrost ever thawed, these 'zombie' diseases could potentially escape and start a new pandemic. So, the town council made a choice. They stopped all burials to keep the town safe. But death isn't the only thing that's different here.",
+   "shots": [
+    {
+     "cue": "different",
+     "type": "image",
+     "src": "images/ep20261222r644/longyearbyen_1989.jpg",
+     "caption": "Longyearbyen in 1989",
+     "sub": "Svalbard",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE AMERICAN COAL KING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/longyearbyen_1924_coal_plant.jpg",
+   "caption": "Old coal plant",
+   "sub": "1924",
+   "move": "out",
+   "date": "1906",
+   "narration": "Longyearbyen wasn't founded by Norwegians. It was started by an American industrialist named John Munro Longyear. American businessman John Munro Longyear toured Spitsbergen in 1901 and crossed paths with a group searching for coal. He bought the land and started a mining company, naming the place Longyear City.",
+   "shots": [
+    {
+     "cue": "coal",
+     "type": "image",
+     "src": "images/ep20261222r644/2014_21_29_7.jpg",
+     "caption": "Mining history",
+     "sub": "Archive drawing",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/taubanen_longyeabyen_06.jpg",
+   "caption": "Coal cable-way",
+   "sub": "Pre-1946",
+   "move": "in",
+   "fit": "contain",
+   "date": "1906",
+   "narration": "For years, this was a company town. The mining company owned everything—the houses, the store, even the money. They used special banknotes that only worked in Svalbard. It was a brutal, cold life. In 1920, a coal dust explosion killed 26 men in a single moment. But the town's biggest challenge was about to come from the sky.",
+   "shots": [
+    {
+     "cue": "sky",
+     "type": "image",
+     "src": "images/ep20261222r644/nor_2016_svalbard_longyearby.jpg",
+     "caption": "Old Mine 2b",
+     "sub": "Svalbard",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BOMBS IN THE ARCTIC",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany"
+   ],
+   "highlight": [
+    "Norway"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EVACUATION ROUTE",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1943",
+   "narration": "During World War II, this remote outpost became a strategic prize. The Germans wanted the coal and the weather data. On 3 September 1941, 765 people were evacuated from Longyearbyen to Scotland, leaving the town depopulated. Then, in September 1943, the German navy sent two massive battleships, including the Tirpitz, to level the place.",
+   "shots": [
+    {
+     "cue": "level",
+     "type": "image",
+     "src": "images/ep20261222r644/longyearbyen_spisshus_2022.jpg",
+     "caption": "Rebuilt houses",
+     "sub": "Longyearbyen",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/pict4417sykhus_jpg.jpg",
+   "caption": "The hospital",
+   "sub": "Built on stilts",
+   "move": "in",
+   "date": "1943",
+   "narration": "They fired on the town until almost everything was gone. Only four buildings survived the fire: the hospital, the power station, and two offices. When the miners returned in 1945, they had to rebuild from scratch. They built a new town, a new school, and even a farm for fresh milk. But as the town modernized, the ground beneath them started to change.",
+   "shots": [
+    {
+     "cue": "change",
+     "type": "image",
+     "src": "images/ep20261222r644/climate_change_icon.jpg",
+     "caption": "Warming patterns",
+     "sub": "Scientific data",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FASTEST WARMING PLACE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/beaufort_permafrost2_jpg.jpg",
+   "caption": "Thawing permafrost",
+   "sub": "Arctic Ocean",
+   "move": "out",
+   "date": "21ST CENTURY",
+   "narration": "Today, Longyearbyen is the fastest-warming town on the planet. In 2020, it hit a record high of about 21 degrees Celsius. That might sound nice, but for a town built on ice, it’s a disaster. The permafrost is melting, causing houses to shift and even triggering deadly avalanches. And this warming is threatening the world’s most important backup drive.",
+   "shots": [
+    {
+     "cue": "drive",
+     "type": "image",
+     "src": "images/ep20261222r644/svalbard_global_seed_vault_l.jpg",
+     "caption": "Global Seed Vault",
+     "sub": "February 2025",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/unis01.jpg",
+   "caption": "Research center",
+   "sub": "Svalbard",
+   "move": "in",
+   "date": "21ST CENTURY",
+   "narration": "Just outside town is the Svalbard Global Seed Vault. The Svalbard Global Seed Vault opened in 2008 to safely store seed samples from around the world. It’s designed to survive any global catastrophe. Operations in Longyearbyen stopped during 2017 after SNSK faced massive monetary deficits starting in 2014 from shifting markets. The seeds were safe, but it was a wake-up call. The ice isn't as permanent as we thought.",
+   "shots": [
+    {
+     "cue": "thought",
+     "type": "image",
+     "src": "images/ep20261222r644/hjort_2018_permafrost_infras.jpg",
+     "caption": "Infrastructure risk",
+     "sub": "2018 study",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIFE ABOVE ALL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/longyearbyen_sykehus_2022.jpg",
+   "caption": "Local hospital",
+   "sub": "Longyearbyen",
+   "move": "out",
+   "date": "2024",
+   "narration": "Because of the danger of melting ice and those preserved viruses, the ban on dying remains. If you are a resident and your time is coming, you are flown to the mainland to spend your final days. There is no maternity ward here either; mothers fly to the mainland weeks before their due date. This is a town for the living.",
+   "shots": [
+    {
+     "cue": "living",
+     "type": "image",
+     "src": "images/ep20261222r644/longyearbyen_unterwegs_in_lo.jpg",
+     "caption": "Daily life",
+     "sub": "78 degrees North",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/kjell_henriksen_observatory.jpg",
+   "caption": "Arctic observatory",
+   "sub": "Svalbard",
+   "move": "in",
+   "date": "2024",
+   "narration": "Even the coal mines are closing down. Svalbard's final active Norwegian pit, Mine 7, shut down on June 30, 2025. Longyearbyen is transforming from a rough mining camp into a hub for scientists and tourists. It’s a place where you can see the northern lights for months on end, but you can never truly rest in peace.",
+   "shots": [
+    {
+     "cue": "peace",
+     "type": "image",
+     "src": "images/ep20261222r644/longyearbyen_view_from_the_m.jpg",
+     "caption": "The valley view",
+     "sub": "May 2016",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/svalbard_dscf1400_2384911859.jpg",
+   "caption": "Polar night",
+   "sub": "Longyearbyen",
+   "move": "out",
+   "old": true,
+   "date": "2024",
+   "narration": "So, would you live in a town where the ground itself won't let you be buried? Let me know in the comments if you could handle 111 days of darkness every year. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "map",
+     "type": "map",
+     "focus": [
+      "Greenland"
+     ],
+     "highlight": [
+      "Greenland"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE HIGH ARCTIC"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GHOST TOWN ACROSS THE BAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/barentsburgfromdock_jpg.jpg",
+   "caption": "Ghost settlements",
+   "sub": "Svalbard fjords",
+   "move": "in",
+   "date": "20TH CENTURY",
+   "narration": "If you look across the icy waters of Adventfjorden from Longyearbyen, you can see the haunting wooden skeletons of abandoned settlements like Hiorthhamn and Advent City. These places were built during earlier coal rushes, when prospectors hoped to carve a fortune out of the frozen cliffs. But they didn't last.",
+   "shots": [
+    {
+     "cue": "last",
+     "type": "image",
+     "src": "images/ep20261222r644/longyeardalen.jpg",
+     "caption": "Longyear Valley",
+     "sub": "Spitsbergen",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/longyearbyen_as_of_2022.jpg",
+   "caption": "Modern Longyearbyen",
+   "sub": "East side",
+   "move": "out",
+   "date": "20TH CENTURY",
+   "narration": "Life in these outlying camps was punishingly isolated. Workers lived in cramped wooden barracks through months of pitch-black polar night, surviving on salted fish and canned rations. When the mines proved unprofitable or exhausted, the companies simply walked away, leaving buildings intact in the deep freeze. But nature is slowly reclaiming them.",
+   "shots": [
+    {
+     "cue": "them",
+     "type": "image",
+     "src": "images/ep20261222r644/kuznetsk_alatau_3.jpg",
+     "caption": "Siberian parallel",
+     "sub": "Arctic landscape",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/university_centre_in_svalbar.jpg",
+   "caption": "University Centre",
+   "sub": "Svalbard",
+   "move": "in",
+   "date": "20TH CENTURY",
+   "narration": "Today, those ghostly ruins serve as a reminder of how fragile human ambition is in the high Arctic. Yet while old mining camps decay, Longyearbyen itself reinvented its entire identity. It swapped coal dust for satellite dishes and university lecture halls, becoming a bustling modern hub at 78 degrees north.",
+   "shots": [
+    {
+     "cue": "north",
+     "type": "image",
+     "src": "images/ep20261222r644/telenor_base_stations_hotell.jpg",
+     "caption": "Satellite link",
+     "sub": "Bjørndalen",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ARCTIC FRONTIER TODAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/leif_terje_aunevik_mayor_of.jpg",
+   "caption": "Leif Terje Aunevik",
+   "sub": "Mayor of Longyearbyen",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "So why did this town really ban dying? It wasn't just about ancient viruses or stubborn permafrost. It was a pragmatic realization that a tiny community on the edge of the world cannot sustain a traditional end of life when every body refuses to decay and every medical emergency requires an eight-hundred-mile flight.",
+   "shots": [
+    {
+     "cue": "flight",
+     "type": "image",
+     "src": "images/ep20261222r644/longyearbyen_kulturhuset_img.jpg",
+     "caption": "Culture House",
+     "sub": "Longyearbyen",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/longyearbyen_skole_img_2955.jpg",
+   "caption": "Local school",
+   "sub": "Svalbard",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "By sending expectant mothers and the terminally ill south to the mainland, Longyearbyen protects its living residents from risks they simply cannot manage in the frozen wilderness. It's a town built entirely for the living, operating on rules dictated by ice and survival. Would you trade mainland comforts for months of endless winter night? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261222r644/kjell_henriksen_observatory.jpg",
+     "caption": "Observatory",
+     "sub": "Svalbard skies",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PERMAFROST VAULT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/ice_wedge_hg.jpg",
+   "caption": "Ground ice wedge",
+   "sub": "Svalbard",
+   "move": "out",
+   "date": "SCIENCE TODAY",
+   "narration": "Digging into the earth here reveals secrets far beyond old mining tools. The frozen ground acts as a natural preservation vault, locking away not just ancient flu strains, but massive wedges of pure ground ice that shape the entire landscape.",
+   "shots": [
+    {
+     "cue": "landscape",
+     "type": "image",
+     "src": "images/ep20261222r644/massive_ice_retrogressive_th.jpg",
+     "caption": "Thawing cliffs",
+     "sub": "Arctic Coast",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/pict4417sykhus_jpg.jpg",
+   "caption": "Building stilts",
+   "sub": "Longyearbyen",
+   "move": "in",
+   "date": "SCIENCE TODAY",
+   "narration": "As global temperatures rise at record speeds, these deep ice formations begin to melt and shift. Buildings constructed decades ago on wooden stilts now require constant engineering fixes just to stay level on the sliding slopes.",
+   "shots": [
+    {
+     "cue": "slopes",
+     "type": "image",
+     "src": "images/ep20261222r644/hjort_2018_permafrost_infras.jpg",
+     "caption": "Infrastructure risk",
+     "sub": "Research data",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIVING WITHOUT END",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/langer_2023_thawed_pollution.jpg",
+   "caption": "Pathogen study",
+   "sub": "Permafrost",
+   "move": "out",
+   "date": "CONCLUSION",
+   "narration": "So why did Longyearbyen really ban dying? Because science proved that the permafrost preserves pathogens forever, and a tiny Arctic community cannot risk a disease outbreak from its own graves.",
+   "shots": [
+    {
+     "cue": "outbreak",
+     "type": "image",
+     "src": "images/ep20261222r644/longyearbyen_sykehus_2022.jpg",
+     "caption": "Local hospital",
+     "sub": "Svalbard",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261222r644/longyearbyen_main_street_jpg.jpg",
+   "caption": "Main street",
+   "sub": "Longyearbyen",
+   "move": "in",
+   "date": "CONCLUSION",
+   "narration": "By flying the sick and elderly to mainland Norway, the town ensures its frozen ground stays undisturbed. Would you move to a place where you are legally required to leave before your final days? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261222r644/1973hdr_longyearbyen.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  }
+ ]
+}
