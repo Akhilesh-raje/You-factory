@@ -1,13 +1,5 @@
 [
  {
-  "run": "50762440604",
-  "date": "2026-12-21 09:04",
-  "step": "6 Upload to YouTube",
-  "kind": "needs_user",
-  "summary": "The YouTube authentication token for the 'main' channel has likely expired or been revoked, as uploads for this channel have been failing for several days while other channels (like 'bharat') continue to work.",
-  "action": "opened an issue for you"
- },
- {
   "run": "50797442744",
   "date": "2026-12-21 12:25",
   "step": "6 Upload to YouTube",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The workflow step failed due to temporary HTTP 503 service unavailable errors, rate limits (HTTP 429) from free LLM and OpenRouter providers, and a Wikimedia Commons search timeout. These external API hiccups caused downstream JSON parsing and token failures.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51149018314",
+  "date": "2026-12-22 19:40",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed mid-execution due to a temporary network or API glitch while publishing the long-form video and shorts.",
   "action": "re-ran the factory once"
  }
 ]
