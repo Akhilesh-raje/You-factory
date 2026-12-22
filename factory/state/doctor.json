@@ -1,13 +1,5 @@
 [
  {
-  "run": "50738224860",
-  "date": "2026-12-21 06:14",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The quality gate rejected the generated episode because the word count (221) fell below the required range (937-2392) due to multiple free LLM failures and Wikimedia search rate limits ('cirrussearch-too-busy-error') during the extension and repair rounds.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50741282419",
   "date": "2026-12-21 06:36",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or API connection timeout during the upload process for episode ep20261222r642.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51083724229",
+  "date": "2026-12-22 15:20",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The automated run failed due to a combination of temporary Wikimedia Commons search timeouts, rate-limiting on OpenRouter free models, and a malformed LLM JSON response from Gemini during episode drafting.",
+  "action": "re-ran the factory once"
  }
 ]
