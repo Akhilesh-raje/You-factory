@@ -1,0 +1,799 @@
+{
+ "title": "Rudraprayag Ka Woh SHAITAN Kaun Tha? | The Man-eating Leopard",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/traditional_house_with_cattl.jpg",
+   "caption": "पुराने उत्तराखंड का एक घर",
+   "sub": "Garhwal Hills",
+   "move": "in",
+   "fit": "contain",
+   "date": "1918-1926",
+   "narration": "इमेजिन कीजिए, 1918 का दौर है और आप गढ़वाल के एक छोटे से पहाड़ी गाँव में हैं। सूरज ढलते ही सन्नाटा छा जाता है, क्योंकि बाहर एक ऐसा शिकारी घूम रहा है जिसे जानवरों से ज्यादा इंसानों का मांस पसंद है।",
+   "shots": [
+    {
+     "cue": "शिकारी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "UTTARAKHAND"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/himalayas_near_ukhimath_rudr.jpg",
+   "caption": "रुद्रप्रयाग का इलाका",
+   "sub": "Uttarakhand",
+   "move": "out",
+   "date": "1918-1926",
+   "narration": "पोलो यहाँ। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—ये कहानी है रुद्रप्रयाग के उस तेंदुए की, जिसने सरकारी रिकॉर्ड के हिसाब से 125 लोगों को मारा, पर असल गिनती शायद कहीं ज्यादा थी।",
+   "shots": [
+    {
+     "cue": "125",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/western_front_1918_german.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Leopard Length",
+   "sub": "Feet",
+   "items": [
+    {
+     "label": "Average Leopard",
+     "value": 6.2,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Rudraprayag Leopard",
+     "value": 7.4,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1918-1926",
+   "narration": "ये कोई आम तेंदुआ नहीं, बल्कि 7 फीट 5 इंच लंबा एक विशाल नर था। 1918 से 1926 तक, पूरे 8 साल इसने ऐसा खौफ फैलाया कि लोग रात के वक्त अपने ही घर में कैदी बन कर रह गए थे।",
+   "shots": [
+    {
+     "cue": "कैद",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/terrace_farming_in_a_small_h.jpg",
+     "caption": "पहाड़ी गाँव",
+     "sub": "Kumaon Region",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/himalayas_kedarnath_and_neel.jpg",
+   "caption": "केदारनाथ का रास्ता",
+   "sub": "Rudraprayag",
+   "move": "out",
+   "date": "1918-1926",
+   "narration": "सबसे बड़ी मुश्किल ये थी कि केदारनाथ और बद्रीनाथ जाने वाले 60,000 तीर्थयात्री हर साल इसी के इलाके से गुजरते थे। पर ये तेंदुआ इतना शातिर कैसे बना कि आर्मी और प्रोफेशनल शिकारी भी इसे छू नहीं पाए?",
+   "shots": [
+    {
+     "cue": "गुजरते",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/road_to_triyuginarayan.jpg",
+     "caption": "पहाड़ी रास्ते",
+     "sub": "Uttarakhand",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DARWAZE TODNE WALA SHAITAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/traditional_house_with_cattl.jpg",
+   "caption": "मिट्टी और लकड़ी के घर",
+   "sub": "Ancient Style",
+   "move": "in",
+   "fit": "contain",
+   "date": "1920S",
+   "narration": "इसकी दहशत की वजह थी इसकी हिम्मत—ये बंद दरवाजे तोड़ देता, खिड़कियों से छलांग लगाता और मिट्टी की दीवारों को पंजों से खोदकर लोगों को घसीट ले जाता था। ये इंसानों से डरता नहीं, उन्हें शिकार समझता था।",
+   "shots": [
+    {
+     "cue": "दीवारों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/sorag_village_in_bageshwar_d.jpg",
+     "caption": "दूर-दराज के गाँव",
+     "sub": "Himalayas",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Death Toll Estimates",
+   "items": [
+    {
+     "label": "Official Record",
+     "value": "125",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Estimated",
+     "value": "200+",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1920S",
+   "narration": "सोचिए, घर के अंदर भी कोई सुरक्षित नहीं था। रिकॉर्ड में 125 मौतें दर्ज हैं, लेकिन जिम कॉर्बेट का मानना था कि कई जख्मी लोग और अनरिपोर्टेड केसेस मिलाकर ये आंकड़ा काफी बड़ा रहा होगा।",
+   "shots": [
+    {
+     "cue": "मानना",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/gairsari_village_rudraprayag.jpg",
+     "caption": "रुद्रप्रयाग का गाँव",
+     "sub": "Uttarakhand",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/western_front_1918_german.jpg",
+   "caption": "उस दौर की आर्मी",
+   "sub": "1918 Era",
+   "move": "in",
+   "date": "1920S",
+   "narration": "ब्रिटिश सरकार ने इनाम रखा, गोरखा और ब्रिटिश फौज की टुकड़ियाँ भेजी गईं, यहाँ तक कि भारी 'गिन ट्रैप्स' और जहर का भी इस्तेमाल हुआ। पर वो तेंदुआ हर जाल से बच निकलता था।",
+   "shots": [
+    {
+     "cue": "'गिन",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/camels_back_village_view_gha.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/peaceful_himalayan_morning_3.jpg",
+   "caption": "सुनसान पहाड़",
+   "sub": "Mussourie Range",
+   "move": "out",
+   "fit": "contain",
+   "date": "1920S",
+   "narration": "आलम ये था कि लोग घर के अंदर सांस लेने में भी डरते थे। पर सवाल ये है कि एक जंगली जानवर आखिर इतना बड़ा आदमखोर बना कैसे? क्या ये सिर्फ उसकी फितरत थी या हमारी कोई गलती?",
+   "shots": [
+    {
+     "cue": "जंगली",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/himalayan_griffon_pair.jpg",
+     "caption": "आसमान से नजर",
+     "sub": "Munsiari",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AADAMKHOR BANNE KA RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/gurney_house_nainital_india.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1918",
+   "narration": "जिम कॉर्बेट ने इसका एक बहुत गहरा कारण बताया है। 1918 में जब 'वॉर फीवर' यानी इन्फ्लुएंजा की महामारी फैली, तो पहाड़ों में लाशों के ढेर लग गए थे और हालात बेकाबू हो गए थे।",
+   "shots": [
+    {
+     "cue": "महामारी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/corbett_house_at_kaladhungi.jpg",
+     "caption": "युद्ध और बीमारी का दौर",
+     "move": "in",
+     "sub": "1918"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/alaknanda_river.jpg",
+   "caption": "अलकनंदा नदी",
+   "sub": "Rudraprayag",
+   "move": "out",
+   "date": "1918",
+   "narration": "श्मशान कम पड़ गए और कई शवों को बिना जलाए जंगलों में छोड़ दिया गया। कॉर्बेट के मुताबिक, इन शवों को खाकर ही इस तेंदुए को इंसानी मांस का चस्का लगा था।",
+   "shots": [
+    {
+     "cue": "मुताबिक",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/sorag_village_in_bageshwar_d.jpg",
+     "caption": "जंगल का किनारा",
+     "sub": "Himalayan Spurs",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Reason for Man-eating",
+   "items": [
+    {
+     "label": "Normal Case",
+     "value": "Old/Injured",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Rudraprayag",
+     "value": "Human Flesh Habit",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1918",
+   "narration": "जब महामारी खत्म हुई, तो खाने की तलाश में ये तेंदुआ जिंदा इंसानों का शिकार करने लगा। ये न तो बूढ़ा था और न ही बीमार, बल्कि अपनी पूरी ताकत में एक परफेक्ट किलर बन चुका था।",
+   "shots": [
+    {
+     "cue": "ताकत",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/jonas_bros_tiger_rug_adverti.jpg",
+     "caption": "बड़ा शिकारी",
+     "sub": "Historical Ad",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/corbett_house_at_kaladhungi.jpg",
+   "caption": "जिम कॉर्बेट का घर",
+   "sub": "Kaladhungi",
+   "move": "out",
+   "date": "1918",
+   "narration": "गढ़वाल के इस 'शैतान' को खत्म करने के लिए अब एक ऐसे इंसान की जरूरत थी जो जंगल की भाषा समझता हो। और यहीं एंट्री होती है एडवर्ड जेम्स कॉर्बेट की, जिन्हें हम जिम कॉर्बेट कहते हैं।",
+   "shots": [
+    {
+     "cue": "भाषा",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KUMAON & GARHWAL"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "JIM CORBETT: ASLI SHIKARI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/gurney_house_nainital_india.jpg",
+   "caption": "जिम कॉर्बेट का घर",
+   "sub": "Nainital",
+   "move": "in",
+   "old": true,
+   "date": "1875-1925",
+   "narration": "नैनीताल में जन्मे कॉर्बेट रेलवे में काम करते थे और वर्ल्ड वॉर 1 में कुमाऊं लेबर कॉर्प्स के मेजर रह चुके थे। उन्हें बचपन से ही पहाड़ों और जंगलों की रग-रग का पता था।",
+   "shots": [
+    {
+     "cue": "रेलवे",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MOKAMEH GHAT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/gangotri_india_esa415382.jpg",
+   "caption": "कॉर्बेट म्यूजियम",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Uttarakhand",
+   "date": "1875-1925",
+   "narration": "कॉर्बेट शुरुआत में शौक के लिए शिकार करते थे। उनके पास उनकी पसंदीदा .275 रिग्बी राइफल थी, जो उन्हें चंपावत की आदमखोर बाघिन को मारने के बाद तोहफे में मिली थी।",
+   "shots": [
+    {
+     "cue": "तोहफे",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/majestic_himalayan_range_vis.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/camels_back_village_view_gha.jpg",
+   "caption": "पहाड़ी नजारा",
+   "sub": "Uttarakhand",
+   "move": "in",
+   "date": "1875-1925",
+   "narration": "1925 के अंत में, 50 साल की उम्र में वो रुद्रप्रयाग पहुँचे। उनकी बहन मैगी ने उन्हें मना भी किया, पर कॉर्बेट जानते थे कि अगर वो नहीं रुके, तो ये मौत का तांडव कभी खत्म नहीं होगा।",
+   "shots": [
+    {
+     "cue": "किया",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/majestic_himalayan_range_vis.jpg",
+     "caption": "हिमालय की चोटियाँ",
+     "sub": "Garhwal",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/jim_corbett_grave.jpg",
+   "caption": "जंगल का रास्ता",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Bageshwar",
+   "date": "1875-1925",
+   "narration": "उन्होंने 10 हफ़्तों तक उस तेंदुए का पीछा किया। कई रातें मचान पर जागकर बिताईं और एक बार तो ऐसा हुआ कि वो खुद शिकारी से शिकार बनने की कगार पर पहुँच गए थे।",
+   "shots": [
+    {
+     "cue": "शिकारी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/4_gateway_to_deoriatal.jpg",
+     "caption": "जंगल का गेट",
+     "sub": "Deoria Tal",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AAKHRI MUQABLA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/alaknanda_river.jpg",
+   "caption": "रुद्रप्रयाग का पुल",
+   "sub": "NH-58 View",
+   "move": "in",
+   "date": "MAY 2, 1926",
+   "narration": "2 मई 1926 की वो आखिरी रात। कॉर्बेट को अपने बिजनेस के काम से अफ्रीका निकलना था, इसलिए ये उनकी आखिरी कोशिश थी। उन्होंने अंधेरे में एक चारे के पास मचान लगाया और इंतजार करने लगे।",
+   "shots": [
+    {
+     "cue": "मचान",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/gairsari_village_rudraprayag.jpg",
+     "caption": "गाँव की रात",
+     "sub": "Rudraprayag",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/kedar_peak_behind_kedarnath.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MAY 2, 1926",
+   "narration": "जैसे ही तेंदुए ने चारे पर हमला किया, कॉर्बेट की रिग्बी राइफल गरज उठी। 8 साल से गढ़वाल को थर्राने वाला वो आदमखोर आखिरकार एक सटीक गोली से ढेर हो गया।",
+   "shots": [
+    {
+     "cue": "गढ़वाल",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/jonas_bros_tiger_rug_adverti.jpg",
+     "caption": "शिकार का अंत",
+     "sub": "Historical",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/uttarakhand_s_first_library.jpg",
+   "caption": "गाँव की यादें",
+   "sub": "Rudraprayag",
+   "move": "in",
+   "fit": "contain",
+   "date": "MAY 2, 1926",
+   "narration": "जब गाँव वालों ने उस तेंदुए को देखा, तो उनकी आँखों में राहत के आँसू थे। आज भी रुद्रप्रयाग में उस जगह पर एक साइनबोर्ड लगा है, जहाँ इस खौफनाक सफर का अंत हुआ था।",
+   "shots": [
+    {
+     "cue": "रुद्रप्रयाग",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/a_distant_view_of_damyanti_t.jpg",
+     "caption": "रुद्रप्रयाग का मंदिर",
+     "sub": "Uttarakhand",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/terrace_farming_in_a_small_h.jpg",
+   "caption": "बदलता हिमालय",
+   "move": "out",
+   "sub": "Nature",
+   "date": "MAY 2, 1926",
+   "narration": "रुद्रप्रयाग में आज भी इस जीत की याद में मेला लगता है। पर इस शिकार ने कॉर्बेट को अंदर से बदल दिया—वो सोचने लगे कि क्या जानवरों को मारना ही एकमात्र रास्ता है?",
+   "shots": [
+    {
+     "cue": "अंदर",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/gangotri_india_esa415382.jpg",
+     "caption": "गंगोत्री ग्लेशियर",
+     "sub": "Satellite View",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SHIKARI SE RAKSHAK TAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/himalayan_griffon_pair.jpg",
+   "caption": "जिम कॉर्बेट म्यूजियम",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Kaladhungi",
+   "date": "1930S-1955",
+   "narration": "उन्होंने बंदूक छोड़कर कैमरा उठा लिया और वाइल्डलाइफ फोटोग्राफी को बढ़ावा दिया। 1934 में उन्होंने भारत का पहला नेशनल पार्क बनवाया, जिसे आज हम 'जिम कॉर्बेट नेशनल पार्क' कहते हैं।",
+   "shots": [
+    {
+     "cue": "कैमरा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JIM CORBETT NATIONAL PARK"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/jim_corbett_grave.jpg",
+   "caption": "कॉर्बेट की कब्र",
+   "sub": "Nyeri, Kenya",
+   "move": "out",
+   "fit": "contain",
+   "date": "1930S-1955",
+   "narration": "आज़ादी के बाद वो अपनी बहन के साथ केन्या चले गए, जहाँ 1955 में उनका निधन हुआ। उनकी यादें आज भी नैनीताल के 'गर्नी हाउस' और केन्या की मिट्टी में दफन हैं।",
+   "shots": [
+    {
+     "cue": "निधन",
+     "type": "map",
+     "focus": [
+      "Kenya"
+     ],
+     "highlight": [
+      "Kenya"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NYERI"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/kedar_peak_behind_kedarnath.jpg",
+   "caption": "महान हिमालय",
+   "sub": "Kedar Peak",
+   "move": "in",
+   "date": "1930S-1955",
+   "narration": "रुद्रप्रयाग के तेंदुए की ये दास्तान हमें सिखाती है कि जब हम कुदरत के चक्र में दखल देते हैं, तो उसके नतीजे कितने डरावने हो सकते हैं।",
+   "shots": [
+    {
+     "cue": "चक्र",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/peaceful_himalayan_morning_3.jpg",
+     "caption": "प्रकृति का चक्र",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Munsiari"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/himalayas_kedarnath_and_neel.jpg",
+   "caption": "शांतिपूर्ण गाँव",
+   "move": "out",
+   "sub": "Uttarakhand",
+   "date": "1930S-1955",
+   "narration": "आपको क्या लगता है? क्या आज भी जंगलों की कटाई ऐसे आदमखोरों को जन्म दे रही है? कमेंट्स में बताइए। मैं हूँ मीरा, ये था Polo Hindi—सब्सक्राइब कीजिए, अगले मैप पर मिलते हैं।",
+   "shots": [
+    {
+     "cue": "मैप",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NAINITAL KA WOH LADKA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/himalayas_near_ukhimath_rudr.jpg",
+   "caption": "जिम कॉर्बेट का घर",
+   "move": "out",
+   "sub": "Nainital",
+   "date": "1875-1890",
+   "narration": "जिम कॉर्बेट का शिकारी बनना कोई इत्तेफाक नहीं था। 1875 में नैनीताल में जन्मे जिम ने बचपन स्थानीय नौकरों के बीच बिताया, जिनसे उन्होंने हिंदू रीति-रिवाज और जंगल की भाषा सीखी।",
+   "shots": [
+    {
+     "cue": "बचपन",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/4_gateway_to_deoriatal.jpg",
+     "caption": "पुराने समय का घर",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Uttarakhand"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "First Weapon Age",
+   "sub": "Years Old",
+   "items": [
+    {
+     "label": "First Gun",
+     "value": 8.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "First Big Cat",
+     "value": 10.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1875-1890",
+   "narration": "6 साल की उम्र में निमोनिया से लड़ने के बाद, 8 साल की उम्र में उनके हाथ में पहली पुरानी मजल-लोडिंग बंदूक आई। 10 साल की उम्र में उनकी निशानेबाजी देखकर फील्ड मार्शल अर्ल रॉबर्ट्स भी दंग रह गए थे।",
+   "shots": [
+    {
+     "cue": "मजललोडिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/road_to_triyuginarayan.jpg",
+     "caption": "नैनीताल की पहाड़ियाँ",
+     "move": "out",
+     "sub": "Himalayan Foothills"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/a_distant_view_of_damyanti_t.jpg",
+   "caption": "कॉर्बेट का म्यूजियम",
+   "move": "out",
+   "sub": "Kaladhungi",
+   "date": "1875-1890",
+   "narration": "उसी उम्र में उन्होंने अपना पहला तेंदुआ मारा। वो जंगल को किसी डिटेक्टिव की तरह पढ़ते थे—एक फौजी ने तो यहाँ तक कहा था कि कॉर्बेट एक जादूगर और मास्टर डिटेक्टिव का मिला-जुला रूप थे।",
+   "shots": [
+    {
+     "cue": "डिटेक्टिव",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/uttarakhand_s_first_library.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/western_front_1918_german.jpg",
+   "caption": "जंगली रास्ते",
+   "move": "left",
+   "sub": "Bageshwar",
+   "date": "1875-1890",
+   "narration": "वो पैरों के निशानों से बता सकते थे कि दुश्मन फौजी की बंदूक लोड है या नहीं। पर वही इंसान, जिसने रुद्रप्रयाग और पनार के तेंदुए जैसे 525 से ज्यादा लोगों के हत्यारों को मारा, बाद में उनकी सबसे बड़ी ढाल बना।",
+   "shots": [
+    {
+     "cue": "रुद्रप्रयाग",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/camels_back_village_view_gha.jpg",
+     "caption": "आसमान से नजर",
+     "move": "left",
+     "sub": "Munsiari"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WAR FEVER: MAUT KA RISHTA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/terrace_farming_in_a_small_h.jpg",
+   "caption": "1918 की महामारी",
+   "move": "left",
+   "sub": "Global Crisis",
+   "date": "1918-1955",
+   "narration": "1918 का 'वॉर फीवर' भारत के लिए एक त्रासदी था। पहाड़ों में इतने लोग मरे कि अंतिम संस्कार के लिए लकड़ियाँ कम पड़ गईं और शवों को बस बिना दफनाए छोड़ दिया गया।",
+   "shots": [
+    {
+     "cue": "संस्कार",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/himalayan_griffon_pair.jpg",
+     "caption": "विशाल हिमालय",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Garhwal"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Combined Death Toll",
+   "items": [
+    {
+     "label": "Rudraprayag Leopard",
+     "value": "125",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Panar Leopard",
+     "value": "400",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1918-1955",
+   "narration": "तेंदुए अक्सर आसान शिकार ढूंढते हैं। जब उन्हें ये शव मिले, तो उनकी फितरत बदल गई। रुद्रप्रयाग और पनार के सिर्फ दो तेंदुओं ने मिलकर 525 से ज्यादा लोगों को मार डाला—ये कुदरत के साथ हुई एक बड़ी गड़बड़ थी।",
+   "shots": [
+    {
+     "cue": "गड़बड़",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/gurney_house_nainital_india.jpg",
+     "caption": "तेंदुए का खौफ",
+     "move": "left",
+     "sub": "Historical Context"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/corbett_house_at_kaladhungi.jpg",
+   "caption": "पहाड़ी घर",
+   "move": "left",
+   "sub": "Uttarakhand",
+   "date": "1918-1955",
+   "narration": "जब महामारी थमी और लाशें मिलनी बंद हुईं, तब इन तेंदुओं ने जिंदा शिकार के लिए घरों के दरवाजे तोड़ना शुरू किया। कॉर्बेट ने अपनी आँखों से देखा था कि कैसे इंसानी लापरवाही ने जानवरों को 'शैतान' बना दिया था।",
+   "shots": [
+    {
+     "cue": "शुरू",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/gangotri_india_esa415382.jpg",
+     "caption": "अलकनंदा के किनारे",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Rudraprayag"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/majestic_himalayan_range_vis.jpg",
+   "caption": "हिमालय का संरक्षण",
+   "move": "left",
+   "sub": "Satellite View",
+   "date": "1918-1955",
+   "narration": "रुद्रप्रयाग का वो तेंदुआ 8 साल तक इसलिए नहीं पकड़ा गया क्योंकि वो कोई कमजोर जानवर नहीं, बल्कि हमारी छोड़ी हुई एक त्रासदी का नतीजा था। कॉर्बेट ने कैमरा इसलिए उठाया क्योंकि फोटोग्राफ्स हमेशा के लिए रहते थे।",
+   "shots": [
+    {
+     "cue": "कैमरा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r634/peaceful_himalayan_morning_3.jpg",
+     "caption": "संरक्षण की शुरुआत",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Corbett Museum"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r634/sorag_village_in_bageshwar_d.jpg",
+   "caption": "जिम कॉर्बेट की विरासत",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Nyeri, Kenya",
+   "date": "1918-1955",
+   "narration": "क्या आपको लगता है कि आज भी इंसानी दखलंदाजी जानवरों को हिंसक बना रही है? कमेंट्स में अपनी राय जरूर बताइए। मैं हूँ मीरा, ये था Polo Hindi। सब्सक्राइब कीजिए, अगले मैप पर मिलते हैं। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "मैप",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  }
+ ]
+}

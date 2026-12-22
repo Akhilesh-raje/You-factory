@@ -1,0 +1,47 @@
+{
+ "title": "JIM CORBETT KI GUN / THE .275 RIGBY",
+ "shortTitle": [
+  "JIM CORBETT KI GUN",
+  "THE .275 RIGBY"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "जिम कॉर्बेट ने रुद्रप्रयाग के तेंदुए को अपनी मशहूर .275 रिग्बी राइफल से मारा था।",
+   "type": "photo",
+   "src": "images/bharat-ep20261222r634/alaknanda_river.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261222r634/corbett_house_at_kaladhungi.jpg",
+   "caption": "कॉर्बेट म्यूजियम",
+   "sub": "Kaladhungi",
+   "move": "left",
+   "narration": "ये राइफल उन्हें तोहफे में मिली थी और आज भी राइफल बनाने वाली कंपनी के पास सुरक्षित है।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "narration": "इस रोमांचक शिकार की पूरी कहानी Polo Hindi पर देखें।",
+   "shots": [],
+   "bg": "images/bharat-ep20261222r634/terrace_farming_in_a_small_h.jpg"
+  }
+ ]
+}
