@@ -1,13 +1,5 @@
 [
  {
-  "run": "50520378440",
-  "date": "2026-12-19 18:11",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step failed due to a transient network interruption or API hiccup while communicating with the YouTube Data API during upload for episode ep20261219r265.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50521855746",
   "date": "2026-12-19 18:54",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "All the free AI writing models hit their free-tier limits at the same time — Gemini returned 'quota exceeded' (429) on three models and OpenRouter's free models were rate-limited upstream — so the topic step had no working model left and crashed. Two retired Gemini model names (404) and a tool-only model called without tools (400) also failed, but they were just fallbacks; the run should recover once the daily quota resets.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50958612863",
+  "date": "2026-12-22 03:10",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
  }
 ]
