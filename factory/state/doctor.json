@@ -1,13 +1,5 @@
 [
  {
-  "run": "50828341816",
-  "date": "2026-12-21 15:09",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "All free AI model providers (Gemini and OpenRouter) returned rate limit or quota exhaustion errors during topic generation, causing the step to fail.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50830386777",
   "date": "2026-12-21 15:40",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step or subsequent drive archive command experienced a temporary network timeout or API glitch during execution. Re-running the workflow or job should allow it to complete successfully.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51159647110",
+  "date": "2026-12-22 21:03",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube video upload step failed, likely due to hitting the daily YouTube Data API upload quota or rate limits during the batch upload of the main video and associated shorts.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
