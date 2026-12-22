@@ -1,13 +1,5 @@
 [
  {
-  "run": "50552153523",
-  "date": "2026-12-19 23:34",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The pipeline encountered a temporary Wikimedia Commons API rate-limit error ('cirrussearch-too-busy-error') and intermittent LLM free-tier rate limits (HTTP 429 and JSON parsing issues), which caused text generation to fall short of the required word count.",
-  "action": "already a retry - waiting for the next scheduled run"
- },
- {
   "run": "50557410632",
   "date": "2026-12-20 00:21",
   "step": "6 Upload to YouTube",
@@ -794,6 +786,14 @@
  {
   "run": "50967297572",
   "date": "2026-12-22 04:10",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50968692732",
+  "date": "2026-12-22 04:18",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
