@@ -1,13 +1,5 @@
 [
  {
-  "run": "50515711359",
-  "date": "2026-12-19 17:25",
-  "step": "6 Upload to YouTube",
-  "kind": "needs_user",
-  "summary": "Both the YouTube upload and Google Drive archival steps failed across multiple attempts today, which typically indicates that the Google OAuth refresh token has expired or been revoked.",
-  "action": "opened an issue for you"
- },
- {
   "run": "50516984166",
   "date": "2026-12-19 17:38",
   "step": "2 Research, write, fact-check, quality gate",
@@ -794,6 +786,14 @@
  {
   "run": "50952080041",
   "date": "2026-12-22 02:29",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50953468068",
+  "date": "2026-12-22 02:37",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
