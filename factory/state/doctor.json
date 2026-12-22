@@ -1,13 +1,5 @@
 [
  {
-  "run": "50461046773",
-  "date": "2026-12-19 07:54",
-  "step": "6 Upload to YouTube",
-  "kind": "needs_user",
-  "summary": "Google/YouTube OAuth authentication failed during upload and Google Drive archiving because the OAuth refresh token expired.",
-  "action": "opened an issue for you"
- },
- {
   "run": "50461380357",
   "date": "2026-12-19 08:08",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "Every free AI model the factory tried was out of quota or rate-limited: Google Gemini returned 'quota exceeded' (429) on all of its models because the daily free limit is used up, and the OpenRouter free models were rate-limited upstream. The step failed because no AI could generate the topic — the factory's code itself isn't broken, the free AI allowances simply ran out (two outdated model names returned 404 and one tool-only model returned 400, but those weren't what blocked the run).",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50944170637",
+  "date": "2026-12-22 01:45",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
  }
 ]
