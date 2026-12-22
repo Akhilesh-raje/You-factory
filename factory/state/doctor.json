@@ -1,13 +1,5 @@
 [
  {
-  "run": "50539645456",
-  "date": "2026-12-19 22:03",
-  "step": "4 Voice + render (resumable, retries stuck chunks)",
-  "kind": "bug",
-  "summary": "The shell script 'scripts/get_bluemarble.sh' lacks executable permissions, causing a PermissionError when invoked by the maps generation step.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/68"
- },
- {
   "run": "50545354829",
   "date": "2026-12-19 22:33",
   "step": "2 Research, write, fact-check, quality gate",
@@ -792,11 +784,19 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "50963121702",
-  "date": "2026-12-22 03:46",
-  "step": "2 Research, write, fact-check, quality gate",
+  "run": "50962982420",
+  "date": "2026-12-22 03:41",
+  "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50964452750",
+  "date": "2026-12-22 03:49",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "The factory burned through its free AI allowance for the day: every Gemini model replied 'you exceeded your current quota' (429) and all the backup free OpenRouter models were rate-limited, so the topic-picking step had no AI service left to ask. It will recover on its own when the daily quotas reset (Gemini resets at midnight Pacific); adding a paid or extra API key would stop repeats.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
