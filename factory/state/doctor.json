@@ -1,13 +1,5 @@
 [
  {
-  "run": "49737064864",
-  "date": "2026-12-16 06:56",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The Wikimedia search API was overloaded and the AI models returned malformed or missing responses, causing the script to fall just 3 words short of the minimum word count requirement after multiple attempts.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "49739179982",
   "date": "2026-12-16 07:14",
   "step": "4 Voice + render (resumable, retries stuck chunks)",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50928241169",
+  "date": "2026-12-22 00:29",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "All available free LLM models on OpenRouter hit rate limits (HTTP 429) during the write and polish steps, causing the writing process to fail after multiple retry attempts.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
