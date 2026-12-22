@@ -1,13 +1,5 @@
 [
  {
-  "run": "50438854677",
-  "date": "2026-12-19 03:57",
-  "step": "7 Archive to Google Drive (one folder per video) and prune",
-  "kind": "needs_user",
-  "summary": "Google Drive archiving failed because the required Google Drive API credentials or tokens are missing, expired, or lack permission to access the destination folder.",
-  "action": "opened an issue for you"
- },
- {
   "run": "50447912146",
   "date": "2026-12-19 05:30",
   "step": "6 Upload to YouTube",
@@ -795,6 +787,14 @@
   "run": "50935351320",
   "date": "2026-12-22 00:50",
   "step": "2 Research, write, fact-check, quality gate",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "50938019775",
+  "date": "2026-12-22 01:00",
+  "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
