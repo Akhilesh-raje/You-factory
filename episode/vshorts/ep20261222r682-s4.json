@@ -1,0 +1,40 @@
+{
+ "title": "BURIED BOOKS / HIDDEN FOR 200 YEARS",
+ "shortTitle": [
+  "BURIED BOOKS",
+  "HIDDEN FOR 200 YEARS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Aristotle's works nearly vanished. He left them to Theophrastus, who passed them to a student named Neleus — who took them to Scepsis, in Asia Minor, and hid them for protection, until a collector bought them.",
+   "type": "photo",
+   "src": "images/ep20261222r682/aerial_image_of_stromboli_vi.jpg",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "~1/3",
+   "label": "of his works survived",
+   "narration": "Only about a third of his output survives — and almost none of it was meant for publication. His masterpieces? Lecture notes. Notes that shaped science for two thousand years.",
+   "shots": [],
+   "bg": "images/ep20261222r682/aristotle_by_jusepe_de_riber.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261222r682/antique_books_woodward.jpg",
+   "caption": "BURIED PAGES",
+   "sub": "Old volumes",
+   "move": "out",
+   "fit": "contain",
+   "narration": "How they survived is on Polo.",
+   "shots": []
+  }
+ ]
+}
