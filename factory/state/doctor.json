@@ -1,13 +1,5 @@
 [
  {
-  "run": "50558801173",
-  "date": "2026-12-20 00:33",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step experienced a temporary network hiccup or API rate limit while attempting to upload the long-form video and its shorts, which typically resolves on a retry.",
-  "action": "already a retry - waiting for the next scheduled run"
- },
- {
   "run": "50570428469",
   "date": "2026-12-20 02:39",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "All available free AI models failed because daily API quotas were exhausted on Google Gemini, and fallback free models on OpenRouter were rate-limited.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "50971162210",
+  "date": "2026-12-22 04:34",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
  }
 ]
