@@ -1,0 +1,769 @@
+{
+ "title": "Western Ghats Ki Yeh Ajeeb Bakri Khatre Mein Kyun Hai? | NILGIRI TAHR",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/nilgiri_tahr_adult.jpg",
+   "caption": "Maut ki deewar par survival",
+   "sub": "Western Ghats, India",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "कल्पना कीजिए एक ऐसी खड़ी चट्टान, जहाँ इंसान का पैर फिसल जाए तो सीधा 2,000 फीट नीचे मौत इंतज़ार कर रही हो। Polo here. ऐसी जगहों पर जहाँ बड़े-बड़े क्लाइम्बर्स जाने से डरते हैं, वहाँ 100 किलो का एक जानवर मजे से दौड़ता है।",
+   "shots": [
+    {
+     "cue": "चट्टान",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/anaimudipeak_dsc_4834.jpg",
+     "caption": "Anamudi ki chotiyan",
+     "sub": "2,695 meters unchai",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/nilgiri_tahr_nilgiritragus_h.jpg",
+   "caption": "Tamil Nadu ka State Animal",
+   "sub": "Eravikulam National Park",
+   "move": "out",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—और आज की कहानी नीलगिरी तहर की है, जो तमिलनाडु का स्टेट एनिमल है। पर क्या आप जानते हैं कि जिसे हम सालों से 'पहाड़ी बकरी' कह रहे थे, वो असल में बकरी है ही नहीं?",
+   "shots": [
+    {
+     "cue": "बकरी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/the_nilgiri_tahr.jpg",
+     "caption": "Bakri ya kuch aur?",
+     "sub": "Kerala-Tamil Nadu border",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WESTERN GHATS RANGE",
+   "date": "PRESENT DAY",
+   "narration": "ये सच में हैरान करने वाली बात है, क्योंकि इसका असली परिवार कुछ और ही निकला। लेकिन इससे पहले कि हम इसके डीएनए का राज़ खोलें, हमें उस जगह को समझना होगा जहाँ ये रहता है—एक ऐसा मैप जो भारत के बाकी हिस्सों से बिल्कुल अलग है।",
+   "shots": [
+    {
+     "cue": "मैप",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/india_relief_location_map.jpg",
+     "caption": "India ka relief map",
+     "sub": "Western Ghats highlight",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BAKRI NAHI, BHED HAI?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/head_female_nilgiri_tahr_val.jpg",
+   "caption": "Pehli baar 19th Century mein khoj",
+   "sub": "Valparai, Tamil Nadu",
+   "move": "out",
+   "date": "2005",
+   "narration": "19th सेंचुरी में जब जॉन एडवर्ड ग्रे ने इसे पहली बार देखा, तो उन्होंने इसे 'कैप्रा वार्याटो' नाम दिया—यानी एक तरह की जंगली बकरी। सालों तक इसे हिमालयन और अरेबियन तहर का भाई माना जाता रहा।",
+   "shots": [
+    {
+     "cue": "हिमालयन",
+     "type": "info",
+     "kind": "compare",
+     "title": "Tahr Size Comparison",
+     "items": [
+      {
+       "label": "Nilgiri Tahr",
+       "value": "100 cm",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Himalayan Tahr",
+       "value": "Varies",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/eravikulam_1.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2005",
+   "narration": "लेकिन 2005 में एक फाइलोजीनेटिक स्टडी हुई, जिसने सबको चौंका दिया। वैज्ञानिकों ने पाया कि नीलगिरी तहर का डीएनए हिमालय की बकरियों से नहीं, बल्कि 'ओविस' यानी भेड़ों के पूर्वजों से मिलता है!",
+   "shots": [
+    {
+     "cue": "वैज्ञानिकों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/nilgiri_tahr_baby.jpg",
+     "caption": "DNA ka naya raaz",
+     "sub": "Eravikulam",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Evolutionary Separation",
+   "sub": "Millions of years ago",
+   "items": [
+    {
+     "label": "Ovis Split",
+     "value": 5.2,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Palakkad Gap Split",
+     "value": 1.5,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2005",
+   "narration": "सोचिए, करीब 2.7 से 5.2 मिलियन साल पहले ये अपने साझा पूर्वजों से अलग हुए थे। ये भारत का इकलौता ऐसा जीव है जो अपने पूरे खानदान में अकेला बचा है। इसीलिए इसे एक नई कैटेगरी 'नीलगिरीट्रैगस' में डाला गया।",
+   "shots": [
+    {
+     "cue": "अकेला",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/nilgiri_tahr_from_eravikulam.jpg",
+     "caption": "Apne genus ka akela jeev",
+     "sub": "Nilgiritragus hylocrius",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/nilgiri_tahr_at_eravikulam_n.jpg",
+   "caption": "Super-climber ki banawat",
+   "sub": "Eravikulam National Park",
+   "move": "in",
+   "date": "2005",
+   "narration": "लेकिन अगर ये भेड़ जैसा है, तो ये इन खतरनाक पहाड़ों पर चढ़ता कैसे है? इसका जवाब छिपा है इसके शरीर की बनावट में, जो इसे एक सुपर-क्लाइम्बर बनाती है।",
+   "shots": [
+    {
+     "cue": "पहाड़ों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/anaimudipeak_dsc_4834.jpg",
+     "caption": "Vertical cliffs ka raja",
+     "sub": "Western Ghats",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SHOLA FOREST KA SENTINEL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/shola.jpg",
+   "caption": "Shola Forests",
+   "sub": "Tropical Montane Forest",
+   "move": "out",
+   "date": "GEOGRAPHY",
+   "narration": "नीलगिरी तहर सिर्फ 1,200 से 2,600 मीटर की ऊँचाई पर पाया जाता है। यहाँ का मौसम बहुत बेरहम होता है—भारी बारिश और तेज़ हवाएँ। यहाँ घास के मैदानों के बीच छोटे-छोटे घने जंगलों के टुकड़े होते हैं जिन्हें 'शोला' कहा जाता है।",
+   "shots": [
+    {
+     "cue": "घास",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/eravikulam_national_park_494.jpg",
+     "caption": "High altitude grasslands",
+     "sub": "Kerala",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/nilgiri_tahr_spotted_at_erav.jpg",
+   "caption": "Tez nazar aur agility",
+   "sub": "Eravikulam",
+   "move": "in",
+   "fit": "contain",
+   "date": "GEOGRAPHY",
+   "narration": "ये तहर सुबह और शाम को इन मैदानों में चरते हैं, लेकिन जैसे ही खतरा महसूस होता है, ये सीधी चट्टानों की तरफ भागते हैं। इनकी आँखें इतनी तेज़ होती हैं कि ये मीलों दूर से भी किसी शिकारी को देख लेते हैं।",
+   "shots": [
+    {
+     "cue": "शिकारी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/gaur_indian_bison_at_periyar.jpg",
+     "caption": "Padosi janwar: Gaur",
+     "sub": "Periyar region",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/the_nilgiri_tahr.jpg",
+   "caption": "Sentinel female on watch",
+   "sub": "Group behavior",
+   "move": "out",
+   "fit": "contain",
+   "date": "GEOGRAPHY",
+   "narration": "एक दिलचस्प बात बताऊँ? जब पूरा झुंड खाना खा रहा होता है, तो एक बूढ़ी मादा 'सेंटिनल' या पहरेदार बनकर खड़ी होती है। अगर उसने ज़रा सी भी हलचल देखी, तो वो एक खास आवाज़ निकालती है और पूरा झुंड गायब!",
+   "shots": [
+    {
+     "cue": "झुंड",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/images_taken_during_photowal.jpg",
+     "caption": "Tahr group feeding",
+     "sub": "Eravikulam Photowalk",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Population Crash",
+   "items": [
+    {
+     "label": "Historical",
+     "value": "Widespread",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Late 20th Century",
+     "value": "~100s",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "GEOGRAPHY",
+   "narration": "लेकिन इनका सबसे बड़ा दुश्मन कोई शिकारी नहीं, बल्कि हम इंसान थे। एक वक्त ऐसा आया जब इनकी गिनती करना भी मुश्किल हो गया था। क्या आप अंदाज़ा लगा सकते हैं कि 20वीं सदी के अंत तक कितने तहर बचे थे?",
+   "shots": [
+    {
+     "cue": "इंसान",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/dji_fly_20260202_170348_41_1.jpg",
+     "caption": "Habitat loss ka khatra",
+     "sub": "Western Ghats borders",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SHIKARI SE SANRAKSHAN TAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/eravikulam_1.jpg",
+   "caption": "Eravikulam National Park",
+   "sub": "Established 1978",
+   "move": "out",
+   "date": "1970S-2022",
+   "narration": "19th सेंचुरी में शिकार और जंगलों की कटाई की वजह से इनकी आबादी तेज़ी से गिरी। हालत इतनी खराब थी कि सिर्फ कुछ सौ तहर ही जंगलों में बचे थे। लेकिन फिर सरकार ने 1975 में इराविकुलम-राजमाला वाइल्डलाइफ सैंक्चुअरी बनाई।",
+   "shots": [
+    {
+     "cue": "सिर्फ",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/banner_of_kerala.jpg",
+     "caption": "Kerala's First National Park",
+     "sub": "Conservation efforts",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/nilgiritragus_hylocrius_anma.jpg",
+   "caption": "Project Nilgiri Tahr",
+   "sub": "Tamil Nadu Government initiative",
+   "move": "in",
+   "date": "1970S-2022",
+   "narration": "आज इराविकुलम नेशनल पार्क में इनकी सबसे बड़ी आबादी रहती है। तमिलनाडु सरकार ने भी 2022 में 'प्रोजेक्ट नीलगिरी तहर' लॉन्च किया। उन्होंने 7 अक्टूबर को 'नीलगिरी तहर डे' घोषित किया है, जो मशहूर संरक्षणवादी ई.आर.सी. डेविडर का जन्मदिन है।",
+   "shots": [
+    {
+     "cue": "आबादी",
+     "type": "info",
+     "kind": "bars",
+     "title": "Eravikulam Population",
+     "sub": "Individuals",
+     "items": [
+      {
+       "label": "1996",
+       "value": 640.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "2014",
+       "value": 894.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "2025",
+       "value": 841.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Total Population Dip",
+   "items": [
+    {
+     "label": "2015 Census",
+     "value": "3,122",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "2025 Census",
+     "value": "2,655",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1970S-2022",
+   "narration": "लेकिन कहानी में एक मोड़ है। 2015 में इनकी कुल संख्या करीब 3,122 थी। पर अप्रैल 2025 के ताजा सर्वे में ये नंबर गिरकर 2,655 रह गया है। आखिर ये संख्या कम क्यों हो रही है?",
+   "shots": [
+    {
+     "cue": "नंबर",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/nilgiri_tahr_in_eravikulam_n.jpg",
+     "caption": "Sankhya mein girawat",
+     "sub": "Latest survey data",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ASLI KHATRA KYA HAI?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/eravikulum_national_park_pm.jpg",
+   "caption": "Badalta habitat",
+   "sub": "Invasive species ka khatra",
+   "move": "in",
+   "date": "2025",
+   "narration": "शिकार अब उतना बड़ा खतरा नहीं है जितना कि 'इनवेसिव स्पीशीज' और क्लाइमेट चेंज। इनके रहने की जगह यानी हाई-एल्टीट्यूड ग्रासलैंड्स कम हो रहे हैं। पालतू जानवरों की चराई और जंगलों का टुकड़ों में बँटना भी एक बड़ी समस्या है।",
+   "shots": [
+    {
+     "cue": "जंगलों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/matheranpanoramapointdryseas.jpg",
+     "caption": "Dry season challenges",
+     "sub": "Western Ghats landscape",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/view_of_munnar_mountains.jpg",
+   "caption": "Unchai se neeche",
+   "sub": "Record low: 270m",
+   "move": "out",
+   "date": "2025",
+   "narration": "हैरानी की बात ये है कि 2025 के सर्वे में कुछ तहर पेयनार में सिर्फ 270 मीटर की ऊँचाई पर भी देखे गए—जो इस प्रजाति के लिए अब तक की सबसे कम ऊँचाई है। क्या ये पहाड़ों की गर्मी से बचने के लिए नीचे आ रहे हैं?",
+   "shots": [
+    {
+     "cue": "ऊँचाई",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/naikolli_mala_near_anamudi.jpg",
+     "caption": "Pahado ki chotiyan",
+     "sub": "Eravikulam geography",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/nilgiri_tahr_adult.jpg",
+   "caption": "Western Ghats ka thermometer",
+   "sub": "Conservation priority",
+   "move": "in",
+   "fit": "contain",
+   "date": "2025",
+   "narration": "टाइगर, लेपर्ड और ढोल जैसे शिकारी तो कुदरत का हिस्सा हैं, पर असली चुनौती इन बची-कुची 2,655 जानों को बचाए रखना है। ये सिर्फ एक जानवर नहीं, बल्कि वेस्टर्न घाट्स की सेहत का थर्मामीटर हैं।",
+   "shots": [
+    {
+     "cue": "शिकारी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/bicolored_frog_clinotarsus_c.jpg",
+     "caption": "Endemic species: Malabar Frog",
+     "sub": "Biodiversity Hotspot",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/anamudi_from_munnar_gundumal.jpg",
+   "caption": "Munnar ki vadiyan",
+   "sub": "The Tahr's home",
+   "move": "out",
+   "date": "2025",
+   "narration": "नीलगिरी तहर की ये जंग जारी है। अगली बार जब आप मुन्नार या नीलगिरी जाएँ, तो इन पहाड़ों को सिर्फ खूबसूरती के लिए नहीं, बल्कि इस जांबाज सर्वाइवर के घर के तौर पर देखिएगा।",
+   "shots": [
+    {
+     "cue": "पहाड़ों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/nilgiri_hills_view_from_dodd.jpg",
+     "caption": "Blue Mountains (Nilgiris)",
+     "sub": "Southern India",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/strobilanthes_kunthianus_in.jpg",
+   "caption": "Neelakurinji flowers",
+   "sub": "Nilgiris beauty",
+   "move": "in",
+   "date": "2025",
+   "narration": "क्या आपको लगता है कि इंसान और ये जंगली जीव एक साथ शांति से रह सकते हैं? कमेंट्स में बताइए। मैं हूँ मीरा, ये था Polo Hindi—सब्सक्राइब कीजिए हर रोज़ एक नई कहानी के लिए। मिलते हैं अगले मैप पर!",
+   "shots": [
+    {
+     "cue": "कहानी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/earth_day_flag.jpg",
+     "caption": "Polo Hindi",
+     "sub": "Subscribe for more",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DO HISSE, DO KAHANIYAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "date": "1.5 MILLION YEARS AG",
+   "narration": "अब सोचिए ज़रा... इस एक ही जानवर की दो आबादियाँ हैं, जो एक-दूसरे से हज़ारों सालों से अलग रह रही हैं। और उनके बीच में एक ऐसी दीवार है जिसे आप मैप पर देख सकते हैं—पालक्काड गैप।",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "50 CRORE SAAL PURANI DARAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PALAKKAD GAP",
+   "date": "500 MILLION YEARS AG",
+   "narration": "पश्चिमी घाट एक 1,600 किलोमीटर लंबी दीवार है, जो लगभग पूरे भारत के पश्चिमी किनारे पर खड़ी है। पर इस दीवार में तीन चीरे हैं—गोवा गैप, सेंगोट्टाई गैप, और सबसे पुराना, सबसे चौड़ा पालक्काड गैप। ये दरार करीब 50 करोड़ साल पुरानी है। पहाड़ों के बीच खुली एक नीची घाटी।",
+   "shots": [
+    {
+     "cue": "दीवार",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/western_ghats_gobi.jpg",
+     "caption": "Ghats ki deewarein",
+     "sub": "South India",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/nilgiri_hills_view_from_dodd.jpg",
+   "caption": "Uttar: Nilgiri group",
+   "sub": "Blue Mountains",
+   "move": "left",
+   "date": "500 MILLION YEARS AG",
+   "narration": "और तहर के लिए ये घाटी किसी समुंदर से कम नहीं है। ये जानवर सिर्फ 1,200 मीटर से ऊपर की चट्टानों और घास के मैदानों पर रहता है। नीची घाटी उसके लिए पार करना नामुमकिन है। नतीजा? उत्तर की नीलगिरी वाली आबादी और दक्षिण की अनामलाई वाली आबादी करीब 1.5 मिलियन साल से अलग-अलग जी रही हैं।",
+   "shots": [
+    {
+     "cue": "दक्षिण",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/nilgiritragus_hylocrius_anma.jpg",
+     "caption": "Dakshin: Anamalai group",
+     "sub": "Coimbatore range",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BROKEN POPULATIONS",
+   "date": "500 MILLION YEARS AG",
+   "narration": "कभी ये पूरे क्षेत्र में फैले हुए थे। तमिल संगम साहित्य में इनका ज़िक्र मिलता है—कोयंबटूर से लेकर तिरुनेलवेली तक। यानी हज़ारों साल पुरानी कविताओं में ये जानवर मौजूद है। पर आज इनका मैप टुकड़ों में बिखर गया है—पोनमुडी, परंबिकुलम, दिंडिगुल, कन्याकुमारी, तेनी, तिरुनेलवेली... सब छोटे-छोटे, कटे हुए ग्रुप।",
+   "shots": [
+    {
+     "cue": "जानवर",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/images_taken_during_photowal.jpg",
+     "caption": "Tute hue groups",
+     "sub": "Eravikulam Photowalk",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "2025 Survey Split",
+   "sub": "Individuals",
+   "items": [
+    {
+     "label": "Kerala",
+     "value": 1352.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Tamil Nadu",
+     "value": 1303.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "500 MILLION YEARS AG",
+   "narration": "2025 के सर्वे में केरल में 1,352 और तमिलनाडु में 1,303 तहर गिने गए। पर यही बात सोचिए—अगर एक छोटा ग्रुप किसी बीमारी या आग से खत्म हो गया, तो दूसरा ग्रुप वहाँ अपने-आप नहीं पहुँच सकता। जो चट्टानें इन्हें शिकारियों से बचाती हैं... वही चट्टानें इन्हें कैद भी करती हैं।",
+   "shots": [
+    {
+     "cue": "कैद",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/naikolli_mala_near_anamudi.jpg",
+     "caption": "Kaid kile ki chotiyan",
+     "sub": "Anamudi satellite peak",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/matheranpanoramapointmonsoon.jpg",
+   "caption": "Monsoon ki aaahat",
+   "sub": "Ghats in rain",
+   "move": "right",
+   "date": "500 MILLION YEARS AG",
+   "narration": "तो क्या ये पहेली कभी सुलझेगी? दरअसल, हर साल जून से सितंबर के बीच इन पहाड़ों पर कुछ ऐसा होता है जो वैज्ञानिकों को उम्मीद देता है। बारिश शुरू होती है... और चट्टानों पर एक नई कहानी लिखने की तैयारी।",
+   "shots": [
+    {
+     "cue": "उम्मीद",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/nilgiri_tahr_spotted_at_erav.jpg",
+     "caption": "Umeed ka nishan",
+     "sub": "Eravikulam",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MONSOON KA TOHFA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/a_courting_male_in_eravikula.jpg",
+   "caption": "Monsoon ka muqabla",
+   "sub": "Eravikulam, 2008",
+   "move": "left",
+   "date": "JUNE-SEPTEMBER",
+   "narration": "जून से सितंबर यानी बारिश का मौसम—यही तहर का पीक ब्रीडिंग सीज़न है। नर मादाओं के लिए भिड़ते हैं। पर इनकी लड़ाई का तरीका अजीब है: दोनों कंधे-बाकंधे खड़े होकर, सींगों से हमला करते हैं। और सबसे हैरान करने वाली बात? हारने वाला झुंड से बाहर नहीं निकाला जाता। वो वहीं रहता है—दूसरे बकरियों वाले खानदान में ऐसा नहीं होता।",
+   "shots": [
+    {
+     "cue": "सींग",
+     "type": "info",
+     "kind": "compare",
+     "title": "Seeng Ki Lambai",
+     "items": [
+      {
+       "label": "Nar (Male)",
+       "value": "~40 cm",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Maada (Female)",
+       "value": "~30 cm",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/nilgiri_tahr_baby.jpg",
+   "caption": "Nayi peedhi",
+   "sub": "Eravikulam",
+   "move": "right",
+   "date": "JUNE-SEPTEMBER",
+   "narration": "फिर आती है जनवरी-फरवरी की ठंड—और चट्टानों पर बच्चे पैदा होते हैं। एक बार में एक, कभी-कभी दो। और 2025 के सर्वे का एक नंबर अच्छी खबर छुपाता है: हर 100 मादाओं के साथ करीब 50 बच्चे गिने गए। यानी आधी मादाएँ माँ बन रही हैं। पहाड़ों पर नई पीढ़ी आ रही है।",
+   "shots": [
+    {
+     "cue": "50",
+     "type": "info",
+     "kind": "bars",
+     "title": "2025 Ke Ratios",
+     "sub": "Per 100 females",
+     "items": [
+      {
+       "label": "Males",
+       "value": 49.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Young ones",
+       "value": 50.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/nilgiri_tahr_from_eravikulam.jpg",
+   "caption": "Wapas basane ki yojna",
+   "sub": "Project Nilgiri Tahr, 2022",
+   "move": "left",
+   "fit": "contain",
+   "date": "JUNE-SEPTEMBER",
+   "narration": "अब सरकारें भी इस टूटे जिगसॉ को जोड़ने पर काम कर रही हैं। प्रोजेक्ट नीलगिरी तहर में रेडियो-कॉलर लगाकर हर movement पर नज़र रखी जा रही है, घास के मैदान लौटाए जा रहे हैं, और कैप्टिव ब्रीडिंग की प्लानिंग चल रही है—ताकि जिन जगहों से तहर गायब हो चुका है, वहाँ इसे दोबारा बसाया जा सके।",
+   "shots": [
+    {
+     "cue": "कैप्टिव",
+     "type": "info",
+     "kind": "compare",
+     "title": "Captive Tahrs Worldwide",
+     "items": [
+      {
+       "label": "North America",
+       "value": "~30",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Asia (India ke bahar)",
+       "value": "~20",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/nilgiri_tahr_in_eravikulam_n.jpg",
+   "caption": "Maut ki deewar ka raja",
+   "sub": "Western Ghats",
+   "move": "right",
+   "date": "JUNE-SEPTEMBER",
+   "narration": "तो अब वो असली सवाल का जवाब—मौत की दीवार पर ये जीव ज़िंदा कैसे रहता है? जवाब तीन हिस्सों में है। करीब 2.7 से 5.2 million साल की evolution ने इसका शरीर सीधी चट्टानों के लिए बनाया। तेज़ आँखों और सेंटिनल सिस्टम ने शिकारियों से बचाया। और जब इंसान—इसका सबसे बड़ा दुश्मन—पार्क बनाकर साथ देने लगा, तो ये कुछ सौ से उठकर 2,655 तक पहुँच गया।",
+   "shots": [
+    {
+     "cue": "चट्टानों",
+     "type": "info",
+     "kind": "compare",
+     "title": "The Comeback",
+     "items": [
+      {
+       "label": "20vi sadi ka ant",
+       "value": "~Kuch 100s",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "2025 Survey",
+       "value": "2,655",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r648/eravikulam_national_park_494.jpg",
+   "caption": "Adhuri kahani",
+   "sub": "Eravikulam National Park",
+   "move": "left",
+   "date": "JUNE-SEPTEMBER",
+   "narration": "पर कहानी अभी पूरी नहीं हुई। अगले दस साल तय करेंगे कि इन टुकड़ों को जोड़ा जा पायेगा या नहीं। आपको क्या लगता है—तहर को बचाने का सबसे ज़रूरी कदम कौन-सा है? कमेंट्स में ज़रूर बताइए। और Polo Hindi सब्सक्राइब कीजिए—हर रोज़ एक नई कहानी के लिए।",
+   "shots": [
+    {
+     "cue": "सब्सक्राइब",
+     "type": "image",
+     "src": "images/bharat-ep20261222r648/earth_day_flag.jpg",
+     "caption": "Polo Hindi",
+     "sub": "Roz ek nayi kahani",
+     "move": "out"
+    }
+   ]
+  }
+ ]
+}

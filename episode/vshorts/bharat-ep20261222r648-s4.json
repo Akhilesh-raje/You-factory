@@ -1,0 +1,41 @@
+{
+ "title": "POPULATION ALERT! / TAHR KI SANKHYA",
+ "shortTitle": [
+  "POPULATION ALERT!",
+  "TAHR KI SANKHYA"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "narration": "2025 के ताजा सर्वे में एक चिंताजनक खबर आई है। नीलगिरी तहर की संख्या 3,122 से गिरकर 2,655 रह गई है।",
+   "shots": [],
+   "src": "images/bharat-ep20261222r648/head_female_nilgiri_tahr_val.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261222r648/nilgiritragus_hylocrius_anma.jpg",
+   "caption": "Save the Tahr",
+   "sub": "Conservation alert",
+   "move": "left",
+   "narration": "इन्हें बचाने के लिए तमिलनाडु सरकार ने 'प्रोजेक्ट नीलगिरी तहर' शुरू किया है। क्या हम अपने स्टेट एनिमल को बचा पाएंगे?",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261222r648/nilgiri_tahr_from_eravikulam.jpg",
+   "caption": "Polo Hindi",
+   "sub": "Subscribe for more",
+   "move": "out",
+   "fit": "contain",
+   "narration": "पूरी रिपोर्ट देखिए Polo Hindi पर!",
+   "shots": []
+  }
+ ]
+}

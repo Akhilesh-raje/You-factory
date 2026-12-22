@@ -1,0 +1,41 @@
+{
+ "title": "BAKRI NAHI BHED? / NILGIRI TAHR KA RAAZ",
+ "shortTitle": [
+  "BAKRI NAHI BHED?",
+  "NILGIRI TAHR KA RAAZ"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261222r648/nilgiri_tahr_adult.jpg",
+   "caption": "DNA ka bada raaz",
+   "sub": "Not a goat!",
+   "move": "in",
+   "fit": "contain",
+   "narration": "सालों से हम इसे 'नीलगिरी तहर' बकरी कहते आ रहे हैं, पर 2005 के DNA टेस्ट ने सबको हिला दिया! ये बकरी नहीं, बल्कि भेड़ों यानी 'Ovis' के खानदान से है।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "narration": "करीब 2.7 से 5.2 million साल पहले ये अपने पूर्वजों से अलग हुई थी। आज ये अपने पूरे जीनस 'नीलगिरीट्रैगस' में दुनिया की इकलौती वारिस बची है。",
+   "shots": [],
+   "src": "images/bharat-ep20261222r648/head_female_nilgiri_tahr_val.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261222r648/nilgiri_tahr_baby.jpg",
+   "caption": "Polo Hindi",
+   "sub": "Subscribe for more",
+   "move": "out",
+   "narration": "पूरी कहानी Polo Hindi पर देखिए!",
+   "shots": []
+  }
+ ]
+}
