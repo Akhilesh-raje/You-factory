@@ -1,0 +1,41 @@
+{
+ "title": "DAADHI MEIN / COFFEE KA ASLI SACH",
+ "shortTitle": [
+  "DAADHI MEIN",
+  "COFFEE KA ASLI SACH"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261222r641/indian_coffee_beans.jpg",
+   "caption": "The 7 Beans",
+   "sub": "",
+   "move": "in",
+   "narration": "1670 में यमन से कॉफी बाहर ले जाना मौत को दावत देना था। लेकिन बाबा बुदन ने 7 कच्चे बीन्स अपनी दाढ़ी में छुपाकर भारत पहुंचा दिए।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "COFFEE ORIGIN",
+   "narration": "आज कर्नाटक के पहाड़ों पर जो कॉफी है, वो उन्हीं 7 बीन्स की औलाद है। क्या आप ये जासूसी कर पाते? पूरी कहानी Polo Hindi पर देखिए।",
+   "shots": [],
+   "bg": "images/bharat-ep20261222r641/southern_red_sea_region_erit.jpg"
+  }
+ ]
+}

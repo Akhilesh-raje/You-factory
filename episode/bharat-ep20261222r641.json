@@ -1,0 +1,1084 @@
+{
+ "title": "Ek Daadhi Mein Chhupi COFFEE: Bharat Kaise Jeeta Yeh Jung?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Yemen",
+    "India"
+   ],
+   "highlight": [
+    "Yemen"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COFFEE MONOPOLY",
+   "era": 1600,
+   "realm": "Ottoman Empire",
+   "date": "1670",
+   "narration": "आज आप किसी भी कैफे में जाकर कॉफी ऑर्डर कर सकते हैं, लेकिन 400 साल पहले ये नामुमकिन था। उस वक्त दुनिया की पूरी कॉफी सिर्फ एक देश के कब्जे में थी—यमन।",
+   "shots": [
+    {
+     "cue": "नामुमकिन",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/admiralty_chart_no_8a_red_se.jpg",
+     "caption": "The Red Sea Trade Route",
+     "sub": "Mokha Port",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/indian_coffee_beans.jpg",
+   "caption": "The Forbidden Seeds",
+   "sub": "Karnataka Beans",
+   "move": "out",
+   "date": "1670",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi... और आज की कहानी एक ऐसी जासूसी की है जिसने भारत की किस्मत बदल दी। यमन के लोग कॉफी को लेकर इतने पागल थे कि वो किसी को एक भी कच्चा बीज बाहर नहीं ले जाने देते थे।",
+   "shots": [
+    {
+     "cue": "बीज",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/admiralty_chart_no_14_harbou.jpg",
+     "caption": "Unroasted Green Beans",
+     "sub": "Raw Coffee",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Yemen",
+    "Ethiopia",
+    "Saudi Arabia"
+   ],
+   "highlight": [
+    "Yemen"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FORBIDDEN EXPORT",
+   "era": 1600,
+   "realm": "Ottoman Empire",
+   "date": "1670",
+   "narration": "वो सिर्फ भुनी हुई या पकी हुई कॉफी ही एक्सपोर्ट करते थे ताकि कोई उसे अपने देश में उगा न सके। अगर कोई पकड़ा जाता, तो उसकी सजा मौत भी हो सकती थी।",
+   "shots": [
+    {
+     "cue": "एक्सपोर्ट",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/admiralty_chart_no_8c_red_se.jpg",
+     "caption": "Guarded Ports",
+     "sub": "Red Sea Coast",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/admiralty_chart_no_14_harbou.jpg",
+   "caption": "Port of Mokha",
+   "sub": "Yemen Coast",
+   "move": "out",
+   "old": true,
+   "date": "1670",
+   "narration": "लेकिन 1670 में एक भारतीय सूफी संत, बाबा बुदन, हज से वापस लौट रहे थे। उन्होंने यमन के मोखा पोर्ट से सात कच्चे कॉफी बीन्स लाए थे।",
+   "shots": [
+    {
+     "cue": "मोखा",
+     "type": "map",
+     "focus": [
+      "Yemen"
+     ],
+     "highlight": [
+      "Yemen"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MOKHA PORT",
+     "era": 1700,
+     "realm": "Ottoman Empire",
+     "date": "1700 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/1730_homann_map_of_scandinav.jpg",
+   "caption": "The Red Sea Barrier",
+   "sub": "Eritrea/Yemen Border",
+   "move": "in",
+   "fit": "contain",
+   "date": "1670",
+   "narration": "वो जानते थे कि ये जादुई ड्रिंक भारत के लिए कितनी कीमती हो सकती है। पर सवाल ये था कि वो सख्त पहरे को पार कैसे करेंगे?",
+   "shots": [
+    {
+     "cue": "पहरे",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/red_sea_at_farasan_island_ja.jpg",
+     "caption": "Patrolled Waters",
+     "sub": "Jazan Region",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "दाढ़ी का सीक्रेट",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/indian_coffee_beans.jpg",
+   "caption": "The 7 Sacred Beans",
+   "sub": "Karnataka",
+   "move": "out",
+   "date": "17TH CENTURY",
+   "narration": "बाबा बुदन ने एक बहुत बड़ा रिस्क लेने का फैसला किया। उन्होंने सात कच्चे कॉफी के बीन्स उठाए—क्योंकि इस्लाम में सात का नंबर बहुत पवित्र माना जाता है।",
+   "shots": [
+    {
+     "cue": "सात",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/foaming_filter_coffee.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/british_museum_queen_of_the.jpg",
+   "caption": "Ancient Artifacts",
+   "sub": "Symbolic Representation",
+   "move": "in",
+   "fit": "contain",
+   "date": "17TH CENTURY",
+   "narration": "कहानियां कहती हैं कि उन्होंने इन सात बीन्स को अपनी घनी दाढ़ी में छुपा लिया। सोचिए ज़रा, एक मामूली सी तलाशी और उनका पूरा मिशन खत्म हो सकता था।",
+   "shots": [
+    {
+     "cue": "दाढ़ी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/historical_artifact_in_el_pa.jpg",
+     "caption": "Historical Evidence",
+     "sub": "17th Century Context",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Yemen",
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE JOURNEY HOME",
+   "date": "17TH CENTURY",
+   "narration": "वो मोखा पोर्ट के गार्ड्स के सामने से निकल गए और किसी को शक तक नहीं हुआ। ये उस वक्त की सबसे बड़ी 'स्मगलिंग' थी, जिसने एक ग्लोबल मोनोपॉली को जड़ से हिला दिया।",
+   "shots": [
+    {
+     "cue": "वक्त",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/admiralty_chart_no_8b_red_se.jpg",
+     "caption": "Escape Route",
+     "sub": "Red Sea Navigation",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KARNATAKA",
+   "date": "17TH CENTURY",
+   "narration": "जब वो भारत पहुंचे, तो वो सीधे कर्नाटक के चिकमगलूर गए। वहां उन्होंने चंद्रद्रोणा की पहाड़ियों पर उन सात बीन्स को रोप दिया।",
+   "shots": [
+    {
+     "cue": "पहाड़ियों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/coffee_on_hills_of_cauvery_r.jpg",
+     "caption": "The First Plantation",
+     "sub": "Coorg Hills",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/india_coffee_forests.jpg",
+   "caption": "Ideal Climate",
+   "sub": "Chikkamagaluru",
+   "move": "out",
+   "date": "17TH CENTURY",
+   "narration": "ये पहाड़ियां समंदर तल से 1,829 मीटर ऊंची थीं। कॉफी को उगने के लिए जो ठंडक और छाया चाहिए थी, वो यहां बिल्कुल सही थी। लेकिन क्या ये सात बीन्स पूरे भारत की प्यास बुझा पाएंगे?",
+   "shots": [
+    {
+     "cue": "छाया",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/araku_coffee_plantation.jpg",
+     "caption": "Shade Grown Coffee",
+     "sub": "Araku Valley",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "जंगलों का खजाना",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/coffee_on_hills_of_cauvery_r.jpg",
+   "caption": "Baba Budan Giri",
+   "sub": "Karnataka",
+   "move": "in",
+   "date": "18TH-19TH CENTURY",
+   "narration": "बाबा बुदन के लगाए वो सात पौधे धीरे-धीरे पूरे पहाड़ पर फैल गए। आज उन पहाड़ियों को हम 'बाबा बुदन गिरी' के नाम से जानते हैं।",
+   "shots": [
+    {
+     "cue": "पहाड़",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/india_coffee_forests.jpg",
+     "caption": "The Spread",
+     "sub": "South India",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Brazil"
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL SPREAD",
+   "date": "18TH-19TH CENTURY",
+   "narration": "1760 तक, भारत की ये कॉफी इतनी मशहूर हो गई कि पुर्तगाली इसे गोवा से ब्राजील ले गए। हाँ, आज दुनिया का सबसे बड़ा कॉफी प्रोड्यूसर, ब्राजील, अपनी शुरुआत के लिए भारत का कर्जदार है।",
+   "shots": [
+    {
+     "cue": "ब्राजील",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/map_of_south_america_1593.jpg",
+     "caption": "South America Map",
+     "sub": "Early Exploration",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/india_coffee_bean_collecting.jpg",
+   "caption": "British Era Estates",
+   "sub": "Coorg",
+   "move": "in",
+   "date": "18TH-19TH CENTURY",
+   "narration": "1820 के दशक में अंग्रेजों ने भारत में बड़े पैमाने पर प्लांटेशन शुरू किए। जे.एच. जॉली जैसे लोगों ने Parry & Co. के तहत 40 एकड़ के फार्म बनाए।",
+   "shots": [
+    {
+     "cue": "प्लांटेशन",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/araku_coffee_plantation.jpg",
+     "caption": "Systematic Farming",
+     "sub": "Araku",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/unripe_araku_coffee.jpg",
+   "caption": "The Danger Beneath",
+   "move": "in",
+   "sub": "Wildlife in Estates",
+   "date": "18TH-19TH CENTURY",
+   "narration": "लेकिन ये काम आसान नहीं था। इन घने जंगलों में काम करने वाले मजदूरों को कोबरा सांपों और खतरनाक बीमारियों का सामना करना पड़ता था।",
+   "shots": [
+    {
+     "cue": "सांपों",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/qamchewe_village_naro_northe.jpg",
+     "caption": "Wild Terrain",
+     "sub": "Plantation Life",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/unripe_araku_coffee.jpg",
+   "caption": "Coffee Rust Threat",
+   "sub": "Fungal Infection",
+   "move": "in",
+   "date": "18TH-19TH CENTURY",
+   "narration": "फिर 1870 में एक ऐसी आफत आ गई जिसने सब कुछ तबाह करने की कोशिश की—'कॉफी रस्ट'। ये एक फंगस था जिसने पूरे के पूरे बागान सुखा दिए।",
+   "shots": [
+    {
+     "cue": "फंगस",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/obornella_granulata_01_jpg.jpg",
+     "caption": "Microscopic View",
+     "sub": "Plant Disease",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "फिल्टर कॉफी का जन्म",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/coffea_canephora_1_at_aanakk.jpg",
+   "caption": "Robusta Variety",
+   "sub": "Stronger Plants",
+   "move": "out",
+   "date": "1940-1950",
+   "narration": "जब बीमारियां बढ़ीं, तो किसानों ने 'रोबस्टा' नाम की एक नई वैरायटी उगानी शुरू की, जो ज्यादा मजबूत थी। आज कर्नाटक अकेले इस रोबस्टा किस्म के उत्पादन का 70% हिस्सा पैदा करता है।",
+   "shots": [
+    {
+     "cue": "रोबस्टा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/2015_0117_monsooned_malabar.jpg",
+     "caption": "Harvested Beans",
+     "move": "in",
+     "sub": "Quality Check"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/foaming_filter_coffee.jpg",
+   "caption": "Indian Filter Coffee",
+   "sub": "Traditional Serving",
+   "move": "in",
+   "fit": "contain",
+   "date": "1940-1950",
+   "narration": "1940 के दशक में भारत की मशहूर 'फिल्टर कॉफी' का जन्म हुआ। इसमें 70-80% कॉफी और 20-30% चिकोरी मिलाई जाती है, जिससे वो गाढ़ा और मीठा स्वाद आता है।",
+   "shots": [
+    {
+     "cue": "स्वाद",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/antique_cash_register_in_a_c.jpg",
+     "caption": "Coffee House Culture",
+     "sub": "Old Delhi",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Coffee Growers in India",
+   "sub": "Total Count",
+   "items": [
+    {
+     "label": "Small Growers",
+     "value": 98.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Large Estates",
+     "value": 2.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1940-1950",
+   "narration": "सरकार ने 1942 में 'कॉफी बोर्ड ऑफ इंडिया' बनाया ताकि छोटे किसानों की मदद की जा सके। देश में अब करीब 2,50,000 किसान इस बिजनेस से जुड़े हैं।",
+   "shots": [
+    {
+     "cue": "किसान",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/india_coffee_bean_collecting.jpg",
+     "caption": "The Workforce",
+     "sub": "Tata Coffee Estate",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/antique_cash_register_in_a_c.jpg",
+   "caption": "The Struggle",
+   "sub": "Co-operative Movement",
+   "move": "in",
+   "fit": "contain",
+   "date": "1940-1950",
+   "narration": "लेकिन 1950 में एक अजीब मोड़ आया। सरकार ने अपने 'इंडियन कॉफी हाउस' बंद करने का फैसला किया। पर कर्मचारी पीछे नहीं हटे।",
+   "shots": [
+    {
+     "cue": "कर्मचारी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/world_map_1689_jpg.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COFFEE HOUSE NETWORK",
+   "date": "1940-1950",
+   "narration": "कम्युनिस्ट नेता ए.के. गोपालन की लीडरशिप में मजदूरों ने अपनी खुद की को-ऑपरेटिव सोसायटी बनाई। आज पूरे भारत में दिखने वाले 'इंडियन कॉफी हाउस' इसी जिद का नतीजा हैं।",
+   "shots": [
+    {
+     "cue": "नतीजा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/iberian_peninsula_antique_ma.jpg",
+     "caption": "A Success Story",
+     "move": "in",
+     "sub": "Bangalore"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "7वां नंबर और भविष्य",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Global Production Rank",
+   "items": [
+    {
+     "label": "India Rank",
+     "value": "7th",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Global Share",
+     "value": "4.5%",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "2009 के आंकड़ों के अनुसार भारत दुनिया का 7वां सबसे बड़ा कॉफी प्रोड्यूसर है। हम हर साल करीब 3 लाख टन कॉफी पैदा करते हैं।",
+   "shots": [
+    {
+     "cue": "पैदा",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/1730_homann_map_of_scandinav.jpg",
+     "caption": "Large Scale Production",
+     "move": "in",
+     "sub": "Andhra Pradesh"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Italy",
+    "Germany"
+   ],
+   "highlight": [
+    "Italy"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EXPORT DESTINATIONS",
+   "date": "MODERN DAY",
+   "narration": "मजे की बात ये है कि हम अपनी लगभग 80% कॉफी एक्सपोर्ट कर देते हैं। जर्मनी, रूस, स्पेन और इटली जैसे देश भारतीय कॉफी खरीदते हैं। इटली तो हमारा 20.37% एक्सपोर्ट अकेले खरीद लेता है।",
+   "shots": [
+    {
+     "cue": "इटली",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/map_of_europe_1946_252895570.jpg",
+     "caption": "European Markets",
+     "sub": "Export Routes",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/1794_samuel_dunn_wall_map_of.jpg",
+   "caption": "Shadow Grown",
+   "move": "in",
+   "sub": "Eco-friendly Farming",
+   "date": "MODERN DAY",
+   "narration": "भारत की कॉफी की सबसे बड़ी खासियत ये है कि ये पूरी दुनिया में इकलौती ऐसी कॉफी है जो पूरी तरह 'शेड' यानी पेड़ों की छाया में उगाई जाती है।",
+   "shots": [
+    {
+     "cue": "छाया",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/western_deffufa_kerma.jpg",
+     "caption": "Natural Growth",
+     "move": "in",
+     "sub": "Araku Valley"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Top Producing States",
+   "sub": "Percentage Share",
+   "items": [
+    {
+     "label": "Karnataka",
+     "value": 71.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Kerala",
+     "value": 21.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Tamil Nadu",
+     "value": 5.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "कर्नाटक अकेले भारत की 71% कॉफी पैदा करता है, उसके बाद केरल 21% के साथ दूसरे नंबर पर है। ये सब मुमकिन हुआ उन 7 बीन्स की वजह से।",
+   "shots": [
+    {
+     "cue": "71%",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KARNATAKA: THE KING"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/solvognen_do_6865_2000.jpg",
+   "caption": "A Legacy in a Cup",
+   "move": "in",
+   "sub": "Indian Coffee",
+   "date": "MODERN DAY",
+   "narration": "तो अगली बार जब आप कॉफी पिएं, तो बाबा बुदन और उनकी दाढ़ी को याद जरूर कीजिएगा। क्या आपको लगता है कि आज के दौर में ऐसी 'जासूसी' मुमकिन होती? कमेंट्स में बताइए। मैं हूँ मीरा, ये था Polo Hindi—सब्सक्राइब करना मत भूलना, मिलते हैं अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "'जासूसी'",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/clypeomorus_irrorata_03_jpg.jpg",
+     "caption": "The Small Seeds",
+     "move": "in",
+     "sub": "Big Impact"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "मानसून का चमत्कार",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/2015_0117_monsooned_malabar.jpg",
+   "caption": "Monsooned Malabar Beans",
+   "sub": "Mangalore",
+   "move": "out",
+   "date": "MODERN METHOD",
+   "narration": "लेकिन कहानी यहीं खत्म नहीं होती। भारत की कॉफी में एक ऐसा सीक्रेट प्रोसेस होता है जो दुनिया में कहीं और नहीं मिलता—'मॉन्सूनी कॉफी'।",
+   "shots": [
+    {
+     "cue": "सीक्रेट",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/admiralty_chart_no_8e_red_se.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MONSOON WINDS",
+   "date": "MODERN METHOD",
+   "narration": "इसमें हरी कॉफी बीन्स को मंगलोर के गोदामों में महीनों के लिए रख दिया जाता है। जून से सितंबर के बीच, दक्षिण-पश्चिम मानसून की नमी इन बीन्स पर हमला करती है।",
+   "shots": [
+    {
+     "cue": "नमी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/admiralty_chart_no_8d_red_se.jpg",
+     "caption": "Monsoon Season",
+     "move": "in",
+     "sub": "Western Ghats"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/bloomington_minnesota_histor.jpg",
+   "caption": "Swollen Beans",
+   "move": "in",
+   "sub": "Aged by Monsoon",
+   "date": "MODERN METHOD",
+   "narration": "नमी और हवा के इस मेल से बीन्स का रंग बदल जाता है, उनका आकार फूल जाता है और उनका स्वाद बिल्कुल यूनीक हो जाता है—कम एसिड, ज्यादा मिठास।",
+   "shots": [
+    {
+     "cue": "स्वाद",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/political_map_of_the_municip.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/1794_samuel_dunn_wall_map_of.jpg",
+   "caption": "Historic Trade Routes",
+   "sub": "Suez Canal Era",
+   "move": "in",
+   "old": true,
+   "date": "MODERN METHOD",
+   "narration": "शुरुआत में जब ये बीन्स लकड़ी के जहाजों से महीनों की यात्रा करके यूरोप जाते थे, तो रास्ते में मानसून की हवाओं से उनका यही हाल हो जाता था।",
+   "shots": [
+    {
+     "cue": "जहाजों",
+     "type": "map",
+     "focus": [
+      "India",
+      "Egypt",
+      "Italy"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUEZ ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/map_of_europe_1946_252895570.jpg",
+   "caption": "European Demand",
+   "sub": "Specialty Roast",
+   "move": "out",
+   "date": "MODERN METHOD",
+   "narration": "जब वो कॉफी यूरोप पहुंचती थी, तो उसका स्वाद बिल्कुल बदल चुका होता था। आज उसी आकस्मिक घटना को कारीगर जानबूझकर रीक्रिएट करते हैं।",
+   "shots": [
+    {
+     "cue": "रीक्रिएट",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/moving_artifacts_into_storag.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "भविष्य की फसल",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Indian Coffee Farmers",
+   "sub": "Holding Size",
+   "items": [
+    {
+     "label": "Small Growers",
+     "value": 98.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Large Estates",
+     "value": 2.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "TODAY",
+   "narration": "आज भारत में लगभग 250,000 किसान कॉफी उगा रहे हैं। इनमें से 98% छोटे किसान हैं और 90% से अधिक के पास 10 एकड़ या उससे कम जमीन है।",
+   "shots": [
+    {
+     "cue": "किसान",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/coffea_canephora_1_at_aanakk.jpg",
+     "caption": "Small Holder Farms",
+     "move": "out",
+     "sub": "Coorg"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/world_map_1689_jpg.jpg",
+   "caption": "Araku Valley Growth",
+   "move": "out",
+   "sub": "Andhra Pradesh",
+   "date": "TODAY",
+   "narration": "यही नहीं, अब आंध्र प्रदेश के अराकु और पूर्वोत्तर के राज्यों में भी कॉफी उगाई जा रही है ताकि वहां के जंगलों को बचाया जा सके और आदिवासियों को रोजगार मिले।",
+   "shots": [
+    {
+     "cue": "अराकु",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEW REGIONS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/iberian_peninsula_antique_ma.jpg",
+   "caption": "Award Winning Brands",
+   "move": "out",
+   "sub": "Tata Coffee",
+   "date": "TODAY",
+   "narration": "टाटा कॉफी जैसे ब्रांड्स ने पेरिस की प्रतियोगिताओं में गोल्ड मेडल जीतकर साबित कर दिया है कि भारतीय कॉफी दुनिया में किसी से कम नहीं है।",
+   "shots": [
+    {
+     "cue": "मेडल",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/british_museum_queen_of_the.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/1730_homann_map_of_scandinav.jpg",
+   "caption": "The Legacy Lives",
+   "move": "out",
+   "sub": "Chandradrona Hills",
+   "date": "TODAY",
+   "narration": "तो वो सवाल जिसका जवाब हम तलाश रहे थे—क्या एक सूफी संत की दाढ़ी ने सचमुच भारत की कॉफी क्रांति की शुरुआत की थी? इतिहास के पन्ने और आज के बागान गवाह हैं कि हाँ, एक छोटे से जोखिम ने पूरी दुनिया का स्वाद बदल दिया।",
+   "shots": [
+    {
+     "cue": "गवाह",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/obornella_granulata_01_jpg.jpg",
+     "caption": "The Final Cup",
+     "move": "out",
+     "sub": "Filter Coffee"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/western_deffufa_kerma.jpg",
+   "caption": "Polo Hindi",
+   "move": "out",
+   "sub": "End of Story",
+   "date": "TODAY",
+   "narration": "क्या आपने कभी मोन्सूनी कॉफी का स्वाद चखा है? हमें कमेंट्स में लिखकर बताइए। मैं हूँ मीरा, और आप देख रहे थे Polo Hindi. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/solvognen_do_6865_2000.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "शोध का गढ़",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RESEARCH HUB",
+   "date": "MODERN LABS",
+   "narration": "लेकिन बात सिर्फ उगाने या स्मगलिंग की नहीं है। कर्नाटक के चिकमगलूर में आज 'सेंट्रल कॉफी रिसर्च इंस्टीट्यूट' मौजूद है, जो पूरे दक्षिण पूर्व एशिया का सबसे बड़ा रिसर्च सेंटर है।",
+   "shots": [
+    {
+     "cue": "इंस्टीट्यूट",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/clypeomorus_irrorata_03_jpg.jpg",
+     "caption": "CCRI Balehonnur",
+     "move": "out",
+     "sub": "Karnataka Research"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/admiralty_chart_no_8a_red_se.jpg",
+   "caption": "Scientific Breeding",
+   "move": "out",
+   "sub": "Plant Genetics",
+   "date": "MODERN LABS",
+   "narration": "इस सेंटर के वैज्ञानिक लगातार ऐसी नई वैरायटी विकसित करते हैं जो कीड़ों और बीमारियों से लड़ सकें। यहाँ तक कि उन्होंने इथियोपिया से भी पौधे मंगवाए हैं ताकि जीन पूल मजबूत रहे।",
+   "shots": [
+    {
+     "cue": "वैज्ञानिक",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/admiralty_chart_no_8e_red_se.jpg",
+     "caption": "Lab Analysis",
+     "move": "out",
+     "sub": "Pest Control"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/admiralty_chart_no_8c_red_se.jpg",
+   "caption": "Biotechnology Lab",
+   "move": "out",
+   "sub": "Modern Science",
+   "date": "MODERN LABS",
+   "narration": "यहाँ सिर्फ कॉफी पर काम नहीं होता, बल्कि जैव प्रौद्योगिकी और टिश्यू कल्चर के जरिए ऐसी फसलें तैयार की जाती हैं जो जलवायु परिवर्तन का सामना कर सकें।",
+   "shots": [
+    {
+     "cue": "प्रौद्योगिकी",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/admiralty_chart_no_8d_red_se.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Vietnam",
+    "Ethiopia"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL TRAINING",
+   "date": "MODERN LABS",
+   "narration": "मजे की बात ये है कि इस ट्रेनिंग सेंटर से नेपाल, वियतनाम और इथियोपिया जैसे देशों के एक्सपर्ट्स भी आकर ट्रेनिंग लेते हैं। जिस देश ने कभी कॉफी छुपाई थी, आज वो दुनिया को सिखा रहा है।",
+   "shots": [
+    {
+     "cue": "ट्रेनिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/admiralty_chart_no_8b_red_se.jpg",
+     "caption": "International Students",
+     "move": "out",
+     "sub": "CCRI Estate"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/historical_artifact_in_el_pa.jpg",
+   "caption": "Future of Coffee",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Global Market",
+   "date": "MODERN LABS",
+   "narration": "क्या आपको लगता है कि भारत की ये कॉफी रिसर्च भविष्य में ग्लोबल मार्केट पर पूरी तरह कब्जा कर पाएगी? सोचिए ज़रा।",
+   "shots": [
+    {
+     "cue": "ग्लोबल",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/bloomington_minnesota_histor.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "दाढ़ी से कप तक",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Yemen",
+    "India"
+   ],
+   "highlight": [
+    "Yemen",
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE 7 BEAN JOURNEY",
+   "date": "FINAL VERDICT",
+   "narration": "तो आज हमने देखा कि कैसे 1670 में यमन के मोखा पोर्ट से चुराए गए वो सात कच्चे दाने कर्नाटक की पहाड़ियों पर एक विशाल क्रांति बन गए।",
+   "shots": [
+    {
+     "cue": "क्रांति",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/political_map_of_the_municip.jpg",
+     "caption": "Mokha to Mysore",
+     "move": "out",
+     "fit": "contain",
+     "sub": "The Route"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/map_of_south_america_1593.jpg",
+   "caption": "Legend and Fact",
+   "move": "out",
+   "sub": "Historical Roots",
+   "date": "FINAL VERDICT",
+   "narration": "बाबा बुदन की वो दाढ़ी वाली जासूसी कहानी सिर्फ एक लोककथा नहीं है, बल्कि उस अदम्य साहस का प्रतीक है जिसने भारत को दुनिया के सबसे बड़े कॉफी उत्पादकों में ला खड़ा किया।",
+   "shots": [
+    {
+     "cue": "साहस",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/moving_artifacts_into_storag.jpg",
+     "caption": "Chandradrona Hills",
+     "move": "out",
+     "sub": "Baba Budangiri"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/1794_samuel_dunn_wall_map_of.jpg",
+   "caption": "Monsooned Magic",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Unique Flavour",
+   "date": "FINAL VERDICT",
+   "narration": "चाहे वह शेड में उगाई जाने वाली प्राकृतिक फसल हो, या मंगलोर की हवाओं में तैयार होने वाली 'मॉन्सूनी कॉफी', भारत ने इस ड्रिंक को अपना एक अनूठा रंग दे दिया है।",
+   "shots": [
+    {
+     "cue": "रंग",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/red_sea_at_farasan_island_ja.jpg",
+     "caption": "The Perfect Cup",
+     "move": "out",
+     "sub": "Filter Coffee"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/qamchewe_village_naro_northe.jpg",
+   "caption": "The Definitive Proof",
+   "move": "out",
+   "sub": "Seven Beans",
+   "date": "FINAL VERDICT",
+   "narration": "तो सवाल ये था—क्या एक सूफी संत की दाढ़ी ने भारत में कॉफी की शुरुआत की थी? इतिहास और सबूत दोनों इस बात की पुष्टि करते हैं कि एक छोटी सी बगावत ने इतिहास बदल दिया।",
+   "shots": [
+    {
+     "cue": "पुष्टि",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/foaming_filter_coffee.jpg",
+     "caption": "",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261222r641/coffee_on_hills_of_cauvery_r.jpg",
+   "caption": "Polo Hindi",
+   "move": "left",
+   "sub": "Subscribe for More",
+   "date": "FINAL VERDICT",
+   "narration": "क्या आपने कभी सोचा था कि आपकी सुबह की एक कप कॉफी के पीछे इतना रोमांचक इतिहास छुपा है? हमें नीचे कमेंट्स में लिखकर जरूर बताएं। मैं हूँ मीरा, और आप देख रहे थे Polo Hindi. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261222r641/indian_coffee_beans.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  }
+ ]
+}
