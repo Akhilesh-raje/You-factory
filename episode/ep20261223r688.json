@@ -1,0 +1,840 @@
+{
+ "title": "Why Does This Japanese Bay GLOW Neon Blue?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/toyama_bay001.jpg",
+   "caption": "Toyama Bay, spring",
+   "sub": "April 2008",
+   "move": "in",
+   "date": "EVERY SPRING",
+   "narration": "Every spring, the water in Toyama Bay, Japan, turns electric blue — glowing, flashing, like a neon sign dumped into the sea. I'm Maya, welcome to Polo — and this one honestly stopped me cold. Because that light isn't pollution, and it isn't algae. It's made by animals. Thousands of them, swarming up from the deep.",
+   "shots": [
+    {
+     "cue": "japan",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TOYAMA BAY, JAPAN"
+    },
+    {
+     "cue": "algae",
+     "type": "image",
+     "src": "images/ep20261223r688/sea_of_japan_polar_low_2012.jpg",
+     "caption": "Not algae, not pollution",
+     "sub": "Sea of Japan, 2012",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "thousands",
+     "type": "image",
+     "src": "images/ep20261223r688/15441349511.jpg",
+     "caption": "The light-makers",
+     "sub": "aquarium, 2014",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/watasenia_scintillans_1.jpg",
+   "caption": "Firefly squid",
+   "sub": "hotaru-ika",
+   "move": "in",
+   "date": "EVERY SPRING",
+   "narration": "They're called firefly squid — hotaru-ika, in Japanese. Each one is about the length of your thumb. And here's the part that gets me: they haven't come to feed or to visit. They've come to this bay to die.",
+   "shots": [
+    {
+     "cue": "japanese",
+     "type": "image",
+     "src": "images/ep20261223r688/hotaruika_002_for_sale_in_to.jpg",
+     "caption": "Straight off the boat",
+     "sub": "Toyama Bay market",
+     "move": "left"
+    },
+    {
+     "cue": "thumb",
+     "type": "image",
+     "src": "images/ep20261223r688/boiled_firefly_squids_2014_0.jpg",
+     "caption": "About 7.5 centimetres",
+     "sub": "March 2014",
+     "move": "out"
+    },
+    {
+     "cue": "die",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "A ONE-WAY TRIP"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A THOUSAND TINY LAMPS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/squid_counterillumination.jpg",
+   "caption": "A squid that makes light",
+   "sub": "the trick, illustrated",
+   "move": "in",
+   "date": "EVERY NIGHT",
+   "narration": "Let's meet one properly. In daylight, a firefly squid is brownish-red — nothing special. Kill the lights, though, and it's covered in glow: about 800 to 1,000 tiny photophores dotted across its belly. Five bigger ones ring each eye. And three huge ones burn on the tips of its fourth pair of arms.",
+   "shots": [
+    {
+     "cue": "photophores",
+     "type": "image",
+     "src": "images/ep20261223r688/hotaruika_002_for_sale_in_to.jpg",
+     "caption": "Lamps, everywhere",
+     "sub": "Watasenia scintillans",
+     "move": "left"
+    },
+    {
+     "cue": "eye",
+     "type": "image",
+     "src": "images/ep20261223r688/15441349511.jpg",
+     "caption": "Five lamps per eye",
+     "sub": "aquarium",
+     "move": "out"
+    },
+    {
+     "cue": "arms",
+     "type": "info",
+     "kind": "bars",
+     "title": "WHERE THE LAMPS ARE",
+     "sub": "photophores per squid",
+     "items": [
+      {
+       "label": "Belly",
+       "value": 900.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Each eye",
+       "value": 5.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Arm tips",
+       "value": 3.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/watasenia_scintillans_1.jpg",
+   "caption": "Built like nothing else",
+   "sub": "the only one of its kind",
+   "move": "in",
+   "date": "EVERY NIGHT",
+   "narration": "The engineering inside is unique, too. The glowing fuel, luciferin, and its enzyme, luciferase, sit in tiny crystals inside each lamp — a design no other cephalopod has. It makes the light more efficient, and aims it downward in a cone. The belly lamps shine blue and green. The eye and arm lamps? Blue only. So why does a squid need a spotlight?",
+   "shots": [
+    {
+     "cue": "luciferase",
+     "type": "image",
+     "src": "images/ep20261223r688/sea_of_japan_panoramio.jpg",
+     "caption": "Where light is rare",
+     "sub": "Sea of Japan",
+     "move": "left"
+    },
+    {
+     "cue": "green",
+     "type": "info",
+     "kind": "compare",
+     "title": "TWO COLOURS",
+     "items": [
+      {
+       "label": "Belly lamps",
+       "value": "blue + green",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Eye & arm lamps",
+       "value": "blue only",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "spotlight",
+     "type": "image",
+     "src": "images/ep20261223r688/sea_of_japan_from_soya_main.jpg",
+     "caption": "Into the dark",
+     "sub": "Sea of Japan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE INVISIBILITY CLOAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "UP AT NIGHT, DOWN BY DAY",
+   "date": "EVERY DAY",
+   "narration": "Every single day, these squid run one of the strangest commutes in the ocean. At night, they rise to hunt within about 20 to 60 metres of the surface. At dawn, they sink back down to 300, 400 metres — where the water sits at just 3 to 6 degrees. Up, down, every single day.",
+   "shots": [
+    {
+     "cue": "hunt",
+     "type": "image",
+     "src": "images/ep20261223r688/hokusai_1760_1849_ocean_wave.jpg",
+     "caption": "Night hunt",
+     "sub": "Hokusai, 1833",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "metres",
+     "type": "info",
+     "kind": "compare",
+     "title": "DAILY COMMUTE",
+     "items": [
+      {
+       "label": "Night depth",
+       "value": "~20–60 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Day depth",
+       "value": "~300–400 m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "degrees",
+     "type": "image",
+     "src": "images/ep20261223r688/sea_of_japan_polar_low_2012.jpg",
+     "caption": "Cold water, from orbit",
+     "sub": "Sea of Japan, 2012",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/squid_counterillumination.jpg",
+   "caption": "Counter-illumination",
+   "sub": "how the trick works",
+   "move": "in",
+   "date": "EVERY DAY",
+   "narration": "Now, why glow at all? Down in the deep, predators hunt from below, staring up for silhouettes against the surface light. So the firefly squid switches on its own belly — matching the brightness and colour of the water above it. Seen from underneath, it just... isn't there. The glow isn't a beacon. It's an invisibility cloak.",
+   "shots": [
+    {
+     "cue": "predators",
+     "type": "image",
+     "src": "images/ep20261223r688/sea_of_japan_from_soya_main.jpg",
+     "caption": "Hunted from below",
+     "sub": "Sea of Japan",
+     "move": "left"
+    },
+    {
+     "cue": "belly",
+     "type": "info",
+     "kind": "compare",
+     "title": "SEEN FROM BELOW",
+     "items": [
+      {
+       "label": "Lamps off",
+       "value": "a silhouette",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Lamps on",
+       "value": "invisible",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "cloak",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE GHOST OF THE DEEP"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/japan_natural_location_map_w.jpg",
+   "caption": "Three pigments, one eye",
+   "move": "in",
+   "fit": "contain",
+   "sub": "aquarium, 2014",
+   "date": "EVERY DAY",
+   "narration": "And their eyes are just as strange. The retina holds three separate visual pigments — a setup no other cephalopod has. It may mean these squid see in colour. So what's all that light actually for? Talking? Hiding? Luring dinner? Scientists still argue about it. The squid, so far, aren't saying.",
+   "shots": [
+    {
+     "cue": "pigments",
+     "type": "info",
+     "kind": "bars",
+     "title": "VISUAL PIGMENTS",
+     "sub": "light absorbed, nanometres",
+     "items": [
+      {
+       "label": "A1",
+       "value": 482.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "A4",
+       "value": 470.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "A2",
+       "value": 500.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "colour",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MAYBE A COLOURFUL WORLD"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ONE LOVE, ONE YEAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SPAWNING: FEBRUARY–JULY",
+   "date": "FEBRUARY–JULY",
+   "narration": "Spring rolls in, and the squid head for the coast. From February to July, huge aggregations gather in Toyama Bay to spawn — one of Japan's three largest bays, by the way. Imagine the crowd. Now imagine every single one of them glowing.",
+   "shots": [
+    {
+     "cue": "coast",
+     "type": "image",
+     "src": "images/ep20261223r688/matsukura_c.jpg",
+     "caption": "Uozu, on the bay",
+     "sub": "from Matsukura castle",
+     "move": "in"
+    },
+    {
+     "cue": "aggregations",
+     "type": "image",
+     "src": "images/ep20261223r688/aerial_photographs_around_th.jpg",
+     "caption": "The bay from above",
+     "sub": "Toyama Bay waterway",
+     "move": "left"
+    },
+    {
+     "cue": "glowing",
+     "type": "image",
+     "src": "images/ep20261223r688/x.jpg",
+     "caption": "Toyama's crowded shore",
+     "sub": "1936",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "OKI ISLANDS STUDY, 2020",
+   "date": "FEBRUARY–JULY",
+   "narration": "And their love life is strange — for squid, almost unheard of. Most cephalopods mate with multiple partners. Not these. In a 2020 study around Japan's Oki Islands, 95 percent of sampled females carried sperm from one single male. One partner. All her eggs. In a family famous for playing around, that's about as faithful as it gets.",
+   "shots": [
+    {
+     "cue": "partners",
+     "type": "info",
+     "kind": "compare",
+     "title": "CEPHALOPOD HABITS",
+     "items": [
+      {
+       "label": "Most cephalopods",
+       "value": "many partners",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Firefly squid",
+       "value": "one partner",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "percent",
+     "type": "info",
+     "kind": "bars",
+     "title": "FEMALES SAMPLED",
+     "sub": "Oki Islands, 2020",
+     "items": [
+      {
+       "label": "One male only",
+       "value": 95.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Other cases",
+       "value": 5.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "faithful",
+     "type": "image",
+     "src": "images/ep20261223r688/the_beach_of_hamakurosaki_in.jpg",
+     "caption": "A quiet shore",
+     "sub": "Hamakurosaki, 1932",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/matsukura_c.jpg",
+   "caption": "The bay, waiting",
+   "sub": "Uozu coastline",
+   "move": "right",
+   "date": "FEBRUARY–JULY",
+   "narration": "Why so loyal? Timing. Males mature early, but their supply of sperm caps out at about two, maybe three matings — and most get just one. Females aren't ready until later in the season. So they store his sperm in pouches under the neck collar, and use it after the males are long gone. One love, by necessity.",
+   "shots": [
+    {
+     "cue": "sperm",
+     "type": "info",
+     "kind": "compare",
+     "title": "MALE MATING LIMIT",
+     "items": [
+      {
+       "label": "Sperm allows",
+       "value": "2–3 matings",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Most manage",
+       "value": "just 1",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "pouches",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STORE NOW, SPAWN LATER"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAST SWIM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/toyama_bay001.jpg",
+   "caption": "After the spawning",
+   "sub": "Toyama Bay",
+   "move": "out",
+   "date": "EVERY SPRING",
+   "narration": "And then comes the ending. A female swims into the shallows of Toyama Bay, releases her eggs — and dies shortly after. The males are mostly gone already; they live even shorter lives. The generation that lit up the water simply... ends. One year. That's a firefly squid's whole life.",
+   "shots": [
+    {
+     "cue": "shallows",
+     "type": "image",
+     "src": "images/ep20261223r688/the_beach_of_hamakurosaki_in.jpg",
+     "caption": "Shallow water",
+     "sub": "1932",
+     "move": "right"
+    },
+    {
+     "cue": "dies",
+     "type": "image",
+     "src": "images/ep20261223r688/hokusai_1760_1849_ocean_wave.jpg",
+     "caption": "Returned to the sea",
+     "sub": "Hokusai print",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "ends",
+     "type": "image",
+     "src": "images/ep20261223r688/fishing_by_net_in_uozu.jpg",
+     "caption": "The nets arrive",
+     "sub": "Uozu, 1932",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/aerial_photographs_around_th.jpg",
+   "caption": "Working waters",
+   "sub": "Toyama Bay",
+   "move": "out",
+   "date": "EVERY SPRING",
+   "narration": "Humans noticed this cycle a long time ago. Fishers work the bay at night, when the squid rise — or trawl the deep during the day. In the 1990s, Japan was landing about 4,800 to 6,800 tons of firefly squid every year. And tourists come for the same show. One crowd with nets. One crowd with cameras.",
+   "shots": [
+    {
+     "cue": "night",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NIGHT FISHING GROUNDS"
+    },
+    {
+     "cue": "tons",
+     "type": "info",
+     "kind": "bars",
+     "title": "ANNUAL CATCH",
+     "sub": "tons per year, 1990s",
+     "items": [
+      {
+       "label": "Low year",
+       "value": 4804.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "High year",
+       "value": 6822.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "cameras",
+     "type": "image",
+     "src": "images/ep20261223r688/x.jpg",
+     "caption": "Crowds on the shore",
+     "sub": "1936",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/sashimi_and_ryugu_somen.jpg",
+   "caption": "Firefly squid sashimi",
+   "sub": "with ryugu somen",
+   "move": "out",
+   "date": "EVERY SPRING",
+   "narration": "And yes — people eat them. Boiled, folded into vinegar miso, over sushi rice. But here's a detail I love: for most of history, Japan never served these raw. They can carry a nematode parasite. Only modern refrigeration, plus Ministry of Health safety checks, finally put raw firefly squid on the menu. And the flashing ones? They're the prized ones.",
+   "shots": [
+    {
+     "cue": "boiled",
+     "type": "image",
+     "src": "images/ep20261223r688/boiled_firefly_squids_2014_0.jpg",
+     "caption": "Boiled, whole",
+     "sub": "March 2014",
+     "move": "right"
+    },
+    {
+     "cue": "sushi",
+     "type": "image",
+     "src": "images/ep20261223r688/sushiro_2022_04_29_013.jpg",
+     "caption": "Sushi-belt squid",
+     "sub": "April 2022",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY BLUE, THEN?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "A GENERATION RISES",
+   "date": "EVERY SPRING",
+   "narration": "So — why does Toyama Bay glow neon blue? Because every spring, an entire generation of firefly squid makes its one and only trip to the shore. Thousands of them, each wearing up to a thousand lamps, rise from the deep to spawn in the shallows. The glow is a shield. Maybe a love signal. It's also a goodbye.",
+   "shots": [
+    {
+     "cue": "generation",
+     "type": "image",
+     "src": "images/ep20261223r688/boiled_firefly_squids_with_v.jpg",
+     "caption": "One year, one trip",
+     "move": "in",
+     "sub": "hotaru-ika"
+    },
+    {
+     "cue": "lamps",
+     "type": "image",
+     "src": "images/ep20261223r688/sea_of_japan_panoramio.jpg",
+     "caption": "The blue comes back",
+     "sub": "Sea of Japan",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/w_scintillans_in_toyama_2019.jpg",
+   "caption": "The quiet season",
+   "move": "in",
+   "sub": "Sea of Japan",
+   "date": "EVERY SPRING",
+   "narration": "By summer, the bay goes quiet. The eggs hatch, drift into the deep, and a new generation starts its one-year clock. Next spring, the blue returns — same show, brand-new squid. And here's my question for you: if the water lit up blue at your feet... would you reach in?",
+   "shots": [
+    {
+     "cue": "hatch",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE NEXT GENERATION"
+    },
+    {
+     "cue": "reach",
+     "type": "image",
+     "src": "images/ep20261223r688/tachiguizushi_aburi_hyakkan.jpg",
+     "caption": "Until next spring",
+     "move": "in",
+     "sub": "from orbit"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/print_illustrating_the_tsuna.jpg",
+   "caption": "Still glowing",
+   "move": "in",
+   "sub": "aquarium",
+   "date": "EVERY SPRING",
+   "narration": "Tell me in the comments — and if you want to know what else glows down in the deep, subscribe. There's a new story every day. I'm Maya, this was Polo. See you in the next one.",
+   "shots": [
+    {
+     "cue": "glows",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TOYAMA BAY, JAPAN"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ONES THAT GOT AWAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/lake_motosu_from_mount_ashiw.jpg",
+   "caption": "A crowd of lamps",
+   "move": "in",
+   "sub": "hotaru-ika",
+   "date": "EVERY SPRING",
+   "narration": "But here's the thing that bugs me. If the glow is camouflage, why does the whole bay light up like a stadium? Counter-illumination works when you're alone in the dark. Thousands of squid, all glowing at once, should be a dinner bell. So something else is going on.",
+   "shots": [
+    {
+     "cue": "camouflage",
+     "type": "image",
+     "src": "images/ep20261223r688/tenshi_mountains_from_mount.jpg",
+     "caption": "The cloak, again",
+     "move": "in",
+     "sub": "illustrated"
+    },
+    {
+     "cue": "stadium",
+     "type": "image",
+     "src": "images/ep20261223r688/nibukawa_inland_sea_japan_rm.jpg",
+     "caption": "Lit up like a city",
+     "move": "in",
+     "sub": "Toyama Bay"
+    },
+    {
+     "cue": "glowing",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TOO MUCH LIGHT?"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/aokigahara_forest_1086316968.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "EVERY SPRING",
+   "narration": "Scientists have three guesses. Talking to#",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "THE NEON SECRET",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r688/aokigahara_and_misak_mountai.jpg",
+   "caption": "Toyama Bay at night",
+   "move": "in",
+   "sub": "spring glow",
+   "date": "SPRING GLOW",
+   "narration": "So why does this Japanese island glow neon blue at night? Because Toyama Bay becomes the final stage for millions of firefly squid finishing their one-year lives. They rise from the cold dark deep to spawn, lighting up the shallows with thousands of tiny blue photophores.",
+   "shots": [
+    {
+     "cue": "japanese",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TOYAMA BAY, JAPAN"
+    },
+    {
+     "cue": "stage",
+     "type": "image",
+     "src": "images/ep20261223r688/utamakura_poem_of_the_pillow.jpg",
+     "caption": "The coastline from above",
+     "move": "in",
+     "sub": "Uozu city"
+    },
+    {
+     "cue": "photophores",
+     "type": "image",
+     "src": "images/ep20261223r688/rainbow_and_sea_cave.jpg",
+     "caption": "The light makers",
+     "move": "in",
+     "sub": "hotaru-ika"
+    }
+   ]
+  }
+ ]
+}
