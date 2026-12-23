@@ -1,13 +1,5 @@
 [
  {
-  "run": "50943348855",
-  "date": "2026-12-22 01:32",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "50944748541",
   "date": "2026-12-22 01:37",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The pipeline encountered temporary Wikimedia Commons search API busy errors (CirrusSearch rate limiting) and free LLM rate/quota hiccups, which caused text generation to fall short of the required length gate on initial attempts.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51322584776",
+  "date": "2026-12-23 13:48",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated workflow ran out of daily quota and rate limits across all available free AI models (Gemini and OpenRouter) while trying to generate the episode text.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
