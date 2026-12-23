@@ -1,13 +1,5 @@
 [
  {
-  "run": "50905126326",
-  "date": "2026-12-21 22:03",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step experienced a temporary network or API timeout failure while attempting to publish the scheduled videos.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50907976475",
   "date": "2026-12-21 22:15",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51261335937",
+  "date": "2026-12-23 06:14",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "bug",
+  "summary": "The backup process is looking for video files in the wrong folder and using the wrong internal software environment, causing it to fail immediately.",
+  "action": "couldn't produce a safe fix (All free LLMs failed:\n  gemini/gemini-3-flash-preview: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent: b'{\\n  \"error\": {\\n    \"code\": 429,\\); opened an issue"
  }
 ]
