@@ -1,13 +1,5 @@
 [
  {
-  "run": "50957942027",
-  "date": "2026-12-22 03:04",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "All the free AI writing models hit their free-tier limits at the same time — Gemini returned 'quota exceeded' (429) on three models and OpenRouter's free models were rate-limited upstream — so the topic step had no working model left and crashed. Two retired Gemini model names (404) and a tool-only model called without tools (400) also failed, but they were just fallbacks; the run should recover once the daily quota resets.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50958612863",
   "date": "2026-12-22 03:10",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The episode generation failed because the generated script word count (700 words) fell below the required quality gate limit (825-2102 words) after multiple retry attempts due to sporadic short outputs from the AI model.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51378201972",
+  "date": "2026-12-23 16:48",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated factory exhausted its available free LLM daily rate limits across OpenRouter and encountered JSON parsing errors from Gemini models during the retry attempts.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
