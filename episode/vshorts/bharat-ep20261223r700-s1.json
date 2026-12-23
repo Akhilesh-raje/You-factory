@@ -1,0 +1,42 @@
+{
+ "title": "सबसे ऊंची सड़क / गिनीज़ रिकॉर्ड भारत के",
+ "shortTitle": [
+  "सबसे ऊंची सड़क",
+  "गिनीज़ रिकॉर्ड भारत के"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261223r700/high_altitude_pangong_lake.jpg",
+   "caption": "ऊंचाई का इलाक़ा",
+   "sub": "लद्दाख",
+   "move": "in",
+   "narration": "दुनिया की सबसे ऊंची सड़क भारत में है — उमलिंग ला, लद्दाख। नवंबर 2021 में Border Roads Organisation ने इसे बनाकर गिनीज़ वर्ल्ड रिकॉर्ड अपने नाम किया। यही वो संस्था है जिसने अटल टनल जैसे प्रोजेक्ट खड़े किए।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "उमलिंग ला",
+   "narration": "जून 2021 में कंचन उगुरसांदी ने BRO की मदद से उमलिंग ला तक सोलो मोटरसाइकिल एक्सपेडिशन किया। बॉर्डर की सड़कें कैसे बनती हैं — पूरी कहानी Polo Hindi पर।",
+   "shots": [],
+   "bg": "images/bharat-ep20261223r700/panoramic_view_of_pnagong_la.jpg"
+  }
+ ]
+}

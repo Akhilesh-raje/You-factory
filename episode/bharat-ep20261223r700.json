@@ -1,0 +1,802 @@
+{
+ "title": "China Border Ki Sadkein Itni Khas Kyun Hain? | BRO KA ASLI RAAZ",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Pakistan",
+    "Tajikistan",
+    "Afghanistan"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "चीन की गुप्त सड़क",
+   "date": "1962",
+   "narration": "सोचिए — एक सड़क दो देशों के बीच जंग छेड़ सकती है। चीन ने अक्साई चिन के बीच से सड़क निकाली, तिब्बत-शिनजियांग को जोड़ने वाली। भारत इसे लद्दाख मानता था, चीन शिनजियांग। 1958 में वो नक्शों पर छपी। चार साल बाद, अक्टूबर 1962 में जंग शुरू हो गई।",
+   "shots": [
+    {
+     "cue": "सड़क",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/aksai_chin_high_altitude_pla.jpg",
+     "caption": "बर्फ़ीला पठार",
+     "sub": "अक्साई चिन, 5,000 मीटर",
+     "move": "left"
+    },
+    {
+     "cue": "नक्शों",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/johnson_journey_ilchi1865_ma.jpg",
+     "caption": "पुराना नक्शा",
+     "sub": "1867",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "अक्टूबर",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/indian_soldiers_on_patrol_du.jpg",
+     "caption": "1962 के जवान",
+     "sub": "1962",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/china_india_western_border_8.jpg",
+   "caption": "पश्चिमी बॉर्डर",
+   "sub": "अक्साई चिन",
+   "move": "in",
+   "fit": "contain",
+   "date": "1962",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi — आज कहानी सड़कों की, पर ऐसी सड़कों की जो बॉर्डर का फ़ैसला करती हैं। जंग 5,000 मीटर से ऊपर लड़ी गई, बिना एयरफोर्स, बिना औपचारिक युद्ध घोषणा। ठंड ने दोनों तरफ़ जवानों को मारा; चीन ने 20 नवंबर 1962 को अचानक सीज़फ़ायर का ऐलान किया। भारत के लिए बड़ा झटका — पर सबक़ भी।",
+   "shots": [
+    {
+     "cue": "सीज़फ़ायर",
+     "type": "map",
+     "focus": [
+      "India",
+      "China"
+     ],
+     "highlight": [
+      "India",
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "दोनों मोर्चे"
+    },
+    {
+     "cue": "सबक़",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/china_india_eastern_border_8.jpg",
+     "caption": "पूर्वी बॉर्डर",
+     "sub": "NEFA, 1988",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सड़कों वाली सेना",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/border_roads_organisation_or.jpg",
+   "caption": "BRO का झंडा",
+   "sub": "2024",
+   "move": "right",
+   "date": "1960",
+   "narration": "ये कहानी है बॉर्डर रोड्स ऑर्गनाइजेशन की — बीआरओ। 7 मई 1960 को ये बना, बॉर्डर सुरक्षित करने और दूर-दराज़ इलाकों में सड़कें बनाने के लिए। ऊपर बॉर्डर रोड्स डेवलपमेंट बोर्ड, जिसका चेयरमैन ख़ुद प्रधानमंत्री और डिप्टी चेयरमैन रक्षा मंत्री था। पहले फंड सड़क परिवहन मंत्रालय से आते थे; 2015 में पूरा मामला रक्षा मंत्रालय के हाथ में आ गया।",
+   "shots": [
+    {
+     "cue": "सड़कें",
+     "type": "map",
+     "focus": [
+      "India",
+      "China",
+      "Nepal",
+      "Bhutan",
+      "Myanmar"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BRO के 18 प्रोजेक्ट"
+    },
+    {
+     "cue": "रक्षा",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/flag_of_central_reserve_poli.jpg",
+     "caption": "सुरक्षा का झंडा",
+     "sub": "2017",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/jimmy_buffett_himank_bro_sig.jpg",
+   "caption": "हिमांक का साइन",
+   "sub": "लद्दाख",
+   "move": "out",
+   "date": "1960",
+   "narration": "बीआरओ का मोटो है — श्रमेन सर्वं साध्यम्। मतलब, मेहनत से सब कुछ हासिल। और मेहनत भी कम नहीं: 2022 तक 55,000 किलोमीटर से ज़्यादा सड़कें, 450 से ऊपर पक्के पुल — कुल 44,000 मीटर से लंबे — और 19 एयरफ़ील्ड। काम करते हैं 2 लाख से ज़्यादा कैज़ुअल मज़दूर; कोई लोकल मज़दूर 179 दिन से ज़्यादा एक बार में नहीं।",
+   "shots": [
+    {
+     "cue": "मेहनत",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/bro_messages_in_ladakh.jpg",
+     "caption": "BRO के नारे",
+     "sub": "लद्दाख, 2008",
+     "move": "right"
+    },
+    {
+     "cue": "लंबे",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/kashmir_map_big.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "छह महीने बंद रास्ता",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Nepal",
+    "Bhutan"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "73 स्ट्रैटेजिक रोड्स",
+   "date": "2017",
+   "narration": "सीमा पर ऊंची चोटियों तक सड़क मार्ग साल में छह महीने बर्फ़ और बारिश से बंद रहता है; तब पोस्ट तक सामान सिर्फ़ हवाई जहाज़ से जाता है। नवंबर 2017 में बीआरओ ने ऐलान किया — 73 स्ट्रैटेजिक सड़कों पर 17 रोड-रेल टनल, कुल 100 किलोमीटर, ताकि साल भर आवाजाही हो।",
+   "shots": [
+    {
+     "cue": "टनल",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/nathu_la_pass_layered_road.jpg",
+     "caption": "लेयर्ड रोड",
+     "sub": "नाथू ला, सिक्किम",
+     "move": "out"
+    },
+    {
+     "cue": "ताकि",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/british_indian_empire_1909_i.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/arduous_nathu_la_pass_sikkim.jpg",
+   "caption": "नाथू ला की चढ़ाई",
+   "sub": "2021",
+   "move": "in",
+   "fit": "contain",
+   "date": "2017",
+   "narration": "कुछ टनल पहले से बन रही हैं — ज़ोजी ला पर श्रीनगर-कारगिल-लेह एनएच1; लेह-मनाली हाईवे पर लुंगलाचा ला, बारा-लाचा ला, तांगलांग ला, शिंगो ला और रोहतांग। सिक्किम में चुंगथांग-तुंग के बीच एनएच310ए पर 578 मीटर का थेंग पास टनल; अरुणाचल में नेचिपु और सेला पास टनल, तवांग वाली एनएच13 पर। टनल से टाइम और खर्च घटेगा, हिमस्खलन का ख़तरा टलेगा। पर सवाल अब भी वही — इतनी ऊंचाई पर पुल कैसे?",
+   "shots": [
+    {
+     "cue": "रोहतांग",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/nick_taylor_project_himank_r.jpg",
+     "caption": "हिमांक साइनबोर्ड",
+     "sub": "पैंगोंग लेक रोड, 2011",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "पुल",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/nathu_la_stairs_jpg.jpg",
+     "caption": "सीढ़ियाँ नाथू पोस्ट",
+     "sub": "2009",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "टैंक चलेंगे तो पुल भी वैसे",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/a_day_at_pangong_lake_ladakh.jpg",
+   "caption": "पैंगोंग रोड",
+   "sub": "2012",
+   "move": "right",
+   "date": "2020",
+   "narration": "मैकमोहन लाइन — भारत-चीन बॉर्डर की 3,440 किलोमीटर लाइन — पर बीआरओ 410 दो-लेन क्लास-70 पुल बना रहा है, यानी टैंक तक का भार झेलने वाले; मकसद — फोर्सेस को एक से ज़्यादा रास्ते देना। अरुणाचल में 144, जम्मू-कश्मीर में 100, उत्तराखंड में 55, सिक्किम में 40, हिमाचल में 25। दिसंबर 2017 तक हर साल करीब 3 किलोमीटर पुल बन रहे थे; 12 अक्टूबर 2020 को राजनाथ सिंह ने 44 नए पुल खोले।",
+   "shots": [
+    {
+     "cue": "टैंक",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/first_glimpse_of_pangong_lak.jpg",
+     "caption": "पैंगोंग पहली झलक",
+     "sub": "लेह रोड",
+     "move": "in"
+    },
+    {
+     "cue": "राजनाथ",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/hindutagh_pass_aksai_chin_ce.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/high_altitude_pangong_lake.jpg",
+   "caption": "पैंगोंग त्सो",
+   "sub": "2014",
+   "move": "out",
+   "date": "2020",
+   "narration": "और ख़र्च? बीआरओ को सड़क बनाने में करीब 1.5 से 3 करोड़ रुपये प्रति किमी पड़ते हैं; प्राइवेट कंपनियां उसी काम के लिए 6 से 7 करोड़ मांगती हैं। 2015-16 और 2016-17 में सिर्फ़ दो साल में बॉर्डर सड़कों के ठेके 4.7 अरब डॉलर से ऊपर के दिए गए — इसमें 1,360 किमी का इंडिया-म्यांमार-थाईलैंड हाईवे भी। पर पैसा और मज़दूर काफ़ी नहीं — 2005 में मंज़ूर 73 सड़कों की हालत देखिए।",
+   "shots": [
+    {
+     "cue": "प्राइवेट",
+     "type": "info",
+     "kind": "compare",
+     "title": "प्रति किमी ख़र्च",
+     "items": [
+      {
+       "label": "BRO",
+       "value": "~₹1.5–3 करोड़",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "प्राइवेट",
+       "value": "~₹6–7 करोड़",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "ठेके",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/ila_berlin_2012_pd_030_jpg.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "73 सड़कों का इंतज़ार",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Bhutan",
+    "Nepal",
+    "Myanmar"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "73 रोड्स का नक्शा",
+   "date": "2017",
+   "narration": "2005 में सीमा पर 73 स्ट्रैटेजिक सड़कें मंज़ूर हुईं — डेडलाइन 2012-13, फिर बढ़ाकर 2019-20। इनमें 43 रक्षा मंत्रालय और 27 गृह मंत्रालय की। मार्च 2017 तक सिर्फ़ 21 सड़कें पूरी थीं, जुलाई 2017 तक 30; बाक़ी अंडर कंस्ट्रक्शन। और इन 73 में से 63 सड़कें बीआरओ बना रहा है।",
+   "shots": [
+    {
+     "cue": "डेडलाइन",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/road_maintenance_signs_south.jpg",
+     "caption": "मेंटेनेंस साइन",
+     "sub": "शिनजियांग-तिब्बत बॉर्डर",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "गृह",
+     "type": "info",
+     "kind": "bars",
+     "title": "सड़कें बनीं",
+     "sub": "जुलाई 2017 तक",
+     "items": [
+      {
+       "label": "मार्च 2017",
+       "value": 21.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "जुलाई 2017",
+       "value": 30.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/a_notice_a_few_km_ahead_of_t.jpg",
+   "caption": "नोटिस",
+   "sub": "नाथू ला, 2009",
+   "move": "in",
+   "date": "2017",
+   "narration": "देर क्यों? वन्यजीव संरक्षण और पर्यावरण की मंज़ूरी, इंसर्जेंसी से जुड़े सुरक्षा मसले, राज्यों की ज़मीन अधिग्रहण में देर, दुर्गम इलाक़ा और मौसम — हर चीज़ रास्ता रोकती है। पर बीआरओ हार मानने वाला नहीं — रिकॉर्ड देखिए।",
+   "shots": [
+    {
+     "cue": "मौसम",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/panoramic_view_of_pnagong_la.jpg",
+     "caption": "पैंगोंग पैनोरमा",
+     "sub": "2022",
+     "move": "left"
+    },
+    {
+     "cue": "रिकॉर्ड",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/priyambada_nath_marmots_on_t.jpg",
+     "caption": "रास्ते पर मार्मोट",
+     "sub": "पैंगोंग रोड, 2014",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "रिकॉर्ड और जान की बाज़ी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/nathu_la_by_nitin_ticku_jpg.jpg",
+   "caption": "नाथू ला पास",
+   "sub": "2013",
+   "move": "right",
+   "date": "2021",
+   "narration": "नवंबर 2021 में बीआरओ ने गिनीज़ वर्ल्ड रिकॉर्ड बनाया — दुनिया की सबसे ऊंची सड़क, उमलिंग ला, लद्दाख। यही बीआरओ अटल टनल, अटल सेतु और कर्नल छेवांग रिनचेन सेतु बना चुका है। 2010 में बना प्रोजेक्ट विजयक लद्दाख में 1,400 किमी से ज़्यादा सड़कें और 80 पुल बना चुका है; 2025 में 15वें रेज़िंग डे पर 1,200 करोड़ के नए कामों का ऐलान, और ज़ोजिला पास सिर्फ़ 31 दिन में खोल दिया।",
+   "shots": [
+    {
+     "cue": "गिनीज़",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/nathu_la_pass_chinese_army_o.jpg",
+     "caption": "दोनों तरफ़ चौकियाँ",
+     "sub": "नाथू ला",
+     "move": "in"
+    },
+    {
+     "cue": "ज़ोजिला",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/john_kenneth_galbraith_and_j.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/x.jpg",
+   "caption": "सर्विस स्टेशन साइन",
+   "sub": "तियानशुइहाई, 2012",
+   "move": "out",
+   "date": "2021",
+   "narration": "और तकनीक भी — सीएसआईआर के साथ मिलकर रीजूप मिक्स, जिससे बिटुमेन ठंड में भी काम करता है; बर्फ़ से ढके रास्तों पर स्नो-क्लियरिंग मशीनरी के लिए जियोटैगिंग, ताकि खड़ी चट्टानों वाली घाटियों में मशीन रास्ते से न उतरे; और ऊंचाई पर टिकाऊ इंटरलॉकिंग पेवर ब्लॉक्स। पर ये सड़कें जान की बाज़ी पर बनती हैं — सुनिए।",
+   "shots": [
+    {
+     "cue": "जियोटैगिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/defence_space_agency_india.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "जान",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/indian_soldiers_on_patrol_du.jpg",
+     "caption": "1962 के जवान",
+     "sub": "1962",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/border_roads_organisation_or.jpg",
+   "caption": "BRO का झंडा",
+   "sub": "2024",
+   "move": "left",
+   "date": "2021",
+   "narration": "2009 में बीआरओ के आठ जवानों को शौर्य चक्र मिला — सब मरणोपरांत। बुलडोज़र ऑपरेटर ज़ालिम सिंह, बार टू शौर्य चक्र, आर्मी टैंकों के लिए रास्ता साफ़ करते हुए बोल्डरों के नीचे दब गए। अफ़ग़ानिस्तान में ज़रानज-देलाराम हाईवे पर सुसाइड बम हमले में बीआरओ के दो जवान मारे गए; किश्तवाड़-सिनथन पास पर इंजीनियर संतोष कुमार सिंह और ड्राइवर जयकृत सिंह रावत घात में मारे गए। 1960 से अब तक 219 शौर्य चक्र और 23 कीर्ति चक्र।",
+   "shots": [
+    {
+     "cue": "शौर्य",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/nathu_la_pass_chinese_army_o.jpg",
+     "caption": "दोनों तरफ़ चौकियाँ",
+     "sub": "नाथू ला",
+     "move": "out"
+    },
+    {
+     "cue": "कीर्ति",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/ids_india.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/kashmir_map_big.jpg",
+   "caption": "कश्मीर नक्शा",
+   "sub": "2002",
+   "move": "in",
+   "fit": "contain",
+   "date": "2021",
+   "narration": "बीआरओ सिर्फ़ भारत में नहीं — भूटान, म्यांमार, ताज़िकिस्तान और अफ़ग़ानिस्तान में भी काम करता है। अफ़ग़ानिस्तान में देलाराम-ज़रानज हाईवे 2008 में बनकर सौंपा गया; ताज़िकिस्तान में फ़रख़ोर और अयनी एयरबेस की मरम्मत हुई। 2004 की तमिलनाडु सुनामी, 2005 के कश्मीर भूकंप और 2010 की लद्दाख बाढ़ के बाद रिकंस्ट्रक्शन में भी यही लोग थे।",
+   "shots": [
+    {
+     "cue": "भूटान",
+     "type": "map",
+     "focus": [
+      "Bhutan",
+      "India",
+      "China"
+     ],
+     "highlight": [
+      "Bhutan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "भूटान कनेक्ट"
+    },
+    {
+     "cue": "सुनामी",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/british_indian_empire_1909_i.jpg",
+     "caption": "पुराना एम्पायर नक्शा",
+     "sub": "1909",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "जवाब सड़कों में है",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China"
+   ],
+   "highlight": [
+    "India",
+    "China"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "मैकमोहन लाइन",
+   "date": "1962",
+   "narration": "तो जवाब क्या है — ये सड़कें ख़ास क्यों? शांति में ये बॉर्डर इलाकों की जनरल स्टाफ सड़कें चलाती हैं और वहाँ के लोगों की तरक्की में हाथ बंटाती हैं। जंग में ये लाइन ऑफ़ कंट्रोल को ज़िंदा रखती हैं और सेक्टर बदलने पर भी रास्ता देती हैं। यानी सड़क बॉर्डर की नस है — जो जवानों तक खाना-गोला पहुँचाती है। 1962 में चीन की सड़क ने सबक़ दिया; उससे पहले 1960 में जन्मी बीआरओ आज दुनिया की सबसे ऊंची सड़क तक पहुँची।",
+   "shots": [
+    {
+     "cue": "नस",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/nathu_la_pass_layered_road.jpg",
+     "caption": "लेयर्ड रोड",
+     "sub": "नाथू ला, सिक्किम",
+     "move": "in"
+    },
+    {
+     "cue": "सबक़",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/john_kenneth_galbraith_and_j.jpg",
+     "caption": "नेहरू और राजदूत",
+     "sub": "1962 के दौर",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/bro_messages_in_ladakh.jpg",
+   "caption": "BRO के नारे",
+   "sub": "लद्दाख, 2008",
+   "move": "out",
+   "date": "1962",
+   "narration": "श्रमेन सर्वं साध्यम् — मेहनत से सब कुछ। आप बताइए कमेंट में — बॉर्डर की इन सड़कों में कौन सी बात सबसे ज़्यादा हैरान कर गई? मैं हूँ मीरा, ये था Polo Hindi — सब्सक्राइब कर लीजिए, हर दिन नई कहानी, और मिलते हैं अगले नक्शे पर।",
+   "shots": [
+    {
+     "cue": "मेहनत",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/jimmy_buffett_himank_bro_sig.jpg",
+     "caption": "हिमांक का साइन",
+     "sub": "लद्दाख",
+     "move": "right"
+    },
+    {
+     "cue": "नक्शे",
+     "type": "map",
+     "focus": [
+      "India",
+      "China",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "अगला नक्शा"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "तीन लाइनों का झगड़ा",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/johnson_journey_ilchi1865_ma.jpg",
+   "caption": "जॉनसन का नक्शा",
+   "sub": "1867",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "1914",
+   "narration": "बॉर्डर कभी एक लाइन नहीं थी... ब्रिटिश हुकूमत ने इस इलाक़े में 11 अलग-अलग लाइनें खींचीं, जैसे-जैसे सियासत बदलती गई। सर्वेयर जॉनसन ने कुनलुन पहाड़ों से लाइन खींची — अक्साई चिन कश्मीर के अंदर। 1899 की मैककार्टनी-मैकडोनाल्ड लाइन में वो इलाक़ा चीन को दे दिया गया। तो सवाल — माने कौन सी लाइन?",
+   "shots": [
+    {
+     "cue": "11",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/hindutagh_pass_aksai_chin_ce.jpg",
+     "caption": "अक्साई चिन का नक्शा",
+     "sub": "मध्य एशिया",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "कुनलुन",
+     "type": "map",
+     "focus": [
+      "India",
+      "China",
+      "Pakistan",
+      "Tajikistan"
+     ],
+     "highlight": [
+      "India",
+      "China"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "अक्साई चिन"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/defence_cyber_agency.jpg",
+   "caption": "ब्रिटिश एम्पायर",
+   "move": "in",
+   "fit": "contain",
+   "sub": "1909 का नक्शा",
+   "date": "1914",
+   "narration": "पूर्व में भारत ने मैकमोहन लाइन पकड़ी — हिमालय की ऊंची चोटियों से खींची गई लाइन — पर चीन ने इसे कभी नहीं माना। 1962 में थगला रिज पर भारत समझता था लाइन रिज के साथ चलती है; चीन ने इनकार किया। यहीं से टकराव बढ़ा। और सबसे बड़ी बात — भारत ने पश्चिम में जॉनसन लाइन पकड़ी, चीन ने वो भी नहीं मानी।",
+   "shots": [
+    {
+     "cue": "नहीं",
+     "type": "map",
+     "focus": [
+      "India",
+      "China",
+      "Nepal",
+      "Bhutan",
+      "Myanmar"
+     ],
+     "highlight": [
+      "India",
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "मैकमोहन लाइन"
+    },
+    {
+     "cue": "टकराव",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/china_india_eastern_border_8.jpg",
+     "caption": "पूर्वी बॉर्डर",
+     "sub": "विवादित इलाक़े, 1988",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/china_india_western_border_8.jpg",
+   "caption": "नेहरू और राजदूत",
+   "move": "out",
+   "fit": "contain",
+   "sub": "1962 के दौर",
+   "date": "1914",
+   "narration": "आज़ादी के बाद भारत ने साफ़ कह दिया। 1 जुलाई 1954 को नेहरू ने कहा — अक्साई चिन सदियों से लद्दाख का हिस्सा है, और जॉनसन लाइन पर कोई बात नहीं होगी। फिर चीन ने अक्साई चिन से सड़क निकाल दी — जॉनसन लाइन के दक्षिण में। काग़ज़ पर लाइन थी, ज़मीन पर सड़क।",
+   "shots": [
+    {
+     "cue": "सदियों",
+     "type": "map",
+     "focus": [
+      "India",
+      "China",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "लद्दाख"
+    },
+    {
+     "cue": "सड़क",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/aksai_chin_high_altitude_pla.jpg",
+     "caption": "बर्फ़ीला पठार",
+     "sub": "अक्साई चिन, 5,000 मीटर",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सड़क ही जवाब है",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/ila_berlin_2012_pd_030_jpg.jpg",
+   "caption": "",
+   "move": "out",
+   "fit": "contain",
+   "date": "2025",
+   "narration": "आज नतीजा सामने है। मैकमोहन लाइन के साथ 410 टैंक-झेलने वाले पुल बन रहे हैं, और 17 टनल वो रास्ते साल भर खोलेंगी जो छह महीने बर्फ़ में बंद रहते हैं। प्रोजेक्ट विजयक ने लद्दाख में 1,400 किमी सड़क और 80 पुल बनाए। 2025 में उसने 1,200 करोड़ के नए काम और ज़ोजिला पास सिर्फ़ 31 दिन में खोलकर दिखा दिया।",
+   "shots": [
+    {
+     "cue": "टनल",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/arduous_nathu_la_pass_sikkim.jpg",
+     "caption": "नाथू ला की चढ़ाई",
+     "sub": "सिक्किम, 2021",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "विजयक",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/road_maintenance_signs_south.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Nepal",
+    "Bhutan",
+    "Myanmar"
+   ],
+   "highlight": [
+    "India",
+    "China"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "सड़क का जवाब",
+   "date": "2025",
+   "narration": "तो जवाब एक लाइन में — सड़क ही वो चीज़ है जो बॉर्डर को नक्शे पर नहीं, ज़मीन पर ज़िंदा रखती है। 1962 में चीन की एक सड़क जंग के कारणों में थी। आज भारत उसी हथियार से जवाब देता है — सड़क, पुल, टनल। शांति में ये इलाक़े के लोगों तक पहुँचती है, जंग में जवानों तक गोला-खाना। और ये बनती है जान की बाज़ी पर — 219 शौर्य चक्र इसका सबूत हैं।",
+   "shots": [
+    {
+     "cue": "1962",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/nathu_la_by_nitin_ticku_jpg.jpg",
+     "caption": "नाथू ला पास",
+     "sub": "2013",
+     "move": "out"
+    },
+    {
+     "cue": "शौर्य",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/flag_of_central_reserve_poli.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r700/nick_taylor_project_himank_r.jpg",
+   "caption": "हिमांक साइनबोर्ड",
+   "sub": "पैंगोंग लेक रोड, 2011",
+   "move": "in",
+   "old": true,
+   "date": "2025",
+   "narration": "अब आप बताइए — इतनी ऊंचाई पर, इतनी ठंड में अगर सड़क बनानी पड़े, तो आप पहले क्या बनाएंगे: टनल या पुल? कमेंट में लिखिए, मैं सब पढ़ती हूँ। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "टनल",
+     "type": "image",
+     "src": "images/bharat-ep20261223r700/panoramic_view_of_pnagong_la.jpg",
+     "caption": "पैंगोंग पैनोरमा",
+     "sub": "2022",
+     "move": "left"
+    }
+   ]
+  }
+ ]
+}
