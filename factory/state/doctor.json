@@ -1,13 +1,5 @@
 [
  {
-  "run": "50950847571",
-  "date": "2026-12-22 02:20",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "50952080041",
   "date": "2026-12-22 02:29",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload or Google Drive archiving step encountered a temporary network interruption or API timeout while processing episode ep20261223r763.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51362192987",
+  "date": "2026-12-23 15:34",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow failed because of temporary API availability issues, including HTTP 503 errors and rate limits from free LLM providers, combined with Wikimedia Commons search timeouts during research.",
+  "action": "re-ran the factory once"
  }
 ]
