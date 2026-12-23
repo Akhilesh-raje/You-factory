@@ -1,13 +1,5 @@
 [
  {
-  "run": "50902737876",
-  "date": "2026-12-21 21:51",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step failed due to a temporary network hiccup or API timeout while transmitting episode 'ep20261221r387'. Retrying the workflow run should succeed.",
-  "action": "already a retry - waiting for the next scheduled run"
- },
- {
   "run": "50902425231",
   "date": "2026-12-21 21:53",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "All available free Gemini and OpenRouter LLM models have hit their rate limits and daily quotas, preventing the script from generating video topic ideas.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51257989702",
+  "date": "2026-12-23 05:55",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
  }
 ]
