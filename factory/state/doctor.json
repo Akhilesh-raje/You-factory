@@ -1,13 +1,5 @@
 [
  {
-  "run": "50858802832",
-  "date": "2026-12-21 17:47",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube API rejected the upload because the channel has exceeded its daily video upload limit (quotaExceeded / uploadLimitExceeded).",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50861665849",
   "date": "2026-12-21 18:42",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue"
+ },
+ {
+  "run": "51234262106",
+  "date": "2026-12-23 03:16",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "All configured free Gemini and OpenRouter LLMs have hit their rate limits or quota caps, causing the script to fail when attempting to fall back.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
