@@ -1,0 +1,970 @@
+{
+ "title": "Mughalon Ko Brahmaputra Mein Kisne Roka? | Saraighat Ka Raaz",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/flag_of_the_mughal_empire.jpg",
+   "caption": "Mughal Imperial Banner",
+   "sub": "Delhi, 1667",
+   "move": "in",
+   "date": "1669",
+   "narration": "Imagine watching 18,000 cavalry, 21 Rajput chiefs, and 40 ships approach your border... knowing your own militia stands practically no chance in an open field.",
+   "shots": [
+    {
+     "cue": "knowing",
+     "type": "map",
+     "focus": [
+      "India",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DELHI TO ASSAM ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/statue_of_lachit_barphukan_a.jpg",
+   "caption": "Lachit Borphukan Statue",
+   "sub": "Guwahati",
+   "move": "out",
+   "date": "1669",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi... और आज की कहानी एक ऐसी जंग की है जहाँ ज्योग्राफी ने इतिहास बदल दिया।",
+   "shots": [
+    {
+     "cue": "जंग",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/a_mughal_nobleman_on_horseba.jpg",
+     "caption": "Mughal Nobleman",
+     "sub": "17th Century Miniatures",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/lachit_barphukan_s_maidam_jp.jpg",
+   "caption": "Lachit's Maidam",
+   "sub": "Teok, Jorhat",
+   "move": "in",
+   "old": true,
+   "date": "1669",
+   "narration": "Emperor Aurangzeb wanted Assam. But standing in his way was a general named Lachit Borphukan... who looked at the massive invading force and wept over the dire catastrophe.",
+   "shots": [
+    {
+     "cue": "borphukan",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/mughal_siege_of_qandahar_may.jpg",
+     "caption": "Mughal Siege Tactics",
+     "sub": "Historical Record",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/saraighat_war.jpg",
+   "caption": "Saraighat Carving",
+   "sub": "Agyathuri Park",
+   "move": "out",
+   "date": "1669",
+   "narration": "How could a small kingdom possibly survive this? The answer wasn't on land. It was hiding right in the middle of the river...",
+   "shots": [
+    {
+     "cue": "river",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BRAHMAPUTRA VALLEY"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TRAP AT GUWAHATI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/shield_from_mughal_school.jpg",
+   "caption": "Mughal Shield",
+   "sub": "Mid-17th Century",
+   "move": "in",
+   "fit": "contain",
+   "date": "1670",
+   "narration": "Lachit knew the truth. In open fields, Mughal cavalry and professional mounted forces would crush the Ahom militia instantly.",
+   "shots": [
+    {
+     "cue": "cavalry",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GUWAHATI TERRAIN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/shiva_doul_sibsagar_assam.jpg",
+   "caption": "Ahom Architecture",
+   "sub": "Sibsagar, Assam",
+   "move": "out",
+   "date": "1670",
+   "narration": "So he chose a terrain where horses couldn't run. Guwahati was hilly, narrow, and choked by forests without open fields for mobility.",
+   "shots": [
+    {
+     "cue": "guwahati",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/north_guwahati_college.jpg",
+     "caption": "North Guwahati",
+     "sub": "Historical Site",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/assamese_community_fishing.jpg",
+   "caption": "Brahmaputra River",
+   "sub": "Traditional Fishing",
+   "move": "in",
+   "date": "1670",
+   "narration": "The only way east was through the Brahmaputra river passing right through it. At Saraighat, at its narrowest, the river was just about 1 km wide.",
+   "shots": [
+    {
+     "cue": "brahmaputra",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SARAIGHAT NARROW POINT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/weapons_and_firearms_of_ahom.jpg",
+   "caption": "Ahom Weapons",
+   "sub": "17th Century",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "1670",
+   "narration": "This was the trap. If the Mughals couldn't win on land, they had to use their navy... which happened to be their weakest asset.",
+   "shots": [
+    {
+     "cue": "navy",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/mughal_weaponry_circa_18th_t.jpg",
+     "caption": "Mughal Weaponry",
+     "sub": "Islamabad Museum",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DIPLOMACY AND DECEPTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/the_padshahnama_imperial_cou.jpg",
+   "caption": "Imperial Court",
+   "sub": "Padshahnama",
+   "move": "in",
+   "old": true,
+   "date": "1670",
+   "narration": "Before the final clash, Lachit played a brilliant psychological game. He bought precious months using sham negotiations and clever diplomacy.",
+   "shots": [
+    {
+     "cue": "negotiations",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AGIATHUTI CAMP"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/dadhi_pathak.jpg",
+   "caption": "Assam Crafts",
+   "sub": "Traditional Bamboo Work",
+   "move": "out",
+   "fit": "contain",
+   "date": "1670",
+   "narration": "He called the Mughal Emperor the brother sovereign to the Ahom king... while quietly building a complex system of mud embankments along every inch of the riverbank.",
+   "shots": [
+    {
+     "cue": "embankments",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/cultural_attire_of_assamese.jpg",
+     "caption": "Assamese Attire",
+     "sub": "Cultural Event",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/ahom_raja_on_tour.jpg",
+   "caption": "Ahom Raja on Tour",
+   "sub": "Hastividyarnava",
+   "move": "in",
+   "old": true,
+   "date": "1670",
+   "narration": "And when Ram Singh demanded a duel, the Ahom king rejected it instantly. A king doesn't fight a mere servant who has no umbrella over his head.",
+   "shots": [
+    {
+     "cue": "duel",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/silver_rupee_of_rudra_simha.jpg",
+     "caption": "Ahom Silver Rupee",
+     "sub": "17th Century",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/the_novelist_ranju_hazarika.jpg",
+   "caption": "Assamese Literature",
+   "sub": "Archives",
+   "move": "out",
+   "date": "1670",
+   "narration": "Instead, the war council relied on diplomacy, deception, and the master stroke of guerrilla warfare, known locally as dagga judha, led by Atan Burhagohain.",
+   "shots": [
+    {
+     "cue": "warfare",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/tarani_deka.jpg",
+     "caption": "Professor Tarani Deka",
+     "sub": "Gauhati University",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ALABOI REVERSAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/swahid_smarak_kshetra_martyr.jpg",
+   "caption": "Swahid Smarak",
+   "sub": "Assam Memorial",
+   "move": "in",
+   "fit": "contain",
+   "date": "1669",
+   "narration": "Not everything went smoothly. At the Alaboi hills, the Ahoms suffered a devastating tactical reversal in August 1669.",
+   "shots": [
+    {
+     "cue": "alaboi",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ALABOI HILLS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/assamese_female_labor.jpg",
+   "caption": "Assamese Labor",
+   "sub": "Historical Archive",
+   "move": "out",
+   "fit": "contain",
+   "date": "1669",
+   "narration": "In a battle set up as a challenge, 10,000 Ahom soldiers were massacred by veteran Mughal horsemen in a brutal carnage.",
+   "shots": [
+    {
+     "cue": "carnage",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/charaideo_moidams_image_assa.jpg",
+     "caption": "Charaideo Maidams",
+     "sub": "Assam Tombs",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/meteoric_iron_dagger_of_empe.jpg",
+   "caption": "Mughal Dagger",
+   "sub": "Freer Gallery",
+   "move": "in",
+   "date": "1669",
+   "narration": "Aurangzeb was pleased with these Mughal successes and increased Ram Singh's mansab from 4000 to 5000, and instructed to invest Guwahati soon.",
+   "shots": [
+    {
+     "cue": "mansab",
+     "type": "map",
+     "focus": [
+      "India",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DELHI ORDERS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/bipul_deuri.jpg",
+   "caption": "Bipul Deuri",
+   "sub": "Sahitya Akademi Translator",
+   "move": "out",
+   "fit": "contain",
+   "date": "1669",
+   "narration": "Yet, Lachit learned from this blood-soaked lesson. He prepared his forces for the ultimate naval showdown.",
+   "shots": [
+    {
+     "cue": "showdown",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/dhruba_jyoti_arjuna.jpg",
+     "caption": "Dhruba Jyoti Arjuna",
+     "sub": "Assamese Writer",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL CLASH AT SARAIGHAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/victory_pillar_battle_of_sar.jpg",
+   "caption": "Victory Pillar",
+   "sub": "Sukreshwar Park, Guwahati",
+   "move": "in",
+   "fit": "contain",
+   "date": "1671",
+   "narration": "In March 1671, the final day arrived. Mughal war vessels carrying up to sixteen cannons each advanced near Sualkuchi under admiral Munnawar Khan.",
+   "shots": [
+    {
+     "cue": "cannons",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUALKUCHI RIVER POINT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/statue_of_lachit_barphukan_a.jpg",
+   "caption": "Lachit Statue Close-up",
+   "sub": "Guwahati Ghat",
+   "move": "out",
+   "date": "1671",
+   "narration": "Lachit was seriously ill. His soldiers were demoralized, and some Ahom boats began to retreat in panic and break formation.",
+   "shots": [
+    {
+     "cue": "retreat",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/saraighat_war.jpg",
+     "caption": "Battle Depiction",
+     "sub": "Saraighat Memorial",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/vauna_narod_character.jpg",
+   "caption": "Traditional Character",
+   "sub": "Bhauna Performance",
+   "move": "in",
+   "date": "1671",
+   "narration": "Seeing this, the bedridden general did something unforgettable. He had himself carried in a boat to the front, shouting...",
+   "shots": [
+    {
+     "cue": "boat",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/ahom_kingdom_c1826p.jpg",
+     "caption": "Ahom Kingdom Map",
+     "sub": "c. 1826",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/lachit_barphukan_s_maidam_jp.jpg",
+   "caption": "Maidam Memorial",
+   "sub": "Jorhat",
+   "move": "out",
+   "old": true,
+   "date": "1671",
+   "narration": "The King has put all the people in my hands to fight the Bongal! Shall I go back to my wife and children?",
+   "shots": [
+    {
+     "cue": "children",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BRAHMAPUTRA BATTLE TRIANGLE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VICTORY AND EPILOGUE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/weapons_and_firearms_of_ahom.jpg",
+   "caption": "Ahom Swords",
+   "sub": "17th Century",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1671",
+   "narration": "He pushed a few men into the water and plunged into the naval battle. His courage transformed his entire Ahom army.",
+   "shots": [
+    {
+     "cue": "courage",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/nicopol_final_battle_1398.jpg",
+     "caption": "Naval Clash",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Memorial Park"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/shiva_doul_sibsagar_assam.jpg",
+   "caption": "Sibsagar Temple",
+   "sub": "Assam",
+   "move": "out",
+   "date": "1671",
+   "narration": "Warships smashed into each other between Itakhuli, Kamakhya, and Aswakranta. Then, a single gunshot found the Mughal admiral Munnawar Khan smoking a hookah...",
+   "shots": [
+    {
+     "cue": "gunshot",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MANAS RIVER BOUNDARY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/silver_rupee_of_rudra_simha.jpg",
+   "caption": "Silver Rupee",
+   "sub": "Rudra Simha Reign",
+   "move": "in",
+   "old": true,
+   "date": "1671",
+   "narration": "Throwing the Mughal fleet into total chaos. Four thousand died, and the rest were chased all the way back to the Manas river boundary.",
+   "shots": [
+    {
+     "cue": "chaos",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/charaideo_moidams_image_assa.jpg",
+     "caption": "Charaideo Moidams",
+     "sub": "Assam tombs",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/medieval_fair_at_parkdale_co.jpg",
+   "caption": "Lachit Ghat",
+   "move": "in",
+   "sub": "Guwahati",
+   "date": "1671",
+   "narration": "What a story... What do you think, could geography save a kingdom today? Let me know in the comments. I'm Meera, this was Polo Hindi — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/victory_pillar_battle_of_sar.jpg",
+     "caption": "Victory Pillar",
+     "sub": "Guwahati",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GENERAL BEHIND THE LEGEND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/lanza_piedras_de_torbellino.jpg",
+   "caption": "Lachit Statue",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Guwahati Ghat",
+   "date": "1672",
+   "narration": "लेकिन सोचिए... कौन था यह इंसान जिसने औरंगज़ेब की इतनी बड़ी सेना को धूल चटा दी? आइए जानते हैं Lachit Borphukan की असली कहानी.",
+   "shots": [
+    {
+     "cue": "इंसान",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AHOM HOMELAND",
+     "era": 1600,
+     "realm": "Safavid Empire",
+     "date": "1600 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/ahom_raja_on_tour.jpg",
+   "caption": "Ahom Nobility",
+   "sub": "Hastividyarnava",
+   "move": "out",
+   "old": true,
+   "date": "1672",
+   "narration": "लाचित बोड़फुकन कोई राजा नहीं थे। वह Momai Tamuli Borbarua के सबसे छोटे बेटे थे, जिन्होंने अपनी मेहनत से अहोम साम्राज्य में उच्च पदों तक का सफर तय किया.",
+   "shots": [
+    {
+     "cue": "बेटे",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/cultural_attire_of_assamese.jpg",
+     "caption": "Assamese Culture",
+     "sub": "Traditional Wear",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/the_novelist_ranju_hazarika.jpg",
+   "caption": "Historical Archives",
+   "sub": "Assam Literature",
+   "move": "in",
+   "date": "1672",
+   "narration": "बचपन से ही उन्हें देश के प्रति निष्ठा और कूटनीति के पाठ मिले। वह जानते थे कि अहोम राष्ट्र पर लगे अपमान के भाले को कैसे हटाना है.",
+   "shots": [
+    {
+     "cue": "निष्ठा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BRAHMAPUTRA VALLEY",
+     "era": 1600,
+     "realm": "Safavid Empire",
+     "date": "1600 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/mangonel_siglo_xii.jpg",
+   "caption": "Lachit's Maidam",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Teok, Jorhat",
+   "date": "1672",
+   "narration": "सारेगाट की इस महान जीत के महज़ एक साल बाद, अप्रैल 1672 में लाचित का निधन हो गया। उन्हें जोरहाट के तेओक में पारंपरिक maidam में दफनाया गया.",
+   "shots": [
+    {
+     "cue": "निधन",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/espringal_siglo_xiv.jpg",
+     "caption": "Charaideo Moidams",
+     "move": "in",
+     "sub": "Assam Tombs"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GOLDEN CASKET LEGACY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/ahom_kingdom_c1826p.jpg",
+   "caption": "Ahom Kingdom Map",
+   "sub": "c. 1826",
+   "move": "in",
+   "old": true,
+   "date": "1826",
+   "narration": "लेकिन अहोम साम्राज्य की कहानी सिर्फ एक जंग नहीं थी। 1228 में सुकफा द्वारा स्थापित इस राज्य को वे 'मंग दुन शुन खम' यानी सोने का संदूक कहते थे.",
+   "shots": [
+    {
+     "cue": "संदूक",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MUNG DUN SUN KHAM",
+     "era": 1600,
+     "realm": "Safavid Empire",
+     "date": "1600 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/assamese_community_fishing.jpg",
+   "caption": "Traditional Ponds",
+   "sub": "Magh Bihu",
+   "move": "out",
+   "date": "1826",
+   "narration": "यह साम्राज्य लगभग 600 साल तक टिका रहा। उन्होंने दलदली ज़मीन और जंगलों को उपजाऊ धान के खेतों में बदल दिया था नेटवर्क बनाकर.",
+   "shots": [
+    {
+     "cue": "जंगलों",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/ballesta_de_torno_siglos_xii.jpg",
+     "caption": "Sibsagar Temple",
+     "move": "in",
+     "sub": "Assam Architecture"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/onager_siglo_iv.jpg",
+   "caption": "Victory Pillar",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Sukreshwar Park",
+   "date": "1826",
+   "narration": "आखिरकार, क्या यह सच नहीं है कि सूझबूझ और सही रणनीति बड़ी से बड़ी ताकतों को हरा सकती है? Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "ताकतों",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/escorpi_n_romano.jpg",
+     "caption": "Lachit Ghat",
+     "move": "in",
+     "sub": "Guwahati"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ART OF BURANJI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/flag_of_the_mughal_empire.jpg",
+   "caption": "Historical Archives",
+   "move": "out",
+   "sub": "Assam Literature",
+   "date": "1672",
+   "narration": "लेकिन क्या आप जानते हैं कि अहोम साम्राज्य के पास एक ऐसा ऐतिहासिक खजाना था जो हर किसी के पास नहीं होता था?",
+   "shots": [
+    {
+     "cue": "खजाना",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BRAHMAPUTRA VALLEY",
+     "era": 1600,
+     "realm": "Safavid Empire",
+     "date": "1600 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/bipul_deuri.jpg",
+   "caption": "Sahitya Akademi Translator",
+   "sub": "Assam Archives",
+   "move": "in",
+   "fit": "contain",
+   "date": "1672",
+   "narration": "यह था 'बुरंजी' लिखने की परंपरा। सुकफा के समय से शुरू हुआ यह इतिहास बताता है कि कैसे हर एक घटना का सूक्ष्म रिकॉर्ड रखा जाता था.",
+   "shots": [
+    {
+     "cue": "परंपरा",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/tarani_deka.jpg",
+     "caption": "Professor Tarani Deka",
+     "sub": "Gauhati University",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/dhruba_jyoti_arjuna.jpg",
+   "caption": "Assamese Writer",
+   "sub": "Historical Records",
+   "move": "out",
+   "fit": "contain",
+   "date": "1672",
+   "narration": "युद्ध के मैदान की हर रणनीति, यहाँ तक कि युद्ध परिषदों की बातें और रिकॉर्ड भी सावधानी से दर्ज किए जाते थे, जो आज भी इतिहास के पन्नों पर साफ दिखते हैं.",
+   "shots": [
+    {
+     "cue": "रणनीति",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AHOM MANUSCRIPT ROUTE",
+     "era": 1600,
+     "realm": "Safavid Empire",
+     "date": "1600 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/nicopol_final_battle_1398.jpg",
+   "caption": "Hastividyarnava Manuscript",
+   "move": "out",
+   "fit": "contain",
+   "sub": "18th Century",
+   "date": "1672",
+   "narration": "यही कारण है कि साराएघाट की हर एक चाल आज भी इतिहास के पन्नों पर बिल्कुल साफ दर्ज है और हमें बताती है कि कैसे रणनीति ने बाजी पलटी.",
+   "shots": [
+    {
+     "cue": "पन्नों",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/a_mughal_nobleman_on_horseba.jpg",
+     "caption": "Ahom Silver Rupee",
+     "move": "out",
+     "fit": "contain",
+     "sub": "17th Century"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LEGACY OF RESISTANCE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/meteoric_iron_dagger_of_empe.jpg",
+   "caption": "Mughal Banner",
+   "move": "out",
+   "sub": "Delhi Imperial",
+   "date": "1682",
+   "narration": "हालाँकि साराएघाट के बाद भी संघर्ष थमा नहीं था। लाचित के भाई और उत्तराधिकारी Laluk Sola ने कुछ समय के लिए गुवाहाटी 1679 में मुगलों को सौंप दिया था.",
+   "shots": [
+    {
+     "cue": "मुगलों",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GUWAHATI BORDER",
+     "era": 1600,
+     "realm": "Safavid Empire",
+     "date": "1600 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/medieval_fair_at_parkdale_co.jpg",
+   "caption": "Victory Pillar",
+   "move": "out",
+   "sub": "Sukreshwar Park",
+   "date": "1682",
+   "narration": "लेकिन 1682 की इटाखुली की निर्णायक जंग ने हमेशा के लिए तय कर दिया कि ब्रह्मपुत्र घाटी और कामरूप पर किसका अधिकार रहेगा.",
+   "shots": [
+    {
+     "cue": "इटाखुली",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/north_guwahati_college.jpg",
+     "caption": "Sibsagar Temple",
+     "move": "out",
+     "sub": "Assam Architecture"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/lanza_piedras_de_torbellino.jpg",
+   "caption": "Charaideo Maidams",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Assam Tombs",
+   "date": "1682",
+   "narration": "अहोम राजा Gadadhar Singha ने मुगलों को पूरी तरह खदेड़ दिया और असम की स्वतंत्रता हमेशा के लिए सुरक्षित कर ली जो उनके अंत तक कायम रही.",
+   "shots": [
+    {
+     "cue": "स्वतंत्रता",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MANAS RIVER BORDER",
+     "era": 1700,
+     "realm": "Tsardom of Muscovy",
+     "date": "1700 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r755/mangonel_siglo_xii.jpg",
+   "caption": "Lachit Ghat",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Guwahati",
+   "date": "1682",
+   "narration": "क्या छोटी सेनाएँ महज़ अपनी सूझबूझ और भूगोल के दम पर महासाम्राज्यों को हरा सकती हैं? हमें कमेंट्स में बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261223r755/espringal_siglo_xiv.jpg",
+     "caption": "Lachit's Maidam",
+     "move": "out",
+     "sub": "Teok, Jorhat"
+    }
+   ]
+  }
+ ]
+}
