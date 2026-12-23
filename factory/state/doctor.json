@@ -1,13 +1,5 @@
 [
  {
-  "run": "50938019775",
-  "date": "2026-12-22 01:00",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "50938374082",
   "date": "2026-12-22 01:06",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "All configured free Gemini and OpenRouter LLM providers returned rate limit (429), not found (404), or service unavailable (503) errors because the daily API quota has been exhausted.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51317791780",
+  "date": "2026-12-23 11:36",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The automated episode generation script failed because Wikimedia Commons search returned rate limit/busy errors and the LLM output encountered a parsing glitch and short generation count mismatch during a high-traffic run.",
+  "action": "re-ran the factory once"
  }
 ]
