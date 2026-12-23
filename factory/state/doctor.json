@@ -1,13 +1,5 @@
 [
  {
-  "run": "50834805893",
-  "date": "2026-12-21 15:46",
-  "step": "7 Archive to Google Drive (one folder per video) and prune",
-  "kind": "needs_user",
-  "summary": "The Google Drive archive step failed because the authentication token or OAuth credentials required for Google Drive API access have expired, been revoked, or are misconfigured.",
-  "action": "opened an issue for you"
- },
- {
   "run": "50837705695",
   "date": "2026-12-21 16:20",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "bug",
   "summary": "The script crashed because it expected the AI to provide a list of 'scenes' for each chapter, but the fallback model (GLM) returned a response missing that specific data field.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/194"
+ },
+ {
+  "run": "51203991635",
+  "date": "2026-12-23 00:24",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network timeout or API hiccup while communicating with the YouTube Data API. Re-running the workflow or job should successfully complete the upload and archive steps.",
+  "action": "re-ran the factory once"
  }
 ]
