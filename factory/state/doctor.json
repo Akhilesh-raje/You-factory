@@ -1,13 +1,5 @@
 [
  {
-  "run": "50948605983",
-  "date": "2026-12-22 02:07",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "All configured free LLM models and fallback providers returned HTTP 429 rate limit or quota exceeded errors while attempting to generate content during the research step.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50950847571",
   "date": "2026-12-22 02:20",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The automated episode generation failed temporarily due to upstream Wikimedia API rate-limiting (\"cirrussearch-too-busy-error\") and downstream Google Gemini model errors and rate limits during content generation and fact-checking attempts.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51354698788",
+  "date": "2026-12-23 14:33",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload or Google Drive archiving step encountered a temporary network interruption or API timeout while processing episode ep20261223r763.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
