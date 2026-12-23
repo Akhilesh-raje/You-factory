@@ -1,13 +1,5 @@
 [
  {
-  "run": "50902425231",
-  "date": "2026-12-21 21:53",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The pipeline failed due to a combination of temporary Wikimedia Commons search errors ('too busy') and rate-limiting/parsing issues across free LLM providers during script generation. Re-running the workflow should resolve the issue once services recover.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50905126326",
   "date": "2026-12-21 22:03",
   "step": "6 Upload to YouTube",
@@ -792,9 +784,17 @@
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  },
  {
-  "run": "51257642954",
-  "date": "2026-12-23 05:59",
-  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "run": "51257989702",
+  "date": "2026-12-23 05:55",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51259645671",
+  "date": "2026-12-23 06:06",
+  "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
