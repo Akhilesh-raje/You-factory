@@ -792,11 +792,11 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "51261286211",
-  "date": "2026-12-23 06:22",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
+  "run": "51262194429",
+  "date": "2026-12-23 06:17",
+  "step": "6 Upload to YouTube",
+  "kind": "bug",
+  "summary": "The YouTube upload script failed because one of the generated short titles contained an unescaped double quote and command separator syntax, breaking the bash argument parsing.",
+  "action": "couldn't produce a safe fix (All free LLMs failed:\n  gemini/gemini-flash-lite-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: b'{\\n  \"error\": {\\n    \"code\": 4); opened an issue"
  }
 ]
