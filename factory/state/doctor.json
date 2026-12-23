@@ -792,11 +792,11 @@
   "action": "opened an issue for you"
  },
  {
-  "run": "51299972181",
-  "date": "2026-12-23 10:07",
-  "step": "2 Research, write, fact-check, quality gate",
+  "run": "51292840594",
+  "date": "2026-12-23 10:08",
+  "step": "6 Upload to YouTube",
   "kind": "quota",
-  "summary": "The script failed to reach the minimum word count because the AI models hit their rate limits (HTTP 429) during the content expansion attempts.",
+  "summary": "The YouTube Data API daily quota has likely been exceeded. The logs show a plan to upload four videos (one long-form and three shorts), and each upload consumes 1,600 units of the default 10,000-unit daily limit, which is easily exhausted when processing multiple episodes per day.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
