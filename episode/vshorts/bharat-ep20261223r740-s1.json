@@ -1,0 +1,43 @@
+{
+ "title": "DUNIYA KI SABSE / NAMKEEN JHEEL? 🧂",
+ "shortTitle": [
+  "DUNIYA KI SABSE",
+  "NAMKEEN JHEEL? 🧂"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261223r740/danakil_landscape.jpg",
+   "caption": "Gaet'Ale Pond",
+   "sub": "Ethiopia",
+   "move": "in",
+   "narration": "क्या आप जानते हैं कि दुनिया का सबसे नमकीन पानी कहाँ है? ये है इथियोपिया का Gaet'Ale Pond।",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "43%",
+   "label": "Salinity",
+   "narration": "इसमें 43% नमक है, जो डेड सी से भी कहीं ज़्यादा है! ये 2005 के एक भूकंप के बाद अचानक ज़मीन से निकला था।",
+   "shots": [],
+   "bg": "images/bharat-ep20261223r740/danakil_desert_04.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261223r740/danakil_desert_04.jpg",
+   "caption": "दानाकिल का रहस्य",
+   "sub": "Subscribe!",
+   "move": "out",
+   "fit": "contain",
+   "narration": "इतने नमक में कोई भी चीज़ डूब नहीं सकती। ऐसी और कहानियों के लिए Polo Hindi पर आएं!",
+   "shots": []
+  }
+ ]
+}

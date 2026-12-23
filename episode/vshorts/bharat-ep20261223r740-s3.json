@@ -1,0 +1,42 @@
+{
+ "title": "HUMARE SABSE / PURANE PURVAJ? 🦴",
+ "shortTitle": [
+  "HUMARE SABSE",
+  "PURANE PURVAJ? 🦴"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "इंसानियत की शुरुआत कहाँ हुई? इथियोपिया की दानाकिल डिप्रेशन में 44 लाख साल पुराने 'Ardi' के अवशेष मिले हैं।",
+   "type": "photo",
+   "src": "images/bharat-ep20261223r740/danakil_desert_04.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261223r740/clarence_alexander_rhone_exh.jpg",
+   "caption": "Human Ancestors",
+   "sub": "Fossils",
+   "move": "left",
+   "fit": "contain",
+   "narration": "ये हमारे सबसे पुराने पूर्वजों में से एक हैं, जिन्होंने पहली बार सीधा चलना सीखा था।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261223r740/ethiopian_scribes.jpg",
+   "caption": "History of Humans",
+   "sub": "Polo Hindi",
+   "move": "out",
+   "old": true,
+   "narration": "इस 'इंसानियत के पालने' की पूरी कहानी Polo Hindi पर देखें।",
+   "shots": []
+  }
+ ]
+}

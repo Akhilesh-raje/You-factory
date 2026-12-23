@@ -1,0 +1,938 @@
+{
+ "title": "DANAKIL: Jahan Dharti Se Tezab Aur Aag Nikalti Hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/danakil_landscape.jpg",
+   "caption": "दानाकिल का अद्भुत नज़ारा",
+   "sub": "इथियोपिया",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "इमेजिन करिए एक ऐसी जगह, जहाँ ज़मीन का रंग पीला और हरा है, लेकिन वो घास नहीं, खौलता हुआ हाइड्रोथर्मल एसिड है। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—आज की कहानी धरती के उस हिस्से की है जो किसी दूसरे ग्रह जैसा दिखता है।",
+   "shots": [
+    {
+     "cue": "पीला",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/danakil_desert_04.jpg",
+     "caption": "रंगीन लेकिन ज़हरीली ज़मीन",
+     "sub": "Dallol",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ethiopia",
+    "Eritrea",
+    "Djibouti"
+   ],
+   "highlight": [
+    "Ethiopia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "दानाकिल डिप्रेशन",
+   "date": "MODERN DAY",
+   "narration": "हम बात कर रहे हैं इथियोपिया के 'दानाकिल डिप्रेशन' की, जो समुद्र तल से 125 मीटर नीचे धंसी एक 200 किलोमीटर लंबी घाटी है। इसके एक तरफ इथियोपियन प्लेटू है और दूसरी तरफ रेड सी के पास दानाकिल आल्प्स।",
+   "shots": [
+    {
+     "cue": "125",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/topographic30deg_n0e30.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/erta_ale_lac_de_lave_2001.jpg",
+   "caption": "खौलता हुआ लावा",
+   "sub": "Erta Ale Volcano",
+   "move": "in",
+   "old": true,
+   "date": "MODERN DAY",
+   "narration": "यहाँ की हवा में एसिडिक गैसें हैं और ज़मीन के नीचे मैग्मा खौल रहा है, क्योंकि ये इलाका असल में तीन टेक्टोनिक प्लेट्स के खिंचाव का केंद्र है। पर क्या आप जानते हैं कि ये नर्क जैसी दिखने वाली जगह कैसे बनी?",
+   "shots": [
+    {
+     "cue": "टेक्टोनिक",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/danakil_desert_04.jpg",
+     "caption": "ज़हरीली गैसों के बादल",
+     "sub": "Dallol",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "अफ्रीका का बँटवारा",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ethiopia",
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "highlight": [
+    "Ethiopia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "टेक्टोनिक हलचल",
+   "date": "11 MILLION YEARS AGO",
+   "narration": "इस कहानी की शुरुआत करीब 1 करोड़ 10 लाख साल पहले हुई थी, जब दानाकिल माइक्रोप्लेट ने घड़ी की उल्टी दिशा में घूमना शुरू किया। इस रोटेशन ने ज़मीन को फाड़ना और पतला करना शुरू कर दिया।",
+   "shots": [
+    {
+     "cue": "उल्टी",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/tectonic_african_arabian_rif.jpg",
+     "caption": "अफ्रीकन रिफ्ट सिस्टम",
+     "sub": "Geological Map",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/tectonic_map_of_the_afar_dep.jpg",
+   "caption": "अफार ट्रायंगल का मैप",
+   "sub": "Tectonic Junction",
+   "move": "in",
+   "fit": "contain",
+   "date": "11 MILLION YEARS AGO",
+   "narration": "यहाँ नूबियन, सोमालियन और अरेबियन प्लेट्स एक 'ट्रिपल जंक्शन' बनाती हैं। ये प्लेट्स एक-दूसरे से दूर जा रही हैं, जिससे धरती की क्रस्ट कमज़ोर होकर धंसती जा रही है और मैग्मा बाहर आ रहा है।",
+   "shots": [
+    {
+     "cue": "जिससे",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/geological_map_of_the_afar_d.jpg",
+     "caption": "ज़मीन का खिंचाव",
+     "sub": "Geological Data",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "प्लेट्स की रफ्तार",
+   "sub": "mm per year",
+   "items": [
+    {
+     "label": "South Danakil",
+     "value": 18.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "North Danakil",
+     "value": 8.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "11 MILLION YEARS AGO",
+   "narration": "साउथ में ये प्लेट्स हर साल 18 मिलीमीटर की रफ्तार से दूर भाग रही हैं। इसी खिंचाव से पैदा हुए प्रेशर ने मैग्मा को ऊपर धकेला और एर्टा आले (Erta Ale) जैसे ज्वालामुखियों की एक पूरी रेंज बना दी।",
+   "shots": [
+    {
+     "cue": "प्रेशर",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/erta_ale_crater.jpg",
+     "caption": "Erta Ale का क्रेटर",
+     "sub": "Active Volcano",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "नमक का ज्वालामुखी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ethiopia",
+    "Eritrea"
+   ],
+   "highlight": [
+    "Ethiopia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "प्राचीन बाढ़",
+   "date": "130,000 YEARS AGO",
+   "narration": "हैरानी की बात ये है कि करीब 1 लाख 30 हज़ार साल पहले रेड सी का पानी यहाँ चार बार घुसा था। जब वो सूखा, तो पीछे 500 मीटर से भी ज़्यादा मोटी नमक की परतें छोड़ गया, जो आज यहाँ का आधार हैं।",
+   "shots": [
+    {
+     "cue": "500",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/1780_raynal_and_bonne_map_of.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/danakil_landscape.jpg",
+   "caption": "Dallol की रंगीन आकृतियाँ",
+   "sub": "Salt Formations",
+   "move": "out",
+   "date": "130,000 YEARS AGO",
+   "narration": "यहाँ Dallol नाम का एक 'नमक का ज्वालामुखी' है, जहाँ मैग्मा ज़मीन के नीचे मौजूद नमक को पिघलाकर तेज़ाबी लिक्विड के साथ ऊपर लाता है। ये दुनिया का सबसे अनोखा और खतरनाक नज़ारा है।",
+   "shots": [
+    {
+     "cue": "पिघलाकर",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/map_danakil.jpg",
+     "caption": "दानाकिल का सैटेलाइट व्यू",
+     "sub": "Dallol Region",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/1811_cary_map_of_arabia_egyp.jpg",
+   "caption": "सल्फर और नमक के रंग",
+   "move": "in",
+   "sub": "Acidic Ponds",
+   "date": "130,000 YEARS AGO",
+   "narration": "जब ये खौलता आयरन और क्लोरीन सल्फेट बाहर आता है, तो ऑक्सीडेशन की वजह से चमकदार पीले और हरे रंग बनते हैं। ये नज़ारा जितना खूबसूरत है, उतना ही जानलेवा भी क्योंकि यहाँ की हवा ज़हरीली है।",
+   "shots": [
+    {
+     "cue": "खूबसूरत",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/erta_ale_lac_de_lave_2001.jpg",
+     "caption": "कुदरत का रौद्र रूप",
+     "sub": "Lava Lake",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "जहाँ मौत भी हार मान ले",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "तापमान का अंतर",
+   "items": [
+    {
+     "label": "January Mean",
+     "value": "30°C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "July Mean",
+     "value": "39°C",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "Dallol दुनिया की सबसे गर्म जगह है जहाँ साल भर का औसत तापमान 34 से 39 डिग्री रहता है। यहाँ बारिश का नामोनिशान नहीं है, बस तपती हुई बंजर ज़मीन है जहाँ हवा का सर्कुलेशन भी बहुत कम है।",
+   "shots": [
+    {
+     "cue": "बारिश",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/ogaden_1898.jpg",
+     "caption": "सूखी और बंजर ज़मीन",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Danakil Desert"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/danakil_salt_plain.jpg",
+   "caption": "नमक ढोते ऊंट",
+   "sub": "Salt Trade",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "लेकिन इस माहौल में भी 'अफार' नाम के खानाबदोश लोग रहते हैं। उनके लिए ये नमक ही 'व्हाइट गोल्ड' है, जिसे वो सदियों से खोदकर ऊंटों के ज़रिए दुनिया तक पहुँचा रहे हैं और अपनी रोज़ी-रोटी कमाते हैं।",
+   "shots": [
+    {
+     "cue": "जिसे",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/an_afar_nomad.jpg",
+     "caption": "अफार जनजाति के लोग",
+     "sub": "Local Inhabitants",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/1819_cary_map_of_arabia_egyp.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "यहीं Gaet'Ale पॉन्ड है, जिसमें 43% नमक है—ये डेड सी से भी ज़्यादा नमकीन और दुनिया का सबसे खारा पानी है। 2005 के एक भूकंप ने इस सोई हुई हॉट स्प्रिंग को दोबारा ज़िंदा कर दिया था।",
+   "shots": [
+    {
+     "cue": "पानी",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/horn_of_africa_pre_colonial.jpg",
+     "caption": "Gaet'Ale Pond के पास",
+     "move": "in",
+     "sub": "Yellow Lake"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "इंसानियत का पालना",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/clarence_alexander_rhone_exh.jpg",
+   "caption": "मानव विज्ञान की खोज",
+   "sub": "Anthropology Exhibit",
+   "move": "in",
+   "fit": "contain",
+   "date": "4.4 MILLION YEARS AG",
+   "narration": "वैज्ञानिकों के लिए ये जगह 'Cradle of Humanity' है। इसी अफार ट्रायंगल में हमारे सबसे पुराने पूर्वजों के अवशेष मिले हैं, जो साबित करते हैं कि इंसानियत की जड़ें इसी तपते हुए इलाके में छिपी हैं।",
+   "shots": [
+    {
+     "cue": "अवशेष",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/taklimakanm.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/pygmy_from_the_department_of.jpg",
+   "caption": "मानव विकास का इतिहास",
+   "sub": "Fossil Research",
+   "move": "out",
+   "fit": "contain",
+   "date": "4.4 MILLION YEARS AG",
+   "narration": "यहाँ 44 लाख साल पुरानी 'Ardi' और मशहूर 'Lucy' के जीवाश्म मिले थे। ये सबूत हैं कि जहाँ आज आग और तेज़ाब है, वहीं से करोड़ों साल पहले इंसानों ने दो पैरों पर चलना सीखा था।",
+   "shots": [
+    {
+     "cue": "जीवाश्म",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/pygmies_from_central_africa.jpg",
+     "caption": "प्राचीन मानव बस्तियाँ",
+     "sub": "Historical Context",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/ethiopian_scribes.jpg",
+   "caption": "इथियोपिया का प्राचीन इतिहास",
+   "sub": "Cultural Heritage",
+   "move": "in",
+   "old": true,
+   "date": "4.4 MILLION YEARS AG",
+   "narration": "ये सोचना ही अजीब है कि जिस बंजर ज़मीन पर आज साँस लेना मुश्किल है, वहीं से हमारी पूरी प्रजाति का सफर शुरू हुआ था। कुदरत के खेल सच में हैरान कर देने वाले हैं, है ना?",
+   "shots": [
+    {
+     "cue": "प्रजाति",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/afar_boy_north_ethiopia.jpg",
+     "caption": "आज की पीढ़ी",
+     "sub": "Afar Child",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "भविष्य का महासागर",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ethiopia",
+    "Somalia",
+    "Kenya"
+   ],
+   "highlight": [
+    "Ethiopia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "भविष्य का मैप",
+   "date": "10 MILLION YEARS LAT",
+   "narration": "आज ये एक रेगिस्तान है, लेकिन भविष्य में ये ऐसा नहीं रहेगा। भूविज्ञानी मानते हैं कि 1 करोड़ साल बाद ये 6,000 किलोमीटर लंबी ईस्ट अफ्रीकन रिफ्ट एक नए समंदर में बदल जाएगी।",
+   "shots": [
+    {
+     "cue": "करोड़",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/tectonic_map_of_the_afar_dep.jpg",
+     "caption": "दरार पड़ती धरती",
+     "sub": "Rift Propagation",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/ukraine_bs_depression_en.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "10 MILLION YEARS LAT",
+   "narration": "रेड सी का पानी इस पूरी घाटी को भर देगा और सोमालियन प्लेट अफ्रीका से अलग होकर एक नया महाद्वीप बन जाएगी। इथियोपिया का ये हिस्सा हमेशा के लिए बाकी महाद्वीप से कट जाएगा।",
+   "shots": [
+    {
+     "cue": "महाद्वीप",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/map_danakil.jpg",
+     "caption": "समुद्र का नया रास्ता",
+     "sub": "Future Ocean",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/afar_people.jpg",
+   "caption": "दानाकिल का रहस्य",
+   "move": "in",
+   "sub": "The End",
+   "date": "10 MILLION YEARS LAT",
+   "narration": "दानाकिल डिप्रेशन हमें दिखाता है कि हमारी धरती स्थिर नहीं है, वो हर पल बदल रही है। क्या आप इस 'एलियन' दुनिया को अपनी आँखों से देखना चाहेंगे? कमेंट्स में बताइए। मैं हूँ मीरा, देखते रहिए Polo Hindi!",
+   "shots": [
+    {
+     "cue": "'एलियन'",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/territory_inhabited_by_afar.jpg",
+     "caption": "कुदरत का करिश्मा",
+     "move": "in",
+     "sub": "Explore More"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "अफार: रेगिस्तान के योद्धा",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/an_afar_nomad.jpg",
+   "caption": "अफार जनजाति के योद्धा",
+   "sub": "Danakil Desert",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "अब ज़रा सोचिए, जहाँ का तापमान बहुत ज़्यादा हो जाता है, वहाँ जीवन कैसे मुमकिन है? अफार लोगों के लिए 'अवाश नदी' ही एकमात्र सहारा है, जो इथियोपिया के ऊँचे पहाड़ों से बहकर आती है।",
+   "shots": [
+    {
+     "cue": "जीवन",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/traditional_area_inhabited_b.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "एकमात्र",
+     "type": "map",
+     "focus": [
+      "Ethiopia",
+      "Djibouti"
+     ],
+     "highlight": [
+      "Ethiopia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "अवाश नदी का रास्ता"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/cattle_herd_in_riverbed_afar.jpg",
+   "caption": "नदी किनारे जीवन",
+   "sub": "Awash River Basin",
+   "move": "right",
+   "date": "MODERN DAY",
+   "narration": "ये नदी इस तपते रेगिस्तान में एक पतली हरियाली की पट्टी बनाती है, लेकिन इसका अंत बहुत अजीब है। ये किसी समुद्र में नहीं मिलती, बल्कि नमक की झीलों की एक चेन में जाकर भाप बन जाती है।",
+   "shots": [
+    {
+     "cue": "हरियाली",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/kish_native_anthropology_hou.jpg",
+     "caption": "रेगिस्तान के बीच जीवन",
+     "move": "in",
+     "sub": "Afar Region"
+    },
+    {
+     "cue": "झीलों",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/fatagar_ethiopia.jpg",
+     "caption": "नमक की झीलों का जाल",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Satellite View"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/danakil_salt_plain.jpg",
+   "caption": "नमक का अंतहीन मैदान",
+   "sub": "1,200 sq km",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "यहाँ पानी इतनी तेज़ी से उड़ता है कि नदी उसे भर ही नहीं पाती। दानाकिल का 1,200 स्क्वायर किलोमीटर इलाका सिर्फ नमक की परतों से ढका है, जो अफार लोगों की कमाई का सबसे बड़ा ज़रिया है।",
+   "shots": [
+    {
+     "cue": "पाती।",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/ethiopian_lion_seal.jpg",
+     "caption": "खौलता हुआ पानी",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Hydrothermal Activity"
+    },
+    {
+     "cue": "कमाई",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/afar_boy_north_ethiopia.jpg",
+     "caption": "नमक व्यापार से जुड़ा भविष्य",
+     "sub": "Afar Youth",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/traditional_area_inhabited_b.jpg",
+   "caption": "वाइल्डलाइफ का इलाका",
+   "sub": "Afar Triangle",
+   "move": "left",
+   "date": "MODERN DAY",
+   "narration": "इस खतरनाक माहौल में 'अफ्रीकन वाइल्ड ऐस' जैसे दुर्लभ जानवर रहते हैं। ये जंगली गधे हफ़्तों बिना पानी के रह सकते हैं, साथ ही यहाँ ग्रेवीज़ ज़ेबरा और सोमेरिंग गाज़ेल भी दौड़ते हुए दिख जाते हैं।",
+   "shots": [
+    {
+     "cue": "दुर्लभ",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/display_of_benin_bronzes_at.jpg",
+     "caption": "रेगिस्तानी जीव",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Danakil Biome"
+    },
+    {
+     "cue": "ज़ेबरा",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/cattle_herd_in_riverbed_afar.jpg",
+     "caption": "पानी की तलाश",
+     "sub": "Wildlife Migration",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/benin_bronze_museum_of_archa.jpg",
+   "caption": "आसमान से दानाकिल",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Ethiopia",
+   "date": "MODERN DAY",
+   "narration": "आसमान में शुतुरमुर्ग और एबिसिनियन रोलर जैसे पक्षी दिखते हैं। लेकिन इस शांति के नीचे एक बहुत बड़ा भूगर्भीय खिंचाव जारी है, जिसे वैज्ञानिक 'अफार ट्रिपल जंक्शन' के नाम से जानते हैं।",
+   "shots": [
+    {
+     "cue": "पक्षी",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/benin_bronzes_at_mueum_of_ar.jpg",
+     "caption": "रेगिस्तानी पक्षी",
+     "move": "in",
+     "sub": "Bird Habitat"
+    },
+    {
+     "cue": "खिंचाव",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/erta_ale_crater.jpg",
+     "caption": "खतरनाक क्रेटर",
+     "sub": "Volcanic Activity",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "धरती का आखिरी सच",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/tectonic_african_arabian_rif.jpg",
+   "caption": "तीन प्लेट्स का टकराव",
+   "sub": "Triple Junction",
+   "move": "right",
+   "fit": "contain",
+   "date": "10 MILLION YEARS LAT",
+   "narration": "अरेबियन प्लेट हर साल 20 मिलीमीटर की रफ्तार से नॉर्थ-ईस्ट की तरफ खिसक रही है। इस खिंचाव ने ज़मीन को इतना पतला कर दिया है कि नीचे का मैग्मा सतह के बिल्कुल करीब आ गया है।",
+   "shots": [
+    {
+     "cue": "20",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/shchugi_hollow.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "मैग्मा",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/shchugi_valley.jpg",
+     "caption": "खौलता हुआ लावा",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Magma Chamber"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/shchugi_valley_2.jpg",
+   "caption": "अफार का टेक्टोनिक मैप",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Dabbahu Event",
+   "date": "10 MILLION YEARS LAT",
+   "narration": "इसकी कहानी 3 करोड़ 30 लाख साल पहले शुरू हुई थी, जब एक 'मैंटल प्लूम' की वजह से पूरे इलाके में लावा की बाढ़ आ गई थी। आज भी यहाँ की ज़मीन हर साल कुछ मिलीमीटर चौड़ी हो रही है।",
+   "shots": [
+    {
+     "cue": "प्लूम'",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/depression_apparently_over_t.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "यहाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/geological_map_of_the_afar_d.jpg",
+     "caption": "बदलती हुई धरती",
+     "sub": "Geological Data",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/polygon_network_and_scallope.jpg",
+   "caption": "IUGS हेरिटेज साइट",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Scientific Wonder",
+   "date": "10 MILLION YEARS LAT",
+   "narration": "2022 में IUGS ने इसे दुनिया की टॉप 100 जियोलॉजिकल हेरिटेज साइट्स में शामिल किया। इसे 'एक महासागर का जन्म' कहा जाता है, जो वैज्ञानिकों के लिए धरती के विकास को समझने की एक खुली लैब है।",
+   "shots": [
+    {
+     "cue": "जन्म",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/depresiunea_soveja.jpg",
+     "caption": "भविष्य का समंदर",
+     "move": "in",
+     "sub": "Ocean Formation"
+    },
+    {
+     "cue": "विकास",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/depression_near_halifax_fp12.jpg",
+     "caption": "ज्वालामुखियों की चेन",
+     "move": "in",
+     "sub": "Erta Ale Range"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Madagascar"
+   ],
+   "highlight": [
+    "Ethiopia",
+    "Somalia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "भविष्य का अफ्रीका",
+   "date": "10 MILLION YEARS LAT",
+   "narration": "ये दुनिया की इकलौती जगह है जहाँ आप अपनी आँखों से एक नए समंदर को बनते देख सकते हैं। कुछ रिसर्चर्स का मानना है कि ये भविष्य में आइसलैंड जैसा एक विशाल 'ओशनिक प्लेटू' बन सकता है।",
+   "shots": [
+    {
+     "cue": "समंदर",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/topographic30deg_n0e30.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "भविष्य",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/1780_raynal_and_bonne_map_of.jpg",
+     "caption": "बदलाव का मंज़र",
+     "move": "out",
+     "sub": "Dallol"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/1811_cary_map_of_arabia_egyp.jpg",
+   "caption": "अगली पीढ़ी का इंतज़ार",
+   "move": "out",
+   "sub": "Polo Hindi",
+   "date": "10 MILLION YEARS LAT",
+   "narration": "भूविज्ञानी कहते हैं कि 1 करोड़ साल बाद ये पूरी घाटी पानी से भर जाएगी। तब हॉर्न ऑफ अफ्रीका बाकी महाद्वीप से पूरी तरह अलग हो जाएगा और दुनिया का मैप हमेशा के लिए बदल जाएगा।",
+   "shots": [
+    {
+     "cue": "जाएगी।",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/ogaden_1898.jpg",
+     "caption": "संघर्ष और साहस",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Afar Life"
+    },
+    {
+     "cue": "जाएगा",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/1819_cary_map_of_arabia_egyp.jpg",
+     "caption": "फिर मिलेंगे",
+     "move": "out",
+     "sub": "The End"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ज़हरीला पीला तालाब",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/horn_of_africa_pre_colonial.jpg",
+   "caption": "पीली झील का नज़ारा",
+   "move": "out",
+   "sub": "Gaet'Ale Pond",
+   "date": "MODERN DAY",
+   "narration": "तो ये थी दानाकिल की कहानी, जहाँ मौत और जीवन का एक अजीब तालमेल है। क्या आपको लगता है कि इंसान कुदरत के इन बड़े बदलावों को कभी रोक पाएगा? अपनी राय कमेंट्स में ज़रूर बताएं। सब्सक्राइब करें Polo Hindi!",
+   "shots": [
+    {
+     "cue": "क्या",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/taklimakanm.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "पाएगा",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/ukraine_bs_depression_en.jpg",
+     "caption": "ऊपर से गेटाले पॉन्ड",
+     "move": "out",
+     "sub": "Afar Region"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/afar_people.jpg",
+   "caption": "2005 का भूकंप केंद्र",
+   "move": "out",
+   "sub": "Tectonic Shift",
+   "date": "MODERN DAY",
+   "narration": "यहाँ की 'येलो लेक' यानी गेटाले पॉन्ड में 43% नमक है। ये पानी इतना डेंस है कि इसमें कोई भी चीज़ पत्थर की तरह डूब नहीं सकती, बस ऊपर तैरती रहती है क्योंकि इसकी डेंसिटी बहुत ज़्यादा है।",
+   "shots": [
+    {
+     "cue": "इतना",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/territory_inhabited_by_afar.jpg",
+     "caption": "बदलती हुई ज़मीन",
+     "move": "out",
+     "sub": "Dallol Area"
+    },
+    {
+     "cue": "नहीं",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/clarence_alexander_rhone_exh.jpg",
+     "caption": "खौलता हुआ तेज़ाब",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Hydrothermal Springs"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/pygmy_from_the_department_of.jpg",
+   "caption": "वैज्ञानिक रिसर्च",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Microbiology Study",
+   "date": "MODERN DAY",
+   "narration": "ये तालाब 2005 के एक भूकंप से पैदा हुआ था जिसने ज़मीन के नीचे दबे गर्म पानी के सोते को फिर से खोल दिया। लेकिन क्या इस खौलते तेज़ाब में भी जान मुमकिन है? वैज्ञानिक यही खोज रहे हैं।",
+   "shots": [
+    {
+     "cue": "नीचे",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/pygmies_from_central_africa.jpg",
+     "caption": "रंगीन तालाब",
+     "move": "out",
+     "sub": "Dallol Ponds"
+    },
+    {
+     "cue": "खौलते",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/ethiopian_scribes.jpg",
+     "caption": "ज़हरीली गैसें",
+     "move": "out",
+     "sub": "Volcanic Vents"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "एक नए समंदर का आगाज़",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/kish_native_anthropology_hou.jpg",
+   "caption": "अफ्रीका का बँटवारा",
+   "move": "out",
+   "sub": "Rift System",
+   "date": "10 MILLION YEARS LAT",
+   "narration": "यहाँ 'एक्सट्रीमफाइल्स' नाम के सूक्ष्म जीव मिले हैं जो जानलेवा हालात में भी ज़िंदा रहते हैं। हालाँकि, Dallol की गर्म चिमनियों के एकदम पास, जहाँ से खौलता लिक्विड निकलता है, उन्हें भी कोई ज़िंदगी नहीं मिली।",
+   "shots": [
+    {
+     "cue": "ज़िंदा",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/fatagar_ethiopia.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "जहाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/ethiopian_lion_seal.jpg",
+     "caption": "मैग्मा का दबाव",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Crustal Thinning"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ethiopia",
+    "Eritrea"
+   ],
+   "highlight": [
+    "Ethiopia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "पुराना समंदर",
+   "date": "10 MILLION YEARS LAT",
+   "narration": "2005 में डब्बाहू में हुई हलचल ने सिर्फ दो हफ़्तों में ज़मीन को 8 मीटर तक फैला दिया था। ये 400 साल से दबे हुए प्रेशर का नतीजा था, जो अफ्रीका को धीरे-धीरे दो हिस्सों में बाँट रहा है।",
+   "shots": [
+    {
+     "cue": "मीटर",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/display_of_benin_bronzes_at.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "नतीजा",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/benin_bronze_museum_of_archa.jpg",
+     "caption": "भविष्य का नज़ारा",
+     "move": "out",
+     "fit": "contain",
+     "sub": "New Ocean Basin"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r740/benin_bronzes_at_mueum_of_ar.jpg",
+   "caption": "बदलती हुई दुनिया",
+   "move": "out",
+   "sub": "Danakil Depression",
+   "date": "10 MILLION YEARS LAT",
+   "narration": "रेड सी पहले भी चार बार इस इलाके को डुबो चुका है, आखिरी बार about 130,000 साल पहले।",
+   "shots": [
+    {
+     "cue": "इलाके",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/shchugi_hollow.jpg",
+     "caption": "आने वाला कल",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Afar Generation"
+    },
+    {
+     "cue": "आखिरी",
+     "type": "image",
+     "src": "images/bharat-ep20261223r740/shchugi_valley.jpg",
+     "caption": "Polo Hindi",
+     "move": "out",
+     "fit": "contain",
+     "sub": "फिर मिलेंगे"
+    }
+   ]
+  }
+ ]
+}
