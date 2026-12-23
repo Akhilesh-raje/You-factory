@@ -1,0 +1,50 @@
+{
+ "title": "THE 1917 QUAKE / AND ERUPTION",
+ "shortTitle": [
+  "THE 1917 QUAKE",
+  "AND ERUPTION"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261223r745/sansivar.jpg",
+   "caption": "San Salvador",
+   "sub": "1917 Eruption",
+   "move": "in",
+   "narration": "On June seventh, nineteen seventeen, two massive earthquakes struck San Salvador within thirty-five minutes.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "El Salvador"
+   ],
+   "highlight": [
+    "El Salvador"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "BOQUERONCITO",
+   "narration": "The eruption evaporated the summit crater lake within a month and created a new thirty-meter cone.",
+   "shots": [],
+   "bg": "images/ep20261223r745/text_page_states_of_guatemal.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261223r745/volc_n_san_salvador_jpg.jpg",
+   "caption": "Volcano summit",
+   "sub": "El Salvador",
+   "move": "out",
+   "narration": "Find the full historical breakdown on Polo.",
+   "shots": []
+  }
+ ]
+}

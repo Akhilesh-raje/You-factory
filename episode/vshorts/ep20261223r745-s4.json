@@ -1,0 +1,50 @@
+{
+ "title": "INSIDE BOQUERÓN / A GIANT CRATER",
+ "shortTitle": [
+  "INSIDE BOQUERÓN",
+  "A GIANT CRATER"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261223r745/el_salvador_quezaltepeque_bo.jpg",
+   "caption": "Boquerón crater",
+   "sub": "San Salvador",
+   "move": "in",
+   "narration": "The main crater of San Salvador volcano is one point five kilometers wide and five hundred meters deep.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261223r745/laguna_volcan_san_salvador.jpg",
+   "caption": "Crater archive",
+   "sub": "El Salvador",
+   "move": "left",
+   "narration": "Locals actually cultivate crops right along the upper walls inside the massive crater.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "El Salvador"
+   ],
+   "highlight": [
+    "El Salvador"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "CRATER RIM",
+   "narration": "Explore the complete geography story on Polo.",
+   "shots": [],
+   "bg": "images/ep20261223r745/text_page_states_of_guatemal.jpg"
+  }
+ ]
+}

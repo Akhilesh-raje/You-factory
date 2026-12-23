@@ -1,0 +1,52 @@
+{
+ "title": "THE VOLCANO / THAT ERASED A TOWN",
+ "shortTitle": [
+  "THE VOLCANO",
+  "THAT ERASED A TOWN"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261223r745/iglesia_de_san_jorge_nejapa.jpg",
+   "caption": "Ruins of San Jorge",
+   "sub": "1658 Eruption",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "In November sixteen fifty-eight, the El Playon volcano violently erupted and forced the villagers of Nixapa to flee.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "El Salvador"
+   ],
+   "highlight": [
+    "El Salvador"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "OLD NIXAPA",
+   "narration": "The lava buried their entire town, leading survivors to establish modern Nejapa nearby.",
+   "shots": [],
+   "bg": "images/ep20261223r745/text_page_states_of_guatemal.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261223r745/bolas_de_fuego_nejapa_san_sa.jpg",
+   "caption": "Las Bolas De Fuego",
+   "sub": "Nejapa",
+   "move": "out",
+   "narration": "Watch the full story of El Salvador's fireball war on Polo.",
+   "shots": []
+  }
+ ]
+}
