@@ -1,13 +1,5 @@
 [
  {
-  "run": "50938374082",
-  "date": "2026-12-22 01:06",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "50940559202",
   "date": "2026-12-22 01:10",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "quota",
   "summary": "The daily free usage limits for all configured AI models (Gemini and OpenRouter) have been exhausted, and the Wikimedia search API was also temporarily overloaded.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51328261256",
+  "date": "2026-12-23 12:19",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube Data API daily quota has been exceeded. The logs show multiple episodes (r690, r694, r738, r742) were processed today, and since each upload costs ~1,600 units, the 10,000 unit daily limit was likely hit.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
