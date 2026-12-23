@@ -1,0 +1,42 @@
+{
+ "title": "GIANT RATS / OR QUOKKAS?",
+ "shortTitle": [
+  "GIANT RATS",
+  "OR QUOKKAS?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261223r772/thevenot_hollandia_nova_dete.jpg",
+   "caption": "Dutch mapping",
+   "sub": "1644 Map",
+   "move": "in",
+   "old": true,
+   "narration": "In 1696, Dutch explorer Willem de Vlamingh landed on an island off Western Australia.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261223r772/quokkas_closeup.jpg",
+   "caption": "Quokkas",
+   "sub": "Rottnest Island",
+   "move": "left",
+   "narration": "He found the place crawling with small, strange marsupials that he completely mistook for giant rats.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Rats' Nest Island",
+   "narration": "So he named it Rats' Nest Island—known today as Rottnest Island.",
+   "shots": [],
+   "bg": "images/ep20261223r772/wadjemup_100121_gnangarra_12.jpg"
+  }
+ ]
+}

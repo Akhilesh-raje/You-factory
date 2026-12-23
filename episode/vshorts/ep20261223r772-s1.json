@@ -1,0 +1,42 @@
+{
+ "title": "THE SECRET BONES / ON PARADISE ISLAND",
+ "shortTitle": [
+  "THE SECRET BONES",
+  "ON PARADISE ISLAND"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261223r772/pinky_s_bay_rottnest_island.jpg",
+   "caption": "Beach paradise",
+   "sub": "Rottnest Island",
+   "move": "in",
+   "narration": "Beneath the sandy beaches and cute quokkas of Rottnest Island lie at least 373 unmarked graves.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261223r772/quod_rottnest_1900_10.jpg",
+   "caption": "Prison camp",
+   "sub": "Rottnest Island",
+   "move": "left",
+   "narration": "From 1838 to 1931, this holiday spot was actually a brutal colonial prison and forced labor camp.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "3,600",
+   "label": "Inmates imprisoned",
+   "narration": "Over 3,600 Aboriginal people were imprisoned here, making it Australia's largest deaths in custody grave site.",
+   "shots": [],
+   "bg": "images/ep20261223r772/wadjemup_100121_gnangarra_12.jpg"
+  }
+ ]
+}

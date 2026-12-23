@@ -1,0 +1,867 @@
+{
+ "title": "Why Are There Thousands of Human Bones on This ISLAND?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/pinky_s_bay_rottnest_island.jpg",
+   "caption": "Pinky's Beach",
+   "sub": "Western Australia",
+   "move": "in",
+   "date": "1838 AD",
+   "narration": "Picture a paradise of white sandy beaches and crystal-clear water, sitting just off the coast of Western Australia. I'm Maya, welcome to Polo - and this one honestly broke my heart. Because underneath this holiday hotspot lie at least 373 unmarked graves.",
+   "shots": [
+    {
+     "cue": "australia",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WESTERN AUSTRALIA"
+    },
+    {
+     "cue": "graves",
+     "type": "image",
+     "src": "images/ep20261223r772/rottnest_island_coastline_ne.jpg",
+     "caption": "Coastline view",
+     "sub": "Rottnest Island",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/quokkas_closeup.jpg",
+   "caption": "Quokkas on island",
+   "sub": "Rottnest Island",
+   "move": "right",
+   "date": "1838 AD",
+   "narration": "Today, travelers come here by the ferryload to meet the island's famous, smiling quokkas. But for nearly a century, this exact spot was a brutal colonial prison camp.",
+   "shots": [
+    {
+     "cue": "ferryload",
+     "type": "image",
+     "src": "images/ep20261223r772/sea_eagle_express_fremantle.jpg",
+     "caption": "Ferry departure",
+     "sub": "Fremantle",
+     "move": "in"
+    },
+    {
+     "cue": "prison",
+     "type": "image",
+     "src": "images/ep20261223r772/quod_rottnest_1900_10.jpg",
+     "caption": "The Quod prison",
+     "sub": "Rottnest Island",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RATS NEST ISLAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/thevenot_hollandia_nova_dete.jpg",
+   "caption": "Early Dutch mapping",
+   "sub": "1644 Map",
+   "move": "out",
+   "old": true,
+   "date": "1696 AD",
+   "narration": "Long before the prison was built, Dutch captain Willem de Vlamingh dropped anchor here in 1696. He explored the wooded landscape and found something strange hopping around everywhere.",
+   "shots": [
+    {
+     "cue": "1696",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WADJEMUP / ROTTNEST"
+    },
+    {
+     "cue": "everywhere",
+     "type": "image",
+     "src": "images/ep20261223r772/rottnest_quokka_2004_seanmcc.jpg",
+     "caption": "Quokka sighting",
+     "sub": "Rottnest Island",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/the_basin_rottnest_island.jpg",
+   "caption": "The Basin",
+   "sub": "Rottnest Island",
+   "move": "left",
+   "date": "1696 AD",
+   "narration": "He mistook the marsupials for giant rats. So he named the landmass 't Eylandt 't Rottenest, which translates to Rats' Nest Island.",
+   "shots": [
+    {
+     "cue": "rats",
+     "type": "image",
+     "src": "images/ep20261223r772/map_of_western_australia_191.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PLACE OF SPIRITS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/wadjemup_lighthouse21.jpg",
+   "caption": "Wadjemup Lighthouse",
+   "sub": "Rottnest Island",
+   "move": "right",
+   "date": "1838 AD",
+   "narration": "To the traditional Noongar owners, the island was known as Wadjemup. The name means 'place across the water where the spirits are'.",
+   "shots": [
+    {
+     "cue": "wadjemup",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRADITIONAL LANDS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/western_australia_1838.jpg",
+   "caption": "Colonial Western Australia",
+   "sub": "1838 Map",
+   "move": "left",
+   "old": true,
+   "date": "1838 AD",
+   "narration": "Oral history and creation stories tell of a time thousands of years ago when the island was connected to the mainland. Then rising sea levels cut it off. And then the British arrived.",
+   "shots": [
+    {
+     "cue": "mainland",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CONTINENTAL SHELF"
+    },
+    {
+     "cue": "arrived",
+     "type": "image",
+     "src": "images/ep20261223r772/map_of_western_australia_191.jpg",
+     "caption": "Regional map",
+     "sub": "Western Australia",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FORCED LABOUR CAMP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/wadjemup_100121_gnangarra_15.jpg",
+   "caption": "The Quod buildings",
+   "sub": "Rottnest Island",
+   "move": "in",
+   "date": "1838 - 1931 AD",
+   "narration": "In June 1839, colonial authorities officially turned the island into an establishment for Aboriginal people. Over the next ninety years, more than 3,600 Indigenous prisoners were sent here.",
+   "shots": [
+    {
+     "cue": "establishment",
+     "type": "image",
+     "src": "images/ep20261223r772/rottnest_island_cannon.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "here",
+     "type": "image",
+     "src": "images/ep20261223r772/quod_rottnest_1900_10.jpg",
+     "caption": "Prison yard c. 1900",
+     "sub": "Rottnest Island",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/oliverhillrailwaystation.jpg",
+   "caption": "Historic railway",
+   "sub": "Rottnest Island",
+   "move": "right",
+   "date": "1838 - 1931 AD",
+   "narration": "They were put into chain gangs to perform grueling hard labor. They built the island's salt store, roads, lighthouse, and the infamous prison complex known as the Quod.",
+   "shots": [
+    {
+     "cue": "quod",
+     "type": "image",
+     "src": "images/ep20261223r772/wadjemup_100121_gnangarra_12.jpg",
+     "caption": "Historic settlement",
+     "sub": "Thomson Bay",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TRAGEDY IN THE CELLS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/fog_signal_on_wadjemup_hill.jpg",
+   "caption": "Historic ruins",
+   "sub": "Rottnest Island",
+   "move": "left",
+   "date": "1883 AD",
+   "narration": "Conditions were brutal. In the early 1880s, a severe influenza epidemic swept through the overcrowded cells. About sixty inmates died in just that single year.",
+   "shots": [
+    {
+     "cue": "epidemic",
+     "type": "image",
+     "src": "images/ep20261223r772/rottnest_geordie_longreach_s.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "year",
+     "type": "image",
+     "src": "images/ep20261223r772/antoine_jean_gros_napoleon_b.jpg",
+     "caption": "Illness outbreak",
+     "sub": "Historical archive",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/wadjemup_lighthouse21.jpg",
+   "caption": "Wadjemup Hill",
+   "sub": "Rottnest Island",
+   "move": "in",
+   "date": "1883 AD",
+   "narration": "When the first cemetery filled up, a second burial ground was established further away. At least 373 people were laid to rest in unmarked graves.",
+   "shots": [
+    {
+     "cue": "cemetery",
+     "type": "image",
+     "src": "images/ep20261223r772/csiro_scienceimage_11319_spi.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "REMEMBERING WADJEMUP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/rottnest_geordie_longreach_s.jpg",
+   "caption": "Aerial view",
+   "sub": "Rottnest Island",
+   "move": "out",
+   "date": "2021 AD",
+   "narration": "The prison finally closed in 1931. But for decades after, the old prison buildings were actually repurposed as holiday accommodation for tourists.",
+   "shots": [
+    {
+     "cue": "1931",
+     "type": "image",
+     "src": "images/ep20261223r772/wadjemup_100121_gnangarra_14.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "tourists",
+     "type": "image",
+     "src": "images/ep20261223r772/pinky_s_bay_rottnest_island.jpg",
+     "caption": "Beach resort",
+     "sub": "Rottnest Island",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/wadjemup_100121_gnangarra_14.jpg",
+   "caption": "Bicycle transport",
+   "sub": "Rottnest Island",
+   "move": "left",
+   "date": "2021 AD",
+   "narration": "Following intense protests from local Aboriginal communities, the tourist camp was closed. Work began to create the Wadjemup Aboriginal Burial Ground memorial.",
+   "shots": [
+    {
+     "cue": "memorial",
+     "type": "image",
+     "src": "images/ep20261223r772/csiro_scienceimage_11319_spi.jpg",
+     "caption": "Native spinifex",
+     "sub": "Rottnest Island",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/wind_turbine_on_rottnest_isl.jpg",
+   "caption": "Island wind turbine",
+   "sub": "Rottnest Island",
+   "move": "right",
+   "date": "2021 AD",
+   "narration": "Today, it stands as Australia's largest known deaths in custody grave site. What story of forgotten history should we map out next? Drop it in the comments. I'm Maya, this was Polo - subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "site",
+     "type": "image",
+     "src": "images/ep20261223r772/the_basin_on_rottnest_island.jpg",
+     "caption": "Coastal water",
+     "sub": "Rottnest Island",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GREAT ESCAPES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/sea_eagle_express_fremantle.jpg",
+   "caption": "Coastal crossing",
+   "sub": "Fremantle",
+   "move": "left",
+   "date": "1848 AD",
+   "narration": "Captives realized quickly that the ocean was wide, but ingenuity could bridge it. Right after the first six prisoners arrived in August 1838, they stole a local settler's boat.",
+   "shots": [
+    {
+     "cue": "boat",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FREMANTLE CROSSING"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/australia_western_australia.jpg",
+   "caption": "The Quod interior",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Rottnest Island",
+   "date": "1848 AD",
+   "narration": "Most survived the icy crossing back to the mainland, though one prisoner tragically drowned. Ten years later, an even bolder escape unfolded right under the gaoler's nose.",
+   "shots": [
+    {
+     "cue": "drowned",
+     "type": "image",
+     "src": "images/ep20261223r772/thevenot_hollandia_nova_dete.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "nose",
+     "type": "image",
+     "src": "images/ep20261223r772/wadjemup_100121_gnangarra_15.jpg",
+     "caption": "Prison yard walls",
+     "sub": "Rottnest Island",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/fog_signal_on_wadjemup_hill.jpg",
+   "caption": "Historic ruins",
+   "sub": "Rottnest Island",
+   "move": "right",
+   "date": "1848 AD",
+   "narration": "In December 1848, eight out of ten inmates burrowed underneath a heavy timber door sill. They crawled silently over the kitchen roof and broke into the salt house to steal a dinghy.",
+   "shots": [
+    {
+     "cue": "door",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ESCAPE ROUTE"
+    },
+    {
+     "cue": "dinghy",
+     "type": "image",
+     "src": "images/ep20261223r772/oliverhillrailwaystation.jpg",
+     "caption": "Historic railway",
+     "sub": "Rottnest Island",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/western_australia_1838.jpg",
+   "caption": "Colonial territory",
+   "sub": "1838 Map",
+   "move": "out",
+   "old": true,
+   "date": "1848 AD",
+   "narration": "They commandeered a pilot's whaleboat moored just offshore and successfully crossed sixteen kilometers of open ocean. But colonial authorities relentlessly tracked down the survivors.",
+   "shots": [
+    {
+     "cue": "ocean",
+     "type": "image",
+     "src": "images/ep20261223r772/rottnest_quokka_2004_seanmcc.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "survivors",
+     "type": "image",
+     "src": "images/ep20261223r772/rottnest_island_cannon.jpg",
+     "caption": "Search area",
+     "move": "out",
+     "sub": "Western Australia"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TRANSITIONAL CULTURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/the_basin_rottnest_island.jpg",
+   "caption": "Coastal dunes",
+   "move": "out",
+   "sub": "Rottnest Island",
+   "date": "1931 AD",
+   "narration": "Prisoners on Rottnest weren't just building colonial infrastructure; they were also adapting to their harsh new reality. Archaeologists uncovered remarkable artefacts left behind in the dirt.",
+   "shots": [
+    {
+     "cue": "infrastructure",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ARCHAEOLOGICAL SITES"
+    },
+    {
+     "cue": "dirt",
+     "type": "image",
+     "src": "images/ep20261223r772/rottnest_island_coastline_ne.jpg",
+     "caption": "Remote coastline",
+     "sub": "Rottnest Island",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/antoine_jean_gros_napoleon_b.jpg",
+   "caption": "Crystal water",
+   "move": "out",
+   "sub": "Rottnest Island",
+   "date": "1931 AD",
+   "narration": "Inmates crafted spearheads out of discarded European glass and ceramic shards. It was a stunning display of transitional cultural engineering, using traditional skills to shape modern materials.",
+   "shots": [
+    {
+     "cue": "shards",
+     "type": "image",
+     "src": "images/ep20261223r772/quokkas_closeup.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "materials",
+     "type": "image",
+     "src": "images/ep20261223r772/wadjemup_100121_gnangarra_12.jpg",
+     "caption": "Quokka wildlife",
+     "move": "out",
+     "sub": "Rottnest Island"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/wind_turbine_on_rottnest_isl.jpg",
+   "caption": "Modern turbine",
+   "sub": "Rottnest Island",
+   "move": "right",
+   "date": "1931 AD",
+   "narration": "When the forced labor camp finally shut down in 1931, over ninety years of state-sanctioned suffering came to an end. Yet the unmarked graves remained hidden beneath tourist holiday spots for decades.",
+   "shots": [
+    {
+     "cue": "end",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WADJEMUP BURIAL GROUND"
+    },
+    {
+     "cue": "decades",
+     "type": "image",
+     "src": "images/ep20261223r772/australia_western_australia.jpg",
+     "caption": "Wadjemup Hill",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Rottnest Island"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/the_basin_on_rottnest_island.jpg",
+   "caption": "The Basin waters",
+   "sub": "Rottnest Island",
+   "move": "out",
+   "fit": "contain",
+   "date": "1931 AD",
+   "narration": "Today, visitors walking past the limestone walls are finally learning the haunting truth of Wadjemup. What other hidden histories lie beneath famous holiday destinations? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "wadjemup",
+     "type": "image",
+     "src": "images/ep20261223r772/thevenot_hollandia_nova_dete.jpg",
+     "caption": "Quokka on island",
+     "move": "left",
+     "sub": "Rottnest Island"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261223r772/rottnest_quokka_2004_seanmcc.jpg",
+     "caption": "Aerial view",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Rottnest Island"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BOYS REFORMATORY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/map_of_western_australia_191.jpg",
+   "caption": "Reformatory site",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Rottnest Island",
+   "date": "1881 AD",
+   "narration": "Adult prisoners weren't the only ones suffering behind locked doors on the island. In May 1881, colonial officials opened a harsh reformatory specifically for young boys right next to the Quod.",
+   "shots": [
+    {
+     "cue": "doors",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BOYS REFORMATORY"
+    },
+    {
+     "cue": "quod",
+     "type": "image",
+     "src": "images/ep20261223r772/rottnest_island_cannon.jpg",
+     "caption": "Historic buildings",
+     "move": "left",
+     "sub": "Rottnest Island"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/rottnest_geordie_longreach_s.jpg",
+   "caption": "Hospital site",
+   "move": "left",
+   "sub": "Rottnest Island",
+   "date": "1881 AD",
+   "narration": "Carpenter John Watson supervised the facility, forcing children to learn carpentry and gardening. But when the deadly 1883 influenza struck, one of the reformatory dormitories had to be converted into a makeshift hospital.",
+   "shots": [
+    {
+     "cue": "gardening",
+     "type": "image",
+     "src": "images/ep20261223r772/the_basin_rottnest_island.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "hospital",
+     "type": "image",
+     "src": "images/ep20261223r772/wadjemup_lighthouse21.jpg",
+     "caption": "Medical crisis",
+     "move": "left",
+     "sub": "Historical archive"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/antoine_jean_gros_napoleon_b.jpg",
+   "caption": "Dangerous waters",
+   "move": "left",
+   "sub": "Fremantle",
+   "date": "1881 AD",
+   "narration": "Two decades of isolation and strict confinement took a massive toll on the children. In May 1898, two desperate boys tried to escape by stealing a small dinghy, but they vanished into the waves and drowned.",
+   "shots": [
+    {
+     "cue": "confinement",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ESCAPE ROUTE"
+    },
+    {
+     "cue": "drowned",
+     "type": "image",
+     "src": "images/ep20261223r772/pinky_s_bay_rottnest_island.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/quod_rottnest_1900_10.jpg",
+   "caption": "Mainland transfer",
+   "move": "left",
+   "sub": "Western Australia",
+   "date": "1881 AD",
+   "narration": "The reformatory finally shut down in September 1901. The fourteen remaining child inmates were transferred away to a mainland industrial school, ending a dark chapter for the island's youth.",
+   "shots": [
+    {
+     "cue": "1901",
+     "type": "image",
+     "src": "images/ep20261223r772/csiro_scienceimage_11319_spi.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "youth",
+     "type": "image",
+     "src": "images/ep20261223r772/sea_eagle_express_fremantle.jpg",
+     "caption": "Aerial view",
+     "move": "left",
+     "sub": "Rottnest Island"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FIRE AND ARTILLERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/oliverhillrailwaystation.jpg",
+   "caption": "Colonial settlement",
+   "move": "left",
+   "sub": "1838 Map",
+   "date": "1856 - 1930S AD",
+   "narration": "Destruction wasn't always brought by disease or escapes. In 1856, a massive fire consumed the settlement's two-storey prison workshop, barns, and stables.",
+   "shots": [
+    {
+     "cue": "1856",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SETTLEMENT SITE"
+    },
+    {
+     "cue": "stables",
+     "type": "image",
+     "src": "images/ep20261223r772/quokkas_closeup.jpg",
+     "caption": "Rebuilt area",
+     "move": "left",
+     "sub": "Thomson Bay"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/rottnest_island_coastline_ne.jpg",
+   "caption": "Prison administration",
+   "move": "left",
+   "sub": "Rottnest Island",
+   "date": "1856 - 1930S AD",
+   "narration": "Astonishingly, historical records show the fire was deliberately lit by the prison superintendent himself, Henry Vincent, before he faced complaints that eventually led to his retirement.",
+   "shots": [
+    {
+     "cue": "vincent",
+     "type": "image",
+     "src": "images/ep20261223r772/wadjemup_100121_gnangarra_12.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "retirement",
+     "type": "image",
+     "src": "images/ep20261223r772/wadjemup_100121_gnangarra_14.jpg",
+     "caption": "The Quod walls",
+     "move": "left",
+     "sub": "Rottnest Island"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/wadjemup_100121_gnangarra_15.jpg",
+   "caption": "Oliver's Battery gun",
+   "move": "left",
+   "sub": "Rottnest Island",
+   "date": "1856 - 1930S AD",
+   "narration": "Decades later, after the Aboriginal prison finally closed, the island transformed once again into a heavy military defense site. Massive artillery batteries like Oliver's Battery were built during world conflicts.",
+   "shots": [
+    {
+     "cue": "defense",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MILITARY SITE"
+    },
+    {
+     "cue": "conflicts",
+     "type": "image",
+     "src": "images/ep20261223r772/wind_turbine_on_rottnest_isl.jpg",
+     "caption": "Military railway",
+     "move": "left",
+     "sub": "Rottnest Island"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r772/fog_signal_on_wadjemup_hill.jpg",
+   "caption": "Wadjemup Hill",
+   "move": "left",
+   "sub": "Rottnest Island",
+   "date": "1856 - 1930S AD",
+   "narration": "So why are there millions of human bones stacked under this remote island? The truth is, there aren't millions—there are at least 373 documented Indigenous individuals buried in unmarked graves, victims of systemic forced labor and disease. What hidden historical sites should we investigate next? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "island",
+     "type": "image",
+     "src": "images/ep20261223r772/western_australia_1838.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261223r772/australia_western_australia.jpg",
+     "caption": "Quokka on island",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Rottnest Island"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "title": "THE FLU OUTBREAK / THAT FILLED GRAVES",
+ "shortTitle": [
+  "THE FLU OUTBREAK",
+  "THAT FILLED GRAVES"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261223r772/antoine_jean_gros_napoleon_b.jpg",
+   "caption": "Illness outbreak",
+   "sub": "Historical archive",
+   "move": "in",
+   "old": true,
+   "narration": "In the early 1880s, an influenza epidemic tore through the overcrowded Aboriginal prison on Rottnest Island.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "60",
+   "label": "Inmates died in 1883",
+   "narration": "About sixty Indigenous inmates died in just one year from the outbreak.",
+   "shots": [],
+   "bg": "images/ep20261223r772/wadjemup_100121_gnangarra_12.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261223r772/wadjemup_lighthouse21.jpg",
+   "caption": "Wadjemup Hill",
+   "sub": "Rottnest Island",
+   "move": "out",
+   "narration": "The original cemetery quickly filled up, forcing authorities to open a second burial ground.",
+   "shots": []
+  }
+ ]
+}
