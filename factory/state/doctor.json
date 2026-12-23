@@ -1,13 +1,5 @@
 [
  {
-  "run": "50944748541",
-  "date": "2026-12-22 01:37",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "Every free AI model the factory tried was out of quota or rate-limited: Google Gemini returned 'quota exceeded' (429) on all of its models because the daily free limit is used up, and the OpenRouter free models were rate-limited upstream. The step failed because no AI could generate the topic — the factory's code itself isn't broken, the free AI allowances simply ran out (two outdated model names returned 404 and one tool-only model returned 400, but those weren't what blocked the run).",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50946086503",
   "date": "2026-12-22 01:47",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The automated workflow ran out of daily quota and rate limits across all available free AI models (Gemini and OpenRouter) while trying to generate the episode text.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51345473548",
+  "date": "2026-12-23 13:50",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The Wikimedia Commons search API experienced temporary rate-limiting ('cirrussearch-too-busy-error') and the primary Gemini model encountered an HTTP 503 service unavailable error, causing episode generation to fail on subsequent retries.",
+  "action": "re-ran the factory once"
  }
 ]
