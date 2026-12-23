@@ -1,13 +1,5 @@
 [
  {
-  "run": "50845339682",
-  "date": "2026-12-21 16:33",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "All available free Gemini and OpenRouter LLM models hit quota limits or rate-limiting errors during the topic search step.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50858802832",
   "date": "2026-12-21 17:47",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The automated run failed because all configured free-tier LLMs hit daily rate limits (HTTP 429) and quota exhaustion errors while attempting to extend and polish the episode script, causing the script generator to fail to write any Shorts.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51213562690",
+  "date": "2026-12-23 01:18",
+  "step": "6 Upload to YouTube",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue"
  }
 ]
