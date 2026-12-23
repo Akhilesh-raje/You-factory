@@ -1,13 +1,5 @@
 [
  {
-  "run": "50947433010",
-  "date": "2026-12-22 01:58",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "50948605983",
   "date": "2026-12-22 02:07",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or API glitch while publishing the episode and its shorts. Retrying the workflow run should allow it to complete successfully.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51348259656",
+  "date": "2026-12-23 14:25",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The automated episode generation failed temporarily due to upstream Wikimedia API rate-limiting (\"cirrussearch-too-busy-error\") and downstream Google Gemini model errors and rate limits during content generation and fact-checking attempts.",
   "action": "re-ran the factory once"
  }
 ]
