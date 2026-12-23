@@ -792,11 +792,11 @@
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  },
  {
-  "run": "51317791780",
-  "date": "2026-12-23 11:36",
+  "run": "51315977215",
+  "date": "2026-12-23 11:37",
   "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The automated episode generation script failed because Wikimedia Commons search returned rate limit/busy errors and the LLM output encountered a parsing glitch and short generation count mismatch during a high-traffic run.",
-  "action": "re-ran the factory once"
+  "kind": "quota",
+  "summary": "The daily free usage limits for all configured AI models (Gemini and OpenRouter) have been exhausted, and the Wikimedia search API was also temporarily overloaded.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
