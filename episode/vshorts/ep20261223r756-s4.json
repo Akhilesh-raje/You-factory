@@ -1,0 +1,51 @@
+{
+ "title": "WHERE THE BORDER / VANISHES AT SEA",
+ "shortTitle": [
+  "WHERE THE BORDER",
+  "VANISHES AT SEA"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261223r756/indo_malay_border.jpg",
+   "caption": "Island Demarcation",
+   "sub": "Eastern terminus",
+   "move": "in",
+   "narration": "The international border across Sebatik Island cuts through houses and plantations, but it abruptly vanishes the moment it touches the beach.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Indonesia",
+    "Malaysia",
+    "Philippines"
+   ],
+   "highlight": [
+    "Indonesia",
+    "Malaysia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "AMBALAT BASIN",
+   "narration": "The unresolved status of the maritime boundary in the Celebes Sea is partly due to the fact that most maritime boundaries were never demarcated by the colonial powers, and the Ambalat region waters and crude oil deposits have been the centre of an active maritime dispute.",
+   "shots": [],
+   "bg": "images/ep20261223r756/mixing_dayak_dance.jpg"
+  },
+  {
+   "type": "text",
+   "text": "AMBALAT: DISPUTED OIL",
+   "narration": "Two offshore islands, Sipadan and Ligitan, were even taken to the International Court of Justice. Discover the complete mystery on Polo!",
+   "shots": [],
+   "bg": "images/ep20261223r756/patok_1_perbatasan_indonesia.jpg"
+  }
+ ]
+}

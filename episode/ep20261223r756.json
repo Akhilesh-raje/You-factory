@@ -1,0 +1,815 @@
+{
+ "title": "Why Does a BORDER Cut Through This Living Room?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/sabah_tawau_cowiebay_sebatik.jpg",
+   "caption": "Sebatik Island Coastline",
+   "sub": "Cowie Bay entrance",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "You can literally sleep in Indonesia and cook breakfast in Malaysia without ever stepping outside your front door. I'm Maya, welcome to Polo - and this one honestly blew my mind. Right here in a quiet village on Sebatik Island, an international boundary cuts straight through a family living room.",
+   "shots": [
+    {
+     "cue": "malaysia",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEBATIK ISLAND"
+    },
+    {
+     "cue": "living",
+     "type": "image",
+     "src": "images/ep20261223r756/sebatik_island.jpg",
+     "caption": "Sebatik Island Map",
+     "sub": "Divided territory",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/patok_1_perbatasan_indonesia.jpg",
+   "caption": "Border Marker Pillar",
+   "sub": "Sebatik frontier",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "This wooden house in the village of Sungai Haji Kuning is so famous locals call it the Two Country House Tour. Walk past the living room television and you are under Indonesian law. Take three steps into the kitchen and you are standing inside Malaysia. There isn't even a customs booth in the hallway.",
+   "shots": [
+    {
+     "cue": "television",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "INDONESIAN SECTOR"
+    },
+    {
+     "cue": "hallway",
+     "type": "image",
+     "src": "images/ep20261223r756/flags_of_the_polities_under.jpg",
+     "caption": "Historical Flags",
+     "sub": "Regional polities",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/indo_malay_border.jpg",
+   "caption": "Borneo Border Line",
+   "sub": "Archival border patrol",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "A short walk down the road in Pancang, an entire public swimming pool sits sliced right down the middle by the frontier. Swimmers can literally backstroke across national territory. There are no barbed-wire fences here on Sebatik. There are no concrete walls. So how did this bizarre line end up here?",
+   "shots": [
+    {
+     "cue": "swimming",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Malaysia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MALAYSIAN SECTOR"
+    },
+    {
+     "cue": "barbed-wire",
+     "type": "image",
+     "src": "images/ep20261223r756/dajaksch_dorp_dayak_village.jpg",
+     "caption": "Borneo Village Life",
+     "sub": "Archival plate",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE INTRUDER IN SARAWAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/the_east_indies_on_a_dutch_m.jpg",
+   "caption": "East Indies Sea Atlas",
+   "sub": "1677 map",
+   "move": "left",
+   "old": true,
+   "date": "1841-1846",
+   "narration": "To understand this split, we have to look back to the middle of the nineteenth century. For decades, the Dutch East Indies government in Batavia barely paid attention to the dense interior of Borneo. They controlled coastal trade and assumed nobody would ever challenge them. Before British officer James Brooke arrived in Sarawak in 1841, the Dutch paid little heed to how Borneo was split up.",
+   "shots": [
+    {
+     "cue": "batavia",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia",
+      "Brunei"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DUTCH EAST INDIES"
+    },
+    {
+     "cue": "soldier",
+     "type": "image",
+     "src": "images/ep20261223r756/posthumous_portrait_of_herma.jpg",
+     "caption": "Colonial Administration",
+     "sub": "Dutch East Indies",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/1801_cary_map_of_the_east_in.jpg",
+   "caption": "1801 Cary Map",
+   "sub": "East Indies",
+   "move": "in",
+   "old": true,
+   "date": "1841-1846",
+   "narration": "His name was James Brooke, and he carved out his own private kingdom up in Sarawak. Dutch officials panicked. They suddenly realized the British Empire was creeping right into their backyard. This drove the Dutch Governor General, J.J. This prompted Rochussen to publish a February 1846 decree defining Dutch territorial claims on the island. Rochussen, issued an urgent decree to secure terrestrial boundaries across Borneo.",
+   "shots": [
+    {
+     "cue": "sarawak",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Brunei",
+      "Indonesia"
+     ],
+     "highlight": [
+      "Malaysia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SARAWAK REGION"
+    },
+    {
+     "cue": "rochussen",
+     "type": "image",
+     "src": "images/ep20261223r756/netherlands_east_indies_java.jpg",
+     "caption": "Java Coinage",
+     "sub": "Dutch colonial era",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/chart_of_the_malay_archipela.jpg",
+   "caption": "Malay Archipelago Chart",
+   "sub": "Early navigation",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "1841-1846",
+   "narration": "Rochussen had a clever proposal: let the natural landscape do the work. He suggested dividing Borneo along the natural watershed ridges that separate major river basins. If rainwater flowed north, it was British; if it flowed south, it was Dutch. But that natural rule ran into a huge problem at the coast.",
+   "shots": [
+    {
+     "cue": "watershed",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BORNEO WATERSHEDS"
+    },
+    {
+     "cue": "problem",
+     "type": "image",
+     "src": "images/ep20261223r756/map_of_the_dutch_east_indies.jpg",
+     "caption": "Archipelago Survey Map",
+     "sub": "Dutch East Indies",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A RULER AT FOUR DEGREES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/1801_cary_map_of_the_east_in.jpg",
+   "caption": "British Commonwealth Map",
+   "sub": "Imperial boundaries",
+   "move": "out",
+   "date": "1891",
+   "narration": "Drafted on June 20, 1891, the London Convention serves as the primary treaty establishing the land boundary dividing Indonesian and Malaysian territories on Borneo. For over a thousand kilometres through the central highlands, the watershed method worked pretty well. But on the eastern coast of Borneo, near the town of Tawau, the mountain ridges simply melted away into flat coastal bays.",
+   "shots": [
+    {
+     "cue": "convention",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1891 BORDER LINE"
+    },
+    {
+     "cue": "tawau",
+     "type": "image",
+     "src": "images/ep20261223r756/sabah_tawau_cowiebay_sebatik.jpg",
+     "caption": "Tawau and Cowie Bay",
+     "sub": "Coast of Sabah",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/sebatik_island.jpg",
+   "caption": "Sebatik Island Outline",
+   "sub": "452 square kilometres",
+   "move": "left",
+   "date": "1891",
+   "narration": "Covering roughly 452.2 square kilometers, Sebatik Island sits as close as one kilometer away from the main Borneo mainland. It sat squeezed between Cowie Bay to the north and Sibuku Bay to the south. Neither empire was willing to give up the island.",
+   "shots": [
+    {
+     "cue": "kilometres",
+     "type": "image",
+     "src": "images/ep20261223r756/malay_archipelago_map_with_t.jpg",
+     "caption": "Cook Voyage Map",
+     "sub": "Archipelago waters",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "sibuku",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COWIE & SIBUKU BAYS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Indonesia",
+    "Malaysia"
+   ],
+   "highlight": [
+    "Indonesia",
+    "Malaysia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "4° 10' N LATITUDE",
+   "date": "1891",
+   "narration": "Instead of hacking through dense mangrove swamps to survey local hills, colonial officials in London pulled out a flat map and a ruler. According to the treaty, the boundary begins on the eastern side at four degrees and ten minutes north latitude, cutting right across Sebatik Island near Tawau, close to Sabah's coast. It bisected Sebatik cleanly in two. The north went to British North Borneo; the south went to the Dutch.",
+   "shots": [
+    {
+     "cue": "ruler",
+     "type": "image",
+     "src": "images/ep20261223r756/patok_1_perbatasan_indonesia.jpg",
+     "caption": "Concrete Boundary Marker",
+     "sub": "Survey pillar",
+     "move": "left"
+    },
+    {
+     "cue": "bisected",
+     "type": "image",
+     "src": "images/ep20261223r756/malay_archipelago_map_wallac.jpg",
+     "caption": "Wallace Travel Map",
+     "sub": "Malay Archipelago 1869",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/indo_malay_border2.jpg",
+   "caption": "Indo-Malay Border Zone",
+   "sub": "Demarcation zone",
+   "move": "right",
+   "date": "1891",
+   "narration": "To mark this invisible colonial line on the ground, survey teams eventually planted concrete piles into the soil every single kilometre from east to west. Back in London, nobody imagined anyone would ever live out there. But when the colonial flags came down, that arbitrary line suddenly turned into an active international flashpoint.",
+   "shots": [
+    {
+     "cue": "kilometre",
+     "type": "image",
+     "src": "images/ep20261223r756/indo_malay_border.jpg",
+     "caption": "Border In Borneo",
+     "sub": "March 1965",
+     "move": "in"
+    },
+    {
+     "cue": "arbitrary",
+     "type": "image",
+     "src": "images/ep20261223r756/flags_of_the_polities_under.jpg",
+     "caption": "Regional State Flags",
+     "sub": "Post-colonial symbols",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WAR ON THE PARALLEL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/anting_anting_dayak.jpg",
+   "caption": "Commonwealth Operations",
+   "sub": "Post-war deployments",
+   "move": "out",
+   "date": "1963-1966",
+   "narration": "Both Malaysia and Indonesia later accepted this historic treaty and its related pacts as successor nations. And during the Konfrontasi between 1963 and 1966, that quiet parallel became a battleground. Indonesian troops faced off directly against Malaysian and Commonwealth soldiers right in the dense jungle of Sebatik.",
+   "shots": [
+    {
+     "cue": "konfrontasi",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KONFRONTASI 1963-1966"
+    },
+    {
+     "cue": "commonwealth",
+     "type": "image",
+     "src": "images/ep20261223r756/indo_malay_border2.jpg",
+     "caption": "Commonwealth Patrol",
+     "sub": "Borneo frontier 1965",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/malay_archipelago_map_wallac.jpg",
+   "caption": "Regional Waterways",
+   "sub": "Borneo sea passages",
+   "move": "left",
+   "old": true,
+   "date": "1963-1966",
+   "narration": "Naval warships like the British minelayer HMS Manxman patrolled the waters around Cowie Bay to protect Malaysian territory. Soldiers dug defensive trenches just yards from the concrete border pillars. The conflict raged for three tense years, threatening to tear the region apart. But then, the guns finally fell silent.",
+   "shots": [
+    {
+     "cue": "patrolled",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia",
+      "Philippines"
+     ],
+     "highlight": [
+      "Malaysia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COWIE BAY PATROLS"
+    },
+    {
+     "cue": "pillars",
+     "type": "image",
+     "src": "images/ep20261223r756/malay_archipelago_papilio_co.jpg",
+     "caption": "Borneo Wildlife Study",
+     "sub": "Archival natural history",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/the_malay_archipelago_sago_w.jpg",
+   "caption": "Archipelago Settlement",
+   "sub": "Historical settlement",
+   "move": "in",
+   "old": true,
+   "date": "1963-1966",
+   "narration": "When the fighting stopped, neither government built a defensive wall or set up armed border checkpoints. Instead, commercial loggers moved in. The North Borneo Timbers company ran major operations from Wallace Bay until the 1980s. And behind the logging camps came thousands of ordinary families searching for land to farm.",
+   "shots": [
+    {
+     "cue": "checkpoints",
+     "type": "image",
+     "src": "images/ep20261223r756/dayaks_of_borneo_sulawesi.jpg",
+     "caption": "Borneo Inhabitants",
+     "sub": "19th century sketch",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "wallace",
+     "type": "image",
+     "src": "images/ep20261223r756/dayak_from_landak_borneo_sul.jpg",
+     "caption": "Borneo Highlands",
+     "sub": "Historical archive",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TWO FLAGS UNDER ONE ROOF",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/dajaksch_dorp_dayak_village.jpg",
+   "caption": "Borneo Village Layout",
+   "sub": "Rural settlements",
+   "move": "right",
+   "old": true,
+   "date": "1980S TO PRESENT",
+   "narration": "As villages expanded along the dirt roads, local families built houses wherever they found solid ground. Rather than fences, simple concrete pillars planted every kilometer from the eastern to the western shores mark the division. In Sungai Haji Kuning, one homeowner built his living room facing south toward Indonesia, and placed his kitchen facing north toward Tawau, right over the border.",
+   "shots": [
+    {
+     "cue": "border",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUNGAI HAJI KUNING"
+    },
+    {
+     "cue": "kitchen",
+     "type": "image",
+     "src": "images/ep20261223r756/ethnic_dayak_people_in_tradi.jpg",
+     "caption": "Traditional Dress",
+     "sub": "Borneo culture",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/pakaian_adat_dayak_ikn.jpg",
+   "caption": "Cultural Heritage",
+   "sub": "Kalimantan tradition",
+   "move": "out",
+   "fit": "contain",
+   "date": "1980S TO PRESENT",
+   "narration": "Today, that exact building has become a famous stop for curious travelers. On the Indonesian side, the living room is decorated with red and white banners. Step two metres into the kitchen, and Malaysian flags greet you on the wall. The family literally crosses an international boundary just to boil a kettle.",
+   "shots": [
+    {
+     "cue": "indonesian",
+     "type": "image",
+     "src": "images/ep20261223r756/stamps_of_indonesia_107_08.jpg",
+     "caption": "Indonesian Postal Stamps",
+     "sub": "National identity",
+     "move": "right"
+    },
+    {
+     "cue": "kitchen",
+     "type": "image",
+     "src": "images/ep20261223r756/pakaian_pengantin_dayak_tenu.jpg",
+     "caption": "Woven Bridal Attire",
+     "sub": "Malay-Kalimantan influence",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/antique_dayak_kantuk_sungkit.jpg",
+   "caption": "Traditional Woven Cloth",
+   "sub": "Protective motifs",
+   "move": "left",
+   "fit": "contain",
+   "date": "1980S TO PRESENT",
+   "narration": "And it doesn't stop with houses. Over in the village of Pancang, the North Sebatik Swimming Pool sits directly on top of the border line. Swimmers can literally dive from Indonesian soil and splash down into Malaysian water. Daily life on Sebatik completely defies modern border security, driven by an astonishing local economy.",
+   "shots": [
+    {
+     "cue": "swimming",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PANCANG BORDER"
+    },
+    {
+     "cue": "economy",
+     "type": "image",
+     "src": "images/ep20261223r756/stamps_of_indonesia_107_08.jpg",
+     "caption": "Indonesian Trade",
+     "sub": "Postal archive",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Indonesia",
+    "Malaysia"
+   ],
+   "highlight": [
+    "Indonesia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NUNUKAN REGENCY",
+   "date": "1980S TO PRESENT",
+   "narration": "By 2008, the Malaysian portion of Sebatik was home to roughly 25,000 residents. Projections for 2025 put the Indonesian sector's population at 57,597 spread across five districts within the Nunukan Regency. Indonesian smallholder farmers harvest tons of cocoa and sell it straight across the line to buyers in Sabah. Money, crops, and families cross daily without fences.",
+   "shots": [
+    {
+     "cue": "districts",
+     "type": "image",
+     "src": "images/ep20261223r756/mixing_dayak_dance.jpg",
+     "caption": "Local Dance Ceremony",
+     "sub": "Community tradition",
+     "move": "left"
+    },
+    {
+     "cue": "harvest",
+     "type": "image",
+     "src": "images/ep20261223r756/anting_anting_dayak.jpg",
+     "caption": "Handcrafted Ornaments",
+     "sub": "East Kalimantan crafts",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHERE THE LINE STOPS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/1801_cary_map_of_the_east_in.jpg",
+   "caption": "Colonial Sea Charts",
+   "sub": "Undefined waters",
+   "move": "right",
+   "old": true,
+   "date": "2002 TO PRESENT",
+   "narration": "Yet this peaceful arrangement hides a serious geopolitical headache. Those concrete markers on Sebatik march across hills and houses, but they stop dead at the eastern shoreline. Because colonial authorities generally ignored ocean limits, the maritime boundary in the Celebes Sea remains unsettled today.",
+   "shots": [
+    {
+     "cue": "shoreline",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia",
+      "Philippines"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CELEBES SEA"
+    },
+    {
+     "cue": "fact",
+     "type": "image",
+     "src": "images/ep20261223r756/the_east_indies_on_a_dutch_m.jpg",
+     "caption": "17th Century Maritime Atlas",
+     "sub": "Dutch trade routes",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Indonesia",
+    "Malaysia"
+   ],
+   "highlight": [
+    "Malaysia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SIPADAN & LIGITAN",
+   "date": "2002 TO PRESENT",
+   "narration": "That missing boundary sparked major territorial fights. Vague language regarding the eastern frontier also sparked a conflict over Sipadan and Ligitan, two islands situated below the 4°10'N parallel that were run by Malaysia. The International Court of Justice settled this territorial clash in 2002 by granting ownership of both islands to Malaysia. But the water dispute off Sebatik was still far from settled.",
+   "shots": [
+    {
+     "cue": "administered",
+     "type": "image",
+     "src": "images/ep20261223r756/ethnic_dayak_people_in_tradi.jpg",
+     "caption": "Traditional Dress",
+     "sub": "Kalimantan heritage",
+     "move": "right"
+    },
+    {
+     "cue": "awarded",
+     "type": "image",
+     "src": "images/ep20261223r756/pakaian_adat_dayak_ikn.jpg",
+     "caption": "Dayak Traditional Clothes",
+     "sub": "Borneo ceremonies",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Indonesia",
+    "Malaysia"
+   ],
+   "highlight": [
+    "Indonesia",
+    "Malaysia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "AMBALAT DISPUTE",
+   "date": "2002 TO PRESENT",
+   "narration": "Just east of Sebatik lies the Ambalat region, a maritime zone packed with rich crude oil deposits and Unarang Rock. Starting in March 2005, the oil-rich waters of the Ambalat zone near Sebatik Island sparked an ongoing sea dispute between Indonesia and Malaysia. Colonial administrations concentrated almost entirely on terrestrial frontiers, leaving the vast majority of ocean boundaries completely unmarked.",
+   "shots": [
+    {
+     "cue": "crude",
+     "type": "image",
+     "src": "images/ep20261223r756/netherlands_east_indies_java.jpg",
+     "caption": "Historical Coinage",
+     "sub": "Colonial resource trade",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "dispute",
+     "type": "image",
+     "src": "images/ep20261223r756/posthumous_portrait_of_herma.jpg",
+     "caption": "Imperial Administrators",
+     "sub": "Batavia leadership",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/chart_of_the_malay_archipela.jpg",
+   "caption": "Navigation Chart",
+   "sub": "Malay waters",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "2002 TO PRESENT",
+   "narration": "Even on land, small adjustments still happen today. Following talks that concluded in April 2026, a bilateral land demarcation finalized an exchange granting Indonesia 123 hectares and Malaysia 5 hectares of previously assigned territory. Yet through all the geopolitical drama, villagers on Sebatik continue walking between their bedrooms and kitchens. Distant empires drew the line, but ordinary people made it work.",
+   "shots": [
+    {
+     "cue": "bilateral",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAND DEMARCATION"
+    },
+    {
+     "cue": "bedrooms",
+     "type": "image",
+     "src": "images/ep20261223r756/map_of_the_dutch_east_indies.jpg",
+     "caption": "Territorial Chart",
+     "sub": "Dutch archives",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r756/mixing_dayak_dance.jpg",
+   "caption": "Celebration Dance",
+   "sub": "Community gathering",
+   "move": "right",
+   "date": "2002 TO PRESENT",
+   "narration": "If you lived in a house split between two countries, which nation would you sleep in? Let me know in the comments below! I'm Maya, this was Polo - subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "nation",
+     "type": "map",
+     "focus": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "highlight": [
+      "Indonesia",
+      "Malaysia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEBATIK ISLAND"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261223r756/antique_dayak_kantuk_sungkit.jpg",
+     "caption": "Traditional Woven Fabric",
+     "sub": "Borneo textiles",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  }
+ ]
+}
