@@ -793,10 +793,10 @@
  },
  {
   "run": "51288364029",
-  "date": "2026-12-23 09:00",
+  "date": "2026-12-23 09:01",
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
-  "summary": "The Wikimedia Commons search engine was overloaded ('too busy'), resulting in zero photos being found. This caused the script to crash later when it ran out of visual assets to match the generated text.",
+  "summary": "The Wikimedia Commons API returned 'cirrussearch-too-busy-error' repeatedly during the photo search stage, causing the workflow to run out of fetched candidate photos and fail at the quality gate.",
   "action": "re-ran the factory once"
  }
 ]
