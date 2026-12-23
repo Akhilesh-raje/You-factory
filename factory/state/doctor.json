@@ -1,13 +1,5 @@
 [
  {
-  "run": "50836613726",
-  "date": "2026-12-21 16:24",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "All available free-tier Gemini and OpenRouter LLMs failed due to 429 rate limits, HTTP 404 model deprecations, or quota exhaustion while attempting to find a topic.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50845339682",
   "date": "2026-12-21 16:33",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "quota",
   "summary": "The YouTube upload failed because the YouTube Data API daily upload quota (10,000 units/day) was exceeded. Uploading videos costs 1,600 units each, and earlier uploads today exhausted the remaining quota until it resets at midnight Pacific Time.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51194321634",
+  "date": "2026-12-23 00:41",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated run failed because all configured free-tier LLMs hit daily rate limits (HTTP 429) and quota exhaustion errors while attempting to extend and polish the episode script, causing the script generator to fail to write any Shorts.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
