@@ -1,0 +1,1209 @@
+{
+ "title": "Why Does This Tiny Wild Cat Have ROUND Pupils?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261223r694/zelenogorsk_the_pallas_s_cat.jpg",
+   "caption": "THE MANUL",
+   "sub": "Pallas's cat",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "Only three cats on the planet have round pupils — the puma, the jaguarundi, the cheetah. And then there's this one: a stout, furious fluffball the size of a housecat, from the freezing steppe of Mongolia. I'm Maya, welcome to Polo — and this little cat breaks nearly every rule the small-cat family has.",
+   "shots": [
+    {
+     "cue": "puma",
+     "type": "info",
+     "kind": "compare",
+     "title": "PUPIL SHAPES",
+     "items": [
+      {
+       "label": "most small cats",
+       "value": "vertical slits",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "manul + 3 others",
+       "value": "round",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "housecat",
+     "type": "image",
+     "src": "images/ep20261223r694/harry_the_wild_moocher_42307.jpg",
+     "caption": "HOUSECAT-SIZED",
+     "sub": "an actual housecat",
+     "move": "out"
+    },
+    {
+     "cue": "mongolia",
+     "type": "map",
+     "focus": [
+      "Mongolia",
+      "China",
+      "Kazakhstan"
+     ],
+     "highlight": [
+      "Mongolia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STEPPE HOMELAND"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan",
+    "Mongolia"
+   ],
+   "highlight": [
+    "Kazakhstan",
+    "Mongolia",
+    "China",
+    "Iran",
+    "Afghanistan",
+    "Kyrgyzstan",
+    "Tajikistan",
+    "Turkmenistan",
+    "Uzbekistan",
+    "Nepal",
+    "Bhutan",
+    "India",
+    "Armenia",
+    "Azerbaijan"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE MANUL'S RANGE",
+   "date": "TODAY",
+   "narration": "Why does a cat this small have the eyes of a puma? To answer, you have to look at where it lives: the high, dry grasslands of Central Asia. Winters here fall to minus fifty degrees. The swing between the hottest and coldest temperatures in a single year? About eighty degrees. Almost nothing survives out here. This cat does.",
+   "shots": [
+    {
+     "cue": "grasslands",
+     "type": "image",
+     "src": "images/ep20261223r694/x.jpg",
+     "caption": "HIGH DRY STEPPE",
+     "sub": "Ukok Plateau, Altai",
+     "move": "left"
+    },
+    {
+     "cue": "fifty",
+     "type": "info",
+     "kind": "compare",
+     "title": "ONE PLACE, ONE YEAR",
+     "items": [
+      {
+       "label": "winter low",
+       "value": "−50°C",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "full swing",
+       "value": "~80°C",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "survives",
+     "type": "image",
+     "src": "images/ep20261223r694/2018_manul01.jpg",
+     "caption": "IT SURVIVES HERE",
+     "sub": "Otocolobus manul",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mongolia",
+    "Kazakhstan",
+    "China"
+   ],
+   "highlight": [
+    "Mongolia",
+    "Kazakhstan",
+    "China"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SHALLOW-SNOW ZONE",
+   "date": "TODAY",
+   "narration": "One more rule broken: snow. Across its entire range, the manul only lives where snow cover stays below about fifteen to twenty centimetres. Deeper drifts? It simply won't live there. So the species is squeezed onto the cold, dry edges of Asia's mountains — where the next problem is keeping warm. And for that, it grew something ridiculous.",
+   "shots": [
+    {
+     "cue": "centimetres",
+     "type": "info",
+     "kind": "compare",
+     "title": "SNOW LIMIT",
+     "items": [
+      {
+       "label": "manul country",
+       "value": "under 20 cm",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "any deeper",
+       "value": "no manuls",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "mountains",
+     "type": "image",
+     "src": "images/ep20261223r694/kohi_baba.jpg",
+     "caption": "ROCKY MOUNTAIN EDGE",
+     "sub": "Koh-i-Baba, Afghanistan",
+     "move": "out"
+    },
+    {
+     "cue": "ridiculous",
+     "type": "image",
+     "src": "images/ep20261223r694/felis_manul_howletts_wild_an.jpg",
+     "caption": "THE FUR COAT",
+     "sub": "Howletts, England",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BUILT FOR MINUS FIFTY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r694/manulzooedinburg.jpg",
+   "caption": "9,000 HAIRS PER CM²",
+   "move": "in",
+   "sub": "Howletts, England",
+   "date": "TODAY",
+   "narration": "The manul's answer to that cold is fur. Serious fur. The underfur alone grows about four centimetres deep, and the whole coat packs up to nine thousand hairs into one square centimetre — roughly fifty-eight thousand per square inch. It's why the cat looks stout and plush: a grumpy cushion with legs. But the strangest part isn't the fur.",
+   "shots": [
+    {
+     "cue": "underfur",
+     "type": "image",
+     "src": "images/ep20261223r694/manoel.jpg",
+     "caption": "DENSE UNDERCOAT",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Edinburgh Zoo"
+    },
+    {
+     "cue": "thousand",
+     "type": "info",
+     "kind": "compare",
+     "title": "FUR DENSITY",
+     "items": [
+      {
+       "label": "per cm²",
+       "value": "9,000 hairs",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "per square inch",
+       "value": "58,000 hairs",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "cushion",
+     "type": "image",
+     "src": "images/ep20261223r694/zelenogorsk_the_pallas_s_cat.jpg",
+     "caption": "A CUSHION WITH LEGS",
+     "sub": "Pallas's cat",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r694/manoel.jpg",
+   "caption": "SEVEN TAIL RINGS",
+   "sub": "Rotterdam Zoo",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "The coat is grey, with five to seven dark stripes across the lower back and a bushy tail wearing seven black rings and a black tip. White rings the eyes; black zigzags run down each cheek — war paint, basically. And yet all that armour sits on a body weighing just two and a half to four and a half kilos.",
+   "shots": [
+    {
+     "cue": "stripes",
+     "type": "image",
+     "src": "images/ep20261223r694/felis_manul_howletts_wild_an.jpg",
+     "caption": "STRIPED LOWER BACK",
+     "sub": "Howletts, England",
+     "move": "left"
+    },
+    {
+     "cue": "zigzags",
+     "type": "info",
+     "kind": "compare",
+     "title": "THE MARKINGS",
+     "items": [
+      {
+       "label": "back stripes",
+       "value": "5–7",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "tail rings",
+       "value": "7",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "kilos",
+     "type": "info",
+     "kind": "bars",
+     "title": "MANUL WEIGHT",
+     "sub": "kilograms",
+     "items": [
+      {
+       "label": "smallest adult",
+       "value": 2.5,
+       "color": "#d4a843"
+      },
+      {
+       "label": "largest adult",
+       "value": 4.5,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r694/manulzooedinburg.jpg",
+   "caption": "WHERE ARE THE EARS?",
+   "sub": "Edinburgh Zoo",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "Because the real oddity is the face. The manul's ears don't sit on top of its head like every cat you've ever met — they're low on the sides, almost hidden in fur. Why would a cat give up its ears? Out here, that might be the smartest thing a small predator can do.",
+   "shots": [
+    {
+     "cue": "face",
+     "type": "image",
+     "src": "images/ep20261223r694/2018_manul01.jpg",
+     "caption": "THE FLAT FACE",
+     "sub": "Otocolobus manul",
+     "move": "left"
+    },
+    {
+     "cue": "sides",
+     "type": "info",
+     "kind": "compare",
+     "title": "EAR PLACEMENT",
+     "items": [
+      {
+       "label": "typical cat",
+       "value": "on top",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "manul",
+       "value": "low sides",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "smartest",
+     "type": "map",
+     "focus": [
+      "Mongolia",
+      "Kazakhstan"
+     ],
+     "highlight": [
+      "Mongolia",
+      "Kazakhstan",
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AMBUSH COUNTRY"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PEEK-OVER-ROCKS HUNTER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r694/confluence_of_marsyagdi_and.jpg",
+   "caption": "PEEKING OVER ROCKS",
+   "move": "in",
+   "sub": "Rotterdam Zoo",
+   "date": "TODAY",
+   "narration": "Those low ears are an ambush trick. The manul hunts by stalking and waiting near the exits of rodent burrows, and when it peers over a rock, only a sliver of head shows above the eyes. No ear tips. No silhouette. Pikas and gerbils see nothing — and if dinner hides, it hooks rodents out of shallow burrows with a paw.",
+   "shots": [
+    {
+     "cue": "burrows",
+     "type": "map",
+     "focus": [
+      "Mongolia",
+      "Kazakhstan"
+     ],
+     "highlight": [
+      "Mongolia",
+      "Kazakhstan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PIKA COUNTRY"
+    },
+    {
+     "cue": "silhouette",
+     "type": "info",
+     "kind": "compare",
+     "title": "WHAT PREY SEES",
+     "items": [
+      {
+       "label": "normal cat",
+       "value": "ear tips",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "manul",
+       "value": "almost nothing",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "THE DEN COUNT",
+   "sub": "29 tracked cats, Mongolia",
+   "items": [
+    {
+     "label": "dens total",
+     "value": 101.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "winter dens",
+     "value": 39.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "summer dens",
+     "value": 42.0,
+     "color": "#2b8a57"
+    },
+    {
+     "label": "nursery dens",
+     "value": 20.0,
+     "color": "#2457a6"
+    }
+   ],
+   "date": "TODAY",
+   "narration": "On the menu: pikas, gerbils, ground squirrels, shrews, even young birds. In central Mongolia, researchers radio-tracked twenty-nine cats, which used a hundred and one different dens — summer dens, winter dens, and twenty nurseries for kittens. Litters of two to six, born in spring. And a male may roam about two hundred square kilometres. That's a lot of ground for a cushion.",
+   "shots": [
+    {
+     "cue": "gerbils",
+     "type": "map",
+     "focus": [
+      "Mongolia"
+     ],
+     "highlight": [
+      "Mongolia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CENTRAL MONGOLIA STUDY"
+    },
+    {
+     "cue": "kittens",
+     "type": "info",
+     "kind": "compare",
+     "title": "SPRING LITTERS",
+     "items": [
+      {
+       "label": "smallest",
+       "value": "2 kittens",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "largest",
+       "value": "6 kittens",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "kilometres",
+     "type": "info",
+     "kind": "compare",
+     "title": "HOME RANGES",
+     "items": [
+      {
+       "label": "female",
+       "value": "up to ~125 km²",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "male",
+       "value": "up to ~207 km²",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mongolia",
+    "Kazakhstan",
+    "China"
+   ],
+   "highlight": [
+    "Mongolia",
+    "China",
+    "Kazakhstan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE ALTAI STRONGHOLD",
+   "date": "TODAY",
+   "narration": "Summer: it's out at dawn and dusk, classic cat hours. But come autumn, the same cats hunt in broad daylight. In the Mongolian Altai, manuls were active by day too — just less often at sites where livestock grazed. Everything about this cat bends around being seen... or not being seen. So what is it, exactly?",
+   "shots": [
+    {
+     "cue": "dusk",
+     "type": "image",
+     "src": "images/ep20261223r694/x.jpg",
+     "caption": "DAWN ON THE STEPPE",
+     "sub": "Ukok Plateau, Altai",
+     "move": "left"
+    },
+    {
+     "cue": "daylight",
+     "type": "info",
+     "kind": "compare",
+     "title": "HUNTING SHIFTS",
+     "items": [
+      {
+       "label": "May–August",
+       "value": "dawn & dusk",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "September–November",
+       "value": "by day",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "exactly",
+     "type": "image",
+     "src": "images/ep20261223r694/oriental_dwarf_kingfisher_a.jpg",
+     "caption": "SO WHAT IS IT?",
+     "move": "in",
+     "sub": "Howletts, England"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A CAT APART",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mongolia"
+   ],
+   "highlight": [
+    "Mongolia",
+    "Russia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FOUND NEAR BAIKAL, 1776",
+   "era": 1800,
+   "realm": "Russian Empire",
+   "date": "1776",
+   "narration": "Peter Simon Pallas found it in 1776, near the Dzhida River southeast of Lake Baikal, and named it Felis manul. Manul is just its Mongolian name — in Kyrgyz, it's manol. The label 'Pallas's cat' came later, coined by William Blanford to honour the finder. But the arguments over this cat were only starting.",
+   "shots": [
+    {
+     "cue": "baikal",
+     "type": "map",
+     "focus": [
+      "Mongolia",
+      "China",
+      "Kazakhstan"
+     ],
+     "highlight": [
+      "Mongolia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE DJHIDA RIVER"
+    },
+    {
+     "cue": "manol",
+     "type": "info",
+     "kind": "compare",
+     "title": "ONE CAT, TWO NAMES",
+     "items": [
+      {
+       "label": "Mongolian",
+       "value": "manul",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Kyrgyz",
+       "value": "manol",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "blanford",
+     "type": "image",
+     "src": "images/ep20261223r694/black_bulbul_facts_01.jpg",
+     "caption": "PALLAS'S CAT",
+     "move": "in",
+     "sub": "Edinburgh Zoo"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Nepal",
+    "Bhutan"
+   ],
+   "highlight": [
+    "China",
+    "Nepal",
+    "Bhutan"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TIBETAN SPECIMEN, 1842",
+   "date": "1776",
+   "narration": "For two centuries, nobody agreed what this cat even was. A Tibetan specimen got its own name in 1842. A rusty-orange one from the Kopet Dag mountains got another in 1928. Brandt had already dropped it into its own genus, Otocolobus, in 1842 — and in 1907, Pocock studied its skulls and called it an aberrant form of Felis. A cat off the family path.",
+   "shots": [
+    {
+     "cue": "rustyorange",
+     "type": "map",
+     "focus": [
+      "Turkmenistan",
+      "Iran"
+     ],
+     "highlight": [
+      "Turkmenistan",
+      "Iran",
+      "Afghanistan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KOPET DAG, 1928"
+    },
+    {
+     "cue": "otocolobus",
+     "type": "image",
+     "src": "images/ep20261223r694/black_bulbul_facts_02.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "aberrant",
+     "type": "image",
+     "src": "images/ep20261223r694/kalij_pheasant_facts_02.jpg",
+     "caption": "AN ABERRANT CAT",
+     "move": "in",
+     "sub": "Otocolobus manul"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r694/kalij_pheasant_facts_01.jpg",
+   "caption": "THE FLAT SKULL",
+   "move": "in",
+   "sub": "Pallas's cat",
+   "date": "1776",
+   "narration": "Look at the skull and you can see why they hesitated. The braincase is rounded and enlarged, the nasal bone strangely short, the eyes forward-facing in oversized sockets. It's even missing its first pair of upper premolars — twenty-eight teeth in total, with short, massive cheek teeth built for shearing. This is not a housecat skull in a costume.",
+   "shots": [
+    {
+     "cue": "braincase",
+     "type": "info",
+     "kind": "compare",
+     "title": "THE SKULL",
+     "items": [
+      {
+       "label": "nasal bone",
+       "value": "short",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "braincase",
+       "value": "enlarged",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "premolars",
+     "type": "info",
+     "kind": "bars",
+     "title": "TEETH",
+     "sub": "dental formula 3.1.2.1",
+     "items": [
+      {
+       "label": "total teeth",
+       "value": 28.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "first upper premolars",
+       "value": 0.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "costume",
+     "type": "image",
+     "src": "images/ep20261223r694/felis_silvestris_silvestris.jpg",
+     "caption": "A 'NORMAL' CAT SKULL",
+     "sub": "European wildcat",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mongolia",
+    "China",
+    "Kazakhstan"
+   ],
+   "highlight": [
+    "Mongolia",
+    "China",
+    "Kazakhstan",
+    "India",
+    "Nepal",
+    "Iran"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WHERE CATS BEGAN",
+   "date": "1776",
+   "narration": "Then DNA settled it. The cat family's great expansion began in Asia, roughly nine to fourteen million years ago — and the manul's line peeled away early. About five to nine million years ago, it split from the ancestor of its closest relatives, the Prionailurus cats. It's been evolving alone, in its own genus, ever since. The loneliest branch on the cat tree.",
+   "shots": [
+    {
+     "cue": "expansion",
+     "type": "info",
+     "kind": "bars",
+     "title": "THE CAT FAMILY'S START",
+     "sub": "million years ago",
+     "items": [
+      {
+       "label": "radiation begins",
+       "value": 14.45,
+       "color": "#d4a843"
+      },
+      {
+       "label": "latest estimate",
+       "value": 8.38,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "prionailurus",
+     "type": "info",
+     "kind": "compare",
+     "title": "THE MANUL'S SPLIT",
+     "items": [
+      {
+       "label": "earliest",
+       "value": "~8.5 mya",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "latest",
+       "value": "~4.8 mya",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "loneliest",
+     "type": "image",
+     "src": "images/ep20261223r694/kalij_pheasant_facts_04.jpg",
+     "caption": "ALONE IN ITS GENUS",
+     "move": "in",
+     "sub": "Rotterdam Zoo"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "STILL TURNING UP NEW",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Nepal",
+    "Bhutan"
+   ],
+   "highlight": [
+    "Nepal",
+    "Bhutan",
+    "China",
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "5,593 METRES UP",
+   "date": "2024",
+   "narration": "Mongolia and the Altai are its heartland — but the manul keeps turning up where nobody expects it. Back in 2016, researchers found Pallas's cat droppings in Shey Phoksundo National Park at 5,593 meters — that's 18,350 feet — the highest the species has ever been recorded worldwide. That's the highest record for the species anywhere on Earth. Where the air runs thin and the ground is mostly rock, this plush little cushion is there.",
+   "shots": [
+    {
+     "cue": "scat",
+     "type": "info",
+     "kind": "compare",
+     "title": "HIGHEST MANUL RECORD",
+     "items": [
+      {
+       "label": "Shey Phoksundo, Nepal",
+       "value": "5,593 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "year",
+       "value": "2016",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "cushion",
+     "type": "image",
+     "src": "images/ep20261223r694/confluence_of_marsyagdi_and.jpg",
+     "caption": "NEPAL'S HIGH COUNTRY",
+     "sub": "Annapurna Himal",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China",
+    "Nepal"
+   ],
+   "highlight": [
+    "China",
+    "Nepal",
+    "India",
+    "Bhutan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ROOF OF THE WORLD",
+   "date": "2024",
+   "narration": "And in 2005, one of these cats was seen in Gêrzê County, out in the desert steppe at 5,050 meters — that's 16,570 feet — above sea level. In India, another near Tso Lhamo Lake, at over five thousand. Bhutan recorded its very first in 2012; Nepal's first photos came that same year. And in September 2024 — a Pallas's cat in Arunachal Pradesh, India's far northeast. Still writing new chapters.",
+   "shots": [
+    {
+     "cue": "tso",
+     "type": "info",
+     "kind": "compare",
+     "title": "SKY-HIGH SIGHTINGS",
+     "items": [
+      {
+       "label": "China, 2005",
+       "value": "5,050 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "India, 2007",
+       "value": "5,073 m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "bhutan",
+     "type": "map",
+     "focus": [
+      "Bhutan",
+      "Nepal"
+     ],
+     "highlight": [
+      "Bhutan",
+      "Nepal"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FIRST RECORDS, 2012"
+    },
+    {
+     "cue": "2024",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal",
+      "Bhutan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ARUNACHAL PRADESH, 2024"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China",
+    "Nepal"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TIBETAN PLATEAU",
+   "date": "2024",
+   "narration": "One cat on the Tibetan Plateau even swam across an irrigation channel — for a species that avoids deep snow, that's a bold move. It tells you the plush-toy face hides something old and tough. But toughness has a limit, and the manul is hitting it.",
+   "shots": [
+    {
+     "cue": "swam",
+     "type": "image",
+     "src": "images/ep20261223r694/kalij_pheasant_facts_06.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "plush-toy",
+     "type": "image",
+     "src": "images/ep20261223r694/a_small_17_foot_raft_running.jpg",
+     "caption": "TOUGHER THAN IT LOOKS",
+     "move": "in",
+     "sub": "Howletts, England"
+    },
+    {
+     "cue": "limit",
+     "type": "image",
+     "src": "images/ep20261223r694/wild_flowers_pl_96_851382364.jpg",
+     "caption": "FRAGMENTING STEPPE",
+     "sub": "Small Woodruff, 1857",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan",
+    "Mongolia"
+   ],
+   "highlight": [
+    "Kazakhstan",
+    "Mongolia",
+    "China",
+    "Iran",
+    "Afghanistan",
+    "Nepal",
+    "Bhutan",
+    "India",
+    "Kyrgyzstan",
+    "Tajikistan",
+    "Turkmenistan",
+    "Uzbekistan",
+    "Armenia",
+    "Azerbaijan"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "A FRAGMENTING RANGE",
+   "date": "2024",
+   "narration": "The manul is still officially Least Concern — but the fine print is ugly. It's poached. Its prey is wiped out by rodent-control programs. Mining and roads cut its habitat into fragments. Zoos stepped in early: captive breeding since the 1950s, and by 2018 about sixty zoos across Europe, Russia, North America and Japan were breeding them. The fluffball has a fan club.",
+   "shots": [
+    {
+     "cue": "poached",
+     "type": "info",
+     "kind": "compare",
+     "title": "THE THREATS",
+     "items": [
+      {
+       "label": "rodent control",
+       "value": "prey wiped out",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "mining & roads",
+       "value": "habitat cut up",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "1950s",
+     "type": "image",
+     "src": "images/ep20261223r694/adam_buck_98101_three_small.jpg",
+     "caption": "IN ZOOS SINCE 1950s",
+     "move": "in",
+     "sub": "Edinburgh Zoo"
+    },
+    {
+     "cue": "sixty",
+     "type": "info",
+     "kind": "bars",
+     "title": "ZOOS BREEDING MANULS",
+     "sub": "Europe, Russia, N. America, Japan",
+     "items": [
+      {
+       "label": "zoos worldwide",
+       "value": 60.0,
+       "color": "#d4a843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SO WHY ROUND EYES?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r694/kohi_baba.jpg",
+   "caption": "ROUND PUPILS",
+   "move": "out",
+   "sub": "Pallas's cat",
+   "date": "TODAY",
+   "narration": "So — why does this tiny cat have round pupils? Because it was never a typical small cat. It's the only species in its genus: a lone branch that split from its relatives about five to nine million years ago. Its round eyes put it beside pumas and cheetahs — cats built on a different plan. A small cat, wearing a much older design.",
+   "shots": [
+    {
+     "cue": "genus",
+     "type": "info",
+     "kind": "compare",
+     "title": "THE ANSWER",
+     "items": [
+      {
+       "label": "typical small cats",
+       "value": "one big family",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "manul",
+       "value": "its own genus",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "pumas",
+     "type": "info",
+     "kind": "compare",
+     "title": "ROUND-PUPIL CLUB",
+     "items": [
+      {
+       "label": "small cats",
+       "value": "almost none",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "puma, jaguarundi, cheetah, manul",
+       "value": "all round",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "design",
+     "type": "image",
+     "src": "images/ep20261223r694/oriental_dwarf_kingfisher_a.jpg",
+     "caption": "AN OLD DESIGN",
+     "move": "out",
+     "sub": "Otocolobus manul"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mongolia",
+    "Kazakhstan",
+    "China"
+   ],
+   "highlight": [
+    "Mongolia",
+    "Kazakhstan",
+    "China"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TONIGHT ON THE STEPPE",
+   "date": "TODAY",
+   "narration": "Every strange trait is a receipt from that journey: fur built for minus fifty, ears set low for ambush, round eyes from before the small-cat mold was set. And somewhere on a freezing steppe tonight, a manul is peeking over a rock — showing nothing but two round eyes.",
+   "shots": [
+    {
+     "cue": "ambush",
+     "type": "image",
+     "src": "images/ep20261223r694/black_bulbul_facts_01.jpg",
+     "caption": "EARS DOWN, EYES UP",
+     "move": "out",
+     "sub": "Rotterdam Zoo"
+    },
+    {
+     "cue": "tonight",
+     "type": "image",
+     "src": "images/ep20261223r694/black_bulbul_facts_02.jpg",
+     "caption": "FREEZING STEPPE",
+     "move": "out",
+     "sub": "Ukok Plateau, Altai"
+    },
+    {
+     "cue": "rock",
+     "type": "image",
+     "src": "images/ep20261223r694/kalij_pheasant_facts_02.jpg",
+     "caption": "TWO ROUND EYES",
+     "move": "out",
+     "sub": "Pallas's cat"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261223r694/kalij_pheasant_facts_01.jpg",
+   "caption": "WOULD YOU SPOT IT?",
+   "move": "out",
+   "sub": "Howletts, England",
+   "date": "TODAY",
+   "narration": "So here's my question for you: if a manul hunted in your neighbourhood, would you even spot it? Tell me in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Mongolia",
+      "Kazakhstan",
+      "China",
+      "Iran",
+      "Nepal",
+      "Bhutan"
+     ],
+     "highlight": [
+      "Mongolia",
+      "Kazakhstan",
+      "China",
+      "Iran",
+      "Afghanistan",
+      "Nepal",
+      "Bhutan",
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ONE CAT, TWO CONTINENTS' WORTH OF RANGE"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261223r694/kalij_pheasant_facts_04.jpg",
+     "caption": "THE MANUL",
+     "move": "out",
+     "sub": "Edinburgh Zoo"
+    }
+   ]
+  }
+ ]
+}
