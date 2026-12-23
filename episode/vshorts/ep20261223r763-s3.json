@@ -1,0 +1,36 @@
+{
+ "title": "THE SURFACE / SUPPORT TEAM",
+ "shortTitle": [
+  "THE SURFACE",
+  "SUPPORT TEAM"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261223r763/us_navy_061110_n_4205w_003_s.jpg",
+   "caption": "Support crew",
+   "sub": "Surface team",
+   "move": "in",
+   "narration": "A professional diving operation requires a strict surface support team.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261223r763/scale_drawing_underwater.jpg",
+   "caption": "Scale drawing",
+   "sub": "Dive plan",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "narration": "A diving supervisor and a stand-by diver must always be on site.",
+   "shots": []
+  }
+ ]
+}

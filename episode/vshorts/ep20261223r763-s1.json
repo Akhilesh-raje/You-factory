@@ -1,0 +1,41 @@
+{
+ "title": "THE CITY BUILT / ON A LAKE",
+ "shortTitle": [
+  "THE CITY BUILT",
+  "ON A LAKE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261223r763/tenochtitlan_tacubaya.jpg",
+   "caption": "Lakebed map",
+   "sub": "Mexico",
+   "move": "in",
+   "narration": "Mexico City was built directly on top of the historical lakebed of Lake Texcoco.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mexico"
+   ],
+   "highlight": [
+    "Mexico"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "MEXICO CITY",
+   "narration": "This creates constant drainage challenges beneath millions of people.",
+   "shots": [],
+   "bg": "images/ep20261223r763/bep_jones_scott_entering_cit.jpg"
+  }
+ ]
+}
