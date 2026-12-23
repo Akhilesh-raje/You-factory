@@ -1,13 +1,5 @@
 [
  {
-  "run": "50941148820",
-  "date": "2026-12-22 01:20",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "50943348855",
   "date": "2026-12-22 01:32",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The LLM failed to return a valid topic during the research step because of a temporary generation hiccup, resulting in zero Wikipedia material fetched for the selected topic.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51334386632",
+  "date": "2026-12-23 13:16",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The pipeline encountered temporary Wikimedia Commons search API busy errors (CirrusSearch rate limiting) and free LLM rate/quota hiccups, which caused text generation to fall short of the required length gate on initial attempts.",
   "action": "re-ran the factory once"
  }
 ]
