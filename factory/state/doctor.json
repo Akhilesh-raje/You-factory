@@ -1,13 +1,5 @@
 [
  {
-  "run": "50901857047",
-  "date": "2026-12-21 21:42",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The pipeline failed due to a combination of temporary upstream issues: Wikimedia Commons searches returned 'cirrussearch-too-busy-error' and free AI models experienced HTTP 503 and rate-limiting errors.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50902737876",
   "date": "2026-12-21 21:51",
   "step": "6 Upload to YouTube",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "quota",
   "summary": "All available free LLM models on OpenRouter hit their daily rate limits (HTTP 429), preventing the script from generating the episode text.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51256437429",
+  "date": "2026-12-23 05:38",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "All available free Gemini and OpenRouter LLM models have hit their rate limits and daily quotas, preventing the script from generating video topic ideas.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
