@@ -1,13 +1,5 @@
 [
  {
-  "run": "50926575213",
-  "date": "2026-12-21 23:44",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The episode-writing AI ran out of free usage: Google Gemini returned 429 quota-exceeded on every model (free daily limit used up) and the backup free models on OpenRouter were rate-limited upstream too, so write_episode.py crashed with 'All free LLMs failed'. This is not a code bug — reruns will keep failing the same way until the free daily quota resets or paid quota is added.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50926702809",
   "date": "2026-12-21 23:50",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue"
+ },
+ {
+  "run": "51278393833",
+  "date": "2026-12-23 07:58",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
  }
 ]
