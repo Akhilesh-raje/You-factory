@@ -1,13 +1,5 @@
 [
  {
-  "run": "50978812246",
-  "date": "2026-12-22 05:25",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "The factory burned through its free daily AI allowance: every live Gemini model returned 429 'quota exceeded' (the free-tier per-day limit), and the OpenRouter free backups were all rate-limited at the same moment, so there was no model left to pick a topic. It should recover on its own when the daily quota resets; separately, the fallback list contains dead weight worth cleaning up (two retired Gemini models 404, and the 'toolcall' model can never answer a plain prompt).",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50980075434",
   "date": "2026-12-22 05:35",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51418853998",
+  "date": "2026-12-23 19:44",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue"
  }
 ]
