@@ -1,0 +1,645 @@
+{
+ "title": "Samundar Ke Beech Ye Gol Tapu Kaise Bane? | Lakshadweep Ka Raaz",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/iss021_e_5116_view_of_laksha.jpg",
+   "caption": "Lakshadweep from space",
+   "sub": "Arabian Sea",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "अरब सागर के नीले पानी के बीचों-बीच कुछ ऐसे गोल टापू तैरते हैं जो ऊपर से देखने पर किसी जादुई रिंग जैसे लगते हैं। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—जहाँ इस भूगोल के पीछे का सच सुनकर आप हैरान रह जाएंगे।",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "map",
+     "focus": [
+      "India",
+      "Maldives"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAKSHADWEEP ARCHIPELAGO",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/bangaram_island_lakshadweep.jpg",
+   "caption": "Bangaram Island aerial view",
+   "sub": "Lakshadweep",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "हम बात कर रहे हैं लक्षद्वीप की। केरल के मालाबार कोस्ट से करीब 220 से 440 किलोमीटर दूर फैला यह एक archipelago है जिसमें कुल 36 छोटे द्वीप और atolls आते हैं। लेकिन सवाल यह है कि पानी के बीच ये परफेक्ट रिंग्स आखिर कैसे बनीं?",
+   "shots": [
+    {
+     "cue": "जिसमें",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/maldives_visibleearth_nasa.jpg",
+     "caption": "Atoll formations from space",
+     "sub": "Indian Ocean",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "पहाड़ों और समुद्र की कहानी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/minicoy123.jpg",
+   "caption": "Minicoy Island green shores",
+   "sub": "Lakshadweep",
+   "move": "in",
+   "date": "GEOLOGICAL TIME",
+   "narration": "कहानी शुरू होती है समुद्र के बहुत नीचे। लक्षद्वीप कोई साधारण ज़मीन का टुकड़ा नहीं है। यह एक बहुत बड़े पानी के अंदर छिपे हुए पहाड़ यानी Chagos-Lakshadweep Ridge का सबसे उत्तरी हिस्सा है।",
+   "shots": [
+    {
+     "cue": "समुद्र",
+     "type": "map",
+     "focus": [
+      "India",
+      "Maldives",
+      "Seychelles"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "UNDERSEA RIDGE",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/multy_color_corals_jpg.jpg",
+   "caption": "Vibrant coral reef ecosystem",
+   "sub": "Underwater",
+   "move": "out",
+   "date": "GEOLOGICAL TIME",
+   "narration": "लाखों साल पहले, यहाँ पानी के भीतर सक्रिय ज्वालामुखी हुआ करते थे। इन ज्वालामुखियों के चारों तरफ छोटे-छोटे समुद्री जीव पनपने लगे जिन्हें हम कोरल कहते हैं। और यहीं से असली खेल शुरू होता है।",
+   "shots": [
+    {
+     "cue": "ज्वालामुखी",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/coral_detail.jpg",
+     "caption": "Detailed view of coral structure",
+     "sub": "Reef",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "डार्विन का हैरान करने वाला मॉडल",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/on_the_structure_and_distrib.jpg",
+   "caption": "Darwin's coral reef monograph",
+   "sub": "1842",
+   "move": "in",
+   "date": "1842 CE",
+   "narration": "साल 1842 में, चार्ल्स डार्विन ने HMS Beagle की अपनी पाँच साल की लंबी यात्रा के बाद एक थ्योरी दी। उन्होंने कहा कि जब कोई ज्वालामुखी द्वीप धीरे-धीरे समुद्र में डूबने लगता है... तो उसके चारों तरफ बनी कोरल रिंग ऊपर की तरफ बढ़ती जाती है।",
+   "shots": [
+    {
+     "cue": "डार्विन",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/bora_bora_16542797633.jpg",
+     "caption": "Bora Bora ring formation",
+     "sub": "Pacific Ocean",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/tetiaroa_from_sky_jpg.jpg",
+   "caption": "Tetiaroa Atoll aerial view",
+   "sub": "French Polynesia",
+   "move": "out",
+   "date": "1842 CE",
+   "narration": "वक्त बीतता गया। ज्वालामुखी पूरी तरह पानी के नीचे गायब हो गया। लेकिन कोरल कभी रुके नहीं। वे सूरज की रोशनी तक पहुँचने के लिए लगातार ऊपर की तरफ उगते रहे।",
+   "shots": [
+    {
+     "cue": "पानी",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/pillarcoral.jpg",
+     "caption": "Pillar coral growing upward",
+     "sub": "Reef",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "लैगून और रिंग का रहस्य",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/nukuoro_iss013_e_28610.jpg",
+   "caption": "Nukuoro Atoll ring structure",
+   "sub": "Micronesia",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "नतीजा यह हुआ कि बीच की ज़मीन डूब गई और वहाँ एक शांत पानी का तालाब यानी lagoon बन गया। जिसके चारों तरफ सिर्फ कोरल रीफ की एक गोल रिंग बच गई।",
+   "shots": [
+    {
+     "cue": "lagoon",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/maamigili_island_raa_atoll.jpg",
+     "caption": "Maamigili Island atoll rim",
+     "sub": "Maldives",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/guriadhoo_2019_aerial_view_l.jpg",
+   "caption": "Guraidhoo aerial view",
+   "sub": "Kaafu Atoll",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "सोचिए ज़रा... ये जो खूबसूरत lagoons आप लक्षद्वीप में देखते हैं, वे किसी पुराने ज्वालामुखी का क्रेटर नहीं हैं! वे तो डूबे हुए पहाड़ के चारों तरफ उगे रीफ का बचा हुआ हिस्सा हैं।",
+   "shots": [
+    {
+     "cue": "क्रेटर",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/anemone_fish_lakshadweep.jpg",
+     "caption": "Marine life inside Lakshadweep lagoon",
+     "sub": "Lakshadweep",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "इंसान, इतिहास और बदलते द्वीप",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/india_tree.jpg",
+   "caption": "Swaying coconut palms at Agatti",
+   "sub": "Lakshadweep",
+   "move": "in",
+   "date": "2011 CENSUS",
+   "narration": "इन छोटे द्वीपों पर कुल क्षेत्रफल सिर्फ करीब 32 square kilometres है और आबादी 2011 की जनगणना के अनुसार 64,473 लोगों की है। यहाँ के लोग पीढ़ियों से नारियल के बागों और मछली पकड़ने के सहारे जीते आए हैं।",
+   "shots": [
+    {
+     "cue": "जनगणना",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/fishermen_at_kavarathi_laksh.jpg",
+     "caption": "Fishermen at Kavaratti beach",
+     "sub": "Lakshadweep",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/green_turtle_lakshadweep.jpg",
+   "caption": "Green turtle in clear waters",
+   "sub": "Lakshadweep",
+   "move": "out",
+   "date": "2011 CENSUS",
+   "narration": "लेकिन प्रकृति बदल भी रही है। रिपोर्ट्स बताती हैं कि Bangaram atoll के कुछ छोटे हिस्से जैसे Parali I द्वीप अब पानी में डूब चुके हैं और बाकी भी कटाव का सामना कर रहे हैं।",
+   "shots": [
+    {
+     "cue": "कटाव",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/lakshadweepisland.jpg",
+     "caption": "Uninhabited atoll islet",
+     "sub": "Lakshadweep",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "यात्रा का अंत",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/lakshadweep_banner.jpg",
+   "caption": "Lakshadweep scenic banner view",
+   "sub": "Lakshadweep",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "लाखों साल की कुदरती प्रक्रिया से बनी ये अंगूठियां आज भी अरब सागर के बीच शान से खड़ी हैं। क्या आपने कभी इन पानी के बीच बसे गोल टापुओं की यात्रा की है? नीचे कमेंट्स में जरूर बताइए। मैं हूँ मीरा, यह था Polo Hindi—सब्सक्राइब करें हर दिन एक नई कहानी के लिए, और मैं मिलूँगी आपसे अगले मैप पर!",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAKSHADWEEP",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "इतिहास के पन्नों और समंदर के रास्ते",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/bsnl_office_at_kalpeni_islan.jpg",
+   "caption": "Kalpeni Island structures",
+   "sub": "Lakshadweep",
+   "move": "out",
+   "date": "1500 BCE - 1900 CE",
+   "narration": "लेकिन इन गोल रीफ्स पर सिर्फ मछलियाँ ही नहीं रहीं। कैल्पेनी द्वीप की खुदाई से पता चलता है कि यहाँ कम से कम 1500 BCE से इंसानी बस्तियां थीं। बुद्ध के समय की जातक कथाओं में भी इनका जिक्र मिलता है।",
+   "shots": [
+    {
+     "cue": "बस्तियां",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/boats_at_kalpeni_island_img.jpg",
+     "caption": "Traditional boats at Kalpeni",
+     "sub": "Lakshadweep",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/admiralty_chart_no_827_vengu.jpg",
+   "caption": "Historical nautical chart",
+   "sub": "1877",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1500 BCE - 1900 CE",
+   "narration": "सोचिए ज़रा... प्राचीन काल में जब रोमन साम्राज्य और मिडल ईस्ट के बीच व्यापार होता था, तब ये द्वीप नौवहन के लिए एक अहम पड़ाव थे। तमिल संगम साहित्य में इन्हें चेरा राजवंश के अधीन बताया गया है।",
+   "shots": [
+    {
+     "cue": "व्यापार",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT TRADE ROUTE",
+     "era": 400,
+     "realm": "Gupta Empire",
+     "date": "400 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/iss002_e_7260_png.jpg",
+   "caption": "Minicoy Island from space",
+   "sub": "NASA 2001",
+   "move": "out",
+   "fit": "contain",
+   "date": "1500 BCE - 1900 CE",
+   "narration": "सातवीं शताब्दी में यहाँ इस्लाम का आगमन हुआ। कहा जाता है कि उबैदुल्लाह नाम के प्रचारक यहाँ आए थे जिनकी मजार आज भी अन्द्रोत द्वीप पर मौजूद है। सदियों तक यह कन्नार के अरक्कल राजाओं के प्रभाव में रहा।",
+   "shots": [
+    {
+     "cue": "इस्लाम",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/mv_amindivi_001_jpg.jpg",
+     "caption": "M.V. Amindivi ship",
+     "sub": "Port",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "आधुनिक भारत और समंदर की ताकत",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/agatti_airstrip.jpg",
+   "caption": "Agatti Aerodrome aerial view",
+   "sub": "Lakshadweep",
+   "move": "in",
+   "date": "1947 - TODAY",
+   "narration": "फिर साल 1799 में अंग्रेजों ने मैसूर के टीपू सुल्तान से अमीनदिवि द्वीपों को अपने कब्जे में ले लिया। आज़ादी के बाद 1956 में इन सभी बिखरे हुए द्वीपों को मिलाकर एक केंद्र शासित प्रदेश बनाया गया।",
+   "shots": [
+    {
+     "cue": "आज़ादी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "UNION TERRITORY 1956",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/south_tarawa_from_the_air.jpg",
+   "caption": "Narrow land strip formation",
+   "sub": "Atoll geography",
+   "move": "out",
+   "date": "1947 - TODAY",
+   "narration": "साल 1973 में इनका नाम आधिकारिक रूप से लक्षद्वीप रखा गया, जिसका संस्कृत और मलयालम में मतलब है एक लाख द्वीप। आज यहाँ की कुल आबादी करीब 64,000 है जो मुख्य रूप से जेसेरी और महल भाषाएँ बोलती है।",
+   "shots": [
+    {
+     "cue": "द्वीप।",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/maldives_small_island.jpg",
+     "caption": "Isolated coral islands",
+     "sub": "Indian Ocean",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/mvey0290.jpg",
+   "caption": "Portion of an atoll showing islets",
+   "sub": "Aerial view",
+   "move": "in",
+   "date": "1947 - TODAY",
+   "narration": "यहाँ का लगभग 96 प्रतिशत हिस्सा मुस्लिम आबादी का है। दिलचस्प बात यह है कि प्राचीन हिंदू सामाजिक व्यवस्था के अवशेष और मातृवंशीय परंपराएँ आज भी यहाँ के समाज में साफ़ दिखाई देती हैं।",
+   "shots": [
+    {
+     "cue": "परंपराएँ",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/blue_linckia_starfish_jpg.jpg",
+     "caption": "Blue starfish on coral reef",
+     "sub": "Underwater",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/waves_in_pacifica_1.jpg",
+   "caption": "Rough sea waves",
+   "sub": "Arabian Sea",
+   "move": "out",
+   "date": "1947 - TODAY",
+   "narration": "आज यह छोटा सा द्वीप समूह भारत के लिए रणनीतिक रूप से बेहद अहम है। अरब सागर के रास्ते पर होने के कारण यहाँ आधुनिक नौसेना बेस INS दीपप्रकाशक भी स्थापित किया गया है जो देश की समुद्री सीमाओं की रक्षा करता है।",
+   "shots": [
+    {
+     "cue": "सीमाओं",
+     "type": "map",
+     "focus": [
+      "India",
+      "Maldives"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAVAL DEFENSE ZONE",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/penrhyn_aerial_efs_1280.jpg",
+   "caption": "Penrhyn Atoll aerial view",
+   "sub": "Cook Islands",
+   "move": "in",
+   "date": "1947 - TODAY",
+   "narration": "तो अगली बार जब आप समंदर के बीच किसी परफेक्ट गोल रिंग को देखें, तो याद रखें कि वह सिर्फ एक द्वीप नहीं है... बल्कि लाखों साल पुरानी भूगर्भीय उठापटक और जीवित जीवों का एक ऐसा चमत्कार है जो आज भी पानी पर तैर रहा है। आपको लक्षद्वीप का कौन सा हिस्सा सबसे ज्यादा दिलचस्प लगा? नीचे कमेंट्स में जरूर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "चमत्कार",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAKSHADWEEP ATOLLS",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "समुद्र के नीचे पानी की फैक्ट्री",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/sterna_fuscata_jpg.jpg",
+   "caption": "Sooty terns on island",
+   "sub": "Lakshadweep",
+   "move": "out",
+   "date": "2005 CE",
+   "narration": "लेकिन इन खूबसूरत रिंग्स के बीच एक ऐसा आधुनिक चमत्कार छिपा है जो दुनिया में पहली बार यहीं हुआ। सोचिए, समंदर के खारे पानी से पीने का मीठा पानी कैसे बनता है?",
+   "shots": [
+    {
+     "cue": "चमत्कार",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/coral_reef_plos.jpg",
+     "caption": "Diverse coral reef ecosystems",
+     "sub": "Underwater",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/los_roques.jpg",
+   "caption": "Atoll aerial view screenshot",
+   "sub": "Karibiyan",
+   "move": "in",
+   "date": "2005 CE",
+   "narration": "साल 2005 में कावारत्ती में दुनिया का पहला लो-टेंपरेचर थर्मल डिसेलिनेशन प्लांट लगाया गया। यह प्लांट समंदर के गर्म ऊपरी पानी और 500 मीटर नीचे के ठंडे पानी के तापमान के फर्क से मीठा पानी तैयार करता है।",
+   "shots": [
+    {
+     "cue": "प्लांट",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KAVARATTI PLANT",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/fernando_noronha.jpg",
+   "caption": "Dois Irmaos island landscape",
+   "sub": "Atlantic",
+   "move": "out",
+   "date": "2005 CE",
+   "narration": "रोजाना करीब 1 लाख लीटर पीने का शुद्ध पानी इस तकनीक से निकाला जाता है। क्या आप जानते हैं कि बिना किसी भारी बारिश के इन दूरदराज के द्वीपों पर मीठे पानी की जरूरत कैसे पूरी होती होगी?",
+   "shots": [
+    {
+     "cue": "तकनीक",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/wake_island_air_jpg.jpg",
+     "caption": "Wake Island coastal view",
+     "sub": "Pacific",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "रिंग के भीतर का अदृश्य संसार",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/bep_chaetodon_falcula.jpg",
+   "caption": "Blackwedged butterflyfish",
+   "sub": "Coral Reef",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "इन गोल रिंग्स के अंदर का पानी बिल्कुल शांत और शीशे जैसा साफ होता है। इसके भीतर करीब 78 प्रकार के कोरल और 600 से ज्यादा प्रजातियों की मछलियां तैरती हैं।",
+   "shots": [
+    {
+     "cue": "मछलियां",
+     "type": "image",
+     "src": "images/bharat-ep20261223r691/black_coral.jpg",
+     "caption": "Black coral specimen",
+     "sub": "Deep Sea",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/20_grad_isotherme.jpg",
+   "caption": "Thermal water isotherms",
+   "sub": "Oceanography",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "यहाँ पाए जाने वाले कछुए और शार्प रीफ के इकोसिस्टम को जिंदा रखते हैं। पिट्टी द्वीप तो पक्षियों और सी टर्टल्स के लिए एक सुरक्षित अभयारण्य घोषित किया गया है जहाँ इंसान का दखल बहुत कम है।",
+   "shots": [
+    {
+     "cue": "अभयारण्य",
+     "type": "map",
+     "focus": [
+      "India",
+      "Maldives"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PITTI BIRD SANCTUARY",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r691/bikini_atoll_nuclear_test_si.jpg",
+   "caption": "Atoll aerial landscape",
+   "sub": "Pacific",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "तो अरब सागर की ये नीली अंगूठियां सिर्फ नक्शे पर दिखने वाले गोल धब्बे नहीं हैं। ये पानी के नीचे सुलगते ज्वालामुखियों और जीवित जीवों का एक ऐसा अमर संगम हैं जो सदियों से समुद्र की छाती पर तैर रहा है। लक्षद्वीप की इन अनोखी रिंग्स के बारे में आपका क्या सोचना है? नीचे कमेंट्स में जरूर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "संगम",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAKSHADWEEP ATOLLS",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  }
+ ]
+}
