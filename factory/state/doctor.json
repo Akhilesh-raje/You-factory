@@ -1,13 +1,5 @@
 [
  {
-  "run": "50953410324",
-  "date": "2026-12-22 02:38",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "50954788208",
   "date": "2026-12-22 02:46",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "All configured free Gemini and OpenRouter models have hit their rate limits or quota thresholds, causing topic generation to fail.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51371281509",
+  "date": "2026-12-23 15:55",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The Google Drive upload and archival step failed due to a temporary network hiccup or API timeout while connecting to Google Drive services.",
+  "action": "re-ran the factory once"
  }
 ]
