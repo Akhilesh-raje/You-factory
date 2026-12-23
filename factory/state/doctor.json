@@ -1,13 +1,5 @@
 [
  {
-  "run": "50930770119",
-  "date": "2026-12-22 00:09",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "All free Gemini and OpenRouter LLM providers returned rate-limit or quota exceeded errors (HTTP 429) while attempting to write the episode after Wikimedia search blocks occurred.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "50932183876",
   "date": "2026-12-22 00:23",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "needs_user",
   "summary": "Both the YouTube upload and Google Drive archive steps failed, which indicates that the shared Google OAuth refresh token has expired or been revoked.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "51299972181",
+  "date": "2026-12-23 10:07",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The script failed to reach the minimum word count because the AI models hit their rate limits (HTTP 429) during the content expansion attempts.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
