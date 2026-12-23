@@ -1,13 +1,5 @@
 [
  {
-  "run": "50899849498",
-  "date": "2026-12-21 21:25",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step and subsequent archive script failed due to an intermittent network timeout or temporary API connectivity glitch when contacting Google services.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50902615700",
   "date": "2026-12-21 21:37",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube channel has hit its daily upload limit, causing the API to return an uploadLimitExceeded error for both the main video and its shorts.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51238925732",
+  "date": "2026-12-23 04:45",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "Wikimedia Commons API encountered intermittent service overload ('cirrussearch-too-busy-error') while fetching background research assets, and the LLM generation attempts temporarily failed to produce valid Shorts outputs before succeeding on later attempts, but the step failed overall due to rate limits or transient search timeouts.",
+  "action": "re-ran the factory once"
  }
 ]
