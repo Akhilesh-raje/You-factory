@@ -792,9 +792,9 @@
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  },
  {
-  "run": "51257989702",
-  "date": "2026-12-23 05:55",
-  "step": "2 Research, write, fact-check, quality gate",
+  "run": "51257642954",
+  "date": "2026-12-23 05:59",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
