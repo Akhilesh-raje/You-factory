@@ -1,13 +1,5 @@
 [
  {
-  "run": "50861665849",
-  "date": "2026-12-21 18:42",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow run failed because of temporary Wikimedia Commons API timeouts ('cirrussearch-too-busy-error') and transient LLM errors during script execution.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "50899254534",
   "date": "2026-12-21 21:21",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "All configured free Gemini and OpenRouter LLMs have hit their rate limits or quota caps, causing the script to fail when attempting to fall back.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51235958690",
+  "date": "2026-12-23 03:37",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "Wikimedia Commons' search service was temporarily overloaded and returned a 'too busy' error instead of normal results. The script crashed because it assumed every response would contain results, but retrying the run should succeed.",
+  "action": "re-ran the factory once"
  }
 ]
