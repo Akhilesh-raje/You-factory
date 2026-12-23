@@ -1,0 +1,883 @@
+{
+ "title": "Paani Par Baste Hain Ye Log: Kahan Hai Wo SHAHAR?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/islas_flotantes_de_los_uros.jpg",
+   "caption": "Uros islands",
+   "sub": "Lake Titicaca",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Sochiye, aap ek aise gaon mein hain jiska zameen se koi rishtha hi nahi hai! Main hoon Meera, aur Polo Hindi par aaj hum baat karenge ek aisi duniya ki jo paani par tairti hai...",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Bolivia"
+     ],
+     "highlight": [
+      "Peru"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAKE TITICACA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/south_america_laea_relief_lo.jpg",
+   "caption": "Andes map",
+   "sub": "South America",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "South America ke Andes mountains mein, karib 3,812 meter ki unchai par, ek aisi jheel hai jahan poora gaon paani par tairta hai.",
+   "shots": [
+    {
+     "cue": "unchai",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/lake_titicaca_road_to_bolivi.jpg",
+     "caption": "Lake Titicaca",
+     "sub": "Andes",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KYUN BANE YE ISLANDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/uros_floating_islands_puno_p.jpg",
+   "caption": "Islands from air",
+   "sub": "Puno, Peru",
+   "move": "in",
+   "date": "PRE-COLUMBIAN",
+   "narration": "Lekin in logo ne zameen chhod kar paani par basera kyun banaya? Asal mein, ye sab ek khatarnak shuruaat ki wajah se tha...",
+   "shots": [
+    {
+     "cue": "khatarnak",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/urso_man_pulling_boat.jpg",
+     "caption": "Reed boat",
+     "sub": "Uros",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/amerindian_man_with_his_reed.jpg",
+   "caption": "Uru man",
+   "sub": "Titicaca",
+   "move": "out",
+   "date": "PRE-COLUMBIAN",
+   "narration": "Sadiyon pehle, Uros logo ke paas zameen par rehne ki jagah nahi bachi thi kyunki dushman qabile unhein pareshan karte the.",
+   "shots": [
+    {
+     "cue": "dushman",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/isla_de_sol_lago_titicaca_3.jpg",
+     "caption": "Traditional boat",
+     "sub": "Titicaca",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/iles_flottantes_titicaca_pix.jpg",
+   "caption": "Harvesting reeds",
+   "sub": "Lake Titicaca",
+   "move": "in",
+   "date": "PRE-COLUMBIAN",
+   "narration": "Toh unhone ek aisa rasta chuna jo koi soch bhi nahi sakta tha. Unhone jheel ke paani par khud apne islands banana shuru kar diye!",
+   "shots": [
+    {
+     "cue": "islands",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/island_chief_explaining_the.jpg",
+     "caption": "Island structure",
+     "sub": "Uros",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "REED KA KAMAAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/bird_on_the_uros_islands_339.jpg",
+   "caption": "Totora reeds",
+   "sub": "Titicaca",
+   "move": "out",
+   "date": "TRADITION",
+   "narration": "In islands ko banane ke liye istemaal hota hai ek khaas paudha—totora reed. Ye jheel ke kinare ugta hai.",
+   "shots": [
+    {
+     "cue": "khaas",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/iles_flottantes_titicaca_pix.jpg",
+     "caption": "Cutting reeds",
+     "sub": "Peru",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/island_chief_explaining_the.jpg",
+   "caption": "Roots layer",
+   "sub": "Uros",
+   "move": "in",
+   "date": "TRADITION",
+   "narration": "Iska jo mota root base hota hai, jise khili kehte hain, use kaat kar aapas mein rassi se bandh diya jata hai.",
+   "shots": [
+    {
+     "cue": "khili",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/cat_on_uros_islands_peru.jpg",
+     "caption": "Island ground",
+     "sub": "Uros",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/uros3.jpg",
+   "caption": "Uros view",
+   "sub": "Islands",
+   "move": "out",
+   "date": "TRADITION",
+   "narration": "Is par fir totora reeds ki kai partein lagayi jaati hain. Par ruko... kya ye zameen hamesha chalti hai?",
+   "shots": [
+    {
+     "cue": "partein",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/islas_flotantes_de_los_uros.jpg",
+     "caption": "Floating view",
+     "sub": "Titicaca",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "HAR 25 SAAL MEIN DOOBTA GAON",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/indigenous_woman_of_peru_tra.jpg",
+   "caption": "Traditional cooking",
+   "sub": "Uros",
+   "move": "in",
+   "fit": "contain",
+   "date": "LIFE CYCLE",
+   "narration": "Bilkul nahi! Niche ki partein dheere-dheere paani mein sadne lagti hain. Har do ya teen mahine mein nayi reeds upar jodni padti hain.",
+   "shots": [
+    {
+     "cue": "sadne",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/urso_man_pulling_boat.jpg",
+     "caption": "Maintenance",
+     "sub": "Uros",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/vista_de_puno_y_el_titicaca.jpg",
+   "caption": "Puno view",
+   "sub": "Titicaca",
+   "move": "out",
+   "date": "LIFE CYCLE",
+   "narration": "Aur ek island ki umar bas lagbhag 25 saal hoti hai. Jab wo poori tarah doobne lagta hai, toh log naya island bana kar wahan shift ho jaate hain!",
+   "shots": [
+    {
+     "cue": "umar",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/uros_floating_islands_puno_p.jpg",
+     "caption": "Islands aerial",
+     "sub": "Peru",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AISI ZINDAGI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/a_child_from_the_uros_island.jpg",
+   "caption": "Child on island",
+   "sub": "Uros",
+   "move": "in",
+   "date": "MODERN LIFE",
+   "narration": "Aaj ke samay mein, ye log sirf purane tareeqon par hi nahi jeete. Inke paas solar panels bhi hain, aur chote radios bhi!",
+   "shots": [
+    {
+     "cue": "solar",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/cat_on_uros_islands_peru.jpg",
+     "caption": "Cat on island",
+     "sub": "Uros",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/indigenous_woman_of_peru_sho.jpg",
+   "caption": "Textiles",
+   "sub": "Peru",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN LIFE",
+   "narration": "Tourism inka sabse bada sahara ban gaya hai. Duniya bhar se log is tairte hue gaon ko dekhne aate hain.",
+   "shots": [
+    {
+     "cue": "tairte",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/indigenous_man_of_peru_showi.jpg",
+     "caption": "Handicrafts",
+     "sub": "Uros",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/intikawan_amantani.jpg",
+   "caption": "Uros closing view",
+   "move": "in",
+   "sub": "Lake Titicaca",
+   "date": "MODERN LIFE",
+   "narration": "Toh agli baar jab aap kisi aaramdeh zameen par chalein, toh yaad rakhiyega—duniya mein kuch log aise bhi hain jo paani par apna ghar basa kar jeete hain. Main hoon Meera, Polo Hindi par. Is video ke baare mein aapka kya sochna hai, mujhe comments mein zaroor bataiye!",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Bolivia"
+     ],
+     "highlight": [
+      "Peru",
+      "Bolivia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "JHEEL KE AJIB JANWAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/lake_titicaca_frog_1_jpg.jpg",
+   "caption": "Titicaca water frog",
+   "sub": "Lake Titicaca",
+   "move": "out",
+   "date": "ECOLOGY",
+   "narration": "Lekin ruko... kya aap jante hain ki is tairti hui duniya mein sirf insaan hi nahi, balki bade ajib janwar bhi rehte hain?",
+   "shots": [
+    {
+     "cue": "janwar",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/puna_ibis.jpg",
+     "caption": "Puna ibis",
+     "sub": "Titicaca",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/criadero_de_peces_en_el_lago.jpg",
+   "caption": "Fish farming",
+   "sub": "Titicaca",
+   "move": "in",
+   "date": "ECOLOGY",
+   "narration": "Yahan paani ke andar aisi machliyan milti hain jo duniya mein aur kahin nahi payi jaati hain!",
+   "shots": [
+    {
+     "cue": "machliyan",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/lake_titicaca_esa22522896.jpg",
+     "caption": "Sentinel-2 view",
+     "sub": "Space view",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/tethered_cormorant_domestica.jpg",
+   "caption": "Tethered cormorant",
+   "sub": "Uros islands",
+   "move": "out",
+   "fit": "contain",
+   "date": "ECOLOGY",
+   "narration": "Aur in logo ne birds ko bhi palne ka ek alag hi tareeqa nikal rakha hai. Ye cormorant birds ke pairon mein wool baandh kar unse machli pakadwate hain!",
+   "shots": [
+    {
+     "cue": "wool",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/bird_on_the_uros_islands_339.jpg",
+     "caption": "Andean coot",
+     "sub": "Titicaca",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SADIYON PURANA ITIHAS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "INCA EMPIRE",
+   "era": 1530,
+   "realm": "Inca Empire",
+   "date": "HISTORY",
+   "narration": "Inke baare mein ek aur hairaan karne wali baat hai. Sadiyon pehle Inka Empire ne inhein tax dene par majboor kiya tha.",
+   "shots": [
+    {
+     "cue": "tax",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/isla_de_sol_lago_titicaca_3.jpg",
+     "caption": "Isla del Sol",
+     "sub": "Titicaca",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/indigenous_woman_from_peru_k.jpg",
+   "caption": "Knitting woman",
+   "sub": "Taquile",
+   "move": "right",
+   "fit": "contain",
+   "date": "HISTORY",
+   "narration": "Aur inki apni bhasha bhi thi, jise Uru language kehte the. Lekin d dheere aapas ki shadiyon aur Aymara logo ke sath trade ki wajah se ye apni bhasha bhool gaye.",
+   "shots": [
+    {
+     "cue": "bhasha",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/indigenous_woman_of_peru_sho.jpg",
+     "caption": "Textile art",
+     "sub": "Peru",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/intikawan_amantani.jpg",
+   "caption": "Amantani island",
+   "sub": "Titicaca",
+   "move": "left",
+   "date": "HISTORY",
+   "narration": "Aaj inmein se zyadatar log Aymara ya Spanish bolte hain, par inki pehchan aaj bhi wahi hai—Lupihaques yaani 'Sooraj ke Bete'.",
+   "shots": [
+    {
+     "cue": "pehchan",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/taquile_island.jpg",
+     "caption": "Taquile island",
+     "sub": "Peru",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "STEAMSHIPS KA SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/ss_yavari_in_puno_2002.jpg",
+   "caption": "SS Yavari",
+   "sub": "Puno bay",
+   "move": "right",
+   "date": "TRANSPORT",
+   "narration": "Kya aapko pata hai ki itni unchai par bade-bade steamships bhi chalaye gaye the?",
+   "shots": [
+    {
+     "cue": "steamships",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/puerto_de_copacabana.jpg",
+     "caption": "Boats docked",
+     "sub": "Bolivia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SHIP PARTS",
+   "date": "TRANSPORT",
+   "narration": "Britain mein in ships ko banaya gaya, fir unke tukde kar ke train se jheel tak laya gaya aur wahan dubara joda gaya!",
+   "shots": [
+    {
+     "cue": "tukde",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/vista_de_puno_y_el_titicaca.jpg",
+     "caption": "Puno lake view",
+     "sub": "Peru",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KUDRAT KA KHATRA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/lake_titicaca_road_to_bolivi.jpg",
+   "caption": "Road to Bolivia",
+   "sub": "Titicaca",
+   "move": "right",
+   "date": "ENVIRONMENT",
+   "narration": "Lekin aaj is khoobsurat jheel ke samne ek bahut bada khatra khada ho gaya hai.",
+   "shots": [
+    {
+     "cue": "khatra",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/lake_titicaca_esa22522896.jpg",
+     "caption": "Water level view",
+     "sub": "Space view",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/alpaca_y_la_isla_challeca.jpg",
+   "caption": "Llama on island",
+   "sub": "Isla del Sol",
+   "move": "left",
+   "date": "ENVIRONMENT",
+   "narration": "Glaciers ke pighalne aur barish kam hone ki wajah se, saalo se jheel ka paani lagataar kam ho raha hai.",
+   "shots": [
+    {
+     "cue": "saalo",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/isla_de_la_luna_from_isla_de.jpg",
+     "caption": "Isla de la Luna",
+     "sub": "Bolivia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAWAL AUR JAWAB",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/walden_pond_massachusetts_on.jpg",
+   "caption": "Aerial Uros",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Titicaca",
+   "date": "CONCLUSION",
+   "narration": "Toh sawal ye hai ki kya ye tairta hua samaj aane wale samay mein is badlav ko jhel payega?",
+   "shots": [
+    {
+     "cue": "aane",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/amerindian_man_using_a_stone.jpg",
+     "caption": "Floating islands",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Peru"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/copacabana_bolivia_at_sunset.jpg",
+   "caption": "Stone mortar",
+   "move": "in",
+   "sub": "Titicaca",
+   "date": "CONCLUSION",
+   "narration": "Hamein comments mein batayein ki agar aapko mauka mile, toh kya aap is tairte hue gaon mein ek raat bitana chahenge?",
+   "shots": [
+    {
+     "cue": "tairte",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/a_child_from_the_uros_island.jpg",
+     "caption": "Child on Uros",
+     "sub": "Peru",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Peru",
+    "Bolivia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI",
+   "date": "CONCLUSION",
+   "narration": "Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "story",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/criadero_de_peces_en_el_lago.jpg",
+     "caption": "Uros final view",
+     "move": "out",
+     "sub": "Lake Titicaca"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TOTORA REED KA JADOO",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/isla_de_la_luna_from_isla_de.jpg",
+   "caption": "Reeds in water",
+   "move": "out",
+   "sub": "Titicaca",
+   "date": "TRADITION",
+   "narration": "In tairte hue islands ke bare mein ek aur hairaan karne wali baat hai. Yahan ke log sirf ghar banane ke liye hi nahi, balki apni sehat aur bimariyon ke liye bhi poori tarah se totora reeds par nirbhar hain!",
+   "shots": [
+    {
+     "cue": "sehat",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/indigenous_woman_of_peru_tra.jpg",
+     "caption": "Traditional use",
+     "sub": "Uros",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/puna_ibis.jpg",
+   "caption": "Harvesting reeds",
+   "move": "out",
+   "sub": "Uros",
+   "date": "TRADITION",
+   "narration": "Jab koi reed ko paani se khinchta hai, toh uska safed nicha hissa khane ke kaam aata hai. Isse iodine milti hai jo goitre jaisi bimariyon se bachati hai!",
+   "shots": [
+    {
+     "cue": "iodine",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/uros3.jpg",
+     "caption": "Reed island",
+     "move": "out",
+     "sub": "Uros"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/amerindian_man_with_his_reed.jpg",
+   "caption": "Reed user",
+   "sub": "Titicaca",
+   "move": "left",
+   "date": "TRADITION",
+   "narration": "Yahan tak ki agar kisi ke dard hota hai, toh wo isi reed ko apne jism par lapet lete hain. Garmi ke dino mein ise mathe par rakhne se thandak milti hai.",
+   "shots": [
+    {
+     "cue": "dard",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/taquile_island.jpg",
+     "caption": "Reed bundle",
+     "move": "out",
+     "sub": "Uros"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANDES KE PAVITRA TAPU",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/south_america_laea_relief_lo.jpg",
+   "caption": "Isla del Sol",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Bolivia",
+   "date": "ANCIENT MYTHS",
+   "narration": "Lekin Lake Titicaca keval Uros logo tak hi seemit nahi hai. Is jheel ke beech mein kuch aise tapu hain jo sadiyon se dharam aur rahasya ka kendra rahe hain.",
+   "shots": [
+    {
+     "cue": "tapu",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/lake_titicaca_frog_1_jpg.jpg",
+     "caption": "Isla de la Luna",
+     "move": "out",
+     "sub": "Bolivia"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Bolivia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "INCA SHRINE",
+   "era": 1530,
+   "realm": "Inca Empire",
+   "date": "ANCIENT MYTHS",
+   "narration": "Inka dharam ke anusaar, inke bhagwan—Sun god—ka janm isi Isla del Sol par hua tha. Yahan aaj bhi 180 se zyada purane khandar maujud hain.",
+   "shots": [
+    {
+     "cue": "yahan",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/alpaca_y_la_isla_challeca.jpg",
+     "caption": "Sacred island",
+     "sub": "Isla del Sol",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/copacabana_bolivia_at_sunset.jpg",
+   "caption": "Copacabana sunset",
+   "sub": "Bolivia",
+   "move": "right",
+   "date": "ANCIENT MYTHS",
+   "narration": "Aur paas hi hai Isla de la Luna, jahan maana jata tha ki chandrama ka uday hua tha. In pashchim ke pahado mein sadiyon purana itihas chhipa hai.",
+   "shots": [
+    {
+     "cue": "chandrama",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/puerto_de_copacabana.jpg",
+     "caption": "Boats docked",
+     "sub": "Bolivia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TAQUILE KE BUNAKAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/tethered_cormorant_domestica.jpg",
+   "caption": "Taquile Island",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Peru",
+   "date": "CULTURE",
+   "narration": "Jheel ke ek aur bade tapu par baste hain Taquile log. Inke niyam aur sanskriti itni alag hain ki dharohar ban chuke hain.",
+   "shots": [
+    {
+     "cue": "taquile",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/ss_yavari_in_puno_2002.jpg",
+     "caption": "Amantani island",
+     "move": "out",
+     "sub": "Titicaca"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/indigenous_woman_from_peru_k.jpg",
+   "caption": "Knitting art",
+   "sub": "Taquile",
+   "move": "right",
+   "fit": "contain",
+   "date": "CULTURE",
+   "narration": "Yahan ki ek sabse hairatangez baat ye hai ki kapdo ki knitting sirf mard karte hain, aur wo bhi aath saal ki umar se shuru ho jate hain!",
+   "shots": [
+    {
+     "cue": "knitting",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/walden_pond_massachusetts_on.jpg",
+     "caption": "Textiles",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Peru"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/indigenous_man_of_peru_showi.jpg",
+   "caption": "Local crafts",
+   "sub": "Peru",
+   "move": "left",
+   "date": "CULTURE",
+   "narration": "Aur aurtein sirf yarn banati aur weaving karti hain. Inka samaj ek niyam par chalta hai—chori mat karo, jhooth mat bolo, aalsi mat bano.",
+   "shots": [
+    {
+     "cue": "niyam",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/amerindian_man_using_a_stone.jpg",
+     "caption": "Stone tool",
+     "sub": "Titicaca",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PANI PAR JINE KA ASLI RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/intikawan_amantani.jpg",
+   "caption": "Uros archipelago",
+   "move": "left",
+   "sub": "Lake Titicaca",
+   "date": "CONCLUSION",
+   "narration": "Toh asal mein, Lake Titicaca ke ye tairte hue log sirf ek purani parampara ko nahi bacha rahe, balki prakriti ke sath jeene ka ek naya rasta dikha rahe hain.",
+   "shots": [
+    {
+     "cue": "parampara",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/iles_flottantes_titicaca_pix.jpg",
+     "caption": "Aerial view",
+     "move": "left",
+     "sub": "Peru"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261223r766/criadero_de_peces_en_el_lago.jpg",
+   "caption": "Lake space view",
+   "move": "left",
+   "sub": "Titicaca",
+   "date": "CONCLUSION",
+   "narration": "Sankat chahe jitne bhi bade hon, chahe paani kam ho ya purani bhasha kho gayi ho, inki pehchan aaj bhi 'Sooraj ke Bete' ke roop mein zinda hai.",
+   "shots": [
+    {
+     "cue": "gayi",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/isla_de_la_luna_from_isla_de.jpg",
+     "caption": "Child on island",
+     "move": "left",
+     "sub": "Uros"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Peru",
+    "Bolivia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI",
+   "date": "CONCLUSION",
+   "narration": "Hamein comments mein batayein, kya aapko lagta hai ki aane wale samay mein aisi anokhi jwalamukhi ya jheel sanskriti bachegi? Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "subscribe",
+     "type": "image",
+     "src": "images/bharat-ep20261223r766/puna_ibis.jpg",
+     "caption": "Final Uros shot",
+     "move": "left",
+     "sub": "Lake Titicaca"
+    }
+   ]
+  }
+ ]
+}

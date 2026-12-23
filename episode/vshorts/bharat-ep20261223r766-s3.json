@@ -1,0 +1,51 @@
+{
+ "title": "DUSHMANON SE / BACHNE KA RASTA",
+ "shortTitle": [
+  "DUSHMANON SE",
+  "BACHNE KA RASTA"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261223r766/amerindian_man_with_his_reed.jpg",
+   "caption": "Uru man",
+   "sub": "Titicaca",
+   "move": "in",
+   "narration": "Uros logo ne zameen chhod kar paani par basera kyun banaya tha?",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261223r766/urso_man_pulling_boat.jpg",
+   "caption": "Reed boat",
+   "sub": "Uros",
+   "move": "left",
+   "narration": "Sadiyon pehle dushman qabilon se bachne ke liye unhone ye tairte hue ghar banaye the.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LAKE TITICACA",
+   "narration": "Inhe zaroorat padne par gehre paani mein khiska bhi liya jata tha!",
+   "shots": [],
+   "bg": "images/bharat-ep20261223r766/vista_de_puno_y_el_titicaca.jpg"
+  }
+ ]
+}
