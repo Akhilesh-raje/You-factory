@@ -1,13 +1,5 @@
 [
  {
-  "run": "51262194429",
-  "date": "2026-12-23 06:24",
-  "step": "6 Upload to YouTube",
-  "kind": "bug",
-  "summary": "The YouTube upload script failed because one of the generated short video titles contains an unescaped or malformed quote string (\"THE UMBRELLA CANOPY\" - \"YT_TITLE\": #shorts), causing bash command substitution or parsing errors.",
-  "action": "couldn't produce a safe fix (All free LLMs failed:\n  gemini/gemini-flash-lite-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-lite-latest:generateContent: b'{\\n  \"error\": {\\n    \"code\": 4); opened an issue"
- },
- {
   "run": "51263929467",
   "date": "2026-12-23 06:39",
   "step": "2 Research, write, fact-check, quality gate",
@@ -794,6 +786,14 @@
  {
   "run": "51518342142",
   "date": "2026-12-24 05:48",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51508599126",
+  "date": "2026-12-24 05:55",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
