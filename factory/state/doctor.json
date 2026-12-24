@@ -1,13 +1,5 @@
 [
  {
-  "run": "51384940926",
-  "date": "2026-12-23 16:55",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "All available free Gemini and OpenRouter LLM providers hit rate limits and quota restrictions (HTTP 429 and 404 errors), preventing the topic finding step from generating video ideas.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51386167187",
   "date": "2026-12-23 17:01",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The automated run failed because all available free LLM models and OpenRouter providers hit their daily rate limits (HTTP 429) while attempting to rewrite and expand the episode script.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51616260491",
+  "date": "2026-12-24 15:50",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The Google Drive API archive and prune script experienced a temporary network timeout or connection glitch while uploading the episode assets.",
+  "action": "re-ran the factory once"
  }
 ]
