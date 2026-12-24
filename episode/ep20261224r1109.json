@@ -1,0 +1,1160 @@
+{
+ "title": "Why Does This Town Thrive in the Middle of Nowhere?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/sahara_satellite_hires.jpg",
+   "caption": "Sahara from space",
+   "sub": "Sahara Desert",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Picture the most punishing, dry expanse on Earth. I'm Maya, welcome to Polo—and this town honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "punishing",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya",
+      "Niger"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTHERN CHAD"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/faya_largeau_airport1.jpg",
+   "caption": "Faya-Largeau Airport",
+   "sub": "Chad",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Right here in the hyperarid heart of the Sahara sits Faya-Largeau. It is the largest city in northern Chad.",
+   "shots": [
+    {
+     "cue": "heart",
+     "type": "image",
+     "src": "images/ep20261224r1109/algeria_sahara_desert_photo.jpg",
+     "caption": "Sahara Desert expanse",
+     "sub": "North Africa",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "UNFORGIVING HEAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/sunset_in_sahara.jpg",
+   "caption": "Sahara sunset",
+   "sub": "North Africa",
+   "move": "in",
+   "date": "CLIMATE",
+   "narration": "By all logic, nobody should live here. From April through September, Faya-Largeau sees average peak heat regularly exceeding 39 degrees Celsius.",
+   "shots": [
+    {
+     "cue": "logic",
+     "type": "info",
+     "kind": "compare",
+     "title": "Temperature extremes",
+     "items": [
+      {
+       "label": "June peak",
+       "value": "42.1 °C",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Coolest months",
+       "value": "26.4 °C",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/libya_5101_fozzigiaren_arch.jpg",
+   "caption": "Arid stone arch",
+   "sub": "Sahara",
+   "move": "out",
+   "date": "CLIMATE",
+   "narration": "June reaches a maximum of about 42.1 °C. And the rain? Annual precipitation averages about 11.7 millimetres.",
+   "shots": [
+    {
+     "cue": "rain",
+     "type": "image",
+     "src": "images/ep20261224r1109/ghardaia01.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN WATER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/libya_5391_ubari_lakes_luca.jpg",
+   "caption": "Ubari oasis lakes",
+   "sub": "Sahara",
+   "move": "in",
+   "date": "OASIS",
+   "narration": "Some years bring zero rainfall at all. Yet sunshine pours down for about 3,800 hours every single year.",
+   "shots": [
+    {
+     "cue": "sunshine",
+     "type": "image",
+     "src": "images/ep20261224r1109/special_air_service_in_north.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/saharan_topographic_elements.jpg",
+   "caption": "Sahara topographic elements",
+   "sub": "Regional Map",
+   "move": "out",
+   "date": "OASIS",
+   "narration": "So how does a bustling settlement survive? Beneath the baking surface lies a considerable underground water supply.",
+   "shots": [
+    {
+     "cue": "underground",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BORKOU REGION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "COLONIAL RENAME",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/scramble_for_africa_1880_191.jpg",
+   "caption": "Scramble for Africa map",
+   "sub": "Historical Map",
+   "move": "in",
+   "old": true,
+   "date": "20TH CENTURY",
+   "narration": "Water powers agriculture and natron mining here. But the town's history holds a few sharp twists.",
+   "shots": [
+    {
+     "cue": "agriculture",
+     "type": "image",
+     "src": "images/ep20261224r1109/map_of_colonial_africa.jpg",
+     "caption": "Colonial Africa map",
+     "sub": "1894",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/faya_largeau_airport1.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "out",
+   "date": "20TH CENTURY",
+   "narration": "Originally called just Faya, the French renamed it Largeau after a colonel named Victor Emmanuel Largeau.",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "THE TOYOTA WAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/east_african_colonial_figure.jpg",
+   "caption": "Historical military figure",
+   "sub": "Archival",
+   "move": "right",
+   "fit": "contain",
+   "date": "1980S",
+   "narration": "When Chad gained independence, the city took its current dual name. But peace didn't last long.",
+   "shots": [
+    {
+     "cue": "independence",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya"
+     ],
+     "highlight": [
+      "Chad",
+      "Libya"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AOUZOU STRIP"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/niger_toubou_people_at_koul.jpg",
+   "caption": "Toubou men in the region",
+   "sub": "Chad",
+   "move": "left",
+   "date": "1980S",
+   "narration": "Libyan forces took control of the settlement during their 1975 annexation of the Aouzou area. It was retaken by Hissène Habré's forces in 1980, recaptured by Libya in 1983, and retreated in 1987 during the Toyota War.",
+   "shots": [
+    {
+     "cue": "toyota",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FAYA-LARGEAU"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SURVIVING THE SAHARA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/village_telly_in_mali.jpg",
+   "caption": "Faya-Largeau airfield",
+   "move": "in",
+   "sub": "Chad",
+   "date": "TODAY",
+   "narration": "Today, flights land on its paved military runway in the middle of nowhere. An improbable outpost thriving against the entire Sahara.",
+   "shots": [
+    {
+     "cue": "outpost",
+     "type": "image",
+     "src": "images/ep20261224r1109/vegetation_africa.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/sahara_real_color.jpg",
+   "caption": "Sahara desert view",
+   "sub": "Space view",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "What other impossible places should we map next? I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "Chad"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE VOLCANO AND THE DEPRESSION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/saharan_topographic_elements.jpg",
+   "caption": "Sahara topographic elements",
+   "sub": "Regional Map",
+   "move": "right",
+   "date": "GEOGRAPHY",
+   "narration": "Zoom out from Faya-Largeau, and the Borkou region reveals even wilder extremes hiding in plain sight.",
+   "shots": [
+    {
+     "cue": "wilder",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BORKOU PROVINCE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/emi_koussi_inner_crater.jpg",
+   "caption": "Inner crater of Emi Koussi",
+   "sub": "Tibesti, Chad",
+   "move": "left",
+   "date": "GEOGRAPHY",
+   "narration": "To the north rise the Tibesti Mountains, holding Chad's absolute highest point at Emi Koussi.",
+   "shots": [
+    {
+     "cue": "tibesti",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya",
+      "Niger"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EMI KOUSSI"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/libya_5101_fozzigiaren_arch.jpg",
+   "caption": "Arid stone landscape",
+   "sub": "Sahara Desert",
+   "move": "right",
+   "date": "GEOGRAPHY",
+   "narration": "This massive shield volcano looms over the desert like a silent giant guarding the border.",
+   "shots": [
+    {
+     "cue": "shield",
+     "type": "image",
+     "src": "images/ep20261224r1109/mathendous_giraffes.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/algeria_sahara_desert_photo.jpg",
+   "caption": "Desert expanse from drone",
+   "sub": "North Africa",
+   "move": "left",
+   "date": "GEOGRAPHY",
+   "narration": "Look south-central, and you will find the Bodéle Depression, another stark puzzle piece in this endless sand sea.",
+   "shots": [
+    {
+     "cue": "another",
+     "type": "map",
+     "focus": [
+      "Chad"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BODÉLÉ DEPRESSION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NOMADS OF THE SAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/niger_toubou_people_at_koul.jpg",
+   "caption": "Toubou men in the region",
+   "sub": "Chad",
+   "move": "right",
+   "date": "DEMOGRAPHICS",
+   "narration": "Who actually calls this unforgiving territory home? Let us look at the official census numbers.",
+   "shots": [
+    {
+     "cue": "territory",
+     "type": "image",
+     "src": "images/ep20261224r1109/vue_de_taghit.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/haratin_women_of_telouet_sou.jpg",
+   "caption": "Local cultural performance",
+   "sub": "North Africa",
+   "move": "left",
+   "date": "DEMOGRAPHICS",
+   "narration": "Spanning a massive territory, the local population hit 97,251 residents according to the 2009 figures.",
+   "shots": [
+    {
+     "cue": "region",
+     "type": "info",
+     "kind": "compare",
+     "title": "Household structure",
+     "items": [
+      {
+       "label": "Rural size",
+       "value": "6.00 people",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Urban size",
+       "value": "5.80 people",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/tuarick_in_a_shirt_of_leathe.jpg",
+   "caption": "Historical traveler portrait",
+   "sub": "Sahara",
+   "move": "right",
+   "old": true,
+   "date": "DEMOGRAPHICS",
+   "narration": "Thousands still live a nomadic life, wandering the dunes with camels just like their ancestors did centuries ago.",
+   "shots": [
+    {
+     "cue": "nomadic",
+     "type": "image",
+     "src": "images/ep20261224r1109/bestias11_jpg.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/east_african_colonial_figure.jpg",
+   "caption": "Historical portrait",
+   "sub": "Archival",
+   "move": "left",
+   "fit": "contain",
+   "date": "DEMOGRAPHICS",
+   "narration": "The dominant ethnic groups here are the Dazaga and Tedaga, shaping a resilient culture against impossible odds.",
+   "shots": [
+    {
+     "cue": "dazaga",
+     "type": "image",
+     "src": "images/ep20261224r1109/abandoned_stairway_kolmansko.jpg",
+     "caption": "Faya-Largeau airfield",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Chad"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/sahara_satellite_hires.jpg",
+   "caption": "Sahara from space",
+   "sub": "Satellite View",
+   "move": "right",
+   "date": "DEMOGRAPHICS",
+   "narration": "Faya-Largeau remains the ultimate desert oasis, a bustling city built over seemingly nothing in the heart of the Sahara.",
+   "shots": [
+    {
+     "cue": "oasis",
+     "type": "map",
+     "focus": [
+      "Chad"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FAYA-LARGEAU"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/sahara_real_color.jpg",
+   "caption": "Sahara desert true color",
+   "sub": "Space View",
+   "move": "left",
+   "date": "DEMOGRAPHICS",
+   "narration": "Average maximum temperatures in Faya-Largeau reach a maximum of about 42.1 °C in June. Let us know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Chad"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANCIENT CARAVAN ROUTES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/modern_travel_a_record_of_ex.jpg",
+   "caption": "Early desert travel",
+   "sub": "Sahara Archives",
+   "move": "right",
+   "date": "HISTORY",
+   "narration": "Long before trucks and military planes arrived, Faya-Largeau was a vital lifeline across a deadly sea of sand.",
+   "shots": [
+    {
+     "cue": "lifeline",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya",
+      "Egypt"
+     ],
+     "highlight": [
+      "Chad",
+      "Libya"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CARAVAN ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/tafilet_the_narrative_of_a_j.jpg",
+   "caption": "Narrative of exploration",
+   "sub": "Historical Record",
+   "move": "left",
+   "old": true,
+   "date": "HISTORY",
+   "narration": "A historic caravan route stretched from Barca and the Kufra oasis right through Borku down toward Lake Chad.",
+   "shots": [
+    {
+     "cue": "kufra",
+     "type": "image",
+     "src": "images/ep20261224r1109/645_of_exploration_du_sahara.jpg",
+     "caption": "Exploration du Sahara",
+     "sub": "Archival Map",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/journal_pone_0076514_g004.jpg",
+   "caption": "Remote desert arch",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Sahara Dunes",
+   "date": "HISTORY",
+   "narration": "Merchants traded salt, dates, and goods across hundreds of miles of hyperarid wasteland where a single wrong turn meant certain death.",
+   "shots": [
+    {
+     "cue": "hyperarid",
+     "type": "image",
+     "src": "images/ep20261224r1109/abandonded_house_in_kolmansk.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/exploration_du_sahara_ann_es.jpg",
+   "caption": "Exploration du Sahara Est",
+   "sub": "Historical Document",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "HISTORY",
+   "narration": "The country long remained entirely unknown to European explorers, protected by the sheer brutality of the surrounding desert climate.",
+   "shots": [
+    {
+     "cue": "protected",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya",
+      "Niger"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BORKU REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/641_of_exploration_du_sahara.jpg",
+   "caption": "Touareg du Nord",
+   "sub": "19th Century",
+   "move": "right",
+   "fit": "contain",
+   "date": "HISTORY",
+   "narration": "Back in 1871, Gustav Nachtigal visited and later published helpful details about the local people and area.",
+   "shots": [
+    {
+     "cue": "gave",
+     "type": "image",
+     "src": "images/ep20261224r1109/isaac_israels_transport_of_c.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/experimenting_colonial_afric.jpg",
+   "caption": "Cultural fashion and dress",
+   "sub": "North Africa",
+   "move": "left",
+   "fit": "contain",
+   "date": "HISTORY",
+   "narration": "He detailed how the northern valleys were inhabited by settled populations of Gourans, known locally as the Daza.",
+   "shots": [
+    {
+     "cue": "gourans",
+     "type": "image",
+     "src": "images/ep20261224r1109/tuarick_in_a_shirt_of_leathe.jpg",
+     "caption": "Tuarick of Aghades",
+     "sub": "Historical Portrait",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/map_of_colonial_africa.jpg",
+   "caption": "Map of Colonial Africa",
+   "sub": "1894 Archive",
+   "move": "right",
+   "old": true,
+   "date": "HISTORY",
+   "narration": "But controlling this strategic oasis point always meant controlling the entire northern gateway to Central Africa.",
+   "shots": [
+    {
+     "cue": "gateway",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya"
+     ],
+     "highlight": [
+      "Chad",
+      "Libya"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTHERN GATEWAY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/scramble_for_africa_1880_191.jpg",
+   "caption": "Scramble for Africa",
+   "sub": "Historical Comparison",
+   "move": "left",
+   "old": true,
+   "date": "HISTORY",
+   "narration": "By 1899, an agreement with Great Britain assigned Borku to the French sphere of influence, setting up decades of bitter conflict.",
+   "shots": [
+    {
+     "cue": "agreement",
+     "type": "image",
+     "src": "images/ep20261224r1109/scarlet_tip_butterfly_coloti.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/b_tar_kapstaden_redigerad.jpg",
+   "caption": "Historical Sudanese figure",
+   "move": "in",
+   "sub": "Archival",
+   "date": "HISTORY",
+   "narration": "Before the French arrived, the region was governed by the Senussi, who placed armed garrisons in every major center of population.",
+   "shots": [
+    {
+     "cue": "senussi",
+     "type": "map",
+     "focus": [
+      "Chad"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SENUSSI GARRISONS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/special_air_service_in_north.jpg",
+   "caption": "Historical desert patrol",
+   "sub": "Archival",
+   "move": "left",
+   "date": "HISTORY",
+   "narration": "From these remote desert forts, daring raids were launched against advancing French colonial territory further to the south.",
+   "shots": [
+    {
+     "cue": "raids",
+     "type": "image",
+     "src": "images/ep20261224r1109/esquisse_du_sahara_alg_rien.jpg",
+     "caption": "Sahara exploration route",
+     "sub": "1907 Map",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/carte_du_sahara_septentriona.jpg",
+   "caption": "Sahara septentrional map",
+   "sub": "1886 Edition",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "HISTORY",
+   "narration": "In 1907, a French military column from Kanem pushed north, captured the main Senussi station at Am Galakka, and then withdrew.",
+   "shots": [
+    {
+     "cue": "column",
+     "type": "image",
+     "src": "images/ep20261224r1109/namib_desert_namibia_aster.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/cape_town_za_wale_street_202.jpg",
+   "caption": "Sahara desert drone view",
+   "move": "in",
+   "sub": "North Africa",
+   "date": "HISTORY",
+   "narration": "A landscape defined by isolation, where empires clashed over a town built entirely on underground water.",
+   "shots": [
+    {
+     "cue": "isolation",
+     "type": "map",
+     "focus": [
+      "Chad"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FAYA-LARGEAU"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/wild_desert_between_oranjemo.jpg",
+   "caption": "Sahara desert from space",
+   "move": "in",
+   "sub": "Satellite View",
+   "date": "HISTORY",
+   "narration": "How did ancient traders navigate thousands of miles of empty dunes without modern GPS? That is a story for another map.",
+   "shots": [
+    {
+     "cue": "without",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SAHARA DEPTHS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/mathendous_giraffes.jpg",
+   "caption": "Giraffe rock engraving",
+   "sub": "Libyan Desert",
+   "move": "left",
+   "old": true,
+   "date": "HISTORY",
+   "narration": "We are heading deeper into the world's most extreme geography next. But first, let us look at the ancient wildlife carved in stone.",
+   "shots": [
+    {
+     "cue": "wildlife",
+     "type": "image",
+     "src": "images/ep20261224r1109/journal_pone_0076514_g004.jpg",
+     "caption": "Holocene climate and vegetation",
+     "sub": "Historical Study",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/vegetation_africa.jpg",
+   "caption": "Main biomes in Africa",
+   "sub": "Hand-drawn Map",
+   "move": "right",
+   "date": "HISTORY",
+   "narration": "Thousands of years ago, this punishing desert was actually a lush savanna teeming with life.",
+   "shots": [
+    {
+     "cue": "savanna",
+     "type": "image",
+     "src": "images/ep20261224r1109/tunisian_soldiers_lead_deser.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/sunset_in_sahara.jpg",
+   "caption": "Sahara sunset",
+   "sub": "North Africa",
+   "move": "left",
+   "date": "HISTORY",
+   "narration": "Earth's axial precession changes the North African monsoon in a twenty-thousand-year cycle, swinging between desert and grassland.",
+   "shots": [
+    {
+     "cue": "precession",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Niger"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MONSOON CYCLE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/ghardaia01.jpg",
+   "caption": "Mathendous rock art",
+   "move": "out",
+   "sub": "Sahara",
+   "date": "HISTORY",
+   "narration": "That is why you find ancient giraffe engravings in the middle of sun-baked rocks today.",
+   "shots": [
+    {
+     "cue": "engravings",
+     "type": "image",
+     "src": "images/ep20261224r1109/libya_5391_ubari_lakes_luca.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/village_telly_in_mali.jpg",
+   "caption": "Faya-Largeau airfield",
+   "move": "out",
+   "sub": "Chad",
+   "date": "HISTORY",
+   "narration": "Faya-Largeau sits right on the edge of these dramatic planetary shifts, defying the harshest climate on Earth.",
+   "shots": [
+    {
+     "cue": "shifts",
+     "type": "map",
+     "focus": [
+      "Chad"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FAYA-LARGEAU"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/emi_koussi_inner_crater.jpg",
+   "caption": "Sahara true color view",
+   "move": "out",
+   "sub": "Space View",
+   "date": "HISTORY",
+   "narration": "What secrets are buried under the other great deserts of the world? Drop your guesses in the comments.",
+   "shots": [
+    {
+     "cue": "world",
+     "type": "map",
+     "focus": [
+      "Chad"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ULTIMATE OASIS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/vue_de_taghit.jpg",
+   "caption": "Sahara desert from space",
+   "move": "out",
+   "sub": "Satellite View",
+   "date": "CONCLUSION",
+   "narration": "So why does Faya-Largeau exist at all in the absolute void of northern Chad? The answer is pure geology.",
+   "shots": [
+    {
+     "cue": "geology",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BORKOU BASIN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/bestias11_jpg.jpg",
+   "caption": "Ubari oasis lake system",
+   "move": "out",
+   "sub": "Sahara Desert",
+   "date": "CONCLUSION",
+   "narration": "Vast underground aquifers tapped by ancient wells allow agriculture to flourish where annual rainfall barely reaches twelve millimeters.",
+   "shots": [
+    {
+     "cue": "aquifers",
+     "type": "image",
+     "src": "images/ep20261224r1109/abandoned_stairway_kolmansko.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/abandonded_house_in_kolmansk.jpg",
+   "caption": "Sahara desert expanse",
+   "move": "out",
+   "sub": "North Africa",
+   "date": "CONCLUSION",
+   "narration": "It is a Point Nemo of African deserts—a bustling city built over nothing, powered entirely by hidden subterranean water.",
+   "shots": [
+    {
+     "cue": "subterranean",
+     "type": "map",
+     "focus": [
+      "Chad"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POINT NEMO OF DESERTS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/haratin_women_of_telouet_sou.jpg",
+   "caption": "Toubou men with camels",
+   "move": "out",
+   "sub": "Chad",
+   "date": "CONCLUSION",
+   "narration": "Over ninety-seven thousand people live across this stark province, keeping nomadic traditions alive beneath thirty-eight degree heat.",
+   "shots": [
+    {
+     "cue": "province",
+     "type": "image",
+     "src": "images/ep20261224r1109/isaac_israels_transport_of_c.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/scarlet_tip_butterfly_coloti.jpg",
+   "caption": "Historical military figure",
+   "move": "out",
+   "sub": "Archival",
+   "date": "CONCLUSION",
+   "narration": "From French colonial renaming to Toyota War skirmishes, this remote outpost has witnessed some of the Sahara's wildest history.",
+   "shots": [
+    {
+     "cue": "skirmishes",
+     "type": "map",
+     "focus": [
+      "Chad",
+      "Libya"
+     ],
+     "highlight": [
+      "Chad",
+      "Libya"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AOUZOU STRIP"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/modern_travel_a_record_of_ex.jpg",
+   "caption": "Sahara desert sunset",
+   "move": "out",
+   "sub": "North Africa",
+   "date": "CONCLUSION",
+   "narration": "Would you survive a week in the sunniest, driest town on the planet where June peaks at over forty-two degrees?",
+   "shots": [
+    {
+     "cue": "survive",
+     "type": "image",
+     "src": "images/ep20261224r1109/tafilet_the_narrative_of_a_j.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1109/experimenting_colonial_afric.jpg",
+   "caption": "Sahara desert true color",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Space View",
+   "date": "CONCLUSION",
+   "narration": "Let us know your survival strategy in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "strategy",
+     "type": "map",
+     "focus": [
+      "Chad"
+     ],
+     "highlight": [
+      "Chad"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  }
+ ]
+}

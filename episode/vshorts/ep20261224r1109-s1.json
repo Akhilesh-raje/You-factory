@@ -1,0 +1,33 @@
+{
+ "title": "NO RAIN FOR YEARS / SAHARA'S HIDDEN CITY",
+ "shortTitle": [
+  "NO RAIN FOR YEARS",
+  "SAHARA'S HIDDEN CITY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261224r1109/libya_5101_fozzigiaren_arch.jpg",
+   "caption": "Arid Sahara",
+   "sub": "Chad",
+   "move": "in",
+   "narration": "Faya-Largeau averages an annual precipitation of about 11.7 millimetres, and some years have no rainfall at all.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "11 mm",
+   "label": "Annual Rain",
+   "narration": "Yet this city of northern Chad thrives because of a massive hidden underground water supply.",
+   "shots": [],
+   "bg": "images/ep20261224r1109/esquisse_du_sahara_alg_rien.jpg"
+  }
+ ]
+}

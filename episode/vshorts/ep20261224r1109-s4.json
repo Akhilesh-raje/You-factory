@@ -1,0 +1,42 @@
+{
+ "title": "NAMED AFTER A / THE FRENCH RENAME",
+ "shortTitle": [
+  "NAMED AFTER A",
+  "THE FRENCH RENAME"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261224r1109/scramble_for_africa_1880_191.jpg",
+   "caption": "Colonial map",
+   "sub": "Africa",
+   "move": "in",
+   "old": true,
+   "narration": "Originally called simply Faya, the settlement was renamed Largeau after French Colonel Victor Emmanuel Largeau.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Chad"
+   ],
+   "highlight": [
+    "Chad"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "FAYA-LARGEAU",
+   "narration": "Upon Chadian independence, it combined both names to become Faya-Largeau.",
+   "shots": [],
+   "bg": "images/ep20261224r1109/esquisse_du_sahara_alg_rien.jpg"
+  }
+ ]
+}
