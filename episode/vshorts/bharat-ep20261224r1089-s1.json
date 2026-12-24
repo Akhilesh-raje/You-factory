@@ -1,0 +1,54 @@
+{
+ "title": "SAMUNDAR PAAR JUNG / CHOLA NAVY IN SUMATRA",
+ "shortTitle": [
+  "SAMUNDAR PAAR JUNG",
+  "CHOLA NAVY IN SUMATRA"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261224r1089/taman_purbakala_kerajaan_sri.jpg",
+   "caption": "Srivijaya Museum",
+   "sub": "Palembang",
+   "move": "in",
+   "narration": "1023 CE mein Rajendra Chola ki vishal sena ne ships par savaar ho kar Sumatra ke Srivijaya kingdom par attack kiya tha.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Indonesia",
+    "Malaysia"
+   ],
+   "highlight": [
+    "Indonesia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SUMATRA CAMPAIGN",
+   "era": 1000,
+   "realm": "Chola Empire",
+   "date": "1000 CE",
+   "narration": "Unhone Malaiyur, Pannai aur northern Sumatra ko apne kabze mein le liya.",
+   "shots": [],
+   "bg": "images/bharat-ep20261224r1089/carte_des_royaumes_de_siam_t.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261224r1089/032_avadana_level_1_ship_and.jpg",
+   "caption": "Ancient ships",
+   "sub": "South India",
+   "move": "out",
+   "narration": "Yeh history ka sabse bada overseas naval campaign tha.",
+   "shots": []
+  }
+ ]
+}
