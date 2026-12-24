@@ -793,10 +793,10 @@
  },
  {
   "run": "51648108842",
-  "date": "2026-12-24 19:08",
+  "date": "2026-12-24 19:09",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload or Google Drive archival step encountered a temporary network or API rate limit hiccup, which typically succeeds on a workflow retry.",
+  "summary": "The YouTube upload step failed due to a temporary network or API connection timeout during the upload process.",
   "action": "re-ran the factory once"
  }
 ]
