@@ -1,13 +1,5 @@
 [
  {
-  "run": "51416977729",
-  "date": "2026-12-23 19:35",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51418965277",
   "date": "2026-12-23 19:44",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload or subsequent archive step experienced a temporary network failure or timeout during execution.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51649947941",
+  "date": "2026-12-24 19:45",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The workflow failed because it hit daily rate limits and quota restrictions on both the primary Gemini API and the backup free OpenRouter models.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
