@@ -1,13 +1,5 @@
 [
  {
-  "run": "51362192987",
-  "date": "2026-12-23 15:34",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow failed because of temporary API availability issues, including HTTP 503 errors and rate limits from free LLM providers, combined with Wikimedia Commons search timeouts during research.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51370064677",
   "date": "2026-12-23 15:44",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "quota",
   "summary": "The automated run failed because all available free LLM models on OpenRouter hit their daily rate limits (HTTP 429), and the primary Gemini model generated malformed JSON responses repeatedly after exhausting available quotas.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51581272199",
+  "date": "2026-12-24 12:17",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube upload failed during the execution, likely due to hitting the daily YouTube Data API upload quota limit.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
