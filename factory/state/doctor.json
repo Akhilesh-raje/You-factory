@@ -1,13 +1,5 @@
 [
  {
-  "run": "51374723883",
-  "date": "2026-12-23 16:11",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube channel has reached its daily limit for the number of video uploads allowed. This is a rolling 24-hour restriction imposed by YouTube on the account.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51372423859",
   "date": "2026-12-23 16:21",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step or the subsequent Google Drive archival script failed due to a temporary network or infrastructure hiccup.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51603056454",
+  "date": "2026-12-24 14:31",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube Data API daily upload quota has likely been exceeded, as evidenced by multiple manifest files generated on the same day without corresponding upload confirmation files.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
