@@ -1,13 +1,5 @@
 [
  {
-  "run": "51389695955",
-  "date": "2026-12-23 17:56",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51398910286",
   "date": "2026-12-23 18:06",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The workflow step failed because the primary Gemini LLM experienced temporary 503 service unavailable errors and Wikimedia Commons searches failed due to high traffic, causing subsequent retries to exhaust free tier rate limits.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51628935899",
+  "date": "2026-12-24 17:36",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "All available free Gemini and OpenRouter LLM models exceeded their rate limits and daily quotas during the research and writing step.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
