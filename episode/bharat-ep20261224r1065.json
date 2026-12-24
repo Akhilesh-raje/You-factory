@@ -1,0 +1,773 @@
+{
+ "title": "Kashmir Ka Ye Bridge Eiffel Tower Se Bhi UNCHA Kaise Bana?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/aerial_view_of_chenab_bridge.jpg",
+   "caption": "दुनिया का सबसे ऊँचा रेल ब्रिज",
+   "sub": "Jammu and Kashmir",
+   "move": "in",
+   "date": "2025",
+   "narration": "इमेजिन कीजिए एक ऐसा स्ट्रक्चर जो पेरिस के एफिल टावर से भी 35 मीटर ऊँचा हो। और अब सोचिए कि ये किसी शहर के बीच नहीं, बल्कि हिमालय की एक ऐसी गहरी खाई के ऊपर बना है जहाँ नीचे चेनाब नदी बहती है।",
+   "shots": [
+    {
+     "cue": "टावर",
+     "type": "info",
+     "kind": "compare",
+     "title": "Height Comparison",
+     "items": [
+      {
+       "label": "Eiffel Tower",
+       "value": "324 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Chenab Bridge",
+       "value": "359 m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/view_of_kauri_side_chenab_br.jpg",
+   "caption": "नदी से 359 मीटर ऊपर",
+   "sub": "Reasi District",
+   "move": "out",
+   "fit": "contain",
+   "date": "2025",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—और ये ब्रिज सच में दिमाग घुमा देने वाला है। इसकी ऊँचाई नदी के तल से करीब 359 मीटर है, जो इसे दुनिया का सबसे ऊँचा रेल ब्रिज बनाती है।",
+   "shots": [
+    {
+     "cue": "दुनिया",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan",
+      "China"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHENAB BRIDGE LOCATION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/aerial_view_of_kauri_side_ch.jpg",
+   "caption": "मुश्किल रास्तों के बीच निर्माण",
+   "sub": "2016",
+   "move": "in",
+   "date": "2025",
+   "narration": "लेकिन इसे बनाना सिर्फ रिकॉर्ड तोड़ने के लिए नहीं था, ये कश्मीर की एक बहुत पुरानी मुश्किल का हल था। पर क्या आप जानते हैं कि इस प्रोजेक्ट की नींव आज से 40 साल पहले ही रख दी गई थी?",
+   "shots": [
+    {
+     "cue": "नींव",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/india_railways1909a.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EK PURANA SAPNA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "JAMMU TO SRINAGAR ROUTE",
+   "date": "1970S-1980S",
+   "narration": "1970 के दशक के आखिर में भारत सरकार ने एक सपना देखा—कश्मीर को रेल के जरिए पूरे देश से जोड़ना। सर्दियों में भारी बर्फबारी की वजह से जम्मू-श्रीनगर हाईवे अक्सर बंद हो जाता है, जिससे घाटी का संपर्क कट जाता था।",
+   "shots": [
+    {
+     "cue": "हाईवे",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/map_of_the_northern_part_of.jpg",
+     "caption": "पुराने रेल मैप",
+     "sub": "Northern India",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/india_railways1909a.jpg",
+   "caption": "भारत का पुराना रेल नेटवर्क",
+   "sub": "1909",
+   "move": "in",
+   "date": "1970S-1980S",
+   "narration": "इस कनेक्टिविटी के लिए 1983 में जम्मू-बारामूला रेलवे प्रोजेक्ट की नींव रखी गई। लेकिन असली चुनौती थी पीर पंजाल की पहाड़ियां और चेनाब नदी की वो गहरी खाई, जिसे पार करना किसी बुरे सपने जैसा था।",
+   "shots": [
+    {
+     "cue": "खाई",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/view_of_bakkal_side_chenab_b.jpg",
+     "caption": "चेनाब नदी का गहरा गॉर्ज",
+     "sub": "Bakkal Side",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/map_of_the_punjab_panjab_reg.jpg",
+   "caption": "पहाड़ी इलाकों का नक्शा",
+   "sub": "Historical Map",
+   "move": "out",
+   "old": true,
+   "date": "1970S-1980S",
+   "narration": "फंड्स की कमी और मुश्किल भूगोल की वजह से काम शुरू होने में सालों लग गए। जब 1990 के दशक में सर्वे हुआ, तो पता चला कि ब्रिज ऐसी जगह बनाना है जहाँ खतरा हर कदम पर था।",
+   "shots": [
+    {
+     "cue": "खतरा",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/delhi_railway_station.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KHATRON KE BEECH ENGINEERING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Design Challenges",
+   "sub": "Extreme Conditions",
+   "items": [
+    {
+     "label": "Wind Speed",
+     "value": 266.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Earthquake",
+     "value": 8.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2003-2017",
+   "narration": "इंजीनियर्स के सामने तीन बड़े दुश्मन थे—पहला, ये इलाका सीस्मिक ज़ोन 5 में आता है, यानी यहाँ भूकंप आने का सबसे ज़्यादा खतरा है। दूसरा, यहाँ 266 किलोमीटर प्रति घंटा की रफ़्तार से हवाएं चलती हैं।",
+   "shots": [
+    {
+     "cue": "हवाएं",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/aerial_view_at_construction.jpg",
+     "caption": "ऊँचाई पर काम करते वर्कर्स",
+     "sub": "Construction Phase",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/covers_to_map_of_the_norther.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "2003-2017",
+   "narration": "और तीसरा, ये एक सेंसिटिव ज़ोन है, इसलिए ब्रिज को ब्लास्ट-प्रूफ बनाना ज़रूरी था। डीआरडीओ ने मदद की इसे करीब 40 टन टीएनटी के धमाके को झेलने लायक बनाने में।",
+   "shots": [
+    {
+     "cue": "ब्लास्ट",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/aerial_view_of_kauri_side_ch.jpg",
+     "caption": "मजबूत नींव की तैयारी",
+     "sub": "Kauri Side",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/delhi_railway_station.jpg",
+   "caption": "भारतीय रेलवे का विस्तार",
+   "sub": "Delhi Station",
+   "move": "in",
+   "date": "2003-2017",
+   "narration": "कोंकण रेलवे ने इसकी कमान संभाली और फिनलैंड से लेकर ऑस्ट्रिया तक के टॉप डिजाइनर्स को बुलाया गया। लेकिन 2008 में एक बार काम रोक दिया गया क्योंकि ब्रिज की सुरक्षा और स्थिरता को लेकर कुछ बड़े सवाल खड़े हो गए थे।",
+   "shots": [
+    {
+     "cue": "सवाल",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/punjab_region_2.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LOHA AUR JIGAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/aerial_view_at_construction.jpg",
+   "caption": "स्टील का विशाल ढांचा",
+   "sub": "Working at height",
+   "move": "out",
+   "date": "2017-2022",
+   "narration": "डिजाइन में बदलाव के बाद 2010 में काम फिर शुरू हुआ, लेकिन असली तेज़ी 2017 में आई। इस ब्रिज को बनाने के लिए करीब 28,660 टन स्टील का इस्तेमाल किया गया है, जो सीधे सेल यानी स्टील अथॉरिटी ऑफ इंडिया से आया था।",
+   "shots": [
+    {
+     "cue": "स्टील",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/map_of_british_punjab_showin.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/aerial_view_of_chenab_bridge.jpg",
+   "caption": "84 किलोमीटर लंबे बोल्ट्स",
+   "sub": "Arch Construction",
+   "move": "in",
+   "date": "2017-2022",
+   "narration": "हवा में झूलते इस आर्किटेक्चर को जोड़ने के लिए करीब 84 किलोमीटर लंबे बोल्ट्स और केबल्स का इस्तेमाल हुआ। सोचिए, इतनी ऊँचाई पर एक-एक बोल्ट को सही जगह फिट करना कितना मुश्किल रहा होगा!",
+   "shots": [
+    {
+     "cue": "मुश्किल",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/mapchart_map_of_punjab_regio.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/view_of_kauri_side_chenab_br.jpg",
+   "caption": "आर्क का काम पूरा",
+   "sub": "April 2021",
+   "move": "out",
+   "fit": "contain",
+   "date": "2017-2022",
+   "narration": "इंजीनियर्स ने सेल्फ-कॉम्पैक्टिंग कंक्रीट का इस्तेमाल किया जिसे स्टील के बॉक्सों में भरा गया। नवंबर 2017 तक बेस सपोर्ट तैयार हुए और अप्रैल 2021 में वो ऐतिहासिक पल आया जब ब्रिज का मुख्य आर्क पूरा हुआ।",
+   "shots": [
+    {
+     "cue": "आर्क",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/punjabi_gurmukhi_and_shahmuk.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KASHMIR KI NAYI LIFELINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/2024_modern_district_wise_di.jpg",
+   "caption": "पटरियां बिछाने का काम",
+   "move": "in",
+   "fit": "contain",
+   "sub": "2023-2024",
+   "date": "2024-2025",
+   "narration": "अगस्त 2022 में ब्रिज पूरी तरह तैयार हो गया। इसके बाद रेल की पटरियां बिछाने का काम शुरू हुआ। जून 2024 में जब पहली बार इस पर ट्रायल रन हुआ, तो ये सिर्फ एक ट्रेन नहीं थी, बल्कि करोड़ों भारतीयों का सपना था।",
+   "shots": [
+    {
+     "cue": "ट्रायल",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/view_of_bakkal_side_chenab_b.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KATRA TO SRINAGAR RAIL LINK",
+   "date": "2024-2025",
+   "narration": "6 जून 2025 को प्रधानमंत्री नरेंद्र मोदी ने इस ब्रिज का उद्घाटन किया। अब कटरा और श्रीनगर के बीच ट्रेनें दौड़ रही हैं, जो 100 किलोमीटर प्रति घंटा की रफ़्तार से इस ब्रिज को पार करती हैं।",
+   "shots": [
+    {
+     "cue": "रफ़्तार",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/covers_to_map_of_the_norther.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/map_of_the_northern_part_of.jpg",
+   "caption": "120 साल की उम्र",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Engineering Marvel",
+   "date": "2024-2025",
+   "narration": "इस ब्रिज की उम्र करीब 120 साल तय की गई है। इसके लिए एक खास तरह का पेंट इस्तेमाल किया गया है जो 15 साल तक जंग नहीं लगने देगा। ये ब्रिज सिर्फ एक रास्ता नहीं, बल्कि भारत की इंजीनियरिंग ताकत का सबूत है।",
+   "shots": [
+    {
+     "cue": "पेंट",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/punjab_region_2.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/map_of_the_punjab_panjab_reg.jpg",
+   "caption": "कश्मीर का नया भविष्य",
+   "move": "out",
+   "sub": "Sign-off",
+   "date": "2024-2025",
+   "narration": "तो क्या आपको लगता है कि इस ब्रिज के बनने के बाद कश्मीर में टूरिज्म और बिजनेस का नया दौर शुरू होगा? कमेंट्स में बताइए। मैं हूँ मीरा, ये था Polo Hindi—सब्सक्राइब कीजिए हर दिन एक नई कहानी के लिए, और मिलते हैं अगले मैप पर!",
+   "shots": [
+    {
+     "cue": "मैप",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUBSCRIBE FOR MORE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PAHADON KE BEECH KA NETWORK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/map_of_british_punjab_showin.jpg",
+   "caption": "दिल्ली रेलवे स्टेशन",
+   "move": "out",
+   "sub": "Historic Red Stone Building",
+   "date": "1859-2025",
+   "narration": "उत्तर भारत में रेल का इतिहास बहुत पुराना है। इसकी शुरुआत 3 मार्च 1859 को इलाहाबाद और कानपुर के बीच हुई थी। लेकिन पहाड़ों तक पहुँचना हमेशा से एक बड़ी चुनौती रहा है। नॉर्दर्न रेलवे का ये सफर दिल्ली के लाल पत्थर वाले स्टेशन से शुरू होकर आज हिमालय की चोटियों तक पहुँच गया है।",
+   "shots": [
+    {
+     "cue": "इतिहास",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/mapchart_map_of_punjab_regio.jpg",
+     "caption": "1909 का रेल नेटवर्क",
+     "move": "out",
+     "sub": "Imperial Gazetteer"
+    },
+    {
+     "cue": "स्टेशन",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/punjabi_gurmukhi_and_shahmuk.jpg",
+     "caption": "नॉर्दर्न रेलवे मैप",
+     "move": "out",
+     "sub": "David Rumsey Collection"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Pakistan"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "JAMMU-BARAMULLA LINK",
+   "date": "1859-2025",
+   "narration": "2005 में जम्मू-उधमपुर लाइन खुली, और फिर धीरे-धीरे श्रीनगर और बारामूला तक पटरियां बिछाई गईं। लेकिन बीच में खड़ी थी चेनाब की वो गहरी खाई। इसे पार करने के लिए सिर्फ एक ब्रिज नहीं, बल्कि एक इंजीनियरिंग करिश्मा चाहिए था। और ये काम आसान नहीं था क्योंकि यहाँ का भूगोल बहुत ही पेचीदा है।",
+   "shots": [
+    {
+     "cue": "खाई",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/2024_modern_district_wise_di.jpg",
+     "caption": "चेनाब का गहरा गॉर्ज",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Bakkal Side"
+    },
+    {
+     "cue": "भूगोल",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/india_railways1909a.jpg",
+     "caption": "पहाड़ी रास्तों का सर्वे",
+     "move": "left",
+     "sub": "Geological Survey"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/delhi_railway_station.jpg",
+   "caption": "साइट पर काम करते वर्कर्स",
+   "move": "left",
+   "sub": "Remote Location",
+   "date": "1859-2025",
+   "narration": "यहाँ काम करना कितना मुश्किल था, इसका अंदाज़ा आप इस बात से लगाइए कि कंस्ट्रक्शन साइट पर बिजली तक नहीं थी। इंजीनियर्स ने खुद वहां बिजली पैदा की और नदी से पाइपों के ज़रिए पानी ऊपर पहुँचाया। वर्कशॉप्स भी वहीं घाटियों के किनारे बनाई गईं ताकि सामान लाने-ले जाने में समय बर्बाद न हो।",
+   "shots": [
+    {
+     "cue": "बिजली",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/view_of_kauri_side_chenab_br.jpg",
+     "caption": "कौड़ी साइड वर्कशॉप",
+     "move": "left",
+     "fit": "contain",
+     "sub": "2016 Construction"
+    },
+    {
+     "cue": "पानी",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/view_of_bakkal_side_chenab_b.jpg",
+     "caption": "",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Material Used",
+   "sub": "Chenab Bridge",
+   "items": [
+    {
+     "label": "Steel (Tonnes)",
+     "value": 28660.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Concrete (m3)",
+     "value": 66000.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1859-2025",
+   "narration": "इस ब्रिज में करीब 66,000 क्यूबिक मीटर कंक्रीट लगा है। और सिर्फ लोहे की बात करें तो 28,660 टन स्टील का इस्तेमाल हुआ है। ये सारा स्टील सेल यानी स्टील अथॉरिटी ऑफ इंडिया ने सप्लाई किया था। इसे जोड़ने के लिए जो बोल्ट्स और केबल्स इस्तेमाल हुए, उनकी कुल लंबाई करीब 84 किलोमीटर है।",
+   "shots": [
+    {
+     "cue": "स्टील",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/aerial_view_of_kauri_side_ch.jpg",
+     "caption": "स्टील का विशाल ढांचा",
+     "move": "left",
+     "sub": "Steel Authority of India"
+    },
+    {
+     "cue": "लंबाई",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/aerial_view_of_chenab_bridge.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/aerial_view_at_construction.jpg",
+   "caption": "डैरिक क्रेन का इस्तेमाल",
+   "move": "left",
+   "sub": "High Altitude Engineering",
+   "date": "1859-2025",
+   "narration": "हवा में इतनी ऊँचाई पर काम करना जान जोखिम में डालने जैसा था। भारी-भरकम स्टील के हिस्सों को उठाने के लिए खास डैरिक क्रेन का इस्तेमाल किया गया। केबल्स के सहारे उन हिस्सों को तब तक रोका गया जब तक कि आर्क पूरी तरह जुड़ नहीं गया। ये सब एक ऐसे इलाके में हो रहा था जहाँ अक्सर बर्फ़बारी होती है।",
+   "shots": [
+    {
+     "cue": "केबल्स",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/covers_to_map_of_the_norther.jpg",
+     "caption": "आर्क को जोड़ने की प्रक्रिया",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Arch Construction"
+    },
+    {
+     "cue": "बर्फ़बारी",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/map_of_the_northern_part_of.jpg",
+     "caption": "",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Safety Standards",
+   "items": [
+    {
+     "label": "Earthquake Resistance",
+     "value": "8 Richter",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Min Temperature",
+     "value": "-20 °C",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1859-2025",
+   "narration": "सुरक्षा की बात करें तो ये ब्रिज रिक्टर स्केल पर 8 की तीव्रता वाले भूकंप को भी झेल सकता है। यहाँ तक कि माइनस 20 डिग्री सेल्सियस के तापमान में भी ये मजबूती से खड़ा रहेगा। इसकी नींव को सुरक्षित रखने के लिए इंडियन इंस्टिट्यूट ऑफ साइंस यानी IISc ने खास स्टडी की थी ताकि मिट्टी धंसने का कोई खतरा न रहे।",
+   "shots": [
+    {
+     "cue": "नींव",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/punjab_region_2.jpg",
+     "caption": "मजबूत बेस सपोर्ट",
+     "move": "left",
+     "sub": "IISc Foundation Study"
+    },
+    {
+     "cue": "खतरा",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/map_of_the_punjab_panjab_reg.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "STATION SE SHAHAR TAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/map_of_british_punjab_showin.jpg",
+   "caption": "स्टेशनों का आधुनिकरण",
+   "move": "left",
+   "sub": "Amrit Bharat Scheme",
+   "date": "2023-2026",
+   "narration": "लेकिन ये ब्रिज सिर्फ एक शुरुआत है। भारत सरकार अब 'अमृत भारत स्टेशन स्कीम' के तहत नॉर्दर्न रेलवे के 151 (144 as of March 2026) स्टेशनों का कायाकल्प कर रही है। इसमें जम्मू तवी और श्री माता वैष्णो देवी कटरा जैसे स्टेशन भी शामिल हैं। मकसद है इन स्टेशनों को आधुनिक 'City Centres' बनाना।",
+   "shots": [
+    {
+     "cue": "स्टेशनों",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/mapchart_map_of_punjab_regio.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "मकसद",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/punjabi_gurmukhi_and_shahmuk.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DELHI RAILWAY HUBS",
+   "date": "2023-2026",
+   "narration": "सोचिए, जब आप ट्रेन से उतरेंगे, तो आपको वहां शॉपिंग, डाइनिंग और बिज़नेस की सारी सुविधाएं मिलेंगी। दिल्ली से लेकर कश्मीर तक का ये सफर अब सिर्फ सफर नहीं, बल्कि एक शानदार अनुभव होगा। अकेले दिल्ली में ही इस स्कीम के तहत 14 स्टेशनों को बेहतर बनाया जा रहा है, जिसमें नई दिल्ली स्टेशन सबसे बड़ा प्रोजेक्ट है।",
+   "shots": [
+    {
+     "cue": "सुविधाएं",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/india_railways1909a.jpg",
+     "caption": "आधुनिक इंफ्रास्ट्रक्चर",
+     "move": "right",
+     "sub": "Northern Railway Zone"
+    },
+    {
+     "cue": "प्रोजेक्ट",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/2024_modern_district_wise_di.jpg",
+     "caption": "",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/delhi_railway_station.jpg",
+   "caption": "कश्मीर की नई लाइफलाइन",
+   "move": "right",
+   "sub": "All-weather Connectivity",
+   "date": "2023-2026",
+   "narration": "कश्मीर के लिए ये ब्रिज एक लाइफलाइन की तरह है। सर्दियों में जब सड़कें बंद हो जाती हैं, तब ये रेल लिंक घाटी को बाकी भारत से जोड़े रखेगा। इससे वहां के सेब के बागानों और हस्तशिल्प के व्यापार को एक नई रफ़्तार मिलेगी। टूरिज्म तो बढ़ेगा ही, साथ ही स्थानीय लोगों के लिए रोजगार के नए रास्ते भी खुलेंगे।",
+   "shots": [
+    {
+     "cue": "सड़कें",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KASHMIR VALLEY ACCESS"
+    },
+    {
+     "cue": "टूरिज्म",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/view_of_kauri_side_chenab_br.jpg",
+     "caption": "पर्यटन को बढ़ावा",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Reasi District"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/view_of_bakkal_side_chenab_b.jpg",
+   "caption": "भारतीय इंजीनियरिंग का दम",
+   "move": "right",
+   "fit": "contain",
+   "sub": "Self-reliant India",
+   "date": "2023-2026",
+   "narration": "1,315 मीटर लंबे इस ब्रिज का हर एक इंच भारत की आत्मनिर्भरता की कहानी कहता है। चाहे वो इसकी ब्लास्ट-प्रूफ डिजाइन हो या फिर जंग से बचाने वाला खास पेंट। इसे बनाने में फिनलैंड और ऑस्ट्रिया के एक्सपर्ट्स की सलाह ज़रूर ली गई, लेकिन इसका असली दम भारतीय पसीने और जज्बे में छिपा है।",
+   "shots": [
+    {
+     "cue": "डिजाइन",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/aerial_view_of_kauri_side_ch.jpg",
+     "caption": "",
+     "move": "right"
+    },
+    {
+     "cue": "पेंट",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/aerial_view_of_chenab_bridge.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/aerial_view_at_construction.jpg",
+   "caption": "भविष्य की ओर दौड़ती ट्रेन",
+   "move": "right",
+   "sub": "120-Year Lifespan",
+   "date": "2023-2026",
+   "narration": "120 साल की उम्र वाला ये ब्रिज आने वाली कई पीढ़ियों को ये याद दिलाता रहेगा कि अगर इरादे मजबूत हों, तो हिमालय जैसी ऊँचाई भी छोटी लगने लगती है। आज जब ट्रेन 359 मीटर की ऊँचाई पर इस आर्क को पार करती है, तो वो सिर्फ पटरी पर नहीं, बल्कि भारत के भविष्य पर दौड़ रही होती है।",
+   "shots": [
+    {
+     "cue": "ऊँचाई",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/covers_to_map_of_the_norther.jpg",
+     "caption": "हिमालय की ऊँचाई",
+     "move": "right",
+     "fit": "contain",
+     "sub": "359m Above River"
+    },
+    {
+     "cue": "भविष्य",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/map_of_the_northern_part_of.jpg",
+     "caption": "",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1065/punjab_region_2.jpg",
+   "caption": "आपकी क्या राय है?",
+   "move": "right",
+   "sub": "Comment Below",
+   "date": "2023-2026",
+   "narration": "तो क्या आपको लगता है कि चेनाब ब्रिज जैसा कोई और स्ट्रक्चर भारत में बनना चाहिए? या फिर हमें बुलेट ट्रेन जैसे प्रोजेक्ट्स पर ज़्यादा ध्यान देना चाहिए? अपनी राय कमेंट्स में ज़रूर बताएं। मैं हूँ मीरा, ये था Polo Hindi। सब्सक्राइब कीजिए Polo Hindi को हर दिन एक नई कहानी के लिए।",
+   "shots": [
+    {
+     "cue": "बुलेट",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FUTURE RAIL PROJECTS"
+    },
+    {
+     "cue": "सब्सक्राइब",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1065/map_of_the_punjab_panjab_reg.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  }
+ ]
+}
