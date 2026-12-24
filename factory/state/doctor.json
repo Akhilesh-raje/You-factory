@@ -1,13 +1,5 @@
 [
  {
-  "run": "51334386632",
-  "date": "2026-12-23 13:16",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The pipeline encountered temporary Wikimedia Commons search API busy errors (CirrusSearch rate limiting) and free LLM rate/quota hiccups, which caused text generation to fall short of the required length gate on initial attempts.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51322584776",
   "date": "2026-12-23 13:48",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The Wikimedia search service was overloaded ('too busy') and the free AI models provided malformed or short responses, preventing the script from reaching the minimum word count required by the quality gate.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51555782341",
+  "date": "2026-12-24 10:06",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The daily free request limit for AI models on OpenRouter has been exhausted, and the primary Gemini model is currently experiencing a service outage (HTTP 503).",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
