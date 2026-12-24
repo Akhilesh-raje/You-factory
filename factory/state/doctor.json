@@ -1,13 +1,5 @@
 [
  {
-  "run": "51387490774",
-  "date": "2026-12-23 17:12",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51388664978",
   "date": "2026-12-23 17:12",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The Google Drive archive script encountered a temporary network or API timeout while uploading the video folder, which typically succeeds on a rerun.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51616575406",
+  "date": "2026-12-24 16:06",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The episode generation failed because the LLM output word count (892 words) fell slightly short of the quality gate minimum threshold (937 words) during a retry attempt. This can happen due to non-deterministic LLM output length and is typically resolved on a subsequent run.",
+  "action": "re-ran the factory once"
  }
 ]
