@@ -1,13 +1,5 @@
 [
  {
-  "run": "51305332632",
-  "date": "2026-12-23 10:27",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated video generation pipeline failed because free-tier API quotas and daily rate limits were exceeded across both Gemini and OpenRouter models during multiple retry attempts.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51309218053",
   "date": "2026-12-23 11:02",
   "step": "2 Research, write, fact-check, quality gate",
@@ -794,6 +786,14 @@
  {
   "run": "51534920050",
   "date": "2026-12-24 07:39",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51536464446",
+  "date": "2026-12-24 07:47",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
