@@ -1,13 +1,5 @@
 [
  {
-  "run": "51315977215",
-  "date": "2026-12-23 11:37",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The daily free usage limits for all configured AI models (Gemini and OpenRouter) have been exhausted, and the Wikimedia search API was also temporarily overloaded.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51328261256",
   "date": "2026-12-23 12:19",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The daily free usage limits for all configured AI models (Gemini and OpenRouter) have been exhausted. The system cannot generate a new topic until the quotas reset or credits are added.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51548205701",
+  "date": "2026-12-24 09:04",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The Wikimedia search API was overloaded and the free AI models returned malformed responses or were unavailable, preventing the script from reaching the required word count.",
+  "action": "re-ran the factory once"
  }
 ]
