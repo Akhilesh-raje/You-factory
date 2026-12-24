@@ -1,13 +1,5 @@
 [
  {
-  "run": "51351928191",
-  "date": "2026-12-23 14:21",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step failed due to a temporary network or API glitch while publishing the episode and its shorts. Retrying the workflow run should allow it to complete successfully.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51348259656",
   "date": "2026-12-23 14:25",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The Wikimedia search API was overloaded and the free AI models returned malformed data or were unavailable, causing the script to fall short of the required word count after four attempts.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51571767007",
+  "date": "2026-12-24 11:36",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "Wikimedia Commons experienced temporary 'too busy' search errors and free LLM providers hit occasional rate limits or returned malformed JSON, causing the episode generation step to fail after multiple attempts.",
   "action": "re-ran the factory once"
  }
 ]
