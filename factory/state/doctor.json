@@ -1,13 +1,5 @@
 [
  {
-  "run": "51391256472",
-  "date": "2026-12-23 17:26",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "All configured free Gemini and OpenRouter LLM models exceeded their rate limits and daily quotas, causing the research script to fail.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51394014514",
   "date": "2026-12-23 17:44",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The automated workflow failed because the primary Gemini LLM returned a 503 service error and all fallback Openrouter free models hit their daily rate limits (HTTP 429), preventing the script from generating and validating the episode text.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51625953376",
+  "date": "2026-12-24 16:53",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow failed due to Wikimedia Commons returning rate limit and busy errors during the photo search stage, along with transient API rate limits on the free LLM models.",
+  "action": "re-ran the factory once"
  }
 ]
