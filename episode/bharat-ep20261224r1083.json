@@ -1,0 +1,1313 @@
+{
+ "title": "Mitti ki JUNG: Dangal mein Pehlwan mitti kyun malte hain?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/kushti_in_bharatpur_march_20.jpg",
+   "caption": "लाल मिट्टी का अखाड़ा",
+   "sub": "भारत",
+   "move": "in",
+   "old": true,
+   "date": "16TH CENTURY",
+   "narration": "सुबह के 3 बज रहे हैं। एक पहलवान अखाड़े की उस खास लाल मिट्टी में उतरता है, जिसे छाछ, तेल और लाल गेरू मिलाकर तैयार किया जाता है। पर यह सिर्फ पसीना रोकने के लिए नहीं है... इसके पीछे सदियों पुराना एक नियम है।",
+   "shots": [
+    {
+     "cue": "मिट्टी",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/indian_wrestler_exercising_1.jpg",
+     "caption": "पहलवान की कसरत",
+     "sub": "अखाड़ा",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "नियम",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KUSHTI HEARTLAND"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/davangere_wrestlers.jpg",
+   "caption": "दवांगेरे के पहलवान",
+   "sub": "कर्नाटक",
+   "move": "right",
+   "date": "16TH CENTURY",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—और आज की कहानी उस अनुशासन की है जो ताक़त से कहीं ज़्यादा गहरे उतरती है।",
+   "shots": [
+    {
+     "cue": "अनुशासन",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/two_men_wrestling_tashrih_al.jpg",
+     "caption": "पारंपरिक कुश्ती",
+     "sub": "1825",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "मुग़लों और राजाओं का खेल",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/painting_of_the_mughal_emper.jpg",
+   "caption": "सम्राट शाहजहाँ मैच देखते हुए",
+   "sub": "मुग़ल काल",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "17TH CENTURY",
+   "narration": "यह खेल अचानक नहीं बना। मुग़ल साम्राज्य के दौरान, फ़ारसी कुश्ती 'कुश्ती पहलवानी' और प्राचीन भारतीय 'मल्ल-युद्ध' आपस में मिल गए। और दिलचस्प बात यह है कि पहला मुग़ल सम्राट बाबर खुद एक ऐसा पहलवान था जो एक साथ दो आदमियों को अपनी बाहों में दबाकर बहुत लंबी दूरी तक दौड़ सकता था!",
+   "shots": [
+    {
+     "cue": "सम्राट",
+     "type": "map",
+     "focus": [
+      "India",
+      "Afghanistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MUGHAL EMPIRE"
+    },
+    {
+     "cue": "दौड़",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/painting_of_rostam_wrestling.jpg",
+     "caption": "रुस्तम कुश्ती लड़ते हुए",
+     "sub": "फ़ारसी परंपरा",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/new_excavated_stupa_rajgir_1.jpg",
+   "caption": "जरासंध का अखाड़ा",
+   "sub": "राजगीर",
+   "move": "in",
+   "date": "17TH CENTURY",
+   "narration": "लेकिन फिर 17वीं सदी के आखिर में, रामदास ने हनुमान जी की प्रेरणा से पूरे देश में युवाओं को शारीरिक रूप से सक्रिय रहने के लिए प्रेरित किया। मराठा शासकों ने इस खेल को भारी इनाम देकर पाला। पर क्या आप जानते हैं कि तब अखाड़े का असली जीवन कैसा होता था?",
+   "shots": [
+    {
+     "cue": "इनाम",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MARATHA REGION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सुबह 3 बजे का कठोर अनुशासन",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/pahelwans_in_hyderabad_c_187.jpg",
+   "caption": "हैदराबाद के पहलवान",
+   "sub": "1870",
+   "move": "out",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "एक पहलवान की जिंदगी किसी आम इंसान की कल्पना से परे होती है। दिन की शुरुआत सुबह 3 बजे उठकर 4,000 दंड और बैठक लगाने से होती है। इसके बाद 5 मील की दौड़, तैराकी और भारी पत्थरों को उठाना।",
+   "shots": [
+    {
+     "cue": "शुरुआत",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/s_dindischer_meister_um_850.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "दौड़",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/jarasandha_s_akhara_jpg.jpg",
+     "caption": "प्राचीन अखाड़ा स्थल",
+     "sub": "बिहार",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/butterschmalz_3.jpg",
+   "caption": "शुद्ध घी",
+   "sub": "पारंपरिक खुराक",
+   "move": "left",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "सुबह 8 बजे उस्ताद की निगरानी में लगातार 3 घंटे मुकाबले होते हैं—एक के बाद एक करीब 25 मैच! फिर 11 बजे तेल की मालिश और आराम। इसके बाद शाम 4 बजे फिर से 2 घंटे की कुश्ती। पर इतनी मेहनत के बाद वे खाते क्या थे?",
+   "shots": [
+    {
+     "cue": "मालिश",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/nashipur_akhara_chandeliors.jpg",
+     "caption": "नाशीपुर अखाड़ा",
+     "sub": "पश्चिम बंगाल",
+     "move": "out"
+    },
+    {
+     "cue": "खाते",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AKHARA NETWORK"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सात्विक खुराक और सख्त नियम",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/front_facade_of_naya_udasin.jpg",
+   "caption": "नया उदासीन अखाड़ा",
+   "sub": "हरिद्वार",
+   "move": "in",
+   "fit": "contain",
+   "date": "20TH CENTURY",
+   "narration": "कुश्ती का स्वभाव राजसिक है, इसलिए पहलवान इसे संतुलित करने के लिए पूरी तरह सात्विक खुराक लेते हैं। दूध, घी और बादाम—ये हैं पहलवानी खुराक की पवित्र त्रिमूर्ति। रातभर भिगोए हुए चने और उनका पानी शरीर को लोहा बनाते हैं।",
+   "shots": [
+    {
+     "cue": "दूध",
+     "type": "info",
+     "kind": "compare",
+     "title": "पहलवानी खुराक",
+     "items": [
+      {
+       "label": "दैनिक घी",
+       "value": "~500g",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "बादाम",
+       "value": "~250g",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "लोहा",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/jaipurgarments.jpg",
+     "caption": "पारंपरिक परिधान",
+     "sub": "राजस्थान",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/asian_culture_complexp.jpg",
+   "caption": "एशियाई सांस्कृतिक केंद्र",
+   "sub": "परिसर",
+   "move": "right",
+   "date": "20TH CENTURY",
+   "narration": "शराब, तंबाकू, पान और यहाँ तक कि अत्यधिक मसालेदार चाट या चटनी से पूरी तरह दूरी रखी जाती है। लेकिन क्या आप जानते हैं कि अखाड़े के भीतर मुकाबला कैसे लड़ा जाता है?",
+   "shots": [
+    {
+     "cue": "दूरी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUNJAB & UP AKHARAS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "बिना पॉइंट का दंगल और असली जीत",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/geeta_phogat_at_khatron_ke_k.jpg",
+   "caption": "गीता फोगाट",
+   "sub": "डंगल स्टार",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "आधुनिक मैट कुश्ती की तरह यहाँ कोई पॉइंट सिस्टम नहीं होता। मैच का समय पहले से तय होता है—आम तौर पर 25 से 30 मिनट। जीत सिर्फ तभी मिलती है जब आप अपने विरोधी के कंधे और कूल्हे एक साथ ज़मीन पर पिन कर दें!",
+   "shots": [
+    {
+     "cue": "मिनट",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/kumbamella2001.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "पिन",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/davangere_wrestlers.jpg",
+     "caption": "दांव-पेंच का अभ्यास",
+     "sub": "भारत",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/s_dindischer_meister_um_850.jpg",
+   "caption": "प्राचीन मूर्ति कला",
+   "sub": "लगभग 850",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "द ग्रेट गामा से लेकर दारा सिंह तक, इन पहलवानों ने 'रुस्तम-ए-हिंद' और 'रुस्तम-ए-ज़मान' जैसे खिताब जीते। अखाड़ा सिर्फ पसीने की जगह नहीं है, यह जीवनमुक्ति यानी आत्म-साक्षात्कार की एक साधना है। तो अगली बार जब आप किसी दंगल को देखें, तो सोचिए—यह सिर्फ दो आदमियों की लड़ाई नहीं, सदियों पुरानी संस्कृति का अक्स है। मैं हूँ मीरा, यह था Polo Hindi। बताइए, आपकी पसंदीदा पारंपरिक खेल कौन सा है? नीचे कमेंट्स में लिखिए, और मिलते हैं अगली मैप स्टोरी में!",
+   "shots": [
+    {
+     "cue": "साधना",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AKHARAS ACROSS INDIA",
+     "era": 1950,
+     "realm": "India",
+     "date": "1950 CE"
+    },
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/kumbamella2001.jpg",
+     "caption": "कुंभ मेला",
+     "sub": "अखाड़ा परंपरा",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "अखाड़ों से उठती क्रांति की आग",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/larger_map_of_marathas_from.jpg",
+   "caption": "ऐतिहासिक मैप",
+   "sub": "बंगाल",
+   "move": "right",
+   "fit": "contain",
+   "date": "19TH-20TH CENTURY",
+   "narration": "क्या आप जानते हैं कि अखाड़े सिर्फ कुश्ती लड़ने की जगह नहीं थे? 1909 में, बंगाल के एक व्यापारी अब्दुल जब्बार सौदागर ने अंग्रेजों के खिलाफ युवाओं को एकजुट करने के लिए एक अनोखा अखाड़ा मुकाबला शुरू किया!",
+   "shots": [
+    {
+     "cue": "अंग्रेजों",
+     "type": "map",
+     "focus": [
+      "India",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "Bangladesh"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHITTAGONG BOLI KHELA"
+    },
+    {
+     "cue": "मुकाबला",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/1751_map_of_india_from_histo.jpg",
+     "caption": "ब्रिटिश भारत",
+     "sub": "1751 मैप",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/joppen_map_india_in_1751_pub.jpg",
+   "caption": "ऐतिहासिक दस्तावेज़",
+   "sub": "मैप संग्रह",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "19TH-20TH CENTURY",
+   "narration": "इसे 'जब्बार-एर बोली खेला' कहा गया। यह आज भी बांग्लादेश के चित्तौड़ में हर साल बोइशाखी मेले के दौरान संवाई बांसुरी और डाबोर ढोल की गूँज के बीच खेला जाता है।",
+   "shots": [
+    {
+     "cue": "मेले",
+     "type": "map",
+     "focus": [
+      "Bangladesh",
+      "India"
+     ],
+     "highlight": [
+      "Bangladesh"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BOISHAKHI MELA",
+     "era": 1950,
+     "realm": "India",
+     "date": "1950 CE"
+    },
+    {
+     "cue": "बांसुरी",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/south_asian_language_familie.jpg",
+     "caption": "भाषाई क्षेत्र",
+     "sub": "दक्षिण एशिया",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "गूँज",
+     "type": "map",
+     "focus": [
+      "India",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "Bangladesh"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHITTAGONG TRADITION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/indian_subcontinent_subrealm.jpg",
+   "caption": "उपमहाद्वीप सबरेलम",
+   "sub": "भौतिक भूगोल",
+   "move": "left",
+   "date": "19TH-20TH CENTURY",
+   "narration": "और बात सिर्फ बंगाल की नहीं थी। पंजाब के मलोआ इलाके में 1890 के दशक में काला प्रताप और गोरा प्रताप जैसे दिग्गज पहलवान छाए हुए थे। फिर 1898 में द ग्रेट गामा 'रुस्तम-ए-हिंद' बने!",
+   "shots": [
+    {
+     "cue": "दिग्गज",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MALWA REGION"
+    },
+    {
+     "cue": "गामा",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/indian_subcontinent_cia.jpg",
+     "caption": "सीआईए मैप",
+     "sub": "दक्षिण एशिया",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/18th_century_flora_in_indian.jpg",
+   "caption": "वनस्पति और प्रकृति",
+   "sub": "18वीं सदी",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "19TH-20TH CENTURY",
+   "narration": "1910 में लंदन जाकर उन्होंने बेन रोलर और स्टैनिस्लाव जिब्सको जैसे विदेशी पहलवानों को धूल चटाई। दुनिया ने पहली बार माना कि भारतीय लाल मिट्टी की ताकत क्या होती है।",
+   "shots": [
+    {
+     "cue": "लंदन",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "United Kingdom"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LONDON BOUTS"
+    },
+    {
+     "cue": "विदेशी",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/asian_culture_complexp.jpg",
+     "caption": "सांस्कृतिक केंद्र",
+     "sub": "एशिया",
+     "move": "in"
+    },
+    {
+     "cue": "ताकत",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WRESTLING GLORY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/painting_of_rostam_wrestling.jpg",
+   "caption": "रुस्तम का युद्ध",
+   "sub": "मुग़ल कला",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "19TH-20TH CENTURY",
+   "narration": "लेकिन क्या आप जानते हैं कि दुनिया के महान कैच रेसलर कार्ल गॉच खुद भारत आए थे? उन्होंने पहलवानी के गुर सीखे और उन्हें तोहफे में 'मुद्गर' यानी भारी लकड़ी के क्लब मिले!",
+   "shots": [
+    {
+     "cue": "गॉच",
+     "type": "map",
+     "focus": [
+      "India",
+      "Belgium"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KARL GOTCH VISIT",
+     "era": 1950,
+     "realm": "India",
+     "date": "1950 CE"
+    },
+    {
+     "cue": "सीखे",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/painting_of_the_mughal_emper.jpg",
+     "caption": "शाही अखाड़ा",
+     "sub": "मुग़ल काल",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "मिले",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MUDGAR TRADITION",
+     "era": 1960,
+     "realm": "India",
+     "date": "1960 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/nashipur_akhara_chandeliors.jpg",
+   "caption": "नाशीपुर झूमर",
+   "sub": "पश्चिम बंगाल",
+   "move": "in",
+   "date": "19TH-20TH CENTURY",
+   "narration": "भारतीय अखाड़े की कसरत ने आधुनिक कैच रेसलिंग और शूट रेसलिंग की नींव रखी। आज मिक्स्ड मार्शल आर्ट्स यानी एमएमए में जो आप ग्रैपलिंग देखते हैं, उसकी जड़ें इसी लाल मिट्टी में हैं!",
+   "shots": [
+    {
+     "cue": "कसरत",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLOBAL INFLUENCE",
+     "era": 1970,
+     "realm": "India",
+     "date": "1970 CE"
+    },
+    {
+     "cue": "एमएमए",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/pahelwans_in_hyderabad_c_187.jpg",
+     "caption": "हैदराबाद पहलवान",
+     "sub": "1870",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "जड़ें",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/two_men_wrestling_tashrih_al.jpg",
+     "caption": "तश्रीह अल-अक्वाम",
+     "sub": "1825",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "संन्यासियों के अखाड़े से आधुनिक मैट तक",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/new_excavated_stupa_rajgir_1.jpg",
+   "caption": "खुदाई स्थल",
+   "sub": "बिहार",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "अखाड़ा शब्द का मतलब सिर्फ कुश्ती नहीं है। आदिशंकराचार्य ने 8वीं सदी में दशनामी संप्रदाय के तहत अखाड़ों की स्थापना की थी—कुछ शास्त्रधारी यानी ज्ञानी, और कुछ अस्त्रधारी यानी योद्धा!",
+   "shots": [
+    {
+     "cue": "नहीं",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DASHANAMI AKHARAS"
+    },
+    {
+     "cue": "स्थापना",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/indian_subcontinent.jpg",
+     "caption": "कुंभ मेला",
+     "move": "in",
+     "fit": "contain",
+     "sub": "2001"
+    },
+    {
+     "cue": "ज्ञानी",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/front_facade_of_naya_udasin.jpg",
+     "caption": "नया उदासीन अखाड़ा",
+     "sub": "हरिद्वार",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "योद्धा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ASTRADHARI MONKS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/geeta_phogat_at_khatron_ke_k.jpg",
+   "caption": "गीता फोगाट",
+   "sub": "खतरों के खिलाड़ी",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "ये नागा साधु कभी राजाओं के लिए सेना का काम करते थे। इतिहास गवाह है कि 17वीं सदी में औरंगजेब के खिलाफ सतनामियों ने बगावत की थी, जिसमें हजारों सैनिकों ने हिस्सा लिया था।",
+   "shots": [
+    {
+     "cue": "सेना",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAGA ARMY"
+    },
+    {
+     "cue": "इतिहास",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/butterschmalz_3.jpg",
+     "caption": "शुद्ध मक्खन",
+     "sub": "पारंपरिक खुराक",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "बगावत",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/national_geographic_map_of_i.jpg",
+     "caption": "दावांगेरे पहलवान",
+     "move": "in",
+     "sub": "कर्नाटक"
+    },
+    {
+     "cue": "था",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SATNAMI REVOLT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/kushti_in_bharatpur_march_20.jpg",
+   "caption": "भरतपुर कुश्ती",
+   "sub": "2013",
+   "move": "right",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "समय बदला। अखाड़े युद्ध के मैदान से निकलकर खेलों के केंद्र बन गए। आज हरियाणा को भारत का पावरहाउस कहा जाता है, जहाँ हर गाँव के अखाड़े में देश के लिए मेडल जीतने की तपस्या होती है।",
+   "shots": [
+    {
+     "cue": "निकलकर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HARYANA POWERHOUSE"
+    },
+    {
+     "cue": "हरियाणा",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/matching_cultural_heritage_e.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "होती",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/indian_wrestler_exercising_1.jpg",
+     "caption": "सांस्कृतिक परिसर",
+     "move": "out",
+     "fit": "contain",
+     "sub": "एशिया"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/jarasandha_s_akhara_jpg.jpg",
+   "caption": "प्राचीन कला",
+   "move": "out",
+   "sub": "लगभग 850",
+   "date": "MODERN ERA",
+   "narration": "तो क्या अखाड़े सिर्फ मट्टी और पसीने की कहानी हैं? बिलकुल नहीं... यह इस बात का सबूत है कि जब अनुशासन, धर्म और शारीरिक साधना मिलती है, तो एक पूरी सभ्यता अमर हो जाती है।",
+   "shots": [
+    {
+     "cue": "पसीने",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/jaipurgarments.jpg",
+     "caption": "रुस्तम का युद्ध",
+     "move": "out",
+     "sub": "मुग़ल कला"
+    },
+    {
+     "cue": "सबूत",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CULTURAL HERITAGE"
+    },
+    {
+     "cue": "साधना",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/indian_subcontinent_cia.jpg",
+     "caption": "मुग़ल सम्राट",
+     "move": "out",
+     "fit": "contain",
+     "sub": "इतिहास"
+    },
+    {
+     "cue": "पूरी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ENDURING LEGACY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/indian_subcontinent.jpg",
+   "caption": "कुंभ मेला",
+   "move": "out",
+   "fit": "contain",
+   "sub": "2001",
+   "date": "MODERN ERA",
+   "narration": "कौन सा अखाड़ा आपको सबसे ज्यादा हैरान करता है? नीचे कमेंट्स में बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "हैरान",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VIEWER QUESTION"
+    },
+    {
+     "cue": "बताइए",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/18th_century_flora_in_indian.jpg",
+     "caption": "पारंपरिक शैली",
+     "move": "out",
+     "fit": "contain",
+     "sub": "भारत"
+    },
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI DAILY"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "लोहे जैसे शरीर का रहस्य",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/larger_map_of_marathas_from.jpg",
+   "caption": "पहलवान की कसरत",
+   "move": "out",
+   "fit": "contain",
+   "sub": "अखाड़ा",
+   "date": "MODERN ERA",
+   "narration": "क्या आप जानते हैं कि अखाड़े में सिर्फ मिट्टी और दांव-पेेंच ही नहीं, बल्कि लोहे जैसे शरीर को ढालने के लिए किन अजीब उपकरणों का इस्तेमाल होता है? नल यानी एक खोखला पत्थर जिसमें हाथ डालने के लिए छेद होता है!",
+   "shots": [
+    {
+     "cue": "उपकरणों",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STONE WEIGHTS"
+    },
+    {
+     "cue": "नल",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/1751_map_of_india_from_histo.jpg",
+     "caption": "दवांगेरे पहलवान",
+     "move": "out",
+     "fit": "contain",
+     "sub": "कर्नाटक"
+    },
+    {
+     "cue": "पत्थर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAL TRAINING"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/national_geographic_map_of_i.jpg",
+   "caption": "रुस्तम का युद्ध",
+   "move": "out",
+   "sub": "मुग़ल कला",
+   "date": "MODERN ERA",
+   "narration": "और फिर आता है गर नल—एक गोल पत्थर की रिंग जिसे गर्दन में पहनकर दंड और बैठक लगाए जाते हैं ताकि वजन और प्रतिरोध बढ़ जाए। हनुमान जी से जुड़ी गदा तो हर अखाड़े की शान होती है!",
+   "shots": [
+    {
+     "cue": "गर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GAR NAL"
+    },
+    {
+     "cue": "गर्दन",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/joppen_map_india_in_1751_pub.jpg",
+     "caption": "हैदराबाद पहलवान",
+     "move": "out",
+     "fit": "contain",
+     "sub": "1870"
+    },
+    {
+     "cue": "गदा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HANUMAN GADA"
+    },
+    {
+     "cue": "शान",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/south_asian_language_familie.jpg",
+     "caption": "भरतपुर कुश्ती",
+     "move": "out",
+     "fit": "contain",
+     "sub": "2013"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/matching_cultural_heritage_e.jpg",
+   "caption": "प्राचीन धरोहर",
+   "move": "out",
+   "sub": "राजगीर",
+   "date": "MODERN ERA",
+   "narration": "लेकिन सबसे हैरानी की बात यह है कि प्राचीन काल में पहलवान कुएं से पानी खींचने वाले भारी साकिया यंत्र के शाफ्ट को घंटों घुमाते थे—वही काम जिसे आमतौर पर ऊँट और बैल करते थे!",
+   "shots": [
+    {
+     "cue": "हैरानी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SAQIYAH SHAFT"
+    },
+    {
+     "cue": "साकिया",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/indian_subcontinent_subrealm.jpg",
+     "caption": "शाही अखाड़ा",
+     "move": "out",
+     "sub": "मुग़ल काल"
+    },
+    {
+     "cue": "घंटों",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ENDURANCE TRAINING"
+    },
+    {
+     "cue": "करते",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/s_dindischer_meister_um_850.jpg",
+     "caption": "नाशीपुर झूमर",
+     "move": "left",
+     "fit": "contain",
+     "sub": "पश्चिम बंगाल"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/kumbamella2001.jpg",
+   "caption": "गीता फोगाट",
+   "move": "left",
+   "fit": "contain",
+   "sub": "खतरों के खिलाड़ी",
+   "date": "MODERN ERA",
+   "narration": "यानी हर कसरत एक जीवित तपस्या है। पर इन सबके बीच, क्या महिला पहलवानों का भी कोई इतिहास रहा है?",
+   "shots": [
+    {
+     "cue": "कसरत",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TAPASYA OF PEHLWANI"
+    },
+    {
+     "cue": "इतिहास",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/butterschmalz_3.jpg",
+     "caption": "नया उदासीन अखाड़ा",
+     "move": "left",
+     "fit": "contain",
+     "sub": "हरिद्वार"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "महिला पहलवानों की अनकही गाथा",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/front_facade_of_naya_udasin.jpg",
+   "caption": "खुदाई स्थल",
+   "move": "left",
+   "fit": "contain",
+   "sub": "बिहार",
+   "date": "20TH CENTURY",
+   "narration": "इतिहास के पन्नों में अलीगढ़ की 'अमेज़न ऑफ़ अलीगढ़' यानी हमीदा बानू का नाम दर्ज है, जिन्हें 20वीं सदी के पूर्वार्ध में एक अनोखी महिला पहलवान के रूप में ख्याति मिली थी!",
+   "shots": [
+    {
+     "cue": "अलीगढ़'",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ALIGARH AMAZON"
+    },
+    {
+     "cue": "ख्याति",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HAMIDA BANU"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/indian_wrestler_exercising_1.jpg",
+   "caption": "गीता फोगाट",
+   "move": "left",
+   "fit": "contain",
+   "sub": "डंगल स्टार",
+   "date": "20TH CENTURY",
+   "narration": "और 1975 में मास्टर चंदगी राम ने दिल्ली में महिलाओं के लिए पहला अखाड़ा शुरू किया। आज उसी परंपरा का विस्तार गीता और बबीता फोगाट जैसी चैंपियन बेटियों के रूप में पूरी दुनिया देख रही है।",
+   "shots": [
+    {
+     "cue": "चंदगी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WOMEN'S AKHARA",
+     "era": 1975,
+     "realm": "India",
+     "date": "1975 CE"
+    },
+    {
+     "cue": "शुरू",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/new_excavated_stupa_rajgir_1.jpg",
+     "caption": "दवांगेरे पहलवान",
+     "move": "left",
+     "sub": "कर्नाटक"
+    },
+    {
+     "cue": "फोगाट",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MODERN CHAMPIONS"
+    },
+    {
+     "cue": "रही",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/davangere_wrestlers.jpg",
+     "caption": "भरतपुर कुश्ती",
+     "move": "left",
+     "sub": "2013"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/nashipur_akhara_chandeliors.jpg",
+   "caption": "कसरत करते पहलवान",
+   "move": "left",
+   "sub": "अखाड़ा",
+   "date": "20TH CENTURY",
+   "narration": "तो सवाल यह है—क्या पहलवानी सिर्फ ताकत का खेल है, या यह एक ऐसी संस्कृति है जो हर दौर में खुद को ज़िंदा रखती है? इसका जवाब अखाड़े की उस लाल मिट्टी में छुपा है जो आज भी हर सुबह किसी नए योद्धा का इंतज़ार करती है।",
+   "shots": [
+    {
+     "cue": "संस्कृति",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CORE QUESTION"
+    },
+    {
+     "cue": "ज़िंदा",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/kushti_in_bharatpur_march_20.jpg",
+     "caption": "Hyderabadi Pahelwans",
+     "move": "left",
+     "sub": "1870"
+    },
+    {
+     "cue": "मिट्टी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RED DIRT LEGACY"
+    },
+    {
+     "cue": "करती",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/pahelwans_in_hyderabad_c_187.jpg",
+     "caption": "नाशीपुर झूमर",
+     "move": "left",
+     "sub": "पश्चिम बंगाल"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261224r1083/two_men_wrestling_tashrih_al.jpg",
+   "caption": "कुंभ मेला",
+   "move": "left",
+   "sub": "2001",
+   "date": "20TH CENTURY",
+   "narration": "आपको कौन सा दांव-पेेंच सबसे ज्यादा रोमांचक लगा? नीचे कमेंट्स में लिखिए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "रोमांचक",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VIEWER COMMENTS"
+    },
+    {
+     "cue": "लिखिए",
+     "type": "image",
+     "src": "images/bharat-ep20261224r1083/geeta_phogat_at_khatron_ke_k.jpg",
+     "caption": "पारंपरिक शैली",
+     "move": "left",
+     "fit": "contain",
+     "sub": "भारत"
+    },
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI DAILY"
+    }
+   ]
+  }
+ ]
+}

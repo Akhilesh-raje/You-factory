@@ -1,0 +1,42 @@
+{
+ "title": "बिना पॉइंट का मैच / कुश्ती के कड़े नियम",
+ "shortTitle": [
+  "बिना पॉइंट का मैच",
+  "कुश्ती के कड़े नियम"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "कुश्ती के दंगलों में कोई पॉइंट सिस्टम नहीं होता।",
+   "type": "photo",
+   "src": "images/bharat-ep20261224r1083/asian_culture_complexp.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261224r1083/two_men_wrestling_tashrih_al.jpg",
+   "caption": "दंगल मुकाबला",
+   "sub": "1825",
+   "move": "left",
+   "old": true,
+   "narration": "जीत तभी मिलती है जब विरोधी के कंधे और कूल्हे एक साथ ज़मीन पर टिक जाएँ।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261224r1083/geeta_phogat_at_khatron_ke_k.jpg",
+   "caption": "गीता फोगाट",
+   "sub": "भारतीय कुश्ती",
+   "move": "out",
+   "fit": "contain",
+   "narration": "इसे पिन करना कहते हैं। ऐसे ही कई राज जानने के लिए सब्सक्राइब करें Polo Hindi!",
+   "shots": []
+  }
+ ]
+}
