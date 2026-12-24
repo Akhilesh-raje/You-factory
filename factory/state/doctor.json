@@ -1,13 +1,5 @@
 [
  {
-  "run": "51354698788",
-  "date": "2026-12-23 14:33",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload or Google Drive archiving step encountered a temporary network interruption or API timeout while processing episode ep20261223r763.",
-  "action": "already a retry - waiting for the next scheduled run"
- },
- {
   "run": "51362192987",
   "date": "2026-12-23 15:34",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "quota",
   "summary": "The workflow exhausted the daily free usage limits for both Gemini and OpenRouter after multiple attempts to generate the script failed due to malformed AI responses and quality gate rejections.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51576754366",
+  "date": "2026-12-24 12:10",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated run failed because all available free LLM models on OpenRouter hit their daily rate limits (HTTP 429), and the primary Gemini model generated malformed JSON responses repeatedly after exhausting available quotas.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
