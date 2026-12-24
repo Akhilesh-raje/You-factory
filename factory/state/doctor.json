@@ -1,13 +1,5 @@
 [
  {
-  "run": "51091095443",
-  "date": "2026-12-22 16:18",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated run failed because the free Gemini models and OpenRouter LLMs encountered rate limits (HTTP 429) and temporary provider errors while attempting to generate and structure the episode content.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51112549116",
   "date": "2026-12-22 16:54",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51479686148",
+  "date": "2026-12-24 01:27",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "Every free AI model the factory tried was out of allowance: Google Gemini returned \"quota exceeded\" (429) and the free OpenRouter models were rate-limited upstream, so the script had no model left to write the episode. Two of the Gemini model names in the list are also retired (404), which shrinks the fallback pool further.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
