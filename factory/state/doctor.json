@@ -1,13 +1,5 @@
 [
  {
-  "run": "51249745841",
-  "date": "2026-12-23 05:28",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "All available free LLM models on OpenRouter hit their daily rate limits (HTTP 429), preventing the script from generating the episode text.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51256437429",
   "date": "2026-12-23 05:38",
   "step": "1 Find topic",
@@ -794,6 +786,14 @@
  {
   "run": "51512020159",
   "date": "2026-12-24 05:06",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51513679794",
+  "date": "2026-12-24 05:16",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
