@@ -1,13 +1,5 @@
 [
  {
-  "run": "51107451642",
-  "date": "2026-12-22 17:13",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow step failed due to temporary HTTP 503 service unavailable errors, rate limits (HTTP 429) from free LLM and OpenRouter providers, and a Wikimedia Commons search timeout. These external API hiccups caused downstream JSON parsing and token failures.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51149018314",
   "date": "2026-12-22 19:40",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51471104167",
+  "date": "2026-12-24 02:22",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The writing step died because every free OpenRouter model it tried came back with HTTP 429 'temporarily rate-limited upstream' at the same moment, so no text could be generated. Nothing in the repo is broken by this; the same job should succeed on a retry once the free-model providers cool down (though note the earlier attempts also failed a 'only 0 Shorts written' check, which is worth a separate look if it recurs).",
+  "action": "re-ran the factory once"
  }
 ]
