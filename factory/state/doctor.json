@@ -1,13 +1,5 @@
 [
  {
-  "run": "51386167187",
-  "date": "2026-12-23 17:01",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "All available free Gemini and OpenRouter LLM models hit their daily usage rate limits and quotas (HTTP 429 and 404 errors), preventing the script from finding a video topic.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51387490774",
   "date": "2026-12-23 17:12",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The Google Drive API archive and prune script experienced a temporary network timeout or connection glitch while uploading the episode assets.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51618580428",
+  "date": "2026-12-24 16:04",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The Google Drive archive script encountered a temporary network or API timeout while uploading the video folder, which typically succeeds on a rerun.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
