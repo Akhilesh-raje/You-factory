@@ -792,11 +792,11 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "51535013585",
-  "date": "2026-12-24 07:31",
+  "run": "51534733570",
+  "date": "2026-12-24 07:37",
   "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "Both the Google Gemini and OpenRouter free-tier LLM APIs have hit their daily rate limit quotas (HTTP 429 and 404 errors), causing the topic finder to fail.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
  }
 ]
