@@ -1,13 +1,5 @@
 [
  {
-  "run": "51322584776",
-  "date": "2026-12-23 13:48",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated workflow ran out of daily quota and rate limits across all available free AI models (Gemini and OpenRouter) while trying to generate the episode text.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51345473548",
   "date": "2026-12-23 13:50",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The daily free request limit for AI models on OpenRouter has been exhausted, and the primary Gemini model is currently experiencing a service outage (HTTP 503).",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51568033478",
+  "date": "2026-12-24 11:06",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow run failed due to a combination of temporary Wikimedia Commons search rate limits, OpenRouter API daily rate limits, and a transient malformed JSON response from the free Gemini model during the writing phase.",
+  "action": "re-ran the factory once"
  }
 ]
