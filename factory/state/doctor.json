@@ -792,11 +792,11 @@
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  },
  {
-  "run": "51468971243",
-  "date": "2026-12-24 01:12",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube upload step stopped right after listing the four videos it was about to publish (the long video plus three Shorts) and exited with an error, and the follow-up Drive archive step then failed too because the upload never finished. The most likely cause is YouTube's free daily Data API quota being used up, so the API refused the upload — the same thing will keep failing until the quota resets at midnight Pacific time.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+  "run": "51478088053",
+  "date": "2026-12-24 01:16",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
  }
 ]
