@@ -1,13 +1,5 @@
 [
  {
-  "run": "51345473548",
-  "date": "2026-12-23 13:50",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The Wikimedia Commons search API experienced temporary rate-limiting ('cirrussearch-too-busy-error') and the primary Gemini model encountered an HTTP 503 service unavailable error, causing episode generation to fail on subsequent retries.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51351928191",
   "date": "2026-12-23 14:21",
   "step": "6 Upload to YouTube",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The workflow run failed due to a combination of temporary Wikimedia Commons search rate limits, OpenRouter API daily rate limits, and a transient malformed JSON response from the free Gemini model during the writing phase.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51567620662",
+  "date": "2026-12-24 11:10",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The Wikimedia search API was overloaded and the free AI models returned malformed data or were unavailable, causing the script to fall short of the required word count after four attempts.",
   "action": "re-ran the factory once"
  }
 ]
