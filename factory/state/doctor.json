@@ -796,7 +796,7 @@
   "date": "2026-12-24 07:31",
   "step": "1 Find topic",
   "kind": "quota",
-  "summary": "Both the configured Gemini free models and OpenRouter free models have exceeded their daily rate limits and quotas, causing the topic search step to fail.",
+  "summary": "Both the Google Gemini and OpenRouter free-tier LLM APIs have hit their daily rate limit quotas (HTTP 429 and 404 errors), causing the topic finder to fail.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
