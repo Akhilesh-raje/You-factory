@@ -793,10 +793,10 @@
  },
  {
   "run": "51547185821",
-  "date": "2026-12-24 09:14",
+  "date": "2026-12-24 09:17",
   "step": "6 Upload to YouTube",
   "kind": "needs_user",
-  "summary": "Both the YouTube upload and Google Drive archival steps failed, indicating that the shared Google OAuth credentials or refresh token have expired or been revoked.",
+  "summary": "The YouTube upload step failed because the YouTube OAuth refresh token has expired or been revoked. As a result, the upload script cannot authenticate to schedule or publish videos.",
   "action": "opened an issue for you"
  }
 ]
