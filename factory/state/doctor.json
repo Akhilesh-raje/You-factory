@@ -1,13 +1,5 @@
 [
  {
-  "run": "51333584776",
-  "date": "2026-12-23 12:39",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The LLM failed to return a valid topic during the research step because of a temporary generation hiccup, resulting in zero Wikipedia material fetched for the selected topic.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51334386632",
   "date": "2026-12-23 13:16",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "needs_user",
   "summary": "The YouTube upload step failed because the YouTube OAuth refresh token has expired or been revoked. As a result, the upload script cannot authenticate to schedule or publish videos.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "51551596249",
+  "date": "2026-12-24 09:29",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The Wikimedia search service was overloaded ('too busy') and the free AI models provided malformed or short responses, preventing the script from reaching the minimum word count required by the quality gate.",
+  "action": "re-ran the factory once"
  }
 ]
