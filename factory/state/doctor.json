@@ -792,11 +792,11 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "51661620640",
-  "date": "2026-12-24 20:38",
+  "run": "51661465373",
+  "date": "2026-12-24 20:39",
   "step": "1 Find topic",
   "kind": "quota",
-  "summary": "All configured free Gemini and OpenRouter LLMs failed due to rate limits and quota exhaustion, blocking topic generation.",
+  "summary": "All available free Gemini and OpenRouter LLM models hit their daily rate limit quotas (HTTP 429 and 404 errors), causing the topic-finding step to fail.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
