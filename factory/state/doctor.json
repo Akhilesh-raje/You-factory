@@ -1,13 +1,5 @@
 [
  {
-  "run": "51162447075",
-  "date": "2026-12-22 21:35",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "bug",
-  "summary": "The script crashed because it expected the AI to provide a list of 'scenes' for each chapter, but the fallback model (GLM) returned a response missing that specific data field.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/194"
- },
- {
   "run": "51203991635",
   "date": "2026-12-23 00:24",
   "step": "6 Upload to YouTube",
@@ -795,6 +787,14 @@
   "run": "51497621942",
   "date": "2026-12-24 03:32",
   "step": "2 Research, write, fact-check, quality gate",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51500137996",
+  "date": "2026-12-24 03:41",
+  "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
