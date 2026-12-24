@@ -1,13 +1,5 @@
 [
  {
-  "run": "51388664978",
-  "date": "2026-12-23 17:12",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "All available free Gemini and OpenRouter LLM models hit their rate limits or quota caps (HTTP 429 and 404 errors), causing the topic discovery step to fail.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51391256472",
   "date": "2026-12-23 17:26",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The episode generation failed because the LLM output word count (892 words) fell slightly short of the quality gate minimum threshold (937 words) during a retry attempt. This can happen due to non-deterministic LLM output length and is typically resolved on a subsequent run.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51621103796",
+  "date": "2026-12-24 16:35",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated workflow failed because the primary Gemini LLM returned a 503 service error and all fallback Openrouter free models hit their daily rate limits (HTTP 429), preventing the script from generating and validating the episode text.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
