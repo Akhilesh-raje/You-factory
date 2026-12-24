@@ -1,13 +1,5 @@
 [
  {
-  "run": "51238925732",
-  "date": "2026-12-23 04:45",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "Wikimedia Commons API encountered intermittent service overload ('cirrussearch-too-busy-error') while fetching background research assets, and the LLM generation attempts temporarily failed to produce valid Shorts outputs before succeeding on later attempts, but the step failed overall due to rate limits or transient search timeouts.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51249745841",
   "date": "2026-12-23 05:28",
   "step": "2 Research, write, fact-check, quality gate",
@@ -794,6 +786,14 @@
  {
   "run": "51510182070",
   "date": "2026-12-24 04:50",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51512020159",
+  "date": "2026-12-24 05:06",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
