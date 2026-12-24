@@ -1,13 +1,5 @@
 [
  {
-  "run": "51394014514",
-  "date": "2026-12-23 17:44",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated video factory hit a 429 rate limit and daily quota exhaustion across all configured free Gemini and OpenRouter LLM providers while trying to research the episode.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51389695955",
   "date": "2026-12-23 17:56",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The workflow failed due to Wikimedia Commons returning rate limit and busy errors during the photo search stage, along with transient API rate limits on the free LLM models.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51625925313",
+  "date": "2026-12-24 17:04",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow step failed because the primary Gemini LLM experienced temporary 503 service unavailable errors and Wikimedia Commons searches failed due to high traffic, causing subsequent retries to exhaust free tier rate limits.",
   "action": "re-ran the factory once"
  }
 ]
