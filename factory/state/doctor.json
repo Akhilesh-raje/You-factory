@@ -1,13 +1,5 @@
 [
  {
-  "run": "51441303957",
-  "date": "2026-12-23 21:40",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51443123905",
   "date": "2026-12-23 21:51",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51667781972",
+  "date": "2026-12-24 21:23",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "All free AI models exhausted their daily request and quota limits, resulting in HTTP 429 and 404 rate-limit errors.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
