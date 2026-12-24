@@ -1,0 +1,871 @@
+{
+ "title": "Why Do LEOPARDS Roam These Crowded City Streets?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/mumbai_skyline.jpg",
+   "caption": "Mumbai skyline at dusk",
+   "sub": "Mumbai",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Picture the busiest city streets you know, packed with millions of people, bright lights, and honking cars. Now imagine a large apex predator padding silently down that exact same pavement at three in the morning. I'm Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "predator",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MUMBAI, INDIA"
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261224r1097/mumbaiclimate.jpg",
+     "caption": "Sunset over Bandstand",
+     "sub": "Mumbai",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/india_relief_location_map.jpg",
+   "caption": "Location map of India",
+   "sub": "India",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "This isn't a remote wilderness. This is Mumbai, one of the most densely populated megalopolises on the planet. And right at its edge sits a massive forested sanctuary.",
+   "shots": [
+    {
+     "cue": "mumbai",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DENSE METROPOLIS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "INSIDE SANJAY GANDHI PARK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/shashank1995.jpg",
+   "caption": "Sanjay Gandhi National Park",
+   "sub": "Borivali",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Sanjay Gandhi National Park covers about one hundred four square kilometers, occupying most of Mumbai's northern suburbs. More than two million visitors crowd its trails every single year. But the human visitors leave when the sun goes down.",
+   "shots": [
+    {
+     "cue": "kilometers",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SGNP BOUNDARY"
+    },
+    {
+     "cue": "visitors",
+     "type": "image",
+     "src": "images/ep20261224r1097/hajiali.jpg",
+     "caption": "Haji Ali Dargah causeway",
+     "sub": "Mumbai",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/monkey_brothers.jpg",
+   "caption": "Monkeys sharing fruit",
+   "sub": "SGNP",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "The protected land is home to over one thousand plant species, fifty species of mammals, and a leopard population whose density is among the highest ever recorded for the species anywhere on Earth.",
+   "shots": [
+    {
+     "cue": "leopard",
+     "type": "image",
+     "src": "images/ep20261224r1097/two_rhesus_macaques_embracin.jpg",
+     "caption": "Rhesus macaques",
+     "sub": "Mumbai",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANCIENT STONE AND WATER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/elephanta_caves_india_shiva.jpg",
+   "caption": "Ancient stone sculpture",
+   "sub": "Kanheri Caves",
+   "move": "out",
+   "date": "1ST CENTURY BCE",
+   "narration": "This wild landscape has deep ancient roots. Long before modern Mumbai was built, the forested tract lay on an ancient trading route connecting historic ports like Sopara and Kalyan. Right in the center of the park lie the Kanheri Caves.",
+   "shots": [
+    {
+     "cue": "route",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT PORTS"
+    },
+    {
+     "cue": "caves",
+     "type": "image",
+     "src": "images/ep20261224r1097/mani_bhavan_01.jpg",
+     "caption": "Historic architecture",
+     "sub": "Mumbai",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/taj_mahal_palace_hotel.jpg",
+   "caption": "Historic landmark",
+   "sub": "Mumbai",
+   "move": "left",
+   "date": "1ST CENTURY BCE",
+   "narration": "Sculpted by Buddhist monks between the ninth and first centuries before the common era, these caves were carved directly out of massive basaltic rock. Today, they serve as a quiet reminder of a very different era.",
+   "shots": [
+    {
+     "cue": "rock",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BASALT OUTCROP"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NOCTURNAL HUNT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/chowpatti.jpg",
+   "caption": "Mumbai street scene",
+   "sub": "Mumbai",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "When night falls over Mumbai's suburbs, the park boundaries blur. Leopards leave the forest cover entirely. They slip past informal settlements, cross busy roads, and enter apartment complexes looking for stray dogs.",
+   "shots": [
+    {
+     "cue": "settlements",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "URBAN EDGE"
+    },
+    {
+     "cue": "dogs",
+     "type": "image",
+     "src": "images/ep20261224r1097/hanging_gardens_5.jpg",
+     "caption": "Hanging Gardens greenery",
+     "sub": "Mumbai",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/mumbai_skyline.jpg",
+   "caption": "Metropolitan lights",
+   "sub": "Mumbai",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Remarkably, they manage this right under the noses of millions of residents without being seen. Studies show that human-leopard interactions here are shaped by food availability and urban waste, turning the city edge into a strange landscape of shared spaces.",
+   "shots": [
+    {
+     "cue": "residents",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MEGALOPOLIS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIVING ON THE EDGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/shashank1995.jpg",
+   "caption": "Park border view",
+   "sub": "SGNP",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Of course, sharing a city with apex predators brings immense tension. Over the years, tragic encounters have occurred right outside residential doorways in neighborhoods like Mulund and Thane, reminding everyone of the high stakes involved.",
+   "shots": [
+    {
+     "cue": "tension",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MULUND & THANE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/mumbaiclimate.jpg",
+   "caption": "Mumbai evening light",
+   "sub": "Mumbai",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "New transport tunnels and expanding infrastructure continue to press against the park's fragile borders. Yet the leopards keep coming back, navigating the concrete labyrinth of Mumbai every single night. I'm Maya. This was Polo—drop a comment with your thoughts, subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "tunnels",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PROTECTED ZONE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TUNNELS BENEATH THE FOREST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/hanging_gardens_5.jpg",
+   "caption": "Sanjay Gandhi National Park",
+   "move": "out",
+   "sub": "Borivali",
+   "date": "MODERN ERA",
+   "narration": "The pressure on Mumbai's wild core doesn't stop at street level. Deep engineering projects are cutting straight through the ancient basalt. What happens when giant boring machines meet an eco-sensitive zone?",
+   "shots": [
+    {
+     "cue": "deep",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TWIN TUNNEL PROJECT"
+    },
+    {
+     "cue": "basalt",
+     "type": "image",
+     "src": "images/ep20261224r1097/taj_mahal_palace_hotel.jpg",
+     "caption": "Mumbai landmark",
+     "sub": "Mumbai",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/hajiali.jpg",
+   "caption": "Mumbai evening",
+   "move": "out",
+   "sub": "Mumbai",
+   "date": "MODERN ERA",
+   "narration": "In recent years, the State Board of Wildlife approved clearing over one hundred trees in the core area for the Borivali to Thane twin tunnel. Then another alignment added thousands more affected trees.",
+   "shots": [
+    {
+     "cue": "trees",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FOREST DIVERSIFIED"
+    },
+    {
+     "cue": "alignment",
+     "type": "image",
+     "src": "images/ep20261224r1097/india_relief_location_map.jpg",
+     "caption": "India relief map",
+     "sub": "India",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/chowpatti.jpg",
+   "caption": "Mumbai street life",
+   "sub": "Mumbai",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Environmentalists warn that explosives and shaft construction fracture delicate habitats. But the government argues these underground routes are vital for the city's overflowing traffic. Yet, beneath the ground, the forest fights back in unexpected ways.",
+   "shots": [
+    {
+     "cue": "explosives",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ECOLOGICAL FRAGMENTATION"
+    },
+    {
+     "cue": "traffic",
+     "type": "image",
+     "src": "images/ep20261224r1097/mani_bhavan_01.jpg",
+     "caption": "Mumbai skyline",
+     "move": "out",
+     "sub": "Mumbai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/monkey_brothers.jpg",
+   "caption": "Monkeys sharing fruit",
+   "sub": "SGNP",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Water bodies like Vihar Lake and Tulsi Lake, built in the nineteenth century for Mumbai's water supply, sit right in the park's heart. They also double as home to wild mugger crocodiles. But what lives on the water's edge is even more surprising.",
+   "shots": [
+    {
+     "cue": "crocodiles",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WATER CATCHMENTS"
+    },
+    {
+     "cue": "surprising",
+     "type": "image",
+     "src": "images/ep20261224r1097/two_rhesus_macaques_embracin.jpg",
+     "caption": "Rhesus macaques",
+     "sub": "Mumbai",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GHOSTLY NEIGHBORS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/elephanta_caves_india_shiva.jpg",
+   "caption": "Haji Ali Dargah",
+   "move": "out",
+   "sub": "Mumbai",
+   "date": "MODERN ERA",
+   "narration": "Let's talk about the human side of this concrete jungle boundary. Thousands of families live in makeshift settlements inside the eco-sensitive zone. But who were the very first people here?",
+   "shots": [
+    {
+     "cue": "boundary",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SHANTY SETTLEMENTS"
+    },
+    {
+     "cue": "people",
+     "type": "image",
+     "src": "images/ep20261224r1097/hanging_gardens_5.jpg",
+     "caption": "Mani Bhavan",
+     "move": "left",
+     "sub": "Mumbai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/hajiali.jpg",
+   "caption": "Hanging Gardens",
+   "move": "left",
+   "sub": "Mumbai",
+   "date": "MODERN ERA",
+   "narration": "The forest department notes about two thousand Adivasi individuals living in forty three hamlets along the park edges, considering themselves original inhabitants. But tens of thousands of other families have encroached on protected land.",
+   "shots": [
+    {
+     "cue": "inhabitants",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "43 HAMLETS"
+    },
+    {
+     "cue": "land",
+     "type": "image",
+     "src": "images/ep20261224r1097/mumbai_skyline.jpg",
+     "caption": "Park fringe",
+     "move": "left",
+     "sub": "Borivali"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/mumbaiclimate.jpg",
+   "caption": "Mumbai crowd",
+   "move": "left",
+   "sub": "Mumbai",
+   "date": "MODERN ERA",
+   "narration": "Court orders for removal have lingered since the nineties. Yet protests stall demolition drives again and again. Why do leopards keep hunting in these exact neighborhoods instead of retreating deep into the hills?",
+   "shots": [
+    {
+     "cue": "demolition",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HIGH COURT ORDERS"
+    },
+    {
+     "cue": "hills",
+     "type": "image",
+     "src": "images/ep20261224r1097/mani_bhavan_01.jpg",
+     "caption": "Mumbai sunset",
+     "move": "left",
+     "sub": "Mumbai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/india_relief_location_map.jpg",
+   "caption": "Mumbai night lights",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Mumbai",
+   "date": "MODERN ERA",
+   "narration": "Because the urban edge offers an all-you-can-eat buffet of feral dogs, pigs, and open garbage dumps. The leopards aren't lost. They are expert urban hunters making a living in a city of twenty million people. Drop a comment below with whether you could ever live next door to an apex predator, and subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "buffet",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "URBAN FORAGING"
+    },
+    {
+     "cue": "predator",
+     "type": "image",
+     "src": "images/ep20261224r1097/taj_mahal_palace_hotel.jpg",
+     "caption": "India map",
+     "move": "left",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET CAT MAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/chowpatti.jpg",
+   "caption": "Mumbai skyline",
+   "move": "left",
+   "sub": "Mumbai",
+   "date": "MODERN ERA",
+   "narration": "How do these big cats move through a city of twenty million without tripping over a single human? Researchers tracking them found something unbelievable.",
+   "shots": [
+    {
+     "cue": "cats",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RADIO COLLARS"
+    },
+    {
+     "cue": "human",
+     "type": "image",
+     "src": "images/ep20261224r1097/monkey_brothers.jpg",
+     "caption": "Mumbai street scene",
+     "move": "left",
+     "sub": "Mumbai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/elephanta_caves_india_shiva.jpg",
+   "caption": "Sanjay Gandhi National Park",
+   "move": "left",
+   "sub": "Borivali",
+   "date": "MODERN ERA",
+   "narration": "Leopards in Sanjay Gandhi National Park use complex mental maps of drainage culverts and pitch-black stream beds. They treat concrete storm drains as underground highways.",
+   "shots": [
+    {
+     "cue": "culverts",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STORM DRAINS"
+    },
+    {
+     "cue": "highways",
+     "type": "image",
+     "src": "images/ep20261224r1097/shashank1995.jpg",
+     "caption": "Haji Ali causeway",
+     "move": "left",
+     "sub": "Mumbai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/two_rhesus_macaques_embracin.jpg",
+   "caption": "Hanging Gardens",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Mumbai",
+   "date": "MODERN ERA",
+   "narration": "By day, they squeeze into tiny patches of secondary scrub or rest right beside active railway tracks. Then, the exact second factory shifts change and foot traffic drops, they vanish upward.",
+   "shots": [
+    {
+     "cue": "scrub",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DAYTIME RESTING"
+    },
+    {
+     "cue": "upward",
+     "type": "image",
+     "src": "images/ep20261224r1097/hanging_gardens_5.jpg",
+     "caption": "India map",
+     "move": "right",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/hajiali.jpg",
+   "caption": "Monkeys sharing fruit",
+   "move": "right",
+   "sub": "SGNP",
+   "date": "MODERN ERA",
+   "narration": "They scale perimeter walls of apartment complexes with zero sound. But what happens when they actually step onto a residential balcony at two in the morning?",
+   "shots": [
+    {
+     "cue": "walls",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VERTICAL SCALING"
+    },
+    {
+     "cue": "morning",
+     "type": "image",
+     "src": "images/ep20261224r1097/mumbai_skyline.jpg",
+     "caption": "Mumbai evening",
+     "move": "right",
+     "sub": "Mumbai"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "INSIDE THE APARTMENT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/mumbaiclimate.jpg",
+   "caption": "Rhesus macaques",
+   "move": "right",
+   "sub": "Mumbai",
+   "date": "MODERN ERA",
+   "narration": "Let's answer the ultimate question. Why do leopards hunt inside bustling Mumbai apartments? The answer comes down to geometry and easy meals.",
+   "shots": [
+    {
+     "cue": "question",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "APARTMENT HUNTS"
+    },
+    {
+     "cue": "meals",
+     "type": "image",
+     "src": "images/ep20261224r1097/india_relief_location_map.jpg",
+     "caption": "Mani Bhavan",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Mumbai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/mani_bhavan_01.jpg",
+   "caption": "Mumbai landmark",
+   "move": "right",
+   "sub": "Mumbai",
+   "date": "MODERN ERA",
+   "narration": "Many ground-floor apartments in suburban housing societies sit flush against the park's dense brush. Stray dogs sleep right outside residents' front doors for warmth and scraps.",
+   "shots": [
+    {
+     "cue": "societies",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GROUND FLOOR"
+    },
+    {
+     "cue": "scraps",
+     "type": "image",
+     "src": "images/ep20261224r1097/taj_mahal_palace_hotel.jpg",
+     "caption": "Mumbai streets",
+     "move": "right",
+     "sub": "Mumbai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/chowpatti.jpg",
+   "caption": "Mumbai night",
+   "move": "right",
+   "sub": "Mumbai",
+   "date": "MODERN ERA",
+   "narration": "To a leopard pacing the perimeter, a sleeping dog on a concrete porch isn't a pet—it's fast, high-calorie prey. The predator leaps the wall, grabs the target in seconds, and bolts back into the dark.",
+   "shots": [
+    {
+     "cue": "porch",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PREY TARGET"
+    },
+    {
+     "cue": "dark",
+     "type": "image",
+     "src": "images/ep20261224r1097/monkey_brothers.jpg",
+     "caption": "Park edge",
+     "move": "right",
+     "sub": "Borivali"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1097/shashank1995.jpg",
+   "caption": "Mumbai twilight",
+   "move": "right",
+   "sub": "Mumbai",
+   "date": "MODERN ERA",
+   "narration": "Most residents never even wake up while it happens right outside their window. Would you be able to sleep knowing an apex predator is walking past your door? Drop a comment below, and subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "window",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SILENT COEXISTENCE"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261224r1097/elephanta_caves_india_shiva.jpg",
+     "caption": "India map",
+     "move": "right",
+     "sub": "India"
+    }
+   ]
+  }
+ ]
+}
