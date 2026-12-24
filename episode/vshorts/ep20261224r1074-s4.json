@@ -1,0 +1,42 @@
+{
+ "title": "THE UNDERGROUND / CATHEDRALS OF SEWAGE",
+ "shortTitle": [
+  "THE UNDERGROUND",
+  "CATHEDRALS OF SEWAGE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261224r1074/alexandra_beam_engine_crossn.jpg",
+   "caption": "Crossness beam engines",
+   "sub": "Bexley, London",
+   "move": "in",
+   "narration": "To save London from cholera, engineer Joseph Bazalgette built ornate underground palaces masquerading as sewage stations.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261224r1074/rust_crossness_pumping_stati.jpg",
+   "caption": "Victorian ironwork",
+   "sub": "Crossness station",
+   "move": "left",
+   "narration": "Sites like Crossness featured lavish decorative cast iron and steam beam engines designed to lift millions of gallons eastward against gravity.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "9,000,000+",
+   "label": "Londoners served today",
+   "narration": "The network spanned over 1,100 miles of street sewers and still services nine million modern citizens today. Discover more history on Polo!",
+   "shots": [],
+   "bg": "images/ep20261224r1074/alexandra_beam_engine_crossn.jpg"
+  }
+ ]
+}

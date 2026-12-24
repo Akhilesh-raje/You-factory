@@ -1,0 +1,51 @@
+{
+ "title": "LONDON'S DEADLY / BROAD STREET PUMP",
+ "shortTitle": [
+  "LONDON'S DEADLY",
+  "BROAD STREET PUMP"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261224r1074/a_drop_of_thames_water_by_pu.jpg",
+   "caption": "Contaminated water",
+   "sub": "Punch cartoon",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "In 1854, physician John Snow proved cholera was water-borne simply by wrenching the handle off a neighbourhood street pump in Soho.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "10,738",
+   "label": "cholera deaths (1853-54)",
+   "narration": "Over ten thousand Londoners died in that outbreak alone, while Victorian medical officials stubbornly insisted bad smells caused the plague.",
+   "shots": [],
+   "bg": "images/ep20261224r1074/alexandra_beam_engine_crossn.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "United Kingdom"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SOHO, LONDON",
+   "narration": "Investigators later found a leaking sewer running right next to the public well. Catch how clean engineering beat cholera on Polo!",
+   "shots": [],
+   "bg": "images/ep20261224r1074/rust_crossness_pumping_stati.jpg"
+  }
+ ]
+}
