@@ -1,0 +1,779 @@
+{
+ "title": "Why Does the Tiniest Fox Have GIANT Ears?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/fennec_fox_vulpes_zerda.jpg",
+   "caption": "Fennec fox",
+   "sub": "Norfolk Zoo",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "The fennec fox is the smallest fox on Earth — and it has the biggest ears for its body size of any canine. No dog, wolf or fox comes close. Those ears are doing two jobs at once. One keeps it alive. The other finds its dinner... underground. I'm Maya, and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "biggest",
+     "type": "image",
+     "src": "images/ep20261224r940/desert_fennec_sahara_fox_in.jpg",
+     "caption": "Sahara fennec",
+     "sub": "North Africa",
+     "move": "left"
+    },
+    {
+     "cue": "underground",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Sudan"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Sudan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FENNEC RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/sahara_satellite_hires.jpg",
+   "caption": "Sahara from space",
+   "sub": "2002",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "The Sahara is the largest hot desert in the world — about 9.2 million square kilometres. In the northern part of the fennec's range, less than 100 millimetres of rain falls in a whole year. So how does a fox that weighs about a kilogram survive out there? Its ears are the answer. But not in the way you'd guess.",
+   "shots": [
+    {
+     "cue": "100",
+     "type": "image",
+     "src": "images/ep20261224r940/ghardaia01.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "ears",
+     "type": "image",
+     "src": "images/ep20261224r940/sahara_real_color.jpg",
+     "caption": "Sahara, real colour",
+     "sub": "1972",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SMALL FOX, BIG NUMBERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/fennecus_zerda_05_mwnh_1387.jpg",
+   "caption": "Fennec skull",
+   "sub": "Museum Wiesbaden",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "Let's get the numbers straight. A female fennec is about 35 to 40 centimetres long, head to body. Males are barely bigger. They weigh between 1 and 1.9 kilograms. And the ears? Nine to ten centimetres — roughly a quarter of the whole body. On a fox that small, that's a lot of ear.",
+   "shots": [
+    {
+     "cue": "weigh",
+     "type": "info",
+     "kind": "bars",
+     "title": "Fennec, tip to tail",
+     "sub": "centimetres, adults",
+     "items": [
+      {
+       "label": "Body",
+       "value": 39.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Tail",
+       "value": 25.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Ears",
+       "value": 10.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "quarter",
+     "type": "info",
+     "kind": "compare",
+     "title": "Ears vs body length",
+     "items": [
+      {
+       "label": "Ears",
+       "value": "~10 cm",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Body",
+       "value": "~39 cm",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/dogs_jackals_wolves_and_foxe.jpg",
+   "caption": "Foxes and their relatives",
+   "sub": "19th-century plate",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "TODAY",
+   "narration": "Here's the thing nobody tells you. The fennec is one of eight 'desert foxes' — Vulpes species that all took their own route into the sand. All eight grew big ears, sandy coats, dark eyes and specialised kidneys. So those ears aren't a fluke. They're a survival tool. And the first job is the one you can't see.",
+   "shots": [
+    {
+     "cue": "eight",
+     "type": "image",
+     "src": "images/ep20261224r940/bfal_sote_shade_jpg.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "kidneys",
+     "type": "image",
+     "src": "images/ep20261224r940/fennec_fox_vulpes_zerda.jpg",
+     "caption": "Sand-coloured coat",
+     "sub": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/sahara_satellite_hires.jpg",
+   "caption": "Sand sea from orbit",
+   "sub": "2002",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "The name 'fennec' comes from the Arabic word fanak. And by DNA, its closest living relative is another desert specialist — Blanford's fox. Eight desert foxes, spread across different continents, all solving the same problem: heat, sand, and almost no water. The ears are the loudest part of that solution. And they start with heat.",
+   "shots": [
+    {
+     "cue": "fanak",
+     "type": "image",
+     "src": "images/ep20261224r940/ghardaia01.jpg",
+     "caption": "Ghardaia, Algeria",
+     "sub": "1970",
+     "move": "left"
+    },
+    {
+     "cue": "heat",
+     "type": "image",
+     "src": "images/ep20261224r940/sunset_in_sahara.jpg",
+     "caption": "Heat and dust",
+     "sub": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A RADIATOR WITH FUR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/thermoregulation_simplified.jpg",
+   "caption": "How bodies dump heat",
+   "sub": "2006 diagram",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "The first job is cooling. Those ears are thin, packed with blood vessels, and they stick out into the air. Heat leaves the body through them. The fennec's ear-to-body ratio is the greatest in the whole canid family — and that's very likely what it's for. A radiator. Attached to a fox.",
+   "shots": [
+    {
+     "cue": "vessels",
+     "type": "image",
+     "src": "images/ep20261224r940/desert_fox_portrait.jpg",
+     "caption": "Ears, close up",
+     "sub": "Little Rann of Kutch",
+     "move": "in"
+    },
+    {
+     "cue": "radiator",
+     "type": "image",
+     "src": "images/ep20261224r940/special_air_service_in_north.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/desert_fox_50862664632.jpg",
+   "caption": "Desert fox",
+   "sub": "2020",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "Look closer and there's something odd. The inside of a fennec's ear is so densely haired that you can't even see the ear canal. The edges are whitish, the back carries reddish stripes, and the whole ear is thin enough to dump heat fast. Thin, huge and furry. That's a cooling organ.",
+   "shots": [
+    {
+     "cue": "canal",
+     "type": "image",
+     "src": "images/ep20261224r940/libya_5101_fozzigiaren_arch.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "stripes",
+     "type": "image",
+     "src": "images/ep20261224r940/fennecus_zerda_05_mwnh_1387.jpg",
+     "caption": "Skull and ear opening",
+     "sub": "",
+     "move": "in"
+    },
+    {
+     "cue": "furry",
+     "type": "image",
+     "src": "images/ep20261224r940/sahara_real_color.jpg",
+     "caption": "Thin shade, hard sun",
+     "sub": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/sunset_in_sahara.jpg",
+   "caption": "Night falls on the Sahara",
+   "sub": "2018",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "But cooling only works if you stop losing water. So the fennec barely moves by day. It's nocturnal — out in the cooler hours, which cuts the water it loses to panting. Its kidneys are large and dense, built to hold on to water when there isn't any. And its sand-coloured fur bounces sunlight off by day... and holds warmth in at night.",
+   "shots": [
+    {
+     "cue": "nocturnal",
+     "type": "image",
+     "src": "images/ep20261224r940/libya_5391_ubari_lakes_luca.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "kidneys",
+     "type": "image",
+     "src": "images/ep20261224r940/vegetation_africa.jpg",
+     "caption": "Africa's biomes",
+     "sub": "2009",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/algeria_sahara_desert_photo.jpg",
+   "caption": "Empty sand, Algeria",
+   "sub": "2014 drone photo",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "But keeping cool doesn't fill a stomach. In a desert this empty, dinner is buried under the sand. And that's where those ears start doing something much stranger — something you can't see.",
+   "shots": [
+    {
+     "cue": "buried",
+     "type": "image",
+     "src": "images/ep20261224r940/libya_5101_fozzigiaren_arch.jpg",
+     "caption": "Tadrart Acacus, Libya",
+     "sub": "",
+     "move": "out"
+    },
+    {
+     "cue": "stranger",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Libya",
+      "Niger",
+      "Mali",
+      "Mauritania",
+      "Chad"
+     ],
+     "highlight": [
+      "Algeria",
+      "Libya",
+      "Niger",
+      "Mali"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SAND SEAS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DINNER UNDER THE SAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/desert_fox_portrait.jpg",
+   "caption": "Listening",
+   "sub": "Little Rann of Kutch",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "The fennec hunts alone, and it digs. Insects, small rodents, lizards, birds and their eggs, fruit, leaves, roots, tubers — it eats almost anything it can find. But it doesn't need to see its prey. It needs to hear it. Something small, moving in the sand, just below the surface.",
+   "shots": [
+    {
+     "cue": "digs",
+     "type": "image",
+     "src": "images/ep20261224r940/vue_de_taghit.jpg",
+     "caption": "Taghit, Algeria",
+     "sub": "2008",
+     "move": "left"
+    },
+    {
+     "cue": "hear",
+     "type": "image",
+     "src": "images/ep20261224r940/saharan_topographic_elements.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Tunisia",
+    "Libya",
+    "Morocco",
+    "Mali",
+    "Niger",
+    "Mauritania"
+   ],
+   "highlight": [
+    "Algeria"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ALGERIAN SAHARA",
+   "date": "TODAY",
+   "narration": "And here's the proof the ears are working. In the Algerian Sahara, researchers collected 114 scats — droppings — and found more than 400 insects inside them, plus plant fragments, date palm fruit, and bits of birds, mammals and lizards. Lots of small meals. Almost no water. The fennec gets most of its moisture from what it eats.",
+   "shots": [
+    {
+     "cue": "114",
+     "type": "image",
+     "src": "images/ep20261224r940/village_telly_in_mali.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "400",
+     "type": "image",
+     "src": "images/ep20261224r940/die_gartenlaube_1875_b_033.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "moisture",
+     "type": "image",
+     "src": "images/ep20261224r940/libya_5391_ubari_lakes_luca.jpg",
+     "caption": "Ubari oasis, Libya",
+     "sub": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/caravan_in_the_desert.jpg",
+   "caption": "Caravan, Morocco",
+   "sub": "2013",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "It hunts alone. It digs in the sand for small vertebrates and insects. Some fennecs bury prey to save for later, and others search for food near human settlements. When there's water, it drinks. Mostly, though, it doesn't need to. But finding dinner is only half the problem — the other half is not becoming dinner.",
+   "shots": [
+    {
+     "cue": "bury",
+     "type": "image",
+     "src": "images/ep20261224r940/vue_de_taghit.jpg",
+     "caption": "Taghit, Algeria",
+     "sub": "",
+     "move": "in"
+    },
+    {
+     "cue": "dinner",
+     "type": "image",
+     "src": "images/ep20261224r940/mathendous_giraffes.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A NEIGHBOURHOOD UNDERGROUND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/algeria_sahara_desert_photo.jpg",
+   "caption": "Dunes, Algeria",
+   "sub": "2014 drone photo",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "Fennec families dig dens into sand dunes. In compacted ground, one den can be about 120 square metres — with up to 15 entrances. In loose sand, the den is simpler: one entrance, one chamber. And the paws are covered in dense fur, so the fox can walk on hot sand.",
+   "shots": [
+    {
+     "cue": "120",
+     "type": "image",
+     "src": "images/ep20261224r940/tuarick_in_a_shirt_of_leathe.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "15",
+     "type": "image",
+     "src": "images/ep20261224r940/bestias11_jpg.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "paws",
+     "type": "image",
+     "src": "images/ep20261224r940/desert_fox_pups_suckling.jpg",
+     "caption": "Pups",
+     "sub": "Little Rann of Kutch",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/bestias11_jpg.jpg",
+   "caption": "Dune seas and mountains",
+   "sub": "Sahara map",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "And it's not just one den. In some places, different families link their burrows together, or build right next to each other. A whole neighbourhood under the sand. But here's the catch: we barely know how they live, because most of what we've learned comes from captive animals.",
+   "shots": [
+    {
+     "cue": "link",
+     "type": "image",
+     "src": "images/ep20261224r940/scramble_for_africa_1880_191.jpg",
+     "caption": "Ubari oasis, Libya",
+     "move": "in"
+    },
+    {
+     "cue": "captive",
+     "type": "image",
+     "src": "images/ep20261224r940/smallhuddle.jpg",
+     "caption": "Ghardaia, Algeria",
+     "move": "in",
+     "sub": "1970"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/desert_fox_pups_suckling.jpg",
+   "caption": "Pups in the sand",
+   "sub": "",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "The pups stay in that den for months. They open their eyes at 8 to 11 days, get weaned at around 61 to 70 days, and the adults keep feeding them until they're about 16 or 17 weeks old. Both parents raise them — and fennec foxes mate for life. But out here, the den isn't always safe.",
+   "shots": [
+    {
+     "cue": "weaned",
+     "type": "image",
+     "src": "images/ep20261224r940/fenecs_crop.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "mate",
+     "type": "image",
+     "src": "images/ep20261224r940/dogs_jackals_wolves_and_foxe.jpg",
+     "caption": "Foxes and relatives",
+     "sub": "",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "safe",
+     "type": "image",
+     "src": "images/ep20261224r940/the_gateway_to_the_sahara_ob.jpg",
+     "caption": "Sahara, from an old book",
+     "sub": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHO EATS THE FOX",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Libya",
+    "Algeria",
+    "Niger",
+    "Chad",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt",
+    "Libya",
+    "Algeria",
+    "Niger",
+    "Chad",
+    "Sudan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SAHARA HEARTLAND",
+   "date": "TODAY",
+   "narration": "Pups are taken by the Pharaoh eagle-owl. Adults and pups can fall to jackals and striped hyenas. But nomads in the Sahara say something else: the fennec is so fast, and turns so sharply, that even their Saluki dogs hardly ever catch it. So what does catch it? Us.",
+   "shots": [
+    {
+     "cue": "pharaoh",
+     "type": "image",
+     "src": "images/ep20261224r940/journal_pone_0076514_g004.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "saluki",
+     "type": "image",
+     "src": "images/ep20261224r940/tuarick_in_a_shirt_of_leathe.jpg",
+     "caption": "Tuarick, 1821",
+     "sub": "Lyon, 1821",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "us",
+     "type": "image",
+     "src": "images/ep20261224r940/camels_at_a_t_benhaddou_saha.jpg",
+     "caption": "Aït Benhaddou, Morocco",
+     "sub": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/psm_v53_d189_a_caravan_on_it.jpg",
+   "caption": "A caravan on its march",
+   "sub": "",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "In North Africa, fennecs are commonly trapped for exhibition or sale to tourists. Expanding settlements in southern Morocco pushed them out of some areas entirely. Roadwork, mining, oil fields and new towns are all listed as threats. And yet — the fennec is not endangered. As of 2015, it's listed as least concern.",
+   "shots": [
+    {
+     "cue": "trapped",
+     "type": "image",
+     "src": "images/ep20261224r940/caravan_in_the_desert.jpg",
+     "caption": "Caravan, Morocco",
+     "sub": "",
+     "move": "out"
+    },
+    {
+     "cue": "least",
+     "type": "image",
+     "src": "images/ep20261224r940/haratin_women_of_telouet_sou.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/camels_at_a_t_benhaddou_saha.jpg",
+   "caption": "Aït Benhaddou, Morocco",
+   "sub": "",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "Here's the uncomfortable part. Fennecs are bred commercially as exotic pets. Breeders take pups from their mothers to hand-raise them, because tame foxes sell for more. And in captivity, some foxes pace their enclosures for hours. In 2020, 15 US states allowed fox ownership with no paperwork at all.",
+   "shots": [
+    {
+     "cue": "pace",
+     "type": "image",
+     "src": "images/ep20261224r940/niger_toubou_people_at_koul.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "2020",
+     "type": "image",
+     "src": "images/ep20261224r940/ball_python_16271012717.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Tunisia",
+    "Morocco",
+    "Libya",
+    "Mali",
+    "Niger",
+    "Mauritania"
+   ],
+   "highlight": [
+    "Algeria"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ALGERIA",
+   "date": "TODAY",
+   "narration": "Which is strange, because people have wanted this fox for a very long time. The Roman poet Martial described a 'long-eared fox' kept as a popular pet — probably a fennec. Today it's the national animal of Algeria, and the football team is nicknamed Les Fennecs. It even turns up in The Little Prince.",
+   "shots": [
+    {
+     "cue": "martial",
+     "type": "image",
+     "src": "images/ep20261224r940/die_gartenlaube_1875_b_033.jpg",
+     "caption": "19th-century print",
+     "sub": "",
+     "move": "in"
+    },
+    {
+     "cue": "football",
+     "type": "image",
+     "src": "images/ep20261224r940/types_of_mankind_or_ethnolog.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "prince",
+     "type": "image",
+     "src": "images/ep20261224r940/the_gateway_to_the_sahara_ob.jpg",
+     "caption": "The Sahara, in print",
+     "sub": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TWO JOBS, ONE EAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/desert_fox_50862664632.jpg",
+   "caption": "Desert fox, listening",
+   "sub": "",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "So here's the answer. Those ears are a two-in-one tool. Thin, huge and full of blood vessels, they dump heat in a place where overheating is the default. And they're big enough to catch the tiny sounds of insects and rodents moving under the sand — so the fox digs straight to dinner. Big ears. Tiny body. One very efficient desert machine.",
+   "shots": [
+    {
+     "cue": "blood",
+     "type": "image",
+     "src": "images/ep20261224r940/thermoregulation_simplified.jpg",
+     "caption": "Heat loss diagram",
+     "sub": "",
+     "move": "in"
+    },
+    {
+     "cue": "dinner",
+     "type": "image",
+     "src": "images/ep20261224r940/camel_caravan_going_through.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r940/desert_fennec_sahara_fox_in.jpg",
+   "caption": "Fennec, Sahara",
+   "sub": "",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "And if you ever see one in a zoo, look at the ears first. They're not decoration. They're the reason a one-kilogram fox owns the biggest hot desert on Earth. So — whose weird body part should I take apart next? Tell me in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "zoo",
+     "type": "image",
+     "src": "images/ep20261224r940/camel_caravan_in_the_sahara.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "desert",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Sudan"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Sudan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE SAHARA"
+    }
+   ]
+  }
+ ]
+}

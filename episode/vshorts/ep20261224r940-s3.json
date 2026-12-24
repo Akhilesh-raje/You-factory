@@ -1,0 +1,62 @@
+{
+ "title": "A ROMAN PET / FROM THE SAHARA",
+ "shortTitle": [
+  "A ROMAN PET",
+  "FROM THE SAHARA"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261224r940/die_gartenlaube_1875_b_033.jpg",
+   "caption": "19th-century print",
+   "sub": "",
+   "move": "in",
+   "narration": "In Roman times, a Roman poet described a 'long-eared fox' kept as a popular pet.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Probably a fennec",
+   "narration": "It was probably a fennec.",
+   "shots": [],
+   "bg": "images/ep20261224r940/sahara_satellite_hires.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Tunisia",
+    "Morocco",
+    "Libya",
+    "Mali",
+    "Niger"
+   ],
+   "highlight": [
+    "Algeria"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ALGERIA",
+   "narration": "Today, that same fox is the national animal of Algeria — and the football team is called Les Fennecs.",
+   "shots": [],
+   "bg": "images/ep20261224r940/caravan_in_the_desert.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261224r940/the_gateway_to_the_sahara_ob.jpg",
+   "caption": "The Sahara, in print",
+   "sub": "",
+   "move": "right",
+   "narration": "It even appears in The Little Prince. Full story on Polo.",
+   "shots": []
+  }
+ ]
+}

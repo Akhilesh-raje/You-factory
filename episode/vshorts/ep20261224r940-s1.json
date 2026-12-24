@@ -1,0 +1,63 @@
+{
+ "title": "120 M² DEN / UNDER THE SAND",
+ "shortTitle": [
+  "120 M² DEN",
+  "UNDER THE SAND"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "One fennec den can be 120 square metres. That's bigger than a lot of apartments.",
+   "type": "photo",
+   "src": "images/ep20261224r940/sahara_satellite_hires.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261224r940/algeria_sahara_desert_photo.jpg",
+   "caption": "Dunes, Algeria",
+   "sub": "",
+   "move": "left",
+   "narration": "It's dug into compacted soil, and it can have up to 15 entrances.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261224r940/sahara_satellite_hires.jpg",
+   "caption": "Sand from orbit",
+   "sub": "",
+   "move": "out",
+   "narration": "In loose sand, the den is simpler — one entrance, one chamber.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Libya",
+    "Niger",
+    "Mali",
+    "Chad"
+   ],
+   "highlight": [
+    "Algeria",
+    "Libya",
+    "Niger",
+    "Mali"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SAND SEAS",
+   "narration": "And different families sometimes link their burrows together. A whole neighbourhood under the dunes. The full story is on Polo.",
+   "shots": [],
+   "bg": "images/ep20261224r940/caravan_in_the_desert.jpg"
+  }
+ ]
+}
