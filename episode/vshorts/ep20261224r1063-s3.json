@@ -1,0 +1,41 @@
+{
+ "title": "THE 700KM / DESERT ROAD",
+ "shortTitle": [
+  "THE 700KM",
+  "DESERT ROAD"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "In 2021, a new 700-kilometer road was finished through the most remote desert on Earth.",
+   "type": "photo",
+   "src": "images/ep20261224r1063/cedid_atlas_middle_east_1803.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261224r1063/rub_al_khali_arabian_empty_q.jpg",
+   "caption": "Massive dunes",
+   "sub": "Satellite view",
+   "move": "left",
+   "fit": "contain",
+   "narration": "It connects Oman to Saudi Arabia, cutting right through dunes that are 250 meters high.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261224r1063/empty_quarter_arabia_png.jpg",
+   "caption": "Traditional route",
+   "sub": "Rub' al Khali",
+   "move": "out",
+   "narration": "Before this, explorers had to use camels and spend 40 days crossing the 'Empty Quarter.' See how on Polo.",
+   "shots": []
+  }
+ ]
+}

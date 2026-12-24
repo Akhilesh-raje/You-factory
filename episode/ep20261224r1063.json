@@ -1,0 +1,827 @@
+{
+ "title": "Why Does This Desert HUM Like a Giant Drone?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/rub_al_khali_sunset_nov_2007.jpg",
+   "caption": "Rub' al Khali at sunset",
+   "sub": "Saudi Arabia",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Imagine standing in the middle of a desert where the ground itself starts to roar at 105 decibels. It's not a plane or a machine; it's the sand under your feet singing a low, vibrating hum that can last for minutes. I'm Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "machine",
+     "type": "image",
+     "src": "images/ep20261224r1063/kelsosand_jpg.jpg",
+     "caption": "Blowing sand grains",
+     "sub": "California",
+     "move": "left"
+    },
+    {
+     "cue": "minutes",
+     "type": "image",
+     "src": "images/ep20261224r1063/rub_al_khali_002_jpg.jpg",
+     "caption": "Vast dune fields",
+     "sub": "Empty Quarter",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Saudi Arabia",
+    "Oman",
+    "United Arab Emirates",
+    "Yemen"
+   ],
+   "highlight": [
+    "Saudi Arabia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RUB' AL KHALI",
+   "date": "PRESENT DAY",
+   "narration": "How can a pile of dust make a sound as loud as a chainsaw? This isn't a ghost story. It’s a rare physical phenomenon called 'singing sand.' It happens in about 35 places on Earth, but nowhere is it more haunting than here, in the Rub' al Khali.",
+   "shots": [
+    {
+     "cue": "chainsaw",
+     "type": "image",
+     "src": "images/ep20261224r1063/ar_rub_al_khali_sand_sea_ara.jpg",
+     "caption": "Satellite view of sand sea",
+     "sub": "Arabian Peninsula",
+     "move": "in"
+    },
+    {
+     "cue": "haunting",
+     "type": "image",
+     "src": "images/ep20261224r1063/09_proti_hadramavtu_9.jpg",
+     "caption": "Dunes in Yemen",
+     "sub": "Rub' al Khali",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE EMPTY QUARTER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Saudi Arabia",
+    "Oman",
+    "United Arab Emirates",
+    "Yemen"
+   ],
+   "highlight": [
+    "Saudi Arabia",
+    "Oman",
+    "United Arab Emirates",
+    "Yemen"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE EMPTY QUARTER",
+   "date": "20TH CENTURY",
+   "narration": "The Rub' al Khali is the largest continuous sand desert on the planet. Its name literally means the 'Empty Quarter.' It covers about 650,000 square kilometers. That is roughly the size of France, Belgium, and the Netherlands combined. It stretches 1,000 kilometers long and 500 kilometers wide.",
+   "shots": [
+    {
+     "cue": "france",
+     "type": "info",
+     "kind": "compare",
+     "title": "Desert Size",
+     "items": [
+      {
+       "label": "Rub' al Khali",
+       "value": "650,000 km²",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "France",
+       "value": "551,000 km²",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "wide",
+     "type": "image",
+     "src": "images/ep20261224r1063/rub_al_khali_001_jpg.jpg",
+     "caption": "Typical gravel plains",
+     "sub": "Saudi Arabia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/rub_al_khali_arabian_empty_q.jpg",
+   "caption": "Reddish-orange dunes",
+   "sub": "Satellite view",
+   "move": "left",
+   "fit": "contain",
+   "date": "20TH CENTURY",
+   "narration": "The dunes here are massive, some reaching 250 meters high. They are a deep reddish-orange because of a mineral called feldspar. But despite the heat—which can hit 50 degrees Celsius—the desert isn't actually empty. Tribes like the Al Murrah and Banu Yam have lived here for generations.",
+   "shots": [
+    {
+     "cue": "feldspar",
+     "type": "info",
+     "kind": "bars",
+     "title": "Summer Heat",
+     "sub": "Degrees Celsius",
+     "items": [
+      {
+       "label": "Rub' al Khali",
+       "value": 50.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Global Avg",
+       "value": 15.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "generations",
+     "type": "image",
+     "src": "images/ep20261224r1063/empty_quarter_arabia_png.jpg",
+     "caption": "The vast horizon",
+     "sub": "Arabian Peninsula",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RECIPE FOR MUSIC",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/sand_australia_gold_coast.jpg",
+   "caption": "Singing sand under microscope",
+   "sub": "Round silica grains",
+   "move": "in",
+   "date": "GEOLOGICAL SCALE",
+   "narration": "To make a desert sing, the conditions have to be perfect. You can't just have any sand. First, the grains must be between point-one and point-five millimeters in diameter. They have to be almost perfectly round. And they must contain silica. If the grains are too jagged, they won't slide properly.",
+   "shots": [
+    {
+     "cue": "diameter",
+     "type": "image",
+     "src": "images/ep20261224r1063/water_in_shaybah_jpg.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "slide",
+     "type": "image",
+     "src": "images/ep20261224r1063/kelsosand_jpg.jpg",
+     "caption": "Avalanching sand",
+     "sub": "California",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/water_in_shaybah_jpg.jpg",
+   "caption": "Moisture in the desert",
+   "sub": "Shaybah region",
+   "move": "right",
+   "date": "GEOLOGICAL SCALE",
+   "narration": "Humidity is the final ingredient. If the sand is too wet, the grains stick together. If it's too dirty or polluted with organic matter, the friction changes and the sand goes silent. But when it's just right, even a person scuffing their feet can trigger a scream. But how does that turn into a 105-decibel roar?",
+   "shots": [
+    {
+     "cue": "silent",
+     "type": "image",
+     "src": "images/ep20261224r1063/rub_al_khali_001_jpg.jpg",
+     "caption": "Dry surface sand",
+     "sub": "Empty Quarter",
+     "move": "in"
+    },
+    {
+     "cue": "roar",
+     "type": "image",
+     "src": "images/ep20261224r1063/rub_al_khali_002_jpg.jpg",
+     "caption": "Crescent-shaped barchan",
+     "sub": "Saudi Arabia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PHYSICS OF SOUND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/traces_in_the_empty_quarter.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "SCIENTIFIC THEORY",
+   "narration": "When the sand avalanches, the grains move in unison. Scientists believe the sound frequency—usually around 450 hertz—is controlled by the 'shear rate' as layers slide. The sound waves actually bounce between the dry surface and a moist layer deeper inside the dune. This creates a resonance that amplifies the volume.",
+   "shots": [
+    {
+     "cue": "layers",
+     "type": "image",
+     "src": "images/ep20261224r1063/ar_rub_al_khali_sand_sea_ara.jpg",
+     "caption": "Complex dune structures",
+     "sub": "Satellite imagery",
+     "move": "right"
+    },
+    {
+     "cue": "volume",
+     "type": "info",
+     "kind": "compare",
+     "title": "Sound Level",
+     "items": [
+      {
+       "label": "Singing Sand",
+       "value": "105 dB",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Lawnmower",
+       "value": "90 dB",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/ortelius_arabia_1579.jpg",
+   "caption": "Sand in motion",
+   "move": "in",
+   "sub": "Active singing dune",
+   "date": "SCIENTIFIC THEORY",
+   "narration": "It’s like a massive violin string being bowed by the wind. Some think it's the friction of salt-coated grains rubbing together. Others believe thin layers of gas trapped between the grains act like 'percussive cushions.' Whatever the cause, the result is a low-pitch rumble that can be heard for miles. But this dry landscape used to sound very different.",
+   "shots": [
+    {
+     "cue": "cushions",
+     "type": "image",
+     "src": "images/ep20261224r1063/sand_australia_gold_coast.jpg",
+     "caption": "Close-up of grain surfaces",
+     "sub": "Microscopic view",
+     "move": "out"
+    },
+    {
+     "cue": "different",
+     "type": "image",
+     "src": "images/ep20261224r1063/09_proti_hadramavtu_9.jpg",
+     "caption": "The silent desert",
+     "sub": "Yemen",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "HIPPOS IN THE DUST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/1865_spruner_map_of_arabia_a.jpg",
+   "caption": "Ancient lake bed site",
+   "move": "in",
+   "sub": "Shaybah",
+   "date": "125,000 YEARS AGO",
+   "narration": "It’s hard to believe now, but the Rub' al Khali wasn't always a hyper-arid wasteland. Between 6,000 and 2,000 years ago, 'cataclysmic' monsoon rains created shallow lakes across the desert. We know this because we’ve found the fossilized remains of hippopotamuses, water buffalo, and long-horned cattle.",
+   "shots": [
+    {
+     "cue": "monsoon",
+     "type": "image",
+     "src": "images/ep20261224r1063/arabian_peninsula_drainage.jpg",
+     "caption": "Ancient drainage map",
+     "sub": "1949 Archive",
+     "move": "left"
+    },
+    {
+     "cue": "cattle",
+     "type": "image",
+     "src": "images/ep20261224r1063/traces_in_the_empty_quarter.jpg",
+     "caption": "Archaeological exploration",
+     "sub": "2023 Expedition",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "highlight": [
+    "Saudi Arabia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MUNDAFAN LAKE SITE",
+   "date": "125,000 YEARS AGO",
+   "narration": "Even further back, about 125,000 years ago, a massive lake at Mundafan covered 340 square kilometers. It was 29 meters deep. Early humans lived on its shores, leaving behind thousands of flint tools. Some of these tools even had traces of hunting poisons. But as the climate changed, the water vanished, leaving only the singing sand behind.",
+   "shots": [
+    {
+     "cue": "poisons",
+     "type": "image",
+     "src": "images/ep20261224r1063/arabian_peninsula_orthograph.jpg",
+     "caption": "Ancient gravel plains",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Saudi Arabia"
+    },
+    {
+     "cue": "vanished",
+     "type": "image",
+     "src": "images/ep20261224r1063/rub_al_khali_sunset_nov_2007.jpg",
+     "caption": "The dry modern desert",
+     "sub": "Sunset",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CONQUERING THE EMPTY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/1865_spruner_map_of_arabia_a.jpg",
+   "caption": "Historic map of Arabia",
+   "sub": "1865 Rendering",
+   "move": "out",
+   "old": true,
+   "date": "1930 - 2021",
+   "narration": "For centuries, the Rub' al Khali was a barrier that only the bravest crossed. In the 1930s, explorers like Bertram Thomas and St John Philby were the first non-residents to document the journey. Later, Wilfred Thesiger mapped huge sections of the 'Empty Quarter' using camels. He described a world that felt frozen in time.",
+   "shots": [
+    {
+     "cue": "philby",
+     "type": "image",
+     "src": "images/ep20261224r1063/ortelius_arabia_1579.jpg",
+     "caption": "Early European map",
+     "sub": "1579",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "camels",
+     "type": "image",
+     "src": "images/ep20261224r1063/empty_quarter_arabia_png.jpg",
+     "caption": "Traditional crossing",
+     "sub": "Rub' al Khali",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Saudi Arabia",
+    "Oman"
+   ],
+   "highlight": [
+    "Saudi Arabia",
+    "Oman"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE NEW CROSS-DESERT ROAD",
+   "date": "1930 - 2021",
+   "narration": "But modern tech is changing the desert. In 2021, a new road was finally completed, stretching over 700 kilometers to connect Oman and Saudi Arabia. Yet, the dunes themselves stay oddly still. One expert found that while sand blows off the surface, the core shape of the dunes remains intact. Why? Because moisture leaches up from underground salt flats, acting like a glue.",
+   "shots": [
+    {
+     "cue": "intact",
+     "type": "image",
+     "src": "images/ep20261224r1063/rub_al_khali_arabian_empty_q.jpg",
+     "caption": "Stable dune patterns",
+     "sub": "Satellite view",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "glue",
+     "type": "image",
+     "src": "images/ep20261224r1063/cedid_atlas_middle_east_1803.jpg",
+     "caption": "Underground moisture",
+     "move": "in",
+     "sub": "Salt flats"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DESERT'S VOICE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/arabian_peninsula_soils.jpg",
+   "caption": "The singing dunes",
+   "move": "in",
+   "sub": "Rub' al Khali",
+   "date": "PRESENT DAY",
+   "narration": "So, the next time you hear a low hum in the desert, don't look for a drone. It’s just millions of tiny, round grains of silica rubbing together in perfect unison. It’s a 105-decibel reminder that the Earth has its own voice, even in the most silent places.",
+   "shots": [
+    {
+     "cue": "unison",
+     "type": "image",
+     "src": "images/ep20261224r1063/arabian_peninsula_lithology.jpg",
+     "caption": "Grains that sing",
+     "move": "in",
+     "sub": "Microscopic view"
+    },
+    {
+     "cue": "places",
+     "type": "image",
+     "src": "images/ep20261224r1063/life_expectancy_map_middle_e.jpg",
+     "caption": "Quiet at sunset",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Saudi Arabia"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/map_of_arabian_peninsula_in.jpg",
+   "caption": "Exploring the unknown",
+   "move": "in",
+   "fit": "contain",
+   "sub": "2023 Expedition",
+   "date": "PRESENT DAY",
+   "narration": "Would you be brave enough to walk across a roaring dune, or would the sound drive you away? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "away",
+     "type": "image",
+     "src": "images/ep20261224r1063/city_lights_of_asia_and_midd.jpg",
+     "caption": "Deep in the sands",
+     "move": "in",
+     "sub": "Yemen"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN TRAILS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/the_middle_east_1956.jpg",
+   "caption": "Ancient trade routes",
+   "move": "in",
+   "sub": "1579 Map",
+   "date": "BEFORE 300 AD",
+   "narration": "Before the sand turned into a wall of sound, it was a highway. For thousands of years, camel caravans hauled frankincense across the Rub' al Khali. This resin was worth more than gold. These merchants braved the shifting sands because the rewards were immense. Legends spoke of a lost city named Ubar.",
+   "shots": [
+    {
+     "cue": "gold",
+     "type": "image",
+     "src": "images/ep20261224r1063/cedid_atlas_middle_east_1803.jpg",
+     "caption": "Middle East trade hub",
+     "sub": "1803 Atlas",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "ubar",
+     "type": "image",
+     "src": "images/ep20261224r1063/arabian_peninsula_lithology.jpg",
+     "caption": "The shifting terrain",
+     "sub": "Geological map",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/city_lights_of_asia_and_midd.jpg",
+   "caption": "Arabia from space",
+   "sub": "Night composite",
+   "move": "in",
+   "date": "BEFORE 300 AD",
+   "narration": "In the 1990s, researchers used satellite imagery to look beneath the surface. They found ancient tracks, packed hard by millions of camel hooves. These 'ghost roads' led to a buried complex in Oman. It wasn't just a myth. The desert doesn't just hide its secrets. It preserves them in the dry heat.",
+   "shots": [
+    {
+     "cue": "millions",
+     "type": "image",
+     "src": "images/ep20261224r1063/map_of_the_arabian_peninsula.jpg",
+     "caption": "Historic rendering",
+     "move": "in",
+     "fit": "contain",
+     "sub": "1865"
+    },
+    {
+     "cue": "myth",
+     "type": "image",
+     "src": "images/ep20261224r1063/map_of_arabian_peninsula_in.jpg",
+     "caption": "Mapping the void",
+     "sub": "1918",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/map_of_the_arabian_peninsula.jpg",
+   "caption": "The Empty Quarter borders",
+   "sub": "1918 Czech Map",
+   "move": "right",
+   "fit": "contain",
+   "date": "BEFORE 300 AD",
+   "narration": "The city didn't fall to an army. It likely vanished as the trade routes died. The shifting sands moved in to cover the walls. Today, the only way to find these tracks is from space. On the ground, the wind has erased everything. But even in this silence, some people still know exactly where to walk and survive.",
+   "shots": [
+    {
+     "cue": "space",
+     "type": "image",
+     "src": "images/ep20261224r1063/arabian_peninsula_orthograph.jpg",
+     "caption": "Satellite view",
+     "sub": "2015",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "survive",
+     "type": "image",
+     "src": "images/ep20261224r1063/outline_map_of_middle_east_2.jpg",
+     "caption": "Regional geography",
+     "sub": "Modern projection",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MASTERS OF THE VOID",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/the_middle_east_1956.jpg",
+   "caption": "Tribal territories",
+   "sub": "1956 Map",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "The Al Murrah tribe has called the Empty Quarter home for generations. They are some of the only people who can navigate these dunes without a GPS. They track the rare black camels and watch for the Arabian oryx. To them, the desert isn't empty. It is a living, breathing map of survival.",
+   "shots": [
+    {
+     "cue": "gps",
+     "type": "image",
+     "src": "images/ep20261224r1063/arabian_peninsula_soils.jpg",
+     "caption": "Soil and sand patterns",
+     "sub": "1949 Archive",
+     "move": "right"
+    },
+    {
+     "cue": "map",
+     "type": "image",
+     "src": "images/ep20261224r1063/arabian_peninsula_drainage.jpg",
+     "caption": "Ancient drainage routes",
+     "sub": "Saudi Arabia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/arabian_peninsula_map.jpg",
+   "caption": "The great sand sea",
+   "sub": "Modern political map",
+   "move": "left",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "They also know the secret of the singing dunes. Scientists talk about shear rates and 450-hertz frequencies. But the locals have lived with the roar for centuries. They know that if the sand is too wet from a rare rain, the music stops. The grains must be perfectly dry and round to vibrate together.",
+   "shots": [
+    {
+     "cue": "frequencies",
+     "type": "image",
+     "src": "images/ep20261224r1063/life_expectancy_map_middle_e.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "vibrate",
+     "type": "image",
+     "src": "images/ep20261224r1063/outline_map_of_middle_east_2.jpg",
+     "caption": "Rock and sand types",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Geological survey"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/arabian_peninsula_map.jpg",
+   "caption": "Hyper-arid zones",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Arabian Peninsula",
+   "date": "PRESENT DAY",
+   "narration": "So, the singing isn't just a trick of physics. It is the sound of a desert that is perfectly, dangerously dry. It is a 105-decibel warning. You are standing in one of the harshest places on Earth. If you heard the ground start to roar, would you run or stay to listen?",
+   "shots": [
+    {
+     "cue": "earth",
+     "type": "image",
+     "src": "images/ep20261224r1063/rub_al_khali_sunset_nov_2007.jpg",
+     "caption": "The hyper-arid core",
+     "move": "left",
+     "sub": "Saudi Arabia"
+    },
+    {
+     "cue": "listen",
+     "type": "image",
+     "src": "images/ep20261224r1063/kelsosand_jpg.jpg",
+     "caption": "Darkness in the quarter",
+     "move": "left",
+     "sub": "Satellite night view"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/rub_al_khali_arabian_empty_q.jpg",
+   "caption": "The 650,000 km² desert",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Regional scale",
+   "date": "PRESENT DAY",
+   "narration": "The Rub' al Khali remains the largest continuous sand sea on the planet. It is a place where history is buried. The earth has its own powerful voice. Answer the question in the comments and let’s talk about it. I’m Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "buried",
+     "type": "image",
+     "src": "images/ep20261224r1063/rub_al_khali_001_jpg.jpg",
+     "caption": "Uncharted history",
+     "move": "left",
+     "sub": "1918"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261224r1063/rub_al_khali_002_jpg.jpg",
+     "caption": "The Empty Quarter",
+     "move": "left",
+     "sub": "Saudi Arabia"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIVING VOID",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/ar_rub_al_khali_sand_sea_ara.jpg",
+   "caption": "Scientific expedition in the sands",
+   "move": "left",
+   "sub": "2023 Exploration",
+   "date": "2006 - 2020",
+   "narration": "In 2006, a massive team of 89 scientists ventured deep into the Rub' al Khali to see what could survive the 50-degree heat. They didn't just find sand. They discovered 31 new plant species and 24 types of birds thriving in the hyper-arid dunes. They even found meteorites that had been lying on the gravel plains for thousands of years.",
+   "shots": [
+    {
+     "cue": "birds",
+     "type": "image",
+     "src": "images/ep20261224r1063/water_in_shaybah_jpg.jpg",
+     "caption": "Gravel plains of the Quarter",
+     "move": "left",
+     "sub": "Saudi Arabia"
+    },
+    {
+     "cue": "been",
+     "type": "image",
+     "src": "images/ep20261224r1063/09_proti_hadramavtu_9.jpg",
+     "caption": "Mapping the unknown",
+     "move": "left",
+     "sub": "1918"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/sand_australia_gold_coast.jpg",
+   "caption": "Alien landscape from space",
+   "move": "left",
+   "sub": "Satellite imagery",
+   "date": "2006 - 2020",
+   "narration": "More recently, in 2020, explorer Max Calderan walked 1,100 kilometers across the widest part of the desert in just 18 days. He moved through a landscape that feels like another planet. But even for the most experienced explorers, the desert’s roar is a reminder of how little we control here. And the most dangerous discovery was actually found on the tips of ancient stones.",
+   "shots": [
+    {
+     "cue": "planet",
+     "type": "image",
+     "src": "images/ep20261224r1063/traces_in_the_empty_quarter.jpg",
+     "caption": "Infinite dune fields",
+     "move": "left",
+     "sub": "Empty Quarter"
+    },
+    {
+     "cue": "stones",
+     "type": "image",
+     "src": "images/ep20261224r1063/ortelius_arabia_1579.jpg",
+     "caption": "Deep desert terrain",
+     "move": "left",
+     "sub": "Yemen"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE POISON HUNTERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/empty_quarter_arabia_png.jpg",
+   "caption": "Site of ancient lake beds",
+   "move": "left",
+   "sub": "Shaybah",
+   "date": "125,000 YEARS AGO",
+   "narration": "At the ancient lake bed of Mundafan, researchers found over 5,000 flint tools. Some still carried traces of a deadly plant poison called Acokanthera schimperi. These hunters used it to take down long-horned buffalo in a world that was once green and lush. Today, those lakes are gone, and the only thing left is the sand.",
+   "shots": [
+    {
+     "cue": "poison",
+     "type": "image",
+     "src": "images/ep20261224r1063/1865_spruner_map_of_arabia_a.jpg",
+     "caption": "Geological survey area",
+     "move": "left",
+     "sub": "1949 Map"
+    },
+    {
+     "cue": "gone",
+     "type": "image",
+     "src": "images/ep20261224r1063/arabian_peninsula_orthograph.jpg",
+     "caption": "The dry modern reality",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Saudi Arabia"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1063/cedid_atlas_middle_east_1803.jpg",
+   "caption": "Round silica grains",
+   "move": "left",
+   "sub": "Microscopic view",
+   "date": "125,000 YEARS AGO",
+   "narration": "So why does the desert sing? It happens because its round silica grains act like tiny instruments. As they slide, they trap thin layers of gas that behave like percussive cushions, vibrating at a specific frequency. This sound is amplified between the hot surface and the damp sand deep below. If you found a poisoned tool from 125,000 years ago, would you touch it? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "cushions",
+     "type": "image",
+     "src": "images/ep20261224r1063/arabian_peninsula_soils.jpg",
+     "caption": "Avalanching sand layers",
+     "move": "left",
+     "sub": "California"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261224r1063/arabian_peninsula_lithology.jpg",
+     "caption": "The Arabian Peninsula",
+     "move": "left",
+     "sub": "Polo"
+    }
+   ]
+  }
+ ]
+}
