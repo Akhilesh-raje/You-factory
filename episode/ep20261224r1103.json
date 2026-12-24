@@ -1,0 +1,751 @@
+{
+ "title": "Why Do These Seabirds Feed Their Young PLASTIC?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/diomedea_exulans_in_flight_s.jpg",
+   "caption": "Wandering albatross in flight",
+   "sub": "Southern Ocean",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Imagine a bird with a wingspan stretching twelve feet across, able to glide for hours without a single flap. I'm Maya, welcome to Polo, and this one honestly broke my heart. Down in the icy Southern Ocean, the wandering albatross rules the wind. But something is going terribly wrong when it comes home to feed.",
+   "shots": [
+    {
+     "cue": "twelve",
+     "type": "image",
+     "src": "images/ep20261224r1103/wonder_albat.jpg",
+     "caption": "Albatross at South Georgia",
+     "sub": "South Georgia Island",
+     "move": "left"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Antarctica",
+      "Australia"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTHERN OCEAN GYRE",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/grand_albatros_mhnt.jpg",
+   "caption": "Albatross egg collection",
+   "sub": "Museum specimen",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Taxonomy nerds call this magnificent creature the snowy albatross, or Diomedea exulans. Carl Linnaeus first described them back in 1758. Sailors once revered these giant wanderers as good luck companions in the dreary solitudes. But today, the companionship they offer their chicks is made of lethal trash.",
+   "shots": [
+    {
+     "cue": "1758",
+     "type": "image",
+     "src": "images/ep20261224r1103/diomedea_exulans_se_tasmania.jpg",
+     "caption": "Albatross near Tasmania",
+     "sub": "Tasmania, Australia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CIRCUMNAVIGATING THE GLOBE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia",
+    "South Africa",
+    "Argentina"
+   ],
+   "highlight": [
+    "Australia",
+    "New Zealand"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CIRCIRCUMPOLAR RANGE",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "MODERN ERA",
+   "narration": "These birds are built for endless flight. Some individuals circumnavigate the Southern Ocean three times in a single year. That covers more than one hundred twenty thousand kilometers of open water. They land only to breed and feed.",
+   "shots": [
+    {
+     "cue": "three",
+     "type": "image",
+     "src": "images/ep20261224r1103/bedrijfsafval.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261224r1103/waves_in_pacifica_1.jpg",
+     "caption": "Stormy ocean waters",
+     "sub": "Pacific Ocean",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/albatross_at_midway_atoll_re.jpg",
+   "caption": "Stomach contents of chick",
+   "sub": "Midway Atoll",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Weighing up to twenty-eight pounds with a pink bill and massive salt glands above their nasal passages, they skim the surface for cephalopods, small fish, and crustaceans. But the ocean surface holds more than just squid anymore.",
+   "shots": [
+    {
+     "cue": "bill",
+     "type": "image",
+     "src": "images/ep20261224r1103/starr_080531_4733_midway_isl.jpg",
+     "caption": "Albatross colony",
+     "sub": "Midway Atoll",
+     "move": "out"
+    },
+    {
+     "cue": "squid",
+     "type": "image",
+     "src": "images/ep20261224r1103/aerial_view_of_midway_atoll.jpg",
+     "caption": "Atoll aerial view",
+     "sub": "Pacific Ocean",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PLASTIC SOUP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/beach_at_msasani_bay_dar_es.jpg",
+   "caption": "Polluted beach shoreline",
+   "sub": "Dar es Salaam",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Marine debris is everywhere. Floating oceanic debris tends to accumulate right at the center of gyres and on remote coastlines. Eighty percent of this marine debris is plastic. Unlike organic matter, synthetic petrochemical plastics do not biodegrade quickly.",
+   "shots": [
+    {
+     "cue": "gyres",
+     "type": "map",
+     "focus": [
+      "Australia",
+      "Antarctica",
+      "South Africa"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OCEAN GYRE ACCUMULATION",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "plastic",
+     "type": "image",
+     "src": "images/ep20261224r1103/bedrijfsafval.jpg",
+     "caption": "Commercial waste pile",
+     "sub": "Heiloo, Netherlands",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/no_dumping_drains_to_stream.jpg",
+   "caption": "Storm drain warning sign",
+   "sub": "Colorado Springs",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Scientists estimate that millions of tons of plastic are dispersed across the oceans in both hemispheres. The fishing industry alone contributes massive discarded nets, while land-based waste washes down storm drains and out to sea. Sunlight breaks these plastics down into smaller and smaller pieces.",
+   "shots": [
+    {
+     "cue": "nets",
+     "type": "image",
+     "src": "images/ep20261224r1103/turtle_entangled_in_marine_d.jpg",
+     "caption": "Turtle entangled in net",
+     "sub": "Marine Debris",
+     "move": "in"
+    },
+    {
+     "cue": "sunlight",
+     "type": "image",
+     "src": "images/ep20261224r1103/beach_in_sharm_el_naga02.jpg",
+     "caption": "Polluted Red Sea beach",
+     "sub": "Sharm el-Naga",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A FATAL MISTAKE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/starr_080603_5640_tournefort.jpg",
+   "caption": "Chicks among debris",
+   "sub": "Midway Atoll",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "When plastics float in the water for months, they absorb organic smells and become coated in algae. To a foraging seabird flying at high speeds above the whitecaps, a floating piece of foam or a brightly colored bottle cap smells and looks just like a delicious meal.",
+   "shots": [
+    {
+     "cue": "algae",
+     "type": "image",
+     "src": "images/ep20261224r1103/flostam_tern_island_jpg.jpg",
+     "caption": "Flotsam collected on beach",
+     "sub": "Tern Island",
+     "move": "right"
+    },
+    {
+     "cue": "bottle",
+     "type": "image",
+     "src": "images/ep20261224r1103/debris_skimmer_boat_in_port.jpg",
+     "caption": "Debris skimmer boat",
+     "sub": "Port of Barcelona",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/starr_080531_4748_pritchardi.jpg",
+   "caption": "Albatross chicks and statue",
+   "sub": "Midway Atoll",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "The wandering albatross feeds at the surface during daylight hours. They swoop down and scoop up whatever is floating. Back at the nest on isolated island groups like South Georgia or the Crozet Islands, they pass this indigestible load directly to their hungry chicks.",
+   "shots": [
+    {
+     "cue": "daylight",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BREEDING ISLANDS",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "chicks",
+     "type": "image",
+     "src": "images/ep20261224r1103/us_navy_100602_n_7498l_021_m.jpg",
+     "caption": "Albatross colony overview",
+     "sub": "Pearl Harbor",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PRICE OF POLLUTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/verbesina_encelioides_panora.jpg",
+   "caption": "Panoramic view of habitat",
+   "sub": "Eastern Island",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Indigestible materials accumulate inside the chick's gut, creating a false sense of fullness. They stop begging for real food because their stomachs are stuffed with bottle caps and foam. Tragically, many young birds starve to death even though their bellies are full of human trash.",
+   "shots": [
+    {
+     "cue": "fullness",
+     "type": "image",
+     "src": "images/ep20261224r1103/dc_wasa_marine_debris_skimme.jpg",
+     "caption": "Skimmer boat at work",
+     "sub": "Potomac River",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "starve",
+     "type": "image",
+     "src": "images/ep20261224r1103/power_plant_burshtyn_tes_ukr.jpg",
+     "caption": "Industrial landscape",
+     "sub": "Ukraine",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica",
+    "South Africa"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CONSERVATION ZONES",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "MODERN ERA",
+   "narration": "The IUCN lists the snowy albatross as vulnerable, with natural breeding success rates already hovering near thirty-one percent. Conservation commissions are working to reduce longline fishing bycatch, but marine plastic remains an escalating threat. I'm Maya, this was Polo. What other ocean mysteries should we map next? Let me know in the comments, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "vulnerable",
+     "type": "image",
+     "src": "images/ep20261224r1103/earth_day_flag.jpg",
+     "caption": "Earth Day flag symbol",
+     "sub": "Global Symbol",
+     "move": "in"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261224r1103/diomedea_exulans_in_flight_s.jpg",
+     "caption": "Albatross gliding away",
+     "sub": "Southern Ocean",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GHOST NETS AND DEEP WATER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/turtle_entangled_in_marine_d.jpg",
+   "caption": "Turtle tangled in ghost net",
+   "sub": "Open Ocean",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Plastic isn't the only trap waiting in the deep blue. The fishing industry leaves behind another nightmare known as ghost nets. These massive synthetic nets get lost or discarded in open water. They continue to catch marine life for decades.",
+   "shots": [
+    {
+     "cue": "nets",
+     "type": "map",
+     "focus": [
+      "Australia",
+      "Antarctica"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GHOST NET DRIFT",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "decades",
+     "type": "image",
+     "src": "images/ep20261224r1103/flostam_tern_island_jpg.jpg",
+     "caption": "Collected beach flotsam",
+     "sub": "Tern Island",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/beach_at_msasani_bay_dar_es.jpg",
+   "caption": "Debris on shore",
+   "sub": "Tanzania",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Eighty percent of marine debris starts on land, blowing off landfills or washing down rivers. But once it reaches the sea currents, it concentrates in massive gyres. Even the deep ocean floor is now covered in sunken trash.",
+   "shots": [
+    {
+     "cue": "land",
+     "type": "image",
+     "src": "images/ep20261224r1103/no_dumping_drains_to_stream.jpg",
+     "caption": "Storm drain warning",
+     "sub": "Colorado Springs",
+     "move": "right"
+    },
+    {
+     "cue": "gyres",
+     "type": "image",
+     "src": "images/ep20261224r1103/aerial_view_of_midway_atoll.jpg",
+     "caption": "Atoll aerial view",
+     "sub": "Pacific Ocean",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "trash",
+     "type": "image",
+     "src": "images/ep20261224r1103/battle_of_midway_japanese_ai.jpg",
+     "caption": "Commercial waste",
+     "move": "in",
+     "sub": "Netherlands"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CHEMISTRY OF DECEPTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/starr_080603_5640_tournefort.jpg",
+   "caption": "Chicks and debris",
+   "sub": "Midway Atoll",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Why do birds mistake trash for food? Algae grows on floating plastic within weeks. This algae releases a chemical smell called dimethyl sulfide. It is the exact same scent that hungry seabirds track when hunting for krill and fish.",
+   "shots": [
+    {
+     "cue": "plastic",
+     "type": "image",
+     "src": "images/ep20261224r1103/albatross_at_midway_atoll_re.jpg",
+     "caption": "Stomach contents",
+     "sub": "Midway Atoll",
+     "move": "right"
+    },
+    {
+     "cue": "smell",
+     "type": "image",
+     "src": "images/ep20261224r1103/starr_080531_4733_midway_isl.jpg",
+     "caption": "Albatross colony",
+     "sub": "Midway Atoll",
+     "move": "in"
+    },
+    {
+     "cue": "fish",
+     "type": "image",
+     "src": "images/ep20261224r1103/diomedea_exulans_se_tasmania.jpg",
+     "caption": "Wandering albatross",
+     "sub": "Tasmania",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AN EMPTY BELLY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/diomedea_exulans_in_flight_2.jpg",
+   "caption": "Gliding over waves",
+   "sub": "Southern Ocean",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "To an albatross flying overhead, a floating plastic bottle cap isn't garbage. It is a beacon of food. The bird swoops down, scoops it up, and carries it thousands of miles back to its nest.",
+   "shots": [
+    {
+     "cue": "beacon",
+     "type": "image",
+     "src": "images/ep20261224r1103/debris_skimmer_boat_in_port.jpg",
+     "caption": "Skimmer boat",
+     "sub": "Barcelona",
+     "move": "right"
+    },
+    {
+     "cue": "swoops",
+     "type": "image",
+     "src": "images/ep20261224r1103/starr_080531_4748_pritchardi.jpg",
+     "caption": "Chicks at monument",
+     "sub": "Midway Atoll",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "nest",
+     "type": "image",
+     "src": "images/ep20261224r1103/us_navy_100602_n_7498l_021_m.jpg",
+     "caption": "Albatross colony",
+     "sub": "Pearl Harbor",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHAT THE FUTURE HOLDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/earth_day_flag.jpg",
+   "caption": "Earth Day flag",
+   "sub": "Global Symbol",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "So why do these seabirds feed their young plastic? Because human waste tricks their natural senses with chemical smells, turning ocean pollution into a deadly maternal instinct. What other hidden ecological traps should we map out? Let me know below, and subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "instinct",
+     "type": "image",
+     "src": "images/ep20261224r1103/verbesina_encelioides_panora.jpg",
+     "caption": "Island panoramic",
+     "sub": "Eastern Island",
+     "move": "right"
+    },
+    {
+     "cue": "below",
+     "type": "image",
+     "src": "images/ep20261224r1103/power_plant_burshtyn_tes_ukr.jpg",
+     "caption": "Industrial landscape",
+     "sub": "Ukraine",
+     "move": "in"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261224r1103/midway2021osm.jpg",
+     "caption": "Albatross in flight",
+     "move": "in",
+     "sub": "Southern Ocean"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE INVISIBLE POISON",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/beach_in_sharm_el_naga02.jpg",
+   "caption": "Microplastics on shore",
+   "sub": "Red Sea",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "But the visible plastic is only half the danger. As larger items break down under the sun, they create microplastics. These tiny fragments disperse through the water column and settle into the deep sea. Scientists have found them everywhere from polar ice caps to the deepest oceanic trenches.",
+   "shots": [
+    {
+     "cue": "sun",
+     "type": "image",
+     "src": "images/ep20261224r1103/nsga_eastern_island_1970.jpg",
+     "caption": "Fragmented debris",
+     "move": "in",
+     "sub": "Tern Island"
+    },
+    {
+     "cue": "water",
+     "type": "map",
+     "focus": [
+      "Australia",
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLAR PLASTIC SPREAD",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "trenches",
+     "type": "image",
+     "src": "images/ep20261224r1103/waves_in_pacifica_1.jpg",
+     "caption": "Deep ocean waves",
+     "sub": "Pacific Ocean",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/nsga_midway_sign.jpg",
+   "caption": "Albatross foraging",
+   "move": "in",
+   "sub": "Tasmania",
+   "date": "MODERN ERA",
+   "narration": "Filter feeders and small crustaceans ingest these synthetic particles first. When a wandering albatross eats those fish and squid, the toxins accumulate inside its own body. Adult mortality rates already sit between five and nearly eight percent every single year.",
+   "shots": [
+    {
+     "cue": "crustaceans",
+     "type": "image",
+     "src": "images/ep20261224r1103/nas_midway_terminal.jpg",
+     "caption": "Inedible stomach contents",
+     "move": "in",
+     "sub": "Midway Atoll"
+    },
+    {
+     "cue": "body",
+     "type": "image",
+     "src": "images/ep20261224r1103/wonder_albat.jpg",
+     "caption": "Wandering albatross",
+     "sub": "South Georgia",
+     "move": "in"
+    },
+    {
+     "cue": "year",
+     "type": "image",
+     "src": "images/ep20261224r1103/mdy_approach.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia",
+    "South Africa"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PROTECTED RESERVES",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "MODERN ERA",
+   "narration": "International conservation groups like CCAMLR have stepped in. They introduced strict rules around South Georgia to reduce albatross bycatch in longline fisheries by ninety-nine percent. Nature preserves protect breeding strongholds like the Macquarie Islands and the Prince Edward Islands.",
+   "shots": [
+    {
+     "cue": "fisheries",
+     "type": "image",
+     "src": "images/ep20261224r1103/nsga_eastern_island_1970.jpg",
+     "caption": "Protected island habitat",
+     "sub": "Midway Atoll",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "islands",
+     "type": "image",
+     "src": "images/ep20261224r1103/km6bi.jpg",
+     "caption": "Sanctuary grounds",
+     "move": "in",
+     "sub": "Midway Atoll"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL VERDICT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/km6ce_qsl.jpg",
+   "caption": "Industrial waste pile",
+   "move": "in",
+   "sub": "Netherlands",
+   "date": "MODERN ERA",
+   "narration": "Yet, reserves on land cannot protect birds out on the open ocean. United Nations estimates warn that if current trends continue unchecked, there will be more plastic than fish in the world's oceans by the year 2050. That leaves these ancient gliders facing an artificial famine.",
+   "shots": [
+    {
+     "cue": "ocean",
+     "type": "image",
+     "src": "images/ep20261224r1103/battle_of_midway_japanese_ai.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "famine",
+     "type": "image",
+     "src": "images/ep20261224r1103/grand_albatros_mhnt.jpg",
+     "caption": "Pollution source",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Ukraine"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261224r1103/diomedea_exulans_in_flight_2.jpg",
+   "caption": "Albatross gliding away",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Southern Ocean",
+   "date": "MODERN ERA",
+   "narration": "Why do these magnificent seabirds feed their young plastic? Because algae growth coats floating petrochemicals in dimethyl sulfide, creating a false chemical signature of food that tricks evolution itself. What other bizarre animal survival traits should we map next? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "evolution",
+     "type": "image",
+     "src": "images/ep20261224r1103/dc_wasa_marine_debris_skimme.jpg",
+     "caption": "Albatross colony",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Pearl Harbor"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261224r1103/midway2021osm.jpg",
+     "caption": "Earth Day flag",
+     "move": "out",
+     "sub": "Global Symbol"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261224r1103/nsga_midway_sign.jpg",
+     "caption": "Final flight over waves",
+     "move": "out",
+     "sub": "Open Ocean"
+    }
+   ]
+  }
+ ]
+}
