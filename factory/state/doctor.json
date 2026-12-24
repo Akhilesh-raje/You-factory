@@ -1,5 +1,13 @@
 [
  {
+  "run": "51402937494",
+  "date": "2026-12-23 18:34",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
   "run": "51406643208",
   "date": "2026-12-23 18:45",
   "step": "1 Find topic",
@@ -784,19 +792,11 @@
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  },
  {
-  "run": "51635853528",
-  "date": "2026-12-24 18:10",
-  "step": "2 Research, write, fact-check, quality gate",
+  "run": "51639057667",
+  "date": "2026-12-24 18:11",
+  "step": "6 Upload to YouTube",
   "kind": "quota",
-  "summary": "The daily request limits for all configured free AI providers (Gemini and OpenRouter free tiers) were completely exhausted. The episode writing step failed after multiple attempts because no available free LLM models had remaining quota.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
-  "run": "51639359212",
-  "date": "2026-12-24 18:10",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated factory ran out of free daily quota on all configured Gemini and OpenRouter LLM endpoints, causing the research step to fail with HTTP 429 rate limit errors.",
+  "summary": "YouTube's daily video upload limit has been reached for this channel. The upload limit resets automatically after 24 hours.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
