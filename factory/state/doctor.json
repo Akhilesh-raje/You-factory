@@ -1,13 +1,5 @@
 [
  {
-  "run": "51380229443",
-  "date": "2026-12-23 16:42",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The episode generation failed because the generated script word count (700 words) fell below the required quality gate limit (825-2102 words) after multiple retry attempts due to sporadic short outputs from the AI model.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51378201972",
   "date": "2026-12-23 16:48",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The workflow encountered temporary API rate limits and intermittent search errors from Wikimedia Commons and Gemini, causing the script to fail during the quality gate check after multiple retries.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51605286348",
+  "date": "2026-12-24 15:03",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated workflow ran out of free API call quotas on both Gemini and OpenRouter after multiple retry attempts were rejected or rate-limited.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
