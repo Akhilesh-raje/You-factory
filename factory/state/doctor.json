@@ -1,13 +1,5 @@
 [
  {
-  "run": "51288364029",
-  "date": "2026-12-23 09:01",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The Wikimedia Commons API returned 'cirrussearch-too-busy-error' repeatedly during the photo search stage, causing the workflow to run out of fetched candidate photos and fail at the quality gate.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51292641436",
   "date": "2026-12-23 09:16",
   "step": "6 Upload to YouTube",
@@ -794,6 +786,14 @@
  {
   "run": "51531532149",
   "date": "2026-12-24 07:16",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51532920798",
+  "date": "2026-12-24 07:26",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
