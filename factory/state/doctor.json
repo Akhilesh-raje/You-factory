@@ -1,13 +1,5 @@
 [
  {
-  "run": "51568033478",
-  "date": "2026-12-24 11:06",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow run failed due to a combination of temporary Wikimedia Commons search rate limits, OpenRouter API daily rate limits, and a transient malformed JSON response from the free Gemini model during the writing phase.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51567620662",
   "date": "2026-12-24 11:10",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "transient",
   "summary": "The YouTube upload or Google Drive archiving script encountered a temporary network glitch or API rate limit while processing episode ep20261225r1361.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51798388594",
+  "date": "2026-12-25 14:22",
+  "step": "1 Find topic",
+  "kind": "transient",
+  "summary": "The LLM failed to return a valid or novel topic, discarding the suggested topic because it duplicated a recent video's subject, causing the topic finder to exit without a selection.",
   "action": "re-ran the factory once"
  }
 ]
