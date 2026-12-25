@@ -1,13 +1,5 @@
 [
  {
-  "run": "51548205701",
-  "date": "2026-12-24 09:04",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The Wikimedia search API was overloaded and the free AI models returned malformed responses or were unavailable, preventing the script from reaching the required word count.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51547185821",
   "date": "2026-12-24 09:17",
   "step": "6 Upload to YouTube",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "Gemini experienced temporary service overload (HTTP 503) and generated malformed JSON responses across retry attempts. Because the primary AI model had intermittent server issues, the script exhausted its attempts.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51773272639",
+  "date": "2026-12-25 10:55",
+  "step": "1 Find topic",
+  "kind": "transient",
+  "summary": "The LLM rejected the trending topic because it matched a recent video, and the scout failed to provide an alternative topic for the news lane on this run.",
   "action": "re-ran the factory once"
  }
 ]
