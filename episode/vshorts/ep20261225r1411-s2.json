@@ -1,0 +1,52 @@
+{
+ "title": "THE RENTED LYCEUM / NO PROPERTY RIGHTS",
+ "shortTitle": [
+  "THE RENTED LYCEUM",
+  "NO PROPERTY RIGHTS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1411/uni_freiburg_philosophen_4.jpg",
+   "caption": "Aristotle statue",
+   "sub": "Freiburg",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Aristotle could never actually own the land where he taught his greatest philosophy in Athens.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Greece"
+   ],
+   "highlight": [
+    "Greece"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ATHENS",
+   "era": -500,
+   "realm": "Achaemenid Empire",
+   "date": "500 BCE",
+   "narration": "As a foreign resident, or metic, the law barred him from buying property. So he rented a public gymnasium called the Lyceum.",
+   "shots": [],
+   "bg": "images/ep20261225r1411/aerial_image_of_stromboli_vi.jpg"
+  },
+  {
+   "type": "text",
+   "text": "Full story on Polo",
+   "narration": "Catch the full breakdown on Aristotle's life over on Polo.",
+   "shots": [],
+   "bg": "images/ep20261225r1411/aristotle_by_jusepe_de_riber.jpg"
+  }
+ ]
+}

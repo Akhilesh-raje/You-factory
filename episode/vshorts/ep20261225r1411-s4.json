@@ -1,0 +1,52 @@
+{
+ "title": "ESCAPING ATHENS / SECOND TRIAL WARNING",
+ "shortTitle": [
+  "ESCAPING ATHENS",
+  "SECOND TRIAL WARNING"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1411/cicero_denounces_catiline_in.jpg",
+   "caption": "Denunciation fresco",
+   "sub": "Italy",
+   "move": "in",
+   "old": true,
+   "narration": "Aristotle fled Athens in 322 BC after being denounced for impiety following Alexander's death.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Greece"
+   ],
+   "highlight": [
+    "Greece"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "EUBOEA",
+   "era": -500,
+   "realm": "Achaemenid Empire",
+   "date": "500 BCE",
+   "narration": "Remembering the trial of Socrates, he declared he would not allow Athens to sin twice against philosophy.",
+   "shots": [],
+   "bg": "images/ep20261225r1411/aerial_image_of_stromboli_vi.jpg"
+  },
+  {
+   "type": "text",
+   "text": "Subscribe to Polo",
+   "narration": "Explore the full history on Polo right now.",
+   "shots": [],
+   "bg": "images/ep20261225r1411/aristotle_by_jusepe_de_riber.jpg"
+  }
+ ]
+}
