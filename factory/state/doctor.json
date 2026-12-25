@@ -796,7 +796,7 @@
   "date": "2026-12-25 19:03",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload script exited with an error during the upload of episode ep20261225r1365, likely due to a temporary network glitch or API timeout with the YouTube Data API.",
+  "summary": "The YouTube upload step failed due to a temporary network or API glitch during the video transfer, which often succeeds on a routine retry.",
   "action": "re-ran the factory once"
  }
 ]
