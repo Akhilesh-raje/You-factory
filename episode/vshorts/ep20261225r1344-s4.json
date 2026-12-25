@@ -1,0 +1,47 @@
+{
+ "title": "ONLY 12 / LEFT ALIVE",
+ "shortTitle": [
+  "ONLY 12",
+  "LEFT ALIVE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "A centuries-old tradition is about to vanish forever. As of 2022, twelve burrnesha were estimated to remain in Northern Albania and Kosovo.",
+   "type": "photo",
+   "src": "images/ep20261225r1344/ottoman_empire_istanbul_1309.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1344/muzeu_etnografik_kavaj.jpg",
+   "caption": "End of an era",
+   "sub": "Kavajë",
+   "move": "left",
+   "narration": "These women gave up marriage and children to save their family's land from ancient inheritance laws.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Albania"
+   ],
+   "highlight": [
+    "Albania"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LAST REFUGE",
+   "narration": "As the world changes, this extreme survival tactic is dying out. Hear their stories on Polo.",
+   "shots": [],
+   "bg": "images/ep20261225r1344/ethnographic_map_of_austrian.jpg"
+  }
+ ]
+}
