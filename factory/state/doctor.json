@@ -1,13 +1,5 @@
 [
  {
-  "run": "51603056454",
-  "date": "2026-12-24 14:31",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube Data API daily upload quota has likely been exceeded, as evidenced by multiple manifest files generated on the same day without corresponding upload confirmation files.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51600745460",
   "date": "2026-12-24 14:31",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The Gemini topic finder scout returned 0 trending Wikipedia signals and the LLM deemed the generated topic a duplicate of a recent video, causing find_topic.py to fail without providing new topics.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51825302260",
+  "date": "2026-12-25 18:10",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "needs_user",
+  "summary": "The Google Drive archive step failed because authentication credentials (like a service account token or refresh token) are missing, expired, or lack permission.",
+  "action": "opened an issue for you"
  }
 ]
