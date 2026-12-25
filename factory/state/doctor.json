@@ -1,13 +1,5 @@
 [
  {
-  "run": "51605286348",
-  "date": "2026-12-24 15:03",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated workflow ran out of free API call quotas on both Gemini and OpenRouter after multiple retry attempts were rejected or rate-limited.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51612602161",
   "date": "2026-12-24 15:38",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The workflow run failed because all free AI models and OpenRouter daily request quotas were exhausted, accompanied by intermittent Wikimedia search timeouts.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51831921599",
+  "date": "2026-12-25 19:03",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload script exited with an error during the upload of episode ep20261225r1365, likely due to a temporary network glitch or API timeout with the YouTube Data API.",
+  "action": "re-ran the factory once"
  }
 ]
