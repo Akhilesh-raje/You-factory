@@ -1,0 +1,49 @@
+{
+ "title": "LIZARD SHOOTS / BLOOD FROM EYES",
+ "shortTitle": [
+  "LIZARD SHOOTS",
+  "BLOOD FROM EYES"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1358/texas_horned_lizard_texas_us.jpg",
+   "caption": "Texas horned lizard",
+   "sub": "",
+   "move": "in",
+   "narration": "The Texas horned lizard can squirt an aimed stream of blood up to 5 feet away from the corners of its eyes.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "5 ft",
+   "label": "Blood spray distance",
+   "narration": "It does this by restricting blood flow leaving the head, boosting pressure until tiny vessels around the eyelids rupture.",
+   "shots": [],
+   "bg": "images/ep20261225r1358/phrynosoma_douglasii_4226_jp.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1358/texas_horned_lizard_aguirre.jpg",
+   "caption": "Horned lizard",
+   "sub": "",
+   "move": "out",
+   "narration": "The spray contains a chemical that tastes foul to canine predators like coyotes, making them drop the lizard instantly.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Watch full video on Polo",
+   "narration": "Watch the full story on Polo to see how this incredible survival mechanism works!",
+   "shots": [],
+   "bg": "images/ep20261225r1358/phrynosoma_hernandesi_flickr.jpg"
+  }
+ ]
+}

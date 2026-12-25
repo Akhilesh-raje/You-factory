@@ -1,0 +1,1178 @@
+{
+ "title": "Why Does This Lizard SHOOT Blood From Its Eyes?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/texas_horned_lizard_texas_us.jpg",
+   "caption": "Texas horned lizard",
+   "sub": "United States",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Imagine you are walking across a rocky Texas plain and find a creature that looks like a miniature dragon covered in spikes. I'm Maya, welcome to Polo—and this defense mechanism genuinely defies belief.",
+   "shots": [
+    {
+     "cue": "creature",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_aguirre.jpg",
+     "caption": "Spiky body",
+     "sub": "Texas",
+     "move": "left"
+    },
+    {
+     "cue": "defies",
+     "type": "map",
+     "focus": [
+      "Mexico"
+     ],
+     "highlight": [
+      "United States of America",
+      "Mexico"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTH AMERICAN RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/hornedtoad.jpg",
+   "caption": "Historic horned toad photo",
+   "sub": "El Paso, Texas",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "People call it a horned toad, but it is not an amphibian at all. It is a lizard. Those horns on its head are true bone extensions from the cranium.",
+   "shots": [
+    {
+     "cue": "lizard",
+     "type": "image",
+     "src": "images/ep20261225r1358/federal_horned_toad_pic_crop.jpg",
+     "caption": "Small horned lizard",
+     "sub": "Palm of hand",
+     "move": "left"
+    },
+    {
+     "cue": "extensions",
+     "type": "image",
+     "src": "images/ep20261225r1358/psm_v02_d697_horned_frog.jpg",
+     "caption": "Illustration",
+     "sub": "Historic drawing",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/texas_horned_lizard_socorro.jpg",
+   "caption": "Sunbathing lizard",
+   "sub": "United States",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Most of the time, this little animal moves very little. It spends its mornings sunbathing on rocks to get vital vitamin D. But when danger arrives, the game changes completely.",
+   "shots": [
+    {
+     "cue": "sunbathing",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_oklahoma.jpg",
+     "caption": "Rocky habitat",
+     "sub": "Oklahoma",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "danger",
+     "type": "image",
+     "src": "images/ep20261225r1358/desert_horned_lizard_in_moja.jpg",
+     "caption": "Desert environment",
+     "sub": "California",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PUFFING UP AND ANT DIETS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/coast_horned_lizard_90963871.jpg",
+   "caption": "Blainville's horned lizard",
+   "sub": "United States",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "First, the lizard puffs up its body with air. This makes it look fat and forces its lateral scales to stick straight out, making it extremely difficult for a predator to swallow.",
+   "shots": [
+    {
+     "cue": "air",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_blainvillii_52401.jpg",
+     "caption": "Puffed posture",
+     "sub": "United States",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "swallow",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_coronatum_3415248.jpg",
+     "caption": "Coast horned lizard",
+     "sub": "Mexico",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/phrynosoma_douglasii_4226_jp.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Its favorite food is harvester ants, which make up about 70 percent of its diet. These ants have venom that would kill other animals easily. But the lizard has a special blood plasma factor that neutralizes it.",
+   "shots": [
+    {
+     "cue": "venom",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_mcallii_17229024.jpg",
+     "caption": "Flat-tailed horned lizard",
+     "sub": "Mexico",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "neutralizes",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_asio_61552500.jpg",
+     "caption": "Giant horned lizard",
+     "sub": "Mexico",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/mountain_short_horned_lizard.jpg",
+   "caption": "Mountain short-horned lizard",
+   "sub": "Texas",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "And yet, ants are only the warmup. When a coyote or a dog attacks, the lizard unleashes a weapon that sounds like science fiction.",
+   "shots": [
+    {
+     "cue": "coyote",
+     "type": "image",
+     "src": "images/ep20261225r1358/mountain_horned_lizard_phryn.jpg",
+     "caption": "Mountain horned lizard",
+     "sub": "Mexico",
+     "move": "left"
+    },
+    {
+     "cue": "fiction",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_hernandesi_flickr.jpg",
+     "caption": "Steppes",
+     "sub": "New Mexico",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BLOOD SQUIRTING TRICK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/09_035_horned_lizard_phyrnos.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Wait for it... the lizard actually shoots a stream of blood straight from the corners of its eyes. The stream can reach up to 5 feet away.",
+   "shots": [
+    {
+     "cue": "straight",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_gulf_isl.jpg",
+     "caption": "Gulf island population",
+     "sub": "Texas",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "reach",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_87216_ta.jpg",
+     "caption": "Detailed view",
+     "sub": "United States",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/horned_lizard_coast_phrynoso.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "How does it pull this off? It constricts the blood vessels that normally let blood drain away from the head. Pressure builds up fast inside the skull.",
+   "shots": [
+    {
+     "cue": "constricts",
+     "type": "image",
+     "src": "images/ep20261225r1358/desert_horned_lizard_califor.jpg",
+     "caption": "Desert horned lizard",
+     "sub": "California",
+     "move": "right"
+    },
+    {
+     "cue": "skull",
+     "type": "image",
+     "src": "images/ep20261225r1358/blainville_s_horned_lizard_c.jpg",
+     "caption": "Blainville's lizard",
+     "sub": "United States",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/09_036_horned_lizard_phyrnos.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "That mounting pressure forces tiny vessels right around the eyelids to burst open. Blood sprays out in a fine, targeted arc toward the attacker.",
+   "shots": [
+    {
+     "cue": "eyelids",
+     "type": "image",
+     "src": "images/ep20261225r1358/cedros_island_horned_lizard.jpg",
+     "caption": "Cedros Island lizard",
+     "sub": "Mexico",
+     "move": "out"
+    },
+    {
+     "cue": "attacker",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_ditmarsi_cananea.jpg",
+     "caption": "Rock horned lizard",
+     "sub": "Mexico",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY PREDATORS HATE IT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/greater_short_horned_lizard.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "This isn't just regular blood either. It contains a chemical compound that tastes deeply foul to canines like wolves, coyotes, and domestic dogs.",
+   "shots": [
+    {
+     "cue": "chemical",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_douglasii_4160387.jpg",
+     "caption": "Pygmy short-horned lizard",
+     "sub": "United States",
+     "move": "left"
+    },
+    {
+     "cue": "coyotes",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_mcallii_1536974_c.jpg",
+     "caption": "Flat-tailed lizard",
+     "sub": "United States",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/desert_short_horned_lizard_v.jpg",
+   "caption": "Desert short-horned lizard",
+   "sub": "United States",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "When a hungry canine gets a mouthful of that foul spray, it drops the lizard and shakes its head in disgust. The trick works nearly every single time against mammals.",
+   "shots": [
+    {
+     "cue": "mouthful",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_island_o.jpg",
+     "caption": "Island horned lizard",
+     "sub": "Texas",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "mammals",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_truth_or.jpg",
+     "caption": "Truth or Consequences",
+     "sub": "New Mexico",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/phrynosoma_cornutum_flickr_a.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "There is just one catch. Birds of prey do not care about the bad taste at all. Hawks and eagles will swoop down and eat them anyway.",
+   "shots": [
+    {
+     "cue": "birds",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_douglasii_4226_jp.jpg",
+     "caption": "Pygmy short-horned lizard",
+     "sub": "Washington",
+     "move": "right"
+    },
+    {
+     "cue": "anyway",
+     "type": "image",
+     "src": "images/ep20261225r1358/09_035_horned_lizard_phyrnos.jpg",
+     "caption": "Horned lizard in habitat",
+     "sub": "California",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A THREATENED SURVIVAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/mountain_horned_lizard_tutua.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Performing this bizarre maneuver has a cost. The lizard can lose up to 6 percent of its total body weight in a single burst of blood.",
+   "shots": [
+    {
+     "cue": "cost",
+     "type": "image",
+     "src": "images/ep20261225r1358/horned_lizard_coast_phrynoso.jpg",
+     "caption": "Coast horned lizard",
+     "sub": "California",
+     "move": "out"
+    },
+    {
+     "cue": "burst",
+     "type": "image",
+     "src": "images/ep20261225r1358/09_036_horned_lizard_phyrnos.jpg",
+     "caption": "Carrizo Plain",
+     "sub": "California",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/haeckel_lacertilia.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Today, these remarkable animals face severe threats. Their populations have declined by about 30 percent across their range due to urbanization, pesticides, and invasive fire ants.",
+   "shots": [
+    {
+     "cue": "threats",
+     "type": "image",
+     "src": "images/ep20261225r1358/mountain_horned_lizard_tutua.jpg",
+     "caption": "Mountain horned lizard",
+     "sub": "Mexico",
+     "move": "left"
+    },
+    {
+     "cue": "pesticides",
+     "type": "map",
+     "focus": [
+      "Mexico"
+     ],
+     "highlight": [
+      "United States of America"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DECLINE IN TEXAS & OKLAHOMA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/phrynosoma_orbiculare_1.jpg",
+   "caption": "Mexican Plateau horned lizard",
+   "sub": "Mexico",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Zoos in Texas are running captive breeding and reintroduction programs to help them bounce back. I'm Maya, this was Polo—what is the weirdest animal defense you have ever heard of? Let me know in the comments, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "reintroduction",
+     "type": "image",
+     "src": "images/ep20261225r1358/the_death_valley_expedition.jpg",
+     "caption": "Death Valley survey",
+     "sub": "United States",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261225r1358/image_taken_from_page_213_of.jpg",
+     "caption": "Expedition report",
+     "sub": "Zuni River",
+     "move": "left"
+    },
+    {
+     "cue": "map",
+     "type": "image",
+     "src": "images/ep20261225r1358/amphibia_and_reptiles_1901_1.jpg",
+     "caption": "Amphibia and reptiles",
+     "sub": "Historic book",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANT HUNTER'S SECRET WEAPON",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/haeckel_lacertilia_labels.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "How does a lizard survive entirely on harvester ants without getting stung to death? The secret lies inside its throat.",
+   "shots": [
+    {
+     "cue": "survive",
+     "type": "image",
+     "src": "images/ep20261225r1358/greater_short_horned_lizard.jpg",
+     "caption": "Short-horned lizard",
+     "sub": "Wyoming",
+     "move": "in"
+    },
+    {
+     "cue": "throat",
+     "type": "image",
+     "src": "images/ep20261225r1358/mountain_short_horned_lizard.jpg",
+     "caption": "Mountain horned lizard",
+     "sub": "Texas",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/federal_horned_toad_pic_crop.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "When the lizard catches its prey, its esophagus and pharynx produce massive amounts of thick mucus. This coats the ants completely.",
+   "shots": [
+    {
+     "cue": "prey",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_hernandesi_flickr.jpg",
+     "caption": "New Mexico habitat",
+     "sub": "United States",
+     "move": "right"
+    },
+    {
+     "cue": "coats",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_asio_61552500.jpg",
+     "caption": "Giant horned lizard",
+     "sub": "Mexico",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/coast_horned_lizard_90963871.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "The mucus embeds and instantly incapacitates the swallowed ants before they can inflict any damage from the inside.",
+   "shots": [
+    {
+     "cue": "embeds",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_mcallii_17229024.jpg",
+     "caption": "Flat-tailed lizard",
+     "sub": "Mexico",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "inside",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_coronatum_3415248.jpg",
+     "caption": "Coast horned lizard",
+     "sub": "Mexico",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/hornedtoad.jpg",
+   "caption": "",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "On top of that, special blood plasma factors neutralize the venom entirely. But what happens when the hunter becomes the hunted?",
+   "shots": [
+    {
+     "cue": "plasma",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_blainvillii_52401.jpg",
+     "caption": "Blainville's lizard",
+     "sub": "United States",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "hunted",
+     "type": "image",
+     "src": "images/ep20261225r1358/desert_horned_lizard_in_moja.jpg",
+     "caption": "Mojave Desert",
+     "sub": "California",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/mountain_horned_lizard_phryn.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "That is when the blood-squirting defense steps in. But researchers discovered something even more puzzling about where those foul chemicals come from.",
+   "shots": [
+    {
+     "cue": "steps",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_aguirre.jpg",
+     "caption": "Texas horned lizard",
+     "sub": "Texas",
+     "move": "in"
+    },
+    {
+     "cue": "chemicals",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_cornutum_flickr_a.jpg",
+     "caption": "Tobosa grassland",
+     "sub": "New Mexico",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/texas_horned_lizard_texas_us.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "For years, scientists assumed special glands near the eyes added the foul taste to the spray. Modern tests proved that theory completely wrong.",
+   "shots": [
+    {
+     "cue": "glands",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_socorro.jpg",
+     "caption": "Tiny horned toad",
+     "move": "out",
+     "sub": "United States"
+    },
+    {
+     "cue": "wrong",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_87216_ta.jpg",
+     "caption": "Historic photo",
+     "move": "out",
+     "sub": "El Paso"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/texas_horned_lizard_gulf_isl.jpg",
+   "caption": "",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "The exact same chemical compounds are already circulating in the lizard's normal bloodstream. Could its venomous ant diet be the real source?",
+   "shots": [
+    {
+     "cue": "bloodstream",
+     "type": "image",
+     "src": "images/ep20261225r1358/psm_v02_d697_horned_frog.jpg",
+     "caption": "Historic drawing",
+     "sub": "19th Century",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "source",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_oklahoma.jpg",
+     "caption": "Socorro lizard",
+     "move": "out",
+     "fit": "contain",
+     "sub": "United States"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/desert_horned_lizard_califor.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Scientists still argue about the exact origin. But the evolutionary advantage is undeniable, giving these squat reptiles a fighting chance.",
+   "shots": [
+    {
+     "cue": "origin",
+     "type": "image",
+     "src": "images/ep20261225r1358/blainville_s_horned_lizard_c.jpg",
+     "caption": "Oklahoma habitat",
+     "move": "out",
+     "sub": "United States"
+    },
+    {
+     "cue": "chance",
+     "type": "image",
+     "src": "images/ep20261225r1358/cedros_island_horned_lizard.jpg",
+     "caption": "Coast horned lizard",
+     "move": "out",
+     "sub": "United States"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "OL' RIP AND THE LEGEND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/haeckel_lacertilia.jpg",
+   "caption": "Lizard illustration",
+   "sub": "Historical archive",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "The bizarre nature of these lizards has made them cultural icons. In 1928, a horned toad named Ol' Rip became a massive national sensation.",
+   "shots": [
+    {
+     "cue": "icons",
+     "type": "image",
+     "src": "images/ep20261225r1358/haeckel_lacertilia_labels.jpg",
+     "caption": "Anatomical labels",
+     "sub": "Archive",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "sensation",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_ditmarsi_cananea.jpg",
+     "caption": "Detailed view",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Texas"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/phrynosoma_douglasii_4160387.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Legend has it that Ol' Rip managed to live for thirty-one years sealed inside a time capsule within an Eastland, Texas cornerstone.",
+   "shots": [
+    {
+     "cue": "story",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_mcallii_1536974_c.jpg",
+     "caption": "Gulf island",
+     "move": "out",
+     "sub": "Texas"
+    },
+    {
+     "cue": "capsule",
+     "type": "image",
+     "src": "images/ep20261225r1358/desert_short_horned_lizard_v.jpg",
+     "caption": "Desert horned lizard",
+     "move": "out",
+     "sub": "California"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/texas_horned_lizard_island_o.jpg",
+   "caption": "",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "The toad toured the country and even met President Calvin Coolidge. The craze sparked a massive pet trade that devastated wild populations.",
+   "shots": [
+    {
+     "cue": "coolidge",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_truth_or.jpg",
+     "caption": "Blainville's lizard",
+     "move": "out",
+     "fit": "contain",
+     "sub": "United States"
+    },
+    {
+     "cue": "populations",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_orbiculare_1.jpg",
+     "caption": "Cedros Island",
+     "move": "out",
+     "sub": "Mexico"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/the_death_valley_expedition.jpg",
+   "caption": "Rock horned lizard",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Mexico",
+   "date": "MODERN ERA",
+   "narration": "Decades later, Ol' Rip even inspired the famous singing frog in the animated cartoon One Froggy Evening. But reality today is far more fragile.",
+   "shots": [
+    {
+     "cue": "cartoon",
+     "type": "image",
+     "src": "images/ep20261225r1358/image_taken_from_page_213_of.jpg",
+     "caption": "Pygmy short-horned lizard",
+     "move": "out",
+     "sub": "United States"
+    },
+    {
+     "cue": "fragile",
+     "type": "image",
+     "src": "images/ep20261225r1358/amphibia_and_reptiles_1901_1.jpg",
+     "caption": "Flat-tailed lizard",
+     "move": "out",
+     "sub": "United States"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/federal_horned_toad_pic_crop.jpg",
+   "caption": "Desert short horned lizard",
+   "move": "left",
+   "sub": "United States",
+   "date": "MODERN ERA",
+   "narration": "Zoos across Texas are stepping in with captive breeding programs. Hatchlings are carefully raised and released back into the wild to rebuild numbers.",
+   "shots": [
+    {
+     "cue": "breeding",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_douglasii_4226_jp.jpg",
+     "caption": "Island horned lizard",
+     "move": "left",
+     "sub": "Texas"
+    },
+    {
+     "cue": "numbers",
+     "type": "image",
+     "src": "images/ep20261225r1358/09_035_horned_lizard_phyrnos.jpg",
+     "caption": "Truth or Consequences",
+     "move": "left",
+     "sub": "New Mexico"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/horned_lizard_coast_phrynoso.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Why do Texas horned lizards shoot blood from their eyes? To blind and disgust canine attackers with a foul chemical spray when all else fails.",
+   "shots": [
+    {
+     "cue": "eyes",
+     "type": "image",
+     "src": "images/ep20261225r1358/09_036_horned_lizard_phyrnos.jpg",
+     "caption": "Mexican Plateau lizard",
+     "move": "left",
+     "sub": "Mexico"
+    },
+    {
+     "cue": "fails",
+     "type": "image",
+     "src": "images/ep20261225r1358/coast_horned_lizard_90963871.jpg",
+     "caption": "Death Valley survey",
+     "move": "left",
+     "sub": "United States"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/hornedtoad.jpg",
+   "caption": "Expedition report",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Historical archive",
+   "date": "MODERN ERA",
+   "narration": "What wild animal defense mechanism blows your mind the most? Drop your thoughts below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "thoughts",
+     "type": "image",
+     "src": "images/ep20261225r1358/greater_short_horned_lizard.jpg",
+     "caption": "Amphibia and reptiles",
+     "move": "left",
+     "sub": "Historic book"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261225r1358/desert_horned_lizard_in_moja.jpg",
+     "caption": "Texas horned lizard",
+     "move": "left",
+     "sub": "United States"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RAIN-HARVESTING MARVEL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/mountain_short_horned_lizard.jpg",
+   "caption": "Desert adaptation",
+   "move": "left",
+   "sub": "Wyoming",
+   "date": "MODERN ERA",
+   "narration": "Beyond shooting blood and eating venomous ants, the Texas horned lizard has another astonishing trick up its sleeve. It drinks without ever visiting a pond or stream.",
+   "shots": [
+    {
+     "cue": "horned",
+     "type": "image",
+     "src": "images/ep20261225r1358/mountain_horned_lizard_phryn.jpg",
+     "caption": "Mojave Desert",
+     "move": "left",
+     "sub": "California"
+    },
+    {
+     "cue": "stream",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_cornutum_flickr_a.jpg",
+     "caption": "New Mexico",
+     "move": "left",
+     "sub": "United States"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/phrynosoma_hernandesi_flickr.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "When rain falls in the arid scrublands, water hits the lizard's spiky back. Tiny microscopic channels between its scales catch every single drop.",
+   "shots": [
+    {
+     "cue": "scrublands",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_asio_61552500.jpg",
+     "caption": "Mountain short-horned lizard",
+     "move": "left",
+     "sub": "Texas"
+    },
+    {
+     "cue": "drop",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_blainvillii_52401.jpg",
+     "caption": "Giant horned lizard",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Mexico"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/mountain_horned_lizard_tutua.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Using pure capillary action, the water is passively transported straight to the lizard's mouth. It literally drinks with its skin.",
+   "shots": [
+    {
+     "cue": "action",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_coronatum_3415248.jpg",
+     "caption": "Flat-tailed lizard",
+     "move": "left",
+     "sub": "Mexico"
+    },
+    {
+     "cue": "skin",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_mcallii_17229024.jpg",
+     "caption": "Coast horned lizard",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Mexico"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/texas_horned_lizard_texas_us.jpg",
+   "caption": "Blainville's lizard",
+   "move": "left",
+   "sub": "United States",
+   "date": "MODERN ERA",
+   "narration": "This rain-harvesting ability is shared with the unrelated thorny devil in Australia, proving that extreme deserts breed identical survival blueprints.",
+   "shots": [
+    {
+     "cue": "australia",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_aguirre.jpg",
+     "caption": "Mountain horned lizard",
+     "move": "left",
+     "sub": "Mexico"
+    },
+    {
+     "cue": "blueprints",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_socorro.jpg",
+     "caption": "Tobosa grassland",
+     "move": "left",
+     "sub": "New Mexico"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN SUBTERRANEAN LIFE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/texas_horned_lizard_87216_ta.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "When the desert heat becomes too intense during the midday hours, the lizard vanishes completely from the surface. How do they escape the frying sun?",
+   "shots": [
+    {
+     "cue": "intense",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_gulf_isl.jpg",
+     "caption": "Texas horned lizard",
+     "move": "left",
+     "fit": "contain",
+     "sub": "United States"
+    },
+    {
+     "cue": "sun",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_oklahoma.jpg",
+     "caption": "Texas horned lizard",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Texas"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/desert_horned_lizard_califor.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Using powerful forelimbs, they are expert diggers. They burrow into the sand and dirt, sinking underground in seconds.",
+   "shots": [
+    {
+     "cue": "diggers",
+     "type": "image",
+     "src": "images/ep20261225r1358/blainville_s_horned_lizard_c.jpg",
+     "caption": "Socorro lizard",
+     "move": "left",
+     "sub": "United States"
+    },
+    {
+     "cue": "seconds",
+     "type": "image",
+     "src": "images/ep20261225r1358/cedros_island_horned_lizard.jpg",
+     "caption": "Oklahoma habitat",
+     "move": "left",
+     "sub": "United States"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/phrynosoma_ditmarsi_cananea.jpg",
+   "caption": "",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "At night, they sleep safely beneath the soil. To soak up as much sunlight as possible, their underground sleeping chambers sit roughly 140 millimeters deep, typically pointing toward the south or southwest.",
+   "shots": [
+    {
+     "cue": "soil",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_douglasii_4160387.jpg",
+     "caption": "Coast horned lizard",
+     "move": "left",
+     "sub": "United States"
+    },
+    {
+     "cue": "often",
+     "type": "image",
+     "src": "images/ep20261225r1358/phrynosoma_mcallii_1536974_c.jpg",
+     "caption": "Pygmy short-horned lizard",
+     "move": "left",
+     "sub": "United States"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/desert_short_horned_lizard_v.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "These winter burrows are carefully oriented facing south or southwest. This precise angle ensures maximum morning sun exposure the moment they wake up.",
+   "shots": [
+    {
+     "cue": "oriented",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_island_o.jpg",
+     "caption": "Desert short-horned lizard",
+     "move": "left",
+     "fit": "contain",
+     "sub": "United States"
+    },
+    {
+     "cue": "wake",
+     "type": "image",
+     "src": "images/ep20261225r1358/texas_horned_lizard_truth_or.jpg",
+     "caption": "Death Valley survey",
+     "move": "left",
+     "fit": "contain",
+     "sub": "United States"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/haeckel_lacertilia.jpg",
+   "caption": "",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Why do Texas horned lizards shoot blood from their eyes? To violently rupture ocular vessels, creating a foul-tasting canine deterrent when cornered by predators.",
+   "shots": [
+    {
+     "cue": "eyes",
+     "type": "image",
+     "src": "images/ep20261225r1358/haeckel_lacertilia_labels.jpg",
+     "caption": "Island horned lizard",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Texas"
+    },
+    {
+     "cue": "predators",
+     "type": "image",
+     "src": "images/ep20261225r1358/psm_v02_d697_horned_frog.jpg",
+     "caption": "Amphibia and reptiles",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Historic book"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1358/phrynosoma_orbiculare_1.jpg",
+   "caption": "Expedition report",
+   "move": "left",
+   "sub": "Historical archive",
+   "date": "MODERN ERA",
+   "narration": "What is the most bizarre defense mechanism you have ever discovered in nature? Drop your thoughts in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "nature",
+     "type": "image",
+     "src": "images/ep20261225r1358/the_death_valley_expedition.jpg",
+     "caption": "Truth or Consequences",
+     "move": "left",
+     "fit": "contain",
+     "sub": "New Mexico"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261225r1358/image_taken_from_page_213_of.jpg",
+     "caption": "Mexican Plateau lizard",
+     "move": "left",
+     "sub": "Mexico"
+    }
+   ]
+  }
+ ]
+}
