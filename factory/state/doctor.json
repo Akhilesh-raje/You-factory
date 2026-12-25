@@ -1,13 +1,5 @@
 [
  {
-  "run": "51618580428",
-  "date": "2026-12-24 16:04",
-  "step": "7 Archive to Google Drive (one folder per video) and prune",
-  "kind": "transient",
-  "summary": "The Google Drive archive script encountered a temporary network or API timeout while uploading the video folder, which typically succeeds on a rerun.",
-  "action": "already a retry - waiting for the next scheduled run"
- },
- {
   "run": "51616575406",
   "date": "2026-12-24 16:06",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload or Google Drive archiving step experienced a temporary network timeout or intermittent API connection drop, which usually succeeds on a retry.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51835013548",
+  "date": "2026-12-25 19:48",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step started processing the main video and its associated shorts, but the job failed mid-execution likely due to a temporary network timeout or API rate limit hiccup during the chunked upload.",
+  "action": "re-ran the factory once"
  }
 ]
