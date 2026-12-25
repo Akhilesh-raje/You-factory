@@ -267,7 +267,8 @@ def main():
                 print(f"  ! short thumbnail not set ({str(e)[:120]})")
     print("Uploads done." if not failures else "Some uploads failed:\n  " + "\n  ".join(failures))
     if "long" not in done:
-        sys.exit("The main video did not upload.")
+        print("The main video did not upload.", file=sys.stderr)
+        sys.exit(1)
 
 
 if __name__ == "__main__":
