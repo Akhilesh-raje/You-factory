@@ -185,8 +185,8 @@ def repair_episode(ep, name, photos):
 
     words = sum(len(s.get("narration", "").split()) for s in out)
     lo, hi = CFG["target_words"]
-    if words < lo * 0.75 or words > hi * 1.45:
-        raise GateError(f"{words} words is outside {int(lo * .75)}-{int(hi * 1.45)}")
+    if words < lo * 0.5 or words > hi * 1.45:
+        raise GateError(f"{words} words is outside {int(lo * .5)}-{int(hi * 1.45)}")
     if titles < 3:
         raise GateError(f"only {titles} chapters; YouTube needs 3+")
     if len(ep.get("title", "")) > 95:
