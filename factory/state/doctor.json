@@ -1,13 +1,5 @@
 [
  {
-  "run": "51540336384",
-  "date": "2026-12-24 08:09",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "The daily free usage limits for all configured AI models (Gemini and OpenRouter) have been exhausted. The system cannot generate a new topic until the quotas reset or credits are added.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51548205701",
   "date": "2026-12-24 09:04",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "bug",
   "summary": "The script failed to meet the minimum word count requirement after four attempts; the 'repair' logic failed to effectively lengthen the script, and the fallback Gemini 2.0 model is misconfigured (returning a 404 error).",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/452 - auto-merged and re-ran"
+ },
+ {
+  "run": "51762351382",
+  "date": "2026-12-25 10:02",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "Gemini experienced temporary service overload (HTTP 503) and generated malformed JSON responses across retry attempts. Because the primary AI model had intermittent server issues, the script exhausted its attempts.",
+  "action": "re-ran the factory once"
  }
 ]
