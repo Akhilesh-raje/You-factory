@@ -1,13 +1,5 @@
 [
  {
-  "run": "51621103796",
-  "date": "2026-12-24 16:35",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated workflow failed because the primary Gemini LLM returned a 503 service error and all fallback Openrouter free models hit their daily rate limits (HTTP 429), preventing the script from generating and validating the episode text.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51625953376",
   "date": "2026-12-24 16:53",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload or Google Drive archiving step encountered a temporary network timeout or API glitch during execution. Re-running the workflow should complete successfully.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51841472116",
+  "date": "2026-12-25 20:30",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated writing process failed because free AI model rate limits and daily quotas were exceeded across available providers while attempting to expand the script past the minimum word count threshold.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
