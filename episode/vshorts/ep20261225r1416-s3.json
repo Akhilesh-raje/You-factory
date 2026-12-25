@@ -1,0 +1,42 @@
+{
+ "title": "TOXIC ARCTIC MEAT / THE GREENLAND SHARK",
+ "shortTitle": [
+  "TOXIC ARCTIC MEAT",
+  "THE GREENLAND SHARK"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1416/hakarl_near_bjarnah_fn_in_ic.jpg",
+   "caption": "Hákarl",
+   "sub": "Iceland",
+   "move": "in",
+   "narration": "Greenland shark meat is packed with high levels of urea and trimethylamine oxide.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "1,200m",
+   "label": "Maximum Depth",
+   "narration": "This chemical cocktail acts as an antifreeze and protects them from intense deep-sea pressure.",
+   "shots": [],
+   "bg": "images/ep20261225r1416/map_of_the_arctic_1780s_b_w.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1416/fishing_boat_on_ice_fjord_pa.jpg",
+   "caption": "Fishing boat",
+   "sub": "Greenland",
+   "move": "out",
+   "narration": "Raw meat is toxic to mammals, but Icelanders treat it to create the delicacy called hákarl.",
+   "shots": []
+  }
+ ]
+}

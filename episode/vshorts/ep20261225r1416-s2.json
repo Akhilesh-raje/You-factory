@@ -1,0 +1,42 @@
+{
+ "title": "BLIND ARCTIC GIANT / THE 400-YEAR PREDATOR",
+ "shortTitle": [
+  "BLIND ARCTIC GIANT",
+  "THE 400-YEAR PREDATOR"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1416/walruses_on_ice_floes.jpg",
+   "caption": "Walruses",
+   "sub": "Arctic",
+   "move": "in",
+   "narration": "Most Greenland sharks are completely blind due to parasitic copepods eating away at their eyes.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1416/polar_bears_near_north_pole.jpg",
+   "caption": "Polar bears",
+   "sub": "Arctic",
+   "move": "left",
+   "narration": "Yet they still hunt seals and fish successfully by relying entirely on sound and smell.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "-1°C",
+   "label": "Water Temp",
+   "narration": "Their slow metabolism and freezing habitat help them live for centuries.",
+   "shots": [],
+   "bg": "images/ep20261225r1416/map_of_the_arctic_1780s_b_w.jpg"
+  }
+ ]
+}

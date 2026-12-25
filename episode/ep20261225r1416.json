@@ -1,0 +1,791 @@
+{
+ "title": "Why Does This Shark Live for Almost 400 Years?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/greenland_shark_profile.jpg",
+   "caption": "Greenland shark profile",
+   "sub": "Arctic waters",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "This shark was swimming in the dark Arctic deep when Shakespeare was still writing plays. I'm Maya, welcome to Polo—and this fact honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "shakespeare",
+     "type": "image",
+     "src": "images/ep20261225r1416/map_of_the_arctic_region_sho.jpg",
+     "caption": "Arctic region map",
+     "sub": "North Atlantic",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Greenland",
+    "Iceland"
+   ],
+   "highlight": [
+    "Greenland"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ARCTIC OCEAN",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "MODERN ERA",
+   "narration": "Meet the Greenland shark. Scientists examining eye lenses found one female aged about 392 years old.",
+   "shots": [
+    {
+     "cue": "female",
+     "type": "image",
+     "src": "images/ep20261225r1416/somniosus_microcephalus_okea.jpg",
+     "caption": "Greenland shark swimming",
+     "sub": "Deep ocean",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FREEZING DEPTHS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/iceberg_in_north_star_bay_gr.jpg",
+   "caption": "Iceberg in North Star Bay",
+   "sub": "Greenland",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "They live in water that sits just above freezing, between minus one and seven degrees.",
+   "shots": [
+    {
+     "cue": "freezing",
+     "type": "image",
+     "src": "images/ep20261225r1416/drift_ice_34616163495.jpg",
+     "caption": "Drift ice in fjord",
+     "sub": "Arctic",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/the_calving_front_of_peterma.jpg",
+   "caption": "Petermann Glacier calving front",
+   "sub": "Greenland",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Because the water is so cold, their body operates in extreme slow motion.",
+   "shots": [
+    {
+     "cue": "motion",
+     "type": "map",
+     "focus": [
+      "Greenland",
+      "Canada",
+      "Iceland"
+     ],
+     "highlight": [
+      "Greenland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COLD WATERS",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BLIND HUNTERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/fishing_boat_on_ice_fjord_pa.jpg",
+   "caption": "Fishing boat on ice fjord",
+   "sub": "Greenland",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Most of these sharks are blind. Parasitic copepods attach themselves to their eyes, causing severe damage.",
+   "shots": [
+    {
+     "cue": "blind",
+     "type": "image",
+     "src": "images/ep20261225r1416/walruses_on_ice_floes.jpg",
+     "caption": "Walruses on ice floes",
+     "sub": "Arctic",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/polar_bears_near_north_pole.jpg",
+   "caption": "Polar bears near North Pole",
+   "sub": "Arctic Ocean",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Yet they still hunt seals and fish successfully, relying entirely on sound and smell.",
+   "shots": [
+    {
+     "cue": "smell",
+     "type": "image",
+     "src": "images/ep20261225r1416/hakarl_near_bjarnah_fn_in_ic.jpg",
+     "caption": "Hákarl preparation",
+     "sub": "Iceland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CENTURIES OF GROWING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Annual Growth",
+   "items": [
+    {
+     "label": "Growth Rate",
+     "value": "0.5 cm",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Max Length",
+     "value": "6.4 m",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "They grow at a rate of less than half an inch per year.",
+   "shots": [
+    {
+     "cue": "year",
+     "type": "image",
+     "src": "images/ep20261225r1416/kujalleq_southern_greenland.jpg",
+     "caption": "Southern Greenland coastline",
+     "sub": "Kujalleq",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/august_in_greenland_modis_20.jpg",
+   "caption": "Greenland from space",
+   "sub": "MODIS satellite",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Females do not even reach sexual maturity until they are about 150 years old.",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "CHEMICAL DEFENSE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/eastern_greenland_at_the_sta.jpg",
+   "caption": "Eastern Greenland",
+   "sub": "Arctic winter",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Their meat contains high levels of urea and trimethylamine oxide.",
+   "shots": [
+    {
+     "cue": "urea",
+     "type": "map",
+     "focus": [
+      "Greenland",
+      "Iceland"
+     ],
+     "highlight": [
+      "Greenland"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DEEP SEA RANGE",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/wildfire_breaks_out_near_sis.jpg",
+   "caption": "Fjord near Sisimiut",
+   "sub": "Greenland",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "This toxic chemical cocktail stops deep water pressure from crushing their proteins.",
+   "shots": [
+    {
+     "cue": "proteins",
+     "type": "image",
+     "src": "images/ep20261225r1416/arctic_jaws.jpg",
+     "caption": "Greenland shark on ice",
+     "sub": "Arctic",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AN ANCIENT MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/refueling_twin_otter.jpg",
+   "caption": "Refueling Twin Otter on pack ice",
+   "sub": "Arctic",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Their gestation period lasts up to 18 years, one of the longest of any animal on Earth.",
+   "shots": [
+    {
+     "cue": "earth",
+     "type": "image",
+     "src": "images/ep20261225r1416/somniosus_microcephalus_dist.jpg",
+     "caption": "Distribution map",
+     "sub": "North Atlantic",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/earth_day_flag.jpg",
+   "caption": "Earth Day flag",
+   "sub": "Global",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "I'm Maya, this was Polo—drop your thoughts in the comments, and I'll see you in the next one.",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "JUMPING GENES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/13c_and_15n_incorporation_in.jpg",
+   "caption": "Genomic sequence data",
+   "sub": "Laboratory",
+   "move": "out",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "How do they manage to survive for centuries without getting riddled with cancer or genetic mutations? Scientists sequencing their massive genome found a wild clue.",
+   "shots": [
+    {
+     "cue": "genome",
+     "type": "image",
+     "src": "images/ep20261225r1416/reef3860_flickr_noaa_photo_l.jpg",
+     "caption": "Barrel sponge long life",
+     "sub": "Deep ocean",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Shark Genome Size",
+   "items": [
+    {
+     "label": "Base Pairs",
+     "value": "6 Billion",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Jumping Genes",
+     "value": "Over 66%",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "More than two-thirds of their DNA consists of jumping genes, pieces of code that normally scramble and destroy normal cell functions.",
+   "shots": [
+    {
+     "cue": "functions",
+     "type": "image",
+     "src": "images/ep20261225r1416/the_llangernyw_yew.jpg",
+     "caption": "Ancient yew tree",
+     "sub": "Wales",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/fallpando02.jpg",
+   "caption": "Pando aspen grove",
+   "sub": "Ancient colony",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "To fight back, the shark's body relies on specialized DNA repair genes that somehow jump right alongside the damage.",
+   "shots": [
+    {
+     "cue": "damage",
+     "type": "image",
+     "src": "images/ep20261225r1416/jeannecalmentaged40.jpg",
+     "caption": "Jeanne Calment at mid age",
+     "sub": "Longevity record",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/jonathan_plantation_house.jpg",
+   "caption": "Jonathan the tortoise",
+   "sub": "Saint Helena",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "But keeping those ancient cells running requires an astonishingly slow lifestyle that baffles modern marine biologists completely.",
+   "shots": [
+    {
+     "cue": "biologists",
+     "type": "map",
+     "focus": [
+      "Greenland",
+      "Iceland"
+     ],
+     "highlight": [
+      "Greenland"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ARCTIC DEEP",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET TO CENTURIES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/waves_in_pacifica_1.jpg",
+   "caption": "Pacific storm waves",
+   "sub": "Deep ocean",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "They cruise through the black water at just one foot per second, making them the slowest swimmers of any fish for their size.",
+   "shots": [
+    {
+     "cue": "size",
+     "type": "image",
+     "src": "images/ep20261225r1416/map_of_the_arctic_1780s_b_w.jpg",
+     "caption": "Historic Arctic map",
+     "sub": "1780s chart",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/diana_and_chase_in_the_arcti.jpg",
+   "caption": "Arctic whaling ships",
+   "sub": "Historical art",
+   "move": "in",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "That glacial pace keeps their energy use to a bare minimum, letting them stretch their lives across four hundred freezing years.",
+   "shots": [
+    {
+     "cue": "years",
+     "type": "image",
+     "src": "images/ep20261225r1416/judeandatepalmmethuselah_jpg.jpg",
+     "caption": "Methuselah date palm",
+     "sub": "Kibbutz Ketura",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/cambridge_bay_thule_site_199.jpg",
+   "caption": "Thule archaeological site",
+   "sub": "Victoria Island",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Would you want to live for four centuries in total darkness, or does that sound like a slow nightmare?",
+   "shots": [
+    {
+     "cue": "nightmare",
+     "type": "image",
+     "src": "images/ep20261225r1416/nares_strait_border_kennedy.jpg",
+     "caption": "Nares Strait channel",
+     "sub": "Arctic border",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/earth_day_flag.jpg",
+   "caption": "Earth Day global flag",
+   "sub": "Planet Earth",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Drop your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261225r1416/greenland_shark_profile.jpg",
+     "caption": "Greenland shark profile",
+     "sub": "Arctic Ocean",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SILENT AMBUSH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/iceberg_in_north_star_bay_gr.jpg",
+   "caption": "Iceberg in North Star Bay",
+   "sub": "Greenland",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Being slow is one thing, but how does a blind shark living in freezing water ever catch a fast seal?",
+   "shots": [
+    {
+     "cue": "seal",
+     "type": "image",
+     "src": "images/ep20261225r1416/walruses_on_ice_floes.jpg",
+     "caption": "Walruses on ice floes",
+     "sub": "Arctic",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/drift_ice_34616163495.jpg",
+   "caption": "Drift ice in fjord",
+   "sub": "Arctic",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Biologists realized they do not chase them at all. They hunt while the seals are completely asleep on floating ice or underwater shelves.",
+   "shots": [
+    {
+     "cue": "asleep",
+     "type": "image",
+     "src": "images/ep20261225r1416/fishing_boat_on_ice_fjord_pa.jpg",
+     "caption": "Fishing boat on ice fjord",
+     "sub": "Greenland",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/somniosus_microcephalus_okea.jpg",
+   "caption": "Greenland shark swimming",
+   "sub": "Deep ocean",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Their dark, uniform skin acts as total camouflage in the black depths.",
+   "shots": [
+    {
+     "cue": "depths",
+     "type": "map",
+     "focus": [
+      "Greenland",
+      "Canada",
+      "Iceland"
+     ],
+     "highlight": [
+      "Greenland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ARCTIC OCEAN",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/polar_bears_near_north_pole.jpg",
+   "caption": "Greenland shark profile",
+   "move": "out",
+   "sub": "Arctic Ocean",
+   "date": "MODERN ERA",
+   "narration": "They drift right up to resting prey without making a single ripple in the water.",
+   "shots": [
+    {
+     "cue": "ripple",
+     "type": "image",
+     "src": "images/ep20261225r1416/cambridge_bay_thule_site_199.jpg",
+     "caption": "Polar bears near North Pole",
+     "move": "out",
+     "sub": "Arctic Ocean"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Suction Feeding",
+   "items": [
+    {
+     "label": "Mouth Width",
+     "value": "Massive",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Prey Size",
+     "value": "Whole Seals",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "Then they expand their massive mouth, creating a sudden vacuum that sucks the whole animal inside.",
+   "shots": [
+    {
+     "cue": "inside",
+     "type": "image",
+     "src": "images/ep20261225r1416/arctic_jaws.jpg",
+     "caption": "Greenland shark on ice",
+     "sub": "Arctic",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TOXIC FEAST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/map_of_the_arctic_1780s_b_w.jpg",
+   "caption": "Historic Arctic map",
+   "sub": "1780s chart",
+   "move": "in",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "Stomach contents found inside these giant predators reveal some truly wild meals.",
+   "shots": [
+    {
+     "cue": "meals",
+     "type": "image",
+     "src": "images/ep20261225r1416/diana_and_chase_in_the_arcti.jpg",
+     "caption": "Arctic whaling ships",
+     "sub": "Historical art",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/refueling_twin_otter.jpg",
+   "caption": "Refueling Twin Otter on pack ice",
+   "sub": "Arctic",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Researchers have pulled entire reindeer carcasses, moose remains, and even polar bear bones out of their bellies.",
+   "shots": [
+    {
+     "cue": "bellies",
+     "type": "image",
+     "src": "images/ep20261225r1416/eastern_greenland_at_the_sta.jpg",
+     "caption": "Eastern Greenland",
+     "sub": "Arctic winter",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/wildfire_breaks_out_near_sis.jpg",
+   "caption": "Fjord near Sisimiut",
+   "sub": "Greenland",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Eating them is easy, but eating the shark itself is a whole different story.",
+   "shots": [
+    {
+     "cue": "story",
+     "type": "image",
+     "src": "images/ep20261225r1416/august_in_greenland_modis_20.jpg",
+     "caption": "Greenland from space",
+     "sub": "MODIS satellite",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/kujalleq_southern_greenland.jpg",
+   "caption": "Southern Greenland coastline",
+   "sub": "Kujalleq",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Their flesh is completely soaked in toxic levels of urea and trimethylamine oxide.",
+   "shots": [
+    {
+     "cue": "oxide",
+     "type": "image",
+     "src": "images/ep20261225r1416/hakarl_near_bjarnah_fn_in_ic.jpg",
+     "caption": "Hákarl preparation",
+     "sub": "Iceland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/jeannecalmentaged40.jpg",
+   "caption": "Jeanne Calment at mid age",
+   "sub": "Longevity record",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "If a dog eats raw shark meat, the toxins turn into a neurotoxin that makes it unable to stand.",
+   "shots": [
+    {
+     "cue": "stand",
+     "type": "image",
+     "src": "images/ep20261225r1416/the_llangernyw_yew.jpg",
+     "caption": "Ancient yew tree",
+     "sub": "Wales",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/fallpando02.jpg",
+   "caption": "Pando aspen grove",
+   "sub": "Ancient colony",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Yet people in Iceland found a way around the poison by burying and fermenting the meat for months.",
+   "shots": [
+    {
+     "cue": "months",
+     "type": "image",
+     "src": "images/ep20261225r1416/reef3860_flickr_noaa_photo_l.jpg",
+     "caption": "Barrel sponge long life",
+     "sub": "Deep ocean",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/jonathan_plantation_house.jpg",
+   "caption": "Jonathan the tortoise",
+   "sub": "Saint Helena",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "That fermented delicacy is known as hakarl, letting humans taste a creature from another epoch.",
+   "shots": [
+    {
+     "cue": "epoch",
+     "type": "image",
+     "src": "images/ep20261225r1416/waves_in_pacifica_1.jpg",
+     "caption": "Pacific storm waves",
+     "sub": "Deep ocean",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/judeandatepalmmethuselah_jpg.jpg",
+   "caption": "Methuselah date palm",
+   "sub": "Kibbutz Ketura",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Would you ever try a bite of meat from a four-hundred-year-old shark, or is that too extreme?",
+   "shots": [
+    {
+     "cue": "extreme",
+     "type": "image",
+     "src": "images/ep20261225r1416/nares_strait_border_kennedy.jpg",
+     "caption": "Thule archaeological site",
+     "move": "out",
+     "sub": "Victoria Island"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1416/somniosus_microcephalus_dist.jpg",
+   "caption": "Earth Day global flag",
+   "move": "out",
+   "sub": "Planet Earth",
+   "date": "MODERN ERA",
+   "narration": "Drop your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261225r1416/the_calving_front_of_peterma.jpg",
+     "caption": "Greenland shark profile",
+     "move": "out",
+     "sub": "Arctic Ocean"
+    }
+   ]
+  }
+ ]
+}

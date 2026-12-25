@@ -1,0 +1,50 @@
+{
+ "title": "THE 400-YEAR SHARK / LIVING IN THE ARCTIC",
+ "shortTitle": [
+  "THE 400-YEAR SHARK",
+  "LIVING IN THE ARCTIC"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1416/greenland_shark_profile.jpg",
+   "caption": "Greenland shark profile",
+   "sub": "Arctic",
+   "move": "in",
+   "narration": "This Greenland shark was swimming in the dark Arctic deep when Shakespeare was alive.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "392",
+   "label": "Years Old",
+   "narration": "Researchers found one female aged about 392 years old, making them the longest-living vertebrate.",
+   "shots": [],
+   "bg": "images/ep20261225r1416/map_of_the_arctic_1780s_b_w.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1416/iceberg_in_north_star_bay_gr.jpg",
+   "caption": "Iceberg",
+   "sub": "Greenland",
+   "move": "out",
+   "narration": "They live in freezing water and grow less than half an inch every single year.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "150",
+   "label": "Years to Maturity",
+   "narration": "Females do not reach sexual maturity until they hit 150 years of age.",
+   "shots": [],
+   "bg": "images/ep20261225r1416/kujalleq_southern_greenland.jpg"
+  }
+ ]
+}
