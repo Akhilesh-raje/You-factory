@@ -792,11 +792,11 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "51750739437",
-  "date": "2026-12-25 08:06",
+  "run": "51750780888",
+  "date": "2026-12-25 08:07",
   "step": "1 Find topic",
   "kind": "quota",
-  "summary": "The daily free usage limits for all configured AI models (Gemini and OpenRouter) have been exhausted, preventing the system from generating new topics.",
+  "summary": "The workflow has exhausted the daily free request limits for all configured AI models (Gemini and OpenRouter), preventing the generation of new video topics.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
