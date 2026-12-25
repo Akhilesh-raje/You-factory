@@ -1,13 +1,5 @@
 [
  {
-  "run": "51616575406",
-  "date": "2026-12-24 16:06",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The episode generation failed because the LLM output word count (892 words) fell slightly short of the quality gate minimum threshold (937 words) during a retry attempt. This can happen due to non-deterministic LLM output length and is typically resolved on a subsequent run.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51621103796",
   "date": "2026-12-24 16:35",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "transient",
   "summary": "The YouTube upload and Google Drive archiving scripts encountered a temporary network or API timeout while processing episode ep20261225r1380.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51836607478",
+  "date": "2026-12-25 20:01",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network timeout or API glitch, which caused the subsequent archive script to fail as well.",
   "action": "re-ran the factory once"
  }
 ]
