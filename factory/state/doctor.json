@@ -1,13 +1,5 @@
 [
  {
-  "run": "51535013585",
-  "date": "2026-12-24 07:31",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "Both the Google Gemini and OpenRouter free-tier LLM APIs have hit their daily rate limit quotas (HTTP 429 and 404 errors), causing the topic finder to fail.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51534920050",
   "date": "2026-12-24 07:39",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "1 Find topic",
   "kind": "quota",
   "summary": "The daily free usage limits for all configured AI models (Google Gemini and OpenRouter) have been exhausted, preventing the system from generating new topics.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51751615237",
+  "date": "2026-12-25 08:38",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube Data API daily quota has been exhausted. The factory is generating more videos than the 10,000-unit daily limit allows, as evidenced by the numerous manifest files without corresponding upload confirmations.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
