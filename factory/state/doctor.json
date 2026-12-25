@@ -1,13 +1,5 @@
 [
  {
-  "run": "51534920050",
-  "date": "2026-12-24 07:39",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51536800149",
   "date": "2026-12-24 07:50",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube Data API daily quota has been exhausted. The factory is generating more videos than the 10,000-unit daily limit allows, as evidenced by the numerous manifest files without corresponding upload confirmations.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51758133036",
+  "date": "2026-12-25 09:05",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "The YouTube upload failed because the OAuth refresh token for the main channel has expired or been revoked. This also caused the subsequent archiving step to fail since the episode was never uploaded.",
+  "action": "opened an issue for you"
  }
 ]
