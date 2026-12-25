@@ -1,13 +1,5 @@
 [
  {
-  "run": "51630622139",
-  "date": "2026-12-24 17:41",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated run failed because all available free LLM models (including Gemini and OpenRouter) hit rate limits and quota restrictions (HTTP 429) during the episode writing and expansion process.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51636593212",
   "date": "2026-12-24 17:59",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The workflow run failed because the Wikimedia Commons search API returned 'cirrussearch-too-busy-error' and the AI text generation models hit rate limits (HTTP 429) during multiple retries, ultimately causing the episode generation script to only produce 2 out of the required 4 Shorts.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51860014257",
+  "date": "2026-12-25 23:09",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow encountered temporary rate limits and API service issues from free LLM providers and Wikimedia Commons during the writing stage, which caused subsequent generation rounds to fail.",
   "action": "re-ran the factory once"
  }
 ]
