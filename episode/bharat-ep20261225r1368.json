@@ -1,0 +1,683 @@
+{
+ "title": "December Ki Raat Itni CHAMKILI Kyun Hogi? | The Supermoon Mystery",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/supermoon_122426_8_10_pm_600.jpg",
+   "caption": "December ka chamkila chand",
+   "sub": "4 December 2025",
+   "move": "in",
+   "date": "DECEMBER 2025",
+   "narration": "Imagine kijiye... December ki thandi raat hai, aur aasman mein chand itna bada aur chamkila dikh raha hai ki aapko light ki zaroorat hi nahi mehsoos ho rahi. 4 December 2025 ko kuch aisa hi hone wala hai.",
+   "shots": [
+    {
+     "cue": "light",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/icy_moon_163069307.jpg",
+     "caption": "Raat ka ujala",
+     "sub": "Cold Moon",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/fullmoon2010.jpg",
+   "caption": "Purnima ka chand",
+   "sub": "Earth's orbit",
+   "move": "out",
+   "fit": "contain",
+   "date": "DECEMBER 2025",
+   "narration": "Polo here. Main hoon Meera, aur Polo Hindi ke is episode mein hum us raaz se parda uthayenge jise duniya 'Supermoon' kehti hai. Lekin kya ye sirf ek khubsurat nazara hai, ya iske peeche koi khatra chhupa hai?",
+   "shots": [
+    {
+     "cue": "khatra",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/earth_moon.jpg",
+     "caption": "Dharti aur chand",
+     "sub": "Apollo 8 view",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ORBIT KA KHEL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/moon_apsidal_precession.jpg",
+   "caption": "Chand ki orbit ka rasta",
+   "sub": "Elliptical Path",
+   "move": "in",
+   "date": "21ST CENTURY",
+   "narration": "Hum bachpan se sunte aaye hain ki chand dharti ke chakkar lagata hai. Par baat ye hai ki ye chakkar koi perfect circle nahi hai. Chand ki orbit thodi ande jaisi, yani elliptical hoti hai, jiska fasla lagbhag 384,400 km hai.",
+   "shots": [
+    {
+     "cue": "elliptical",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/moon_phase_and_libration_202.jpg",
+     "caption": "Orbit ka diagram",
+     "sub": "Lunar Path",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Moon Distance",
+   "items": [
+    {
+     "label": "Perigee (Near)",
+     "value": "363,300 km",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Apogee (Far)",
+     "value": "405,500 km",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "21ST CENTURY",
+   "narration": "Iska matlab ye hai ki mahine mein ek baar chand dharti ke sabse kareeb hota hai, jise scientists 'perigee' kehte hain. Aur ek baar sabse door, jise 'apogee' kaha jata hai. In dono ke beech ki doori badalti rehti hai.",
+   "shots": [
+    {
+     "cue": "hain",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/moon_distance_with_full_new.jpg",
+     "caption": "Duriyan aur nazdikiyan",
+     "sub": "JPL Data",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/nasa_supermoon_comparison.jpg",
+   "caption": "Size ka farq",
+   "sub": "Super vs Micro",
+   "move": "in",
+   "date": "21ST CENTURY",
+   "narration": "Jab full moon aur perigee ek hi waqt par hote hain, tab banta hai 'Supermoon'. Par rukiye, ye 'Supermoon' naam aaya kahan se? Aapko jaan kar hairani hogi ki ye kisi NASA ke scientist ne nahi rakha tha.",
+   "shots": [
+    {
+     "cue": "scientist",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/full_moon_march_13_2025_take.jpg",
+     "caption": "Full Moon visual",
+     "sub": "2025 observation",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NAAM KA RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/solar_system.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "1979",
+   "narration": "1979 mein Richard Nolle naam ke ek astrologer ne Dell Horoscope magazine mein ye term pehli baar use kiya. Unhone calculation di ki jab full moon apni orbit ke sabse kareebi point ke 90% ke dayre mein ho, toh woh Supermoon hai.",
+   "shots": [
+    {
+     "cue": "astrologer",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/crab_nebula.jpg",
+     "caption": "Planetary Alignment",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Syzygy"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/moon_phase_and_libration_202.jpg",
+   "caption": "Sury-Prithvi-Chand",
+   "sub": "Syzygy Alignment",
+   "move": "in",
+   "fit": "contain",
+   "date": "1979",
+   "narration": "Science ki duniya mein ise 'perigee-syzygy' kaha jata hai. Syzygy ka matlab hai jab Suraj, Dharti aur Chand ek seedhi line mein aa jayein. Sunne mein thoda technical hai, hai na? Isliye logon ko 'Supermoon' bolna zyada asan laga.",
+   "shots": [
+    {
+     "cue": "line",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/fullmoon2020.jpg",
+     "caption": "Sturgeon Moon",
+     "sub": "390,959 km distance",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/moon_compare_2011_suffolk_en.jpg",
+   "caption": "Comparison",
+   "sub": "Super vs Normal",
+   "move": "out",
+   "date": "1979",
+   "narration": "Lekin kya ye sach mein bada dikhta hai? Data kehta hai ki ye normal full moon se 14% bada aur 30% zyada chamkila hota hai. पृथ्वी के सबसे पास होने पर पूरा चांद, सबसे दूर की स्थिति की तुलना में आकार में करीब चौदह प्रतिशत बड़ा दिखता है।",
+   "shots": [
+    {
+     "cue": "chamkila",
+     "type": "info",
+     "kind": "bars",
+     "title": "Moon Brightness",
+     "sub": "Illuminance",
+     "items": [
+      {
+       "label": "Apogee",
+       "value": 100.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Perigee",
+       "value": 130.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NAZAR KA DHOKHA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/bruno_liljefors_eagle_owl_in.jpg",
+   "caption": "Horizon par chand",
+   "sub": "Visual Illusion",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN DAY",
+   "narration": "Toh phir log kyun kehte hain ki unhone ek 'vishaal' chand dekha? Iska jawab hai 'Moon Illusion'. Jab chand horizon ke kareeb hota hai, toh hamara dimaag use aas-paas ki cheezon, jaise pedon ya imaraton se compare karta hai.",
+   "shots": [
+    {
+     "cue": "illusion",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/winter_landscape_with_brabra.jpg",
+     "caption": "Landscape view",
+     "sub": "Moonrise Effect",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/fullmoon2010.jpg",
+   "caption": "Overhead Moon",
+   "sub": "No context size",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "Aasman mein upar hone par wahan koi comparison ke liye cheez nahi hoti, isliye woh chhota lagta hai. Sach toh ye hai ki chand ka size wahi rehta hai, aur iska surface luminance same hone ke bawajud illuminance 30% zyada lagti hai.",
+   "shots": [
+    {
+     "cue": "chand",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/pournami.jpg",
+     "caption": "Full Moon Night",
+     "sub": "2026 Prediction",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KHATRA YA AFWAH?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/crab_nebula.jpg",
+   "caption": "Space energy",
+   "sub": "Cosmic stress myth",
+   "move": "in",
+   "fit": "contain",
+   "date": "2011-2020",
+   "narration": "Ab aate hain sabse bade sawaal par. Kya Supermoon se tabahi aati hai? 2011 mein Japan ka Tōhoku bhookamp aur 2004 ki Indian Ocean Tsunami... in sab ko logon ne Supermoon se jodne ki koshish ki. Richard Nolle ne toh 'geophysical stress' ki baat tak ki thi.",
+   "shots": [
+    {
+     "cue": "stress",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/chimney_rock_trail_point_rey.jpg",
+     "caption": "Tsunami risk areas",
+     "sub": "Coastal regions",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/don_puay_river_bank_landscap.jpg",
+   "caption": "Lehron ka asar",
+   "sub": "Tidal forces",
+   "move": "out",
+   "date": "2011-2020",
+   "narration": "Lekin scientists ne ise puri tarah galat thahraya hai. Supermoon aur bhookamp ke beech koi link nahi mila hai. Haan, ek asar zaroor hota hai—samundar ki lehron par. Ise 'perigean spring tides' ya 'king tides' kehte hain.",
+   "shots": [
+    {
+     "cue": "tides",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/point_reyes_lighthouse_trail.jpg",
+     "caption": "Samundari kinara",
+     "sub": "High Tide zone",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/landscape_nissan_lez_enserun.jpg",
+   "caption": "Coastal Landscape",
+   "sub": "Erosion risk",
+   "move": "in",
+   "date": "2011-2020",
+   "narration": "Jab chand kareeb hota hai, toh gravitational force thoda strong ho jata hai, jisse 25 saal ke data ke mutabiq beach erosion ka khatra thoda badh jata hai. Par duniya khatam hone ya kisi aafat ka isse koi lena-dena nahi hai.",
+   "shots": [
+    {
+     "cue": "gravitational",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/arctica_surface.jpg",
+     "caption": "Gravity model",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Earth-Moon system"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "COLD MOON KI KAHANI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/winter_landscape_with_brabra.jpg",
+   "caption": "Sardiyon ki raat",
+   "sub": "Cold Moon vibes",
+   "move": "out",
+   "old": true,
+   "date": "DECEMBER 4-5, 2025",
+   "narration": "December ke is full moon ko 'Cold Moon' bhi kaha jata hai. Ye naam traditional American aur Native American folklore se aaya hai, kyunki ye sardiyon ki shuruat aur thand ka waqt hota hai.",
+   "shots": [
+    {
+     "cue": "native",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/pournami.jpg",
+     "caption": "Purnima",
+     "sub": "Cultural significance",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/supermoon_122426_8_10_pm_600.jpg",
+   "caption": "December 2025 Peak",
+   "sub": "Observation time",
+   "move": "in",
+   "date": "DECEMBER 4-5, 2025",
+   "narration": "इसी वजह से हर चौदह चंद्र चक्रों के बाद पूर्णिमा की यह स्थिति धरती के सबसे करीब बनती है। गुरुवार चार दिसंबर, दो हजार पच्चीस को ठीक तीन बजकर चौदह मिनट पर, पांच नवंबर के बाद यह पूर्णिमा नजर आई। यह पूरा चांद चार और पांच दिसंबर यानी गुरुवार और शुक्रवार की शाम को आसमान में उगेगा।",
+   "shots": [
+    {
+     "cue": "following",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/full_moon_march_13_2025_take.jpg",
+     "caption": "Brightest point",
+     "sub": "View from Earth",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/earth_moon.jpg",
+   "caption": "Future Supermoons",
+   "sub": "2034 and 2052",
+   "move": "out",
+   "date": "DECEMBER 4-5, 2025",
+   "narration": "Agar aap ye miss kar dete hain, toh fikar mat kijiye. Is sadi ka sabse kareebi full supermoon 6 December 2052 ko aayega. Tab tak ke liye, bas aasman ki taraf dekhte rahiye.",
+   "shots": [
+    {
+     "cue": "sadi",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/solar_system.jpg",
+     "caption": "Solar System",
+     "sub": "Celestial cycle",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/morocco_africa_flickr_rosino.jpg",
+   "caption": "See you next time",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Polo Hindi",
+   "date": "DECEMBER 4-5, 2025",
+   "narration": "Main hoon Meera, aur ye tha Polo Hindi. Kya aapne kabhi Supermoon ki photo lene ki koshish ki hai? Mujhe comments mein bataiye! Subscribe kijiye aisi hi aur hairan kar dene wali sachaiyon ke liye. Milte hain agle map par.",
+   "shots": [
+    {
+     "cue": "subscribe",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/boundary_map_arctic_national.jpg",
+     "caption": "Keep looking up",
+     "move": "in",
+     "sub": "End of Story"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SUPER BLOOD MOON KA RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/icy_moon_163069307.jpg",
+   "caption": "Red Moon",
+   "sub": "Lunar Eclipse",
+   "move": "out",
+   "date": "RARE PHENOMENON",
+   "narration": "Lekin sochiye, agar Supermoon ke sath ek total lunar eclipse bhi jud jaye toh kya hoga? Tab banta hai ek 'Super Blood Moon'. Is 21st century mein total 87 lunar eclipses mein se 28 supermoons honge.",
+   "shots": [
+    {
+     "cue": "'super",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/mosaic_of_the_arctic.jpg",
+     "caption": "Chand ka rang",
+     "move": "in",
+     "sub": "Atmospheric scattering"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/anza_borrego_desert_state_pa.jpg",
+   "caption": "Alignment",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Shadow effect",
+   "date": "RARE PHENOMENON",
+   "narration": "Ye hota kaise hai? Jab dharti suraj aur chand ke theek beech mein align ho jati hai, toh dharti ki parchhai chand par padti hai. Suraj ki roshni jab atmosphere se gujarti hai, toh Rayleigh scattering ki wajah se neeli roshni bikhar jati hai aur laal roshni chand par padti hai.",
+   "shots": [
+    {
+     "cue": "parchhai",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/arctic_national_wildlife_ref.jpg",
+     "caption": "Prithvi ki parchhai",
+     "move": "in",
+     "sub": "Space view"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/arctic_national_wildlife_ref.jpg",
+   "caption": "Purane kisse",
+   "sub": "Folklore history",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "RARE PHENOMENON",
+   "narration": "Aise nazare sadiyon se logon ke liye dar aur rahasya ka vishay rahe hain. Par science kehta hai ki ye bas roshni aur physics ka ek khel hai jo har kuch saal mein dikhta hai. Agla Super Blood Moon October 2033 mein aane wala hai.",
+   "shots": [
+    {
+     "cue": "2033",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/flying_into_arctic_national.jpg",
+     "caption": "Future Eclipse",
+     "move": "in",
+     "sub": "2033 event"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CALENDAR AUR SADIYON KA GANIT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/moon_apsidal_precession.jpg",
+   "caption": "Calendar Cycle",
+   "sub": "Lunar calculation",
+   "move": "in",
+   "date": "TIME CYCLES",
+   "narration": "Kya aapko pata hai ki Supermoons ek khaas cycle mein aate hain? Islamic calendar jo ki ek lunar calendar hai, usme ye full supermoons har 7 saal ke ek cycle mein chalte hain aur lagbhag har 20 saal mein ek mahina pehle shift ho jate hain.",
+   "shots": [
+    {
+     "cue": "cycle",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/moon_distance_with_full_new.jpg",
+     "caption": "Time tracking",
+     "sub": "JPL data",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/anza_borrego_desert_state_pa.jpg",
+   "caption": "Consequent moons",
+   "move": "in",
+   "sub": "Orbital mechanics",
+   "date": "TIME CYCLES",
+   "narration": "Yani 2025 mein transition ki wajah se ye do mahino mein lagataar aa rahe hain. Ye sab chand ki elliptical orbit aur synodic months ki chal ka nateeja hai.",
+   "shots": [
+    {
+     "cue": "nateeja",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/moon_compare_2011_suffolk_en.jpg",
+     "caption": "Sequence",
+     "move": "out",
+     "sub": "Monthly phases"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/nasa_supermoon_comparison.jpg",
+   "caption": "Raat ka rasta",
+   "move": "out",
+   "sub": "Moonlit path",
+   "date": "TIME CYCLES",
+   "narration": "Toh kya Supermoon sach mein koi aafat laata hai? Bilkul nahi! Scientists ne saaf kiya hai ki ye sirf ek khoobsurat khagoliya ghatna hai, jahan perigee aur syzygy milte hain. Kya aapne kabhi is 0.36 lux tak ki roshni wale chand ko notice kiya hai?",
+   "shots": [
+    {
+     "cue": "jahan",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/fullmoon2020.jpg",
+     "caption": "Bright Night",
+     "sub": "Clear sky",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/bruno_liljefors_eagle_owl_in.jpg",
+   "caption": "Polo Hindi",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Subscribe now",
+   "date": "TIME CYCLES",
+   "narration": "Hamein comments mein zaroor batayein ki aapko ye jankari kaisi lagi. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "subscribe",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/arctica_surface.jpg",
+     "caption": "End screen",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Daily stories"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CHANDRA GRAHANN KI SACHAI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/morocco_africa_flickr_rosino.jpg",
+   "caption": "Orbit ka jhukav",
+   "move": "out",
+   "fit": "contain",
+   "sub": "5 degree tilt",
+   "date": "LUNAR ECLIPSE SCIENC",
+   "narration": "Kya aapko pata hai ki har mahine Supermoon ya lunar eclipse kyun nahi hota? Wajah ye hai ki chand ki orbit dharti ke plane se 5.145 degrees jhuki hoti hai, jisse yeh zyadatar upar ya neeche se nikal jata hai.",
+   "shots": [
+    {
+     "cue": "jhuki",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/boundary_map_arctic_national.jpg",
+     "caption": "Planetary plane",
+     "move": "out",
+     "sub": "Space view"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/mosaic_of_the_arctic.jpg",
+   "caption": "Parchhai se bacha chand",
+   "move": "out",
+   "sub": "Orbital mechanics",
+   "date": "LUNAR ECLIPSE SCIENC",
+   "narration": "Isi inclination ki wajah se chand zyadatar samay dharti ki shadow ke upar ya neeche se nikal jata hai. Jab ye nodes par milte hain, tabhi lunar eclipse ya grahann sambhav hota hai.",
+   "shots": [
+    {
+     "cue": "nodes",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/chimney_rock_trail_point_rey.jpg",
+     "caption": "Data track",
+     "move": "out",
+     "sub": "Eclipse path"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/landscape_nissan_lez_enserun.jpg",
+   "caption": "Durlabh nazara",
+   "move": "out",
+   "sub": "Rare alignment",
+   "date": "LUNAR ECLIPSE SCIENC",
+   "narration": "Aur jab yehi eclipse kisi supermoon ke din hota hai, tabhi use 'Super Blood Moon' kaha gaya hai. 21st century ke 87 total lunar eclipses mein se sirf 28 aise hain jo supermoons ke sath coincide karte hain.",
+   "shots": [
+    {
+     "cue": "century",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/don_puay_river_bank_landscap.jpg",
+     "caption": "Red glow",
+     "move": "out",
+     "sub": "Final view"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ASLI RAAZ KYA HAI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/point_reyes_lighthouse_trail.jpg",
+   "caption": "Khoobsurat nateeja",
+   "move": "out",
+   "sub": "Final conclusion",
+   "date": "THE FINAL ANSWER",
+   "narration": "Toh aakhirkar, is pure Supermoon Cold Moon phenomenon ka matlab kya hai? Matlab saaf hai—ye koi aafat ya jaadu nahi, balki astronomy, physics aur orbits ka ek behad khoobsurat nateeja hai.",
+   "shots": [
+    {
+     "cue": "nateeja",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/arctic_national_wildlife_ref.jpg",
+     "caption": "Cold night",
+     "move": "out",
+     "sub": "Moonlight"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/flying_into_arctic_national.jpg",
+   "caption": "Chamkila chand",
+   "move": "out",
+   "sub": "December sky",
+   "date": "THE FINAL ANSWER",
+   "narration": "Chand ka kareeb aana, perigee aur full moon ka milna, aur thandi raat mein uska 30% brighter dikhna... ye sab milkar humein ek yaadgar nazara dete hain.",
+   "shots": [
+    {
+     "cue": "yaadgar",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/anza_borrego_desert_state_pa.jpg",
+     "caption": "Close up view",
+     "move": "out",
+     "sub": "Perigee moment"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1368/solar_system.jpg",
+   "caption": "Polo Hindi",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Subscribe now",
+   "date": "THE FINAL ANSWER",
+   "narration": "चार दिसंबर दो हजार पच्चीस को दोपहर तीन बजकर चौदह मिनट पर यह पूर्णिमा का चांद दिखाई दिया। Hamein comments mein zaroor batayein. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "subscribe",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1368/earth_moon.jpg",
+     "caption": "Keep watching",
+     "move": "left",
+     "sub": "End of video"
+    }
+   ]
+  }
+ ]
+}

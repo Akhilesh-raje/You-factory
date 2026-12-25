@@ -1,0 +1,35 @@
+{
+ "title": "BHOOKAMP KA / SUPERMOON MYTHS",
+ "shortTitle": [
+  "BHOOKAMP KA",
+  "SUPERMOON MYTHS"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1368/crab_nebula.jpg",
+   "caption": "Cosmic Myths",
+   "sub": "Debunked",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Kya Supermoon se bhookamp aate hain? Bohot se log aisa maante hain, lekin science ise nahi maanta. 2011 ke Japan earthquake ko bhi isse joda gaya tha.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1368/don_puay_river_bank_landscap.jpg",
+   "caption": "King Tides",
+   "sub": "Tidal Gravity",
+   "move": "left",
+   "narration": "Asal mein, iska asar sirf samundar ki lehron par hota hai jinhe 'King Tides' kehte hain. Puri sachai jaaniye Polo Hindi par.",
+   "shots": []
+  }
+ ]
+}

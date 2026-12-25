@@ -1,0 +1,32 @@
+{
+ "title": "SUPERMOON KA NAAM / NASA NE NAHI RAKHA?",
+ "shortTitle": [
+  "SUPERMOON KA NAAM",
+  "NASA NE NAHI RAKHA?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Aapko lagta hoga 'Supermoon' ek scientific naam hai? Galat! Ye naam 1979 mein Richard Nolle naam ke ek astrologer ne diya tha.",
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1368/arctica_surface.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1368/moon_phase_and_libration_202.jpg",
+   "caption": "Scientific Name",
+   "sub": "Perigee-Syzygy",
+   "move": "left",
+   "fit": "contain",
+   "narration": "Scientists ise 'perigee-syzygy' kehna pasand karte hain. Aisi hi aur hairan karne wali baaton ke liye Polo Hindi par aaiye!",
+   "shots": []
+  }
+ ]
+}
