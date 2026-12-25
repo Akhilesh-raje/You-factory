@@ -1,0 +1,504 @@
+{
+ "title": "Why Does This Animal Poop in Perfect CUBES?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261225r1392/wombat_faeces.jpg",
+   "caption": "Cube-shaped wombat scat",
+   "sub": "Tasmania",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Somewhere in the eucalyptus forests of Australia, a short-legged, muscular marsupial is leaving behind something mathematically impossible. I'm Maya, welcome to Polo—and this one honestly blew my mind. Wombats are the only known creatures on Earth that poop in neat, perfect cubes. But why would an animal evolve square droppings?",
+   "shots": [
+    {
+     "cue": "australia",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AUSTRALIAN FORESTS"
+    },
+    {
+     "cue": "cubes",
+     "type": "image",
+     "src": "images/ep20261225r1392/wombat_poop_uncropped.jpg",
+     "caption": "Uncropped wombat scat",
+     "sub": "Field view",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1392/wombat_narawntapu.jpg",
+   "caption": "Wombat in habitat",
+   "sub": "Narawntapu National Park",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "These little blocks are not an accident. Wombats deliberately arrange these geometric pieces on rocks and raised mounds to mark their home territories and attract mates. Imagine trying to balance round pebbles on a sloping boulder. They would roll right off. Cubes stay put.",
+   "shots": [
+    {
+     "cue": "territories",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HOME RANGES"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DIGGING AND SURVIVING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1392/wombat_burrow_narawntapu_jpg.jpg",
+   "caption": "Wombat burrow entrance",
+   "sub": "Tasmania",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "To understand the wombat, you have to look at how it lives. They spend their days digging massive burrow systems using rodent-like front teeth and powerful claws. But tunneling underground creates a very specific nursery hazard. Most marsupials have forward-facing pouches. Wombats do the exact opposite.",
+   "shots": [
+    {
+     "cue": "claws",
+     "type": "image",
+     "src": "images/ep20261225r1392/vombatus_ursinus_maria_islan.jpg",
+     "caption": "Common wombat",
+     "sub": "Maria Island",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WOMBAT HABITAT",
+   "date": "MODERN ERA",
+   "narration": "Their pouch opens backward. When a mother wombat tunnels deep underground, soil doesn't cascade over her tiny young. It is a brilliant bit of evolutionary engineering. Yet their most famous engineering feat happens entirely inside their digestive tract.",
+   "shots": [
+    {
+     "cue": "backward",
+     "type": "image",
+     "src": "images/ep20261225r1392/wombat_sculpture_at_wombat_n.jpg",
+     "caption": "Wombat sculpture",
+     "sub": "New South Wales",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SLUGGISH METABOLISM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Digestion Speed",
+   "items": [
+    {
+     "label": "Wombat",
+     "value": "14 Days",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Human",
+     "value": "1 Day",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "Wombats are strict herbivores. They eat tough grasses, roots, and bark, using ever-growing teeth that never stop sprouting. But their digestion is painfully slow. It takes an astonishing eight to fourteen days for food to travel through a wombat.",
+   "shots": [
+    {
+     "cue": "grasses",
+     "type": "image",
+     "src": "images/ep20261225r1392/wombat_narawntapu.jpg",
+     "caption": "Feeding wombat",
+     "sub": "Tasmania",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ARID ZONES",
+   "date": "MODERN ERA",
+   "narration": "This ultra-slow metabolism helps them survive dry, harsh Australian conditions where food is scarce. By the time the digested plant matter reaches the end of the line, most of the water has been completely extracted. The remaining material is dry, dense, and packed tightly.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261225r1392/wombats_trafic_sign.jpg",
+     "caption": "Wombat warning sign",
+     "sub": "Australia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "INTESTINAL GEOMETRY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Nightly Output",
+   "sub": "Pieces of scat",
+   "items": [
+    {
+     "label": "Average low",
+     "value": 80.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Average high",
+     "value": 100.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2019",
+   "narration": "For generations, people wondered if the wombat had a square anus. Spoiler alert: it does not. Their rear end is completely normal. The secret lies further up inside the intestine. In 2019, the production of cube-shaped wombat feces was the subject of the Ig Nobel Prize for Physics, won by Patricia Yang and David Hu.",
+   "shots": [
+    {
+     "cue": "anus",
+     "type": "image",
+     "src": "images/ep20261225r1392/wombat_faeces.jpg",
+     "caption": "Cubic scat closeup",
+     "sub": "Field view",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RESEARCH COLLABORATION",
+   "date": "2019",
+   "narration": "The wombat intestine is not uniformly stretchy. Instead, it features two distinct flexible regions and two stiffer grooves along its walls. As the intestine contracts rhythmically over those many days, the varying tension sculpts the drying waste into sharp corners.",
+   "shots": [
+    {
+     "cue": "stretchy",
+     "type": "image",
+     "src": "images/ep20261225r1392/wombat_poop_uncropped.jpg",
+     "caption": "Distinctive corners",
+     "sub": "Tasmania",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NIGHTLY HARVEST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1392/vombatus_ursinus_maria_islan.jpg",
+   "caption": "Wombat resting",
+   "sub": "Maria Island",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "An adult wombat drops between eighty and one hundred of these little geometric blocks in a single night. Four to eight pieces drop out during every single bowel movement. They leave them on logs, rocks, and raised bumps so the scent travels further on the wind.",
+   "shots": [
+    {
+     "cue": "night",
+     "type": "image",
+     "src": "images/ep20261225r1392/wombat_burrow_narawntapu_jpg.jpg",
+     "caption": "Burrow surroundings",
+     "sub": "Tasmania",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ENDEMIC RANGE",
+   "date": "MODERN ERA",
+   "narration": "And that answers our question. Wombats poop in cubes because variable intestinal elasticity squeezes their dry waste into stackable blocks that mark territory without rolling away. I'm Maya, this was Polo—subscribe for a new story every day, and let me know in the comments: what's the weirdest animal fact you've ever heard? I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "territory",
+     "type": "image",
+     "src": "images/ep20261225r1392/fatso_at_olympic_park.jpg",
+     "caption": "Wombat sculpture mascot",
+     "sub": "Sydney",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GIANTS OF THE PAST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1392/diprotodon_optatum_2.jpg",
+   "caption": "Giant prehistoric marsupial",
+   "sub": "Pleistocene Australia",
+   "move": "left",
+   "date": "PLEISTOCENE",
+   "narration": "Modern wombats weigh up to thirty-five kilograms. But their ancient ancestors were absolute monsters. Around forty thousand years ago, prehistoric wombats roamed Australia with mind-boggling proportions. The largest known genus, called Phascolonus, reached a massive body mass of up to three hundred and sixty kilograms.",
+   "shots": [
+    {
+     "cue": "ancestors",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PLEISTOCENE RANGE",
+     "era": 1800,
+     "realm": "Russian Empire",
+     "date": "1800 CE"
+    },
+    {
+     "cue": "largest",
+     "type": "image",
+     "src": "images/ep20261225r1392/indian_flying_fox_pteropus_g.jpg",
+     "caption": "Common wombat comparison",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Maria Island"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1392/psilocybe_alutacea_y_s_chang.jpg",
+   "caption": "Eucalyptus forest habitat",
+   "move": "in",
+   "sub": "Tasmania",
+   "date": "PLEISTOCENE",
+   "narration": "Picture a creature the size of a rhinoceros waddling through the eucalyptus forests. These giant cousins shared the continent with early human settlers. Yet despite their colossal size and immense strength, their unique digestive biology remains an evolutionary puzzle that scientists are still unravelling today.",
+   "shots": [
+    {
+     "cue": "despite",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FOSSIL SITES",
+     "era": 1800,
+     "realm": "Russian Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DEFENSES AND PREDATORS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1392/ourapteryx_yerburii_ssp_spec.jpg",
+   "caption": "Burrow defense system",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Narawntapu",
+   "date": "MODERN ERA",
+   "narration": "Size is not the wombat's only defense against hungry predators. When dingos or Tasmanian devils come sniffing around a burrow, the wombat uses its own body as a heavy wooden door. Its rear end is mostly tough cartilage and thick skin with almost no tail at all.",
+   "shots": [
+    {
+     "cue": "predators",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PREDATOR RANGES"
+    },
+    {
+     "cue": "cartilage",
+     "type": "image",
+     "src": "images/ep20261225r1392/vanellus_vulgaris_12_rectric.jpg",
+     "caption": "Leaving territorial signs",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Field view"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1392/bird_specimen_display_cabine.jpg",
+   "caption": "Cubic scat markers",
+   "move": "in",
+   "sub": "Tasmania",
+   "date": "MODERN ERA",
+   "narration": "The wombat simply dives headfirst into the tunnel, plugging the entrance with its armoured rump. An attacker cannot bite or injure the target. And those cubic scat piles left outside? They prove that even the animal's waste works overtime to protect its territory and secure its survival. What's the strangest animal adaptation you've ever discovered? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "tunnel",
+     "type": "image",
+     "src": "images/ep20261225r1392/fatso_at_olympic_park.jpg",
+     "caption": "Famous wombat sculpture",
+     "sub": "Sydney",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CULTURE AND CONSERVATION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1392/tawny_owl_natural_history_mu.jpg",
+   "caption": "Wombat in grass",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Narawntapu",
+   "date": "MODERN ERA",
+   "narration": "Today, all three surviving species are strictly protected under Australian law. But life isn't easy for them. Farmers often view common wombats as agricultural pests because their relentless digging ruins fences and threatens crops across the countryside.",
+   "shots": [
+    {
+     "cue": "protected",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PROTECTED HABITAT",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "fences",
+     "type": "image",
+     "src": "images/ep20261225r1392/carolina_parakeet_natural_hi.jpg",
+     "caption": "Burrow entrance",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Tasmania"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1392/bat_falcon_natural_history_m.jpg",
+   "caption": "Olympic mascot sculpture",
+   "move": "in",
+   "sub": "Sydney",
+   "date": "MODERN ERA",
+   "narration": "Citizen science projects like WomSAT now help biologists track thousands of live sightings and roadkill incidents across multiple states. From ancient Aboriginal Dreamtime stories to quirky Olympic mascots, the wombat remains an Aussie icon. And now you know the truth behind its geometric droppings. What animal mystery should we solve next? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "womsat",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WOMSAT TRACKING",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261225r1392/spangled_drongo_natural_hist.jpg",
+     "caption": "Cubic scat closeup",
+     "move": "in",
+     "sub": "Tasmania"
+    }
+   ]
+  }
+ ]
+}
