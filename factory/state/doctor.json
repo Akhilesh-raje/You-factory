@@ -1,13 +1,5 @@
 [
  {
-  "run": "51600960503",
-  "date": "2026-12-24 14:18",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step or the subsequent Google Drive archival script failed due to a temporary network or infrastructure hiccup.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51603056454",
   "date": "2026-12-24 14:31",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The automated step to archive the video to Google Drive encountered a temporary network timeout or API hiccup during file upload and pruning.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51811768785",
+  "date": "2026-12-25 17:42",
+  "step": "1 Find topic",
+  "kind": "transient",
+  "summary": "The Gemini topic finder scout returned 0 trending Wikipedia signals and the LLM deemed the generated topic a duplicate of a recent video, causing find_topic.py to fail without providing new topics.",
+  "action": "re-ran the factory once"
  }
 ]
