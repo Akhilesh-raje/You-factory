@@ -1,13 +1,5 @@
 [
  {
-  "run": "51478088053",
-  "date": "2026-12-24 01:16",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51479686148",
   "date": "2026-12-24 01:27",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "Every free AI model the factory tried was out of quota or rate-limited at the same time — Google Gemini returned 429 'quota exceeded' on its free daily limit, and all the OpenRouter free models were rate-limited upstream. Two of the Gemini model names in the fallback list (gemini-2.5-flash, gemini-2.0-flash) are also permanently retired (404), which shrinks the fallback pool, but the run died because no provider had quota left.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51691671686",
+  "date": "2026-12-25 01:53",
+  "step": "6 Upload to YouTube",
+  "kind": "bug",
+  "summary": "The YouTube upload script printed its four planned uploads and then quit with exit code 1 without printing any error at all, so nothing was uploaded and the follow-up Drive archive step failed too. Because the script swallows the real error and dies silently, this will keep failing the same way until the upload code is fixed to report and handle the failure.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/387 - auto-merged and re-ran"
  }
 ]
