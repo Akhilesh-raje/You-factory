@@ -1,0 +1,1139 @@
+{
+ "title": "THEYYAM: Jab Insaan Ke Shareer Mein 'Bhagwan' Aa Jate Hain?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/theyyam_fire_ritual_performa.jpg",
+   "caption": "The Fire Ritual",
+   "sub": "North Malabar, Kerala",
+   "move": "in",
+   "date": "ANCIENT ROOTS",
+   "narration": "सोचिए, रात का सन्नाटा है और चारों तरफ ढोल की आवाज़ गूँज रही है। एक आदमी, जिसके चेहरे पर गहरे नारंगी और काले रंग की कलाकारी है, धधकती आग के बीच नाच रहा है।",
+   "shots": [
+    {
+     "cue": "आवाज़",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_at_keral.jpg",
+     "caption": "The Sound of Chenda",
+     "sub": "Kannur Region",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "नारंगी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/20240303141951_mg_6394_1.jpg",
+     "caption": "Intricate Face Paint",
+     "sub": "Muchilot Bhagavathi",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/theyyam_performance_kochi.jpg",
+   "caption": "Massive Headgear",
+   "sub": "Traditional Theyyam Costume",
+   "move": "right",
+   "fit": "contain",
+   "date": "ANCIENT ROOTS",
+   "narration": "अंत में कलाकार को मुडी यानी पवित्र पगड़ी पहनाई जाती है, और ऐसी मान्यता है कि इसी पल भगवान उनके भीतर प्रवेश करते हैं।",
+   "shots": [
+    {
+     "cue": "headgear",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_in_keral.jpg",
+     "caption": "The Mudi",
+     "sub": "Sacred Ritual",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "entry",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/kerala_theyyam_performance.jpg",
+     "caption": "Dynamic Movement",
+     "sub": "Kerala Folklore",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LAND OF RITUALS",
+   "date": "ANCIENT ROOTS",
+   "narration": "मैं हूँ मीरा, और Polo Hindi के इस एपिसोड में हम उस रहस्य को समझेंगे जिसे 'थेय्यम' कहते हैं। यहाँ इंसान और भगवान के बीच की लकीर मिट जाती है।",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_of_kerala_by_shagil.jpg",
+     "caption": "Meera Explores Theyyam",
+     "sub": "Cultural Journey",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "लकीर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_at_kochi.jpg",
+     "caption": "The Transformation",
+     "sub": "Divine Presence",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KERALA'S MYSTERY",
+   "date": "ANCIENT ROOTS",
+   "narration": "लेकिन क्या ये वाकई मुमकिन है कि कोई इंसान भगवान बन जाए? और क्यों सदियों से केरल के एक खास इलाके में ही ये चमत्कार हो रहा है? चलिए मैप पर चलते हैं।",
+   "shots": [
+    {
+     "cue": "इंसान",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_in_kochi.jpg",
+     "caption": "The Performer",
+     "sub": "Before the Ritual",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "मैप",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MALABAR REGION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAND OF GODS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NORTH MALABAR DISTRICTS",
+   "date": "1000 AD",
+   "narration": "थेय्यम मुख्य रूप से केरल के नॉर्थ मालाबार इलाके में होता है। इसमें कन्नूर, कासरगोड और वायनाड के कुछ हिस्से शामिल हैं।",
+   "shots": [
+    {
+     "cue": "केरल",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/malabar_district_map.jpg",
+     "caption": "The Malabar Coast",
+     "sub": "Historical Map",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Types of Theyyam",
+   "sub": "Documented Forms",
+   "items": [
+    {
+     "label": "Total Types",
+     "value": 456.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Famous Types",
+     "value": 112.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1000 AD",
+   "narration": "यहाँ के लोग थेय्यम को सिर्फ एक आर्ट नहीं, बल्कि भगवान से जुड़ने का एक 'चैनल' मानते हैं। ये करीब 456 अलग-अलग रूपों में होता है।",
+   "shots": [
+    {
+     "cue": "आर्ट",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/artifacts_at_kerala_folklore.jpg",
+     "caption": "Cultural Artifacts",
+     "sub": "Folklore Museum",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "मानते",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_kerala.jpg",
+     "caption": "The Divine Link",
+     "sub": "Ritual Dance",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/jain_temple_at_sultan_bather.jpg",
+   "caption": "Ancient Ruins",
+   "sub": "Wayanad District",
+   "move": "out",
+   "date": "1000 AD",
+   "narration": "दिलचस्प बात ये है कि ये परंपरा पत्थर युग यानी नियोलिथिक पीरियड जितनी पुरानी हो सकती है। ये पूर्वजों की पूजा से शुरू हुई थी।",
+   "shots": [
+    {
+     "cue": "परंपरा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/1794.jpg",
+     "caption": "Historical Records",
+     "sub": "1794 Map",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "पूजा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/artifacts_displayed_in_keral.jpg",
+     "caption": "Ancient Ritual Objects",
+     "sub": "Museum Exhibit",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/theyyam_of_kerala_by_shagil.jpg",
+   "caption": "Deep Concentration",
+   "sub": "Spiritual Preparation",
+   "move": "left",
+   "old": true,
+   "date": "1000 AD",
+   "narration": "लेकिन ये भगवान बनने की प्रोसेस इतनी आसान नहीं है। इसमें शरीर को पूरी तरह से भूलना पड़ता है। पर कैसे?",
+   "shots": [
+    {
+     "cue": "प्रोसेस",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/20240303141951_mg_6394_1.jpg",
+     "caption": "The Makeup Begins",
+     "sub": "Hours of Work",
+     "move": "out"
+    },
+    {
+     "cue": "कैसे",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_at_keral.jpg",
+     "caption": "The Mystery",
+     "sub": "Divine Entry",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE METAMORPHOSIS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/puliyooru_kaali_thamburatti.jpg",
+   "caption": "Intricate Patterns",
+   "move": "in",
+   "sub": "Traditional Face Paint",
+   "date": "RITUAL PROCESS",
+   "narration": "थेय्यम की तैयारी में 8 से 10 घंटे लगते हैं। सबसे पहले चेहरे पर 'पैटर्न्स' बनाए जाते हैं, जिन्हें वैरादेलम या कत्तारम कहते हैं।",
+   "shots": [
+    {
+     "cue": "तैयारी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/artifacts_of_kerala.jpg",
+     "caption": "Traditional Tools",
+     "sub": "Kochi Market",
+     "move": "left"
+    },
+    {
+     "cue": "चेहरे",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/kathivanoor_veeran_theyyam_e.jpg",
+     "caption": "The Canvas",
+     "move": "in",
+     "sub": "Face Painting"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/theyyam_performance_in_keral.jpg",
+   "caption": "The Ritual Drink",
+   "sub": "Supressing the Ego",
+   "move": "right",
+   "fit": "contain",
+   "date": "RITUAL PROCESS",
+   "narration": "परफॉरमर 'मद्यम' यानी ताड़ी पीता है। माना जाता है कि इससे उसका अपना होश कम हो जाता है और 'दैवीय चेतना' जागती है।",
+   "shots": [
+    {
+     "cue": "होश",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_at_kochi.jpg",
+     "caption": "Losing the Self",
+     "sub": "Divine State",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "चेतना",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_kochi.jpg",
+     "caption": "Entry of the Deity",
+     "sub": "Metamorphosis",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/theyyam_performance_in_kochi.jpg",
+   "caption": "Placing the Mudi",
+   "sub": "The Final Step",
+   "move": "out",
+   "fit": "contain",
+   "date": "RITUAL PROCESS",
+   "narration": "सबसे बड़ा पल वो होता है जब परफॉरमर के सिर पर 'मुडी' यानी पवित्र हेडगियर रखा जाता है। यही वो मोमेंट है जब वो इंसान से भगवान बन जाता है।",
+   "shots": [
+    {
+     "cue": "पवित्र",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_kerala.jpg",
+     "caption": "Sacred Connection",
+     "sub": "Divine Power",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "भगवान",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_fire_ritual_performa.jpg",
+     "caption": "Metamorphosis Complete",
+     "sub": "The Deity Manifests",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/vishnumoorthy_daiva.jpg",
+   "caption": "Vishnumoorthy Theyyam",
+   "sub": "Narasimha Avatar",
+   "move": "left",
+   "date": "RITUAL PROCESS",
+   "narration": "इसे हिंदू ग्रंथों में 'परकाया प्रवेशम' कहा गया है। यानी एक आत्मा का दूसरे शरीर में प्रवेश। लेकिन ये 'भगवान' आखिर हैं कौन?",
+   "shots": [
+    {
+     "cue": "ग्रंथों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/page_1_of_details_regarding.jpg",
+     "caption": "Ancient Records",
+     "sub": "1883 Documents",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "शरीर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/kathivanoor_veeran_chemmarat.jpg",
+     "caption": "Physicality of Ritual",
+     "move": "in",
+     "sub": "Divine Energy"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WARRIOR AND THE GODDESS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/kathivanoor_veeran_theyyam_e.jpg",
+   "caption": "Kathivanoor Veeran",
+   "sub": "Warrior Deity",
+   "move": "in",
+   "date": "LEGENDS",
+   "narration": "थेय्यम में हर देवटा की अपनी एक कहानी है। जैसे 'कथिवानूर वीरन', जो थिय्या कम्युनिटी के एक महान योद्धा मंदप्पन चेकावर की याद में किया जाता है।",
+   "shots": [
+    {
+     "cue": "कहानी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/kathivanoor_veeran_chemmarat.jpg",
+     "caption": "The Legend Lives",
+     "sub": "Ritual Performance",
+     "move": "left"
+    },
+    {
+     "cue": "योद्धा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/gulikan_theyyam_purappadu.jpg",
+     "caption": "Holding the Shield",
+     "move": "in",
+     "sub": "Warrior Spirit"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/koyma_at_theyyam.jpg",
+   "caption": "Muchilot Bhagavathi",
+   "move": "in",
+   "sub": "The Virgin Goddess",
+   "date": "LEGENDS",
+   "narration": "फिर है 'मुचिलोट भगवती'। कहानी है कि वो एक ब्राह्मण महिला थी जिसे समाज ने गलत समझा, और बाद में उसे देवी का दर्जा मिला।",
+   "shots": [
+    {
+     "cue": "ब्राह्मण",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/meenkunnam_syro_malabar_chur.jpg",
+     "caption": "Local Landmarks",
+     "sub": "Kerala Landscape",
+     "move": "in"
+    },
+    {
+     "cue": "देवी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/railway_station_road_kannur.jpg",
+     "caption": "Divine Grace",
+     "move": "in",
+     "sub": "Ritual Art"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/gulikan_theyyam_purappadu.jpg",
+   "caption": "Gulikan Theyyam",
+   "sub": "God of Death",
+   "move": "out",
+   "date": "LEGENDS",
+   "narration": "एक और मशहूर रूप है 'गुलिकन', जो यम यानी मौत के देवता का प्रतिनिधित्व करता है। इसका डांस देखकर रूह कांप जाती है।",
+   "shots": [
+    {
+     "cue": "यम",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/2016_singapur_kampong_glam_m.jpg",
+     "caption": "Fierce Manifestation",
+     "move": "in",
+     "sub": "Temple Courtyard"
+    },
+    {
+     "cue": "डांस",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/daivathinthira_kozhikode_mar.jpg",
+     "caption": "Powerful Movements",
+     "sub": "Kozhikode Ritual",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/koyma_at_theyyam.jpg",
+   "caption": "The Social Balance",
+   "sub": "Koyma System",
+   "move": "left",
+   "date": "LEGENDS",
+   "narration": "लेकिन यहाँ एक बहुत बड़ा सामाजिक ट्विस्ट है। जो लोग समाज में 'निचली' जातियों से थे, वही इन मंदिरों में भगवान बनते हैं।",
+   "shots": [
+    {
+     "cue": "ट्विस्ट",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/malabar_pied_hornbill_anthra.jpg",
+     "caption": "Community Ritual",
+     "move": "in",
+     "sub": "Shared Heritage"
+    },
+    {
+     "cue": "जातियों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/page_1_of_details_regarding.jpg",
+     "caption": "Social Structures",
+     "sub": "Historical Context",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A RITUAL OF EQUALITY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/artifacts_of_kerala_02.jpg",
+   "caption": "Seeking Blessings",
+   "move": "in",
+   "sub": "Divine Authority",
+   "date": "SOCIAL DYNAMICS",
+   "narration": "थेय्यम करने वाले कलाकार पुलयार, वन्नन और मलयन जैसी कम्युनिटीज़ से आते हैं। जब वो थेय्यम बनते हैं, तो ऊँची जाति के लोग भी उनसे आशीर्वाद लेते हैं।",
+   "shots": [
+    {
+     "cue": "कलाकार",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/1672.jpg",
+     "caption": "The Performers",
+     "move": "in",
+     "sub": "Keepers of Tradition"
+    },
+    {
+     "cue": "आशीर्वाद",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/malabar_headland.jpg",
+     "caption": "The Sacred Touch",
+     "move": "in",
+     "sub": "Ritual Interaction"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/malabar_lark_in_bhigwan_augu.jpg",
+   "caption": "Authority in Ritual",
+   "move": "in",
+   "sub": "Traditional Rights",
+   "date": "SOCIAL DYNAMICS",
+   "narration": "थिय्या कम्युनिटी के पास तो ये अधिकार भी है कि वो ज़रूरत पड़ने पर किसी भी थेय्यम परफॉरमेंस को कैंसिल कर सकते हैं।",
+   "shots": [
+    {
+     "cue": "अधिकार",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/puliyooru_kaali_thamburatti.jpg",
+     "caption": "Customary Laws",
+     "move": "out",
+     "sub": "Malabar Records"
+    },
+    {
+     "cue": "कैंसिल",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/vishnumoorthy_daiva.jpg",
+     "caption": "Ritual Interruption",
+     "move": "out",
+     "sub": "Rule of Law"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/2016_singapur_kampong_glam_m.jpg",
+   "caption": "Malabar Mosque",
+   "sub": "Cultural Spread",
+   "move": "out",
+   "date": "SOCIAL DYNAMICS",
+   "narration": "ये इस इलाके की एक अनोखी 'कल्चरल सिंथेसिस' है। यहाँ तक कि इस्लाम को मानने वाले लोग भी थेय्यम की कुछ परंपराओं से जुड़े हुए हैं।",
+   "shots": [
+    {
+     "cue": "सिंथेसिस",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/kerala_theyyam_performance.jpg",
+     "caption": "Unity in Diversity",
+     "move": "out",
+     "sub": "Kerala's Fabric"
+    },
+    {
+     "cue": "परंपराओं",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/artifacts_of_kerala_02.jpg",
+     "caption": "Shared Symbols",
+     "sub": "Market Artifacts",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/malabar_district_map.jpg",
+   "caption": "The Final Dance",
+   "move": "out",
+   "sub": "Season's End",
+   "date": "SOCIAL DYNAMICS",
+   "narration": "लेकिन ये सीजन साल भर नहीं चलता। जब मानसून आने वाला होता है, तब ये 'भगवान' विदा ले लेते हैं। पर वो आखिरी पल कैसा होता है?",
+   "shots": [
+    {
+     "cue": "मानसून",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/malabar_pied_hornbill_anthra.jpg",
+     "caption": "Nature of Malabar",
+     "sub": "Signs of Rain",
+     "move": "out"
+    },
+    {
+     "cue": "विदा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/railway_station_road_kannur.jpg",
+     "caption": "The Departure",
+     "move": "out",
+     "sub": "End of Ritual"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAST DANCE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MADAYI KAVU TEMPLE",
+   "date": "MAY - JUNE",
+   "narration": "थेय्यम सीजन अक्टूबर में शुरू होता है और मई के अंत तक चलता है। आखिरी कलियाट्टम मादयी कावू मंदिर में होता है।",
+   "shots": [
+    {
+     "cue": "अक्टूबर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/jain_temple_at_sultan_bather.jpg",
+     "caption": "Start of Season",
+     "move": "out",
+     "sub": "Autumn Rituals"
+    },
+    {
+     "cue": "मई",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/malabar_lark_in_bhigwan_augu.jpg",
+     "caption": "Summer Landscape",
+     "sub": "Kerala Heat",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/meenkunnam_syro_malabar_chur.jpg",
+   "caption": "Endurance",
+   "move": "out",
+   "sub": "Non-stop Ritual",
+   "date": "MAY - JUNE",
+   "narration": "यहाँ 12 से 24 घंटे तक परफॉरमेंस चलती है। कलाकार बिना खाए-पिए घंटों तक नाचता रहता है, जैसे उसे थकान का एहसास ही न हो।",
+   "shots": [
+    {
+     "cue": "घंटों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/daivathinthira_kozhikode_mar.jpg",
+     "caption": "Physical Toll",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Divine Strength"
+    },
+    {
+     "cue": "थकान",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/artifacts_of_kerala.jpg",
+     "caption": "Unyielding Spirit",
+     "move": "out",
+     "sub": "Ritual Focus"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/1794.jpg",
+   "caption": "Removing the Mudi",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Return to Humanity",
+   "date": "MAY - JUNE",
+   "narration": "जब ढोल की आवाज़ रुकती है और कलाकार अपना मुकुट उतारता है, तो वो वापस एक आम इंसान बन जाता है। लेकिन देखने वालों के मन में एक सवाल रह जाता है।",
+   "shots": [
+    {
+     "cue": "आवाज़",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/1672.jpg",
+     "caption": "The Silent Temple",
+     "move": "out",
+     "sub": "Aftermath"
+    },
+    {
+     "cue": "सवाल",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/malabar_headland.jpg",
+     "caption": "The Mystery Remains",
+     "move": "out",
+     "sub": "Divine Echo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/artifacts_at_kerala_folklore.jpg",
+   "caption": "Faith or Fact?",
+   "move": "out",
+   "fit": "contain",
+   "sub": "The Core of Theyyam",
+   "date": "MAY - JUNE",
+   "narration": "क्या वो वाकई भगवान था, या सिर्फ एक इंसान जिसने अपनी भक्ति से खुद को बदल लिया? आपको क्या लगता है? कमेंट्स में बताइए।",
+   "shots": [
+    {
+     "cue": "भक्ति",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/artifacts_displayed_in_keral.jpg",
+     "caption": "Pure Devotion",
+     "move": "out",
+     "sub": "Kerala Faith"
+    },
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/puliyooru_kaali_thamburatti.jpg",
+     "caption": "Legacy of Theyyam",
+     "move": "left",
+     "sub": "Cultural Heritage"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI",
+   "date": "MAY - JUNE",
+   "narration": "मैं हूँ मीरा, और ये था Polo Hindi। अगर ये कहानी पसंद आई तो सब्सक्राइब ज़रूर करना। मिलते हैं अगले मैप पर!",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/kathivanoor_veeran_theyyam_e.jpg",
+     "caption": "Kannur City",
+     "move": "left",
+     "sub": "Heart of Malabar"
+    },
+    {
+     "cue": "सब्सक्राइब",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/kathivanoor_veeran_chemmarat.jpg",
+     "caption": "Discover More",
+     "move": "left",
+     "sub": "Polo Hindi"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANCIENT BLOODLINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/gulikan_theyyam_purappadu.jpg",
+   "caption": "Ancient Rites",
+   "move": "left",
+   "sub": "Sacred Groves",
+   "date": "RITUAL ROOTS",
+   "narration": "लेकिन क्या आप जानते हैं कि इस प्राचीन परंपरा में कुछ जगहों पर खूनी रस्में भी निभाई जाती हैं? जी हाँ, कुछ मंदिरों के बाहर बलि भी दी जाती है।",
+   "shots": [
+    {
+     "cue": "प्राचीन",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/vishnumoorthy_daiva.jpg",
+     "caption": "Ritual Artifacts",
+     "move": "left",
+     "sub": "Museum Display"
+    },
+    {
+     "cue": "बलि",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_of_kerala_by_shagil.jpg",
+     "caption": "Sacred Space",
+     "move": "left",
+     "sub": "North Malabar"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/20240303141951_mg_6394_1.jpg",
+   "caption": "Historical Shifts",
+   "move": "left",
+   "sub": "Wayanad",
+   "date": "RITUAL ROOTS",
+   "narration": "बुद्ध और जैन धर्म के आने के बाद जहाँ ऐसी रस्मों पर रोक लगने लगी, वहीं थेय्यम के इन ठिकानों पर ये आज भी ज़िंदा हैं।",
+   "shots": [
+    {
+     "cue": "धर्म",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/koyma_at_theyyam.jpg",
+     "caption": "Old Records",
+     "move": "left",
+     "sub": "Archives"
+    },
+    {
+     "cue": "ज़िंदा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_at_keral.jpg",
+     "caption": "Living Tradition",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Kerala"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/theyyam_performance_in_kochi.jpg",
+   "caption": "Vadakkan Vathil",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Sacred Ground",
+   "date": "RITUAL ROOTS",
+   "narration": "इन जगहों पर खून की रस्मों के लिए मंदिर के मुख्य परिसर से बाहर एक खास जगह चुनी जाती है। इसे 'वडक्कल वातिल' कहा जाता है।",
+   "shots": [
+    {
+     "cue": "परिसर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_kochi.jpg",
+     "caption": "Shrine Location",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Map View"
+    },
+    {
+     "cue": "खास",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_kerala.jpg",
+     "caption": "Ritual Ground",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Kozhikode"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/theyyam_performance_in_keral.jpg",
+   "caption": "Divine Rules",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Tulunadu Influence",
+   "date": "RITUAL ROOTS",
+   "narration": "और जिन देवताओं के लिए ये खून की रस्में होती हैं, वो मुख्य मंदिर के अंदर कभी प्रवेश नहीं करते। सोचिए, कितनी सख्त पाबंदियां हैं।",
+   "shots": [
+    {
+     "cue": "देवताओं",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/kerala_theyyam_performance.jpg",
+     "caption": "Fierce Forms",
+     "move": "left",
+     "sub": "Temple Court"
+    },
+    {
+     "cue": "पाबंदियां",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_performance_at_kochi.jpg",
+     "caption": "Strict Customs",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Ancient Law"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL TRUTH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/theyyam_fire_ritual_performa.jpg",
+   "caption": "The Core Mystery",
+   "move": "left",
+   "sub": "Deep Inquiry",
+   "date": "MODERN MIRACLE",
+   "narration": "लेकिन इन सब के बीच असली सवाल ये है कि क्या ये सब सिर्फ एक ड्रामा है, या इसके पीछे कोई बहुत बड़ा विज्ञान छुपा है?",
+   "shots": [
+    {
+     "cue": "सवाल",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/malabar_district_map.jpg",
+     "caption": "The Performance",
+     "move": "left",
+     "sub": "Divine Trance"
+    },
+    {
+     "cue": "विज्ञान",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/railway_station_road_kannur.jpg",
+     "caption": "Mind and Body",
+     "move": "left",
+     "sub": "Preparation"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/2016_singapur_kampong_glam_m.jpg",
+   "caption": "Complete Trance",
+   "move": "left",
+   "sub": "The Fire Dance",
+   "date": "MODERN MIRACLE",
+   "narration": "इस अनुष्ठान में थेय्यम से जुड़े पारंपरिक गीत बहुत देर तक गाए जाते हैं और इसकी पूरी तैयारी में आमतौर पर 8 से 10 घंटे का समय लगता है।",
+   "shots": [
+    {
+     "cue": "related",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/jain_temple_at_sultan_bather.jpg",
+     "caption": "Ritual Gear",
+     "move": "left",
+     "sub": "Local Craft"
+    },
+    {
+     "cue": "preparations",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/meenkunnam_syro_malabar_chur.jpg",
+     "caption": "Lost Ego",
+     "move": "left",
+     "sub": "Pure Spirit"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/malabar_pied_hornbill_anthra.jpg",
+   "caption": "Awakening Within",
+   "move": "left",
+   "sub": "Sacred Moment",
+   "date": "MODERN MIRACLE",
+   "narration": "यही वो पल है जो थेय्यम को दुनिया के बाकी सभी अनुष्ठानों से अलग बनाता है। यहाँ भगवान आसमान से नहीं उतरते, बल्कि इंसान के भीतर जागते हैं।",
+   "shots": [
+    {
+     "cue": "अनुष्ठानों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/page_1_of_details_regarding.jpg",
+     "caption": "Unique Custom",
+     "move": "left",
+     "fit": "contain",
+     "sub": "North Kerala"
+    },
+    {
+     "cue": "भीतर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/daivathinthira_kozhikode_mar.jpg",
+     "caption": "Divine Awakening",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Temple Ritual"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/artifacts_of_kerala.jpg",
+   "caption": "Kannur Calling",
+   "move": "left",
+   "sub": "End of Journey",
+   "date": "MODERN MIRACLE",
+   "narration": "क्या आपने कभी ऐसे किसी अनुष्ठान को अपनी आँखों से देखा है? हमें कमेंट्स में लिखकर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/artifacts_of_kerala_02.jpg",
+     "caption": "Share Your Thoughts",
+     "move": "left",
+     "sub": "Community"
+    },
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET LANGUAGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/1794.jpg",
+   "caption": "Secret Records",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Malabar Archives",
+   "date": "ANCIENT CODES",
+   "narration": "लेकिन रुकिए, थेय्यम सिर्फ नाचने और मुकुट पहनने तक सीमित नहीं है। इसके पीछे एक पूरी गुप्त भाषा और इतिहास है।",
+   "shots": [
+    {
+     "cue": "पहनने",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/1672.jpg",
+     "caption": "Ancient Artifacts",
+     "move": "left",
+     "sub": "Museum Display"
+    },
+    {
+     "cue": "इतिहास",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/malabar_headland.jpg",
+     "caption": "Old Maps",
+     "move": "left",
+     "sub": "Historical Data"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/artifacts_at_kerala_folklore.jpg",
+   "caption": "Devakkoothu Ritual",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Exclusive Tradition",
+   "date": "ANCIENT CODES",
+   "narration": "क्या आप जानते हैं कि कुछ थेय्यम ऐसे भी हैं जो सिर्फ महिलाएं करती हैं? जैसे कि बेहद दुर्लभ देवक्कूथु थेय्यम।",
+   "shots": [
+    {
+     "cue": "महिलाएं",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/artifacts_displayed_in_keral.jpg",
+     "caption": "Women Performers",
+     "move": "left",
+     "sub": "Rare Custom"
+    },
+    {
+     "cue": "दुर्लभ",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/malabar_lark_in_bhigwan_augu.jpg",
+     "caption": "Thekkumbad Kulom",
+     "move": "left",
+     "sub": "Temple Shrine"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/puliyooru_kaali_thamburatti.jpg",
+   "caption": "Sacred Space",
+   "move": "right",
+   "sub": "Thekkumbad Temple",
+   "date": "ANCIENT CODES",
+   "narration": "ये इकलौता ऐसा थेय्यम है जिसे सिर्फ महिलाएं ही परफॉर्म करती हैं और यह सिर्फ एक ही मंदिर में किया जाता है।",
+   "shots": [
+    {
+     "cue": "परफॉर्म",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/kathivanoor_veeran_theyyam_e.jpg",
+     "caption": "Temple Surroundings",
+     "move": "right",
+     "sub": "North Kerala"
+    },
+    {
+     "cue": "मंदिर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/kathivanoor_veeran_chemmarat.jpg",
+     "caption": "Location Map",
+     "move": "right",
+     "sub": "Malabar Coast"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1349/gulikan_theyyam_purappadu.jpg",
+   "caption": "War Tales",
+   "move": "right",
+   "sub": "Battle Legends",
+   "date": "ANCIENT CODES",
+   "narration": "और दूसरी तरफ, कुछ थेय्यम ऐसे भी हैं जो युद्ध और प्रतिशोध की कहानियाँ बयां करते हैं। इनके पीछे की असल जंग क्या थी?",
+   "shots": [
+    {
+     "cue": "युद्ध",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/vishnumoorthy_daiva.jpg",
+     "caption": "Martial Roots",
+     "move": "right",
+     "sub": "Kalari Tradition"
+    },
+    {
+     "cue": "जंग",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1349/theyyam_of_kerala_by_shagil.jpg",
+     "caption": "Fierce Steps",
+     "move": "right",
+     "sub": "Kalaasam Dance"
+    }
+   ]
+  }
+ ]
+}
