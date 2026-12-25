@@ -1,0 +1,42 @@
+{
+ "title": " / ",
+ "shortTitle": [
+  "",
+  ""
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1377/alapahariver2002.jpg",
+   "caption": "River disappearing",
+   "sub": "Karst terrain",
+   "move": "in",
+   "narration": "Entire rivers can vanish into a hole in the ground because of karst topography.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1377/karst_dent_de_crolle_8.jpg",
+   "caption": "Limestone pavement",
+   "sub": "France",
+   "move": "left",
+   "narration": "Rainwater picks up carbon dioxide, turning into a weak acid that dissolves limestone.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "7 mi",
+   "label": "Daily flow speed",
+   "narration": "Water can race through underground conduits at up to seven miles a day!",
+   "shots": [],
+   "bg": "images/ep20261225r1377/public_lands_institute_wesle.jpg"
+  }
+ ]
+}

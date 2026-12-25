@@ -1,0 +1,49 @@
+{
+ "title": " / ",
+ "shortTitle": [
+  "",
+  ""
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1377/puerto_princesa_underground.jpg",
+   "caption": "Underground River",
+   "sub": "Philippines",
+   "move": "in",
+   "narration": "When limestone dissolves underground, it creates massive cave systems.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "25%",
+   "label": "Global drinking water",
+   "narration": "About twenty-five percent of the world's drinking water comes from these karst aquifers.",
+   "shots": [],
+   "bg": "images/ep20261225r1377/public_lands_institute_wesle.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Jamaica"
+   ],
+   "highlight": [
+    "Jamaica"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "JAMAICA KARST",
+   "narration": "Watch the full story on Polo to see how hidden rivers shape our world.",
+   "shots": [],
+   "bg": "images/ep20261225r1377/jamaica2021osm.jpg"
+  }
+ ]
+}

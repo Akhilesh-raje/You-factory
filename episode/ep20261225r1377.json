@@ -1,0 +1,960 @@
+{
+ "title": "Why Does This River Suddenly VANISH Underground?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/alapahariver2002.jpg",
+   "caption": "River disappearing",
+   "sub": "Karst terrain",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "Imagine standing by a rushing river. You look away for one second. And when you look back...",
+   "shots": [
+    {
+     "cue": "river",
+     "type": "image",
+     "src": "images/ep20261225r1377/jamaica_topography.jpg",
+     "caption": "Jamaica topography map",
+     "sub": "SRTM data",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Jamaica"
+   ],
+   "highlight": [
+    "Jamaica"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "JAMAICA TERRAIN",
+   "date": "MODERN DAY",
+   "narration": "The water is simply gone. I'm Maya, welcome to Polo—and this geology honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "gone",
+     "type": "image",
+     "src": "images/ep20261225r1377/rio_bueno_jamaica_panoramio.jpg",
+     "caption": "Rio Bueno, Jamaica",
+     "sub": "December",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/jamaica_terrain.jpg",
+   "caption": "Map of Jamaica",
+   "sub": "Scale 125 m/pixel",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "Entire rivers in places like Jamaica plunge straight down into holes in the earth. But where does the water actually go?",
+   "shots": [
+    {
+     "cue": "earth",
+     "type": "image",
+     "src": "images/ep20261225r1377/sinkhole.jpg",
+     "caption": "Sinkhole in parking lot",
+     "sub": "Atlanta, GA",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN ACID TRAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karstterrainusgs.jpg",
+   "caption": "Karst terrain",
+   "sub": "USGS",
+   "move": "out",
+   "date": "GEOLOGICAL TIME",
+   "narration": "The secret lies in the rock beneath your feet. It is called karst topography.",
+   "shots": [
+    {
+     "cue": "rock",
+     "type": "image",
+     "src": "images/ep20261225r1377/carbonate_outcrops_world.jpg",
+     "caption": "Global carbonate outcrops",
+     "sub": "World map",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karst_dent_de_crolle_8.jpg",
+   "caption": "Limestone pavement",
+   "sub": "France",
+   "move": "in",
+   "date": "GEOLOGICAL TIME",
+   "narration": "Here, the ground is made of soluble rocks like limestone. As rain falls through the air, it picks up carbon dioxide.",
+   "shots": [
+    {
+     "cue": "limestone",
+     "type": "image",
+     "src": "images/ep20261225r1377/limestone_eocene_deposit_at.jpg",
+     "caption": "Limestone deposit",
+     "sub": "Dalmatia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CARVING THE STONE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/causse_de_sauveterre_doline.jpg",
+   "caption": "Sinkhole in France",
+   "sub": "Lozere",
+   "move": "out",
+   "date": "CHEMICAL PROCESS",
+   "narration": "That carbon dioxide mixes with water to form a weak carbonic acid. It sounds harmless.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261225r1377/puerto_princesa_underground.jpg",
+     "caption": "Underground river entrance",
+     "sub": "Philippines",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/gouffre_v_hdr.jpg",
+   "caption": "Padirac cave bottom",
+   "sub": "Subterranean",
+   "move": "in",
+   "fit": "contain",
+   "date": "CHEMICAL PROCESS",
+   "narration": "But over thousands of years, that acid eats away at calcium carbonate. It carves out massive underground caves.",
+   "shots": [
+    {
+     "cue": "acid",
+     "type": "image",
+     "src": "images/ep20261225r1377/braco_map.jpg",
+     "caption": "Braco and Rio Bueno",
+     "sub": "Map 2009",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/dead_sea_sinkhole_by_david_s.jpg",
+   "caption": "Dead Sea sinkhole",
+   "sub": "2007",
+   "move": "out",
+   "date": "CHEMICAL PROCESS",
+   "narration": "And when the surface collapses? You get a sinkhole. Sometimes swallowing entire roads.",
+   "shots": [
+    {
+     "cue": "sinkhole",
+     "type": "image",
+     "src": "images/ep20261225r1377/december_giant_sinkhole_coll.jpg",
+     "caption": "Giant sinkhole collapse",
+     "sub": "USGS 1972",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SUBTERRANEAN PLUMBING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/07_imotski_crveno_jezero_1.jpg",
+   "caption": "Red Lake sinkhole",
+   "sub": "Croatia",
+   "move": "in",
+   "fit": "contain",
+   "date": "HYDROLOGY",
+   "narration": "This creates a wild plumbing system beneath the ground. Surface water drops down vertical shafts.",
+   "shots": [
+    {
+     "cue": "system",
+     "type": "image",
+     "src": "images/ep20261225r1377/chinch_n_dolina_c1991.jpg",
+     "caption": "Collapse sinkhole in gypsum",
+     "sub": "Spain",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/zadar_hr_krupa_canyon_2022_0.jpg",
+   "caption": "Krupa Canyon",
+   "sub": "Croatia",
+   "move": "out",
+   "date": "HYDROLOGY",
+   "narration": "It travels through hidden conduits at astonishing speeds. In some aquifers, dye traces show water moving up to seven miles a day.",
+   "shots": [
+    {
+     "cue": "speeds",
+     "type": "image",
+     "src": "images/ep20261225r1377/87340_li_river_29881879337.jpg",
+     "caption": "Li River",
+     "sub": "China",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/kostivere_karst_area.jpg",
+   "caption": "Kostivere karstfield",
+   "sub": "Estonia",
+   "move": "in",
+   "fit": "contain",
+   "date": "HYDROLOGY",
+   "narration": "That is way faster than normal groundwater. But it also means danger.",
+   "shots": [
+    {
+     "cue": "danger",
+     "type": "image",
+     "src": "images/ep20261225r1377/hog_wallow_kentucky_aerial_i.jpg",
+     "caption": "Aerial image",
+     "sub": "Kentucky",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karst_landscape_with_irregul.jpg",
+   "caption": "Karst landscape",
+   "sub": "Laos",
+   "move": "out",
+   "date": "HYDROLOGY",
+   "narration": "Because the rock is so cavernous, pollutants bypass natural filtration entirely.",
+   "shots": [
+    {
+     "cue": "pollutants",
+     "type": "image",
+     "src": "images/ep20261225r1377/public_lands_institute_wesle.jpg",
+     "caption": "Wesley Chapel Gulf",
+     "sub": "Indiana",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FRAGILE SURFACE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/island_gully_falls_blue_hole.jpg",
+   "caption": "Island Gully Falls",
+   "sub": "Ocho Rios",
+   "move": "in",
+   "date": "CONCLUSION",
+   "narration": "Farming in these regions is a balancing act. Rainwater drains away so fast the soil can stay parched.",
+   "shots": [
+    {
+     "cue": "parched",
+     "type": "image",
+     "src": "images/ep20261225r1377/blue_hole_ocho_rios.jpg",
+     "caption": "Blue Hole",
+     "sub": "Jamaica",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/blue_hole_ocho_rios_2019.jpg",
+   "caption": "Blue Hole Ocho Rios",
+   "sub": "Jamaica",
+   "move": "out",
+   "date": "CONCLUSION",
+   "narration": "And unseen erosion can cause the ground to drop out without warning. Yet these same karst landscapes supply about twenty-five percent of the world's drinkable water.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261225r1377/a_duperly_sons_blue_hole_por.jpg",
+     "caption": "Blue Hole postcard",
+     "sub": "Historical",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/blue_and_john_crow_mountains.jpg",
+   "caption": "Blue and John Crow Mountains",
+   "sub": "UNESCO site",
+   "move": "in",
+   "date": "CONCLUSION",
+   "narration": "Have you ever seen a river vanish right in front of you? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261225r1377/spatula_900_1492_caribbean_g.jpg",
+     "caption": "Taino artifact",
+     "sub": "Caribbean",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE JAMAICAN UNDERWORLD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Jamaica"
+   ],
+   "highlight": [
+    "Jamaica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "JAMAICA GEOGRAPHY",
+   "date": "ISLAND GEOLOGY",
+   "narration": "Let us zoom straight into the island of Jamaica. You might picture white sand beaches and bright blue seas.",
+   "shots": [
+    {
+     "cue": "beaches",
+     "type": "image",
+     "src": "images/ep20261225r1377/paisatge_c_rstic_2.jpg",
+     "caption": "Karst landscape",
+     "sub": "Mallorca",
+     "move": "right"
+    },
+    {
+     "cue": "seas",
+     "type": "image",
+     "src": "images/ep20261225r1377/oman2_056_8479895991.jpg",
+     "caption": "Arid terrain",
+     "sub": "Oman",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/jamaica2021osm.jpg",
+   "caption": "Jamaica map",
+   "sub": "OSM details",
+   "move": "left",
+   "date": "ISLAND GEOLOGY",
+   "narration": "But beneath those lush green trees lies something wilder. Over forty percent of the island is made of thick limestone.",
+   "shots": [
+    {
+     "cue": "wilder",
+     "type": "image",
+     "src": "images/ep20261225r1377/rubaksa_tufa_plug.jpg",
+     "caption": "Tufa plug",
+     "sub": "Ethiopia",
+     "move": "out"
+    },
+    {
+     "cue": "limestone",
+     "type": "image",
+     "src": "images/ep20261225r1377/subsurface_erosion_of_soil_i.jpg",
+     "caption": "Subsurface erosion",
+     "sub": "Karst conduit",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/caribbean_greater_antilles_t.jpg",
+   "caption": "Greater Antilles",
+   "sub": "1492 map",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "ISLAND GEOLOGY",
+   "narration": "That makes Jamaica a giant sponge. When heavy tropical rains pour down, the water does not sit in surface lakes.",
+   "shots": [
+    {
+     "cue": "sponge",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_blue_holes_panoramio.jpg",
+     "caption": "Blue Holes",
+     "sub": "Underwater",
+     "move": "left"
+    },
+    {
+     "cue": "lakes",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_blue_holes_panoramio_1.jpg",
+     "caption": "Blue Holes view",
+     "sub": "Underwater",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/the_blue_holes_panoramio_2.jpg",
+   "caption": "Blue Holes depth",
+   "sub": "Underwater",
+   "move": "right",
+   "date": "ISLAND GEOLOGY",
+   "narration": "It races straight down through thousands of vertical shafts. Entire river systems vanish in seconds.",
+   "shots": [
+    {
+     "cue": "shafts",
+     "type": "image",
+     "src": "images/ep20261225r1377/source_de_la_loue3_jpg.jpg",
+     "caption": "Source of the Loue",
+     "sub": "French Jura",
+     "move": "in"
+    },
+    {
+     "cue": "seconds",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_civil_and_natural_histor.jpg",
+     "caption": "Natural history",
+     "sub": "1756 publication",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Jamaica"
+   ],
+   "highlight": [
+    "Jamaica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "UNDERGROUND RIVERS",
+   "date": "ISLAND GEOLOGY",
+   "narration": "Where does it all end up? That is where the real mystery begins.",
+   "shots": [
+    {
+     "cue": "up",
+     "type": "image",
+     "src": "images/ep20261225r1377/a_duperly_sons_blue_hole_por.jpg",
+     "caption": "Blue Hole postcard",
+     "sub": "Historical",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SECRETS OF THE COCKPIT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karst_landscape_with_irregul.jpg",
+   "caption": "Karst landscape",
+   "sub": "Laos",
+   "move": "in",
+   "date": "TROPICAL KARST",
+   "narration": "Take a look at the famous Cockpit Country in Jamaica. It is a maze of steep cone-like hills and deep depressions.",
+   "shots": [
+    {
+     "cue": "country",
+     "type": "image",
+     "src": "images/ep20261225r1377/hog_wallow_kentucky_aerial_i.jpg",
+     "caption": "Aerial view",
+     "sub": "Kentucky",
+     "move": "left"
+    },
+    {
+     "cue": "hills",
+     "type": "image",
+     "src": "images/ep20261225r1377/public_lands_institute_wesle.jpg",
+     "caption": "Wesley Chapel Gulf",
+     "sub": "Indiana",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/kostivere_karst_area.jpg",
+   "caption": "Kostivere karstfield",
+   "sub": "Estonia",
+   "move": "right",
+   "fit": "contain",
+   "date": "TROPICAL KARST",
+   "narration": "Geologists call this kegelkarst. The terrain is so jagged and difficult that humans can barely traverse it.",
+   "shots": [
+    {
+     "cue": "kegelkarst",
+     "type": "image",
+     "src": "images/ep20261225r1377/zadar_hr_krupa_canyon_2022_0.jpg",
+     "caption": "Krupa Canyon",
+     "sub": "Croatia",
+     "move": "in"
+    },
+    {
+     "cue": "traverse",
+     "type": "image",
+     "src": "images/ep20261225r1377/87340_li_river_29881879337.jpg",
+     "caption": "Li River",
+     "sub": "China",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/blue_and_john_crow_mountains.jpg",
+   "caption": "Blue and John Crow Mountains",
+   "sub": "UNESCO site",
+   "move": "out",
+   "date": "TROPICAL KARST",
+   "narration": "Because foot traffic is nearly impossible, these tangled forests remain totally undisturbed.",
+   "shots": [
+    {
+     "cue": "impossible",
+     "type": "image",
+     "src": "images/ep20261225r1377/island_gully_falls_blue_hole.jpg",
+     "caption": "Island Gully Falls",
+     "sub": "Ocho Rios",
+     "move": "right"
+    },
+    {
+     "cue": "undisturbed",
+     "type": "image",
+     "src": "images/ep20261225r1377/blue_hole_ocho_rios.jpg",
+     "caption": "Blue Hole",
+     "sub": "Jamaica",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/gouffre_v_hdr.jpg",
+   "caption": "Padirac cave",
+   "sub": "Subterranean",
+   "move": "left",
+   "fit": "contain",
+   "date": "TROPICAL KARST",
+   "narration": "Beneath these wild trees, rivers carve out massive subterranean channels away from human eyes.",
+   "shots": [
+    {
+     "cue": "trees",
+     "type": "image",
+     "src": "images/ep20261225r1377/puerto_princesa_underground.jpg",
+     "caption": "Underground river",
+     "sub": "Philippines",
+     "move": "out"
+    },
+    {
+     "cue": "eyes",
+     "type": "image",
+     "src": "images/ep20261225r1377/07_imotski_crveno_jezero_1.jpg",
+     "caption": "Red Lake",
+     "sub": "Croatia",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/rio_bueno_jamaica_panoramio.jpg",
+   "caption": "Rio Bueno",
+   "sub": "December",
+   "move": "in",
+   "date": "TROPICAL KARST",
+   "narration": "So why does the Jamaican river magically disappear underground? Because centuries of carbonic acid have hollowed out the island into a giant limestone maze.",
+   "shots": [
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261225r1377/alapahariver2002.jpg",
+     "caption": "River disappearing",
+     "sub": "Karst terrain",
+     "move": "left"
+    },
+    {
+     "cue": "maze",
+     "type": "image",
+     "src": "images/ep20261225r1377/jamaica_topography.jpg",
+     "caption": "Jamaica topography",
+     "sub": "SRTM data",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/spatula_900_1492_caribbean_g.jpg",
+   "caption": "Taino artifact",
+   "sub": "Caribbean",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "TROPICAL KARST",
+   "narration": "Drop your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261225r1377/jamaica_terrain.jpg",
+     "caption": "Map of Jamaica",
+     "sub": "Scale 125 m/pixel",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN AQUIFERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karstterrainusgs.jpg",
+   "caption": "Karst terrain USGS",
+   "sub": "Geology",
+   "move": "left",
+   "date": "HYDROLOGICAL SECRETS",
+   "narration": "Let us look closer at how this hidden plumbing actually operates beneath the tropical soil. Water does not just trickle down randomly.",
+   "shots": [
+    {
+     "cue": "plumbing",
+     "type": "image",
+     "src": "images/ep20261225r1377/karst_dent_de_crolle_8.jpg",
+     "caption": "Limestone pavement",
+     "sub": "France",
+     "move": "out"
+    },
+    {
+     "cue": "randomly",
+     "type": "image",
+     "src": "images/ep20261225r1377/limestone_eocene_deposit_at.jpg",
+     "caption": "Limestone deposit",
+     "sub": "Dalmatia",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/subsurface_erosion_of_soil_i.jpg",
+   "caption": "Subsurface erosion",
+   "sub": "Karst conduit",
+   "move": "in",
+   "fit": "contain",
+   "date": "HYDROLOGICAL SECRETS",
+   "narration": "It follows lines of weakness called fractures. Over ages, these narrow cracks widen into massive underground conduits.",
+   "shots": [
+    {
+     "cue": "fractures",
+     "type": "image",
+     "src": "images/ep20261225r1377/sinkhole.jpg",
+     "caption": "Krupa Canyon",
+     "move": "out",
+     "sub": "Croatia"
+    },
+    {
+     "cue": "conduits",
+     "type": "image",
+     "src": "images/ep20261225r1377/dead_sea_sinkhole_by_david_s.jpg",
+     "caption": "Padirac cave bottom",
+     "move": "out",
+     "sub": "Subterranean"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/carbonate_outcrops_world.jpg",
+   "caption": "Underground river",
+   "move": "out",
+   "sub": "Philippines",
+   "date": "HYDROLOGICAL SECRETS",
+   "narration": "Think of it as nature's own high-speed drainage network. When heavy rains hit the island, runoff rushes directly into these vertical shafts.",
+   "shots": [
+    {
+     "cue": "network",
+     "type": "image",
+     "src": "images/ep20261225r1377/causse_de_sauveterre_doline.jpg",
+     "caption": "Red Lake sinkhole",
+     "move": "out",
+     "sub": "Croatia"
+    },
+    {
+     "cue": "shafts",
+     "type": "image",
+     "src": "images/ep20261225r1377/source_de_la_loue3_jpg.jpg",
+     "caption": "Source of the Loue",
+     "sub": "French Jura",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/chinch_n_dolina_c1991.jpg",
+   "caption": "Collapse sinkhole",
+   "sub": "Spain",
+   "move": "out",
+   "date": "HYDROLOGICAL SECRETS",
+   "narration": "This creates vast underground storage systems known as karst aquifers. But these aquifers come with a terrifying catch.",
+   "shots": [
+    {
+     "cue": "aquifers",
+     "type": "image",
+     "src": "images/ep20261225r1377/december_giant_sinkhole_coll.jpg",
+     "caption": "Giant sinkhole collapse",
+     "sub": "USGS 1972",
+     "move": "right"
+    },
+    {
+     "cue": "catch",
+     "type": "image",
+     "src": "images/ep20261225r1377/braco_map.jpg",
+     "caption": "Dead Sea sinkhole",
+     "move": "out",
+     "sub": "2007"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/paisatge_c_rstic_2.jpg",
+   "caption": "Aerial image",
+   "move": "out",
+   "sub": "Kentucky",
+   "date": "HYDROLOGICAL SECRETS",
+   "narration": "Because the rock is so full of holes, pollutants enter the water supply without any natural filtration at all. How do communities cope with that?",
+   "shots": [
+    {
+     "cue": "filtration",
+     "type": "image",
+     "src": "images/ep20261225r1377/oman2_056_8479895991.jpg",
+     "caption": "Wesley Chapel Gulf",
+     "move": "out",
+     "sub": "Indiana"
+    },
+    {
+     "cue": "cope",
+     "type": "image",
+     "src": "images/ep20261225r1377/rubaksa_tufa_plug.jpg",
+     "caption": "Kostivere karstfield",
+     "move": "out",
+     "sub": "Estonia"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHEN THE GROUND FALLS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/jamaica2021osm.jpg",
+   "caption": "Sinkhole in parking lot",
+   "move": "out",
+   "sub": "Atlanta, GA",
+   "date": "SURFACE DANGERS",
+   "narration": "Living on top of a giant limestone sponge means danger is always lurking right beneath your boots. Sinkholes can appear overnight.",
+   "shots": [
+    {
+     "cue": "boots",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_civil_and_natural_histor.jpg",
+     "caption": "Sinkhole in France",
+     "move": "out",
+     "sub": "Lozere"
+    },
+    {
+     "cue": "overnight",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_blue_holes_panoramio.jpg",
+     "caption": "Global outcrops",
+     "move": "out",
+     "sub": "World map"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/the_blue_holes_panoramio_1.jpg",
+   "caption": "River disappearing",
+   "move": "out",
+   "sub": "Karst terrain",
+   "date": "SURFACE DANGERS",
+   "narration": "Sometimes the roof of a hidden cavern simply gives way under the weight. Roads, cars, and even buildings can vanish into the void.",
+   "shots": [
+    {
+     "cue": "weight",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_blue_holes_panoramio_2.jpg",
+     "caption": "Jamaica topography",
+     "move": "out",
+     "sub": "SRTM data"
+    },
+    {
+     "cue": "void",
+     "type": "image",
+     "src": "images/ep20261225r1377/caribbean_greater_antilles_t.jpg",
+     "caption": "Rio Bueno",
+     "move": "out",
+     "fit": "contain",
+     "sub": "December"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/blue_hole_ocho_rios_2019.jpg",
+   "caption": "Map of Jamaica",
+   "move": "out",
+   "sub": "Scale 125 m/pixel",
+   "date": "SURFACE DANGERS",
+   "narration": "Farmers face a brutal balancing act too. Rainwater drains away so fast through the crevices that surface soil stays bone dry.",
+   "shots": [
+    {
+     "cue": "act",
+     "type": "image",
+     "src": "images/ep20261225r1377/sinkhole.jpg",
+     "caption": "Karst landscape",
+     "move": "left",
+     "sub": "Mallorca"
+    },
+    {
+     "cue": "dry",
+     "type": "image",
+     "src": "images/ep20261225r1377/jamaica_topography.jpg",
+     "caption": "Arid terrain",
+     "move": "left",
+     "sub": "Oman"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karst_dent_de_crolle_8.jpg",
+   "caption": "Tufa plug",
+   "move": "left",
+   "sub": "Ethiopia",
+   "date": "SURFACE DANGERS",
+   "narration": "Yet these same wild underground water networks supply millions of people with fresh drinking water across the globe. The very erosion that threatens the surface is what sustains life below.",
+   "shots": [
+    {
+     "cue": "globe",
+     "type": "image",
+     "src": "images/ep20261225r1377/dead_sea_sinkhole_by_david_s.jpg",
+     "caption": "Jamaica map",
+     "move": "left",
+     "sub": "OSM details"
+    },
+    {
+     "cue": "below",
+     "type": "image",
+     "src": "images/ep20261225r1377/carbonate_outcrops_world.jpg",
+     "caption": "Greater Antilles",
+     "move": "left",
+     "sub": "1492 map"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/puerto_princesa_underground.jpg",
+   "caption": "Blue Holes",
+   "move": "left",
+   "sub": "Underwater",
+   "date": "SURFACE DANGERS",
+   "narration": "Why does this Jamaican river magically disappear underground? Because centuries of acidic rain have hollowed out the bedrock into a vast limestone labyrinth.",
+   "shots": [
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261225r1377/causse_de_sauveterre_doline.jpg",
+     "caption": "Blue Holes view",
+     "move": "left",
+     "sub": "Underwater"
+    },
+    {
+     "cue": "labyrinth",
+     "type": "image",
+     "src": "images/ep20261225r1377/alapahariver2002.jpg",
+     "caption": "Blue Holes depth",
+     "move": "left",
+     "sub": "Underwater"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/braco_map.jpg",
+   "caption": "Island Gully Falls",
+   "move": "left",
+   "sub": "Ocho Rios",
+   "date": "SURFACE DANGERS",
+   "narration": "Have you ever explored a real cave system? Tell me your story in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261225r1377/source_de_la_loue3_jpg.jpg",
+     "caption": "Blue Hole",
+     "move": "left",
+     "sub": "Jamaica"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261225r1377/07_imotski_crveno_jezero_1.jpg",
+     "caption": "Blue Hole Ocho Rios",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Jamaica"
+    }
+   ]
+  }
+ ]
+}

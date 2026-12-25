@@ -1,0 +1,4695 @@
+{
+ "title": "Why Does This River Suddenly VANISH Underground?",
+ "captions": true,
+ "guide": false,
+ "thumbnail": null,
+ "episode": "ep20261225r1377",
+ "voice": "af_heart",
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/alapahariver2002.jpg",
+   "caption": "River disappearing",
+   "sub": "Karst terrain",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "Imagine standing by a rushing river. You look away for one second. And when you look back...",
+   "shots": [
+    {
+     "cue": "river",
+     "type": "image",
+     "src": "images/ep20261225r1377/jamaica_topography.jpg",
+     "caption": "Jamaica topography map",
+     "sub": "SRTM data",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-0.mp3",
+   "words": [
+    {
+     "w": "Imagine",
+     "start": 0.04,
+     "end": 0.515
+    },
+    {
+     "w": "standing",
+     "start": 0.515,
+     "end": 0.94
+    },
+    {
+     "w": "by",
+     "start": 0.94,
+     "end": 1.115
+    },
+    {
+     "w": "a",
+     "start": 1.115,
+     "end": 1.228
+    },
+    {
+     "w": "rushing",
+     "start": 1.228,
+     "end": 1.64
+    },
+    {
+     "w": "river.",
+     "start": 1.64,
+     "end": 2.29
+    },
+    {
+     "w": "You",
+     "start": 2.29,
+     "end": 2.415
+    },
+    {
+     "w": "look",
+     "start": 2.415,
+     "end": 2.578
+    },
+    {
+     "w": "away",
+     "start": 2.578,
+     "end": 2.84
+    },
+    {
+     "w": "for",
+     "start": 2.84,
+     "end": 2.965
+    },
+    {
+     "w": "one",
+     "start": 2.965,
+     "end": 3.14
+    },
+    {
+     "w": "second.",
+     "start": 3.14,
+     "end": 3.74
+    },
+    {
+     "w": "And",
+     "start": 3.74,
+     "end": 3.878
+    },
+    {
+     "w": "when",
+     "start": 3.878,
+     "end": 4.003
+    },
+    {
+     "w": "you",
+     "start": 4.003,
+     "end": 4.09
+    },
+    {
+     "w": "look",
+     "start": 4.09,
+     "end": 4.29
+    },
+    {
+     "w": "back...",
+     "start": 4.29,
+     "end": 4.965
+    }
+   ],
+   "duration": 4.884
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Jamaica"
+   ],
+   "highlight": [
+    "Jamaica"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "JAMAICA TERRAIN",
+   "date": "MODERN DAY",
+   "narration": "The water is simply gone. I'm Maya, welcome to Polo—and this geology honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "gone",
+     "type": "image",
+     "src": "images/ep20261225r1377/rio_bueno_jamaica_panoramio.jpg",
+     "caption": "Rio Bueno, Jamaica",
+     "sub": "December",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-1.mp3",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.019,
+     "end": 0.119
+    },
+    {
+     "w": "water",
+     "start": 0.119,
+     "end": 0.469
+    },
+    {
+     "w": "is",
+     "start": 0.469,
+     "end": 0.569
+    },
+    {
+     "w": "simply",
+     "start": 0.569,
+     "end": 0.894
+    },
+    {
+     "w": "gone.",
+     "start": 0.894,
+     "end": 1.519
+    },
+    {
+     "w": "I'm",
+     "start": 1.519,
+     "end": 1.694
+    },
+    {
+     "w": "Maya,",
+     "start": 1.694,
+     "end": 2.119
+    },
+    {
+     "w": "welcome",
+     "start": 2.119,
+     "end": 2.494
+    },
+    {
+     "w": "to",
+     "start": 2.494,
+     "end": 2.594
+    },
+    {
+     "w": "Polo—and",
+     "start": 2.594,
+     "end": 3.356
+    },
+    {
+     "w": "this",
+     "start": 3.356,
+     "end": 3.519
+    },
+    {
+     "w": "geology",
+     "start": 3.519,
+     "end": 3.981
+    },
+    {
+     "w": "honestly",
+     "start": 3.981,
+     "end": 4.444
+    },
+    {
+     "w": "blew",
+     "start": 4.444,
+     "end": 4.656
+    },
+    {
+     "w": "my",
+     "start": 4.656,
+     "end": 4.794
+    },
+    {
+     "w": "mind.",
+     "start": 4.794,
+     "end": 5.469
+    }
+   ],
+   "duration": 5.409
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/jamaica_terrain.jpg",
+   "caption": "Map of Jamaica",
+   "sub": "Scale 125 m/pixel",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "Entire rivers in places like Jamaica plunge straight down into holes in the earth. But where does the water actually go?",
+   "shots": [
+    {
+     "cue": "earth",
+     "type": "image",
+     "src": "images/ep20261225r1377/sinkhole.jpg",
+     "caption": "Sinkhole in parking lot",
+     "sub": "Atlanta, GA",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-2.mp3",
+   "words": [
+    {
+     "w": "Entire",
+     "start": 0.027,
+     "end": 0.452
+    },
+    {
+     "w": "rivers",
+     "start": 0.452,
+     "end": 0.852
+    },
+    {
+     "w": "in",
+     "start": 0.852,
+     "end": 0.952
+    },
+    {
+     "w": "places",
+     "start": 0.952,
+     "end": 1.402
+    },
+    {
+     "w": "like",
+     "start": 1.402,
+     "end": 1.602
+    },
+    {
+     "w": "Jamaica",
+     "start": 1.602,
+     "end": 1.976
+    },
+    {
+     "w": "plunge",
+     "start": 1.976,
+     "end": 2.564
+    },
+    {
+     "w": "straight",
+     "start": 2.564,
+     "end": 2.926
+    },
+    {
+     "w": "down",
+     "start": 2.926,
+     "end": 3.164
+    },
+    {
+     "w": "into",
+     "start": 3.164,
+     "end": 3.402
+    },
+    {
+     "w": "holes",
+     "start": 3.402,
+     "end": 3.764
+    },
+    {
+     "w": "in",
+     "start": 3.764,
+     "end": 3.839
+    },
+    {
+     "w": "the",
+     "start": 3.839,
+     "end": 3.926
+    },
+    {
+     "w": "earth.",
+     "start": 3.926,
+     "end": 4.626
+    },
+    {
+     "w": "But",
+     "start": 4.626,
+     "end": 4.764
+    },
+    {
+     "w": "where",
+     "start": 4.764,
+     "end": 4.889
+    },
+    {
+     "w": "does",
+     "start": 4.889,
+     "end": 5.064
+    },
+    {
+     "w": "the",
+     "start": 5.064,
+     "end": 5.151
+    },
+    {
+     "w": "water",
+     "start": 5.151,
+     "end": 5.502
+    },
+    {
+     "w": "actually",
+     "start": 5.502,
+     "end": 5.901
+    },
+    {
+     "w": "go?",
+     "start": 5.901,
+     "end": 6.502
+    }
+   ],
+   "duration": 6.393
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN ACID TRAP",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karstterrainusgs.jpg",
+   "caption": "Karst terrain",
+   "sub": "USGS",
+   "move": "out",
+   "date": "GEOLOGICAL TIME",
+   "narration": "The secret lies in the rock beneath your feet. It is called karst topography.",
+   "shots": [
+    {
+     "cue": "rock",
+     "type": "image",
+     "src": "images/ep20261225r1377/carbonate_outcrops_world.jpg",
+     "caption": "Global carbonate outcrops",
+     "sub": "World map",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-4.mp3",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.011,
+     "end": 0.111
+    },
+    {
+     "w": "secret",
+     "start": 0.111,
+     "end": 0.511
+    },
+    {
+     "w": "lies",
+     "start": 0.511,
+     "end": 0.799
+    },
+    {
+     "w": "in",
+     "start": 0.799,
+     "end": 0.874
+    },
+    {
+     "w": "the",
+     "start": 0.874,
+     "end": 0.961
+    },
+    {
+     "w": "rock",
+     "start": 0.961,
+     "end": 1.236
+    },
+    {
+     "w": "beneath",
+     "start": 1.236,
+     "end": 1.524
+    },
+    {
+     "w": "your",
+     "start": 1.524,
+     "end": 1.636
+    },
+    {
+     "w": "feet.",
+     "start": 1.636,
+     "end": 2.211
+    },
+    {
+     "w": "It",
+     "start": 2.211,
+     "end": 2.324
+    },
+    {
+     "w": "is",
+     "start": 2.324,
+     "end": 2.461
+    },
+    {
+     "w": "called",
+     "start": 2.461,
+     "end": 2.749
+    },
+    {
+     "w": "karst",
+     "start": 2.749,
+     "end": 3.086
+    },
+    {
+     "w": "topography.",
+     "start": 3.086,
+     "end": 3.961
+    }
+   ],
+   "duration": 3.89
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karst_dent_de_crolle_8.jpg",
+   "caption": "Limestone pavement",
+   "sub": "France",
+   "move": "in",
+   "date": "GEOLOGICAL TIME",
+   "narration": "Here, the ground is made of soluble rocks like limestone. As rain falls through the air, it picks up carbon dioxide.",
+   "shots": [
+    {
+     "cue": "limestone",
+     "type": "image",
+     "src": "images/ep20261225r1377/limestone_eocene_deposit_at.jpg",
+     "caption": "Limestone deposit",
+     "sub": "Dalmatia",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-5.mp3",
+   "words": [
+    {
+     "w": "Here,",
+     "start": 0.008,
+     "end": 0.308
+    },
+    {
+     "w": "the",
+     "start": 0.308,
+     "end": 0.408
+    },
+    {
+     "w": "ground",
+     "start": 0.408,
+     "end": 0.745
+    },
+    {
+     "w": "is",
+     "start": 0.745,
+     "end": 0.858
+    },
+    {
+     "w": "made",
+     "start": 0.858,
+     "end": 1.045
+    },
+    {
+     "w": "of",
+     "start": 1.045,
+     "end": 1.17
+    },
+    {
+     "w": "soluble",
+     "start": 1.17,
+     "end": 1.683
+    },
+    {
+     "w": "rocks",
+     "start": 1.683,
+     "end": 1.995
+    },
+    {
+     "w": "like",
+     "start": 1.995,
+     "end": 2.158
+    },
+    {
+     "w": "limestone.",
+     "start": 2.158,
+     "end": 3.133
+    },
+    {
+     "w": "As",
+     "start": 3.133,
+     "end": 3.333
+    },
+    {
+     "w": "rain",
+     "start": 3.333,
+     "end": 3.633
+    },
+    {
+     "w": "falls",
+     "start": 3.633,
+     "end": 3.908
+    },
+    {
+     "w": "through",
+     "start": 3.908,
+     "end": 4.02
+    },
+    {
+     "w": "the",
+     "start": 4.02,
+     "end": 4.158
+    },
+    {
+     "w": "air,",
+     "start": 4.158,
+     "end": 4.633
+    },
+    {
+     "w": "it",
+     "start": 4.633,
+     "end": 4.758
+    },
+    {
+     "w": "picks",
+     "start": 4.758,
+     "end": 4.97
+    },
+    {
+     "w": "up",
+     "start": 4.97,
+     "end": 5.133
+    },
+    {
+     "w": "carbon",
+     "start": 5.133,
+     "end": 5.508
+    },
+    {
+     "w": "dioxide.",
+     "start": 5.508,
+     "end": 6.483
+    }
+   ],
+   "duration": 6.41
+  },
+  {
+   "type": "title",
+   "text": "CARVING THE STONE",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/causse_de_sauveterre_doline.jpg",
+   "caption": "Sinkhole in France",
+   "sub": "Lozere",
+   "move": "out",
+   "date": "CHEMICAL PROCESS",
+   "narration": "That carbon dioxide mixes with water to form a weak carbonic acid. It sounds harmless.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261225r1377/puerto_princesa_underground.jpg",
+     "caption": "Underground river entrance",
+     "sub": "Philippines",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-7.mp3",
+   "words": [
+    {
+     "w": "That",
+     "start": 0.011,
+     "end": 0.186
+    },
+    {
+     "w": "carbon",
+     "start": 0.186,
+     "end": 0.561
+    },
+    {
+     "w": "dioxide",
+     "start": 0.561,
+     "end": 1.136
+    },
+    {
+     "w": "mixes",
+     "start": 1.136,
+     "end": 1.498
+    },
+    {
+     "w": "with",
+     "start": 1.498,
+     "end": 1.661
+    },
+    {
+     "w": "water",
+     "start": 1.661,
+     "end": 1.986
+    },
+    {
+     "w": "to",
+     "start": 1.986,
+     "end": 2.086
+    },
+    {
+     "w": "form",
+     "start": 2.086,
+     "end": 2.336
+    },
+    {
+     "w": "a",
+     "start": 2.336,
+     "end": 2.448
+    },
+    {
+     "w": "weak",
+     "start": 2.448,
+     "end": 2.711
+    },
+    {
+     "w": "carbonic",
+     "start": 2.711,
+     "end": 3.186
+    },
+    {
+     "w": "acid.",
+     "start": 3.186,
+     "end": 3.886
+    },
+    {
+     "w": "It",
+     "start": 3.886,
+     "end": 4.036
+    },
+    {
+     "w": "sounds",
+     "start": 4.036,
+     "end": 4.336
+    },
+    {
+     "w": "harmless.",
+     "start": 4.336,
+     "end": 5.111
+    }
+   ],
+   "duration": 5.083
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/gouffre_v_hdr.jpg",
+   "caption": "Padirac cave bottom",
+   "sub": "Subterranean",
+   "move": "in",
+   "fit": "contain",
+   "date": "CHEMICAL PROCESS",
+   "narration": "But over thousands of years, that acid eats away at calcium carbonate. It carves out massive underground caves.",
+   "shots": [
+    {
+     "cue": "acid",
+     "type": "image",
+     "src": "images/ep20261225r1377/braco_map.jpg",
+     "caption": "Braco and Rio Bueno",
+     "sub": "Map 2009",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-8.mp3",
+   "words": [
+    {
+     "w": "But",
+     "start": -0.002,
+     "end": 0.11
+    },
+    {
+     "w": "over",
+     "start": 0.11,
+     "end": 0.36
+    },
+    {
+     "w": "thousands",
+     "start": 0.36,
+     "end": 0.76
+    },
+    {
+     "w": "of",
+     "start": 0.76,
+     "end": 0.848
+    },
+    {
+     "w": "years,",
+     "start": 0.848,
+     "end": 1.423
+    },
+    {
+     "w": "that",
+     "start": 1.423,
+     "end": 1.598
+    },
+    {
+     "w": "acid",
+     "start": 1.598,
+     "end": 1.923
+    },
+    {
+     "w": "eats",
+     "start": 1.923,
+     "end": 2.135
+    },
+    {
+     "w": "away",
+     "start": 2.135,
+     "end": 2.448
+    },
+    {
+     "w": "at",
+     "start": 2.448,
+     "end": 2.548
+    },
+    {
+     "w": "calcium",
+     "start": 2.548,
+     "end": 2.973
+    },
+    {
+     "w": "carbonate.",
+     "start": 2.973,
+     "end": 3.823
+    },
+    {
+     "w": "It",
+     "start": 3.823,
+     "end": 3.973
+    },
+    {
+     "w": "carves",
+     "start": 3.973,
+     "end": 4.335
+    },
+    {
+     "w": "out",
+     "start": 4.335,
+     "end": 4.56
+    },
+    {
+     "w": "massive",
+     "start": 4.56,
+     "end": 4.973
+    },
+    {
+     "w": "underground",
+     "start": 4.973,
+     "end": 5.498
+    },
+    {
+     "w": "caves.",
+     "start": 5.498,
+     "end": 6.248
+    }
+   ],
+   "duration": 6.209
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/dead_sea_sinkhole_by_david_s.jpg",
+   "caption": "Dead Sea sinkhole",
+   "sub": "2007",
+   "move": "out",
+   "date": "CHEMICAL PROCESS",
+   "narration": "And when the surface collapses? You get a sinkhole. Sometimes swallowing entire roads.",
+   "shots": [
+    {
+     "cue": "sinkhole",
+     "type": "image",
+     "src": "images/ep20261225r1377/december_giant_sinkhole_coll.jpg",
+     "caption": "Giant sinkhole collapse",
+     "sub": "USGS 1972",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-9.mp3",
+   "words": [
+    {
+     "w": "And",
+     "start": 0.007,
+     "end": 0.119
+    },
+    {
+     "w": "when",
+     "start": 0.119,
+     "end": 0.244
+    },
+    {
+     "w": "the",
+     "start": 0.244,
+     "end": 0.344
+    },
+    {
+     "w": "surface",
+     "start": 0.344,
+     "end": 0.682
+    },
+    {
+     "w": "collapses?",
+     "start": 0.682,
+     "end": 1.607
+    },
+    {
+     "w": "You",
+     "start": 1.576,
+     "end": 1.663
+    },
+    {
+     "w": "get",
+     "start": 1.663,
+     "end": 1.788
+    },
+    {
+     "w": "a",
+     "start": 1.788,
+     "end": 1.851
+    },
+    {
+     "w": "sinkhole.",
+     "start": 1.851,
+     "end": 2.476
+    },
+    {
+     "w": "Sometimes",
+     "start": 2.476,
+     "end": 2.901
+    },
+    {
+     "w": "swallowing",
+     "start": 2.901,
+     "end": 3.288
+    },
+    {
+     "w": "entire",
+     "start": 3.288,
+     "end": 3.651
+    },
+    {
+     "w": "roads.",
+     "start": 3.651,
+     "end": 4.326
+    }
+   ],
+   "duration": 4.292
+  },
+  {
+   "type": "title",
+   "text": "SUBTERRANEAN PLUMBING",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/07_imotski_crveno_jezero_1.jpg",
+   "caption": "Red Lake sinkhole",
+   "sub": "Croatia",
+   "move": "in",
+   "fit": "contain",
+   "date": "HYDROLOGY",
+   "narration": "This creates a wild plumbing system beneath the ground. Surface water drops down vertical shafts.",
+   "shots": [
+    {
+     "cue": "system",
+     "type": "image",
+     "src": "images/ep20261225r1377/chinch_n_dolina_c1991.jpg",
+     "caption": "Collapse sinkhole in gypsum",
+     "sub": "Spain",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-11.mp3",
+   "words": [
+    {
+     "w": "This",
+     "start": 0.006,
+     "end": 0.181
+    },
+    {
+     "w": "creates",
+     "start": 0.181,
+     "end": 0.556
+    },
+    {
+     "w": "a",
+     "start": 0.556,
+     "end": 0.668
+    },
+    {
+     "w": "wild",
+     "start": 0.668,
+     "end": 1.056
+    },
+    {
+     "w": "plumbing",
+     "start": 1.056,
+     "end": 1.406
+    },
+    {
+     "w": "system",
+     "start": 1.406,
+     "end": 1.756
+    },
+    {
+     "w": "beneath",
+     "start": 1.756,
+     "end": 2.043
+    },
+    {
+     "w": "the",
+     "start": 2.043,
+     "end": 2.131
+    },
+    {
+     "w": "ground.",
+     "start": 2.131,
+     "end": 2.956
+    },
+    {
+     "w": "Surface",
+     "start": 2.956,
+     "end": 3.306
+    },
+    {
+     "w": "water",
+     "start": 3.306,
+     "end": 3.681
+    },
+    {
+     "w": "drops",
+     "start": 3.681,
+     "end": 4.006
+    },
+    {
+     "w": "down",
+     "start": 4.006,
+     "end": 4.231
+    },
+    {
+     "w": "vertical",
+     "start": 4.231,
+     "end": 4.656
+    },
+    {
+     "w": "shafts.",
+     "start": 4.656,
+     "end": 5.381
+    }
+   ],
+   "duration": 5.322
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/zadar_hr_krupa_canyon_2022_0.jpg",
+   "caption": "Krupa Canyon",
+   "sub": "Croatia",
+   "move": "out",
+   "date": "HYDROLOGY",
+   "narration": "It travels through hidden conduits at astonishing speeds. In some aquifers, dye traces show water moving up to seven miles a day.",
+   "shots": [
+    {
+     "cue": "speeds",
+     "type": "image",
+     "src": "images/ep20261225r1377/87340_li_river_29881879337.jpg",
+     "caption": "Li River",
+     "sub": "China",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-12.mp3",
+   "words": [
+    {
+     "w": "It",
+     "start": 0.006,
+     "end": 0.131
+    },
+    {
+     "w": "travels",
+     "start": 0.131,
+     "end": 0.556
+    },
+    {
+     "w": "through",
+     "start": 0.556,
+     "end": 0.756
+    },
+    {
+     "w": "hidden",
+     "start": 0.756,
+     "end": 1.031
+    },
+    {
+     "w": "conduits",
+     "start": 1.031,
+     "end": 1.581
+    },
+    {
+     "w": "at",
+     "start": 1.581,
+     "end": 1.669
+    },
+    {
+     "w": "astonishing",
+     "start": 1.669,
+     "end": 2.231
+    },
+    {
+     "w": "speeds.",
+     "start": 2.231,
+     "end": 3.094
+    },
+    {
+     "w": "In",
+     "start": 3.094,
+     "end": 3.256
+    },
+    {
+     "w": "some",
+     "start": 3.256,
+     "end": 3.406
+    },
+    {
+     "w": "aquifers,",
+     "start": 3.406,
+     "end": 4.181
+    },
+    {
+     "w": "dye",
+     "start": 4.181,
+     "end": 4.406
+    },
+    {
+     "w": "traces",
+     "start": 4.406,
+     "end": 4.869
+    },
+    {
+     "w": "show",
+     "start": 4.869,
+     "end": 5.106
+    },
+    {
+     "w": "water",
+     "start": 5.106,
+     "end": 5.456
+    },
+    {
+     "w": "moving",
+     "start": 5.456,
+     "end": 5.744
+    },
+    {
+     "w": "up",
+     "start": 5.744,
+     "end": 5.856
+    },
+    {
+     "w": "to",
+     "start": 5.856,
+     "end": 5.981
+    },
+    {
+     "w": "seven",
+     "start": 5.981,
+     "end": 6.306
+    },
+    {
+     "w": "miles",
+     "start": 6.306,
+     "end": 6.569
+    },
+    {
+     "w": "a",
+     "start": 6.569,
+     "end": 6.631
+    },
+    {
+     "w": "day.",
+     "start": 6.631,
+     "end": 7.256
+    }
+   ],
+   "duration": 7.121
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/kostivere_karst_area.jpg",
+   "caption": "Kostivere karstfield",
+   "sub": "Estonia",
+   "move": "in",
+   "fit": "contain",
+   "date": "HYDROLOGY",
+   "narration": "That is way faster than normal groundwater. But it also means danger.",
+   "shots": [
+    {
+     "cue": "danger",
+     "type": "image",
+     "src": "images/ep20261225r1377/hog_wallow_kentucky_aerial_i.jpg",
+     "caption": "Aerial image",
+     "sub": "Kentucky",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-13.mp3",
+   "words": [
+    {
+     "w": "That",
+     "start": 0.006,
+     "end": 0.144
+    },
+    {
+     "w": "is",
+     "start": 0.144,
+     "end": 0.281
+    },
+    {
+     "w": "way",
+     "start": 0.281,
+     "end": 0.494
+    },
+    {
+     "w": "faster",
+     "start": 0.494,
+     "end": 0.931
+    },
+    {
+     "w": "than",
+     "start": 0.931,
+     "end": 1.106
+    },
+    {
+     "w": "normal",
+     "start": 1.106,
+     "end": 1.456
+    },
+    {
+     "w": "groundwater.",
+     "start": 1.456,
+     "end": 2.306
+    },
+    {
+     "w": "But",
+     "start": 2.306,
+     "end": 2.444
+    },
+    {
+     "w": "it",
+     "start": 2.444,
+     "end": 2.519
+    },
+    {
+     "w": "also",
+     "start": 2.519,
+     "end": 2.856
+    },
+    {
+     "w": "means",
+     "start": 2.856,
+     "end": 3.131
+    },
+    {
+     "w": "danger.",
+     "start": 3.131,
+     "end": 3.881
+    }
+   ],
+   "duration": 3.789
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karst_landscape_with_irregul.jpg",
+   "caption": "Karst landscape",
+   "sub": "Laos",
+   "move": "out",
+   "date": "HYDROLOGY",
+   "narration": "Because the rock is so cavernous, pollutants bypass natural filtration entirely.",
+   "shots": [
+    {
+     "cue": "pollutants",
+     "type": "image",
+     "src": "images/ep20261225r1377/public_lands_institute_wesle.jpg",
+     "caption": "Wesley Chapel Gulf",
+     "sub": "Indiana",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-14.mp3",
+   "words": [
+    {
+     "w": "Because",
+     "start": 0.01,
+     "end": 0.31
+    },
+    {
+     "w": "the",
+     "start": 0.31,
+     "end": 0.435
+    },
+    {
+     "w": "rock",
+     "start": 0.435,
+     "end": 0.698
+    },
+    {
+     "w": "is",
+     "start": 0.698,
+     "end": 0.81
+    },
+    {
+     "w": "so",
+     "start": 0.81,
+     "end": 0.985
+    },
+    {
+     "w": "cavernous,",
+     "start": 0.985,
+     "end": 1.71
+    },
+    {
+     "w": "pollutants",
+     "start": 1.71,
+     "end": 2.21
+    },
+    {
+     "w": "bypass",
+     "start": 2.21,
+     "end": 2.623
+    },
+    {
+     "w": "natural",
+     "start": 2.623,
+     "end": 3.035
+    },
+    {
+     "w": "filtration",
+     "start": 3.035,
+     "end": 3.585
+    },
+    {
+     "w": "entirely.",
+     "start": 3.585,
+     "end": 4.51
+    }
+   ],
+   "duration": 4.383
+  },
+  {
+   "type": "title",
+   "text": "THE FRAGILE SURFACE",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/island_gully_falls_blue_hole.jpg",
+   "caption": "Island Gully Falls",
+   "sub": "Ocho Rios",
+   "move": "in",
+   "date": "CONCLUSION",
+   "narration": "Farming in these regions is a balancing act. Rainwater drains away so fast the soil can stay parched.",
+   "shots": [
+    {
+     "cue": "parched",
+     "type": "image",
+     "src": "images/ep20261225r1377/blue_hole_ocho_rios.jpg",
+     "caption": "Blue Hole",
+     "sub": "Jamaica",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-16.mp3",
+   "words": [
+    {
+     "w": "Farming",
+     "start": 0.01,
+     "end": 0.348
+    },
+    {
+     "w": "in",
+     "start": 0.348,
+     "end": 0.423
+    },
+    {
+     "w": "these",
+     "start": 0.423,
+     "end": 0.61
+    },
+    {
+     "w": "regions",
+     "start": 0.61,
+     "end": 1.11
+    },
+    {
+     "w": "is",
+     "start": 1.11,
+     "end": 1.223
+    },
+    {
+     "w": "a",
+     "start": 1.223,
+     "end": 1.285
+    },
+    {
+     "w": "balancing",
+     "start": 1.285,
+     "end": 1.735
+    },
+    {
+     "w": "act.",
+     "start": 1.735,
+     "end": 2.398
+    },
+    {
+     "w": "Rainwater",
+     "start": 2.398,
+     "end": 2.91
+    },
+    {
+     "w": "drains",
+     "start": 2.91,
+     "end": 3.198
+    },
+    {
+     "w": "away",
+     "start": 3.198,
+     "end": 3.598
+    },
+    {
+     "w": "so",
+     "start": 3.598,
+     "end": 3.798
+    },
+    {
+     "w": "fast",
+     "start": 3.798,
+     "end": 4.148
+    },
+    {
+     "w": "the",
+     "start": 4.148,
+     "end": 4.26
+    },
+    {
+     "w": "soil",
+     "start": 4.26,
+     "end": 4.535
+    },
+    {
+     "w": "can",
+     "start": 4.535,
+     "end": 4.66
+    },
+    {
+     "w": "stay",
+     "start": 4.66,
+     "end": 4.885
+    },
+    {
+     "w": "parched.",
+     "start": 4.885,
+     "end": 5.61
+    }
+   ],
+   "duration": 5.555
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/blue_hole_ocho_rios_2019.jpg",
+   "caption": "Blue Hole Ocho Rios",
+   "sub": "Jamaica",
+   "move": "out",
+   "date": "CONCLUSION",
+   "narration": "And unseen erosion can cause the ground to drop out without warning. Yet these same karst landscapes supply about twenty-five percent of the world's drinkable water.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261225r1377/a_duperly_sons_blue_hole_por.jpg",
+     "caption": "Blue Hole postcard",
+     "sub": "Historical",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-17.mp3",
+   "words": [
+    {
+     "w": "And",
+     "start": 0.005,
+     "end": 0.193
+    },
+    {
+     "w": "unseen",
+     "start": 0.193,
+     "end": 0.63
+    },
+    {
+     "w": "erosion",
+     "start": 0.63,
+     "end": 1.293
+    },
+    {
+     "w": "can",
+     "start": 1.293,
+     "end": 1.43
+    },
+    {
+     "w": "cause",
+     "start": 1.43,
+     "end": 1.718
+    },
+    {
+     "w": "the",
+     "start": 1.718,
+     "end": 1.805
+    },
+    {
+     "w": "ground",
+     "start": 1.805,
+     "end": 2.155
+    },
+    {
+     "w": "to",
+     "start": 2.155,
+     "end": 2.255
+    },
+    {
+     "w": "drop",
+     "start": 2.255,
+     "end": 2.493
+    },
+    {
+     "w": "out",
+     "start": 2.493,
+     "end": 2.693
+    },
+    {
+     "w": "without",
+     "start": 2.693,
+     "end": 2.98
+    },
+    {
+     "w": "warning.",
+     "start": 2.98,
+     "end": 3.843
+    },
+    {
+     "w": "Yet",
+     "start": 3.843,
+     "end": 4.055
+    },
+    {
+     "w": "these",
+     "start": 4.055,
+     "end": 4.318
+    },
+    {
+     "w": "same",
+     "start": 4.318,
+     "end": 4.63
+    },
+    {
+     "w": "karst",
+     "start": 4.63,
+     "end": 4.955
+    },
+    {
+     "w": "landscapes",
+     "start": 4.955,
+     "end": 5.718
+    },
+    {
+     "w": "supply",
+     "start": 5.718,
+     "end": 6.13
+    },
+    {
+     "w": "about",
+     "start": 6.13,
+     "end": 6.405
+    },
+    {
+     "w": "twenty-five",
+     "start": 6.405,
+     "end": 6.955
+    },
+    {
+     "w": "percent",
+     "start": 6.955,
+     "end": 7.368
+    },
+    {
+     "w": "of",
+     "start": 7.368,
+     "end": 7.443
+    },
+    {
+     "w": "the",
+     "start": 7.443,
+     "end": 7.53
+    },
+    {
+     "w": "world's",
+     "start": 7.53,
+     "end": 7.88
+    },
+    {
+     "w": "drinkable",
+     "start": 7.88,
+     "end": 8.33
+    },
+    {
+     "w": "water.",
+     "start": 8.33,
+     "end": 9.005
+    }
+   ],
+   "duration": 8.888
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/blue_and_john_crow_mountains.jpg",
+   "caption": "Blue and John Crow Mountains",
+   "sub": "UNESCO site",
+   "move": "in",
+   "date": "CONCLUSION",
+   "narration": "Have you ever seen a river vanish right in front of you? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261225r1377/spatula_900_1492_caribbean_g.jpg",
+     "caption": "Taino artifact",
+     "sub": "Caribbean",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-18.mp3",
+   "words": [
+    {
+     "w": "Have",
+     "start": 0.012,
+     "end": 0.124
+    },
+    {
+     "w": "you",
+     "start": 0.124,
+     "end": 0.237
+    },
+    {
+     "w": "ever",
+     "start": 0.237,
+     "end": 0.524
+    },
+    {
+     "w": "seen",
+     "start": 0.524,
+     "end": 0.962
+    },
+    {
+     "w": "a",
+     "start": 0.962,
+     "end": 1.074
+    },
+    {
+     "w": "river",
+     "start": 1.074,
+     "end": 1.362
+    },
+    {
+     "w": "vanish",
+     "start": 1.362,
+     "end": 1.762
+    },
+    {
+     "w": "right",
+     "start": 1.762,
+     "end": 1.974
+    },
+    {
+     "w": "in",
+     "start": 1.974,
+     "end": 2.062
+    },
+    {
+     "w": "front",
+     "start": 2.062,
+     "end": 2.249
+    },
+    {
+     "w": "of",
+     "start": 2.249,
+     "end": 2.337
+    },
+    {
+     "w": "you?",
+     "start": 2.337,
+     "end": 2.812
+    },
+    {
+     "w": "Let",
+     "start": 2.723,
+     "end": 2.836
+    },
+    {
+     "w": "me",
+     "start": 2.836,
+     "end": 2.936
+    },
+    {
+     "w": "know",
+     "start": 2.936,
+     "end": 3.086
+    },
+    {
+     "w": "in",
+     "start": 3.086,
+     "end": 3.161
+    },
+    {
+     "w": "the",
+     "start": 3.161,
+     "end": 3.248
+    },
+    {
+     "w": "comments.",
+     "start": 3.248,
+     "end": 4.123
+    },
+    {
+     "w": "I'm",
+     "start": 4.123,
+     "end": 4.298
+    },
+    {
+     "w": "Maya,",
+     "start": 4.298,
+     "end": 4.698
+    },
+    {
+     "w": "this",
+     "start": 4.698,
+     "end": 4.861
+    },
+    {
+     "w": "was",
+     "start": 4.861,
+     "end": 5.023
+    },
+    {
+     "w": "Polo—subscribe",
+     "start": 5.023,
+     "end": 6.223
+    },
+    {
+     "w": "for",
+     "start": 6.223,
+     "end": 6.336
+    },
+    {
+     "w": "a",
+     "start": 6.336,
+     "end": 6.398
+    },
+    {
+     "w": "new",
+     "start": 6.398,
+     "end": 6.573
+    },
+    {
+     "w": "story",
+     "start": 6.573,
+     "end": 6.898
+    },
+    {
+     "w": "every",
+     "start": 6.898,
+     "end": 7.198
+    },
+    {
+     "w": "day,",
+     "start": 7.198,
+     "end": 7.598
+    },
+    {
+     "w": "and",
+     "start": 7.598,
+     "end": 7.711
+    },
+    {
+     "w": "I'll",
+     "start": 7.711,
+     "end": 7.861
+    },
+    {
+     "w": "see",
+     "start": 7.861,
+     "end": 8.073
+    },
+    {
+     "w": "you",
+     "start": 8.073,
+     "end": 8.211
+    },
+    {
+     "w": "in",
+     "start": 8.211,
+     "end": 8.286
+    },
+    {
+     "w": "the",
+     "start": 8.286,
+     "end": 8.373
+    },
+    {
+     "w": "next",
+     "start": 8.373,
+     "end": 8.661
+    },
+    {
+     "w": "one.",
+     "start": 8.661,
+     "end": 9.198
+    }
+   ],
+   "duration": 9.103
+  },
+  {
+   "type": "title",
+   "text": "THE JAMAICAN UNDERWORLD",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Jamaica"
+   ],
+   "highlight": [
+    "Jamaica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "JAMAICA GEOGRAPHY",
+   "date": "ISLAND GEOLOGY",
+   "narration": "Let us zoom straight into the island of Jamaica. You might picture white sand beaches and bright blue seas.",
+   "shots": [
+    {
+     "cue": "beaches",
+     "type": "image",
+     "src": "images/ep20261225r1377/paisatge_c_rstic_2.jpg",
+     "caption": "Karst landscape",
+     "sub": "Mallorca",
+     "move": "right"
+    },
+    {
+     "cue": "seas",
+     "type": "image",
+     "src": "images/ep20261225r1377/oman2_056_8479895991.jpg",
+     "caption": "Arid terrain",
+     "sub": "Oman",
+     "move": "in"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-20.mp3",
+   "words": [
+    {
+     "w": "Let",
+     "start": 0.012,
+     "end": 0.125
+    },
+    {
+     "w": "us",
+     "start": 0.125,
+     "end": 0.275
+    },
+    {
+     "w": "zoom",
+     "start": 0.275,
+     "end": 0.587
+    },
+    {
+     "w": "straight",
+     "start": 0.587,
+     "end": 0.875
+    },
+    {
+     "w": "into",
+     "start": 0.875,
+     "end": 1.05
+    },
+    {
+     "w": "the",
+     "start": 1.05,
+     "end": 1.162
+    },
+    {
+     "w": "island",
+     "start": 1.162,
+     "end": 1.45
+    },
+    {
+     "w": "of",
+     "start": 1.45,
+     "end": 1.525
+    },
+    {
+     "w": "Jamaica.",
+     "start": 1.525,
+     "end": 2.337
+    },
+    {
+     "w": "You",
+     "start": 2.337,
+     "end": 2.45
+    },
+    {
+     "w": "might",
+     "start": 2.45,
+     "end": 2.637
+    },
+    {
+     "w": "picture",
+     "start": 2.637,
+     "end": 3.0
+    },
+    {
+     "w": "white",
+     "start": 3.0,
+     "end": 3.237
+    },
+    {
+     "w": "sand",
+     "start": 3.237,
+     "end": 3.512
+    },
+    {
+     "w": "beaches",
+     "start": 3.512,
+     "end": 4.025
+    },
+    {
+     "w": "and",
+     "start": 4.025,
+     "end": 4.162
+    },
+    {
+     "w": "bright",
+     "start": 4.162,
+     "end": 4.412
+    },
+    {
+     "w": "blue",
+     "start": 4.412,
+     "end": 4.637
+    },
+    {
+     "w": "seas.",
+     "start": 4.637,
+     "end": 5.312
+    }
+   ],
+   "duration": 5.271
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/jamaica2021osm.jpg",
+   "caption": "Jamaica map",
+   "sub": "OSM details",
+   "move": "left",
+   "date": "ISLAND GEOLOGY",
+   "narration": "But beneath those lush green trees lies something wilder. Over forty percent of the island is made of thick limestone.",
+   "shots": [
+    {
+     "cue": "wilder",
+     "type": "image",
+     "src": "images/ep20261225r1377/rubaksa_tufa_plug.jpg",
+     "caption": "Tufa plug",
+     "sub": "Ethiopia",
+     "move": "out"
+    },
+    {
+     "cue": "limestone",
+     "type": "image",
+     "src": "images/ep20261225r1377/subsurface_erosion_of_soil_i.jpg",
+     "caption": "Subsurface erosion",
+     "sub": "Karst conduit",
+     "move": "right",
+     "fit": "contain"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-21.mp3",
+   "words": [
+    {
+     "w": "But",
+     "start": 0.005,
+     "end": 0.118
+    },
+    {
+     "w": "beneath",
+     "start": 0.118,
+     "end": 0.455
+    },
+    {
+     "w": "those",
+     "start": 0.455,
+     "end": 0.693
+    },
+    {
+     "w": "lush",
+     "start": 0.693,
+     "end": 0.93
+    },
+    {
+     "w": "green",
+     "start": 0.93,
+     "end": 1.205
+    },
+    {
+     "w": "trees",
+     "start": 1.205,
+     "end": 1.768
+    },
+    {
+     "w": "lies",
+     "start": 1.768,
+     "end": 2.005
+    },
+    {
+     "w": "something",
+     "start": 2.005,
+     "end": 2.305
+    },
+    {
+     "w": "wilder.",
+     "start": 2.305,
+     "end": 3.055
+    },
+    {
+     "w": "Over",
+     "start": 3.055,
+     "end": 3.318
+    },
+    {
+     "w": "forty",
+     "start": 3.318,
+     "end": 3.63
+    },
+    {
+     "w": "percent",
+     "start": 3.63,
+     "end": 3.943
+    },
+    {
+     "w": "of",
+     "start": 3.943,
+     "end": 4.018
+    },
+    {
+     "w": "the",
+     "start": 4.018,
+     "end": 4.13
+    },
+    {
+     "w": "island",
+     "start": 4.13,
+     "end": 4.668
+    },
+    {
+     "w": "is",
+     "start": 4.668,
+     "end": 4.83
+    },
+    {
+     "w": "made",
+     "start": 4.83,
+     "end": 5.018
+    },
+    {
+     "w": "of",
+     "start": 5.018,
+     "end": 5.155
+    },
+    {
+     "w": "thick",
+     "start": 5.155,
+     "end": 5.405
+    },
+    {
+     "w": "limestone.",
+     "start": 5.405,
+     "end": 6.28
+    }
+   ],
+   "duration": 6.184
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/caribbean_greater_antilles_t.jpg",
+   "caption": "Greater Antilles",
+   "sub": "1492 map",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "ISLAND GEOLOGY",
+   "narration": "That makes Jamaica a giant sponge. When heavy tropical rains pour down, the water does not sit in surface lakes.",
+   "shots": [
+    {
+     "cue": "sponge",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_blue_holes_panoramio.jpg",
+     "caption": "Blue Holes",
+     "sub": "Underwater",
+     "move": "left"
+    },
+    {
+     "cue": "lakes",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_blue_holes_panoramio_1.jpg",
+     "caption": "Blue Holes view",
+     "sub": "Underwater",
+     "move": "out"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-22.mp3",
+   "words": [
+    {
+     "w": "That",
+     "start": 0.016,
+     "end": 0.178
+    },
+    {
+     "w": "makes",
+     "start": 0.178,
+     "end": 0.441
+    },
+    {
+     "w": "Jamaica",
+     "start": 0.441,
+     "end": 0.841
+    },
+    {
+     "w": "a",
+     "start": 0.841,
+     "end": 0.953
+    },
+    {
+     "w": "giant",
+     "start": 0.953,
+     "end": 1.291
+    },
+    {
+     "w": "sponge.",
+     "start": 1.291,
+     "end": 2.091
+    },
+    {
+     "w": "When",
+     "start": 2.091,
+     "end": 2.241
+    },
+    {
+     "w": "heavy",
+     "start": 2.241,
+     "end": 2.516
+    },
+    {
+     "w": "tropical",
+     "start": 2.516,
+     "end": 2.991
+    },
+    {
+     "w": "rains",
+     "start": 2.991,
+     "end": 3.316
+    },
+    {
+     "w": "pour",
+     "start": 3.316,
+     "end": 3.566
+    },
+    {
+     "w": "down,",
+     "start": 3.566,
+     "end": 4.066
+    },
+    {
+     "w": "the",
+     "start": 4.066,
+     "end": 4.191
+    },
+    {
+     "w": "water",
+     "start": 4.191,
+     "end": 4.478
+    },
+    {
+     "w": "does",
+     "start": 4.478,
+     "end": 4.641
+    },
+    {
+     "w": "not",
+     "start": 4.641,
+     "end": 4.866
+    },
+    {
+     "w": "sit",
+     "start": 4.866,
+     "end": 5.091
+    },
+    {
+     "w": "in",
+     "start": 5.091,
+     "end": 5.241
+    },
+    {
+     "w": "surface",
+     "start": 5.241,
+     "end": 5.566
+    },
+    {
+     "w": "lakes.",
+     "start": 5.566,
+     "end": 6.216
+    }
+   ],
+   "duration": 6.181
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/the_blue_holes_panoramio_2.jpg",
+   "caption": "Blue Holes depth",
+   "sub": "Underwater",
+   "move": "right",
+   "date": "ISLAND GEOLOGY",
+   "narration": "It races straight down through thousands of vertical shafts. Entire river systems vanish in seconds.",
+   "shots": [
+    {
+     "cue": "shafts",
+     "type": "image",
+     "src": "images/ep20261225r1377/source_de_la_loue3_jpg.jpg",
+     "caption": "Source of the Loue",
+     "sub": "French Jura",
+     "move": "in"
+    },
+    {
+     "cue": "seconds",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_civil_and_natural_histor.jpg",
+     "caption": "Natural history",
+     "sub": "1756 publication",
+     "move": "left",
+     "old": true
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-23.mp3",
+   "words": [
+    {
+     "w": "It",
+     "start": 0.006,
+     "end": 0.131
+    },
+    {
+     "w": "races",
+     "start": 0.131,
+     "end": 0.431
+    },
+    {
+     "w": "straight",
+     "start": 0.431,
+     "end": 0.731
+    },
+    {
+     "w": "down",
+     "start": 0.731,
+     "end": 1.081
+    },
+    {
+     "w": "through",
+     "start": 1.081,
+     "end": 1.294
+    },
+    {
+     "w": "thousands",
+     "start": 1.294,
+     "end": 1.769
+    },
+    {
+     "w": "of",
+     "start": 1.769,
+     "end": 1.856
+    },
+    {
+     "w": "vertical",
+     "start": 1.856,
+     "end": 2.281
+    },
+    {
+     "w": "shafts.",
+     "start": 2.281,
+     "end": 3.056
+    },
+    {
+     "w": "Entire",
+     "start": 3.056,
+     "end": 3.506
+    },
+    {
+     "w": "river",
+     "start": 3.506,
+     "end": 3.756
+    },
+    {
+     "w": "systems",
+     "start": 3.756,
+     "end": 4.156
+    },
+    {
+     "w": "vanish",
+     "start": 4.156,
+     "end": 4.531
+    },
+    {
+     "w": "in",
+     "start": 4.531,
+     "end": 4.681
+    },
+    {
+     "w": "seconds.",
+     "start": 4.681,
+     "end": 5.456
+    }
+   ],
+   "duration": 5.381
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Jamaica"
+   ],
+   "highlight": [
+    "Jamaica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "UNDERGROUND RIVERS",
+   "date": "ISLAND GEOLOGY",
+   "narration": "Where does it all end up? That is where the real mystery begins.",
+   "shots": [
+    {
+     "cue": "up",
+     "type": "image",
+     "src": "images/ep20261225r1377/a_duperly_sons_blue_hole_por.jpg",
+     "caption": "Blue Hole postcard",
+     "sub": "Historical",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-24.mp3",
+   "words": [
+    {
+     "w": "Where",
+     "start": 0.008,
+     "end": 0.12
+    },
+    {
+     "w": "does",
+     "start": 0.12,
+     "end": 0.245
+    },
+    {
+     "w": "it",
+     "start": 0.245,
+     "end": 0.333
+    },
+    {
+     "w": "all",
+     "start": 0.333,
+     "end": 0.533
+    },
+    {
+     "w": "end",
+     "start": 0.533,
+     "end": 0.745
+    },
+    {
+     "w": "up?",
+     "start": 0.745,
+     "end": 1.258
+    },
+    {
+     "w": "That",
+     "start": 1.313,
+     "end": 1.538
+    },
+    {
+     "w": "is",
+     "start": 1.538,
+     "end": 1.651
+    },
+    {
+     "w": "where",
+     "start": 1.651,
+     "end": 1.776
+    },
+    {
+     "w": "the",
+     "start": 1.776,
+     "end": 1.876
+    },
+    {
+     "w": "real",
+     "start": 1.876,
+     "end": 2.138
+    },
+    {
+     "w": "mystery",
+     "start": 2.138,
+     "end": 2.513
+    },
+    {
+     "w": "begins.",
+     "start": 2.513,
+     "end": 3.288
+    }
+   ],
+   "duration": 3.238
+  },
+  {
+   "type": "title",
+   "text": "SECRETS OF THE COCKPIT",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karst_landscape_with_irregul.jpg",
+   "caption": "Karst landscape",
+   "sub": "Laos",
+   "move": "in",
+   "date": "TROPICAL KARST",
+   "narration": "Take a look at the famous Cockpit Country in Jamaica. It is a maze of steep cone-like hills and deep depressions.",
+   "shots": [
+    {
+     "cue": "country",
+     "type": "image",
+     "src": "images/ep20261225r1377/hog_wallow_kentucky_aerial_i.jpg",
+     "caption": "Aerial view",
+     "sub": "Kentucky",
+     "move": "left"
+    },
+    {
+     "cue": "hills",
+     "type": "image",
+     "src": "images/ep20261225r1377/public_lands_institute_wesle.jpg",
+     "caption": "Wesley Chapel Gulf",
+     "sub": "Indiana",
+     "move": "out"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-26.mp3",
+   "words": [
+    {
+     "w": "Take",
+     "start": 0.023,
+     "end": 0.211
+    },
+    {
+     "w": "a",
+     "start": 0.211,
+     "end": 0.273
+    },
+    {
+     "w": "look",
+     "start": 0.273,
+     "end": 0.436
+    },
+    {
+     "w": "at",
+     "start": 0.436,
+     "end": 0.511
+    },
+    {
+     "w": "the",
+     "start": 0.511,
+     "end": 0.611
+    },
+    {
+     "w": "famous",
+     "start": 0.611,
+     "end": 0.998
+    },
+    {
+     "w": "Cockpit",
+     "start": 0.998,
+     "end": 1.348
+    },
+    {
+     "w": "Country",
+     "start": 1.348,
+     "end": 1.661
+    },
+    {
+     "w": "in",
+     "start": 1.661,
+     "end": 1.748
+    },
+    {
+     "w": "Jamaica.",
+     "start": 1.748,
+     "end": 2.598
+    },
+    {
+     "w": "It",
+     "start": 2.598,
+     "end": 2.736
+    },
+    {
+     "w": "is",
+     "start": 2.736,
+     "end": 2.836
+    },
+    {
+     "w": "a",
+     "start": 2.836,
+     "end": 2.898
+    },
+    {
+     "w": "maze",
+     "start": 2.898,
+     "end": 3.211
+    },
+    {
+     "w": "of",
+     "start": 3.211,
+     "end": 3.336
+    },
+    {
+     "w": "steep",
+     "start": 3.336,
+     "end": 3.661
+    },
+    {
+     "w": "cone-like",
+     "start": 3.661,
+     "end": 4.098
+    },
+    {
+     "w": "hills",
+     "start": 4.098,
+     "end": 4.536
+    },
+    {
+     "w": "and",
+     "start": 4.536,
+     "end": 4.673
+    },
+    {
+     "w": "deep",
+     "start": 4.673,
+     "end": 4.886
+    },
+    {
+     "w": "depressions.",
+     "start": 4.886,
+     "end": 5.773
+    }
+   ],
+   "duration": 5.721
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/kostivere_karst_area.jpg",
+   "caption": "Kostivere karstfield",
+   "sub": "Estonia",
+   "move": "right",
+   "fit": "contain",
+   "date": "TROPICAL KARST",
+   "narration": "Geologists call this kegelkarst. The terrain is so jagged and difficult that humans can barely traverse it.",
+   "shots": [
+    {
+     "cue": "kegelkarst",
+     "type": "image",
+     "src": "images/ep20261225r1377/zadar_hr_krupa_canyon_2022_0.jpg",
+     "caption": "Krupa Canyon",
+     "sub": "Croatia",
+     "move": "in"
+    },
+    {
+     "cue": "traverse",
+     "type": "image",
+     "src": "images/ep20261225r1377/87340_li_river_29881879337.jpg",
+     "caption": "Li River",
+     "sub": "China",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-27.mp3",
+   "words": [
+    {
+     "w": "Geologists",
+     "start": 0.038,
+     "end": 0.638
+    },
+    {
+     "w": "call",
+     "start": 0.638,
+     "end": 0.826
+    },
+    {
+     "w": "this",
+     "start": 0.826,
+     "end": 0.988
+    },
+    {
+     "w": "kegelkarst.",
+     "start": 0.988,
+     "end": 1.963
+    },
+    {
+     "w": "The",
+     "start": 1.963,
+     "end": 2.063
+    },
+    {
+     "w": "terrain",
+     "start": 2.063,
+     "end": 2.513
+    },
+    {
+     "w": "is",
+     "start": 2.513,
+     "end": 2.651
+    },
+    {
+     "w": "so",
+     "start": 2.651,
+     "end": 2.901
+    },
+    {
+     "w": "jagged",
+     "start": 2.901,
+     "end": 3.313
+    },
+    {
+     "w": "and",
+     "start": 3.313,
+     "end": 3.438
+    },
+    {
+     "w": "difficult",
+     "start": 3.438,
+     "end": 4.013
+    },
+    {
+     "w": "that",
+     "start": 4.013,
+     "end": 4.163
+    },
+    {
+     "w": "humans",
+     "start": 4.163,
+     "end": 4.588
+    },
+    {
+     "w": "can",
+     "start": 4.588,
+     "end": 4.763
+    },
+    {
+     "w": "barely",
+     "start": 4.763,
+     "end": 5.088
+    },
+    {
+     "w": "traverse",
+     "start": 5.088,
+     "end": 5.488
+    },
+    {
+     "w": "it.",
+     "start": 5.488,
+     "end": 5.963
+    }
+   ],
+   "duration": 5.827
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/blue_and_john_crow_mountains.jpg",
+   "caption": "Blue and John Crow Mountains",
+   "sub": "UNESCO site",
+   "move": "out",
+   "date": "TROPICAL KARST",
+   "narration": "Because foot traffic is nearly impossible, these tangled forests remain totally undisturbed.",
+   "shots": [
+    {
+     "cue": "impossible",
+     "type": "image",
+     "src": "images/ep20261225r1377/island_gully_falls_blue_hole.jpg",
+     "caption": "Island Gully Falls",
+     "sub": "Ocho Rios",
+     "move": "right"
+    },
+    {
+     "cue": "undisturbed",
+     "type": "image",
+     "src": "images/ep20261225r1377/blue_hole_ocho_rios.jpg",
+     "caption": "Blue Hole",
+     "sub": "Jamaica",
+     "move": "in"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-28.mp3",
+   "words": [
+    {
+     "w": "Because",
+     "start": 0.013,
+     "end": 0.288
+    },
+    {
+     "w": "foot",
+     "start": 0.288,
+     "end": 0.463
+    },
+    {
+     "w": "traffic",
+     "start": 0.463,
+     "end": 0.863
+    },
+    {
+     "w": "is",
+     "start": 0.863,
+     "end": 1.013
+    },
+    {
+     "w": "nearly",
+     "start": 1.013,
+     "end": 1.338
+    },
+    {
+     "w": "impossible,",
+     "start": 1.338,
+     "end": 2.238
+    },
+    {
+     "w": "these",
+     "start": 2.238,
+     "end": 2.463
+    },
+    {
+     "w": "tangled",
+     "start": 2.463,
+     "end": 2.913
+    },
+    {
+     "w": "forests",
+     "start": 2.913,
+     "end": 3.338
+    },
+    {
+     "w": "remain",
+     "start": 3.338,
+     "end": 3.725
+    },
+    {
+     "w": "totally",
+     "start": 3.725,
+     "end": 4.138
+    },
+    {
+     "w": "undisturbed.",
+     "start": 4.138,
+     "end": 5.038
+    }
+   ],
+   "duration": 4.96
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/gouffre_v_hdr.jpg",
+   "caption": "Padirac cave",
+   "sub": "Subterranean",
+   "move": "left",
+   "fit": "contain",
+   "date": "TROPICAL KARST",
+   "narration": "Beneath these wild trees, rivers carve out massive subterranean channels away from human eyes.",
+   "shots": [
+    {
+     "cue": "trees",
+     "type": "image",
+     "src": "images/ep20261225r1377/puerto_princesa_underground.jpg",
+     "caption": "Underground river",
+     "sub": "Philippines",
+     "move": "out"
+    },
+    {
+     "cue": "eyes",
+     "type": "image",
+     "src": "images/ep20261225r1377/07_imotski_crveno_jezero_1.jpg",
+     "caption": "Red Lake",
+     "sub": "Croatia",
+     "move": "right",
+     "fit": "contain"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-29.mp3",
+   "words": [
+    {
+     "w": "Beneath",
+     "start": 0.006,
+     "end": 0.331
+    },
+    {
+     "w": "these",
+     "start": 0.331,
+     "end": 0.556
+    },
+    {
+     "w": "wild",
+     "start": 0.556,
+     "end": 0.831
+    },
+    {
+     "w": "trees,",
+     "start": 0.831,
+     "end": 1.481
+    },
+    {
+     "w": "rivers",
+     "start": 1.481,
+     "end": 1.831
+    },
+    {
+     "w": "carve",
+     "start": 1.831,
+     "end": 2.144
+    },
+    {
+     "w": "out",
+     "start": 2.144,
+     "end": 2.369
+    },
+    {
+     "w": "massive",
+     "start": 2.369,
+     "end": 2.781
+    },
+    {
+     "w": "subterranean",
+     "start": 2.781,
+     "end": 3.406
+    },
+    {
+     "w": "channels",
+     "start": 3.406,
+     "end": 3.806
+    },
+    {
+     "w": "away",
+     "start": 3.806,
+     "end": 4.081
+    },
+    {
+     "w": "from",
+     "start": 4.081,
+     "end": 4.231
+    },
+    {
+     "w": "human",
+     "start": 4.231,
+     "end": 4.506
+    },
+    {
+     "w": "eyes.",
+     "start": 4.506,
+     "end": 5.156
+    }
+   ],
+   "duration": 5.083
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/rio_bueno_jamaica_panoramio.jpg",
+   "caption": "Rio Bueno",
+   "sub": "December",
+   "move": "in",
+   "date": "TROPICAL KARST",
+   "narration": "So why does the Jamaican river magically disappear underground? Because centuries of carbonic acid have hollowed out the island into a giant limestone maze.",
+   "shots": [
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261225r1377/alapahariver2002.jpg",
+     "caption": "River disappearing",
+     "sub": "Karst terrain",
+     "move": "left"
+    },
+    {
+     "cue": "maze",
+     "type": "image",
+     "src": "images/ep20261225r1377/jamaica_topography.jpg",
+     "caption": "Jamaica topography",
+     "sub": "SRTM data",
+     "move": "out"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-30.mp3",
+   "words": [
+    {
+     "w": "So",
+     "start": 0.055,
+     "end": 0.242
+    },
+    {
+     "w": "why",
+     "start": 0.242,
+     "end": 0.442
+    },
+    {
+     "w": "does",
+     "start": 0.442,
+     "end": 0.617
+    },
+    {
+     "w": "the",
+     "start": 0.617,
+     "end": 0.705
+    },
+    {
+     "w": "Jamaican",
+     "start": 0.705,
+     "end": 1.155
+    },
+    {
+     "w": "river",
+     "start": 1.155,
+     "end": 1.667
+    },
+    {
+     "w": "magically",
+     "start": 1.667,
+     "end": 2.205
+    },
+    {
+     "w": "disappear",
+     "start": 2.205,
+     "end": 2.655
+    },
+    {
+     "w": "underground?",
+     "start": 2.655,
+     "end": 3.605
+    },
+    {
+     "w": "Because",
+     "start": 3.565,
+     "end": 3.852
+    },
+    {
+     "w": "centuries",
+     "start": 3.852,
+     "end": 4.327
+    },
+    {
+     "w": "of",
+     "start": 4.327,
+     "end": 4.415
+    },
+    {
+     "w": "carbonic",
+     "start": 4.415,
+     "end": 4.89
+    },
+    {
+     "w": "acid",
+     "start": 4.89,
+     "end": 5.427
+    },
+    {
+     "w": "have",
+     "start": 5.427,
+     "end": 5.565
+    },
+    {
+     "w": "hollowed",
+     "start": 5.565,
+     "end": 5.852
+    },
+    {
+     "w": "out",
+     "start": 5.852,
+     "end": 5.977
+    },
+    {
+     "w": "the",
+     "start": 5.977,
+     "end": 6.09
+    },
+    {
+     "w": "island",
+     "start": 6.09,
+     "end": 6.64
+    },
+    {
+     "w": "into",
+     "start": 6.64,
+     "end": 6.89
+    },
+    {
+     "w": "a",
+     "start": 6.89,
+     "end": 7.002
+    },
+    {
+     "w": "giant",
+     "start": 7.002,
+     "end": 7.39
+    },
+    {
+     "w": "limestone",
+     "start": 7.39,
+     "end": 7.915
+    },
+    {
+     "w": "maze.",
+     "start": 7.915,
+     "end": 8.615
+    }
+   ],
+   "duration": 8.554
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/spatula_900_1492_caribbean_g.jpg",
+   "caption": "Taino artifact",
+   "sub": "Caribbean",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "TROPICAL KARST",
+   "narration": "Drop your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261225r1377/jamaica_terrain.jpg",
+     "caption": "Map of Jamaica",
+     "sub": "Scale 125 m/pixel",
+     "move": "in",
+     "fit": "contain"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-31.mp3",
+   "words": [
+    {
+     "w": "Drop",
+     "start": 0.021,
+     "end": 0.233
+    },
+    {
+     "w": "your",
+     "start": 0.233,
+     "end": 0.346
+    },
+    {
+     "w": "thoughts",
+     "start": 0.346,
+     "end": 0.633
+    },
+    {
+     "w": "in",
+     "start": 0.633,
+     "end": 0.708
+    },
+    {
+     "w": "the",
+     "start": 0.708,
+     "end": 0.796
+    },
+    {
+     "w": "comments",
+     "start": 0.796,
+     "end": 1.196
+    },
+    {
+     "w": "below.",
+     "start": 1.196,
+     "end": 1.896
+    },
+    {
+     "w": "Subscribe",
+     "start": 1.896,
+     "end": 2.346
+    },
+    {
+     "w": "to",
+     "start": 2.346,
+     "end": 2.446
+    },
+    {
+     "w": "Polo",
+     "start": 2.446,
+     "end": 2.821
+    },
+    {
+     "w": "for",
+     "start": 2.821,
+     "end": 2.933
+    },
+    {
+     "w": "a",
+     "start": 2.933,
+     "end": 2.996
+    },
+    {
+     "w": "new",
+     "start": 2.996,
+     "end": 3.171
+    },
+    {
+     "w": "story",
+     "start": 3.171,
+     "end": 3.521
+    },
+    {
+     "w": "every",
+     "start": 3.521,
+     "end": 3.808
+    },
+    {
+     "w": "day.",
+     "start": 3.808,
+     "end": 4.371
+    }
+   ],
+   "duration": 4.259
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN AQUIFERS",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karstterrainusgs.jpg",
+   "caption": "Karst terrain USGS",
+   "sub": "Geology",
+   "move": "left",
+   "date": "HYDROLOGICAL SECRETS",
+   "narration": "Let us look closer at how this hidden plumbing actually operates beneath the tropical soil. Water does not just trickle down randomly.",
+   "shots": [
+    {
+     "cue": "plumbing",
+     "type": "image",
+     "src": "images/ep20261225r1377/karst_dent_de_crolle_8.jpg",
+     "caption": "Limestone pavement",
+     "sub": "France",
+     "move": "out"
+    },
+    {
+     "cue": "randomly",
+     "type": "image",
+     "src": "images/ep20261225r1377/limestone_eocene_deposit_at.jpg",
+     "caption": "Limestone deposit",
+     "sub": "Dalmatia",
+     "move": "right"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-33.mp3",
+   "words": [
+    {
+     "w": "Let",
+     "start": 0.015,
+     "end": 0.128
+    },
+    {
+     "w": "us",
+     "start": 0.128,
+     "end": 0.265
+    },
+    {
+     "w": "look",
+     "start": 0.265,
+     "end": 0.44
+    },
+    {
+     "w": "closer",
+     "start": 0.44,
+     "end": 0.865
+    },
+    {
+     "w": "at",
+     "start": 0.865,
+     "end": 0.965
+    },
+    {
+     "w": "how",
+     "start": 0.965,
+     "end": 1.14
+    },
+    {
+     "w": "this",
+     "start": 1.14,
+     "end": 1.34
+    },
+    {
+     "w": "hidden",
+     "start": 1.34,
+     "end": 1.615
+    },
+    {
+     "w": "plumbing",
+     "start": 1.615,
+     "end": 2.028
+    },
+    {
+     "w": "actually",
+     "start": 2.028,
+     "end": 2.44
+    },
+    {
+     "w": "operates",
+     "start": 2.44,
+     "end": 3.09
+    },
+    {
+     "w": "beneath",
+     "start": 3.09,
+     "end": 3.403
+    },
+    {
+     "w": "the",
+     "start": 3.403,
+     "end": 3.49
+    },
+    {
+     "w": "tropical",
+     "start": 3.49,
+     "end": 3.965
+    },
+    {
+     "w": "soil.",
+     "start": 3.965,
+     "end": 4.728
+    },
+    {
+     "w": "Water",
+     "start": 4.728,
+     "end": 5.115
+    },
+    {
+     "w": "does",
+     "start": 5.115,
+     "end": 5.278
+    },
+    {
+     "w": "not",
+     "start": 5.278,
+     "end": 5.465
+    },
+    {
+     "w": "just",
+     "start": 5.465,
+     "end": 5.64
+    },
+    {
+     "w": "trickle",
+     "start": 5.64,
+     "end": 5.965
+    },
+    {
+     "w": "down",
+     "start": 5.965,
+     "end": 6.24
+    },
+    {
+     "w": "randomly.",
+     "start": 6.24,
+     "end": 7.09
+    }
+   ],
+   "duration": 6.979
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/subsurface_erosion_of_soil_i.jpg",
+   "caption": "Subsurface erosion",
+   "sub": "Karst conduit",
+   "move": "in",
+   "fit": "contain",
+   "date": "HYDROLOGICAL SECRETS",
+   "narration": "It follows lines of weakness called fractures. Over ages, these narrow cracks widen into massive underground conduits.",
+   "shots": [
+    {
+     "cue": "fractures",
+     "type": "image",
+     "src": "images/ep20261225r1377/sinkhole.jpg",
+     "caption": "Krupa Canyon",
+     "move": "out",
+     "sub": "Croatia"
+    },
+    {
+     "cue": "conduits",
+     "type": "image",
+     "src": "images/ep20261225r1377/dead_sea_sinkhole_by_david_s.jpg",
+     "caption": "Padirac cave bottom",
+     "move": "out",
+     "sub": "Subterranean"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-34.mp3",
+   "words": [
+    {
+     "w": "It",
+     "start": 0.006,
+     "end": 0.131
+    },
+    {
+     "w": "follows",
+     "start": 0.131,
+     "end": 0.456
+    },
+    {
+     "w": "lines",
+     "start": 0.456,
+     "end": 0.794
+    },
+    {
+     "w": "of",
+     "start": 0.794,
+     "end": 0.881
+    },
+    {
+     "w": "weakness",
+     "start": 0.881,
+     "end": 1.256
+    },
+    {
+     "w": "called",
+     "start": 1.256,
+     "end": 1.531
+    },
+    {
+     "w": "fractures.",
+     "start": 1.531,
+     "end": 2.431
+    },
+    {
+     "w": "Over",
+     "start": 2.431,
+     "end": 2.656
+    },
+    {
+     "w": "ages,",
+     "start": 2.656,
+     "end": 3.281
+    },
+    {
+     "w": "these",
+     "start": 3.281,
+     "end": 3.531
+    },
+    {
+     "w": "narrow",
+     "start": 3.531,
+     "end": 3.869
+    },
+    {
+     "w": "cracks",
+     "start": 3.869,
+     "end": 4.244
+    },
+    {
+     "w": "widen",
+     "start": 4.244,
+     "end": 4.594
+    },
+    {
+     "w": "into",
+     "start": 4.594,
+     "end": 4.806
+    },
+    {
+     "w": "massive",
+     "start": 4.806,
+     "end": 5.206
+    },
+    {
+     "w": "underground",
+     "start": 5.206,
+     "end": 5.706
+    },
+    {
+     "w": "conduits.",
+     "start": 5.706,
+     "end": 6.506
+    }
+   ],
+   "duration": 6.493
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/carbonate_outcrops_world.jpg",
+   "caption": "Underground river",
+   "move": "out",
+   "sub": "Philippines",
+   "date": "HYDROLOGICAL SECRETS",
+   "narration": "Think of it as nature's own high-speed drainage network. When heavy rains hit the island, runoff rushes directly into these vertical shafts.",
+   "shots": [
+    {
+     "cue": "network",
+     "type": "image",
+     "src": "images/ep20261225r1377/causse_de_sauveterre_doline.jpg",
+     "caption": "Red Lake sinkhole",
+     "move": "out",
+     "sub": "Croatia"
+    },
+    {
+     "cue": "shafts",
+     "type": "image",
+     "src": "images/ep20261225r1377/source_de_la_loue3_jpg.jpg",
+     "caption": "Source of the Loue",
+     "sub": "French Jura",
+     "move": "left"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-35.mp3",
+   "words": [
+    {
+     "w": "Think",
+     "start": 0.023,
+     "end": 0.186
+    },
+    {
+     "w": "of",
+     "start": 0.186,
+     "end": 0.273
+    },
+    {
+     "w": "it",
+     "start": 0.273,
+     "end": 0.423
+    },
+    {
+     "w": "as",
+     "start": 0.423,
+     "end": 0.573
+    },
+    {
+     "w": "nature's",
+     "start": 0.573,
+     "end": 0.998
+    },
+    {
+     "w": "own",
+     "start": 0.998,
+     "end": 1.211
+    },
+    {
+     "w": "high-speed",
+     "start": 1.211,
+     "end": 1.698
+    },
+    {
+     "w": "drainage",
+     "start": 1.698,
+     "end": 2.073
+    },
+    {
+     "w": "network.",
+     "start": 2.073,
+     "end": 2.898
+    },
+    {
+     "w": "When",
+     "start": 2.898,
+     "end": 3.048
+    },
+    {
+     "w": "heavy",
+     "start": 3.048,
+     "end": 3.323
+    },
+    {
+     "w": "rains",
+     "start": 3.323,
+     "end": 3.698
+    },
+    {
+     "w": "hit",
+     "start": 3.698,
+     "end": 3.836
+    },
+    {
+     "w": "the",
+     "start": 3.836,
+     "end": 3.948
+    },
+    {
+     "w": "island,",
+     "start": 3.948,
+     "end": 4.598
+    },
+    {
+     "w": "runoff",
+     "start": 4.598,
+     "end": 4.986
+    },
+    {
+     "w": "rushes",
+     "start": 4.986,
+     "end": 5.323
+    },
+    {
+     "w": "directly",
+     "start": 5.323,
+     "end": 5.836
+    },
+    {
+     "w": "into",
+     "start": 5.836,
+     "end": 6.023
+    },
+    {
+     "w": "these",
+     "start": 6.023,
+     "end": 6.248
+    },
+    {
+     "w": "vertical",
+     "start": 6.248,
+     "end": 6.673
+    },
+    {
+     "w": "shafts.",
+     "start": 6.673,
+     "end": 7.398
+    }
+   ],
+   "duration": 7.355
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/chinch_n_dolina_c1991.jpg",
+   "caption": "Collapse sinkhole",
+   "sub": "Spain",
+   "move": "out",
+   "date": "HYDROLOGICAL SECRETS",
+   "narration": "This creates vast underground storage systems known as karst aquifers. But these aquifers come with a terrifying catch.",
+   "shots": [
+    {
+     "cue": "aquifers",
+     "type": "image",
+     "src": "images/ep20261225r1377/december_giant_sinkhole_coll.jpg",
+     "caption": "Giant sinkhole collapse",
+     "sub": "USGS 1972",
+     "move": "right"
+    },
+    {
+     "cue": "catch",
+     "type": "image",
+     "src": "images/ep20261225r1377/braco_map.jpg",
+     "caption": "Dead Sea sinkhole",
+     "move": "out",
+     "sub": "2007"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-36.mp3",
+   "words": [
+    {
+     "w": "This",
+     "start": 0.012,
+     "end": 0.186
+    },
+    {
+     "w": "creates",
+     "start": 0.186,
+     "end": 0.599
+    },
+    {
+     "w": "vast",
+     "start": 0.599,
+     "end": 0.962
+    },
+    {
+     "w": "underground",
+     "start": 0.962,
+     "end": 1.512
+    },
+    {
+     "w": "storage",
+     "start": 1.512,
+     "end": 1.886
+    },
+    {
+     "w": "systems",
+     "start": 1.886,
+     "end": 2.536
+    },
+    {
+     "w": "known",
+     "start": 2.536,
+     "end": 2.786
+    },
+    {
+     "w": "as",
+     "start": 2.786,
+     "end": 2.936
+    },
+    {
+     "w": "karst",
+     "start": 2.936,
+     "end": 3.262
+    },
+    {
+     "w": "aquifers.",
+     "start": 3.262,
+     "end": 4.161
+    },
+    {
+     "w": "But",
+     "start": 4.161,
+     "end": 4.299
+    },
+    {
+     "w": "these",
+     "start": 4.299,
+     "end": 4.512
+    },
+    {
+     "w": "aquifers",
+     "start": 4.512,
+     "end": 5.012
+    },
+    {
+     "w": "come",
+     "start": 5.012,
+     "end": 5.224
+    },
+    {
+     "w": "with",
+     "start": 5.224,
+     "end": 5.324
+    },
+    {
+     "w": "a",
+     "start": 5.324,
+     "end": 5.386
+    },
+    {
+     "w": "terrifying",
+     "start": 5.386,
+     "end": 5.962
+    },
+    {
+     "w": "catch.",
+     "start": 5.962,
+     "end": 6.611
+    }
+   ],
+   "duration": 6.568
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/paisatge_c_rstic_2.jpg",
+   "caption": "Aerial image",
+   "move": "out",
+   "sub": "Kentucky",
+   "date": "HYDROLOGICAL SECRETS",
+   "narration": "Because the rock is so full of holes, pollutants enter the water supply without any natural filtration at all. How do communities cope with that?",
+   "shots": [
+    {
+     "cue": "filtration",
+     "type": "image",
+     "src": "images/ep20261225r1377/oman2_056_8479895991.jpg",
+     "caption": "Wesley Chapel Gulf",
+     "move": "out",
+     "sub": "Indiana"
+    },
+    {
+     "cue": "cope",
+     "type": "image",
+     "src": "images/ep20261225r1377/rubaksa_tufa_plug.jpg",
+     "caption": "Kostivere karstfield",
+     "move": "out",
+     "sub": "Estonia"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-37.mp3",
+   "words": [
+    {
+     "w": "Because",
+     "start": 0.012,
+     "end": 0.312
+    },
+    {
+     "w": "the",
+     "start": 0.312,
+     "end": 0.437
+    },
+    {
+     "w": "rock",
+     "start": 0.437,
+     "end": 0.712
+    },
+    {
+     "w": "is",
+     "start": 0.712,
+     "end": 0.875
+    },
+    {
+     "w": "so",
+     "start": 0.875,
+     "end": 1.15
+    },
+    {
+     "w": "full",
+     "start": 1.15,
+     "end": 1.325
+    },
+    {
+     "w": "of",
+     "start": 1.325,
+     "end": 1.412
+    },
+    {
+     "w": "holes,",
+     "start": 1.412,
+     "end": 2.037
+    },
+    {
+     "w": "pollutants",
+     "start": 2.037,
+     "end": 2.562
+    },
+    {
+     "w": "enter",
+     "start": 2.562,
+     "end": 2.775
+    },
+    {
+     "w": "the",
+     "start": 2.775,
+     "end": 2.862
+    },
+    {
+     "w": "water",
+     "start": 2.862,
+     "end": 3.187
+    },
+    {
+     "w": "supply",
+     "start": 3.187,
+     "end": 3.637
+    },
+    {
+     "w": "without",
+     "start": 3.637,
+     "end": 3.987
+    },
+    {
+     "w": "any",
+     "start": 3.987,
+     "end": 4.212
+    },
+    {
+     "w": "natural",
+     "start": 4.212,
+     "end": 4.637
+    },
+    {
+     "w": "filtration",
+     "start": 4.637,
+     "end": 5.137
+    },
+    {
+     "w": "at",
+     "start": 5.137,
+     "end": 5.237
+    },
+    {
+     "w": "all.",
+     "start": 5.237,
+     "end": 5.925
+    },
+    {
+     "w": "How",
+     "start": 5.925,
+     "end": 6.137
+    },
+    {
+     "w": "do",
+     "start": 6.137,
+     "end": 6.312
+    },
+    {
+     "w": "communities",
+     "start": 6.312,
+     "end": 6.862
+    },
+    {
+     "w": "cope",
+     "start": 6.862,
+     "end": 7.075
+    },
+    {
+     "w": "with",
+     "start": 7.075,
+     "end": 7.212
+    },
+    {
+     "w": "that?",
+     "start": 7.212,
+     "end": 7.787
+    }
+   ],
+   "duration": 7.65
+  },
+  {
+   "type": "title",
+   "text": "WHEN THE GROUND FALLS",
+   "narration": "",
+   "hold": 2,
+   "audio": null,
+   "words": [],
+   "duration": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/jamaica2021osm.jpg",
+   "caption": "Sinkhole in parking lot",
+   "move": "out",
+   "sub": "Atlanta, GA",
+   "date": "SURFACE DANGERS",
+   "narration": "Living on top of a giant limestone sponge means danger is always lurking right beneath your boots. Sinkholes can appear overnight.",
+   "shots": [
+    {
+     "cue": "boots",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_civil_and_natural_histor.jpg",
+     "caption": "Sinkhole in France",
+     "move": "out",
+     "sub": "Lozere"
+    },
+    {
+     "cue": "overnight",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_blue_holes_panoramio.jpg",
+     "caption": "Global outcrops",
+     "move": "out",
+     "sub": "World map"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-39.mp3",
+   "words": [
+    {
+     "w": "Living",
+     "start": 0.034,
+     "end": 0.271
+    },
+    {
+     "w": "on",
+     "start": 0.271,
+     "end": 0.409
+    },
+    {
+     "w": "top",
+     "start": 0.409,
+     "end": 0.646
+    },
+    {
+     "w": "of",
+     "start": 0.646,
+     "end": 0.721
+    },
+    {
+     "w": "a",
+     "start": 0.721,
+     "end": 0.821
+    },
+    {
+     "w": "giant",
+     "start": 0.821,
+     "end": 1.184
+    },
+    {
+     "w": "limestone",
+     "start": 1.184,
+     "end": 1.709
+    },
+    {
+     "w": "sponge",
+     "start": 1.709,
+     "end": 2.359
+    },
+    {
+     "w": "means",
+     "start": 2.359,
+     "end": 2.659
+    },
+    {
+     "w": "danger",
+     "start": 2.659,
+     "end": 3.034
+    },
+    {
+     "w": "is",
+     "start": 3.034,
+     "end": 3.196
+    },
+    {
+     "w": "always",
+     "start": 3.196,
+     "end": 3.584
+    },
+    {
+     "w": "lurking",
+     "start": 3.584,
+     "end": 3.909
+    },
+    {
+     "w": "right",
+     "start": 3.909,
+     "end": 4.184
+    },
+    {
+     "w": "beneath",
+     "start": 4.184,
+     "end": 4.446
+    },
+    {
+     "w": "your",
+     "start": 4.446,
+     "end": 4.559
+    },
+    {
+     "w": "boots.",
+     "start": 4.559,
+     "end": 5.359
+    },
+    {
+     "w": "Sinkholes",
+     "start": 5.359,
+     "end": 5.884
+    },
+    {
+     "w": "can",
+     "start": 5.884,
+     "end": 5.996
+    },
+    {
+     "w": "appear",
+     "start": 5.996,
+     "end": 6.284
+    },
+    {
+     "w": "overnight.",
+     "start": 6.284,
+     "end": 7.084
+    }
+   ],
+   "duration": 6.961
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/the_blue_holes_panoramio_1.jpg",
+   "caption": "River disappearing",
+   "move": "out",
+   "sub": "Karst terrain",
+   "date": "SURFACE DANGERS",
+   "narration": "Sometimes the roof of a hidden cavern simply gives way under the weight. Roads, cars, and even buildings can vanish into the void.",
+   "shots": [
+    {
+     "cue": "weight",
+     "type": "image",
+     "src": "images/ep20261225r1377/the_blue_holes_panoramio_2.jpg",
+     "caption": "Jamaica topography",
+     "move": "out",
+     "sub": "SRTM data"
+    },
+    {
+     "cue": "void",
+     "type": "image",
+     "src": "images/ep20261225r1377/caribbean_greater_antilles_t.jpg",
+     "caption": "Rio Bueno",
+     "move": "out",
+     "fit": "contain",
+     "sub": "December"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-40.mp3",
+   "words": [
+    {
+     "w": "Sometimes",
+     "start": 0.059,
+     "end": 0.509
+    },
+    {
+     "w": "the",
+     "start": 0.509,
+     "end": 0.647
+    },
+    {
+     "w": "roof",
+     "start": 0.647,
+     "end": 0.947
+    },
+    {
+     "w": "of",
+     "start": 0.947,
+     "end": 1.022
+    },
+    {
+     "w": "a",
+     "start": 1.022,
+     "end": 1.084
+    },
+    {
+     "w": "hidden",
+     "start": 1.084,
+     "end": 1.359
+    },
+    {
+     "w": "cavern",
+     "start": 1.359,
+     "end": 1.822
+    },
+    {
+     "w": "simply",
+     "start": 1.822,
+     "end": 2.159
+    },
+    {
+     "w": "gives",
+     "start": 2.159,
+     "end": 2.434
+    },
+    {
+     "w": "way",
+     "start": 2.434,
+     "end": 2.734
+    },
+    {
+     "w": "under",
+     "start": 2.734,
+     "end": 2.922
+    },
+    {
+     "w": "the",
+     "start": 2.922,
+     "end": 3.009
+    },
+    {
+     "w": "weight.",
+     "start": 3.009,
+     "end": 3.772
+    },
+    {
+     "w": "Roads,",
+     "start": 3.772,
+     "end": 4.409
+    },
+    {
+     "w": "cars,",
+     "start": 4.409,
+     "end": 4.909
+    },
+    {
+     "w": "and",
+     "start": 4.909,
+     "end": 5.034
+    },
+    {
+     "w": "even",
+     "start": 5.034,
+     "end": 5.309
+    },
+    {
+     "w": "buildings",
+     "start": 5.309,
+     "end": 5.759
+    },
+    {
+     "w": "can",
+     "start": 5.759,
+     "end": 5.934
+    },
+    {
+     "w": "vanish",
+     "start": 5.934,
+     "end": 6.297
+    },
+    {
+     "w": "into",
+     "start": 6.297,
+     "end": 6.472
+    },
+    {
+     "w": "the",
+     "start": 6.472,
+     "end": 6.559
+    },
+    {
+     "w": "void.",
+     "start": 6.559,
+     "end": 7.234
+    }
+   ],
+   "duration": 7.138
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/blue_hole_ocho_rios_2019.jpg",
+   "caption": "Map of Jamaica",
+   "move": "out",
+   "sub": "Scale 125 m/pixel",
+   "date": "SURFACE DANGERS",
+   "narration": "Farmers face a brutal balancing act too. Rainwater drains away so fast through the crevices that surface soil stays bone dry.",
+   "shots": [
+    {
+     "cue": "act",
+     "type": "image",
+     "src": "images/ep20261225r1377/sinkhole.jpg",
+     "caption": "Karst landscape",
+     "move": "left",
+     "sub": "Mallorca"
+    },
+    {
+     "cue": "dry",
+     "type": "image",
+     "src": "images/ep20261225r1377/jamaica_topography.jpg",
+     "caption": "Arid terrain",
+     "move": "left",
+     "sub": "Oman"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-41.mp3",
+   "words": [
+    {
+     "w": "Farmers",
+     "start": 0.022,
+     "end": 0.397
+    },
+    {
+     "w": "face",
+     "start": 0.397,
+     "end": 0.61
+    },
+    {
+     "w": "a",
+     "start": 0.61,
+     "end": 0.672
+    },
+    {
+     "w": "brutal",
+     "start": 0.672,
+     "end": 0.922
+    },
+    {
+     "w": "balancing",
+     "start": 0.922,
+     "end": 1.372
+    },
+    {
+     "w": "act",
+     "start": 1.372,
+     "end": 1.597
+    },
+    {
+     "w": "too.",
+     "start": 1.597,
+     "end": 2.335
+    },
+    {
+     "w": "Rainwater",
+     "start": 2.335,
+     "end": 2.847
+    },
+    {
+     "w": "drains",
+     "start": 2.847,
+     "end": 3.135
+    },
+    {
+     "w": "away",
+     "start": 3.135,
+     "end": 3.422
+    },
+    {
+     "w": "so",
+     "start": 3.422,
+     "end": 3.647
+    },
+    {
+     "w": "fast",
+     "start": 3.647,
+     "end": 4.072
+    },
+    {
+     "w": "through",
+     "start": 4.072,
+     "end": 4.185
+    },
+    {
+     "w": "the",
+     "start": 4.185,
+     "end": 4.272
+    },
+    {
+     "w": "crevices",
+     "start": 4.272,
+     "end": 4.922
+    },
+    {
+     "w": "that",
+     "start": 4.922,
+     "end": 5.097
+    },
+    {
+     "w": "surface",
+     "start": 5.097,
+     "end": 5.41
+    },
+    {
+     "w": "soil",
+     "start": 5.41,
+     "end": 5.785
+    },
+    {
+     "w": "stays",
+     "start": 5.785,
+     "end": 6.147
+    },
+    {
+     "w": "bone",
+     "start": 6.147,
+     "end": 6.372
+    },
+    {
+     "w": "dry.",
+     "start": 6.372,
+     "end": 7.047
+    }
+   ],
+   "duration": 6.92
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/karst_dent_de_crolle_8.jpg",
+   "caption": "Tufa plug",
+   "move": "left",
+   "sub": "Ethiopia",
+   "date": "SURFACE DANGERS",
+   "narration": "Yet these same wild underground water networks supply millions of people with fresh drinking water across the globe. The very erosion that threatens the surface is what sustains life below.",
+   "shots": [
+    {
+     "cue": "globe",
+     "type": "image",
+     "src": "images/ep20261225r1377/dead_sea_sinkhole_by_david_s.jpg",
+     "caption": "Jamaica map",
+     "move": "left",
+     "sub": "OSM details"
+    },
+    {
+     "cue": "below",
+     "type": "image",
+     "src": "images/ep20261225r1377/carbonate_outcrops_world.jpg",
+     "caption": "Greater Antilles",
+     "move": "left",
+     "sub": "1492 map"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-42.mp3",
+   "words": [
+    {
+     "w": "Yet",
+     "start": 0.013,
+     "end": 0.162
+    },
+    {
+     "w": "these",
+     "start": 0.162,
+     "end": 0.425
+    },
+    {
+     "w": "same",
+     "start": 0.425,
+     "end": 0.762
+    },
+    {
+     "w": "wild",
+     "start": 0.762,
+     "end": 1.088
+    },
+    {
+     "w": "underground",
+     "start": 1.088,
+     "end": 1.638
+    },
+    {
+     "w": "water",
+     "start": 1.638,
+     "end": 1.875
+    },
+    {
+     "w": "networks",
+     "start": 1.875,
+     "end": 2.45
+    },
+    {
+     "w": "supply",
+     "start": 2.45,
+     "end": 2.8
+    },
+    {
+     "w": "millions",
+     "start": 2.8,
+     "end": 3.175
+    },
+    {
+     "w": "of",
+     "start": 3.175,
+     "end": 3.262
+    },
+    {
+     "w": "people",
+     "start": 3.262,
+     "end": 3.712
+    },
+    {
+     "w": "with",
+     "start": 3.712,
+     "end": 3.9
+    },
+    {
+     "w": "fresh",
+     "start": 3.9,
+     "end": 4.188
+    },
+    {
+     "w": "drinking",
+     "start": 4.188,
+     "end": 4.562
+    },
+    {
+     "w": "water",
+     "start": 4.562,
+     "end": 4.912
+    },
+    {
+     "w": "across",
+     "start": 4.912,
+     "end": 5.225
+    },
+    {
+     "w": "the",
+     "start": 5.225,
+     "end": 5.312
+    },
+    {
+     "w": "globe.",
+     "start": 5.312,
+     "end": 6.137
+    },
+    {
+     "w": "The",
+     "start": 6.137,
+     "end": 6.262
+    },
+    {
+     "w": "very",
+     "start": 6.262,
+     "end": 6.538
+    },
+    {
+     "w": "erosion",
+     "start": 6.538,
+     "end": 7.012
+    },
+    {
+     "w": "that",
+     "start": 7.012,
+     "end": 7.162
+    },
+    {
+     "w": "threatens",
+     "start": 7.162,
+     "end": 7.525
+    },
+    {
+     "w": "the",
+     "start": 7.525,
+     "end": 7.612
+    },
+    {
+     "w": "surface",
+     "start": 7.612,
+     "end": 8.25
+    },
+    {
+     "w": "is",
+     "start": 8.25,
+     "end": 8.413
+    },
+    {
+     "w": "what",
+     "start": 8.413,
+     "end": 8.563
+    },
+    {
+     "w": "sustains",
+     "start": 8.563,
+     "end": 9.088
+    },
+    {
+     "w": "life",
+     "start": 9.088,
+     "end": 9.362
+    },
+    {
+     "w": "below.",
+     "start": 9.362,
+     "end": 10.088
+    }
+   ],
+   "duration": 9.961
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/puerto_princesa_underground.jpg",
+   "caption": "Blue Holes",
+   "move": "left",
+   "sub": "Underwater",
+   "date": "SURFACE DANGERS",
+   "narration": "Why does this Jamaican river magically disappear underground? Because centuries of acidic rain have hollowed out the bedrock into a vast limestone labyrinth.",
+   "shots": [
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261225r1377/causse_de_sauveterre_doline.jpg",
+     "caption": "Blue Holes view",
+     "move": "left",
+     "sub": "Underwater"
+    },
+    {
+     "cue": "labyrinth",
+     "type": "image",
+     "src": "images/ep20261225r1377/alapahariver2002.jpg",
+     "caption": "Blue Holes depth",
+     "move": "left",
+     "sub": "Underwater"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-43.mp3",
+   "words": [
+    {
+     "w": "Why",
+     "start": 0.006,
+     "end": 0.193
+    },
+    {
+     "w": "does",
+     "start": 0.193,
+     "end": 0.368
+    },
+    {
+     "w": "this",
+     "start": 0.368,
+     "end": 0.556
+    },
+    {
+     "w": "Jamaican",
+     "start": 0.556,
+     "end": 1.006
+    },
+    {
+     "w": "river",
+     "start": 1.006,
+     "end": 1.568
+    },
+    {
+     "w": "magically",
+     "start": 1.568,
+     "end": 2.081
+    },
+    {
+     "w": "disappear",
+     "start": 2.081,
+     "end": 2.531
+    },
+    {
+     "w": "underground?",
+     "start": 2.531,
+     "end": 3.456
+    },
+    {
+     "w": "Because",
+     "start": 3.415,
+     "end": 3.727
+    },
+    {
+     "w": "centuries",
+     "start": 3.727,
+     "end": 4.227
+    },
+    {
+     "w": "of",
+     "start": 4.227,
+     "end": 4.302
+    },
+    {
+     "w": "acidic",
+     "start": 4.302,
+     "end": 4.665
+    },
+    {
+     "w": "rain",
+     "start": 4.665,
+     "end": 5.115
+    },
+    {
+     "w": "have",
+     "start": 5.115,
+     "end": 5.24
+    },
+    {
+     "w": "hollowed",
+     "start": 5.24,
+     "end": 5.552
+    },
+    {
+     "w": "out",
+     "start": 5.552,
+     "end": 5.677
+    },
+    {
+     "w": "the",
+     "start": 5.677,
+     "end": 5.765
+    },
+    {
+     "w": "bedrock",
+     "start": 5.765,
+     "end": 6.365
+    },
+    {
+     "w": "into",
+     "start": 6.365,
+     "end": 6.577
+    },
+    {
+     "w": "a",
+     "start": 6.577,
+     "end": 6.665
+    },
+    {
+     "w": "vast",
+     "start": 6.665,
+     "end": 7.115
+    },
+    {
+     "w": "limestone",
+     "start": 7.115,
+     "end": 7.665
+    },
+    {
+     "w": "labyrinth.",
+     "start": 7.665,
+     "end": 8.515
+    }
+   ],
+   "duration": 8.323
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1377/braco_map.jpg",
+   "caption": "Island Gully Falls",
+   "move": "left",
+   "sub": "Ocho Rios",
+   "date": "SURFACE DANGERS",
+   "narration": "Have you ever explored a real cave system? Tell me your story in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261225r1377/source_de_la_loue3_jpg.jpg",
+     "caption": "Blue Hole",
+     "move": "left",
+     "sub": "Jamaica"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261225r1377/07_imotski_crveno_jezero_1.jpg",
+     "caption": "Blue Hole Ocho Rios",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Jamaica"
+    }
+   ],
+   "audio": "audio/ep20261225r1377/scene-44.mp3",
+   "words": [
+    {
+     "w": "Have",
+     "start": 0.012,
+     "end": 0.124
+    },
+    {
+     "w": "you",
+     "start": 0.124,
+     "end": 0.237
+    },
+    {
+     "w": "ever",
+     "start": 0.237,
+     "end": 0.487
+    },
+    {
+     "w": "explored",
+     "start": 0.487,
+     "end": 0.899
+    },
+    {
+     "w": "a",
+     "start": 0.899,
+     "end": 0.987
+    },
+    {
+     "w": "real",
+     "start": 0.987,
+     "end": 1.262
+    },
+    {
+     "w": "cave",
+     "start": 1.262,
+     "end": 1.512
+    },
+    {
+     "w": "system?",
+     "start": 1.512,
+     "end": 2.237
+    },
+    {
+     "w": "Tell",
+     "start": 2.239,
+     "end": 2.402
+    },
+    {
+     "w": "me",
+     "start": 2.402,
+     "end": 2.502
+    },
+    {
+     "w": "your",
+     "start": 2.502,
+     "end": 2.614
+    },
+    {
+     "w": "story",
+     "start": 2.614,
+     "end": 2.927
+    },
+    {
+     "w": "in",
+     "start": 2.927,
+     "end": 3.002
+    },
+    {
+     "w": "the",
+     "start": 3.002,
+     "end": 3.089
+    },
+    {
+     "w": "comments.",
+     "start": 3.089,
+     "end": 3.952
+    },
+    {
+     "w": "Subscribe",
+     "start": 3.952,
+     "end": 4.414
+    },
+    {
+     "w": "to",
+     "start": 4.414,
+     "end": 4.514
+    },
+    {
+     "w": "Polo",
+     "start": 4.514,
+     "end": 4.914
+    },
+    {
+     "w": "for",
+     "start": 4.914,
+     "end": 5.027
+    },
+    {
+     "w": "a",
+     "start": 5.027,
+     "end": 5.089
+    },
+    {
+     "w": "new",
+     "start": 5.089,
+     "end": 5.264
+    },
+    {
+     "w": "story",
+     "start": 5.264,
+     "end": 5.614
+    },
+    {
+     "w": "every",
+     "start": 5.614,
+     "end": 5.902
+    },
+    {
+     "w": "day.",
+     "start": 5.902,
+     "end": 6.464
+    }
+   ],
+   "duration": 6.374
+  }
+ ]
+}

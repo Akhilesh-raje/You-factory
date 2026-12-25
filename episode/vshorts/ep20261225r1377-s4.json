@@ -1,0 +1,51 @@
+{
+ "title": " / ",
+ "shortTitle": [
+  "",
+  ""
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1377/causse_de_sauveterre_doline.jpg",
+   "caption": "Sinkhole in France",
+   "sub": "Lozere",
+   "move": "in",
+   "narration": "Rain falling through soil and air creates a carbonic acid solution.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1377/07_imotski_crveno_jezero_1.jpg",
+   "caption": "Red Lake",
+   "sub": "Croatia",
+   "move": "left",
+   "fit": "contain",
+   "narration": "This acid dissolves calcium carbonate, creating sinkholes and disappearing streams.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Jamaica"
+   ],
+   "highlight": [
+    "Jamaica"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO MAP",
+   "narration": "Catch the full investigation on Polo right now.",
+   "shots": [],
+   "bg": "images/ep20261225r1377/public_lands_institute_wesle.jpg"
+  }
+ ]
+}
