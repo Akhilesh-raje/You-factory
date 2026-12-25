@@ -1,13 +1,5 @@
 [
  {
-  "run": "51547185821",
-  "date": "2026-12-24 09:17",
-  "step": "6 Upload to YouTube",
-  "kind": "needs_user",
-  "summary": "The YouTube upload step failed because the YouTube OAuth refresh token has expired or been revoked. As a result, the upload script cannot authenticate to schedule or publish videos.",
-  "action": "opened an issue for you"
- },
- {
   "run": "51551596249",
   "date": "2026-12-24 09:29",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The LLM rejected the trending topic because it matched a recent video, and the scout failed to provide an alternative topic for the news lane on this run.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51782072521",
+  "date": "2026-12-25 12:16",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube Data API daily quota has been exhausted. Each video upload costs 1,600 units, and the logs show at least five episodes were attempted today, exceeding the default 10,000-unit limit.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
