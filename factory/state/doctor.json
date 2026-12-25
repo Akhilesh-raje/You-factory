@@ -1,13 +1,5 @@
 [
  {
-  "run": "51468335307",
-  "date": "2026-12-24 00:45",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The episode script couldn't be written because every free AI model the factory uses (via OpenRouter) was rate-limited — all four returned HTTP 429 on all four retry attempts over about 30 minutes. This is the free-tier usage cap being hit, not a code bug or a one-off network blip; the Wikimedia photo searches also failed with 'search too busy' but the run recovered from those.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51475483569",
   "date": "2026-12-24 01:01",
   "step": "2 Research, write, fact-check, quality gate",
@@ -794,6 +786,14 @@
  {
   "run": "51688237506",
   "date": "2026-12-24 23:58",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51689392470",
+  "date": "2026-12-25 00:08",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
