@@ -1,0 +1,894 @@
+{
+ "title": "Pani Mein SHIKAR! Bengal Ki Ye Billi Machhli Kyun Pakadti Hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_03.jpg",
+   "caption": "Raat mein shikar",
+   "sub": "Nepal, 2009",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "एक बिल्ली के बारे में सोचिए... नहीं, वो नहीं जो आपके सोफे पर सोती है। एक ऐसी बिल्ली जो गहरे पानी में गोता लगाती है, मछलियों का पीछा करती है और किसी मगरमच्छ की तरह शिकार करती है!",
+   "shots": [
+    {
+     "cue": "मगरमच्छ",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/fishing_cat_amidst_mangroves.jpg",
+     "caption": "Pani ke kinare",
+     "sub": "Godavari River",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_hard.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "क्या आपने कभी सुना है कि कोई बिल्ली पानी के अंदर तैर सकती है? वो भी लंबी दूरी तक? मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—और सच कहूँ तो, इस कहानी ने मेरा दिमाग घुमा दिया।",
+   "shots": [
+    {
+     "cue": "दूरी",
+     "type": "map",
+     "focus": [
+      "India",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BENGAL KA GARV"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_07.jpg",
+   "caption": "Chhoti par khatarnak",
+   "sub": "2012",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "आज हम बात कर रहे हैं वेस्ट बंगाल के स्टेट एनिमल की। ये कोई शेर या हाथी नहीं है, बल्कि एक रहस्यमयी 'फिशिंग कैट' है। पर सवाल ये है कि बंगाल ने एक ऐसी बिल्ली को अपना गौरव क्यों चुना जो लगभग गायब हो रही है?",
+   "shots": [
+    {
+     "cue": "गायब",
+     "type": "info",
+     "kind": "bars",
+     "title": "Sankhya mein girawat",
+     "sub": "Percentage, 2010-2015",
+     "items": [
+      {
+       "label": "Population Decline",
+       "value": 30.0,
+       "color": "#d4a843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AADHE BATAKH, AADHE BILLI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/the_cat_an_introduction_to_t.jpg",
+   "caption": "Sharirik banawat",
+   "sub": "Historical Sketch",
+   "move": "out",
+   "old": true,
+   "date": "BIOLOGY",
+   "narration": "फिशिंग कैट, जिसे वैज्ञानिक भाषा में Prionailurus viverrinus कहते हैं, आम बिल्लियों से बहुत अलग है। नर बिल्लियाँ 8 से 17 kg की होती हैं, जबकि मादाएं 5 से 9 kg की—यानी आकार में बड़ा फर्क।",
+   "shots": [
+    {
+     "cue": "होती",
+     "type": "info",
+     "kind": "compare",
+     "title": "Size Comparison",
+     "items": [
+      {
+       "label": "Domestic Cat",
+       "value": "1x",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Fishing Cat",
+       "value": "2x",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/the_cat_page_402_bhl17970912.jpg",
+   "caption": "Panjon ki webbing",
+   "sub": "Anatomy Study",
+   "move": "in",
+   "fit": "contain",
+   "date": "BIOLOGY",
+   "narration": "लेकिन इसकी सबसे खास बात इसके पंजे हैं। इनके पंजों में 'वेबिंग' होती है, यानी उंगलियों के बीच खाल की एक झिल्ली, बिल्कुल एक बत्तख की तरह। यही चीज़ इसे पानी में एक बेहतरीन तैराक बनाती है।",
+   "shots": [
+    {
+     "cue": "तैराक",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_in_s.jpg",
+     "caption": "Pani ka dost",
+     "sub": "National Zoo",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/fishing_cat_2006_by_mehgan_m.jpg",
+   "caption": "Waterproof fur",
+   "sub": "Illustration",
+   "move": "out",
+   "date": "BIOLOGY",
+   "narration": "इसके बाल भी दो परतों में होते हैं... एक छोटी और घनी परत जो पानी को चमड़ी तक पहुँचने से रोकती है, और दूसरी लंबी परत जो इसे चमक देती है। ये कुदरत का बनाया हुआ एक वॉटर-प्रूफ जैकेट है।",
+   "shots": [
+    {
+     "cue": "जैकेट",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_10_3.jpg",
+     "caption": "Deep fur patterns",
+     "sub": "Gray, 1832",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "14 MILLION SAAL KA SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Thailand",
+    "Indonesia"
+   ],
+   "highlight": [
+    "India",
+    "Thailand",
+    "Indonesia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PURANA ASIAN AREA",
+   "date": "MIOCENE ERA",
+   "narration": "वैज्ञानिकों का मानना है कि इन बिल्लियों का खानदान करीब 14.45 से 8.38 million साल पहले एशिया में शुरू हुआ था। ये कोई नई प्रजाति नहीं है, बल्कि लाखों सालों के विकास का नतीजा है।",
+   "shots": [
+    {
+     "cue": "नतीजा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_hard.jpg",
+     "caption": "Purana vargikaran",
+     "sub": "1833 Sketch",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/international_kolkata_book_f.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MIOCENE ERA",
+   "narration": "DNA की जांच बताती है कि ये लेपर्ड कैट की रिश्तेदार हैं और करीब 4.31 से 1.74 million साल पहले एक अलग पहचान बना चुकी थीं। यानी जब इंसान खेती करना भी नहीं जानते थे, ये बिल्लियां मछलियां पकड़ रही थीं।",
+   "shots": [
+    {
+     "cue": "खेती",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_07.jpg",
+     "caption": "Purani nasl",
+     "sub": "Wild Portrait",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SHIKAR KA ANOKHA TARIKA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/fishing_cat_amidst_mangroves.jpg",
+   "caption": "Machhli ka intezar",
+   "sub": "Wetlands",
+   "move": "in",
+   "date": "NIGHT TIME",
+   "narration": "ये बिल्लियां रात के अंधेरे में शिकार करना पसंद करती हैं... इनका तीन-चौथाई खाना मछली होता है। ये पानी के किनारे चुपचाप बैठ जाती हैं और आधा समय घात लगाकर शिकार का इंतज़ार करती हैं!",
+   "shots": [
+    {
+     "cue": "पानी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_03.jpg",
+     "caption": "Raat ka shikar",
+     "sub": "Nepal",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/fishing_cat_2006_by_jessie_c.jpg",
+   "caption": "Vividh aahar",
+   "sub": "Hunting habits",
+   "move": "out",
+   "fit": "contain",
+   "date": "NIGHT TIME",
+   "narration": "लेकिन सिर्फ मछली ही नहीं, ये सांप, मेंढक, चूहे और यहाँ तक कि मरे हुए मवेशियों का मांस भी खा लेती हैं। इनकी जीभ करीब 12 cm लंबी होती है, और बड़े पपिल्ले इन्हें शिकार चबाने में मदद करते हैं।",
+   "shots": [
+    {
+     "cue": "जीभ",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/scroll_painting_section_inte.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_in_s.jpg",
+   "caption": "Ajeeb awaaz",
+   "sub": "Vocalizing",
+   "move": "in",
+   "date": "NIGHT TIME",
+   "narration": "एक और दिलचस्प बात—ये बिल्लियां म्याऊँ नहीं करतीं, बल्कि एक अजीब सी 'चकलिंग' (chuckling) आवाज़ निकालती हैं। सोचिए, रात के सन्नाटे में पानी के किनारे से ऐसी हँसने जैसी आवाज़ आए तो कैसा लगेगा?",
+   "shots": [
+    {
+     "cue": "सन्नाटे",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/fishingcat_distribution.jpg",
+     "caption": "Raat ki khamoshi",
+     "move": "in",
+     "sub": "Wetland habitat"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BENGAL KA MAP AUR KHATRA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BENGAL KA HABITAT",
+   "date": "MODERN DAY",
+   "narration": "वेस्ट बंगाल में ये बिल्लियां हावड़ा से लेकर सुंदरबन तक फैली हुई हैं। लेकिन इनके लिए सबसे बड़ा खतरा हम इंसान हैं... 2010 से 2011 के बीच सिर्फ हावड़ा में ही 27 फिशिंग कैट्स मरी हुई पाई गईं।",
+   "shots": [
+    {
+     "cue": "हावड़ा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/city_plan_of_kangra_indian_m.jpg",
+     "caption": "Museum Records",
+     "sub": "Kolkata",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/fishing_cat_2006_by_mehgan_m.jpg",
+   "caption": "Tiger jaisa dikhna",
+   "sub": "Visual Confusion",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "दुख की बात ये है कि लोग इन्हें अक्सर बाघ के बच्चे यानी 'टाइगर कब्स' समझ लेते हैं और डर के मारे मार देते हैं। बांग्लादेश में भी जनवरी 2010 से मार्च 2013 के बीच कम से कम 30 बिल्लियां मारी गईं।",
+   "shots": [
+    {
+     "cue": "मारे",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/fishingcat_distribution.jpg",
+     "caption": "Kahan kahan milti hain",
+     "sub": "IUCN Map",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Survival Status",
+   "sub": "IUCN Red List",
+   "items": [
+    {
+     "label": "Vulnerable",
+     "value": 100.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "आज ये 'वल्नरेबल' (Vulnerable) लिस्ट में हैं... 2010 से 2015 के बीच इनकी वैश्विक आबादी में लगभग 30% की गिरावट आई है। पर क्या बंगाल इन्हें बचा पाएगा?",
+   "shots": [
+    {
+     "cue": "बचा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/scroll_painting_section_inte.jpg",
+     "caption": "Sanskriti aur prakriti",
+     "sub": "Bengal Art",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KYUN HAI YE STATE ANIMAL?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/international_kolkata_book_f.jpg",
+   "caption": "Bengal ka garv",
+   "sub": "Kolkata",
+   "move": "in",
+   "date": "CONSERVATION",
+   "narration": "वेस्ट बंगाल ने फिशिंग कैट को अपना स्टेट एनिमल इसलिए चुना क्योंकि ये बंगाल की पहचान—यानी जल और थल के मेल—का प्रतीक है। ये दिखाती है कि बंगाल का ईकोसिस्टम कितना अनोखा है।",
+   "shots": [
+    {
+     "cue": "प्रतीक",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/the_cat_an_introduction_to_t.jpg",
+     "caption": "Jal aur thal",
+     "move": "out",
+     "sub": "Sundarbans"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/the_cat_page_402_bhl17970912.jpg",
+   "caption": "Sanrakshan",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Captive Breeding",
+   "date": "CONSERVATION",
+   "narration": "इन्हें बचाने के लिए अब कई प्रोग्राम्स चल रहे हैं। इनका ज़िंदा रहना हमारे वेटलैंड्स के लिए बहुत ज़रूरी है। अगर फिशिंग कैट है, तो इसका मतलब है कि हमारा पानी और जंगल अभी भी ज़िंदा है।",
+   "shots": [
+    {
+     "cue": "ज़िंदा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/city_plan_of_kangra_indian_m.jpg",
+     "caption": "Nayi umeed",
+     "move": "out",
+     "sub": "Young Fishing Cat"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_10_3.jpg",
+   "caption": "Chamakati aankhein",
+   "move": "out",
+   "sub": "The End",
+   "date": "CONSERVATION",
+   "narration": "तो अगली बार जब आप बंगाल के किसी दलदल या सुंदरबन के पास हों, तो ध्यान से देखिएगा... शायद आपको पानी में चमकती दो आँखें दिख जाएँ। क्या आपको लगता है कि सिर्फ शिकार के लिए किसी जानवर को मारना सही है? कमेंट्स में बताइए। मैं हूँ मीरा, ये था Polo Hindi—सब्सक्राइब करिए हर रोज़ एक नई कहानी के लिए, और मिलते हैं अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "मैप",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal",
+      "Sri Lanka",
+      "Thailand"
+     ],
+     "highlight": [
+      "India",
+      "Nepal",
+      "Sri Lanka",
+      "Thailand"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FISHING CAT RANGE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DUNIYA BHAR MEIN GHAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Pakistan",
+    "India",
+    "Nepal",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "Pakistan",
+    "India",
+    "Nepal",
+    "Sri Lanka"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FISHING CAT KA ILAQA",
+   "date": "MODERN DAY",
+   "narration": "ये बिल्ली सिर्फ बंगाल तक ही सीमित नहीं है। इसकी पहुँच पाकिस्तान के सिंध प्रांत में चोटियारी डैम से लेकर श्रीलंका के ऊंचे पहाड़ों तक है। नेपाल के तराई वाले इलाकों में, जैसे चितवन और बर्दिया नेशनल पार्क में, ये आज भी शिकार कर रही हैं।",
+   "shots": [
+    {
+     "cue": "चोटियारी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/fishing_cat_2006_by_jessie_c.jpg",
+     "caption": "Vistrit vitran",
+     "move": "out",
+     "fit": "contain",
+     "sub": "IUCN 2016"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BHARAT MEIN MOJUDGI",
+   "date": "MODERN DAY",
+   "narration": "भारत के अंदर भी इनका दायरा बहुत बड़ा है। ये राजस्थान के रणथंभौर, उत्तर प्रदेश के पीलीभीत और दुधवा, और आंध्र प्रदेश के कोरिन्गा वाइल्डलाइफ सैंक्चुअरी में भी पाई जाती हैं। लेकिन गौर करने वाली बात ये है कि ये हर जगह नहीं मिलतीं।",
+   "shots": [
+    {
+     "cue": "कोरिन्गा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_hard.jpg",
+     "caption": "Andhra ke mangroves",
+     "move": "left",
+     "sub": "Godavari River"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Thailand",
+    "Cambodia",
+    "Indonesia"
+   ],
+   "highlight": [
+    "Thailand",
+    "Cambodia",
+    "Indonesia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SOUTH EAST ASIA",
+   "date": "MODERN DAY",
+   "narration": "इनका फैलाव 'डिसकंटीन्यूअस' (discontinuous) है, यानी ये छोटे-छोटे टुकड़ों में बसी हुई हैं। थाईलैंड और कंबोडिया के मैंग्रोव जंगलों में भी इनकी मौजूदगी दर्ज की गई है। जावा द्वीप इनका सबसे दक्षिणी घर है, लेकिन वहां भी ये अब बहुत कम बची हैं।",
+   "shots": [
+    {
+     "cue": "जावा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/international_kolkata_book_f.jpg",
+     "caption": "Purani pehchan",
+     "move": "left",
+     "sub": "1833 Sketch"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/scroll_painting_section_inte.jpg",
+   "caption": "Daldal ki rani",
+   "move": "left",
+   "sub": "Wetland habitat",
+   "date": "MODERN DAY",
+   "narration": "ये ज्यादातर उन इलाकों में रहती हैं जहाँ पानी धीरे बहता हो, जैसे दलदल या ओक्सबो लेक (oxbow lakes)। म्यांमार और वियतनाम जैसे देशों में इनके होने के पक्के सबूत ढूंढना अब मुश्किल होता जा रहा है। पर क्या आप जानते हैं कि इनका नाम कैसे पड़ा?",
+   "shots": [
+    {
+     "cue": "सबूत",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_03.jpg",
+     "caption": "Viverine Cat",
+     "move": "left",
+     "sub": "Gray, 1832"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_07.jpg",
+   "caption": "Vargikaran ka itihas",
+   "move": "left",
+   "sub": "Historical Study",
+   "date": "MODERN DAY",
+   "narration": "1833 में एडवर्ड टर्नर बेनेट ने पहली बार इस बिल्ली की खाल को दुनिया के सामने पेश किया और इसे 'फेलिस विविरिनस' (Felis viverrinus) कहा। बाद में 1858 में निकोलाई सेवर्त्ज़ोव ने इसे 'प्रायोनेलुरस' (Prionailurus) का नाम दिया।",
+   "shots": [
+    {
+     "cue": "बेनेट",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/the_cat_an_introduction_to_t.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Undisturbed Wetlands",
+   "sub": "Percentage, 2016",
+   "items": [
+    {
+     "label": "Remaining Habitat",
+     "value": 6.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Lost Habitat",
+     "value": 94.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "एक समय ऐसा था जब ये लाखों सालों से एशिया के जंगलों में राज कर रही थीं। लेकिन आज थाईलैंड और कंबोडिया जैसे देशों में अनुमान है कि इनके असली घरों का सिर्फ 6% हिस्सा ही इंसानी दखल से बचा है।",
+   "shots": [
+    {
+     "cue": "कंबोडिया",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/the_cat_page_402_bhl17970912.jpg",
+     "caption": "Shahri vistar",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Historical Map"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BILLI KE BACHHE AUR ASLI RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_in_s.jpg",
+   "caption": "Naya jeevan",
+   "move": "left",
+   "sub": "Young kitten",
+   "date": "LIFE CYCLE",
+   "narration": "इनका परिवार बढ़ाना भी एक बड़ी चुनौती है... ये आमतौर पर जनवरी और फरवरी में अपना साथी चुनती हैं। करीब 63 से 70 दिनों के बाद, मादा औसतन दो से तीन छोटे किटन्स को जन्म देती है।",
+   "shots": [
+    {
+     "cue": "किटन्स",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/fishing_cat_amidst_mangroves.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/fishingcat_distribution.jpg",
+   "caption": "Pani mein khel",
+   "move": "left",
+   "sub": "National Zoo",
+   "date": "LIFE CYCLE",
+   "narration": "जन्म के समय इनका वज़न सिर्फ 170 ग्राम होता है। एक महीने की उम्र में ये सक्रिय हो जाते हैं और दो महीने के होते-होते पानी में खेलने और ठोस खाना खाने लगते हैं। पर इन्हें पूरी तरह स्वतंत्र होने में छह महीने लग जाते हैं।",
+   "shots": [
+    {
+     "cue": "होतेहोते",
+     "type": "info",
+     "kind": "compare",
+     "title": "Growth Timeline",
+     "items": [
+      {
+       "label": "Solid Food",
+       "value": "2 Months",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Fully Weaned",
+       "value": "6 Months",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/city_plan_of_kangra_indian_m.jpg",
+   "caption": "Sharirik chunautiyan",
+   "move": "left",
+   "sub": "Anatomy Research",
+   "date": "LIFE CYCLE",
+   "narration": "कुदरत ने इन्हें तैरना सिखाया है, लेकिन बीमारियों से जीतना इनके लिए मुश्किल है। 'कार्निवोर प्रोटोपार्वोवायरस' इनकी किडनी और प्लीहा (spleen) को तबाह कर देता है। 'टॉक्सोकारा कैटी' जैसे परजीवी भी इनके लिए जानलेवा साबित होते हैं।",
+   "shots": [
+    {
+     "cue": "किडनी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_10_3.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "Bangladesh"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CONFLICT ZONES",
+   "date": "LIFE CYCLE",
+   "narration": "इंसानों के साथ इनका टकराव भी बढ़ रहा है। आंध्र प्रदेश में मैंग्रोव जंगलों को काटकर झींगा पालन (aquaculture) के तालाब बनाए जा रहे हैं। और सूखे के मौसम में, जब इंसान पानी के स्रोतों का ज्यादा इस्तेमाल करते हैं, तब इनकी मौतें और बढ़ जाती हैं।",
+   "shots": [
+    {
+     "cue": "हैं।",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/fishing_cat_2006_by_jessie_c.jpg",
+     "caption": "Khatre mein astitva",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Conservation status"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/fishing_cat_2006_by_mehgan_m.jpg",
+   "caption": "Bengal ki pehchan",
+   "move": "left",
+   "sub": "Culture and Nature",
+   "date": "LIFE CYCLE",
+   "narration": "बंगाल ने इन्हें अपना स्टेट एनिमल इसलिए चुना क्योंकि ये बिल्ली हमारे पर्यावरण की सेहत की गवाह है। ये हमें याद दिलाती है कि हमारे वेटलैंड्स कितने कीमती हैं। अगर फिशिंग कैट सुरक्षित है, तो इसका मतलब है कि हमारा पानी और हवा भी सुरक्षित है।",
+   "shots": [
+    {
+     "cue": "सुरक्षित",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_hard.jpg",
+     "caption": "Garv ka pratik",
+     "move": "right",
+     "sub": "Kolkata"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/international_kolkata_book_f.jpg",
+   "caption": "Ek umeed",
+   "move": "right",
+   "sub": "The End",
+   "date": "LIFE CYCLE",
+   "narration": "क्या हमें इन बेजुबान शिकारियों के लिए अपने विकास की रफ्तार थोड़ी कम नहीं करनी चाहिए? कमेंट्स में अपनी राय ज़रूर दें। मैं हूँ मीरा, ये था Polo Hindi। सब्सक्राइब करिए Polo Hindi को हर रोज़ एक नई कहानी के लिए, और मिलते हैं अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "मैप",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BACHAO KE UPAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANDHRA KE GAON",
+   "date": "CONSERVATION EFFORTS",
+   "narration": "लेकिन क्या इन कोशिशों से कोई फर्क पड़ रहा है? आंध्र प्रदेश में गैर-सरकारी संगठन स्थानीय गाँवों के साथ मिलकर काम कर रहे हैं। वे ऐसे वैकल्पिक आजीविका कार्यक्रम बना रहे हैं जिनसे दलदलों को नुकसान पहुँचाए बिना कमाई हो सके।",
+   "shots": [
+    {
+     "cue": "कमाई",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/scroll_painting_section_inte.jpg",
+     "caption": "Mangrove bachao abhiyan",
+     "move": "right",
+     "sub": "Godavari"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Conservation Groups",
+   "sub": "Network, 2010",
+   "items": [
+    {
+     "label": "Alliance Start",
+     "value": 2010.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Protected Zones",
+     "value": 100.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "CONSERVATION EFFORTS",
+   "narration": "एक 'फिशिंग कैट कंजर्वेशन अलायंस' भी बनाई गई है जो 2010 में भारत में शुरू हुई थी और देश के सभी संरक्षण समूहों को एक छत के नीचे लाती है। इनकी रक्षा के लिए अब कड़े कानून और CITES Appendix II की सुरक्षा भी मौजूद है।",
+   "shots": [
+    {
+     "cue": "नीचे",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_03.jpg",
+     "caption": "Networking for cats",
+     "move": "right",
+     "sub": "IUCN Data"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_07.jpg",
+   "caption": "Insurance population",
+   "move": "right",
+   "sub": "National Zoo",
+   "date": "CONSERVATION EFFORTS",
+   "narration": "दुनियाभर के ज़ू में भी इन्हें बचाने की कोशिश हो रही है। अमेरिका और यूरोप के प्राणी संघ ने 'इंस्योरेंस पॉप्युलेशन' के तहत इन्हें संरक्षित किया है। थाईलैंड के ज़ू में लगभग 30 फिशिंग कैट्स को रखा गया है, हालांकि प्रजनन दर वहां ज्यादा नहीं है।",
+   "shots": [
+    {
+     "cue": "थाईलैंड",
+     "type": "info",
+     "kind": "compare",
+     "title": "Captive vs Wild",
+     "items": [
+      {
+       "label": "Thailand Zoos",
+       "value": "30 Cats",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Global Drop",
+       "value": "~30%",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ASLI SAWAAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/the_cat_an_introduction_to_t.jpg",
+   "caption": "Prakriti aur samaj",
+   "move": "right",
+   "sub": "Bengal Heritage",
+   "date": "THE FINAL TRUTH",
+   "narration": "तो सवाल ये है कि क्या ये बिल्ली बचेगी? इसका जवाब हमारे हाथों में है। जब तक हम अपने वेटलैंड्स और मैंग्रोव जंगलों को सीमेंट की इमारतों में बदलने से नहीं रोकेंगे, तब तक ये खामोश शिकारी खतरे में रहेंगे।",
+   "shots": [
+    {
+     "cue": "शिकारी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/the_cat_page_402_bhl17970912.jpg",
+     "caption": "Khamosh shikar",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Wetlands"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_in_s.jpg",
+   "caption": "Aapki rai",
+   "move": "right",
+   "sub": "Kolkata",
+   "date": "THE FINAL TRUTH",
+   "narration": "फिशिंग कैट सिर्फ एक जानवर नहीं है, बल्कि हमारे पानी के तंत्र की सबसे पुरानी गवाह है। क्या आपको लगता है कि आधुनिक विकास के नाम पर प्रकृति का विनाश रोकना संभव है? नीचे कमेंट्स में जरूर बताइए।",
+   "shots": [
+    {
+     "cue": "बताइए",
+     "type": "map",
+     "focus": [
+      "India",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANTIM SAWAAL"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1357/fishing_cat_amidst_mangroves.jpg",
+   "caption": "",
+   "move": "right",
+   "date": "THE FINAL TRUTH",
+   "narration": "मैं हूँ मीरा, और ये था Polo Hindi का सफर। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "सफर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1357/fishingcat_distribution.jpg",
+     "caption": "Alvida",
+     "move": "right",
+     "sub": "The End"
+    }
+   ]
+  }
+ ]
+}

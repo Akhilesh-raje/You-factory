@@ -1,0 +1,40 @@
+{
+ "title": "TIGER KA BACHHA? / GALTI SE MAUT",
+ "shortTitle": [
+  "TIGER KA BACHHA?",
+  "GALTI SE MAUT"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1357/fishing_cat_2006_by_mehgan_m.jpg",
+   "caption": "Tiger jaisa look",
+   "sub": "",
+   "move": "in",
+   "narration": "ये बिल्ली अपनी जान सिर्फ इसलिए गंवा देती है क्योंकि ये टाइगर के बच्चे जैसी दिखती है।",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "27 Dead",
+   "label": "Howrah (2010-11)",
+   "narration": "लोग डर के मारे इसे मार देते हैं, जबकि ये एक शर्मीली फिशिंग कैट है।",
+   "shots": [],
+   "bg": "images/bharat-ep20261225r1357/scroll_painting_section_inte.jpg"
+  },
+  {
+   "type": "text",
+   "text": "POLO HINDI",
+   "narration": "इसे बचाने की ज़रूरत है। पूरी कहानी Polo Hindi पर सुनिए।",
+   "shots": [],
+   "bg": "images/bharat-ep20261225r1357/international_kolkata_book_f.jpg"
+  }
+ ]
+}

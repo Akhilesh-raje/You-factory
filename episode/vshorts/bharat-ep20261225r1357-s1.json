@@ -1,0 +1,42 @@
+{
+ "title": "PANI KI BILLI? / BATAKH JAISE PANJE",
+ "shortTitle": [
+  "PANI KI BILLI?",
+  "BATAKH JAISE PANJE"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1357/the_cat_page_402_bhl17970912.jpg",
+   "caption": "Webbed Panje",
+   "sub": "",
+   "move": "in",
+   "fit": "contain",
+   "narration": "क्या आपने ऐसी बिल्ली देखी है जिसके पंजे बत्तख जैसे होते हैं? ये है फिशिंग कैट।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1357/prionailurus_viverrinus_in_s.jpg",
+   "caption": "Tairne wali billi",
+   "sub": "",
+   "move": "left",
+   "narration": "इनके पंजों में वेबिंग होती है जो इन्हें पानी में रॉकेट की तरह तैरने में मदद करती है।",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "POLO HINDI",
+   "narration": "ये बंगाल का स्टेट एनिमल है। पूरी कहानी Polo Hindi पर देखिए!",
+   "shots": [],
+   "bg": "images/bharat-ep20261225r1357/scroll_painting_section_inte.jpg"
+  }
+ ]
+}
