@@ -1,0 +1,555 @@
+{
+ "title": "Delhi Ke Liye Kyun Dhaal Hain Ye Puraane Pahaad? | Aravalli",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/aravalli.jpg",
+   "caption": "Aravalli Hills landscape",
+   "sub": "Northern India",
+   "move": "in",
+   "date": "PALEOPROTEROZOIC ERA",
+   "narration": "सोचिए... अगर दिल्ली के ठीक बगल में ये पहाड़ न होते, तो क्या होता? मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—जहाँ हर कहानी एक सवाल से शुरू होती है।",
+   "shots": [
+    {
+     "cue": "पहाड़",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/pushkar_india_hills_nature.jpg",
+     "caption": "Pushkar hills",
+     "sub": "Pushkar",
+     "move": "left"
+    },
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/delhi_aerial_photo_04_2016_i.jpg",
+     "caption": "Delhi aerial view",
+     "sub": "Delhi",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/thar_desert_rajasthan_india.jpg",
+   "caption": "Thar Desert dunes",
+   "sub": "Rajasthan",
+   "move": "right",
+   "date": "PALEOPROTEROZOIC ERA",
+   "narration": "बात ये है कि पश्चिम में फैला है विशाल थार रेगिस्तान। क्षेत्रफल है करीब 264,091 वर्ग किलोमीटर। और ये लगातार आगे बढ़ने की फिराक में रहता है।",
+   "shots": [
+    {
+     "cue": "क्षेत्रफल",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THAR DESERT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/aravali_range_inside_rantham.jpg",
+   "caption": "Aravalli Range",
+   "sub": "Ranthambore",
+   "move": "left",
+   "date": "PALEOPROTEROZOIC ERA",
+   "narration": "लेकिन बीच में खड़ी है एक ऐसी दीवार, जो इसे रोकती है। अरावली रेंज। करीब 670 किलोमीटर लंबी। लेकिन ये सिर्फ पहाड़ नहीं हैं... ये एक कुदरती शील्ड हैं।",
+   "shots": [
+    {
+     "cue": "670",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ARAVALLI 670 KM"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DUNIYA KE SABSE PURANE PAHAAD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/arbuda_mountains_jpg.jpg",
+   "caption": "Mount Abu view",
+   "sub": "Rajasthan",
+   "move": "right",
+   "date": "ANCIENT GEOLOGY",
+   "narration": "इन पहाड़ों की उम्र सुनकर आप चौंक जाएंगे। ये हिमालय जितने युवा नहीं हैं। अरावली दुनिया की सबसे पुरानी फोल्ड पर्वत श्रृंखलाओं में से एक है!",
+   "shots": [
+    {
+     "cue": "हिमालय",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/the_matterhorn_as_seen_from.jpg",
+     "caption": "Fold mountains",
+     "sub": "Alpine range",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/aravali_hills_udaipur_rajast.jpg",
+   "caption": "Udaipur hills",
+   "sub": "Rajasthan",
+   "move": "left",
+   "date": "ANCIENT GEOLOGY",
+   "narration": "करोड़ों साल पहले ये हिमालय से भी ऊंचे हुआ करते थे। लेकिन वक्त के थपेड़ों और लगातार वेदरिंग ने इन्हें घिस-घिस कर छोटा कर दिया।",
+   "shots": [
+    {
+     "cue": "छोटा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/pushkar_india_hills_nature.jpg",
+     "caption": "Aravalli rocks",
+     "sub": "Pushkar",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/mt_abu.jpg",
+   "caption": "Mount Abu sunset",
+   "sub": "Rajasthan",
+   "move": "right",
+   "date": "ANCIENT GEOLOGY",
+   "narration": "आज सबसे ऊंची चोटी है गुरु शिखर—माउंट आबू में, करीब 1,722 मीटर ऊंची। पर इतने घिस जाने के बावजूद, इनका काम आज भी वही है।",
+   "shots": [
+    {
+     "cue": "1,722",
+     "type": "info",
+     "kind": "compare",
+     "title": "Elevation",
+     "items": [
+      {
+       "label": "Guru Shikhar",
+       "value": "1,722 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Everest",
+       "value": "8,848 m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "REGISTAN KO KAISE ROKTE HAIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/dunes_d_sert_du_thar.jpg",
+   "caption": "Sand dunes",
+   "sub": "Thar Desert",
+   "move": "left",
+   "date": "DESERT SHIELD",
+   "narration": "सवाल ये है कि ये पहाड़ रेगिस्तान को आगे बढ़ने से रोकते कैसे हैं? बात हवा और भूगोल की है। हवा के साथ उड़ने वाली रेत इन पहाड़ियों से टकराकर रुक जाती है।",
+   "shots": [
+    {
+     "cue": "रेत",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THAR TO DELHI"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/house_in_the_thar_jpg.jpg",
+   "caption": "Thar settlement",
+   "sub": "Desert fringe",
+   "move": "right",
+   "date": "DESERT SHIELD",
+   "narration": "अगर ये अवरोध न हो, तो राजस्थान की गर्म और शुष्क हवाएँ सीधे हरियाणा और दिल्ली के मैदानों पर कब्ज़ा कर लेंगी। ज़मीन बंजर हो जाएगी।",
+   "shots": [
+    {
+     "cue": "मैदानों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/delhi_aerial_photo_04_2016_i.jpg",
+     "caption": "NCR plains",
+     "sub": "Delhi",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/india_geographic_map.jpg",
+   "caption": "Geography map",
+   "sub": "India",
+   "move": "left",
+   "fit": "contain",
+   "date": "DESERT SHIELD",
+   "narration": "इतना ही नहीं, ये पहाड़ मानसून की हवाओं को भी दिशा देते हैं। इनकी वजह से उत्तर भारत में बारिश का संतुलन बना रहता है।",
+   "shots": [
+    {
+     "cue": "बारिश",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/chhath_puja_sandya_aragh_005.jpg",
+     "caption": "Rain ritual",
+     "sub": "Monsoon vibe",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CHHUPA HUA KHAZANA AUR ITIHAAS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/aravali_range_inside_rantham.jpg",
+   "caption": "Ancient rocks",
+   "sub": "Aravalli",
+   "move": "right",
+   "date": "4000 BCE - COPPER AG",
+   "narration": "लेकिन अरावली सिर्फ एक दीवार नहीं है। इसके भीतर हज़ारों साल पुराना इतिहास दबा है। यहाँ तांबे की खदानों में लोग ईसा पूर्व चौथी शताब्दी से काम कर रहे हैं!",
+   "shots": [
+    {
+     "cue": "तांबे",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/ranthambore_national_park_jp.jpg",
+     "caption": "Mineral rocks",
+     "sub": "Ranthambore",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/asokan_pillar_jpg.jpg",
+   "caption": "Ancient site",
+   "sub": "Haryana",
+   "move": "left",
+   "fit": "contain",
+   "date": "4000 BCE - COPPER AG",
+   "narration": "सिंधु घाटी सभ्यता के लोग अपनी धातुओं के लिए इन्हीं पहाड़ियों पर निर्भर थे। तोशम की पहाड़ियों में आज भी प्राचीन भट्टियों के अवशेष मिलते हैं।",
+   "shots": [
+    {
+     "cue": "तोशम",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TOSHAM & COPPER"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/charging_leopard_001_jpg.jpg",
+   "caption": "Leopard wildlife",
+   "sub": "Aravalli corridor",
+   "move": "right",
+   "fit": "contain",
+   "date": "4000 BCE - COPPER AG",
+   "narration": "और तो और, ये पहाड़ तेंदुओं, लकड़बग्घों और सैकड़ों प्रजातियों का घर भी हैं। सरिस्का से लेकर दिल्ली की रिज तक एक पूरा वाइल्डलाइफ कॉरिडोर फैला है।",
+   "shots": [
+    {
+     "cue": "तेंदुओं",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/water_body_within_the_sarisk.jpg",
+     "caption": "Water hole",
+     "sub": "Sariska",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AAJ KA KHATRA AUR UMEED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/ecoregion_im1304.jpg",
+   "caption": "Ecoregion map",
+   "sub": "Thar & Aravalli",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "2024-2026 CRISIS",
+   "narration": "पर आज इस ढाल पर खुद बहुत बड़ा खतरा मंडरा रहा है। अवैध खनन ने कई पहाड़ियों को पूरी तरह नक्शे से मिटا दिया है। बकरिजा जैसी पहाड़ी गायब हो चुकी है!",
+   "shots": [
+    {
+     "cue": "खनन",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MINING THREAT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/earth_day_flag.jpg",
+   "caption": "Environment flag",
+   "sub": "Green initiative",
+   "move": "right",
+   "date": "2024-2026 CRISIS",
+   "narration": "सुप्रीम कोर्ट और कमेटियाँ लगातार इनकी परिभाषा तय करने में जुटी हैं। लेकिन समाधान क्या है? सरकार अब 'द ग्रेट ग्रीन वॉल ऑफ अरावली' प्रोजेक्ट पर काम कर रही है।",
+   "shots": [
+    {
+     "cue": "प्रोजेक्ट",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/prosopis_cineraria_khejri.jpg",
+     "caption": "Native plantation",
+     "sub": "Khejri tree",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/johad_jpg.jpg",
+   "caption": "Johad water body",
+   "sub": "Restoration",
+   "move": "left",
+   "date": "2024-2026 CRISIS",
+   "narration": "गुजरात से दिल्ली तक 1,600 किलोमीटर लंबी हरी पट्टी बनाने की योजना है। 1.35 अरब नए पेड़ लगाने का लक्ष्य है। ताकि हमारी ये पुरानी ढाल बची रहे।",
+   "shots": [
+    {
+     "cue": "1,600",
+     "type": "info",
+     "kind": "bars",
+     "title": "Green Wall Plan",
+     "sub": "Parameters",
+     "items": [
+      {
+       "label": "Length (km)",
+       "value": 1600.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Trees (Billion)",
+       "value": 1.35,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/delhi_red_fort.jpg",
+   "caption": "Red Fort Delhi",
+   "sub": "Capital",
+   "move": "right",
+   "date": "2024-2026 CRISIS",
+   "narration": "सोचिए... अगर ये पहाड़ नहीं होते, तो क्या हमारी राजधानी में ज़िन्दगी वैसी होती जैसी आज है? नीचे कॉमेंट्स में बताइए। मैं हूँ मीरा, यह था Polo Hindi—सब्सक्राइब कीजिए, और मिलते हैं अगली मिस्ट्री में!",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/connaught_place_new_delhi.jpg",
+     "caption": "City view",
+     "sub": "New Delhi",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NADIYAN JO KHO GAYI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/sarasvati_river.jpg",
+   "caption": "Dried river course",
+   "sub": "Ancient channel",
+   "move": "left",
+   "fit": "contain",
+   "date": "PALEOCANNEL MYSTERY",
+   "narration": "बात सिर्फ रेगिस्तान और हवा की नहीं है। अरावली की एक और बड़ी कहानी है—यहाँ की सूखी हुई नदियाँ। साहिबी नदी को ही देख लीजिए।",
+   "shots": [
+    {
+     "cue": "नदियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/digambar_jain_lal_mandir_cha.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/india_geographic_map.jpg",
+   "caption": "River networks",
+   "sub": "Northern plains",
+   "move": "right",
+   "fit": "contain",
+   "date": "PALEOCANNEL MYSTERY",
+   "narration": "ये नदी राजस्थान के सीकर से निकलती है, हरियाणा से बहती है और दिल्ली में नजफगढ़ नाउन बन जाती है। कभी यहाँ पानी बहता था।",
+   "shots": [
+    {
+     "cue": "दिल्ली",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/conmarrjs.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/dunes_d_sert_du_thar.jpg",
+   "caption": "Dry riverbed",
+   "sub": "Haryana border",
+   "move": "left",
+   "date": "PALEOCANNEL MYSTERY",
+   "narration": "कृष्णावती नदी भी यहीं से निकलती थी। आज इसका ज्यादातर हिस्सा हरियाणा के महेंद्रगढ़ में पहुँचते-पहुँचते रेत में गायब हो जाता है।",
+   "shots": [
+    {
+     "cue": "गायब",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/the_town_and_pass_of_bundi_r.jpg",
+     "caption": "",
+     "sub": "",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DELHI KI ASLI RAKSHA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/dry_fruits_being_sold_at_kha.jpg",
+   "caption": "Delhi skyline",
+   "move": "in",
+   "sub": "Capital city",
+   "date": "THE FINAL SHIELD",
+   "narration": "तो असली सवाल क्या है? क्या वाकई ये पहाड़ दिल्ली को रेगिस्तान बनने से बचाते हैं? जवाब है—हाँ, बिल्कुल।",
+   "shots": [
+    {
+     "cue": "जवाब",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/anglo_arabic_school_s_hostel.jpg",
+     "caption": "",
+     "sub": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/thar_desert_rajasthan_india.jpg",
+   "caption": "Dust storm approaching",
+   "sub": "Desert wind",
+   "move": "left",
+   "date": "THE FINAL SHIELD",
+   "narration": "अगर ये पहाड़ न हों, तो थार की धूल भरी आँधियाँ बिना किसी रुकावट के सीधे राजधानी के आसमान पर छा जाएँगी। खेती खत्म हो जाएगी।",
+   "shots": [
+    {
+     "cue": "आँधियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/delhi_metro_and_cng_buses_in.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/delhimetrobluelinebombardier.jpg",
+   "caption": "Rocky outcrop",
+   "move": "in",
+   "sub": "Ancient stone",
+   "date": "THE FINAL SHIELD",
+   "narration": "ये पुरानी चट्टानें सिर्फ ज़मीन का टुकड़ा नहीं हैं। ये उत्तर भारत के जीवन की सबसे खामोश और मजबूत ढाल हैं।",
+   "shots": [
+    {
+     "cue": "चट्टानें",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/arbuda_mountains_jpg.jpg",
+     "caption": "",
+     "sub": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1383/delhi_red_fort.jpg",
+   "caption": "Red Fort",
+   "sub": "Old Delhi",
+   "move": "left",
+   "date": "THE FINAL SHIELD",
+   "narration": "क्या आपको लगता है कि हम इन पहाड़ों को बचाने के लिए काफी कुछ कर रहे हैं? नीचे कॉमेंट्स में लिखिए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "नीचे",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1383/camel_rides_in_jaisalmer_tha.jpg",
+     "caption": "",
+     "sub": "",
+     "move": "out"
+    }
+   ]
+  }
+ ]
+}
