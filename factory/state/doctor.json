@@ -793,10 +793,10 @@
  },
  {
   "run": "51836607478",
-  "date": "2026-12-25 20:01",
+  "date": "2026-12-25 20:02",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload step failed due to a temporary network timeout or API glitch, which caused the subsequent archive script to fail as well.",
+  "summary": "The YouTube upload or Google Drive archiving step encountered a temporary network timeout or API glitch during execution. Re-running the workflow should complete successfully.",
   "action": "re-ran the factory once"
  }
 ]
