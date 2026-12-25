@@ -1,13 +1,5 @@
 [
  {
-  "run": "51567620662",
-  "date": "2026-12-24 11:10",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The Wikimedia search API was overloaded and the free AI models returned malformed data or were unavailable, causing the script to fall short of the required word count after four attempts.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51571767007",
   "date": "2026-12-24 11:36",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The LLM failed to return a valid or novel topic, discarding the suggested topic because it duplicated a recent video's subject, causing the topic finder to exit without a selection.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51798234042",
+  "date": "2026-12-25 14:28",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step or subsequent drive archiving encountered a temporary network or API rate fluctuation that caused the process to exit with a non-zero status code. Retrying the workflow run should succeed once the transient infrastructure issue clears.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
