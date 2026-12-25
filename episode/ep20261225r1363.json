@@ -1,0 +1,487 @@
+{
+ "title": "Why Is This Japanese Island OVERRUN by Thousands of Rabbits?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/okunojima_rabbit_jpg.jpg",
+   "caption": "Rabbits on Okunoshima",
+   "sub": "Japan",
+   "move": "in",
+   "date": "1970S",
+   "narration": "Thousands of soft, friendly rabbits chase tourists across a quiet island in Japan. But beneath their feet lie the crumbling concrete ruins of a deadly wartime secret. I'm Maya, welcome to Polo—and this story gets stranger the deeper you look.",
+   "shots": [
+    {
+     "cue": "rabbits",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SETO INLAND SEA"
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261225r1363/ookunozima.jpg",
+     "caption": "Okunoshima island view",
+     "sub": "Seto Inland Sea",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/tadanoumi_ferry_terminal_201.jpg",
+   "caption": "Ferry terminal to island",
+   "sub": "Tadanoumi",
+   "move": "right",
+   "date": "1970S",
+   "narration": "This place is called Ōkunoshima. In 2024, nearly 200,000 people visited Ōkunoshima, and the island is accessible by ferry from Tadanoumi and Ōmishima. But how did thousands of rabbits end up running a former military zone?",
+   "shots": [
+    {
+     "cue": "ferry",
+     "type": "image",
+     "src": "images/ep20261225r1363/port_of_tadanoumi_jpg.jpg",
+     "caption": "Port of Tadanoumi",
+     "sub": "Japan",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ERASED FROM MAPS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SETO INLAND SEA",
+   "date": "1925",
+   "narration": "Before the rabbits, the island was home to a few fishing families and ten military forts. Then, in 1925, the Imperial Japanese Army decided to build something entirely different. They needed complete isolation.",
+   "shots": [
+    {
+     "cue": "forts",
+     "type": "image",
+     "src": "images/ep20261225r1363/okunoshima_2_jpg.jpg",
+     "caption": "Island from Kurotaki-yama",
+     "sub": "Japan",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/1942_japanese_map_of_the_wor.jpg",
+   "caption": "Wartime Japanese map",
+   "sub": "1942",
+   "move": "right",
+   "date": "1925",
+   "narration": "Workers built a massive chemical weapons plant between 1927 and 1929. The military went to extreme lengths to keep it hidden. They even removed records of the island from official maps.",
+   "shots": [
+    {
+     "cue": "hidden",
+     "type": "image",
+     "src": "images/ep20261225r1363/okunoshima_power_plant_site.jpg",
+     "caption": "Power plant ruins",
+     "sub": "Okunoshima",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE POISON GAS FACTORY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/155mmmustardgasshells.jpg",
+   "caption": "Mustard gas shells",
+   "sub": "Archive",
+   "move": "left",
+   "date": "1939",
+   "narration": "What was happening inside those heavily guarded walls? The facility produced over six kilotons of mustard gas and tear gas for chemical warfare during the Second Sino-Japanese War.",
+   "shots": [
+    {
+     "cue": "gas",
+     "type": "image",
+     "src": "images/ep20261225r1363/john_singer_sargent_gassed_1.jpg",
+     "caption": "Gassed painting by Sargent",
+     "sub": "WWI era",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/1934.jpg",
+   "caption": "1934 military exercise gas drill",
+   "sub": "Taiwan",
+   "move": "right",
+   "date": "1939",
+   "narration": "Local residents were never told what the factory was manufacturing. Working conditions were brutal, and inadequate safety equipment left many workers suffering from severe toxic exposure.",
+   "shots": [
+    {
+     "cue": "workers",
+     "type": "image",
+     "src": "images/ep20261225r1363/okunoshima_poison_gas_museum.jpg",
+     "caption": "Poison Gas Museum",
+     "sub": "Okunoshima",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE END OF THE WAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/surrender_of_japan_uss_misso.jpg",
+   "caption": "Surrender of Japan",
+   "sub": "1945",
+   "move": "left",
+   "date": "1945",
+   "narration": "When World War II ended, the factory was demolished. Documents were burned, and Allied Occupation Forces disposed of the remaining gas by dumping, burning, or burying it.",
+   "shots": [
+    {
+     "cue": "demolished",
+     "type": "image",
+     "src": "images/ep20261225r1363/jacads_prior_to_demolition.jpg",
+     "caption": "Facility prior to demolition",
+     "sub": "Archive",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TAKEHARA",
+   "date": "1945",
+   "narration": "People were ordered to keep silent about the project. Decades passed before victims received government aid. The true history of what happened here did not become public knowledge until the 1980s.",
+   "shots": [
+    {
+     "cue": "public",
+     "type": "image",
+     "src": "images/ep20261225r1363/okunoshima_poison_gas_museum.jpg",
+     "caption": "Museum interior",
+     "sub": "Japan",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RETURN OF LIFE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/sakiko_found_the_tracks_of_a.jpg",
+   "caption": "Tracks in snow",
+   "sub": "Japan",
+   "move": "left",
+   "date": "1970S",
+   "narration": "So where did the current rabbit population come from? In the early 1970s, a local elementary school released a small number of rabbits onto the island, hoping to revive it.",
+   "shots": [
+    {
+     "cue": "rabbits",
+     "type": "image",
+     "src": "images/ep20261225r1363/harlequin_rabbit.jpg",
+     "caption": "Harlequin rabbit variety",
+     "sub": "Japan",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/okunojima_rabbit_jpg.jpg",
+   "caption": "Rabbits on Okunoshima",
+   "sub": "Japan",
+   "move": "right",
+   "date": "1970S",
+   "narration": "With no natural predators on the island and hunting strictly forbidden, the rabbits multiplied rapidly. Dogs and cats are banned, allowing the population to grow into the thousands.",
+   "shots": [
+    {
+     "cue": "thousands",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "USAGI SHIMA"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A WARNING FOR THE FUTURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/uschemicalweaponsstockpiles0.jpg",
+   "caption": "Poison Gas Museum exterior",
+   "move": "in",
+   "sub": "Japan",
+   "date": "2025",
+   "narration": "Today, rusted ruins of the poison gas factory still stand across the island, though entry is prohibited because it is too dangerous. The Poison Gas Museum remains open as a warning of the past.",
+   "shots": [
+    {
+     "cue": "museum",
+     "type": "image",
+     "src": "images/ep20261225r1363/okunoshima_power_plant_site.jpg",
+     "caption": "Old power plant",
+     "sub": "Japan",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/englische_gasbomben.jpg",
+   "caption": "Rabbit feeding",
+   "move": "in",
+   "sub": "Okunoshima",
+   "date": "2025",
+   "narration": "As the museum curator noted, the goal is to show visitors both the victim and aggressor sides of war so the world remembers the importance of peace. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "peace",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ŌKUNOSHIMA"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SECRETS OF THE LAB",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/harlequin_rabbit.jpg",
+   "caption": "Harlequin rabbit variety",
+   "sub": "Archive",
+   "move": "left",
+   "fit": "contain",
+   "date": "1930S",
+   "narration": "What actually happened to the animals inside the wartime military zone? Long before the tourist ferries arrived, about 200 rabbits were brought to the island for a grim purpose.",
+   "shots": [
+    {
+     "cue": "purpose",
+     "type": "image",
+     "src": "images/ep20261225r1363/155mmmustardgasshells.jpg",
+     "caption": "Mustard gas shells",
+     "sub": "Archive",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/englische_gasbomben.jpg",
+   "caption": "WWI gas bomb",
+   "sub": "Archive",
+   "move": "right",
+   "date": "1930S",
+   "narration": "Scientists used these test subjects to check the killing power of chemical weapons. They even tested gases meant for balloon bombs targeting the United States. But those lab rabbits did not survive the war.",
+   "shots": [
+    {
+     "cue": "survive",
+     "type": "image",
+     "src": "images/ep20261225r1363/jacads_prior_to_demolition.jpg",
+     "caption": "Facility prior to demolition",
+     "sub": "Archive",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/view_in_front_of_tadanoumi_f.jpg",
+   "caption": "Power plant ruins",
+   "move": "in",
+   "sub": "Okunoshima",
+   "date": "1930S",
+   "narration": "When the factory was finally demolished, the original test animals were euthanized or killed. Geneticists note that any link between those wartime subjects and today's fluffy population is extremely low.",
+   "shots": [
+    {
+     "cue": "low",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SETO INLAND SEA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/view_on_west_side_of_tadanou.jpg",
+   "caption": "Rabbits on Okunoshima",
+   "move": "in",
+   "sub": "Japan",
+   "date": "1930S",
+   "narration": "Instead, the thriving colonies we see today descend entirely from those school releases decades later. But keeping thousands of wild animals fed on a tiny island takes a surprising amount of human effort. How do they survive now?",
+   "shots": [
+    {
+     "cue": "now",
+     "type": "image",
+     "src": "images/ep20261225r1363/tadanoumi_ferry_terminal_201.jpg",
+     "caption": "Ferry terminal",
+     "sub": "Tadanoumi",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIFE ON USAGI SHIMA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/sakiko_found_the_tracks_of_a.jpg",
+   "caption": "Tracks in snow",
+   "sub": "Japan",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Today, the rabbits of Ōkunoshima face no natural predators on their island home. Dogs and cats are strictly banned by local authorities to protect the fragile ecosystem.",
+   "shots": [
+    {
+     "cue": "ecosystem",
+     "type": "image",
+     "src": "images/ep20261225r1363/okunoshima_2_jpg.jpg",
+     "caption": "Island view",
+     "sub": "Seto Inland Sea",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/port_of_tadanoumi_jpg.jpg",
+   "caption": "Port of Tadanoumi",
+   "sub": "Japan",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "Tourism keeps the population well-fed. In 2024, nearly 200,000 people visited Ōkunoshima, and the island is accessible by ferry from Tadanoumi and Ōmishima.",
+   "shots": [
+    {
+     "cue": "island",
+     "type": "image",
+     "src": "images/ep20261225r1363/view_in_front_of_tadanoumi_f.jpg",
+     "caption": "Ferry terminal area",
+     "sub": "Tadanoumi",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/mount_kurotakiyama_and_tadan.jpg",
+   "caption": "Poison Gas Museum",
+   "move": "in",
+   "sub": "Japan",
+   "date": "PRESENT DAY",
+   "narration": "So how did a hidden chemical weapons factory transform into a peaceful tourist paradise? Through a deliberate effort to turn a dark military secret into a living lesson about peace.",
+   "shots": [
+    {
+     "cue": "peace",
+     "type": "image",
+     "src": "images/ep20261225r1363/mount_kurotakiyama_from_pier.jpg",
+     "caption": "Mountain view",
+     "move": "in",
+     "sub": "Japan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1363/ookunozima.jpg",
+   "caption": "Okunoshima island",
+   "sub": "Japan",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "Would you visit an island with this dark history just to feed the animals? Let us know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "USAGI SHIMA"
+    }
+   ]
+  }
+ ]
+}

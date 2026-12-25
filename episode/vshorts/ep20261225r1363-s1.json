@@ -1,0 +1,43 @@
+{
+ "title": "THE SECRET ISLAND / ERASED FROM MAPS",
+ "shortTitle": [
+  "THE SECRET ISLAND",
+  "ERASED FROM MAPS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1363/1942_japanese_map_of_the_wor.jpg",
+   "caption": "Wartime map",
+   "sub": "1942",
+   "move": "in",
+   "narration": "During World War II, the Japanese military erased Ōkunoshima from official maps to hide a top-secret facility.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1363/155mmmustardgasshells.jpg",
+   "caption": "Mustard gas shells",
+   "sub": "Archive",
+   "move": "left",
+   "narration": "Workers inside the guarded walls manufactured over six kilotons of deadly poison gas.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1363/okunoshima_power_plant_site.jpg",
+   "caption": "Ruins",
+   "sub": "Japan",
+   "move": "out",
+   "narration": "Today, the dangerous ruins still stand alongside thousands of friendly rabbits.",
+   "shots": []
+  }
+ ]
+}

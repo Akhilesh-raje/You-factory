@@ -1,0 +1,51 @@
+{
+ "title": "POISON GAS MUSEUM / A WARNING OF WAR",
+ "shortTitle": [
+  "POISON GAS MUSEUM",
+  "A WARNING OF WAR"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1363/okunoshima_poison_gas_museum.jpg",
+   "caption": "Museum entrance",
+   "sub": "Japan",
+   "move": "in",
+   "narration": "Opened in 1988, the Poison Gas Museum alerts people to the dreadful truths of chemical weapons.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1363/john_singer_sargent_gassed_1.jpg",
+   "caption": "Gassed painting",
+   "sub": "Archive",
+   "move": "left",
+   "old": true,
+   "narration": "The museum exhibits artifacts donated by the families of workers who suffered harsh conditions.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "TAKEHARA",
+   "narration": "Exhibits teach visitors that Japan was both a victim and aggressor, emphasizing peace.",
+   "shots": [],
+   "bg": "images/ep20261225r1363/john_singer_sargent_gassed_1.jpg"
+  }
+ ]
+}

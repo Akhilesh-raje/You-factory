@@ -1,0 +1,50 @@
+{
+ "title": "6 KILOTONS OF GAS / A WARTIME FACTORY",
+ "shortTitle": [
+  "6 KILOTONS OF GAS",
+  "A WARTIME FACTORY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1363/okunoshima_power_plant_site.jpg",
+   "caption": "Power plant ruins",
+   "sub": "Japan",
+   "move": "in",
+   "narration": "A hidden chemical plant on Ōkunoshima produced massive amounts of mustard gas and tear gas.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1363/okunoshima_poison_gas_museum.jpg",
+   "caption": "Poison Gas Museum",
+   "sub": "Japan",
+   "move": "left",
+   "narration": "Workers had inadequate safety equipment, and many suffered severe toxic exposure illnesses.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SETO INLAND SEA",
+   "narration": "The true manufacturing history did not become public knowledge until the 1980s.",
+   "shots": [],
+   "bg": "images/ep20261225r1363/john_singer_sargent_gassed_1.jpg"
+  }
+ ]
+}
