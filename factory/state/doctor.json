@@ -1,13 +1,5 @@
 [
  {
-  "run": "51571983463",
-  "date": "2026-12-24 11:44",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The workflow exhausted the daily free usage limits for both Gemini and OpenRouter after multiple attempts to generate the script failed due to malformed AI responses and quality gate rejections.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51576754366",
   "date": "2026-12-24 12:10",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "quota",
   "summary": "The automated run failed because all available free LLM models and fallback providers hit their daily rate limits (HTTP 429) or returned JSON parsing errors during script execution.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51805569397",
+  "date": "2026-12-25 15:40",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated factory exceeded the daily free quota limits on both Gemini and OpenRouter LLMs during several retries while trying to write the episode.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
