@@ -1,13 +1,5 @@
 [
  {
-  "run": "51616260491",
-  "date": "2026-12-24 15:50",
-  "step": "7 Archive to Google Drive (one folder per video) and prune",
-  "kind": "transient",
-  "summary": "The Google Drive API archive and prune script experienced a temporary network timeout or connection glitch while uploading the episode assets.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51618580428",
   "date": "2026-12-24 16:04",
   "step": "7 Archive to Google Drive (one folder per video) and prune",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "transient",
   "summary": "The upload step or archive script encountered a temporary network glitch or API timeout while connecting to Google Services, which should succeed upon a manual retry.",
+  "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51833541536",
+  "date": "2026-12-25 19:28",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload or Google Drive archiving step experienced a temporary network timeout or intermittent API connection drop, which usually succeeds on a retry.",
   "action": "already a retry - waiting for the next scheduled run"
  }
 ]
