@@ -1,13 +1,5 @@
 [
  {
-  "run": "51489713013",
-  "date": "2026-12-24 02:35",
-  "step": "6 Upload to YouTube",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue"
- },
- {
   "run": "51490505173",
   "date": "2026-12-24 02:50",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "bug",
   "summary": "The episode-writing script failed after four attempts because its Shorts section came back empty every time, and the script treats an empty Shorts list as a hard stop instead of retrying or falling back. One attempt also crashed on a missing 'scenes' field, showing the code doesn't handle incomplete AI responses.",
   "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/389 - auto-merged and re-ran"
+ },
+ {
+  "run": "51706690652",
+  "date": "2026-12-25 03:24",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
  }
 ]
