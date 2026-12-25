@@ -1,0 +1,962 @@
+{
+ "title": "Daman Ke Is Hunar Mein Chhupe Hain Sadiyon Ke Raaz?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DAMAN COASTLINE",
+   "date": "20TH CENTURY",
+   "narration": "यहाँ सिर्फ 112 square kilometres का इलाका है... लेकिन इसकी कहानी किसी महाकाव्य से कम नहीं है। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—जहाँ हर एक सवाल के पीछे छुपा होता है एक हैरान कर देने वाला सच। सोचिए ज़रा, एक ऐसा समुद्री किनारा जो सदियों तक दुनिया के नक्शे पर सबसे अनोखे व्यापार का केंद्र रहा।",
+   "shots": [
+    {
+     "cue": "इलाका",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/emblem_of_goa_daman_and_diu.jpg",
+     "caption": "Emblem of Goa Daman Diu",
+     "sub": "Historical territory",
+     "move": "left"
+    },
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/shetland_ponies_ca_1900.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/woven_bamboo.jpg",
+   "caption": "Woven Bamboo Basket",
+   "sub": "Traditional Craft",
+   "move": "right",
+   "date": "20TH CENTURY",
+   "narration": "हम बात कर रहे हैं Daman और Diu की। ये भारत का सबसे छोटा mainland इलाका था, जो Arabian Sea के पानी से घिरा है। लेकिन क्या आप जानते हैं कि यहाँ की असली ताकत महलों में नहीं, बल्कि उन बारीक हाथों में थी जो बांस और रेशों से कमाल की चीजें बनाते थे?",
+   "shots": [
+    {
+     "cue": "daman",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DAMAN & DIU"
+    },
+    {
+     "cue": "ताकत",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/basketweavingproducts.jpg",
+     "caption": "Handmade basketry products",
+     "sub": "Market display",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "450 SAAL KA SAMUNDARI SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/portugal_imp_rio_total.jpg",
+   "caption": "Portuguese Empire Map",
+   "sub": "Historical archive",
+   "move": "out",
+   "old": true,
+   "date": "16TH CENTURY",
+   "narration": "बात ये है कि इस तटीय इलाके ने वो सब देखा जो इतिहास की किताबों में अक्सर छुप जाता है। For over 450 years, Daman और Diu पर पुर्तगालियों का कब्जा रहा। सोचिए, जब यूरोपियन जहाज़ इस नीले पानी में उतरते थे, तो यहाँ के स्थानीय कारीगर क्या कर रहे थे?",
+   "shots": [
+    {
+     "cue": "इलाके",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "Portugal",
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PORTUGUESE INDIA",
+     "era": 1530,
+     "realm": "Ottoman Empire",
+     "date": "1530 CE"
+    },
+    {
+     "cue": "पुर्तगालियों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/letter_from_viceroy_of_portu.jpg",
+     "caption": "Letter from Viceroy",
+     "sub": "Colonial archive",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/basket_making_in_hainan_02_j.jpg",
+   "caption": "Traditional basket making",
+   "sub": "Archive",
+   "move": "left",
+   "fit": "contain",
+   "date": "16TH CENTURY",
+   "narration": "वे समंदर की लहरों के बीच बांस और पौधों से ऐसी टोकरियाँ और अन्य सामान बुन रहे थे जो हर ज़रूरत को पूरा करते थे। लेकिन फिर 19 December 1961 का वो दिन आया... जब Operation Vijay के ज़रिए ये इलाके भारत का हिस्सा बने।",
+   "shots": [
+    {
+     "cue": "टोकरियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/a_lady_weaving_a_basket.jpg",
+     "caption": "Lady weaving a basket",
+     "sub": "Traditional craft",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "december",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OPERATION VIJAY 1961",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BANS KI BUNIYAAD AUR USKA HUNAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/seascarf.jpg",
+   "caption": "Bamboo yarn scarf",
+   "sub": "Modern textile",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "अब ज़रा bamboo craft की इस अनोखी दुनिया को देखिए। Bamboo दुनिया का सबसे तेज़ उगने वाला woody plant है। एक जापानी प्रजाति तो एक दिन में 1 metre से ज़्यादा बढ़ जाती है! बिना किसी रासायनिक खाद के, ये पौधे ज़मीन को मजबूती देते हैं और मिट्टी का कटाव रोकते हैं.",
+   "shots": [
+    {
+     "cue": "wood",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/bamboo_flower_maker_at_her_s.jpg",
+     "caption": "Bamboo artisan at work",
+     "sub": "Temple festival craft",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "मिट्टी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/handmade_basket_kudzu.jpg",
+     "caption": "Kudzu basket",
+     "sub": "Appalachian style",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/recycling_clothing_icon.jpg",
+   "caption": "Textile recycling icon",
+   "sub": "Modern standards",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "लेकिन असली सवाल ये है कि जब आधुनिक दुनिया में फैक्ट्रियों ने प्लास्टिक और रेयॉन का चलन बढ़ा दिया, तब तटीय कारीगरों ने अपने इस प्राचीन हुनर को कैसे बचा कर रखा? जवाब छिपा है उनकी पीढ़ी-दर-पीढ़ी चलने वाली कला में।",
+   "shots": [
+    {
+     "cue": "फैक्ट्रियों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/sm_med_and_large_hilera_dsm.jpg",
+     "caption": "Industrial products display",
+     "sub": "Modern market",
+     "move": "in"
+    },
+    {
+     "cue": "कला",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/lucy_telles_basket.jpg",
+     "caption": "Miwok-Mono Paiute Basket",
+     "sub": "Yosemite Valley",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SADIYON KE BADLAAV AUR NAYE RAASTE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DAMAN LITERACY RATE 87%",
+   "era": 1945,
+   "realm": "India",
+   "date": "2019",
+   "narration": "वक्त बदला, और प्रशासन भी। 2011 की जनगणना के मुताबिक दमन और दीव में साक्षरता दर लगभग 87 percent थी—जो देश के औसत से काफी ऊपर है। लेकिन तरक्की की इस दौड़ में जमीन और संस्कृति को बचाना आसान नहीं था।",
+   "shots": [
+    {
+     "cue": "साक्षरता",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/beautifully_decorated_office.jpg",
+     "caption": "18th century style office",
+     "sub": "Historical display",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "संस्कृति",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/india_streetcraft.jpg",
+     "caption": "Indian street craft",
+     "sub": "Traditional market",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TERRITORY MERGER 2019",
+   "era": 1945,
+   "realm": "India",
+   "date": "2019",
+   "narration": "November 2019 में जब ज़मीन के विवाद को लेकर दमन में कड़े कदम उठाए गए और protest हुए, तो स्थानीय लोगों के सामने अपनी पहचान बचाने का सवाल फिर खड़ा हो गया। December 2019 में दमन और दीव को दादरा और नगर हवेली के साथ मिलाकर एक नया union territory बना दिया गया।",
+   "shots": [
+    {
+     "cue": "protest",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/ice_gola_machine.jpg",
+     "caption": "Goa Chitra Museum artifact",
+     "sub": "Regional history",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "territory",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DADRA & NAGAR HAVELI",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AAKHIRI SAWAAL AUR HAMARI VIRASAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/bending_vines_for_basket_con.jpg",
+   "caption": "Bending vines for construction",
+   "sub": "Traditional technique",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "तो क्या दमन का यह प्राचीन बांस शिल्प इन बड़े बदलावों के बीच टिक पाएगा? इतिहास गवाह है कि जब तक लोग अपनी जड़ों से जुड़े हैं, कोई भी बदलाव इस हुनर को मिटा नहीं सकता।",
+   "shots": [
+    {
+     "cue": "बांस",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/seri_olla_basket_1_jpg.jpg",
+     "caption": "Seri olla style basket",
+     "sub": "Indigenous craft",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "हुनर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/native_american_basketweaver.jpg",
+     "caption": "Native American basketweavers",
+     "sub": "Historical photo",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI COASTAL STORIES",
+   "era": 1945,
+   "realm": "India",
+   "date": "TODAY",
+   "narration": "नीचे comments में लिखकर बताइए—आपके इलाके का कौन सा पारंपरिक हुनर आज भी ज़िंदा है? मैं हूँ मीरा, यह था Polo Hindi—हर दिन एक नई कहानी देखने के लिए subscribe करें, और मिलते हैं अगली यात्रा में।",
+   "shots": [
+    {
+     "cue": "ज़िंदा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/woven_baskets_and_nargillah.jpg",
+     "caption": "Woven palm and rush baskets",
+     "sub": "Traditional market",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "subscribe",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/emblem_of_goa_daman_and_diu.jpg",
+     "caption": "Emblem of territory",
+     "sub": "Sign off",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BANS SE BANE KAPDE KA SACH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/seascarf.jpg",
+   "caption": "Bamboo yarn scarf",
+   "sub": "Modern textile",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "लेकिन रुकिए... असली कहानी तो बांस के रेशों और आधुनिक कपड़ों की दुनिया के बीच छिपी है। बाज़ार में मिलने वाले बांस के कपड़ों के बारे में एक ऐसा सच है जो हर कोई नहीं जानता।",
+   "shots": [
+    {
+     "cue": "दुनिया",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/sm_med_and_large_hilera_dsm.jpg",
+     "caption": "Industrial products display",
+     "sub": "Modern market",
+     "move": "right"
+    },
+    {
+     "cue": "सच",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/recycling_clothing_icon.jpg",
+     "caption": "Textile recycling icon",
+     "sub": "Modern standards",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/bamboo_flower_maker_at_her_s.jpg",
+   "caption": "Bamboo artisan at work",
+   "sub": "Temple festival craft",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "क्या आप जानते हैं कि बाज़ार में जो कपड़े bamboo textile कहकर बेचे जाते हैं, वे असल में direct bamboo fiber से नहीं बनते? जी हाँ, ज़्यादातर मामलों में वे viscose rayon होते हैं।",
+   "shots": [
+    {
+     "cue": "बाज़ार",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/basketweavingproducts.jpg",
+     "caption": "Handmade basketry products",
+     "sub": "Market display",
+     "move": "out"
+    },
+    {
+     "cue": "rayon",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/handmade_basket_kudzu.jpg",
+     "caption": "Kudzu basket",
+     "sub": "Appalachian style",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/basket_making_in_hainan_02_j.jpg",
+   "caption": "Traditional basket making",
+   "sub": "Archive",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "इस प्रक्रिया में बांस के टुकड़ों को wood pulp की तरह chemical process से गुज़ारा जाता है। परिणाम यह होता है कि अंतिम उत्पाद cellulose ही रहता है, जो किसी भी अन्य पेड़ से बने rayon जैसा ही होता है।",
+   "shots": [
+    {
+     "cue": "गुज़ारा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/a_lady_weaving_a_basket.jpg",
+     "caption": "Lady weaving a basket",
+     "sub": "Traditional craft",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "cellulose",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/seri_olla_basket_1_jpg.jpg",
+     "caption": "Seri olla style basket",
+     "sub": "Indigenous craft",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL TRADE RULES",
+   "era": 1945,
+   "realm": "India",
+   "date": "MODERN ERA",
+   "narration": "फेडरल ट्रेड कमीशन जैसी संस्थाओं ने इन भ्रामक विज्ञापनों पर बड़ी कार्रवाई भी की है। Amazon, Walmart और Macy's जैसे बड़े रिटेलर्स पर मुकदमे चलाए गए ताकि खरीदारों को सही जानकारी मिल सके।",
+   "shots": [
+    {
+     "cue": "संस्थाओं",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/beautifully_decorated_office.jpg",
+     "caption": "18th century style office",
+     "sub": "Historical display",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "रिटेलर्स",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/india_streetcraft.jpg",
+     "caption": "Indian street craft",
+     "sub": "Traditional market",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/woven_bamboo.jpg",
+   "caption": "Woven Bamboo Basket",
+   "sub": "Traditional Craft",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "लेकिन जहाँ दुनिया रासायनिक तरीकों में उलझी है, वहीं भारत के दमन जैसे तटीय इलाकों में पारंपरिक कारीगर आज भी हाथों से बुनाई का असली हुनर जीवित रखे हुए हैं।",
+   "shots": [
+    {
+     "cue": "दुनिया",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/native_american_basketweaver.jpg",
+     "caption": "Native American basketweavers",
+     "sub": "Historical photo",
+     "move": "right"
+    },
+    {
+     "cue": "कारीगर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/lucy_telles_basket.jpg",
+     "caption": "Miwok-Mono Paiute Basket",
+     "sub": "Yosemite Valley",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DAMAN KA ASLI SILP AUR SAWAAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/bending_vines_for_basket_con.jpg",
+   "caption": "Bending vines for construction",
+   "sub": "Traditional technique",
+   "move": "left",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "तो क्या बांस की यह प्राचीन कला केवल एक पुरानी याद बनकर रह जाएगी? ज़रा सोचिए, जब एक तरफ मशीनें और फैक्ट्रियां सब कुछ तेजी से बदल रही हैं, तब हाथों की कला का क्या महत्व बचता है?",
+   "shots": [
+    {
+     "cue": "कला",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/woman_weaving_baskets_near_l.jpg",
+     "caption": "Handmade basketry products",
+     "move": "in",
+     "sub": "Market display"
+    },
+    {
+     "cue": "मशीनें",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/suikoden.jpg",
+     "caption": "Industrial products display",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Modern market"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DAMAN COASTAL HERITAGE",
+   "era": 1945,
+   "realm": "India",
+   "date": "TODAY",
+   "narration": "दमन और दीव का इतिहास सिर्फ लड़ाइयों और समझौतों का नहीं है। यह उन अनगिनत कारीगरों की कहानी है जिन्होंने समंदर की हवाओं के बीच अपनी मेहनत से हर चुनौती का सामना किया।",
+   "shots": [
+    {
+     "cue": "इतिहास",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/portugal_imp_rio_total.jpg",
+     "caption": "Portuguese Empire Map",
+     "sub": "Historical archive",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "कारीगरों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/girl_s_coiled_dowry_or_puber.jpg",
+     "caption": "Lady weaving a basket",
+     "move": "in",
+     "sub": "Traditional craft"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/milano_castello_sforzesco_bu.jpg",
+   "caption": "Seri olla style basket",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Indigenous craft",
+   "date": "TODAY",
+   "narration": "हर टोकरी और हर बुनी हुई पट्टी के पीछे प्रकृति के साथ जीने का एक गहरा विज्ञान छिपा है। यह विज्ञान हमें सिखाता है कि कैसे कम संसाधनों में भी टिकाऊ जीवन जिया जा सकता है।",
+   "shots": [
+    {
+     "cue": "जीने",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/ice_gola_machine.jpg",
+     "caption": "Woven bamboo",
+     "sub": "Craft",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "विज्ञान",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/woman_with_veena_crafts_muse.jpg",
+     "caption": "Bamboo artisan at work",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Temple festival craft"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/woven_baskets_and_nargillah.jpg",
+   "caption": "Woven palm and rush baskets",
+   "sub": "Traditional market",
+   "move": "out",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "आज हमने जाना कि कैसे एक छोटा सा तटीय इलाका अपनी पहचान और शिल्प को आधुनिक दुनिया के थपेड़ों के बीच भी बचाए हुए है। आपके इलाके में ऐसा कौन सा हस्तशिल्प है जिस पर आपको गर्व है? नीचे comments में लिखकर ज़रूर बताइए।",
+   "shots": [
+    {
+     "cue": "पहचान",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/woman_breast_feeding_a_boy_c.jpg",
+     "caption": "Indian street craft",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Traditional market"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/wood_painting_crafts_museum.jpg",
+     "caption": "Emblem of Goa Daman Diu",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Historical territory"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI",
+   "era": 1945,
+   "realm": "India",
+   "date": "TODAY",
+   "narration": "Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "story",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/wood_painting_2_crafts_museu.jpg",
+     "caption": "Bamboo yarn scarf",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Modern textile"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAMUDRA KI LAHREIN AUR SILP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/saris_3_crafts_museum_new_de.jpg",
+   "caption": "Basket making in Hainan",
+   "move": "in",
+   "sub": "Global craft",
+   "date": "19TH CENTURY",
+   "narration": "लेकिन क्या आप जानते हैं कि बांस सिर्फ भारत या चीन तक ही सीमित नहीं है? दुनिया भर के तटीय इलाकों में इस पौधे ने इंसानी बस्तियों को बसाने में सबसे बड़ा योगदान दिया है।",
+   "shots": [
+    {
+     "cue": "सीमित",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/pink_dress_with_embroidery_d.jpg",
+     "caption": "Seri olla style basket",
+     "move": "in",
+     "sub": "Indigenous craft"
+    },
+    {
+     "cue": "योगदान",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/sahasra_devata_crafts_museum.jpg",
+     "caption": "Bending vines for construction",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Traditional technique"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/all_india_fine_arts_and_craf.jpg",
+   "caption": "Native American basketweavers",
+   "move": "in",
+   "sub": "Historical photo",
+   "date": "19TH CENTURY",
+   "narration": "उत्तरी अमेरिका से लेकर एशिया के छोटे गाँवों तक, इंसानों ने हमेशा बांस और लचीली लताओं का इस्तेमाल किया है। दमन की तटीय संस्कृति भी इसी वैश्विक प्राचीन परंपरा का हिस्सा रही है।",
+   "shots": [
+    {
+     "cue": "गाँवों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/post_medieval_pendant_findid.jpg",
+     "caption": "Lady weaving a basket",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Traditional craft"
+    },
+    {
+     "cue": "हिस्सा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/modern_ceramic_plaque_from_w.jpg",
+     "caption": "Woven palm and rush baskets",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Traditional market"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DAMAN COAST 1500S",
+   "era": 1530,
+   "realm": "Ottoman Empire",
+   "date": "19TH CENTURY",
+   "narration": "A Portuguese colony since the 1500s, these territories were taken over by India with the Annexation of Goa in 1961.",
+   "shots": [
+    {
+     "cue": "territories",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/a_map_of_the_coast_of_malaba.jpg",
+     "caption": "Portuguese Empire Map",
+     "move": "in",
+     "sub": "Historical archive"
+    },
+    {
+     "cue": "with",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/the_capture_of_geriah_februa.jpg",
+     "caption": "Woven Bamboo Basket",
+     "move": "in",
+     "sub": "Traditional Craft"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/dominic_serres_the_elder_the.jpg",
+   "caption": "Bamboo artisan at work",
+   "move": "in",
+   "sub": "Temple festival craft",
+   "date": "19TH CENTURY",
+   "narration": "यह हुनर पीढ़ी-दर-पीढ़ी आगे बढ़ा। आधुनिक मशीनें आने के बाद भी, स्थानीय लोग अपने हाथों के इस हुनर को भूले नहीं हैं क्योंकि यह उनकी रोज़मर्रा की ज़िंदगी का अहम हिस्सा है।",
+   "shots": [
+    {
+     "cue": "मशीनें",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/portuguese_map_of_honnavar_1.jpg",
+     "caption": "Industrial products display",
+     "move": "in",
+     "sub": "Modern market"
+    },
+    {
+     "cue": "भूले",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/portuguese_map_of_basrur_163.jpg",
+     "caption": "Indian street craft",
+     "move": "in",
+     "sub": "Traditional market"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PRACHIN HUNAR KA BHAVISHYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/shetland_ponies_ca_1900.jpg",
+   "caption": "Handmade basketry products",
+   "move": "out",
+   "sub": "Market display",
+   "date": "TODAY",
+   "narration": "तो असली सवाल यह है कि क्या आने वाले समय में प्लास्टिक और सिंथेटिक सामान के सामने यह हाथ का हुनर टिक पाएगा? जवाब हमारे अपने चुनाव में छिपा है।",
+   "shots": [
+    {
+     "cue": "प्लास्टिक",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/woman_weaving_baskets_near_l.jpg",
+     "caption": "Textile recycling icon",
+     "move": "out",
+     "sub": "Modern standards"
+    },
+    {
+     "cue": "चुनाव",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/suikoden.jpg",
+     "caption": "Bamboo yarn scarf",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Modern textile"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1390/girl_s_coiled_dowry_or_puber.jpg",
+   "caption": "Miwok-Mono Paiute Basket",
+   "move": "out",
+   "sub": "Yosemite Valley",
+   "date": "TODAY",
+   "narration": "जब हम प्लास्टिक को छोड़कर पर्यावरण के अनुकूल चीज़ें अपनाते हैं, तब हम सिर्फ एक वस्तु नहीं खरीदते बल्कि सदियों पुरानी परंपरा को जीवनदान देते हैं।",
+   "shots": [
+    {
+     "cue": "पर्यावरण",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/milano_castello_sforzesco_bu.jpg",
+     "caption": "Kudzu basket",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Appalachian style"
+    },
+    {
+     "cue": "परंपरा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/woman_with_veena_crafts_muse.jpg",
+     "caption": "Emblem of Goa Daman Diu",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Historical territory"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DAMAN HERITAGE PATH",
+   "era": 1945,
+   "realm": "India",
+   "date": "TODAY",
+   "narration": "दमन की गलियों से लेकर दुनिया के बाजारों तक, बांस और रेशों की यह कहानी हमें सिखाती है कि प्रकृति के साथ तालमेल बिठाकर ही असली तरक्की मुमकिन है।",
+   "shots": [
+    {
+     "cue": "बाजारों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/woman_breast_feeding_a_boy_c.jpg",
+     "caption": "18th century style office",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Historical display"
+    },
+    {
+     "cue": "तरक्की",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/wood_painting_crafts_museum.jpg",
+     "caption": "Portuguese Empire Map",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Historical archive"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI SIGN OFF",
+   "era": 1945,
+   "realm": "India",
+   "date": "TODAY",
+   "narration": "आपके शहर में कौन सी पारंपरिक कला लुप्त हो रही है? नीचे comments में लिखकर ज़रूर बताइए। मैं हूँ मीरा, और मिलते हैं अगली यात्रा में। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/wood_painting_2_crafts_museu.jpg",
+     "caption": "Woven palm and rush baskets",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Traditional market"
+    },
+    {
+     "cue": "subscribe",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1390/saris_3_crafts_museum_new_de.jpg",
+     "caption": "Emblem of Goa Daman Diu",
+     "move": "out",
+     "sub": "Historical territory"
+    }
+   ]
+  }
+ ]
+}

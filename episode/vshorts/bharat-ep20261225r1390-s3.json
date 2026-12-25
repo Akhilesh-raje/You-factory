@@ -1,0 +1,41 @@
+{
+ "title": "साक्षरता का / दमण और दीव की सच्चाई",
+ "shortTitle": [
+  "साक्षरता का",
+  "दमण और दीव की सच्चाई"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "2011 ki census ke mutabiq, Daman aur Diu ki literacy rate 87 percent se zyada thi!",
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1390/suikoden.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1390/beautifully_decorated_office.jpg",
+   "caption": "Historical office setup",
+   "sub": "Archive",
+   "move": "left",
+   "fit": "contain",
+   "narration": "Yeh national average se kaafi aage hai, lekin yahan ke local art aur traditions ki kahani kuch aur hai.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1390/india_streetcraft.jpg",
+   "caption": "Street craft",
+   "sub": "Polo Hindi",
+   "move": "out",
+   "narration": "Puri detail ke liye Polo Hindi channel par visit karein!",
+   "shots": []
+  }
+ ]
+}
