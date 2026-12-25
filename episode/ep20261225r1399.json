@@ -1,0 +1,842 @@
+{
+ "title": "Why the Desert's 'Blue Men' Turn Their Skin INDIGO",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/tuareg2_jpg.jpg",
+   "caption": "Tuareg in indigo turban",
+   "sub": "Hoggar, Algeria",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Meet the people who literally turn blue. I'm Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "blue",
+     "type": "map",
+     "focus": [
+      "Mali",
+      "Niger",
+      "Algeria"
+     ],
+     "highlight": [
+      "Mali",
+      "Niger"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SAHARAN EXPANSION"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261225r1399/nomad_tuaregs.jpg",
+     "caption": "Nomads in the Sahara",
+     "sub": "Southern Algeria",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Libya",
+    "Algeria",
+    "Niger",
+    "Mali",
+    "Nigeria"
+   ],
+   "highlight": [
+    "Niger",
+    "Mali"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TUAREG HOMELAND",
+   "date": "MODERN ERA",
+   "narration": "The Tuareg people roam a vast stretch of the Sahara from Libya down to Nigeria. Their population sits at about 1.2 to 3 million worldwide.",
+   "shots": [
+    {
+     "cue": "sahara",
+     "type": "image",
+     "src": "images/ep20261225r1399/esprit_nomade_jpg.jpg",
+     "caption": "Tadrart dunes",
+     "sub": "Djanet, Algeria",
+     "move": "in"
+    },
+    {
+     "cue": "million",
+     "type": "image",
+     "src": "images/ep20261225r1399/goats_tuareg_niger_2003.jpg",
+     "caption": "Herding goats",
+     "sub": "Niger, 2003",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/indigodyepotonstove_jpg.jpg",
+   "caption": "Indigo dye pot",
+   "sub": "Traditional craft",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Out here in the scorching dunes, water is too precious to waste on washing clothes. So how do their garments change them?",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261225r1399/indigo_cake.jpg",
+     "caption": "Cake of indigo",
+     "sub": "Dye block",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TAGELMUST MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/homme_toureg.jpg",
+   "caption": "Cultural adornment",
+   "sub": "Saharan tradition",
+   "move": "in",
+   "fit": "contain",
+   "date": "TRADITIONAL CUSTOM",
+   "narration": "Men wear a massive cloth called a tagelmust. It is pounded with dry indigo dye instead of being washed with water.",
+   "shots": [
+    {
+     "cue": "tagelmust",
+     "type": "image",
+     "src": "images/ep20261225r1399/tuarick_in_a_shirt_of_leathe.jpg",
+     "caption": "Historical sketch",
+     "sub": "Lyon, 1821",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "indigo",
+     "type": "image",
+     "src": "images/ep20261225r1399/indigo3d.jpg",
+     "caption": "Indigo molecule",
+     "sub": "Chemical structure",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/1997_277_31a_tuareg.jpg",
+   "caption": "Tuareg men",
+   "sub": "Niger, 1997",
+   "move": "right",
+   "fit": "contain",
+   "date": "TRADITIONAL CUSTOM",
+   "narration": "As the desert sun beats down, sweat mixes with the dry pigment. The blue dye slowly transfers and permanently stains their skin.",
+   "shots": [
+    {
+     "cue": "sweat",
+     "type": "image",
+     "src": "images/ep20261225r1399/agadez_targi.jpg",
+     "caption": "With dromedaries",
+     "sub": "Agadez, Niger",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "skin",
+     "type": "image",
+     "src": "images/ep20261225r1399/touaregs_at_the_festival_au.jpg",
+     "caption": "Festival au Desert",
+     "sub": "Timbuktu, Mali",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "QUEENS AND ANCIENT ROUTES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/hocine_ziani_la_reine_tin_hi.jpg",
+   "caption": "Queen Tin Hinan",
+   "sub": "Painting by Hocine Ziani",
+   "move": "out",
+   "old": true,
+   "date": "4TH CENTURY",
+   "narration": "Their history goes back way further than you think. They trace their roots to the legendary founding queen Tin Hinan.",
+   "shots": [
+    {
+     "cue": "queen",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Libya"
+     ],
+     "highlight": [
+      "Algeria"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HOGGAR MOUNTAINS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Mali",
+    "Niger"
+   ],
+   "highlight": [
+    "Algeria"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TOMB OF TIN HINAN",
+   "era": 400,
+   "realm": "Eastern Roman Empire",
+   "date": "4TH CENTURY",
+   "narration": "Her 1,500-year-old monumental tomb sits in the Hoggar Mountains of southern Algeria. But they didn't just stay in the mountains.",
+   "shots": [
+    {
+     "cue": "mountains",
+     "type": "image",
+     "src": "images/ep20261225r1399/touareg_blacksmith.jpg",
+     "caption": "Touareg blacksmith",
+     "sub": "Hoggar, Algeria",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mali",
+    "Algeria",
+    "Niger"
+   ],
+   "highlight": [
+    "Mali"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TRADE ROUTES",
+   "date": "4TH CENTURY",
+   "narration": "They controlled legendary trans-Saharan trade routes. In medieval oasis towns like Tadmekka, merchants traded using pure gold coins.",
+   "shots": [
+    {
+     "cue": "trade",
+     "type": "image",
+     "src": "images/ep20261225r1399/grandes_routes_commerciales.jpg",
+     "caption": "1889 trade map",
+     "sub": "French explorer route",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LORDS OF THE DESERT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/tuareg_with_a_sword_in_timbu.jpg",
+   "caption": "With a sword",
+   "sub": "Timbuktu, Mali",
+   "move": "left",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "In the nineteenth century, the noble warrior caste was feared across the region. They launched swift camel raids called rezzous.",
+   "shots": [
+    {
+     "cue": "warrior",
+     "type": "image",
+     "src": "images/ep20261225r1399/kel_ajjer_weide_und_siedlung.jpg",
+     "caption": "Kel Ajjer area",
+     "sub": "Historical grazing map",
+     "move": "out"
+    },
+    {
+     "cue": "raids",
+     "type": "map",
+     "focus": [
+      "Libya",
+      "Algeria",
+      "Niger"
+     ],
+     "highlight": [
+      "Libya"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KEL AJJER CONFEDERATION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/1794_boulton_and_anville_wal.jpg",
+   "caption": "18th century map",
+   "sub": "Cartography",
+   "move": "in",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "Everything carried away was stolen, especially camels. But fierce colonial resistance met the French invasion in eighteen eighty-one.",
+   "shots": [
+    {
+     "cue": "camels",
+     "type": "image",
+     "src": "images/ep20261225r1399/saharan_sketch_i.jpg",
+     "caption": "Saharan sketch",
+     "sub": "Historical archive",
+     "move": "left"
+    },
+    {
+     "cue": "resistance",
+     "type": "map",
+     "focus": [
+      "Mali",
+      "Niger"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COLONIAL RESISTANCE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SURVIVING TODAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mali",
+    "Niger",
+    "Burkina Faso"
+   ],
+   "highlight": [
+    "Niger",
+    "Mali"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MODERN BORDERS",
+   "date": "MODERN DAY",
+   "narration": "Today, modern borders divide their traditional homelands across several states. Population growth and desertification have pushed some to farm.",
+   "shots": [
+    {
+     "cue": "homelands",
+     "type": "image",
+     "src": "images/ep20261225r1399/nomad_children_doing_homewor.jpg",
+     "caption": "Nomad children",
+     "sub": "Southern Algeria",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/sebiba_touareg_exhibition_dj.jpg",
+   "caption": "Sbiba celebration",
+   "sub": "Djanet, Algeria",
+   "move": "left",
+   "date": "MODERN DAY",
+   "narration": "Yet the culture survives through festivals, music, and the iconic blue veil. What traditions would you protect against all odds? I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "festival",
+     "type": "image",
+     "src": "images/ep20261225r1399/touareg_craftmanship.jpg",
+     "caption": "Selling crafts",
+     "sub": "Hoggar, Algeria",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRETS OF INDIGO",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/indigo_dye_3d_ball.jpg",
+   "caption": "Ball and stick model",
+   "sub": "Indigo molecule",
+   "move": "right",
+   "date": "CHEMICAL SCIENCE",
+   "narration": "Let's look at why indigo is so special out here. The chemistry of the dye is genuinely fascinating. It is a molecule that does not dissolve in water easily.",
+   "shots": [
+    {
+     "cue": "chemistry",
+     "type": "image",
+     "src": "images/ep20261225r1399/indigo_historische_farbstoff.jpg",
+     "caption": "Historical dye collection",
+     "sub": "TU Dresden",
+     "move": "in"
+    },
+    {
+     "cue": "molecule",
+     "type": "image",
+     "src": "images/ep20261225r1399/arimatsu_shibori.jpg",
+     "caption": "Dyed cloth and shibori",
+     "sub": "Traditional textile",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/c_r_monie_de_la_f_te_de_bian.jpg",
+   "caption": "Bianou festival ceremony",
+   "sub": "Agadez, Niger",
+   "move": "out",
+   "date": "CHEMICAL SCIENCE",
+   "narration": "To dye fabrics, craftsmen create vats where the pigment is fermented. The cloth is dipped repeatedly until it builds up a deep, shimmering shade of dark blue.",
+   "shots": [
+    {
+     "cue": "fermented",
+     "type": "image",
+     "src": "images/ep20261225r1399/femme_aux_bijoux.jpg",
+     "caption": "Traditional adornment",
+     "sub": "Cultural artifact",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "builds",
+     "type": "image",
+     "src": "images/ep20261225r1399/zoom_at_traditional_jewelry.jpg",
+     "caption": "Traditional jewelry detail",
+     "sub": "Amazigh craftsmanship",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/saharan_sketch_iii.jpg",
+   "caption": "Saharan sketch",
+   "sub": "Historical archive",
+   "move": "left",
+   "date": "CHEMICAL SCIENCE",
+   "narration": "Because water is scarce in the Sahara, washing these clothes is out of the question. But wearing dry powdered indigo has unexpected benefits for desert survival.",
+   "shots": [
+    {
+     "cue": "scarce",
+     "type": "image",
+     "src": "images/ep20261225r1399/mali1974_151_hg.jpg",
+     "caption": "Nomad and companion",
+     "sub": "Mali, 1974",
+     "move": "out"
+    },
+    {
+     "cue": "survival",
+     "type": "image",
+     "src": "images/ep20261225r1399/traditional_jewelry_of_amazi.jpg",
+     "caption": "Traditional jewelry",
+     "sub": "Craftsmanship",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mali",
+    "Niger",
+    "Algeria"
+   ],
+   "highlight": [
+    "Niger"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SAHARAN WINDS",
+   "date": "CHEMICAL SCIENCE",
+   "narration": "The wax and the dry dye coat the fibers tightly. This creates a barrier against the searing winds and fierce UV radiation of the open desert.",
+   "shots": [
+    {
+     "cue": "barrier",
+     "type": "image",
+     "src": "images/ep20261225r1399/les_21_croix_du_niger.jpg",
+     "caption": "Crosses of Niger",
+     "sub": "Landmark",
+     "move": "left"
+    },
+    {
+     "cue": "radiation",
+     "type": "image",
+     "src": "images/ep20261225r1399/tuareg_souvenir_vendor_52828.jpg",
+     "caption": "Souvenir vendor",
+     "sub": "Libyan Sahara",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/2010_12_14_morocco_agadir_mu.jpg",
+   "caption": "Municipal museum exhibit",
+   "sub": "Agadir, Morocco",
+   "move": "right",
+   "fit": "contain",
+   "date": "CHEMICAL SCIENCE",
+   "narration": "The heavy layers also trap a microclimate of cooler air around the body. Nomads move through furnace-like heat while staying surprisingly insulated inside their cloths.",
+   "shots": [
+    {
+     "cue": "microclimate",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Libya"
+     ],
+     "highlight": [
+      "Algeria"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HOGGAR REGION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TRUE MEANING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/e_003261_e_maoris_in_north_a.jpg",
+   "caption": "Historical gathering",
+   "sub": "Archival photo",
+   "move": "left",
+   "fit": "contain",
+   "date": "ENDURING IDENTITY",
+   "narration": "So why do they paint their faces with indigo? It is not just about fashion or fighting the glare of the blinding sun.",
+   "shots": [
+    {
+     "cue": "fashion",
+     "type": "image",
+     "src": "images/ep20261225r1399/great_trading_routes_of_the.jpg",
+     "caption": "Trade route map",
+     "sub": "Historical cartography",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "glare",
+     "type": "map",
+     "focus": [
+      "Mali",
+      "Niger"
+     ],
+     "highlight": [
+      "Mali"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AZAWAD REGION"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mali",
+    "Niger",
+    "Algeria",
+    "Libya"
+   ],
+   "highlight": [
+    "Mali",
+    "Niger"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "VEILED PEOPLE HOMELAND",
+   "date": "ENDURING IDENTITY",
+   "narration": "The blue stain is a badge of honor for the Kel Tagelmust. It marks a man's transition into adulthood and his status as a noble free person.",
+   "shots": [
+    {
+     "cue": "honor",
+     "type": "image",
+     "src": "images/ep20261225r1399/le_mali_entame_le_dialogue_a.jpg",
+     "caption": "Secessionist dialogue",
+     "sub": "Mali news archive",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/ridpath_s_history_of_the_wor.jpg",
+   "caption": "History of the world",
+   "sub": "Archival illustration",
+   "move": "out",
+   "old": true,
+   "date": "ENDURING IDENTITY",
+   "narration": "When the indigo rubs off onto their cheeks, it proves they wear the tagelmust correctly. Would you wear blue dye on your face to brave the harshest desert on Earth? I'm Maya, this was Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "cheeks",
+     "type": "image",
+     "src": "images/ep20261225r1399/trade_routes_of_the_sahara_1.jpg",
+     "caption": "Saharan trade bulletin",
+     "sub": "Geographical society",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ART OF THE FORGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/touareg_blacksmith.jpg",
+   "caption": "Touareg blacksmith",
+   "sub": "Hoggar, Algeria",
+   "move": "in",
+   "fit": "contain",
+   "date": "TRADITIONAL CRAFT",
+   "narration": "Beyond indigo, the Tuareg rely on an entirely separate caste for their survival. They are the blacksmiths, known as inaden, who forge every metal tool they own.",
+   "shots": [
+    {
+     "cue": "caste",
+     "type": "image",
+     "src": "images/ep20261225r1399/touareg_craftmanship.jpg",
+     "caption": "Selling crafts",
+     "sub": "Hoggar, Algeria",
+     "move": "left"
+    },
+    {
+     "cue": "inaden",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Niger"
+     ],
+     "highlight": [
+      "Algeria"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HOGGAR FORGE WORKERS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/amazigh_jewelry.jpg",
+   "caption": "Amazigh jewelry",
+   "sub": "Traditional craft",
+   "move": "right",
+   "date": "TRADITIONAL CRAFT",
+   "narration": "Working with iron and brass, these artisans create the iconic Tuareg cross pendants. Each regional design tells you exactly which clan a person belongs to.",
+   "shots": [
+    {
+     "cue": "brass",
+     "type": "image",
+     "src": "images/ep20261225r1399/traditional_jewelry_of_amazi.jpg",
+     "caption": "Traditional jewelry",
+     "sub": "Craftsmanship",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "design",
+     "type": "image",
+     "src": "images/ep20261225r1399/zoom_at_traditional_jewelry.jpg",
+     "caption": "Jewelry detail",
+     "sub": "Artisanal work",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mali",
+    "Niger"
+   ],
+   "highlight": [
+    "Mali"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TAKEDDA COPPER MINES",
+   "date": "TRADITIONAL CRAFT",
+   "narration": "Blacksmiths also hold a unique role as mediators during clan disputes. But their metallurgical secrets go back centuries to the copper mines of Takedda.",
+   "shots": [
+    {
+     "cue": "disputes",
+     "type": "image",
+     "src": "images/ep20261225r1399/mali1974_151_hg.jpg",
+     "caption": "Nomad and companion",
+     "sub": "Mali, 1974",
+     "move": "right"
+    },
+    {
+     "cue": "copper",
+     "type": "image",
+     "src": "images/ep20261225r1399/agadez_targi.jpg",
+     "caption": "With dromedaries",
+     "sub": "Agadez, Niger",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "POETRY OF THE SANDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/esprit_nomade_jpg.jpg",
+   "caption": "Tadrart dunes",
+   "sub": "Djanet, Algeria",
+   "move": "left",
+   "date": "ORAL TRADITION",
+   "narration": "When night falls over the dunes, the community gathers around the campfires. They do not write down their epic histories on paper.",
+   "shots": [
+    {
+     "cue": "dunes",
+     "type": "image",
+     "src": "images/ep20261225r1399/nomad_tuaregs.jpg",
+     "caption": "Nomads in the Sahara",
+     "sub": "Southern Algeria",
+     "move": "out"
+    },
+    {
+     "cue": "paper",
+     "type": "image",
+     "src": "images/ep20261225r1399/nomad_children_doing_homewor.jpg",
+     "caption": "Nomad children",
+     "sub": "Southern Algeria",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/touaregs_at_the_festival_au.jpg",
+   "caption": "Festival au Desert",
+   "sub": "Timbuktu, Mali",
+   "move": "in",
+   "old": true,
+   "date": "ORAL TRADITION",
+   "narration": "Instead, history is preserved through intricate musical performances and poetry. Women play a one-stringed violin called an imzad to accompany these ancient verses.",
+   "shots": [
+    {
+     "cue": "poetry",
+     "type": "image",
+     "src": "images/ep20261225r1399/sebiba_touareg_exhibition_dj.jpg",
+     "caption": "Sbiba celebration",
+     "sub": "Djanet, Algeria",
+     "move": "left"
+    },
+    {
+     "cue": "verses",
+     "type": "image",
+     "src": "images/ep20261225r1399/c_r_monie_de_la_f_te_de_bian.jpg",
+     "caption": "Bianou festival",
+     "sub": "Agadez, Niger",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1399/tuarick_in_a_shirt_of_leathe.jpg",
+   "caption": "Historical sketch",
+   "sub": "Lyon, 1821",
+   "move": "right",
+   "old": true,
+   "date": "ORAL TRADITION",
+   "narration": "Every song remembers past victories and long caravan journeys across the desert. Why let your skin turn blue with dye when you carry your entire history on your face and in your songs? The blue stain of the tagelmust is the ultimate proof of surviving the Sahara's unforgiving embrace. What tradition would you keep alive across changing worlds? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "journeys",
+     "type": "map",
+     "focus": [
+      "Mali",
+      "Niger",
+      "Algeria"
+     ],
+     "highlight": [
+      "Mali",
+      "Niger"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SAHARAN ROUTES"
+    },
+    {
+     "cue": "embrace",
+     "type": "image",
+     "src": "images/ep20261225r1399/ridpath_s_history_of_the_wor.jpg",
+     "caption": "History of the world",
+     "sub": "Archival illustration",
+     "move": "left",
+     "old": true
+    }
+   ]
+  }
+ ]
+}
