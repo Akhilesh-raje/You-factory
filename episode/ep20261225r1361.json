@@ -1,0 +1,800 @@
+{
+ "title": "Why Did Ancient Egyptians Hide Royal Tombs HERE?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/sfec_aeh_thebesnecropolis_20.jpg",
+   "caption": "Theban Necropolis aerial view",
+   "sub": "Egypt",
+   "move": "in",
+   "date": "13TH CENTURY BC",
+   "narration": "Deep beneath the Egyptian desert, a secret resting place remained entirely untouched for thousands of years. I'm Maya, welcome to Polo—and this incredible discovery honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "desert",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THEBAN NECROPOLIS"
+    },
+    {
+     "cue": "discovery",
+     "type": "image",
+     "src": "images/ep20261225r1361/mummy_of_ramesses_ii_02_jpg.jpg",
+     "caption": "Mummy of Ramesses II",
+     "sub": "Cairo Museum",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/maler_der_grabkammer_der_nef.jpg",
+   "caption": "Queen Nefertari wall painting",
+   "sub": "New Kingdom",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "13TH CENTURY BC",
+   "narration": "Historians recently found the long-lost queen and son of Ramses the Great. But why choose this specific, hyper-secure location?",
+   "shots": [
+    {
+     "cue": "son",
+     "type": "image",
+     "src": "images/ep20261225r1361/ramses_ii_british_museum.jpg",
+     "caption": "Statue of Ramesses II",
+     "sub": "Thebes",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WARRIOR PHARAOH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/luxor_temple_panoramio_10.jpg",
+   "caption": "Colossal statue at Luxor",
+   "sub": "Egypt",
+   "move": "left",
+   "fit": "contain",
+   "date": "1279 BC",
+   "narration": "To understand the tombs, you first need to understand the man himself. Ramesses II ruled for about 66 years—the longest recorded reign of any pharaoh.",
+   "shots": [
+    {
+     "cue": "reign",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEW KINGDOM EGYPT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/ramses_ii_relief_from_memphi.jpg",
+   "caption": "Prisoners relief",
+   "sub": "Cairo Museum",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "1279 BC",
+   "narration": "He led no fewer than 15 military campaigns. His royal army totaled some 100,000 men. He needed absolute security for his dynasty.",
+   "shots": [
+    {
+     "cue": "army",
+     "type": "image",
+     "src": "images/ep20261225r1361/basalt_triumphal_stela_of_ra.jpg",
+     "caption": "Triumphal stela from Beth Shean",
+     "sub": "19th Dynasty",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BATTLES AND TREATIES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/treaty_of_kadesh.jpg",
+   "caption": "Treaty of Kadesh tablet",
+   "sub": "Museum of the Ancient Orient",
+   "move": "left",
+   "fit": "contain",
+   "date": "1259 BC",
+   "narration": "His campaigns ranged from the Sherden pirates on the Mediterranean coast all the way to Kadesh. Yet peace was just as important as war.",
+   "shots": [
+    {
+     "cue": "kadesh",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Syria",
+      "Turkey"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EMPIRE BORDERS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/anat_and_ramesses_ii_jpg.jpg",
+   "caption": "Ramesses II with Anat",
+   "sub": "19th Dynasty",
+   "move": "right",
+   "fit": "contain",
+   "date": "1259 BC",
+   "narration": "In his 21st regnal year, he signed the famous peace treaty with the Hittites. But protecting a royal family meant hiding their final resting places from grave robbers entirely.",
+   "shots": [
+    {
+     "cue": "hittites",
+     "type": "image",
+     "src": "images/ep20261225r1361/coffin_of_ramesses_ii_01.jpg",
+     "caption": "Cedarwood coffin",
+     "sub": "Cairo",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NECROPOLIS GEOGRAPHY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/abydos_tempel_ramses_ii_15_j.jpg",
+   "caption": "Seated Ramesses II",
+   "sub": "Abydos",
+   "move": "left",
+   "date": "1213 BC",
+   "narration": "Why place these tombs deep in the limestone cliffs? Natural geography acted as an impenetrable vault. Towering peaks and dry valleys concealed the entrances from prying eyes.",
+   "shots": [
+    {
+     "cue": "limestone",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THEBAN HILLS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/head_of_a_colossal_statue_of.jpg",
+   "caption": "Colossal head from Abydos",
+   "sub": "New Kingdom",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "1213 BC",
+   "narration": "Flash floods carved deep wadis into the rock. Builders used these exact erosion channels to disguise tunnel openings. Only the most trusted architects knew the way.",
+   "shots": [
+    {
+     "cue": "openings",
+     "type": "image",
+     "src": "images/ep20261225r1361/luxor_museum_statue_ramses_i.jpg",
+     "caption": "Statue wearing the Pschent",
+     "sub": "Luxor Museum",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LASTING LEGACY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/kairo_museum_statuen_pharao.jpg",
+   "caption": "Seated statue with Isis and Hathor",
+   "sub": "Cairo",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "Even after Ramesses died at about 90 or 91 years old and was moved to the Royal Cache, his body was discovered in 1881.",
+   "shots": [
+    {
+     "cue": "moved",
+     "type": "image",
+     "src": "images/ep20261225r1361/ramses_and_the_pharaohs_gold.jpg",
+     "caption": "Ramses exhibition",
+     "sub": "London",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/gem_december_22nd_2025_by_dy.jpg",
+   "caption": "Grand Egyptian Museum statue group",
+   "sub": "Cairo",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "Smart geography and ruthless engineering preserved them through the ages. What other secrets are still buried beneath the sands? I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "sands",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EGYPTIAN DESERT"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ARCHITECTURE OF SECRECY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/ramesseum_22_theban_triad_jp.jpg",
+   "caption": "Relief of Ramesses II",
+   "sub": "Ramesseum",
+   "move": "left",
+   "date": "13TH CENTURY BC",
+   "narration": "Building a royal tomb during the Nineteenth Dynasty was an industrial-scale operation. Ramesses II constructed entire industrial cities just to supply his monuments.",
+   "shots": [
+    {
+     "cue": "industrial",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEW KINGDOM EGYPT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/neu_kalabscha_gerf_hussein_0.jpg",
+   "caption": "Statue of Ramesses II",
+   "sub": "Gerf Hussein",
+   "move": "right",
+   "fit": "contain",
+   "date": "13TH CENTURY BC",
+   "narration": "At Pi-Ramesses, his new capital in the Nile Delta, royal workshops churned out weapons and gear at a furious pace. Historians estimate they produced about 250 chariots in two short weeks.",
+   "shots": [
+    {
+     "cue": "workshops",
+     "type": "image",
+     "src": "images/ep20261225r1361/bronze_brazier_or_oven_of_ra.jpg",
+     "caption": "Bronze incense brazier",
+     "sub": "New Kingdom",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/duck_bracelet_of_ramesses_ii.jpg",
+   "caption": "Duck bracelet of Ramesses II",
+   "sub": "Bubastis",
+   "move": "left",
+   "date": "13TH CENTURY BC",
+   "narration": "Shields came off the assembly lines at a rate of 1,000 in a week and a half. Every resource of the most powerful state in the ancient world was channeled into the pharaoh's grand vision.",
+   "shots": [
+    {
+     "cue": "assembly",
+     "type": "image",
+     "src": "images/ep20261225r1361/ram_headed_falcon_amulet_e_8.jpg",
+     "caption": "Ram-headed falcon amulet",
+     "sub": "Saqqara",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/karnak_temple_gro_er_s_ulens.jpg",
+   "caption": "Karnak Hypostyle Hall",
+   "sub": "Thebes",
+   "move": "right",
+   "date": "13TH CENTURY BC",
+   "narration": "Yet all that outward display of wealth and might served a darker purpose. The pharaoh knew his resting place needed absolute protection from the grave robbers who prowled the Nile Valley.",
+   "shots": [
+    {
+     "cue": "wealth",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THEBAN NECROPOLIS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/sphinx_of_ramesses_ii_from_w.jpg",
+   "caption": "Sphinx of Ramesses II",
+   "sub": "Wadi es-Sebua",
+   "move": "left",
+   "fit": "contain",
+   "date": "13TH CENTURY BC",
+   "narration": "So how did master builders conceal the royal sarcophagi from detection? They turned to the unforgiving geography of the desert itself, burying secrets miles deep into solid limestone.",
+   "shots": [
+    {
+     "cue": "geography",
+     "type": "image",
+     "src": "images/ep20261225r1361/temple_of_derr_relief_of_ram.jpg",
+     "caption": "Temple relief at Derr",
+     "sub": "Nubia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/beit_el_wali_temple_relief_i.jpg",
+   "caption": "Relief from Beit el-Wali",
+   "sub": "Nubia",
+   "move": "right",
+   "date": "13TH CENTURY BC",
+   "narration": "Flash floods roared through the dry wadis during rare desert downpours. Builders used these violent natural channels to wash away debris and hide the entrance shafts from view.",
+   "shots": [
+    {
+     "cue": "violent",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WADI DRAINAGE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "UNLOCKING THE DYNASTY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/egitto_statua_di_ramses_ii_f.jpg",
+   "caption": "Diorite statue of Ramses II",
+   "sub": "Tanis",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "Centuries of shifting sands and clever engineering kept these royal vaults secure long after the New Kingdom collapsed. But what did archaeologists actually find when they finally broke through?",
+   "shots": [
+    {
+     "cue": "vaults",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MODERN EGYPT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/rameses_ii_nomen_and_prenome.jpg",
+   "caption": "Egyptian Sculpture Gallery",
+   "sub": "British Museum",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "They uncovered breathtaking artifacts bearing the unmistakable names of Ramesses II's family members. Each inscribed stone tells a personal story of a dynasty that ruled for generations.",
+   "shots": [
+    {
+     "cue": "artifacts",
+     "type": "image",
+     "src": "images/ep20261225r1361/p1200394_louvre_ramses_ii_en.jpg",
+     "caption": "Stela showing the king in childhood",
+     "sub": "Louvre",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/le_roi_rams_s_parmi_les_dieu.jpg",
+   "caption": "Painted limestone relief",
+   "sub": "19th Dynasty",
+   "move": "left",
+   "old": true,
+   "date": "MODERN DAY",
+   "narration": "From the grand statues of Luxor to the hidden family sarcophagi in the cliffs, Ramesses the Great engineered his own immortality. His monuments included the city of Pi-Ramesses and inscriptions at Beit el-Wali and Gerf Hussein.",
+   "shots": [
+    {
+     "cue": "immortality",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT EGYPT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/ramses_ii_triad_statue_with.jpg",
+   "caption": "Statue of Amun, Ramesses II, and Mut",
+   "sub": "Museo Egizio",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "Would you trust your final resting place to a secret desert vault? Drop your thoughts in the comments below. I'm Maya, this was Polo—Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "thoughts",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VALLEY OF THE KINGS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE VALLEY SECRETS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/sfec_aeh_thebesnecropolis_20.jpg",
+   "caption": "Theban Necropolis aerial view",
+   "sub": "Egypt",
+   "move": "left",
+   "date": "13TH CENTURY BC",
+   "narration": "Upon his death, he was buried in a tomb KV7 in the Valley of the Kings. That was the underground resting place built for Ramesses the Great in the Valley of the Kings.",
+   "shots": [
+    {
+     "cue": "underground",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VALLEY OF THE KINGS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/karnak_temple_gro_er_s_ulens.jpg",
+   "caption": "Karnak Hypostyle Hall",
+   "sub": "Thebes",
+   "move": "right",
+   "date": "13TH CENTURY BC",
+   "narration": "Workers at Deir el-Medina recorded dates and events during the Ramesside Period. They decorated every inch with sacred texts designed to guide the pharaoh into the afterlife.",
+   "shots": [
+    {
+     "cue": "every",
+     "type": "image",
+     "src": "images/ep20261225r1361/abydos_tempel_ramses_ii_15_j.jpg",
+     "caption": "Seated Ramesses II",
+     "sub": "Abydos",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/temple_of_derr_relief_of_ram.jpg",
+   "caption": "Temple relief at Derr",
+   "sub": "Nubia",
+   "move": "left",
+   "date": "13TH CENTURY BC",
+   "narration": "Yet building a tomb this massive invited disaster. Annual flash floods rushed down the dry desert wadis and smashed directly into the lower chambers.",
+   "shots": [
+    {
+     "cue": "disaster",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WADI FLOODING"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/luxor_museum_statue_ramses_i.jpg",
+   "caption": "Statue wearing the Pschent",
+   "sub": "Luxor Museum",
+   "move": "right",
+   "fit": "contain",
+   "date": "13TH CENTURY BC",
+   "narration": "Water and mud wrecked the delicate wall reliefs. But the royal family faced an even greater threat than water: human greed.",
+   "shots": [
+    {
+     "cue": "greed",
+     "type": "image",
+     "src": "images/ep20261225r1361/ramses_ii_relief_from_memphi.jpg",
+     "caption": "Prisoners relief",
+     "sub": "Cairo Museum",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/coffin_of_ramesses_ii_01.jpg",
+   "caption": "Cedarwood coffin",
+   "sub": "Cairo",
+   "move": "left",
+   "fit": "contain",
+   "date": "13TH CENTURY BC",
+   "narration": "Grave robbers prowled the Necropolis looking for gold. They stripped the burial chambers bare just centuries after the pharaoh was laid to rest.",
+   "shots": [
+    {
+     "cue": "chambers",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THEBAN NECROPOLIS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/mummy_of_ramesses_ii_02_jpg.jpg",
+   "caption": "Mummy of Ramesses II",
+   "sub": "Cairo Museum",
+   "move": "right",
+   "date": "13TH CENTURY BC",
+   "narration": "Priests had to act fast to save the royal bodies from total destruction. They gathered the scattered remains of the great king and his family.",
+   "shots": [
+    {
+     "cue": "remains",
+     "type": "image",
+     "src": "images/ep20261225r1361/anat_and_ramesses_ii_jpg.jpg",
+     "caption": "Ramesses II with Anat",
+     "sub": "19th Dynasty",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL RESCUE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/luxor_temple_panoramio_10.jpg",
+   "caption": "Colossal statue at Luxor",
+   "sub": "Egypt",
+   "move": "left",
+   "fit": "contain",
+   "date": "1881 AD",
+   "narration": "Where did those desperate priests hide the royal mummies? They packed them into a secret cache tucked high inside a sheer cliff face at Deir el-Bahari.",
+   "shots": [
+    {
+     "cue": "cache",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DEIR EL-BAHARI",
+     "era": 1880,
+     "realm": "Ottoman Empire",
+     "date": "1880 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/ramses_ii_british_museum.jpg",
+   "caption": "Statue of Ramesses II",
+   "sub": "Thebes",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "1881 AD",
+   "narration": "That hidden cave held the bodies of Ramesses II, his father Seti I, and dozens of other royals in one spot. It stayed untouched for nearly three thousand years.",
+   "shots": [
+    {
+     "cue": "spot",
+     "type": "image",
+     "src": "images/ep20261225r1361/ramses_and_the_pharaohs_gold.jpg",
+     "caption": "Ramses exhibition",
+     "sub": "London",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/rameses_ii_nomen_and_prenome.jpg",
+   "caption": "Egyptian Sculpture Gallery",
+   "sub": "British Museum",
+   "move": "left",
+   "fit": "contain",
+   "date": "1881 AD",
+   "narration": "Grave goods and sarcophagi pieces discovered nearby revealed the true scale of the dynastic burials. Every piece was crafted to project eternal power.",
+   "shots": [
+    {
+     "cue": "pieces",
+     "type": "image",
+     "src": "images/ep20261225r1361/duck_bracelet_of_ramesses_ii.jpg",
+     "caption": "Duck bracelet of Ramesses II",
+     "sub": "Bubastis",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/gem_december_22nd_2025_by_dy.jpg",
+   "caption": "Grand Egyptian Museum statue group",
+   "sub": "Cairo",
+   "move": "right",
+   "fit": "contain",
+   "date": "1881 AD",
+   "narration": "And that is why the lost sarcophagi matter so much today. They are the physical proof of how ancient Egypt's greatest dynasty fought to preserve its legacy against time itself.",
+   "shots": [
+    {
+     "cue": "today",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MODERN EGYPT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1361/p1200394_louvre_ramses_ii_en.jpg",
+   "caption": "Statue of Amun, Ramesses II, and Mut",
+   "sub": "Museo Egizio",
+   "move": "left",
+   "fit": "contain",
+   "date": "1881 AD",
+   "narration": "Would you want your final resting place hidden in a secret desert cliff? Let me know in the comments. I'm Maya, this was Polo—Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "cliff",
+     "type": "map",
+     "focus": [
+      "Egypt"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EGYPT"
+    }
+   ]
+  }
+ ]
+}

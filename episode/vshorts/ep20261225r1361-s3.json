@@ -1,0 +1,40 @@
+{
+ "title": "WEAPONS FACTORY / ANCIENT MASS",
+ "shortTitle": [
+  "WEAPONS FACTORY",
+  "ANCIENT MASS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1361/karnak_temple_gro_er_s_ulens.jpg",
+   "caption": "Karnak Temple relief",
+   "sub": "Thebes",
+   "move": "in",
+   "narration": "At his new capital Pi-Ramesses, the pharaoh built massive factories for war.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "250",
+   "label": "CHARIOTS IN 2 WEEKS",
+   "narration": "They produced about 1,000 weapons and 250 chariots in just a couple of weeks.",
+   "shots": [],
+   "bg": "images/ep20261225r1361/ramses_and_the_pharaohs_gold.jpg"
+  },
+  {
+   "type": "text",
+   "text": "SUBSCRIBE TO POLO",
+   "narration": "Subscribe to Polo for more untold history every day.",
+   "shots": [],
+   "bg": "images/ep20261225r1361/ram_headed_falcon_amulet_e_8.jpg"
+  }
+ ]
+}

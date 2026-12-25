@@ -1,0 +1,50 @@
+{
+ "title": "PIRATE AMBUSH / SHERDEN SEA BATTLE",
+ "shortTitle": [
+  "PIRATE AMBUSH",
+  "SHERDEN SEA BATTLE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1361/ramses_ii_relief_from_memphi.jpg",
+   "caption": "Prisoners relief",
+   "sub": "Cairo",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "In his second year, Sherden pirates attacked cargo ships along Egypt's Mediterranean coast.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "NILE DELTA",
+   "narration": "Ramesses patiently lured them in before ambushing their warships in a stunning naval trap.",
+   "shots": [],
+   "bg": "images/ep20261225r1361/ramses_and_the_pharaohs_gold.jpg"
+  },
+  {
+   "type": "text",
+   "text": "WATCH FULL VIDEO ON POLO",
+   "narration": "Check out the full video on Polo to uncover more ancient secrets.",
+   "shots": [],
+   "bg": "images/ep20261225r1361/ram_headed_falcon_amulet_e_8.jpg"
+  }
+ ]
+}
