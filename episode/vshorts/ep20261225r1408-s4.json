@@ -1,0 +1,34 @@
+{
+ "title": "GRADE 16 FIRE / LIGHTNING CONSECRATED",
+ "shortTitle": [
+  "GRADE 16 FIRE",
+  "LIGHTNING CONSECRATED"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1408/zoroastrianpriest_banier1741.jpg",
+   "caption": "Priest performing ritual",
+   "sub": "Historical art",
+   "move": "in",
+   "old": true,
+   "narration": "This is an Atash Behram, the highest grade of Zoroastrian fire. It is consecrated from sixteen different sources.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "16",
+   "label": "Consecration sources",
+   "narration": "One of those required sources is fire originally created by a direct lightning strike.",
+   "shots": [],
+   "bg": "images/ep20261225r1408/iranshah_atash_behram_front.jpg"
+  }
+ ]
+}

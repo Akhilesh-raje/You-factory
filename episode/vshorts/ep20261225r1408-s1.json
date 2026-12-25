@@ -1,0 +1,42 @@
+{
+ "title": "1,500-YEAR FIRE / NEVER GOES OUT",
+ "shortTitle": [
+  "1,500-YEAR FIRE",
+  "NEVER GOES OUT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1408/zoroastrian_fire_temple_yazd.jpg",
+   "caption": "Yazd Eternal Fire",
+   "sub": "Iran",
+   "move": "in",
+   "fit": "contain",
+   "narration": "This sacred fire in Yazd has burned continuously for over fifteen hundred years. It was first kindled by a Sassanid Shah in forty-seventy AD.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "YAZD, IRAN",
+   "narration": "It survived centuries of relocation across Iran before finding a permanent home in nineteen thirty-four.",
+   "shots": [],
+   "bg": "images/ep20261225r1408/iranshah_atash_behram_front.jpg"
+  }
+ ]
+}

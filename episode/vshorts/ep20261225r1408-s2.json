@@ -1,0 +1,35 @@
+{
+ "title": "THE SECRET FUEL / UNDERGROUND GAS",
+ "shortTitle": [
+  "THE SECRET FUEL",
+  "UNDERGROUND GAS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1408/gas_flame.jpg",
+   "caption": "Natural gas flame",
+   "sub": "Geological seep",
+   "move": "in",
+   "narration": "How does an eternal flame stay lit for centuries? Natural underground gas seeps across the Iranian plateau provide the fuel.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1408/atesgah1.jpg",
+   "caption": "Eternal fire temple",
+   "sub": "Gas vent",
+   "move": "left",
+   "old": true,
+   "narration": "Ancient priests harnessed these natural vents, creating fires that ancients viewed as divine.",
+   "shots": []
+  }
+ ]
+}
