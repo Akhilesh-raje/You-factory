@@ -1,13 +1,5 @@
 [
  {
-  "run": "51625925313",
-  "date": "2026-12-24 17:04",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow step failed because the primary Gemini LLM experienced temporary 503 service unavailable errors and Wikimedia Commons searches failed due to high traffic, causing subsequent retries to exhaust free tier rate limits.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51628935899",
   "date": "2026-12-24 17:36",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "transient",
   "summary": "The YouTube upload or Google Drive archival step experienced a temporary network timeout or API glitch during execution. Re-running the workflow should complete successfully.",
+  "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51840465902",
+  "date": "2026-12-25 20:57",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step or subsequent Google Drive archiving encountered a temporary network or API glitch while communicating with external services, causing the script to exit with an error.",
   "action": "already a retry - waiting for the next scheduled run"
  }
 ]
