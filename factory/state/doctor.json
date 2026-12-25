@@ -1,13 +1,5 @@
 [
  {
-  "run": "51471104167",
-  "date": "2026-12-24 02:22",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The writing step died because every free OpenRouter model it tried came back with HTTP 429 'temporarily rate-limited upstream' at the same moment, so no text could be generated. Nothing in the repo is broken by this; the same job should succeed on a retry once the free-model providers cool down (though note the earlier attempts also failed a 'only 0 Shorts written' check, which is worth a separate look if it recurs).",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51489713013",
   "date": "2026-12-24 02:35",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue"
+ },
+ {
+  "run": "51690610994",
+  "date": "2026-12-25 02:21",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "bug",
+  "summary": "The episode-writing script failed after four attempts because its Shorts section came back empty every time, and the script treats an empty Shorts list as a hard stop instead of retrying or falling back. One attempt also crashed on a missing 'scenes' field, showing the code doesn't handle incomplete AI responses.",
+  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/389 - auto-merged and re-ran"
  }
 ]
