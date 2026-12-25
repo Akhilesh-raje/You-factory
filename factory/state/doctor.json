@@ -1,13 +1,5 @@
 [
  {
-  "run": "51524381412",
-  "date": "2026-12-24 06:28",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue"
- },
- {
   "run": "51525350839",
   "date": "2026-12-24 06:35",
   "step": "1 Find topic",
@@ -792,8 +784,16 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "51743403479",
-  "date": "2026-12-25 07:15",
+  "run": "51743186155",
+  "date": "2026-12-25 07:12",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51744484538",
+  "date": "2026-12-25 07:21",
   "step": "1 Find topic",
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
