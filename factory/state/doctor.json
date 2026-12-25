@@ -1,13 +1,5 @@
 [
  {
-  "run": "51571767007",
-  "date": "2026-12-24 11:36",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "Wikimedia Commons experienced temporary 'too busy' search errors and free LLM providers hit occasional rate limits or returned malformed JSON, causing the episode generation step to fail after multiple attempts.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51571983463",
   "date": "2026-12-24 11:44",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step or subsequent drive archiving encountered a temporary network or API rate fluctuation that caused the process to exit with a non-zero status code. Retrying the workflow run should succeed once the transient infrastructure issue clears.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51798145833",
+  "date": "2026-12-25 14:45",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated run failed because all available free LLM models and fallback providers hit their daily rate limits (HTTP 429) or returned JSON parsing errors during script execution.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
