@@ -394,7 +394,7 @@ def llm_json(prompt, system="", max_tokens=16000, temperature=0.7, cheap=False):
         if model in _DEAD_MODELS:
             continue
         try:
-            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={gkey}"
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model + ('-exp' if '2.0' in model and 'exp' not in model else '')}:generateContent?key={gkey}"
             body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
                     "generationConfig": {"responseMimeType": "application/json", "temperature": temperature,
                                          "maxOutputTokens": max_tokens}}
