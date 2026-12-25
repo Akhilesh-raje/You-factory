@@ -1,13 +1,5 @@
 [
  {
-  "run": "51581272199",
-  "date": "2026-12-24 12:17",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube upload failed during the execution, likely due to hitting the daily YouTube Data API upload quota limit.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51596466541",
   "date": "2026-12-24 14:05",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "7 Archive to Google Drive (one folder per video) and prune",
   "kind": "transient",
   "summary": "The Google Drive archive script encountered a temporary network or API timeout while uploading the video folder, which typically succeeds upon retry.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51809845271",
+  "date": "2026-12-25 16:03",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The Wikimedia Commons search API temporarily failed due to high load (CirrusSearch too busy), resulting in insufficient free-license photo candidates for the selected topic and causing the research step to abort.",
   "action": "re-ran the factory once"
  }
 ]
