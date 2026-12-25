@@ -1,13 +1,5 @@
 [
  {
-  "run": "51628935899",
-  "date": "2026-12-24 17:36",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "All available free Gemini and OpenRouter LLM models exceeded their rate limits and daily quotas during the research and writing step.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51630622139",
   "date": "2026-12-24 17:41",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step or subsequent Google Drive archiving encountered a temporary network or API glitch while communicating with external services, causing the script to exit with an error.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51856281028",
+  "date": "2026-12-25 22:50",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The workflow run failed because the Wikimedia Commons search API returned 'cirrussearch-too-busy-error' and the AI text generation models hit rate limits (HTTP 429) during multiple retries, ultimately causing the episode generation script to only produce 2 out of the required 4 Shorts.",
+  "action": "re-ran the factory once"
  }
 ]
