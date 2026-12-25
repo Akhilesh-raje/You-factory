@@ -1,13 +1,5 @@
 [
  {
-  "run": "51625953376",
-  "date": "2026-12-24 16:53",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow failed due to Wikimedia Commons returning rate limit and busy errors during the photo search stage, along with transient API rate limits on the free LLM models.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51625925313",
   "date": "2026-12-24 17:04",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The automated writing process failed because free AI model rate limits and daily quotas were exceeded across available providers while attempting to expand the script past the minimum word count threshold.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51838934703",
+  "date": "2026-12-25 20:45",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload or Google Drive archival step experienced a temporary network timeout or API glitch during execution. Re-running the workflow should complete successfully.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
