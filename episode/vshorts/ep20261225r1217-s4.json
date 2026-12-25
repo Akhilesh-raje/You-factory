@@ -1,0 +1,49 @@
+{
+ "title": "THREE WALLS OF / THE MOUNTAINS TRAP IT",
+ "shortTitle": [
+  "THREE WALLS OF",
+  "THE MOUNTAINS TRAP IT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Three mountain ranges box in this plain: the Andes, the Perijá, and the Mérida Cordillera. The Perijá peaks hit about 3,750 metres.",
+   "type": "photo",
+   "src": "images/ep20261225r1217/maracaibo_msi_2021.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1217/maracaibo_oli_2021.jpg",
+   "caption": "The lake and the mountains",
+   "sub": "Landsat 8, 2021",
+   "move": "left",
+   "fit": "contain",
+   "narration": "Warm, wet air blows in off the lake. Then it hits the wall. It has nowhere to go but up.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "250",
+   "label": "flashes per km² per year",
+   "narration": "Up is where storms are born. That swamp area gets about 250 flashes per square kilometre a year.",
+   "shots": [],
+   "bg": "images/ep20261225r1217/maracaibo_oli_2021.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1217/catatumbo_lightning_13634800.jpg",
+   "caption": "The peak month",
+   "sub": "Catatumbo lightning",
+   "move": "right",
+   "narration": "And at the September peak, up to 280 strikes an hour — for up to nine hours.",
+   "shots": []
+  }
+ ]
+}

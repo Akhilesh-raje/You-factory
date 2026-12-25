@@ -1,0 +1,1008 @@
+{
+ "title": "Why Does This One LAKE Get Struck by Lightning Every Night?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/catatumbo_lightning_rayo_del.jpg",
+   "caption": "The Everlasting Storm",
+   "sub": "Lake Maracaibo, Venezuela",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "In northwestern Venezuela there's a lake where the sky flashes — 16 to 40 times every minute, for nine hours straight. Sailors once steered their ships by it. I'm Maya, and this is Polo — and honestly, this one bent my brain.",
+   "shots": [
+    {
+     "cue": "venezuela",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAKE MARACAIBO"
+    },
+    {
+     "cue": "sailors",
+     "type": "image",
+     "src": "images/ep20261225r1217/catatumbo_lightning_14167710.jpg",
+     "caption": "Flashes over the water",
+     "sub": "Catatumbo region",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/global_lightning_frequency.jpg",
+   "caption": "Where lightning happens",
+   "sub": "Global sensor data",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "It's called the Catatumbo lightning, and it's the most concentrated lightning on Earth. About 250 flashes per square kilometre, per year. Nowhere else comes close. But here's what makes no sense: why this one swamp, and not the whole coast?",
+   "shots": [
+    {
+     "cue": "250",
+     "type": "info",
+     "kind": "bars",
+     "title": "Flashes per minute",
+     "sub": "Catatumbo storm range",
+     "items": [
+      {
+       "label": "Low end",
+       "value": 16.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "High end",
+       "value": 40.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "coast",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ONE SWAMP ONLY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/sunset_at_congo_mirador_2397.jpg",
+   "caption": "Stilt village on the lake",
+   "sub": "Congo Mirador, Zulia",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "Local people have a name for it. The Barí call this place 'House of Thunder.' The Wayuu say it's a signal from nature — a reminder of respect and strength. And they've had thousands of years to think about it.",
+   "shots": [
+    {
+     "cue": "barí",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HOUSE OF THUNDER"
+    },
+    {
+     "cue": "wayuu",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WAYUU HOMELAND"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/port_and_lighthouse_overnigh.jpg",
+   "caption": "A storm as a beacon",
+   "sub": "Lightning over a harbour",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "Because the storm isn't new. Spanish and Portuguese sailors called it the 'Lighthouse of Maracaibo' — it's visible for miles across the water. In 1841 a geographer wrote that it 'directs the navigators as a lighthouse.'",
+   "shots": [
+    {
+     "cue": "miles",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VISIBLE FOR MILES"
+    },
+    {
+     "cue": "1841",
+     "type": "image",
+     "src": "images/ep20261225r1217/lightning_2012.jpg",
+     "caption": "Lightning, up close",
+     "sub": "Storm discharge",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/maracaibo_oli_2021.jpg",
+   "caption": "Lake Maracaibo from orbit",
+   "sub": "Landsat 8, 2021",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "So what turns one corner of a lake into a lightning machine? It starts with something you can't see from a satellite — the shape of the land around it. And the shape is... unusual.",
+   "shots": [
+    {
+     "cue": "shape",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE TRAP"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THREE WALLS AND A SWAMP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/maracaibo_msi_2021.jpg",
+   "caption": "The lake's shape",
+   "sub": "Sentinel-2, 2021",
+   "move": "out",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "Lake Maracaibo is enormous — about 13,500 square kilometres, if counted as a lake the biggest in South America. But the lightning doesn't spread across all of it. It concentrates in one spot: the bog where the Catatumbo River flows in.",
+   "shots": [
+    {
+     "cue": "13,500",
+     "type": "info",
+     "kind": "bars",
+     "title": "Lake Maracaibo",
+     "sub": "Size and shape",
+     "items": [
+      {
+       "label": "Area, km²",
+       "value": 13512.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Max depth, m",
+       "value": 35.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Shoreline, km",
+       "value": 1000.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "catatumbo",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CATATUMBO RIVER"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Venezuela",
+    "Colombia"
+   ],
+   "highlight": [
+    "Venezuela"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "57% OF THE WATER",
+   "date": "TODAY",
+   "narration": "And the river matters. The Catatumbo supplies about 57% of all the water entering the lake. It comes in from the west and drops its load in a bird-foot delta of swamp and marsh — exactly where the storms like to sit.",
+   "shots": [
+    {
+     "cue": "delta",
+     "type": "image",
+     "src": "images/ep20261225r1217/bora_pontederia_crassipes_en.jpg",
+     "caption": "Swamp cover",
+     "sub": "Water plants, Zulia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Venezuela",
+    "Colombia"
+   ],
+   "highlight": [
+    "Venezuela"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THREE WALLS",
+   "date": "TODAY",
+   "narration": "Now look at what surrounds this plain. Three mountain ranges wrap it from three sides: the Andes, the Perijá Mountains, and the Mérida Cordillera. The Perijá peaks reach about 3,750 metres. That's a wall, a wall, and a wall.",
+   "shots": [
+    {
+     "cue": "perijá",
+     "type": "info",
+     "kind": "compare",
+     "title": "Height above sea level",
+     "items": [
+      {
+       "label": "Perijá peaks",
+       "value": "3,750 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Storm cloud base",
+       "value": "1,000 m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "wall",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia",
+      "Peru"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE ANDES"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Venezuela",
+    "Colombia"
+   ],
+   "highlight": [
+    "Venezuela"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "AIR GOES UP",
+   "date": "TODAY",
+   "narration": "Here's the engine. Winds blow across the lake and the hot, swampy plains, picking up heat and moisture. Then they hit those ridges. The air has nowhere to go but up — and up is where storms are born.",
+   "shots": [
+    {
+     "cue": "moisture",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WARM, WET AIR"
+    },
+    {
+     "cue": "where",
+     "type": "image",
+     "src": "images/ep20261225r1217/catatumbo_lightning_13634800.jpg",
+     "caption": "Storm building",
+     "sub": "Catatumbo lightning",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/cc_lightning_albury_nsw_jpg.jpg",
+   "caption": "Cloud-to-cloud lightning",
+   "sub": "Night storm",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "That should give you daytime storms. But this lightning mostly comes at night — and it barely makes a sound. Which means something else is running on a schedule. The storm is waiting for the sun to go down.",
+   "shots": [
+    {
+     "cue": "night",
+     "type": "image",
+     "src": "images/ep20261225r1217/lightning_2012.jpg",
+     "caption": "After dark",
+     "sub": "Storm discharge",
+     "move": "out"
+    },
+    {
+     "cue": "schedule",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NIGHTLY"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NIGHT SHIFT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Venezuela",
+    "Colombia"
+   ],
+   "highlight": [
+    "Venezuela"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COLD MEETS WARM",
+   "date": "TODAY",
+   "narration": "At night, cold air slides down from the Andes and meets the warm, wet air sitting over the lake. That collision runs on a timetable. The storms fire up after dark, and they keep going for hours — sometimes nine of them.",
+   "shots": [
+    {
+     "cue": "timetable",
+     "type": "image",
+     "src": "images/ep20261225r1217/catatumbo_lightning_14167710.jpg",
+     "caption": "After sunset",
+     "sub": "Catatumbo region",
+     "move": "left"
+    },
+    {
+     "cue": "hours",
+     "type": "info",
+     "kind": "bars",
+     "title": "One night of lightning",
+     "sub": "Typical Catatumbo storm",
+     "items": [
+      {
+       "label": "Hours of storm",
+       "value": 9.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Flashes/min, low",
+       "value": 16.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Flashes/min, high",
+       "value": 40.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/catatumbo_lightning_rayo_del.jpg",
+   "caption": "The sky glows",
+   "sub": "Catatumbo lightning",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "And these aren't flashes like a normal storm. They happen mostly inside the clouds — so from the ground, the whole sky just... glows. Almost silent. In summer you can get dry lightning: flashes with no rain at all.",
+   "shots": [
+    {
+     "cue": "clouds",
+     "type": "image",
+     "src": "images/ep20261225r1217/cc_lightning_albury_nsw_jpg.jpg",
+     "caption": "Inside the cloud",
+     "sub": "Cloud-to-cloud flash",
+     "move": "in"
+    },
+    {
+     "cue": "summer",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DRY LIGHTNING"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/global_lightning_frequency.jpg",
+   "caption": "Lightning and chemistry",
+   "sub": "Global sensor data",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "One more odd detail: all those flashes manufacture ozone. Whether any of it ever reaches the ozone layer is still argued about.",
+   "shots": [
+    {
+     "cue": "ever",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OZONE QUESTION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/catatumbo_lightning_13634800.jpg",
+   "caption": "Then it went dark",
+   "sub": "Catatumbo lightning",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "But there's a catch. The lightning isn't constant all year. It shifts — different months, different years. In 2010 it just stopped. January to March: nothing. People started to wonder if the storm had died for good.",
+   "shots": [
+    {
+     "cue": "2010",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THREE MONTHS DARK"
+    },
+    {
+     "cue": "died",
+     "type": "image",
+     "src": "images/ep20261225r1217/maracaibo_msi_2021.jpg",
+     "caption": "A quiet lake",
+     "sub": "Sentinel-2, 2021",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/pollution_in_maracaibo_lake.jpg",
+   "caption": "The oil lake",
+   "sub": "Lake Maracaibo, Zulia",
+   "move": "right",
+   "old": true,
+   "date": "TODAY",
+   "narration": "It came back. So what actually feeds it? Scientists have chased that question for a century — and one of their best guesses came from an oil field.",
+   "shots": [
+    {
+     "cue": "century",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OIL LAKE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE METHANE GUESS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/pollution_in_maracaibo_lake.jpg",
+   "caption": "Oil beneath the water",
+   "sub": "Lake Maracaibo",
+   "move": "left",
+   "old": true,
+   "date": "1990S",
+   "narration": "Lake Maracaibo sits in a fault basin loaded with oil and gas. It's Venezuela's main oil-producing region. The first Spaniards to arrive used tar seeping out of the water to patch their ships. So in the late 1990s, researchers asked a fair question.",
+   "shots": [
+    {
+     "cue": "oil-producing",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OIL BASIN"
+    },
+    {
+     "cue": "tar",
+     "type": "image",
+     "src": "images/ep20261225r1217/general_rafael_urdaneta_brid.jpg",
+     "caption": "The oil port today",
+     "sub": "Lake Maracaibo",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Venezuela",
+    "Colombia"
+   ],
+   "highlight": [
+    "Venezuela"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "METHANE?",
+   "date": "1990S",
+   "narration": "Could methane be doing it? Four studies between 1997 and 2000 argued that gas from the swamps and the oil deposits was a major cause. Methane rising off the water, charging the air. It sounded perfect.",
+   "shots": [
+    {
+     "cue": "swamps",
+     "type": "image",
+     "src": "images/ep20261225r1217/bora_pontederia_crassipes_en.jpg",
+     "caption": "Gas from the marsh",
+     "sub": "Water plants, Zulia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "What the methane model predicts",
+   "items": [
+    {
+     "label": "Dry season",
+     "value": "More lightning",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Wet season",
+     "value": "Less lightning",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1990S",
+   "narration": "Then the data fought back. If methane were the cause, the lightning should peak in the dry season — January and February — and drop in the wet months. It does the opposite. So the tidy answer fell apart.",
+   "shots": [
+    {
+     "cue": "opposite",
+     "type": "image",
+     "src": "images/ep20261225r1217/mikalojus_konstantinas_ciurl.jpg",
+     "caption": "Reality disagrees",
+     "move": "in",
+     "sub": "Catatumbo lightning"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/maracaibo_oli_2021.jpg",
+   "caption": "Mapping the marshes",
+   "sub": "Landsat 8, 2021",
+   "move": "in",
+   "fit": "contain",
+   "date": "1990S",
+   "narration": "Another researcher, Andrei Zavrotsky, spent years in the marshes and mapped several epicentres. In 1991 he pointed to cold and warm air currents meeting — and, oddly, speculated about uranium in the bedrock. Honest answer: scientists still argue.",
+   "shots": [
+    {
+     "cue": "1991",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEVERAL EPICENTRES"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Venezuela",
+    "Colombia"
+   ],
+   "highlight": [
+    "Venezuela"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WHO WATCHED FIRST?",
+   "date": "1990S",
+   "narration": "So if methane isn't the whole story, what is? Turns out the people who've watched this storm the longest already had a pretty good idea of what it was.",
+   "shots": [
+    {
+     "cue": "longest",
+     "type": "image",
+     "src": "images/ep20261225r1217/iguana_in_the_maracaibo_wild.jpg",
+     "caption": "Life on the shore",
+     "sub": "Lake Maracaibo",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIGHTHOUSE OF MARACAIBO",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/port_and_lighthouse_overnigh.jpg",
+   "caption": "A beacon in the dark",
+   "sub": "Lightning over a harbour",
+   "move": "in",
+   "date": "1499–1841",
+   "narration": "Long before satellites, this storm was a landmark. Alexander von Humboldt described it in 1826. And sailors crossing the lake at night could find their way by the flashes on the horizon.",
+   "shots": [
+    {
+     "cue": "humboldt",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "A LANDMARK"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/sunset_at_congo_mirador_2397.jpg",
+   "caption": "Stilt houses on the lake",
+   "sub": "Congo Mirador, Zulia",
+   "move": "out",
+   "date": "1499–1841",
+   "narration": "The people who lived on the lake's edge had their own name for the water: Coquivacoa. In 1499, when Vespucci and Ojeda sailed in, the stilt houses reminded Vespucci of Venice. That's where the name Venezuela — 'Little Venice' — comes from.",
+   "shots": [
+    {
+     "cue": "venice",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Italy"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LITTLE VENICE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/escudo_estado_zulia.jpg",
+   "caption": "Coat of arms of Zulia",
+   "sub": "Venezuela",
+   "move": "in",
+   "fit": "contain",
+   "date": "1499–1841",
+   "narration": "And the storm itself is on the flag of Zulia state. It's on the coat of arms. It's in the state anthem. When a weather event earns a place on a flag, you know it isn't a freak — it's part of who people are.",
+   "shots": [
+    {
+     "cue": "flag",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STATE OF ZULIA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/lighting_barrage.jpg",
+   "caption": "Reading the sky",
+   "sub": "Night storm",
+   "move": "out",
+   "date": "1499–1841",
+   "narration": "So is it a freak of nature, or something we can actually predict? Turns out this storm leaves a fingerprint in the wind itself — and that fingerprint can be read months ahead.",
+   "shots": [
+    {
+     "cue": "predict",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FORECASTABLE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANSWER IS THE WIND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Venezuela",
+    "Colombia"
+   ],
+   "highlight": [
+    "Venezuela"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE FUNNEL",
+   "date": "2016",
+   "narration": "So here's the answer. Warm, wet air gathers over the lake and the swampy plains all day. At night, mountain air slides down and shoves it upward. Three ranges — the Andes, Perijá, Mérida — funnel it into one narrow spot. Repeat, every night, for most of the year.",
+   "shots": [
+    {
+     "cue": "night",
+     "type": "image",
+     "src": "images/ep20261225r1217/baltic_thunder.jpg",
+     "caption": "After dark",
+     "sub": "Thunder under the stars",
+     "move": "left"
+    },
+    {
+     "cue": "mérida",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THREE RANGES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/museu_rom_ntic_can_papiol_ma.jpg",
+   "caption": "The world's hotspot",
+   "move": "in",
+   "sub": "Global sensor data",
+   "date": "2016",
+   "narration": "Push moist air up fast enough and it builds electrical charge. The result: about 250 flashes per square kilometre per year — the highest density on Earth. At the September peak, up to 280 strikes an hour.",
+   "shots": [
+    {
+     "cue": "september",
+     "type": "info",
+     "kind": "bars",
+     "title": "September peak",
+     "sub": "Lake Maracaibo",
+     "items": [
+      {
+       "label": "Strikes per hour",
+       "value": 280.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Strikes per minute",
+       "value": 28.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Hours of storm",
+       "value": 9.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Venezuela",
+    "Colombia",
+    "Brazil",
+    "Guyana"
+   ],
+   "highlight": [
+    "Venezuela"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CLIMATE DRIVERS",
+   "date": "2016",
+   "narration": "And bigger forces steer it: the Inter-Tropical Convergence Zone, El Niño, the Caribbean Low-Level Jet, and a local wind called the Lake Maracaibo Low-Level Jet. A 2016 study showed you can forecast this lightning months ahead.",
+   "shots": [
+    {
+     "cue": "2016",
+     "type": "image",
+     "src": "images/ep20261225r1217/lighting_barrage.jpg",
+     "caption": "Months ahead",
+     "sub": "Night storm",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Venezuela",
+    "Colombia"
+   ],
+   "highlight": [
+    "Venezuela"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE MACHINE",
+   "date": "2016",
+   "narration": "So that's why one lake gets hammered. Not magic. A bowl of mountains, a hot swamp, a nightly wind — and a river that keeps the air loaded with water. The sky over Maracaibo is a machine that never fully switches off.",
+   "shots": [
+    {
+     "cue": "machine",
+     "type": "image",
+     "src": "images/ep20261225r1217/general_rafael_urdaneta_brid.jpg",
+     "caption": "Maracaibo today",
+     "sub": "Lake Maracaibo",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1217/explosionsartiger_dampfdruck.jpg",
+   "caption": "Lightning as a lighthouse",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Storm over a harbour",
+   "date": "2016",
+   "narration": "One last thing. The Wayuu call the storm a reminder of respect. Honestly — a sky that flashes 40 times a minute earns that. So what would you do: watch it all night, or run? Tell me in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "wayuu",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Colombia"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RESPECT THE SKY"
+    }
+   ]
+  }
+ ]
+}

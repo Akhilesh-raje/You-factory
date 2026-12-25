@@ -1,0 +1,50 @@
+{
+ "title": "IT JUST STOPPED / WHY 2010 WENT DARK",
+ "shortTitle": [
+  "IT JUST STOPPED",
+  "WHY 2010 WENT DARK"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1217/catatumbo_lightning_14167710.jpg",
+   "caption": "Then nothing",
+   "sub": "Catatumbo region",
+   "move": "in",
+   "narration": "In 2010, the stormiest place on Earth went quiet. January, February, March — nothing. People wondered if the Catatumbo lightning was gone for good.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "250",
+   "label": "flashes per km² per year",
+   "narration": "This is a place that gets about 250 lightning flashes per square kilometre a year. And then, for three months, zero.",
+   "shots": [],
+   "bg": "images/ep20261225r1217/maracaibo_msi_2021.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Venezuela",
+    "Colombia"
+   ],
+   "highlight": [
+    "Venezuela"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "THREE MONTHS DARK",
+   "narration": "Researchers pointed at a drought. The storm came back. But the silence proved something big: this lightning depends on the weather around it, not just the swamp.",
+   "shots": [],
+   "bg": "images/ep20261225r1217/maracaibo_oli_2021.jpg"
+  }
+ ]
+}
