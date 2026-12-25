@@ -1,0 +1,50 @@
+{
+ "title": "जमता क्यों नहीं / अंटार्कटिका का विज्ञान",
+ "shortTitle": [
+  "जमता क्यों नहीं",
+  "अंटार्कटिका का विज्ञान"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1374/taylor_glacier_antarctica_2.jpg",
+   "caption": "Taylor Glacier",
+   "sub": "Antarctica",
+   "move": "in",
+   "narration": "अंटार्कटिका में माइनस 7 डिग्री तापमान होने पर भी यह पानी क्यों नहीं जमता?",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1374/blood_falls_aerial_view_2014.jpg",
+   "caption": "Brine outflow",
+   "sub": "Glacier snout",
+   "move": "left",
+   "narration": "क्योंकि इस पानी में सामान्य समंदर से तीन गुना ज्यादा नमक घुला हुआ है।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1374/mcmurdo_dry_valleys_2140.jpg",
+   "caption": "Dry Valleys",
+   "sub": "Antarctica",
+   "move": "out",
+   "narration": "नमक की अधिकता इसका फ्रीजिंग पॉइंट बहुत नीचे गिरा देती है।",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Polo Hindi",
+   "narration": "साइंस की ऐसी ही दिलचस्प कहानियों के लिए Polo Hindi पर आएं!",
+   "shots": [],
+   "bg": "images/bharat-ep20261225r1374/blood_falls_aerial_view_2014.jpg"
+  }
+ ]
+}

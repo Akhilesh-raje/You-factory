@@ -1,0 +1,51 @@
+{
+ "title": "मंगल ग्रह का राज़ / अंटार्कटिका कनेक्शन",
+ "shortTitle": [
+  "मंगल ग्रह का राज़",
+  "अंटार्कटिका कनेक्शन"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1374/antarctica_relief_location_m.jpg",
+   "caption": "Antarctica map",
+   "sub": "Global",
+   "move": "in",
+   "fit": "contain",
+   "narration": "अंटार्कटिका की यह खून जैसी दिखने वाली जगह अंतरिक्ष वैज्ञानिकों की सबसे पसंदीदा जगह क्यों है?",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1374/c77190s1_ant_map_ross_island.jpg",
+   "caption": "Ross Island",
+   "sub": "Map",
+   "move": "left",
+   "narration": "क्योंकि वैज्ञानिक मानते हैं कि मंगल या बृहस्पति के चंद्रमा 'यूरोपा' पर भी ऐसा ही माहौल हो सकता है।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1374/blood_falls_2474051_e40871ef.jpg",
+   "caption": "Blood Falls",
+   "sub": "Victoria Land",
+   "move": "out",
+   "narration": "बर्फ के नीचे छिपे ये पानी के पूल एलियन लाइफ खोजने की सबसे बड़ी उम्मीद हैं।",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Watch full video on Polo Hindi",
+   "narration": "पूरी वीडियो देखने के लिए Polo Hindi चैनल पर अभी जाएं!",
+   "shots": [],
+   "bg": "images/bharat-ep20261225r1374/blood_falls_aerial_view_2014.jpg"
+  }
+ ]
+}

@@ -1,0 +1,607 @@
+{
+ "title": "Antarctica Ki Is Barf Se Khoon Ki Nadi Kyun Bahti Hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/blood_falls_2474051_e40871ef.jpg",
+   "caption": "Blood Falls",
+   "sub": "Victoria Land",
+   "move": "in",
+   "date": "1911",
+   "narration": "अंटार्कटिका की सफेद बर्फीली चादर के बीचों-बीच एक ऐसा झरना है... जहाँ से खून की तरह लाल पानी बहता है। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—और आज की यह कहानी सचमुच दिमाग घुमा देने वाली है।",
+   "shots": [
+    {
+     "cue": "झरना",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/tatort_blood_falls_162939698.jpg",
+     "caption": "Red stream",
+     "sub": "Taylor Glacier",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/blood_falls_by_peter_rejcek.jpg",
+   "caption": "Taylor Glacier snout",
+   "sub": "McMurdo Dry Valleys",
+   "move": "out",
+   "date": "1911",
+   "narration": "साल 1911 में ऑस्ट्रेलियन जियोलॉजिस्ट थॉमस ग्रिफिथ टेलर ने पहली बार इस अजीब जगह को देखा था। शुरुआत में लोगों को लगा कि शायद यह लाल शैवाल यानी algae की वजह है... पर सच फेरस आयरन ऑक्साइड का निकला।",
+   "shots": [
+    {
+     "cue": "शैवाल",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/blood_falls_2010_01.jpg",
+     "caption": "Blood Falls view",
+     "sub": "Lake Bonney",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "400 मीटर नीचे कैद समंदर",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TAYLOR GLACIER",
+   "date": "5 MILLION YEARS AGO",
+   "narration": "गौर करने वाली बात ये है कि यह पानी किसी आम झील से नहीं आता। यह टेलर ग्लेशियर के करीब 400 मीटर नीचे दबे एक रहस्यमयी पूल से निकलता है, जो इसके छोटे से मुहाने से कई किलोमीटर दूर है।",
+   "shots": [
+    {
+     "cue": "पूल",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/blood_falls1_f_low_res_nsf_g.jpg",
+     "caption": "Subglacial pool diagram",
+     "sub": "Cross-section",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/c77198s1_ant_map_taylor_glac.jpg",
+   "caption": "Topographic map",
+   "sub": "Taylor Glacier area",
+   "move": "out",
+   "date": "5 MILLION YEARS AGO",
+   "narration": "करीब 50 लाख साल पहले मियोसीन काल में जब समुद्र का स्तर ऊँचा था, तब यहाँ एक फ्योर्ड को ग्लेशियर ने अलग कर दिया था। फिर पानी हमेशा के लिए कैद हो गया... पर आज तक यह जमा क्यों नहीं?",
+   "shots": [
+    {
+     "cue": "कैद",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/taylor_glacier_antarctica_2.jpg",
+     "caption": "Dry Valleys",
+     "sub": "Antarctica",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "जमा क्यों नहीं हुआ पानी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/blood_falls_2010_12_14.jpg",
+   "caption": "Salty water seep",
+   "sub": "Taylor Glacier",
+   "move": "in",
+   "date": "GEOLOGICAL MYSTERY",
+   "narration": "जवाब नमक में छिपा है। जब यह प्राचीन समुद्र का पानी ठंडा होकर बर्फ बनने लगा, तो शुद्ध बर्फ ने नमक को बाहर छोड़ दिया। इससे बचा हुआ पानी बेहद खारा हो गया—सामान्य समंदर से दो से तीन गुना ज़्यादा खारा।",
+   "shots": [
+    {
+     "cue": "खारा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/mcmurdo_dry_valleys_from_ant.jpg",
+     "caption": "Dry Valleys map",
+     "sub": "Topographic",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/blood_falls_aerial_view_2014.jpg",
+   "caption": "Aerial view",
+   "sub": "Terminus",
+   "move": "out",
+   "date": "GEOLOGICAL MYSTERY",
+   "narration": "क्रायو-कंसंट्रेशन की इस प्रक्रिया से इसका फ्रीजिंग पॉइंट बहुत नीचे गिर गया। यानी माइनस 7 डिग्री सेल्सियस पर भी यह 8 प्रतिशत सोडियम क्लोराइड वाला खारा पानी तरल बना रहा। पर फिर यह लाल रंग कहाँ से आया?",
+   "shots": [
+    {
+     "cue": "लाल",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/tatort_blood_falls_162939698.jpg",
+     "caption": "Red deposits",
+     "sub": "Ice cascade",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "लोहे और ऑक्सीजन का खेल",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/layered_websterite_in_baseme.jpg",
+   "caption": "Basement rock",
+   "sub": "McMurdo Dry Valleys",
+   "move": "in",
+   "date": "MODERN SCIENCE",
+   "narration": "यह पानी अंदर से पूरी तरह ऑक्सीजन-फ्री है और इसमें घुला हुआ है प्रचुर मात्रा में डाइवेलेंट आयरन। यह पानी नीचे चट्टानों के खनिजों को घिसकर यह आयरन बाहर निकालता है।",
+   "shots": [
+    {
+     "cue": "आयरन",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/der_helikopter_der_us_amerik.jpg",
+     "caption": "NSF transport",
+     "sub": "Antarctica",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/blood_falls_by_peter_rejcek.jpg",
+   "caption": "Stream flows",
+   "sub": "Lake Bonney",
+   "move": "out",
+   "date": "MODERN SCIENCE",
+   "narration": "जैसे ही यह खारा पानी बर्फ की किसी दरार से बाहर निकलकर हवा के संपर्क में आता है... हवा की ऑक्सीजन इसमें मौजूद फेरस आयन से मिलती है। बिल्कुल वैसे ही जैसे लोहे में ज़ंग लगती है। और घुलनशील फेरॉश अघुलनशील फेरिक ऑक्साइड बनकर पानी को लाल खून जैसा दिखा देता है!",
+   "shots": [
+    {
+     "cue": "ज़ंग",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/blood_falls_2474051_e40871ef.jpg",
+     "caption": "Blood Falls close-up",
+     "sub": "Victoria Land",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "अंधेरे में ज़िंदा बैक्टीरिया",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/rauf_auf_den_gletscher_15861.jpg",
+   "caption": "Scientific expedition",
+   "sub": "Ice drilling",
+   "move": "in",
+   "date": "MICROBIAL LIFE",
+   "narration": "लेकिन कहानी यहीं खत्म नहीं होती। वैज्ञानिकों ने जब इस जमे हुए पानी की जाँच की, तो उन्होंने पाया कि इस अंधेरे और ठंडे पानी में कम से कम 17 अलग-अलग तरह के बैक्टीरिया ज़िंदा हैं।",
+   "shots": [
+    {
+     "cue": "बैक्टीरिया",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/taylor_glacier_1958_02.jpg",
+     "caption": "Ice fall",
+     "sub": "Glaciology",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/lake_joyce.jpg",
+   "caption": "Lake Joyce ice cover",
+   "sub": "Pearse Valley",
+   "move": "out",
+   "date": "MICROBIAL LIFE",
+   "narration": "बिना सूरज की रोशनी और बिना ऑक्सीजन के ये ऑटोट्रॉफिक बैक्टीरिया सल्फेट और फेरिक आयन का उपयोग करके पिछले कम से कम 15 से 20 लाख सालों से ज़िंदा हैं। यह इस बात का सबूत है कि ज़मीन के नीचे जीवन कैसे पनप सकता है।",
+   "shots": [
+    {
+     "cue": "जीवन",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/mcmurdo_dry_valleys_2140.jpg",
+     "caption": "Dry Valleys landscape",
+     "sub": "Antarctica",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ब्रह्मांड के दूसरे रहस्यों की चाबी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/antarctica_relief_location_m.jpg",
+   "caption": "Antarctica relief map",
+   "sub": "Global position",
+   "move": "in",
+   "fit": "contain",
+   "date": "ASTROBIOLOGY",
+   "narration": "सोचिए ज़रा... पृथ्वी की यह बंजर और ठंडी जगह हमें मंगल ग्रह और बृहस्पति के बर्फीले चंद्रमा 'यूरोपा' पर जीवन खोजने में मदद कर रही है। अंतरिक्ष की पराबैंगनी किरणों से दूर ऐसे उप-हिमनद ही तो सही ठिकाने हैं।",
+   "shots": [
+    {
+     "cue": "चंद्रमा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/c77190s1_ant_map_ross_island.jpg",
+     "caption": "Ross Island map",
+     "sub": "US Antarctic Resource Center",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/taylor_valley_of_the_mcmurdo.jpg",
+   "caption": "Taylor Valley",
+   "sub": "McMurdo Dry Valleys",
+   "move": "out",
+   "date": "ASTROBIOLOGY",
+   "narration": "आपको क्या लगता है, क्या अंतरिक्ष में किसी और बर्फीली दुनिया में भी ऐसा कोई अनदेखा जीवन छिपा है? नीचे कमेंट्स में लिखकर बताइए। मैं हूँ मीरा, यह था Polo Hindi—रोज़ ऐसे ही एक नए रहस्य के लिए सब्सक्राइब कीजिए, और मिलते हैं अगली वीडियो में!",
+   "shots": [
+    {
+     "cue": "सब्सक्राइब",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/canada_glacier_taylor_valley.jpg",
+     "caption": "Canada Glacier",
+     "sub": "Taylor Valley",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "बर्फ पिघलाने वाली रोबोट तकनीक",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/taylor_glacier_antarctica_1.jpg",
+   "caption": "Helicopter mission",
+   "sub": "Dry Valleys",
+   "move": "in",
+   "date": "2014",
+   "narration": "लेकिन वैज्ञानिक इतने भर से संतुष्ट नहीं थे। इस बर्फीले पहेली को पूरी तरह सुलझाने के लिए... साल 2014 के दिसंबर में शोधकर्ताओं की एक टीम ने टेलर ग्लेशियर पर वापसी की। इस बार उनके पास एक अनोखा हथियार था—आइसमोल नाम का एक जर्मन रोबोट।",
+   "shots": [
+    {
+     "cue": "रोबोट",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/taylor_glacier_1958_03.jpg",
+     "caption": "Glacier foot",
+     "sub": "Antarctica",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/taylor_glacier_1958_04.jpg",
+   "caption": "Moraine formation",
+   "sub": "Taylor Glacier",
+   "move": "out",
+   "date": "2014",
+   "narration": "यह रोबोट बिना किसी बाहरी प्रदूषण के सीधे ग्लेशियर की बर्फ को पिघलाते हुए अंदर घुस सकता था। वैज्ञानिकों को सीधे उस प्राचीन नमकीन पानी तक पहुँचना था जो इस खूनी झरने को ज़िंदा रखे हुए था और fragile पर्यावरण को बचाना था।",
+   "shots": [
+    {
+     "cue": "बर्फ",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/taylor_glacier_antarctica_20.jpg",
+     "caption": "Glacier view",
+     "sub": "Antarctica",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/taylor_glacier_1958_01.jpg",
+   "caption": "Glacier edge moat",
+   "sub": "Taylor Valley",
+   "move": "in",
+   "date": "2014",
+   "narration": "जब इस रोबोट ने ड्रिल करके अंदर का नमूना निकाला, तो तापमान माइनस 7 डिग्री सेल्सियस दर्ज हुआ। पानी में 8 प्रतिशत सोडियम क्लोराइड यानी नमक मिला हुआ था, और इसमें 3.4 mM आयरन था जो इस कड़कड़ाती ठंड में भी इसे बहता रख रहा था।",
+   "shots": [
+    {
+     "cue": "तापमान",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/taylor_glacier_1958_02.jpg",
+     "caption": "Ice fall detail",
+     "sub": "McMurdo",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/rhone_glacier_antarctica_200.jpg",
+   "caption": "Rhone Glacier",
+   "sub": "Lake Bonney junction",
+   "move": "out",
+   "date": "2014",
+   "narration": "इन नमूनों की डीएनए बायोइन्फॉर्मेटिक जाँच ने एक और बड़ा राज़ खोल दिया। इसमें Marinobacter जैसे हालोफिलिक और साइक्रोफिलिक बैक्टीरिया मिले, जिनके पास aryl polyenes जैसे जीन क्लस्टर थे जो इन्हें रिएक्टिव ऑक्सीजन से बचाते हैं।",
+   "shots": [
+    {
+     "cue": "जाँच",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/gargoyle_ridge_in_the_mcmurd.jpg",
+     "caption": "Gargoyle Ridge",
+     "sub": "Dry Valleys",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "स्नोबॉल अर्थ का टाइम कैप्सूल",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/a_glacier_flows_through_a_se.jpg",
+   "caption": "Glacier flow",
+   "sub": "Dry Valleys",
+   "move": "in",
+   "date": "PROTEROZOIC ERA",
+   "narration": "वैज्ञानिकों का मानना है कि यह छिपा हुआ पूल डेढ़ से दो मिलियन साल पहले पूरी तरह सील हो गया था। यह एक ऐसे टाइम कैप्सूल की तरह है जो अन्य समुद्री जीवों से अलग स्वतंत्र रूप से विकसित हुआ।",
+   "shots": [
+    {
+     "cue": "कैप्सूल",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/a_close_up_of_gargoyle_ridge.jpg",
+     "caption": "Gargoyle close-up",
+     "sub": "Antarctica",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/a_close_up_of_a_glacier_flow.jpg",
+   "caption": "Flow details",
+   "sub": "McMurdo",
+   "move": "out",
+   "date": "PROTEROZOIC ERA",
+   "narration": "यही नहीं, यह इस बात का सबसे बड़ा सबूत है कि प्रोटिरोइज़ोइक युग में जब पूरी पृथ्वी 'स्नोबॉल अर्थ' यानी बर्फ के एक बड़े गोले में बदल चुकी थी... तब भी जीवन कैसे बचा रहा होगा।",
+   "shots": [
+    {
+     "cue": "पृथ्वी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/ferrar_glacier_antarctica_15.jpg",
+     "caption": "Ferrar Glacier",
+     "sub": "Antarctica",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/mcmurdo_asma_map.jpg",
+   "caption": "ASMA map",
+   "sub": "McMurdo Dry Valleys",
+   "move": "in",
+   "fit": "contain",
+   "date": "PROTEROZOIC ERA",
+   "narration": "करीब 650 से 750 मिलियन साल पहले जब समूचे महाद्वीप और उष्णकटिबंधीय समुद्र बर्फ की मोटी चादरों के नीचे दब गए थे, तब शायद ऐसे ही बर्फ से ढके महासागर ही माइक्रोबियल इकोसिस्टम का आखिरी ठिकाना बने थे।",
+   "shots": [
+    {
+     "cue": "महाद्वीप",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/canada_glacier_taylor_valley.jpg",
+     "caption": "Canada Glacier",
+     "sub": "Taylor Valley",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/mummified_seal_carcas_in_mcm.jpg",
+   "caption": "Mummified seal",
+   "sub": "Dry Valleys",
+   "move": "out",
+   "date": "PROTEROZOIC ERA",
+   "narration": "क्या आपको यकीन होता है कि धरती की इतनी कठोर और निर्जन जगह पर भी सूक्ष्मजीवों ने अपनी ऐसी अद्भुत दुनिया बसा रखी है? कमेंट्स में लिखकर अपनी राय ज़रूर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "दुनिया",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/taylor_valley_of_the_mcmurdo.jpg",
+     "caption": "Taylor Valley view",
+     "sub": "Antarctica",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "टेलर ग्लेशियर का अनोखा ढांचा",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/taylor_glacier_antarctica_2.jpg",
+   "caption": "Taylor Glacier",
+   "sub": "Dry Valleys",
+   "move": "in",
+   "date": "GLACIAL MECHANICS",
+   "narration": "लेकिन क्या आपने कभी सोचा है कि टेलर ग्लेशियर बाकी ग्लेशियरों से इतना अलग क्यों बर्ताव करता है? दुनिया के ज्यादातर ग्लेशियर आर्कटिक की तरह 'वार्म-बेस्ड' यानी पिघले पानी वाले होते हैं।",
+   "shots": [
+    {
+     "cue": "ग्लेशियर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/a_glacier_flows_through_a_se.jpg",
+     "caption": "Glacier flow",
+     "sub": "Antarctica",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/taylor_glacier_1958_04.jpg",
+   "caption": "Moraine formation",
+   "sub": "Taylor Glacier",
+   "move": "out",
+   "date": "GLACIAL MECHANICS",
+   "narration": "यानी उनका निचला हिस्सा ज़मीन पर पानी रखता है और किनारों पर स्पष्ट मलबे यानी मोरेन्स के ढेर छोड़ जाता है। लेकिन टेलर ग्लेशियर के साथ ऐसा कुछ नहीं होता क्योंकि यह अंटार्कटिका का है।",
+   "shots": [
+    {
+     "cue": "छोड़",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/layered_websterite_in_baseme.jpg",
+     "caption": "Basement Sill",
+     "sub": "McMurdo Dry Valleys",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/taylor_glacier_antarctica_20.jpg",
+   "caption": "Taylor Glacier view",
+   "sub": "Antarctica",
+   "move": "in",
+   "date": "GLACIAL MECHANICS",
+   "narration": "यह एक 'कोल्ड-बेस्ड' ग्लेशियर है। इसका मतलब है कि इसका पेंदा सीधे नीचे की ज़मीन से बिल्कुल जमा हुआ है। यह बहुत कम कटाव करता है और पुट्टी की तरह अपने ही वज़न से आगे खिसकता है।",
+   "shots": [
+    {
+     "cue": "पुट्टी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/taylor_glacier_1958_01.jpg",
+     "caption": "Glacier edge moat",
+     "sub": "Taylor Valley",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/c77190s1_ant_map_ross_island.jpg",
+   "caption": "Taylor Valley",
+   "move": "out",
+   "sub": "McMurdo Dry Valleys",
+   "date": "GLACIAL MECHANICS",
+   "narration": "नतीजा ये होता है कि यह बहुत कम मलबा उठाता है और ऊपर से इसकी सतह में दरारें कम होती हैं, जिससे यह अपेक्षाकृत सपाट और चिकना दिखाई देता है। पर इस ठंडी और सूखी घाटी में यह सफर तय कहाँ से होता है?",
+   "shots": [
+    {
+     "cue": "अपेक्षाकृत",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/blood_falls1_f_low_res_nsf_g.jpg",
+     "caption": "Canada Glacier",
+     "move": "out",
+     "sub": "Taylor Valley"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "बंजर घाटियों का सफर",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/c77198s1_ant_map_taylor_glac.jpg",
+   "caption": "Topographic map",
+   "sub": "Taylor Glacier area",
+   "move": "in",
+   "date": "MCMURDO DRY VALLEYS",
+   "narration": "यह पूरा विशाल ग्लेशियर विक्टोरिया लैंड के 2,400 मीटर ऊंचे टेलर डोम पठार से शुरू होता है और पूर्व की तरफ बहते हुए टेलर घाटी के पश्चिमी छोर तक पहुँचता है। रास्ते में यह कई अजीब जगहों से गुजरता है।",
+   "shots": [
+    {
+     "cue": "पठार",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/mcmurdo_dry_valleys_from_ant.jpg",
+     "caption": "Dry Valleys map",
+     "sub": "Topographic",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/gargoyle_ridge_in_the_mcmurd.jpg",
+   "caption": "Gargoyle Ridge",
+   "sub": "McMurdo Dry Valleys",
+   "move": "out",
+   "date": "MCMURDO DRY VALLEYS",
+   "narration": "इसके आस-पास डिपो नुनटाक जैसी जगहें हैं जहाँ लगभग ऊर्ध्वाधर डॉोलराइट चट्टानें 150 मीटर ऊँची खड़ी हैं। यहाँ तक कि फेरार ग्लेशियर भी इसके साथ जुड़ता है और फिर अलग होकर अपनी राह पकड़ लेता है।",
+   "shots": [
+    {
+     "cue": "चट्टानें",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/a_close_up_of_gargoyle_ridge.jpg",
+     "caption": "Gargoyle close-up",
+     "sub": "Antarctica",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/blood_falls_2010_01.jpg",
+   "caption": "Blood Falls view",
+   "sub": "Lake Bonney",
+   "move": "in",
+   "date": "MCMURDO DRY VALLEYS",
+   "narration": "और आखिर में यह टेलर घाटी के पश्चिम छोर पर आकर सिमट जाता है, जहाँ इसकी जीभ लेक बोनी की बर्फीली सतह पर खून जैसा लाल पानी गिराती है। यही वह जगह है जहाँ थॉमस ग्रिफिथ टेलर ने 1911 में इसे खोजा था।",
+   "shots": [
+    {
+     "cue": "जैसा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/antarctica_relief_location_m.jpg",
+     "caption": "Blood Falls",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Victoria Land"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1374/mummified_seal_carcas_in_mcm.jpg",
+   "caption": "Dry Valleys landscape",
+   "sub": "Antarctica",
+   "move": "out",
+   "date": "MCMURDO DRY VALLEYS",
+   "narration": "तो कुल मिलाकर, अंटार्कटिका की यह सूखी घाटी सिर्फ बर्फ का रेगिस्तान नहीं, बल्कि इतिहास और विज्ञान का एक ऐसा जीवंत खज़ाना है जो आज भी अपने भीतर अनगिनत रहस्य समेटे हुए है। आपको क्या लगता है, प्रकृति के ऐसे और कितने राज़ अभी बर्फ के नीचे दबे हैं? नीचे कमेंट्स में लिखकर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "रहस्य",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1374/rauf_auf_den_gletscher_15861.jpg",
+     "caption": "Mummified seal",
+     "move": "out",
+     "sub": "Dry Valleys"
+    }
+   ]
+  }
+ ]
+}
