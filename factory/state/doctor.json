@@ -1,13 +1,5 @@
 [
  {
-  "run": "51600745460",
-  "date": "2026-12-24 14:31",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow encountered temporary API rate limits and intermittent search errors from Wikimedia Commons and Gemini, causing the script to fail during the quality gate check after multiple retries.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51605286348",
   "date": "2026-12-24 15:03",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "needs_user",
   "summary": "The Google Drive archive step failed because authentication credentials (like a service account token or refresh token) are missing, expired, or lack permission.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "51823658233",
+  "date": "2026-12-25 18:13",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The workflow run failed because all free AI models and OpenRouter daily request quotas were exhausted, accompanied by intermittent Wikimedia search timeouts.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
