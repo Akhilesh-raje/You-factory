@@ -376,9 +376,16 @@ def convert(ep, name, photos):
     long_voice = CFG.get("voice_fallback", voice) if CFG.get("paid_voice_for") == "shorts" else voice
     meta = {"title": ep["title"], "localVoice": long_voice, "localSpeed": CFG["voice_speed"], "captions": True, "guide": False, **vx}
     shorts = []
-    for k, sh in enumerate(ep.get("shorts", [])[:4], 1):
+    raw_shorts = ep.get("shorts") or []
+    if not raw_shorts:
+        all_scenes = [sc for ch in ep.get("chapters", []) for sc in ch.get("scenes", [])]
+        raw_shorts = [{"title_line1": f"FACT {i+1}", "title_line2": "FROM THE VIDEO",
+                       "yt_title": f"Fact {i+1} from the video",
+                       "scenes": [{"narration": sc.get("narration", ""), "visual": sc.get("visual", {})}
+                                  for sc in all_scenes[i::4][:5]]} for i in range(4) if all_scenes[i::4][:5]]
+    for k, sh in enumerate(raw_shorts[:4], 1):
         ss = []
-        for j, sc in enumerate(sh["scenes"]):
+        for j, sc in enumerate(sh.get("scenes", [])):
             nar = str(sc.get("narration", "")).strip()
             if not nar:
                 continue
