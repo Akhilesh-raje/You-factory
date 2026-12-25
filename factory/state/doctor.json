@@ -1,13 +1,5 @@
 [
  {
-  "run": "51475483569",
-  "date": "2026-12-24 01:01",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "Every free AI model the factory tried was out of allowance: Google Gemini returned 429 'quota exceeded' (and two of the listed Gemini models no longer exist, returning 404), and all four OpenRouter free models were rate-limited upstream at the same moment. Nothing is broken in the code path itself — the free daily/upstream limits were simply used up when the run needed to write the episode.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51478088053",
   "date": "2026-12-24 01:16",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue and re-ran once"
+ },
+ {
+  "run": "51690537642",
+  "date": "2026-12-25 00:12",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "Every free AI model the factory tried was out of quota or rate-limited at the same time — Google Gemini returned 429 'quota exceeded' on its free daily limit, and all the OpenRouter free models were rate-limited upstream. Two of the Gemini model names in the fallback list (gemini-2.5-flash, gemini-2.0-flash) are also permanently retired (404), which shrinks the fallback pool, but the run died because no provider had quota left.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
