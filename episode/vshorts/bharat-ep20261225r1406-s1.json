@@ -1,0 +1,51 @@
+{
+ "title": "जलीकट्टू का इतिहास / कितना पुराना है खेल?",
+ "shortTitle": [
+  "जलीकट्टू का इतिहास",
+  "कितना पुराना है खेल?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1406/jallikattu_seal_mohenjo_daro.jpg",
+   "caption": "Indus seal",
+   "sub": "New Delhi",
+   "move": "in",
+   "fit": "contain",
+   "narration": "क्या आप जानते हैं कि जलीकट्टू कोई नया खेल नहीं है? Jallikattu is known to have been practiced during the Tamil classical period (400–100 BCE).",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261225r1406/a_bull_baiting_inscription_1.jpg",
+   "caption": "Bull inscription",
+   "sub": "Tamil Nadu",
+   "move": "left",
+   "narration": "इंडस वैली सिविलाइजेशन की एक मुहर पर भी साँड को काबू करने का ऐसा ही दृश्य मिलता है!",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "TAMIL NADU",
+   "narration": "पूरा सच जानने के लिए हमारा पूरा वीडियो देखिए।",
+   "shots": [],
+   "bg": "images/bharat-ep20261225r1406/limboo_or_subba_marriage_in.jpg"
+  }
+ ]
+}

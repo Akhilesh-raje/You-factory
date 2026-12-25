@@ -1,0 +1,974 @@
+{
+ "title": "Jallikattu: Yeh Khel Saand Ko Pakadne Ka Hai Ya Kismat Ka?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/jallikattu_in_tamil_nadu.jpg",
+   "caption": "Jallikattu in Tamil Nadu",
+   "sub": "Tamil Nadu",
+   "move": "in",
+   "date": "400 BCE - PRESENT",
+   "narration": "एक साँड, भीड़, और इंसान की जान बाज़ी पर... सोचिए ज़रा, यह खेल है या आग से खेलना?",
+   "shots": [
+    {
+     "cue": "बाज़ी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/jallikattu_game_madurai.jpg",
+     "caption": "Bull taming event",
+     "sub": "Madurai",
+     "move": "left"
+    },
+    {
+     "cue": "खेल",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TAMIL NADU"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/protesters_at_marina.jpg",
+   "caption": "Protests at Marina beach",
+   "sub": "Chennai",
+   "move": "right",
+   "date": "400 BCE - PRESENT",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi... और आज की कहानी तमिलनाडु के सबसे पुराने और खतरनाक खेल की है।",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MADURAI"
+    },
+    {
+     "cue": "तमिलनाडु",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/madurai_district_tamil_nadu.jpg",
+     "caption": "Madurai map",
+     "sub": "Madurai",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/jallikattu_seal_mohenjo_daro.jpg",
+   "caption": "Indus seal",
+   "sub": "New Delhi",
+   "move": "out",
+   "fit": "contain",
+   "date": "400 BCE - PRESENT",
+   "narration": "इसे जलीकट्टू कहते हैं। नियम आसान है... सांड के बड़े कूबड़ यानी hump को दोनों हाथों से पकड़कर कसकर लटकना है, जब तक कि वो रुक न जाए।",
+   "shots": [
+    {
+     "cue": "कूबड़",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/jallikattu_in_tamil_nadu.jpg",
+     "caption": "Jallikattu action",
+     "sub": "Tamil Nadu",
+     "move": "right"
+    },
+    {
+     "cue": "दोनों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/a_bull_baiting_inscription_1.jpg",
+     "caption": "Inscription",
+     "sub": "Tamil Nadu",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/gopurams_of_the_madurai_meen.jpg",
+   "caption": "Madurai temple",
+   "sub": "Madurai",
+   "move": "left",
+   "date": "400 BCE - PRESENT",
+   "narration": "लेकिन बात सिर्फ खेल की नहीं है... इसके पीछे हजारों साल पुराना इतिहास और तमिल संस्कृति का गहरा ताना-बाना छुपा है।",
+   "shots": [
+    {
+     "cue": "इतिहास",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT TAMIL NADU",
+     "era": 400,
+     "realm": "Gupta Empire",
+     "date": "400 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PRACHIN ITIHAS AUR SIKKE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/jpg.jpg",
+   "caption": "Jallikattu event",
+   "sub": "2012",
+   "move": "right",
+   "date": "300 BCE",
+   "narration": "प्राचीन तमिल संगम साहित्य में इसे 'एरु तझुवुतल' कहा गया है... जिसका मतलब है 'साँड को गले लगाना'।",
+   "shots": [
+    {
+     "cue": "जिसका",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SANGAM ERA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/jallikattu_seal_mohenjo_daro.jpg",
+   "caption": "Indus seal",
+   "sub": "National Museum",
+   "move": "left",
+   "fit": "contain",
+   "date": "300 BCE",
+   "narration": "इतिहासकारों को इंडस वैली सिविलाइजेशन की एक मुहर मिली है... जो आज नेशनल म्यूज़ियम, नई दिल्ली में सुरक्षित है।",
+   "shots": [
+    {
+     "cue": "मुहर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/a_bull_baiting_inscription_1.jpg",
+     "caption": "Cave painting style",
+     "sub": "Madurai",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/madurai_meenakshi_temple_tam.jpg",
+   "caption": "Meenakshi Temple",
+   "sub": "Madurai",
+   "move": "right",
+   "fit": "contain",
+   "date": "300 BCE",
+   "narration": "मदुरै के पास सफेद काओलिन से बनी डेढ़ हजार साल पुरानी एक गुफा पेंटिंग मिली है... जिसमें एक अकेला आदमी साँड को काबू करने की कोशिश कर रहा है।",
+   "shots": [
+    {
+     "cue": "पेंटिंग",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MADURAI CAVES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/pongal_offerings.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "300 BCE",
+   "narration": "और सोचिए... एक प्राचीन टिन का सिक्का भी मिला है, जिसे तीसरी या चौथी सदी ईसा पूर्व का माना जाता है, जो तब सिर्फ दक्षिण-पूर्व एशिया में मिलता था।",
+   "shots": [
+    {
+     "cue": "सिक्का",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/christian_book_printed1781_t.jpg",
+     "caption": "Old print",
+     "sub": "Tranquebar",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PONGAL AUR MATTU PONGAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/pongal_fest.jpg",
+   "caption": "Pongal festival",
+   "sub": "Tamil Nadu",
+   "move": "right",
+   "fit": "contain",
+   "date": "PONGAL FESTIVAL",
+   "narration": "यह सब तमिलनाडु के फसल कटाई के त्योहार पोंगल के दौरान होता है... खास तौर पर मट्टू पोंगल के दिन, जो हर साल जनवरी में आता है।",
+   "shots": [
+    {
+     "cue": "पोंगल",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/sarkarai_pongal_jpg.jpg",
+     "caption": "Sweet pongal",
+     "sub": "Tamil Nadu",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/maatu_pongal_kolam_jpg.jpg",
+   "caption": "Kolam",
+   "sub": "Tamil Nadu",
+   "move": "left",
+   "date": "PONGAL FESTIVAL",
+   "narration": "मट्टू पोंगल का मतलब ही मवेशियों का दिन है। इस दिन बैलों को नहलाया जाता है, उनके सींगों को रंगा जाता है और गले में फूलों की माला पहनाई जाती है।",
+   "shots": [
+    {
+     "cue": "दिन",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/pongum_pongal.jpg",
+     "caption": "Pongal paanai",
+     "sub": "Tamil Nadu",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PUDUKKOTTAI",
+   "date": "PONGAL FESTIVAL",
+   "narration": "पुदुक्कोट्टै राज्य में इसे गाँव के देवी-देवताओं को प्रसन्न करने का एक धार्मिक अनुष्ठान माना जाता था... जो फसल कटने के बाद होता था।",
+   "shots": [
+    {
+     "cue": "अनुष्ठान",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/kongu_nadu_tamil_nadu.jpg",
+     "caption": "Kongu Nadu map",
+     "sub": "Tamil Nadu",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VADI VASAL AUR NIYAM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/jallikattu_game_madurai.jpg",
+   "caption": "Vadi vasal exit",
+   "sub": "Madurai",
+   "move": "left",
+   "date": "MODERN RULES",
+   "narration": "इस खेल के कई रूप हैं। सबसे आम है 'वादी मंजुविरट्टू'... जहाँ एक बंद जगह यानी वादी वासाल से साँड को छोड़ा जाता है और सिर्फ एक आदमी उसे पकड़ने की कोशिश करता है।",
+   "shots": [
+    {
+     "cue": "वादी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VADI VASAL"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/madurai_district_tamil_nadu.jpg",
+   "caption": "Madurai district",
+   "sub": "Madurai",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN RULES",
+   "narration": "अलंगनल्लूर का जलीकट्टू सबसे प्रसिद्ध वेन्यू माना जाता है... जहाँ दूर-दूर से लोग इस रोमांच को देखने आते हैं।",
+   "shots": [
+    {
+     "cue": "दूरदूर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/pagoda_at_thanjavur_tamil_na.jpg",
+     "caption": "Crowd at Jallikattu",
+     "move": "in",
+     "sub": "Alanganallur"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/glenview_hotel_in_coonoor_ta.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN RULES",
+   "narration": "नियम सख्त हैं। आप सिर्फ कूबड़ को पकड़ सकते हैं... अगर आपने सींग, पूंछ या गर्दन पकड़ी, तो आप तुरंत डिसक्वालीफाई हो जाएंगे।",
+   "shots": [
+    {
+     "cue": "सींग",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/jpg.jpg",
+     "caption": "Bull and tamer",
+     "sub": "Tamil Nadu",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KANOONI LADAI AUR VIRODH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/covid19_containment_measure.jpg",
+   "caption": "Barrier street",
+   "sub": "Tamil Nadu",
+   "move": "right",
+   "date": "2006 - 2023",
+   "narration": "लेकिन इस खेल के साथ सुरक्षा और विवादों का लंबा इतिहास रहा है... Between 2008 and 2014, 43 humans and 4 bulls were killed in the jallikattu events, and on 7 May 2014, the Supreme Court banned jallikattu.",
+   "shots": [
+    {
+     "cue": "bulls",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUPREME COURT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/protesters_at_marina.jpg",
+   "caption": "Marina beach rally",
+   "sub": "Chennai",
+   "move": "left",
+   "date": "2006 - 2023",
+   "narration": "साल 2017 में चेन्नई के मरीना बीच पर हजारों लोग सड़कों पर उतर आए... और इतिहास का सबसे बड़ा विरोध प्रदर्शन देखने को मिला।",
+   "shots": [
+    {
+     "cue": "मरीना",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/ekambareswarar_temple_kanchi.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CHENNAI",
+   "date": "2006 - 2023",
+   "narration": "जनता के भारी विरोध के बाद, तमिलनाडु सरकार ने 2017 में एक नया अध्यादेश लाकर खेल को कानूनी मान्यता दे दी।",
+   "shots": [
+    {
+     "cue": "सरकार",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/madurai_jallikattu.jpg",
+     "caption": "Jallikattu event",
+     "sub": "Tamil Nadu",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NASL AUR BACHAV KA SAWAAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/x.jpg",
+   "caption": "Pulikulam breed bull",
+   "move": "in",
+   "sub": "Tamil Nadu",
+   "date": "PRESENT",
+   "narration": "एक तरफ पशु अधिकार संगठन हैं, जो इसे क्रूरता बताते हैं... तो दूसरी तरफ ग्रामीण हैं जो इसे अपनी संस्कृति और देशी नस्ल के संरक्षण की रीढ़ मानते हैं।",
+   "shots": [
+    {
+     "cue": "संस्कृति",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/amman_sannathi.jpg",
+     "caption": "Bull breeding",
+     "move": "in",
+     "sub": "Tamil Nadu"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/madurai_radio_station.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT",
+   "narration": "पुलीकुलम और कांगayam जैसे मजबूत Bos indicus साँड इसी खेल के जरिए बचाए जाते हैं... क्योंकि जीतने वाले साँडों को प्रजनन के लिए बाज़ार में बहुत ऊँची कीमत मिलती है।",
+   "shots": [
+    {
+     "cue": "साँडों",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/pongal_fest.jpg",
+     "caption": "Harvest festival",
+     "sub": "Tamil Nadu",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/madurai_meenakshi_temple_tam.jpg",
+   "caption": "Madurai temple",
+   "sub": "Madurai",
+   "move": "left",
+   "fit": "contain",
+   "date": "PRESENT",
+   "narration": "तो क्या जलीकट्टू सिर्फ एक खेल है, या सदियों पुरानी परंपरा की जिद्द? नीचे कमेंट्स में बताइए। मैं हूँ मीरा, Polo Hindi से... सब्सक्राइब कीजिए एक नई कहानी के लिए, और मिलते हैं अगली बार! बाई!",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PASHU ADHIKAR AUR TARAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/madurai_chandran.jpg",
+   "caption": "Bull taming",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Tamil Nadu",
+   "date": "ANIMAL RIGHTS DEBATE",
+   "narration": "लेकिन इस सिक्के के दूसरे पहलू पर गौर कीजिए... क्या संस्कृति के नाम पर किसी बेजुबान जानवर को डराना और इस हद तक परेशान करना सही है?",
+   "shots": [
+    {
+     "cue": "किसी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANIMAL RIGHTS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/madurai_paddy_fields.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "ANIMAL RIGHTS DEBATE",
+   "narration": "पशु अधिकार संगठनों का कहना है कि साँड एक प्रेय एनिमल यानी शिकार होने वाला जीव है... और इस खेल में उसकी प्राकृतिक घबराहट का फायदा उठाया जाता है।",
+   "shots": [
+    {
+     "cue": "शिकार",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/weapons_of_guru_gobind_singh.jpg",
+     "caption": "Bull run",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Madurai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/kongu_nadu_tamil_nadu.jpg",
+   "caption": "Kongu region",
+   "sub": "Tamil Nadu",
+   "move": "right",
+   "fit": "contain",
+   "date": "ANIMAL RIGHTS DEBATE",
+   "narration": "रिपोर्ट्स बताती हैं कि मैदान में उतरने से पहले साँडों की पूंछ इस तरह मरोड़ी जाती है कि हड्डियाँ टूट जाएं... कई बार उन्हें शराब पिलाई जाती है या आँखों में मिर्च पाउडर डाला जाता है।",
+   "shots": [
+    {
+     "cue": "पूंछ",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/meitei_prince_daku_ningthou.jpg",
+     "caption": "Madurai map",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Madurai"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUPREME COURT",
+   "date": "ANIMAL RIGHTS DEBATE",
+   "narration": "अलैडैर कॉक्रेन जैसे राजनीतिक सिद्धांतकार कहते हैं कि कोई भी संस्कृति इतनी बड़ी नहीं हो सकती कि वह जानवरों की पीड़ा को जायज ठहरा सके, और जलीकट्टू को उन्होंने 'inherently cruel' कहा है।",
+   "shots": [
+    {
+     "cue": "संस्कृति",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/traditional_sikh_weapons_bei.jpg",
+     "caption": "Ancient record",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Tamil Nadu"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KANOON KA BHAVISHYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/detail_of_a_photograph_of_th.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "SUPREME COURT VERDIC",
+   "narration": "कानूनी लड़ाई यहीं खत्म नहीं हुई। मामला सुप्रीम कोर्ट की पाँच जजों की बेंच तक पहुँचा... और साल 2023 में एक बड़ा फैसला आया।",
+   "shots": [
+    {
+     "cue": "फैसला",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUPREME COURT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/madurai_jallikattu.jpg",
+   "caption": "Jallikattu event",
+   "sub": "Tamil Nadu",
+   "move": "left",
+   "date": "SUPREME COURT VERDIC",
+   "narration": "सुप्रीम कोर्ट की संविधान पीठ ने 18 मई 2023 को जलीकट्टू को वैध ठहराने वाले तमिलनाडु के कानूनों को बरकरार रखा... और प्रतिबंध की सभी याचिकाएं खारिज कर दीं।",
+   "shots": [
+    {
+     "cue": "संविधान",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/india_tamil_nadu_madurai_map.jpg",
+     "caption": "Madurai map",
+     "sub": "Tamil Nadu",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LEGAL DEBATE",
+   "date": "SUPREME COURT VERDIC",
+   "narration": "लेकिन वकीलों और जानकारों का मानना है कि संघीय कानून यानी प्रिवेंशन ऑफ क्रुएल्टी टू एनिमल्स एक्ट और राज्य के कानूनों के बीच टकराव अभी भी पूरी तरह सुलझा नहीं है।",
+   "shots": [
+    {
+     "cue": "टकराव",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/gopurams_of_the_madurai_meen.jpg",
+     "caption": "Madurai temple",
+     "sub": "Madurai",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/the_traditional_knife_shown.jpg",
+   "caption": "Meenakshi temple",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Madurai",
+   "date": "SUPREME COURT VERDIC",
+   "narration": "तो क्या परंपरा और पशु अधिकार की यह जंग हमेशा जारी रहेगी? नीचे कमेंट्स में अपनी राय जरूर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KABHADDI AUR VARDI KI TAIYARI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/limboo_or_subba_marriage_in.jpg",
+   "caption": "Jallikattu participants",
+   "move": "in",
+   "sub": "Tamil Nadu",
+   "date": "TRAINING & ARENA PRE",
+   "narration": "मैदान में उतरने से पहले खिलाड़ियों की भी एक अनोखी दुनिया है... ज़रा सोचिए, क्या इसके लिए किसी खास तैयारी और वॉर्म-अप की जरूरत होती है?",
+   "shots": [
+    {
+     "cue": "खिलाड़ियों",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TAMIL NADU"
+    },
+    {
+     "cue": "तैयारी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/ancient_meitei_male_warriors.jpg",
+     "caption": "Arena setup",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Madurai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/pagoda_at_thanjavur_tamil_na.jpg",
+   "caption": "Thanjavur pagoda",
+   "sub": "Thanjavur",
+   "move": "out",
+   "old": true,
+   "date": "TRAINING & ARENA PRE",
+   "narration": "ऐतिहासिक रूप से, मैदान पर उतरने से पहले खिलाड़ी खुद को तैयार करने के लिए कबड्डी खेला करते थे... ताकि शरीर पूरी तरह चुस्त और फुर्तीला हो सके।",
+   "shots": [
+    {
+     "cue": "कबड्डी",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/pongal_offerings.jpg",
+     "caption": "Training grounds",
+     "move": "out",
+     "sub": "Tamil Nadu"
+    },
+    {
+     "cue": "फुर्तीला",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/pongum_pongal.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/covid19_containment_measure.jpg",
+   "caption": "Barricaded area",
+   "sub": "Tamil Nadu",
+   "move": "left",
+   "date": "TRAINING & ARENA PRE",
+   "narration": "आज के समय में नियम बहुत कड़े हैं। आयोजन से पूरे 30 दिन पहले जिला कलेक्टर से लिखित अनुमति लेनी पड़ती है और पूरी लोकेशन तय होती है।",
+   "shots": [
+    {
+     "cue": "कड़े",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DISTRICT COLLECTOR"
+    },
+    {
+     "cue": "अनुमति",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/maatu_pongal_kolam_jpg.jpg",
+     "caption": "Madurai map",
+     "move": "out",
+     "sub": "Madurai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/sarkarai_pongal_jpg.jpg",
+   "caption": "Kongu region",
+   "move": "out",
+   "sub": "Tamil Nadu",
+   "date": "TRAINING & ARENA PRE",
+   "narration": "दर्शकों की सुरक्षा के लिए मैदान के चारों तरफ डबल-बैरीकेडिंग की जाती है... और एनिमल हस्बैंडरी डिपार्टमेंट के डॉक्टर हर साँड की पूरी जाँच करते हैं ताकि किसी ड्रग या शराब का इस्तेमाल न हो।",
+   "shots": [
+    {
+     "cue": "सुरक्षा",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/christian_book_printed1781_t.jpg",
+     "caption": "Veterinary check",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Tamil Nadu"
+    },
+    {
+     "cue": "जाँच",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/glenview_hotel_in_coonoor_ta.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SANSKRITI AUR VIRASAT KA SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/ekambareswarar_temple_kanchi.jpg",
+   "caption": "Madurai Gopuram",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Madurai",
+   "date": "CULTURAL IDENTITY",
+   "narration": "क्या आप जानते हैं कि तमिल सिनेमा ने इस खेल को घर-घर तक पहुँचाने में कितना बड़ा रोल निभाया है?",
+   "shots": [
+    {
+     "cue": "सिनेमा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KOLLLYWOOD"
+    },
+    {
+     "cue": "रोल",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/x.jpg",
+     "caption": "Meenakshi temple",
+     "move": "out",
+     "sub": "Madurai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/madurai_chandran.jpg",
+   "caption": "Tamil folk singer",
+   "sub": "Madurai",
+   "move": "out",
+   "fit": "contain",
+   "date": "CULTURAL IDENTITY",
+   "narration": "साल 1956 की फिल्म 'थैक्कुपिन थारम' से लेकर साल 2024 की 'मेयझगन' तक... तमिल फिल्मों में नायक हमेशा इस खेल के जरिए अपनी वीरता साबित करता आया है।",
+   "shots": [
+    {
+     "cue": "फिल्म",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/amman_sannathi.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "वीरता",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/madurai_radio_station.jpg",
+     "caption": "Pongal celebrations",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Tamil Nadu"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/madurai_paddy_fields.jpg",
+   "caption": "Pongal boiling over",
+   "move": "out",
+   "sub": "Tamil Nadu",
+   "date": "CULTURAL IDENTITY",
+   "narration": "यही कारण है कि हर साल मट्टू पोंगल के मौके पर तमिलनाडु के गाँवों में उत्साह आसमान छूने लगता है... और सदियों पुरानी डोर फिर से जुड़ जाती है।",
+   "shots": [
+    {
+     "cue": "मौके",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TAMIL NADU"
+    },
+    {
+     "cue": "डोर",
+     "type": "image",
+     "src": "images/bharat-ep20261225r1406/weapons_of_guru_gobind_singh.jpg",
+     "caption": "Sweet pongal",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Tamil Nadu"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261225r1406/meitei_prince_daku_ningthou.jpg",
+   "caption": "Madurai paddy fields",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Madurai",
+   "date": "CULTURAL IDENTITY",
+   "narration": "तो क्या जलीकट्टू सिर्फ एक खेल है, या तमिल पहचान की सबसे बड़ी कहानी? नीचे कमेंट्स में जरूर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कहानी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  }
+ ]
+}
