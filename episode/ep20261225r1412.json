@@ -1,0 +1,967 @@
+{
+ "title": "Why Does This Volcano Melt An Entire GLACIER?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/eyjafjallajokull_april_17_jp.jpg",
+   "caption": "Eruption at Eyjafjallajökull",
+   "sub": "April 2010",
+   "move": "in",
+   "date": "2010",
+   "narration": "When molten rock meets miles of solid ice, the result isn't just steam—it's a catastrophic explosion that can halt an entire continent.",
+   "shots": [
+    {
+     "cue": "ice",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ICELAND VOLCANOES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/eyjafjallaj_kull_glacier_29.jpg",
+   "caption": "Eyjafjallajökull glacier",
+   "sub": "Southern Iceland",
+   "move": "out",
+   "date": "2010",
+   "narration": "I'm Maya, welcome to Polo—and the way this volcano works underneath the ice honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "volcano",
+     "type": "image",
+     "src": "images/ep20261225r1412/rsm_rk_eyjafjallaj_kull_1_ic.jpg",
+     "caption": "Aerial view of glacier",
+     "sub": "Iceland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/iceland_volcano_april_4_2010.jpg",
+   "caption": "North view of volcano",
+   "sub": "Altitude 10,000 meters",
+   "move": "in",
+   "date": "2010",
+   "narration": "This is Eyjafjallajökull. A stratovolcano sitting right under an ice cap covering an area of about 66 square kilometers in 2019.",
+   "shots": [
+    {
+     "cue": "square",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ICE CAP AREA"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FIRE MEETS ICE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/eyjafjallaj_kull_en_katla.jpg",
+   "caption": "Schematic cross section",
+   "sub": "Volcanic chambers",
+   "move": "out",
+   "date": "2010",
+   "narration": "For 800,000 years, tectonic forces along the Mid-Atlantic Ridge have fed a magma chamber deep beneath this mountain.",
+   "shots": [
+    {
+     "cue": "magma",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MID-ATLANTIC RIDGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/fimmvorduhals_2010_03_27_daw.jpg",
+   "caption": "Fimmvörðuháls eruption",
+   "sub": "March 2010",
+   "move": "in",
+   "date": "2010",
+   "narration": "When it finally wakes up, the heat instantly melts the overlying ice. But water in a volcanic vent changes everything.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261225r1412/iceland_eyjafjallaj_kull_fro.jpg",
+     "caption": "Sólheimajökull glacier",
+     "sub": "Southern Iceland",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/eyjafjallajokull_gigjokull_i.jpg",
+   "caption": "Gígjökull covered in ash",
+   "sub": "June 2010",
+   "move": "out",
+   "date": "2010",
+   "narration": "Meltwater gets into the volcanic vent, causing explosive activity ten to twenty times larger than dry eruptions.",
+   "shots": [
+    {
+     "cue": "explosive",
+     "type": "image",
+     "src": "images/ep20261225r1412/eyjafjallaj_kull_su_urland_i.jpg",
+     "caption": "Suðurland landscape",
+     "sub": "Iceland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GREAT FLOODS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/twisted_bridge_skaftafell_du.jpg",
+   "caption": "Twisted bridge in Skaftafell",
+   "sub": "Jökulhlaup flood damage",
+   "move": "in",
+   "date": "1996",
+   "narration": "The melted ice has nowhere to go. It builds up under the glacier until it breaks free in a terrifying rush called a jökulhlaup.",
+   "shots": [
+    {
+     "cue": "rush",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLACIAL FLOOD PATHS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/myrdalsj_kull_katla_august_2.jpg",
+   "caption": "Cracks in Mýrdalsjökull",
+   "sub": "After glacial flood",
+   "move": "out",
+   "date": "1996",
+   "narration": "In 1996, a nearby subglacial eruption melted three cubic kilometers of ice, sending an entire lake crashing across the plains.",
+   "shots": [
+    {
+     "cue": "plains",
+     "type": "image",
+     "src": "images/ep20261225r1412/2008_05_24_32_myrdalssandur.jpg",
+     "caption": "Myrdalssandur outwash",
+     "sub": "May 2008",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/l_eyjafjallaj_kull_sous_les.jpg",
+   "caption": "Aurora over outwash plain",
+   "sub": "Near Skógar",
+   "move": "in",
+   "date": "1996",
+   "narration": "When Eyjafjallajökull erupted in April 2010, meltwater floods rushed down the rivers, forcing hundreds of people to evacuate.",
+   "shots": [
+    {
+     "cue": "evacuate",
+     "type": "image",
+     "src": "images/ep20261225r1412/landscape_of_m_rdalshreppur.jpg",
+     "caption": "Mýrdalshreppur landscape",
+     "sub": "Black sand beach",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EUROPE GROUNDED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/eyjafjallaj_kull_crater_2013.jpg",
+   "caption": "Eyjafjallajökull crater",
+   "sub": "Three years post eruption",
+   "move": "out",
+   "date": "2010",
+   "narration": "The eruption threw volcanic ash several kilometers into the atmosphere. Jet engines and glass do not mix.",
+   "shots": [
+    {
+     "cue": "atmosphere",
+     "type": "map",
+     "focus": [
+      "Iceland",
+      "Germany"
+     ],
+     "highlight": [
+      "Iceland",
+      "United Kingdom",
+      "Germany"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EUROPEAN AIRSPACE SHUTDOWN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/2014_05_07_08_59_05_iceland.jpg",
+   "caption": "Ring Road opposite Torfgil",
+   "sub": "Southern Iceland",
+   "move": "in",
+   "date": "2010",
+   "narration": "For six days, air travel across more than twenty countries ground to a complete halt, affecting ten million travelers.",
+   "shots": [
+    {
+     "cue": "travelers",
+     "type": "map",
+     "focus": [
+      "Iceland",
+      "Sweden"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TEN MILLION PASSENGERS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/2014_05_07_09_57_05_iceland.jpg",
+   "caption": "Sólheimasandur plain",
+   "sub": "Iceland",
+   "move": "out",
+   "date": "2010",
+   "narration": "Even the postage stamps issued in Iceland that year contained real volcanic ash collected from the sky.",
+   "shots": [
+    {
+     "cue": "ash",
+     "type": "image",
+     "src": "images/ep20261225r1412/2014_05_07_09_08_37_iceland.jpg",
+     "caption": "Road to Högnavöllur",
+     "sub": "Iceland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NEIGHBOR'S SHADOW",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/location_of_katlas_caldera.jpg",
+   "caption": "Mýrdalsjökull and Katla caldera",
+   "sub": "Estimated location",
+   "move": "in",
+   "date": "2011",
+   "narration": "And the danger might not even be over yet. Because geologists noticed a terrifying pattern in its history.",
+   "shots": [
+    {
+     "cue": "history",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KATLA NEIGHBOR"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/volcan_katla_su_urland_islan.jpg",
+   "caption": "Katla volcano view",
+   "sub": "Southern Iceland",
+   "move": "out",
+   "date": "2011",
+   "narration": "Each of the eruptions of Eyjafjallajökull in 920, 1612, and 1821–1823 has generally preceded an eruption of Katla.",
+   "shots": [
+    {
+     "cue": "generally",
+     "type": "image",
+     "src": "images/ep20261225r1412/katla_volcano_iceland_01.jpg",
+     "caption": "Katla volcano summer",
+     "sub": "2024",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/katla_volcano_from_the_south.jpg",
+   "caption": "Mýrdalsjökull from Dyrhólaey",
+   "sub": "Southern Iceland",
+   "move": "in",
+   "date": "2011",
+   "narration": "Subglacial volcanoes like these melt glaciers through sheer geothermal fury, reminding us how thin the crust beneath our feet really is.",
+   "shots": [
+    {
+     "cue": "feet",
+     "type": "image",
+     "src": "images/ep20261225r1412/m_rdalsj_kull_glacier_icelan.jpg",
+     "caption": "Mýrdalsjökull glacier",
+     "sub": "Iceland",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/m_rdalsj_kull_and_landscape.jpg",
+   "caption": "Glacier and landscape",
+   "sub": "Iceland",
+   "move": "out",
+   "date": "2011",
+   "narration": "What other hidden volcanoes are waiting under the ice? I'm Maya. Tell me your thoughts in the comments, subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO MAPS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE 1821 POISON CLOUD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/volcan_katla_su_urland_islan.jpg",
+   "caption": "Katla volcano region",
+   "sub": "Southern Iceland",
+   "move": "in",
+   "date": "1821",
+   "narration": "Long before the flights were grounded in 2010, this volcano erupted in December 1821 with some damage caused by a minor eruption.",
+   "shots": [
+    {
+     "cue": "december",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1821 ERUPTION ZONE",
+     "era": 1800,
+     "realm": "Russian Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/katla_volcano_iceland_03.jpg",
+   "caption": "Katla volcano slopes",
+   "sub": "Iceland",
+   "move": "out",
+   "date": "1821",
+   "narration": "Explosive blasts ripped open the summit, but the real killer wasn't the ash falling from the sky. It was what lived inside it.",
+   "shots": [
+    {
+     "cue": "inside",
+     "type": "image",
+     "src": "images/ep20261225r1412/eyjafjallaj_kull_su_urland_i.jpg",
+     "caption": "Eyjafjallajökull landscape",
+     "sub": "Iceland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/eyjafjallajokull_gigjokull_i.jpg",
+   "caption": "Gígjökull ash deposits",
+   "sub": "Iceland",
+   "move": "in",
+   "date": "1821",
+   "narration": "The dark grey dacitic ash contained a massive fraction of fluoride. When grazing animals ate it, their bone structures shattered.",
+   "shots": [
+    {
+     "cue": "shattered",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FLUORIDE SPREAD",
+     "era": 1800,
+     "realm": "Russian Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FLUORIDE DEATH TOLL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/2014_05_07_08_59_05_iceland.jpg",
+   "caption": "Ring Road landscape",
+   "sub": "Iceland",
+   "move": "out",
+   "date": "1822",
+   "narration": "Farmers watched helplessly as horses, sheep, and cattle began to die across the northern valleys from slow fluoride poisoning.",
+   "shots": [
+    {
+     "cue": "poisoning",
+     "type": "image",
+     "src": "images/ep20261225r1412/2014_05_07_09_08_37_iceland.jpg",
+     "caption": "Högnavöllur road",
+     "sub": "Iceland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/2014_05_07_09_57_05_iceland.jpg",
+   "caption": "Sólheimasandur plain",
+   "sub": "Iceland",
+   "move": "in",
+   "date": "1822",
+   "narration": "The eruptions continued on and off for over a year, sending fine gray dust all the way to Reykjavík and beyond.",
+   "shots": [
+    {
+     "cue": "beyond",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ASH SPREAD 1822",
+     "era": 1800,
+     "realm": "Russian Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/mapsolheimajokull1951_0923.jpg",
+   "caption": "Topographic map",
+   "sub": "Historical survey",
+   "move": "out",
+   "date": "1822",
+   "narration": "Then, in early 1823, brave men hiked up the ice cap to inspect the craters. But the earth wasn't done yet.",
+   "shots": [
+    {
+     "cue": "yet",
+     "type": "image",
+     "src": "images/ep20261225r1412/iceland_eyjafjallaj_kull_fro.jpg",
+     "caption": "Sólheimajökull glacier",
+     "sub": "Southern Iceland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FROZEN MECHANISM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/eyjafjallaj_kull_en_katla.jpg",
+   "caption": "Schematic cross section",
+   "sub": "Magma chambers",
+   "move": "in",
+   "date": "MODERN",
+   "narration": "So why does it erupt under a glacier instead of just breaking out to the side? The answer lies in plumbing.",
+   "shots": [
+    {
+     "cue": "plumbing",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MAGMA CHAMBER"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/iceland_volcano_april_4_2010.jpg",
+   "caption": "Volcano summit view",
+   "sub": "10,000 meters altitude",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "The ice cap covers the caldera of a volcano with a summit elevation of 1,651 meters, fed by a magma chamber under the mountain.",
+   "shots": [
+    {
+     "cue": "elevation",
+     "type": "image",
+     "src": "images/ep20261225r1412/eyjafjallaj_kull_crater_2013.jpg",
+     "caption": "Volcano crater",
+     "sub": "Post eruption",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/eyjafjallajokull_april_17_jp.jpg",
+   "caption": "April 2010 eruption",
+   "sub": "Iceland",
+   "move": "in",
+   "date": "MODERN",
+   "narration": "When pressure builds, it takes the path of least resistance right up through the center, melting its own prison from within.",
+   "shots": [
+    {
+     "cue": "within",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CENTRAL VENT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/rsm_rk_eyjafjallaj_kull_1_ic.jpg",
+   "caption": "Aerial view of ice cap",
+   "sub": "Iceland",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "That is why this Icelandic volcano erupts under a glacier: the vents are trapped beneath sixty-six square kilometers of ice.",
+   "shots": [
+    {
+     "cue": "ice",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ICE CAP TRAP"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/landscape_of_m_rdalshreppur.jpg",
+   "caption": "Mýrdalshreppur landscape",
+   "sub": "Iceland",
+   "move": "in",
+   "date": "MODERN",
+   "narration": "Which volcano under the ice do you think will wake up next? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GLACIAL SHIELD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/iceland_relief_map.jpg",
+   "caption": "Location map of Iceland",
+   "sub": "Iceland",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "To really understand why this volcano erupts through ice instead of flowing peacefully to the ocean, you have to look at the shape of the mountain itself.",
+   "shots": [
+    {
+     "cue": "ocean",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VOLCANIC TOPOGRAPHY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/mountveniaminof.jpg",
+   "caption": "Sheer cliffs and road",
+   "move": "in",
+   "sub": "Southern Iceland",
+   "date": "MODERN",
+   "narration": "The south face of Eyjafjallajökull drops off in sheer cliffs where the coastline used to sit thousands of years ago.",
+   "shots": [
+    {
+     "cue": "cliffs",
+     "type": "image",
+     "src": "images/ep20261225r1412/mount_erebus_aerial_2.jpg",
+     "caption": "Högnavöllur road",
+     "move": "in",
+     "sub": "Southern Iceland"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/j_kulhlaups.jpg",
+   "caption": "Sólheimasandur flat strand",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Iceland",
+   "date": "MODERN",
+   "narration": "Over millennia, the sea retreated about five kilometers, leaving behind a flat strand of land between the mountains and the waves.",
+   "shots": [
+    {
+     "cue": "waves",
+     "type": "image",
+     "src": "images/ep20261225r1412/mt_redoubt_2009_03_21_123775.jpg",
+     "caption": "Black sand beach",
+     "move": "in",
+     "sub": "Vík í Mýrdal"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WATER AND WIND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/line3873_flickr_noaa_photo_l.jpg",
+   "caption": "Suðurland coastal strip",
+   "move": "in",
+   "sub": "Iceland",
+   "date": "MODERN",
+   "narration": "That retreat created famous waterfalls like Skógafoss, where heavy winds can actually blow the falling water straight back up the mountain.",
+   "shots": [
+    {
+     "cue": "mountain",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COASTAL RETREAT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/eyjafjallaj_kull_glacier_29.jpg",
+   "caption": "Eyjafjallajökull ice cap",
+   "sub": "Southern Iceland",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "Behind those waterfalls, the massive ice cap sits heavily over a caldera measuring three to four kilometers across.",
+   "shots": [
+    {
+     "cue": "across",
+     "type": "image",
+     "src": "images/ep20261225r1412/volc_n_katla_su_urland_islan.jpg",
+     "caption": "Volcano summit crater",
+     "move": "in",
+     "sub": "Post eruption"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/katla_volcano_iceland_04.jpg",
+   "caption": "Gígjökull glacier",
+   "move": "in",
+   "sub": "Ash covered ice",
+   "date": "MODERN",
+   "narration": "The crater is open to the north, channeling outlet glaciers like Gígjökull down toward the lowlands in frozen rivers of ice.",
+   "shots": [
+    {
+     "cue": "ice",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLACIAL OUTLETS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PRESSURE BENEATH THE ICE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/mountveniaminof.jpg",
+   "caption": "Magma chambers and crust",
+   "move": "out",
+   "sub": "Schematic cross-section",
+   "date": "2010",
+   "narration": "When fresh magma forces its way up from the Mid-Atlantic Ridge, it enters a closed system sealed by sixty-six square kilometers of ice.",
+   "shots": [
+    {
+     "cue": "ice",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEALED SYSTEM"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/twisted_bridge_skaftafell_du.jpg",
+   "caption": "Summit peaks from above",
+   "move": "out",
+   "sub": "10,000 meters",
+   "date": "2010",
+   "narration": "Instead of finding an easy escape route to the sides, the immense heat concentrates right beneath the highest summit peaks.",
+   "shots": [
+    {
+     "cue": "peaks",
+     "type": "image",
+     "src": "images/ep20261225r1412/mount_erebus_aerial_2.jpg",
+     "caption": "Aerial view of summit",
+     "move": "out",
+     "sub": "Iceland"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/j_kulhlaups.jpg",
+   "caption": "Violent ash eruption",
+   "move": "out",
+   "fit": "contain",
+   "sub": "April 2010",
+   "date": "2010",
+   "narration": "The ice acts as a heavy lid, trapping the pressure until the expanding gases and melting water violently tear the summit apart.",
+   "shots": [
+    {
+     "cue": "apart",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUMMIT EXPLOSION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE VOLCANIC TRUTH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/mt_redoubt_2009_03_21_123775.jpg",
+   "caption": "Sólheimajökull ice field",
+   "move": "out",
+   "sub": "Southern Iceland",
+   "date": "MODERN",
+   "narration": "That is why this Icelandic volcano erupts under a glacier: its main vents are locked directly beneath the high ice cap.",
+   "shots": [
+    {
+     "cue": "cap",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ICE TRAPPED VENTS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/2008_05_24_32_myrdalssandur.jpg",
+   "caption": "Flood damaged bridge",
+   "move": "out",
+   "sub": "Jökulhlaup aftermath",
+   "date": "MODERN",
+   "narration": "Fire and ice collide in a closed chamber, creating the explosive mix that sent ash across Europe and floods across the plains.",
+   "shots": [
+    {
+     "cue": "plains",
+     "type": "image",
+     "src": "images/ep20261225r1412/fimmvorduhals_2010_03_27_daw.jpg",
+     "caption": "Myrdalssandur outwash plain",
+     "move": "out",
+     "sub": "May 2008"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261225r1412/location_of_katlas_caldera.jpg",
+   "caption": "Mýrdalshreppur landscape",
+   "move": "out",
+   "sub": "Iceland",
+   "date": "MODERN",
+   "narration": "What other hidden forces are locked beneath the glaciers of the world? Drop your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "Iceland"
+     ],
+     "highlight": [
+      "Iceland"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO MAPS"
+    }
+   ]
+  }
+ ]
+}

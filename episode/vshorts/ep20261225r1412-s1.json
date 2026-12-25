@@ -1,0 +1,50 @@
+{
+ "title": "WHY DID THIS / HALT ALL FLIGHTS?",
+ "shortTitle": [
+  "WHY DID THIS",
+  "HALT ALL FLIGHTS?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1412/eyjafjallajokull_april_17_jp.jpg",
+   "caption": "Eruption ash column",
+   "sub": "April 2010",
+   "move": "in",
+   "narration": "This disruption affected over 20 countries and as many as about 10 million air travelers when Eyjafjallajökull erupted in 2010.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1412/eyjafjallajokull_gigjokull_i.jpg",
+   "caption": "Gígjökull ash",
+   "sub": "June 2010",
+   "move": "left",
+   "narration": "Melting ice got into the volcanic vent, making the eruption ten times more explosive.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iceland"
+   ],
+   "highlight": [
+    "Iceland"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "WATCH FULL STORY ON POLO",
+   "narration": "Watch the full story on Polo to see how subglacial volcanoes melt entire glaciers.",
+   "shots": [],
+   "bg": "images/ep20261225r1412/2014_05_07_09_08_37_iceland.jpg"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "title": "THE TERRIFYING / ICELANDIC FLOOD",
+ "shortTitle": [
+  "THE TERRIFYING",
+  "ICELANDIC FLOOD"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1412/myrdalsj_kull_katla_august_2.jpg",
+   "caption": "Cracks in glacier",
+   "sub": "After flood",
+   "move": "in",
+   "narration": "When a volcano erupts under an ice cap, the melted water has nowhere to go.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261225r1412/twisted_bridge_skaftafell_du.jpg",
+   "caption": "Twisted bridge",
+   "sub": "Flood damage",
+   "move": "left",
+   "narration": "It builds up until it bursts out in a massive flood called a jökulhlaup.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iceland"
+   ],
+   "highlight": [
+    "Iceland"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "FULL STORY ON POLO",
+   "narration": "Head over to Polo for the full story on how ice and fire collide in Iceland.",
+   "shots": [],
+   "bg": "images/ep20261225r1412/2014_05_07_09_08_37_iceland.jpg"
+  }
+ ]
+}
