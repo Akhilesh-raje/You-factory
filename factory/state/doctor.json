@@ -1,13 +1,5 @@
 [
  {
-  "run": "51596466541",
-  "date": "2026-12-24 14:05",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated run failed because all available free LLM models and OpenRouter providers hit their daily rate limits (HTTP 429) while attempting to write and extend the episode text.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51600960503",
   "date": "2026-12-24 14:18",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The Wikimedia Commons search API temporarily failed due to high load (CirrusSearch too busy), resulting in insufficient free-license photo candidates for the selected topic and causing the research step to abort.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51809895018",
+  "date": "2026-12-25 16:06",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The automated step to archive the video to Google Drive encountered a temporary network timeout or API hiccup during file upload and pruning.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
