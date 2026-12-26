@@ -1,0 +1,58 @@
+{
+ "title": "TRANSPARENT SKIN / AND RED GILLS",
+ "shortTitle": [
+  "TRANSPARENT SKIN",
+  "AND RED GILLS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1485/olminvivarium.jpg",
+   "caption": "Olm in vivarium",
+   "sub": "Postojna Cave Park",
+   "move": "in",
+   "narration": "Olms have skin so transparent that their internal organs are completely visible.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Slovenia"
+   ],
+   "highlight": [
+    "Slovenia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SOČA RIVER BASIN",
+   "narration": "Their external gills form bright red tufts because oxygen-rich blood shows through the pale skin.",
+   "shots": [],
+   "bg": "images/ep20261226r1485/joseph_wagner_entrance_to_th.jpg"
+  },
+  {
+   "type": "stat",
+   "value": "40 cm",
+   "label": "Max length",
+   "narration": "Unlike most amphibians, they never undergo metamorphosis, keeping their larval features for life.",
+   "shots": [],
+   "bg": "images/ep20261226r1485/postojna_cave_51629096041.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1485/p_anguinus1.jpg",
+   "caption": "Olm salamander",
+   "sub": "Divje jezero",
+   "move": "right",
+   "narration": "Find the full story waiting for you on Polo.",
+   "shots": []
+  }
+ ]
+}

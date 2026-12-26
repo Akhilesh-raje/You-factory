@@ -1,0 +1,568 @@
+{
+ "title": "Why Does This BLIND Cave Creature Go 10 Years Without Food?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261226r1485/p_anguinus1.jpg",
+   "caption": "Olm in Slovenian cave",
+   "sub": "Divje jezero",
+   "move": "in",
+   "date": "1689",
+   "narration": "Heavy rains wash a pale, snakelike creature out of the dark stone, and local villagers in Slovenia are certain they have found a baby dragon.",
+   "shots": [
+    {
+     "cue": "pale",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Italy",
+      "Croatia",
+      "Bosnia and Herz."
+     ],
+     "highlight": [
+      "Slovenia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SLOVENIA KARST",
+     "era": 1530,
+     "realm": "Ottoman Empire",
+     "date": "1530 CE"
+    },
+    {
+     "cue": "dragon",
+     "type": "image",
+     "src": "images/ep20261226r1485/postojna_cave_13.jpg",
+     "caption": "Postojna Cave entrance",
+     "sub": "Slovenia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIVING IN TOTAL DARKNESS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1485/prot_e_aveugle.jpg",
+   "caption": "Historical drawing of an olm",
+   "sub": "19th century",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "I'm Maya, welcome to Polo—and this creature's life in the dark honestly blew my mind. Olms live their entire lives in complete blackness, growing up to forty centimeters long with skin so transparent you can see their internal organs.",
+   "shots": [
+    {
+     "cue": "transparent",
+     "type": "image",
+     "src": "images/ep20261226r1485/olminvivarium.jpg",
+     "caption": "Olm in vivarium tank",
+     "sub": "Postojna Cave Park",
+     "move": "in"
+    },
+    {
+     "cue": "organs",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Italy"
+     ],
+     "highlight": [
+      "Slovenia",
+      "Italy"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DINARIC ALPS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SENSES WITHOUT SIGHT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1485/researchventhole.jpg",
+   "caption": "Research vent-hole near Črnomelj",
+   "sub": "Slovenia",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "They are completely blind, but their other senses are dialed up to an extreme. Their skin is sensitive to light, and their ears can detect underwater sounds between ten and twelve thousand hertz.",
+   "shots": [
+    {
+     "cue": "light",
+     "type": "info",
+     "kind": "bars",
+     "title": "Olm Hearing Range",
+     "sub": "Hertz",
+     "items": [
+      {
+       "label": "Min",
+       "value": 10.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Max",
+       "value": 12000.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "sounds",
+     "type": "image",
+     "src": "images/ep20261226r1485/postojna_cave_slovenia.jpg",
+     "caption": "Cave formations",
+     "sub": "Postojna Cave",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TEN YEARS WITHOUT FOOD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Starvation Survival",
+   "items": [
+    {
+     "label": "Human limit",
+     "value": "2 months",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Olm limit",
+     "value": "10 years",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "When food gets scarce in the underground rivers, the olm simply shuts down its routine. It stores lipids and glycogen in its liver, slows its metabolism to a crawl, and can survive up to ten years without eating a single bite.",
+   "shots": [
+    {
+     "cue": "liver",
+     "type": "image",
+     "src": "images/ep20261226r1485/aquatic_life_1916_1917_19124.jpg",
+     "caption": "Aquatic life illustration",
+     "sub": "1916 archive",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "ten",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Croatia"
+     ],
+     "highlight": [
+      "Slovenia",
+      "Croatia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KARST RIVERS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A CENTURY IN THE DARK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1485/postojnska_jama_briljant.jpg",
+   "caption": "The Brilliant stalagmite",
+   "sub": "Postojna Cave",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "They also live astonishingly long lives. While a typical adult lives for about sixty-eight years, some estimates suggest these cave dwellers can reach over a century old. I'm Maya, this was Polo—what is the longest you could go without a snack? Let me know in the comments, subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "sixty-eight",
+     "type": "info",
+     "kind": "bars",
+     "title": "Olm Lifespan",
+     "sub": "Years",
+     "items": [
+      {
+       "label": "Average",
+       "value": 68.5,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Maximum",
+       "value": 100.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261226r1485/postojna_cave_entrance_14014.jpg",
+     "caption": "Original cave exit",
+     "sub": "Slovenia",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET NINE SPECIES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1485/researchventhole.jpg",
+   "caption": "Research site in Slovenia",
+   "sub": "Jelševnik",
+   "move": "right",
+   "date": "2026",
+   "narration": "For centuries, scientists assumed every single olm in the Balkans belonged to just one single species. But recent DNA research completely flipped that idea on its head.",
+   "shots": [
+    {
+     "cue": "balkans",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Croatia",
+      "Bosnia and Herz.",
+      "Italy"
+     ],
+     "highlight": [
+      "Slovenia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BALKAN CAVES"
+    },
+    {
+     "cue": "research",
+     "type": "image",
+     "src": "images/ep20261226r1485/postojna_cave_51629096041.jpg",
+     "caption": "Postojna Cave system",
+     "sub": "Slovenia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ISOLATED UNDERGROUND WORLDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Olm Species Count",
+   "sub": "Recognized in 2026",
+   "items": [
+    {
+     "label": "Old View",
+     "value": 1.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "New View",
+     "value": 9.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2026",
+   "narration": "Researchers discovered that these salamanders are actually split into nine distinct species. Each one is trapped inside its own isolated cave system, completely cut off from the others.",
+   "shots": [
+    {
+     "cue": "nine",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Croatia",
+      "Bosnia and Herz.",
+      "Italy"
+     ],
+     "highlight": [
+      "Slovenia",
+      "Croatia",
+      "Bosnia and Herz."
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "9 DISTINCT SPECIES"
+    },
+    {
+     "cue": "trapped",
+     "type": "image",
+     "src": "images/ep20261226r1485/ayyalon_cave_pool.jpg",
+     "caption": "Isolated subterranean pool",
+     "sub": "Cave ecosystem",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BLACK OLM MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1485/p_anguinus1.jpg",
+   "caption": "Standard pale olm",
+   "sub": "Slovenia",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "One of these rare groups, the black olm, looks completely different from its pale cousins. Instead of translucent pink skin, it has dark brownish-black skin and functional eyes that actually see.",
+   "shots": [
+    {
+     "cue": "black",
+     "type": "map",
+     "focus": [
+      "Slovenia"
+     ],
+     "highlight": [
+      "Slovenia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ČRNOMELJ"
+    },
+    {
+     "cue": "eyes",
+     "type": "image",
+     "src": "images/ep20261226r1485/olminvivarium.jpg",
+     "caption": "Olm in vivarium",
+     "sub": "Postojna Cave",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BREEDING IN THE DEPTHS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Breeding Interval",
+   "items": [
+    {
+     "label": "Typical amphibian",
+     "value": "1 year",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Olm female",
+     "value": "12.5 years",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "Breeding in the wild is almost never seen by human eyes. Females lay up to seventy eggs between rocks, but they only breed about once every twelve years, guarding their tiny offspring in total silence.",
+   "shots": [
+    {
+     "cue": "eggs",
+     "type": "image",
+     "src": "images/ep20261226r1485/aquatic_life_1916_1917_19124.jpg",
+     "caption": "Early aquatic life study",
+     "sub": "1916 archive",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "guarding",
+     "type": "image",
+     "src": "images/ep20261226r1485/postojna_cave_slovenia.jpg",
+     "caption": "Limestone cave formations",
+     "sub": "Slovenia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SURVIVING A DECADE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Starvation Limit",
+   "sub": "Years without food",
+   "items": [
+    {
+     "label": "Olm",
+     "value": 10.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Other Amphibians",
+     "value": 1.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "So how can a creature survive ten full years without a single bite of food? By dropping its metabolism to a near standstill and living off massive lipid stores in its liver. Could you survive even one week without your fridge? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "metabolism",
+     "type": "image",
+     "src": "images/ep20261226r1485/postojna_cave_entrance_14014.jpg",
+     "caption": "Cave exit view",
+     "sub": "Slovenia",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261226r1485/entrance_area_of_postojna_ca.jpg",
+     "caption": "Postojna Cave entrance",
+     "sub": "Slovenia",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DRAGON MYTHS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1485/postcard_of_postojna_cave_18.jpg",
+   "caption": "Historical postcard of cave",
+   "sub": "1899 archive",
+   "move": "out",
+   "old": true,
+   "date": "1689",
+   "narration": "Long before scientists put olms under microscopes, people living near these Slovenian cave systems had wild theories about what was washing up in the floods. When torrential downpours hit the Dinaric Alps, underground rivers swelled and flushed the pale, writhing salamanders out into the open daylight. Local villagers looked at their snakelike bodies, red external gills, and complete lack of eyes, and concluded only one thing could live down there. They were convinced these creatures were the offspring of fierce dragons nesting deep inside the limestone mountains.",
+   "shots": [
+    {
+     "cue": "floods",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Italy",
+      "Croatia",
+      "Bosnia and Herz."
+     ],
+     "highlight": [
+      "Slovenia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KARST FLOODS",
+     "era": 1600,
+     "realm": "Ottoman Empire",
+     "date": "1600 CE"
+    },
+    {
+     "cue": "mountains",
+     "type": "image",
+     "src": "images/ep20261226r1485/joseph_wagner_entrance_to_th.jpg",
+     "caption": "Early cave entrance drawing",
+     "sub": "1844 archive",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIVING WITHOUT A FRIDGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "The Ultimate Fast",
+   "items": [
+    {
+     "label": "Human limit",
+     "value": "2 months",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Olm record",
+     "value": "10 years",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "Think about your own kitchen for a second. Could you go ten minutes without opening the fridge when you are bored? Now imagine going ten whole years without a single bite of food. That is the actual, verified limit of the olm's survival strategy. When prey vanishes from the subterranean pools, their bodies do something almost impossible for an animal. They shut down non-essential functions, reabsorb their own tissues, and live off massive fat and glycogen reserves stored in their oversized livers. It is the ultimate biological lockdown, proving that nature has found a way to pause the clock entirely. What is the longest you have ever gone without your favorite snack? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "food",
+     "type": "info",
+     "kind": "bars",
+     "title": "Metabolic Slowdown",
+     "sub": "Survival length in years",
+     "items": [
+      {
+       "label": "Olm",
+       "value": 10.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Other Amphibians",
+       "value": 1.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261226r1485/entrance_area_of_postojna_ca.jpg",
+     "caption": "Postojna Cave entrance",
+     "sub": "Slovenia",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "title": "THE REAL CAVE / BLIND BABY DRAGON",
+ "shortTitle": [
+  "THE REAL CAVE",
+  "BLIND BABY DRAGON"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1485/prot_e_aveugle.jpg",
+   "caption": "Historical olm drawing",
+   "sub": "19th century",
+   "move": "in",
+   "narration": "Villagers in seventeenth-century Slovenia believed these pale creatures were baby dragons washed from the earth.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Slovenia",
+    "Croatia",
+    "Bosnia and Herz."
+   ],
+   "highlight": [
+    "Slovenia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "KARST CAVES",
+   "era": 1530,
+   "realm": "Ottoman Empire",
+   "date": "1530 CE",
+   "narration": "They live in total darkness deep inside limestone cave systems across the Balkans.",
+   "shots": [],
+   "bg": "images/ep20261226r1485/joseph_wagner_entrance_to_th.jpg"
+  },
+  {
+   "type": "stat",
+   "value": "12,000 Hz",
+   "label": "Hearing limit",
+   "narration": "Completely blind, they use acute hearing and smell to navigate underwater.",
+   "shots": [],
+   "bg": "images/ep20261226r1485/postojna_cave_51629096041.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1485/postojna_cave_13.jpg",
+   "caption": "Postojna Cave",
+   "sub": "Slovenia",
+   "move": "right",
+   "narration": "Head over to Polo for the full deep dive into the world of olms.",
+   "shots": []
+  }
+ ]
+}
