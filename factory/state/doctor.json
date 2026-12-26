@@ -1,5 +1,13 @@
 [
  {
+  "run": "51655052369",
+  "date": "2026-12-24 20:07",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
+ },
+ {
   "run": "51656366874",
   "date": "2026-12-24 20:11",
   "step": "1 Find topic",
@@ -784,19 +792,11 @@
   "action": "opened an issue and re-ran once"
  },
  {
-  "run": "51907181848",
-  "date": "2026-12-26 06:21",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "All configured free Gemini and OpenRouter LLM providers hit HTTP 429 rate limit and quota exhaustion errors, preventing the research script from querying AI models.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
-  "run": "51907247406",
-  "date": "2026-12-26 06:22",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step or the subsequent Google Drive archiving encountered a temporary network glitch or API hiccup causing a non-zero exit code.",
-  "action": "already a retry - waiting for the next scheduled run"
+  "run": "51907206786",
+  "date": "2026-12-26 06:25",
+  "step": "1 Find topic",
+  "kind": "unknown",
+  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
+  "action": "opened an issue and re-ran once"
  }
 ]
