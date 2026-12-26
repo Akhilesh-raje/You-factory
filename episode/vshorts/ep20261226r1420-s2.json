@@ -1,0 +1,51 @@
+{
+ "title": "6,000 WAR / THE NANDA ARMY",
+ "shortTitle": [
+  "6,000 WAR",
+  "THE NANDA ARMY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Ancient writers claimed the Nanda Empire fielded up to 6,000 war elephants.",
+   "type": "photo",
+   "src": "images/ep20261226r1420/hannibal_traverse_le_rh_ne_h.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1420/nanda_empire_c_325_bce.jpg",
+   "caption": "Nanda Empire",
+   "sub": "South Asia",
+   "move": "left",
+   "fit": "contain",
+   "narration": "This massive force helped stop Alexander the Great's army from advancing further into India.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "BEAS RIVER",
+   "era": -500,
+   "realm": "Achaemenid Empire",
+   "date": "500 BCE",
+   "narration": "Head to Polo for the full breakdown.",
+   "shots": [],
+   "bg": "images/ep20261226r1420/war_over_the_buddha_s_relics.jpg"
+  }
+ ]
+}

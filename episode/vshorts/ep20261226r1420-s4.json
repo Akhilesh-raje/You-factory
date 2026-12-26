@@ -1,0 +1,53 @@
+{
+ "title": "WHEN TUSKERS / THE ULTIMATE COUNTER",
+ "shortTitle": [
+  "WHEN TUSKERS",
+  "THE ULTIMATE COUNTER"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1420/schlacht_bei_zama_gem_lde_h.jpg",
+   "caption": "Battle scene",
+   "sub": "Zama",
+   "move": "in",
+   "narration": "When wounded by javelins, war elephants would panic and trample their own armies.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "Poison",
+   "label": "Mahout weapon",
+   "narration": "Mahouts carried poisoned rods to kill the beasts if they broke formation.",
+   "shots": [],
+   "bg": "images/ep20261226r1420/hannibal_traverse_le_rh_ne_h.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Greece",
+    "India"
+   ],
+   "highlight": [
+    "Greece"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ANCIENT BATTLEFIELDS",
+   "era": -500,
+   "realm": "Achaemenid Empire",
+   "date": "500 BCE",
+   "narration": "See the full video on Polo.",
+   "shots": [],
+   "bg": "images/ep20261226r1420/war_over_the_buddha_s_relics.jpg"
+  }
+ ]
+}
