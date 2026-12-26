@@ -1,0 +1,58 @@
+{
+ "title": "DRIVING 201 METERS / AN HOUR IN THE JUNGLE",
+ "shortTitle": [
+  "DRIVING 201 METERS",
+  "AN HOUR IN THE JUNGLE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1493/culberson_s_amigo.jpg",
+   "caption": "Trans-Darien vehicle",
+   "sub": "1960 expedition",
+   "move": "in",
+   "narration": "In 1960, a Jeep and a Land Rover attempted to drive across the Darién Gap.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "201 m",
+   "label": "AVERAGE HOURLY PROGRESS",
+   "narration": "The terrain was so brutal that they averaged just 201 meters of progress per hour.",
+   "shots": [],
+   "bg": "images/ep20261226r1493/pan_american_highway_dpla_7f.jpg"
+  },
+  {
+   "type": "stat",
+   "value": "136 Days",
+   "label": "TOTAL TRIP DURATION",
+   "narration": "It took them 136 days to cover the muddy, swampy route.",
+   "shots": [],
+   "bg": "images/ep20261226r1493/a_plan_of_the_harbour_and_pa.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "WATCH ON POLO",
+   "narration": "Head to Polo for the full video on why this highway gap remains unbroken.",
+   "shots": [],
+   "bg": "images/ep20261226r1493/true_equatorial_monument_on.jpg"
+  }
+ ]
+}

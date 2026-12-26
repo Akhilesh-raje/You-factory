@@ -1,0 +1,61 @@
+{
+ "title": "520,000 WALKERS / THROUGH THE JUNGLE",
+ "shortTitle": [
+  "520,000 WALKERS",
+  "THROUGH THE JUNGLE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1493/on_the_outskirts_of_the_migr.jpg",
+   "caption": "Migration center",
+   "sub": "Border",
+   "move": "in",
+   "narration": "The Darién Gap has no roads, but it has become one of the busiest migration routes on Earth.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1493/abandoned_car_testifies_fail.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "left",
+   "narration": "In 2019, about 24,000 people hiked through the dangerous jungle.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1493/acceso_oeste_km_17.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "out",
+   "narration": "By 2023, that number surged past 520,000 individuals making the trek north.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO",
+   "narration": "Watch the full video on Polo to understand why this gap can never be closed.",
+   "shots": [],
+   "bg": "images/ep20261226r1493/pan_american_highway_dpla_7f.jpg"
+  }
+ ]
+}

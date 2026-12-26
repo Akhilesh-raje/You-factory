@@ -1,0 +1,61 @@
+{
+ "title": "HOW SCOTLAND LOST / 20% OF ITS MONEY",
+ "shortTitle": [
+  "HOW SCOTLAND LOST",
+  "20% OF ITS MONEY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1493/the_scots_settlement_in_amer.jpg",
+   "caption": "Map of New Caledonia",
+   "sub": "1698 settlement",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "In 1698, Scotland tried to colonize the Darién Gap to control trade between two oceans.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "1,200",
+   "label": "SETTLERS SENT",
+   "narration": "They sent 1,200 settlers to build New Caledonia in the middle of the jungle.",
+   "shots": [],
+   "bg": "images/ep20261226r1493/pan_american_highway_dpla_7f.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1493/the_darien_chest_royal_museu.jpg",
+   "caption": "Treasury chest",
+   "sub": "Company of Scotland",
+   "move": "out",
+   "old": true,
+   "narration": "Disease and Spanish blockades crushed the colony, wiping out twenty percent of all money in Scotland.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO CHANNEL",
+   "narration": "Discover the full history on Polo.",
+   "shots": [],
+   "bg": "images/ep20261226r1493/a_plan_of_the_harbour_and_pa.jpg"
+  }
+ ]
+}

@@ -1,0 +1,1261 @@
+{
+ "title": "Why You Can't Drive Between the TWO Americas",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE MISSING LINK",
+   "date": "PRESENT DAY",
+   "narration": "You can drive about 30,000 kilometers from the icy roads of Alaska all the way down to Argentina. I'm Maya, welcome to Polo—and this missing stretch honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "30,000",
+     "type": "image",
+     "src": "images/ep20261226r1493/alaska_highway1.jpg",
+     "caption": "Alaska Highway start",
+     "sub": "North America",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261226r1493/suburban_1986.jpg",
+     "caption": "Driving the Americas",
+     "sub": "Intercontinental Route",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DARIEN GAP",
+   "date": "PRESENT DAY",
+   "narration": "Right here, on the border between Panama and Colombia, the longest road system in the world just stops. Completely.",
+   "shots": [
+    {
+     "cue": "border",
+     "type": "image",
+     "src": "images/ep20261226r1493/inter_american_highway_map_o.jpg",
+     "caption": "Highway gaps mapped",
+     "sub": "Historical map",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "stops",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamerican_highway_at_costa.jpg",
+     "caption": "Pan-American Highway",
+     "sub": "Border post",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "YAVIZA TERMINUS",
+   "date": "PRESENT DAY",
+   "narration": "It breaks down at Yaviza in Panama, and doesn't start up again until Turbo in Colombia. About 106 kilometers of nothing.",
+   "shots": [
+    {
+     "cue": "yaviza",
+     "type": "image",
+     "src": "images/ep20261226r1493/david_panama_route_panam_ric.jpg",
+     "caption": "Road in Panama",
+     "sub": "Central America",
+     "move": "right"
+    },
+    {
+     "cue": "turbo",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericana_cordillera_de_l.jpg",
+     "caption": "Andean stretch",
+     "sub": "South America",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/ceiba_tree_in_the_darien_jun.jpg",
+   "caption": "Massive Ceiba tree",
+   "sub": "Darien jungle",
+   "move": "left",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "This is the Darién Gap. But why hasn't any government ever managed to pave a road through it?",
+   "shots": [
+    {
+     "cue": "darién",
+     "type": "map",
+     "focus": [
+      "Panama",
+      "Colombia"
+     ],
+     "highlight": [
+      "Panama",
+      "Colombia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DARIEN GAP"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GREEN WALL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Colombia",
+    "Panama"
+   ],
+   "highlight": [
+    "Colombia"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ATRATO RIVER DELTA",
+   "date": "GEOGRAPHY",
+   "narration": "The geography here is basically built to destroy human engineering. On the Colombian side, you hit the Atrato River delta.",
+   "shots": [
+    {
+     "cue": "engineering",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericana_peru_pacasmayo.jpg",
+     "caption": "Coastal highway",
+     "sub": "South America",
+     "move": "in"
+    },
+    {
+     "cue": "delta",
+     "type": "image",
+     "src": "images/ep20261226r1493/abandoned_car_testifies_fail.jpg",
+     "caption": "Jungle expedition",
+     "sub": "Darien",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/culberson_s_amigo.jpg",
+   "caption": "Motorcycle in mud",
+   "sub": "Ed Culberson's Amigo",
+   "move": "out",
+   "date": "GEOGRAPHY",
+   "narration": "It creates a flat, muddy marshland at least 80 kilometers wide. Try building a six-lane highway on top of a shifting swamp.",
+   "shots": [
+    {
+     "cue": "marshland",
+     "type": "map",
+     "focus": [
+      "Colombia",
+      "Panama"
+     ],
+     "highlight": [
+      "Colombia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "80 KM MARSH"
+    },
+    {
+     "cue": "swamp",
+     "type": "image",
+     "src": "images/ep20261226r1493/ceiba_tree_in_the_darien_jun.jpg",
+     "caption": "Dense foliage",
+     "sub": "Rainforest",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CERRO TACARCUNA",
+   "date": "GEOGRAPHY",
+   "narration": "And on the Panamanian side? Mountainous rainforests shooting up to nearly 1,900 meters high at Cerro Tacarcuna.",
+   "shots": [
+    {
+     "cue": "rainforests",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericana_atacama_peru_jp.jpg",
+     "caption": "Mountain terrain",
+     "sub": "Andes",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/abandoned_car_testifies_fail.jpg",
+   "caption": "Abandoned vehicle",
+   "sub": "Jungle trail",
+   "move": "right",
+   "date": "GEOGRAPHY",
+   "narration": "Heavy rains and flash floods wash out whatever you manage to build. But nature is only half the story...",
+   "shots": [
+    {
+     "cue": "floods",
+     "type": "map",
+     "focus": [
+      "Panama",
+      "Colombia"
+     ],
+     "highlight": [
+      "Panama",
+      "Colombia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EXTREME ENVIRONMENT"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "COWS AND DISEASES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "US DEPARTMENT OF AGRICULTURE",
+   "date": "1970S-1990S",
+   "narration": "In the 1970s and 1990s, governments actually tried to build the road. Who stopped them? Surprisingly, the United States Department of Agriculture.",
+   "shots": [
+    {
+     "cue": "tried",
+     "type": "image",
+     "src": "images/ep20261226r1493/inter_american_highway_map_o.jpg",
+     "caption": "Highway plans",
+     "sub": "Archives",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "agriculture",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericanhighwayperu.jpg",
+     "caption": "Road construction",
+     "sub": "Historical photo",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Colombia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FOOT-AND-MOUTH DISEASE",
+   "date": "1970S-1990S",
+   "narration": "They weren't worried about trees. They were terrified of a disease called foot-and-mouth.",
+   "shots": [
+    {
+     "cue": "trees",
+     "type": "image",
+     "src": "images/ep20261226r1493/ruta_panamericana_buenos_air.jpg",
+     "caption": "Canopy view",
+     "move": "in",
+     "sub": "Jungle"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/the_darien_chest_royal_museu.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "out",
+   "old": true,
+   "date": "1970S-1990S",
+   "narration": "South America had it. Central and North America hadn't seen it since 1954.",
+   "shots": [
+    {
+     "cue": "hadn't",
+     "type": "map",
+     "focus": [
+      "Panama",
+      "Colombia"
+     ],
+     "highlight": [
+      "United States of America",
+      "Panama"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DISEASE BARRIER"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/panamerican_highway_at_costa.jpg",
+   "caption": "Border control station",
+   "sub": "Panama-Costa Rica",
+   "move": "in",
+   "date": "1970S-1990S",
+   "narration": "The Darién Gap acted as a biological shield, keeping diseased cattle from walking straight up into North America.",
+   "shots": [
+    {
+     "cue": "shield",
+     "type": "map",
+     "focus": [
+      "Panama",
+      "Colombia"
+     ],
+     "highlight": [
+      "Panama",
+      "Colombia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NATURAL BUFFER"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SCOTTISH RUIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/the_darien_chest_royal_museu.jpg",
+   "caption": "Company of Scotland chest",
+   "sub": "Royal Museum",
+   "move": "out",
+   "old": true,
+   "date": "1698",
+   "narration": "Long before modern highways, empires tried to tame this exact stretch—and paid an incredible price.",
+   "shots": [
+    {
+     "cue": "empires",
+     "type": "image",
+     "src": "images/ep20261226r1493/the_scots_settlement_in_amer.jpg",
+     "caption": "Map of New Caledonia",
+     "sub": "1698 settlement",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/alaska_highway1.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "1698",
+   "narration": "In 1698, the Kingdom of Scotland launched the Darién scheme. They sent twelve hundred people to build a colony called New Caledonia.",
+   "shots": [
+    {
+     "cue": "scotland",
+     "type": "image",
+     "src": "images/ep20261226r1493/a_plan_of_the_harbour_and_pa.jpg",
+     "caption": "Harbor plan",
+     "sub": "Caledonia Bay",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "caledonia",
+     "type": "image",
+     "src": "images/ep20261226r1493/the_scots_settlement_in_amer.jpg",
+     "caption": "Colony layout",
+     "sub": "Darien",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/acceso_oeste_km_17.jpg",
+   "caption": "Relic of failure",
+   "move": "in",
+   "sub": "Darien",
+   "date": "1698",
+   "narration": "The plan was to control an overland trade route connecting the Atlantic and Pacific oceans. It was an absolute disaster.",
+   "shots": [
+    {
+     "cue": "oceans",
+     "type": "map",
+     "focus": [
+      "Panama",
+      "Colombia"
+     ],
+     "highlight": [
+      "Panama"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ISTHMUS ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/carretera_panamericana_el_sa.jpg",
+   "caption": "Money chest",
+   "move": "in",
+   "sub": "Scottish treasury",
+   "date": "1698",
+   "narration": "Beset by disease and Spanish blockades, the colony was abandoned by 1700. The financial loss wiped out about twenty percent of all money circulating in Scotland.",
+   "shots": [
+    {
+     "cue": "scotland",
+     "type": "map",
+     "focus": [
+      "Panama"
+     ],
+     "highlight": [
+      "United Kingdom"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FINANCIAL RUIN"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHEELS IN THE MUD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/culberson_s_amigo.jpg",
+   "caption": "Expedition vehicle",
+   "sub": "Trans-Darien Expedition",
+   "move": "right",
+   "date": "1959-1972",
+   "narration": "Naturally, extreme adventurers couldn't resist. In 1960, a team crossed the gap using a Land Rover and a Jeep.",
+   "shots": [
+    {
+     "cue": "adventurers",
+     "type": "image",
+     "src": "images/ep20261226r1493/costa_rica_panamerican_highw.jpg",
+     "caption": "Stuck in jungle",
+     "move": "in",
+     "sub": "Darien Gap"
+    },
+    {
+     "cue": "jeep",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericana_el_salvador_pis.jpg",
+     "caption": "Route mapping",
+     "move": "in",
+     "sub": "Historical"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/interstate_25_approaching_sa.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "out",
+   "date": "1959-1972",
+   "narration": "Their average speed? About 201 meters per hour. Over 136 days of back-breaking work.",
+   "shots": [
+    {
+     "cue": "hour",
+     "type": "image",
+     "src": "images/ep20261226r1493/i_35_nb_ia_exit_182.jpg",
+     "caption": "Towering trees",
+     "move": "in",
+     "sub": "Jungle floor"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/panamericana_oeste_to_ahuach.jpg",
+   "caption": "BMW R80G/S Amigo",
+   "move": "in",
+   "sub": "Ed Culberson",
+   "date": "1959-1972",
+   "narration": "In 1972, a British Army team took 96 days to cross in a pair of Range Rovers. Ed Culberson later became the first to follow the route on a single motorcycle.",
+   "shots": [
+    {
+     "cue": "range",
+     "type": "image",
+     "src": "images/ep20261226r1493/suburban_1986.jpg",
+     "caption": "Expedition car",
+     "sub": "Americas",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "motorcycle",
+     "type": "image",
+     "src": "images/ep20261226r1493/i_25_southbound_at_big_i.jpg",
+     "caption": "Relic in brush",
+     "move": "in",
+     "sub": "Darien"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE ROADLESS GAP",
+   "date": "1959-1972",
+   "narration": "Today, criminal enterprises, thick rainforest, and missing political will mean the gap remains stubbornly closed.",
+   "shots": [
+    {
+     "cue": "closed",
+     "type": "image",
+     "src": "images/ep20261226r1493/true_equatorial_monument_on.jpg",
+     "caption": "Highway end",
+     "move": "in",
+     "sub": "Panama"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MODERN CROSSING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/on_the_outskirts_of_the_migr.jpg",
+   "caption": "Migration control",
+   "sub": "Ecuadorian border",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Instead of cars, the gap sees hundreds of thousands of migrants walking north every year.",
+   "shots": [
+    {
+     "cue": "north",
+     "type": "map",
+     "focus": [
+      "Panama",
+      "Colombia"
+     ],
+     "highlight": [
+      "Panama",
+      "Colombia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MIGRATION ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/panamericana_peru_pacasmayo.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "In 2019, about 24,000 people made the crossing. By 2022, that number exploded to 250,000.",
+   "shots": [
+    {
+     "cue": "250,000",
+     "type": "image",
+     "src": "images/ep20261226r1493/on_the_outskirts_of_the_migr.jpg",
+     "caption": "Migrant center",
+     "sub": "Border",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/ruta_panamericana_buenos_air.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "And in 2023? More than 520,000 individuals pushed through the treacherous terrain.",
+   "shots": [
+    {
+     "cue": "520,000",
+     "type": "image",
+     "src": "images/ep20261226r1493/carretera_panamericana_en_gu.jpg",
+     "caption": "Jungle canopy",
+     "move": "in",
+     "sub": "Darien"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE PERMANENT GAP",
+   "date": "PRESENT DAY",
+   "narration": "So why can't you drive between the two Americas? Because nature, disease, and history built a wall that no bulldozer has ever been able to conquer. I'm Maya, this was Polo—what road do you wish existed? Let me know in the comments, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "americas",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericana_chimaltenango_0.jpg",
+     "caption": "Complete map",
+     "move": "in",
+     "sub": "Highways"
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261226r1493/pan_american_highway_dpla_7f.jpg",
+     "caption": "Highway terminus",
+     "move": "in",
+     "sub": "Panama"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE INDIGENOUS GUARDIANS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "INDIGENOUS TERRITORY",
+   "date": "HISTORY",
+   "narration": "Long before European conquistadors or modern migrants arrived, this jungle already had fierce keepers.",
+   "shots": [
+    {
+     "cue": "conquistadors",
+     "type": "image",
+     "src": "images/ep20261226r1493/acceso_oeste_km_17.jpg",
+     "caption": "Colonial artifact",
+     "move": "out",
+     "sub": "Spanish era"
+    },
+    {
+     "cue": "keepers",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericana_cordillera_de_l.jpg",
+     "caption": "Sacred Ceiba tree",
+     "move": "out",
+     "sub": "Darien jungle"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GUNA & EMBERA LANDS",
+   "date": "HISTORY",
+   "narration": "The Embera-Wounaan and Guna peoples have called these forests and riverbanks home for centuries.",
+   "shots": [
+    {
+     "cue": "centuries",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericana_atacama_peru_jp.jpg",
+     "caption": "Deep rainforest",
+     "move": "out",
+     "sub": "Panama"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Colombia",
+    "Panama"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HISTORIC MIGRATION",
+   "era": 1530,
+   "realm": "Inca Empire",
+   "date": "HISTORY",
+   "narration": "Back in the sixteenth century, the Guna migrated westward to escape both invading Spanish forces and malarial mosquitoes.",
+   "shots": [
+    {
+     "cue": "spanish",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericanhighwayperu.jpg",
+     "caption": "Early regional map",
+     "move": "out",
+     "sub": "Cartography"
+    },
+    {
+     "cue": "mosquitoes",
+     "type": "image",
+     "src": "images/ep20261226r1493/carretera_panamericana_el_sa.jpg",
+     "caption": "Remote trail",
+     "move": "out",
+     "sub": "Jungle interior"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/costa_rica_panamerican_highw.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "HISTORY",
+   "narration": "Today, about 8,000 indigenous people across five tribes still live throughout this harsh landscape.",
+   "shots": [
+    {
+     "cue": "landscape",
+     "type": "map",
+     "focus": [
+      "Panama",
+      "Colombia"
+     ],
+     "highlight": [
+      "Panama"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FIVE TRIBES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/panamericana_el_salvador_pis.jpg",
+   "caption": "Border region",
+   "move": "out",
+   "sub": "Panama-Colombia",
+   "date": "HISTORY",
+   "narration": "And they have consistently opposed building a highway through their home for a very specific reason.",
+   "shots": [
+    {
+     "cue": "home",
+     "type": "image",
+     "src": "images/ep20261226r1493/i_35_nb_ia_exit_182.jpg",
+     "caption": "Canopy view",
+     "move": "out",
+     "sub": "Protected land"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/interstate_25_approaching_sa.jpg",
+   "caption": "Deforested edge",
+   "move": "out",
+   "sub": "Loggers' path",
+   "date": "HISTORY",
+   "narration": "They know a paved road would destroy their food sources, erode their culture, and invite unchecked industrial logging.",
+   "shots": [
+    {
+     "cue": "logging",
+     "type": "map",
+     "focus": [
+      "Panama",
+      "Colombia"
+     ],
+     "highlight": [
+      "Panama",
+      "Colombia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ENVIRONMENTAL THREAT"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ROADS NOT BUILT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE CONTINENTAL GAP",
+   "date": "FUTURE OUTLOOK",
+   "narration": "So will there ever be a way to drive straight across from North America to South America?",
+   "shots": [
+    {
+     "cue": "america",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericana_oeste_to_ahuach.jpg",
+     "caption": "Highway blueprint",
+     "move": "out",
+     "sub": "Archive map"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/i_25_southbound_at_big_i.jpg",
+   "caption": "Modern highway",
+   "move": "out",
+   "sub": "Alternative design",
+   "date": "FUTURE OUTLOOK",
+   "narration": "Engineers have studied various ideas over the decades to bypass the muddy marshlands entirely.",
+   "shots": [
+    {
+     "cue": "decades",
+     "type": "image",
+     "src": "images/ep20261226r1493/true_equatorial_monument_on.jpg",
+     "caption": "Highway approach",
+     "move": "out",
+     "sub": "Engineering"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TUNNEL AND BRIDGE PROPOSAL",
+   "date": "FUTURE OUTLOOK",
+   "narration": "Some planners proposed a combination of long bridges and tunnels threading through the mountains.",
+   "shots": [
+    {
+     "cue": "mountains",
+     "type": "image",
+     "src": "images/ep20261226r1493/david_panama_route_panam_ric.jpg",
+     "caption": "Andean peaks",
+     "move": "out",
+     "sub": "Terrain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/carretera_panamericana_en_gu.jpg",
+   "caption": "Coastal route",
+   "move": "out",
+   "sub": "Panama",
+   "date": "FUTURE OUTLOOK",
+   "narration": "Others suggested bringing back a coastal ferry service or building a dedicated rail link instead.",
+   "shots": [
+    {
+     "cue": "ferry",
+     "type": "map",
+     "focus": [
+      "Panama",
+      "Colombia"
+     ],
+     "highlight": [
+      "Colombia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CARIBBEAN FERRY LINK"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/panamericana_chimaltenango_0.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "FUTURE OUTLOOK",
+   "narration": "Yet none of these multi-billion-dollar proposals have ever moved past basic discussion phases.",
+   "shots": [
+    {
+     "cue": "phases",
+     "type": "image",
+     "src": "images/ep20261226r1493/a_plan_of_the_harbour_and_pa.jpg",
+     "caption": "Terminus barrier",
+     "move": "out",
+     "sub": "Yaviza"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PERMANENT BARRIER",
+   "date": "FUTURE OUTLOOK",
+   "narration": "Environmental costs, steep financial hurdles, and fierce local opposition keep the gap firmly locked.",
+   "shots": [
+    {
+     "cue": "locked",
+     "type": "image",
+     "src": "images/ep20261226r1493/pan_american_highway_dpla_7f.jpg",
+     "caption": "Untamed jungle",
+     "move": "out",
+     "sub": "Darien Gap"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO CHANNEL",
+   "date": "FUTURE OUTLOOK",
+   "narration": "The two continents remain forever separated by sixty miles of untamed green. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "separated",
+     "type": "image",
+     "src": "images/ep20261226r1493/alaska_highway1.jpg",
+     "caption": "Complete map",
+     "move": "left",
+     "fit": "contain",
+     "sub": "The Americas"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261226r1493/inter_american_highway_map_o.jpg",
+     "caption": "End of the road",
+     "move": "left",
+     "sub": "Yaviza, Panama"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FORGOTTEN AIR DISASTER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FLIGHT 201 CRASH",
+   "date": "1992",
+   "narration": "The jungle's danger isn't just about mud and swamps. In June 1992, the Darién Gap claimed something right out of the sky.",
+   "shots": [
+    {
+     "cue": "sky",
+     "type": "image",
+     "src": "images/ep20261226r1493/ruta_panamericana_buenos_air.jpg",
+     "caption": "Jungle canopy",
+     "move": "left",
+     "sub": "Darien Gap"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PANAMA TO CALI ROUTE",
+   "date": "1992",
+   "narration": "Copa Airlines Flight 201 was flying between Panama City and Cali when it suddenly vanished over the rough terrain.",
+   "shots": [
+    {
+     "cue": "cali",
+     "type": "image",
+     "src": "images/ep20261226r1493/acceso_oeste_km_17.jpg",
+     "caption": "Mountainous terrain",
+     "move": "left",
+     "sub": "Flight path"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/suburban_1986.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "1992",
+   "narration": "The Boeing 737 jet crashed directly into the dense rainforest, killing all forty-seven people on board.",
+   "shots": [
+    {
+     "cue": "rainforest",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericana_cordillera_de_l.jpg",
+     "caption": "Crash site wreckage",
+     "move": "left",
+     "sub": "Dense jungle"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ISOLATED CRASH SITE",
+   "date": "1992",
+   "narration": "Because the region has zero infrastructure or medical support, rescue teams took days just to reach the site.",
+   "shots": [
+    {
+     "cue": "site",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericana_peru_pacasmayo.jpg",
+     "caption": "Remote mapping",
+     "move": "left",
+     "sub": "Search area"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PERMANENT DIVISION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE CONTINENTAL GAP",
+   "date": "PRESENT DAY",
+   "narration": "So why does this sixty-mile gap remain completely unbroken after centuries of ambition and engineering?",
+   "shots": [
+    {
+     "cue": "ambition",
+     "type": "image",
+     "src": "images/ep20261226r1493/panamericana_atacama_peru_jp.jpg",
+     "caption": "Yaviza terminus",
+     "move": "left",
+     "sub": "End of road"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1493/panamericanhighwayperu.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "It is a rare mix of extreme geography, rampant lawlessness, fierce indigenous protection, and biological defense.",
+   "shots": [
+    {
+     "cue": "defense",
+     "type": "image",
+     "src": "images/ep20261226r1493/carretera_panamericana_el_sa.jpg",
+     "caption": "Untouched forest",
+     "move": "left",
+     "sub": "Natural wall"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Panama",
+    "Colombia"
+   ],
+   "highlight": [
+    "Panama",
+    "Colombia"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO CHANNEL",
+   "date": "PRESENT DAY",
+   "narration": "Bulldozers can carve through mountains elsewhere, but here the green wall always wins. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "wins",
+     "type": "image",
+     "src": "images/ep20261226r1493/costa_rica_panamerican_highw.jpg",
+     "caption": "Jungle reclaim",
+     "move": "left",
+     "sub": "Darien Gap"
+    }
+   ]
+  }
+ ]
+}
