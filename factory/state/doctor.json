@@ -1,13 +1,5 @@
 [
  {
-  "run": "51684427176",
-  "date": "2026-12-24 23:31",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51685814569",
   "date": "2026-12-24 23:40",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "7 Archive to Google Drive (one folder per video) and prune",
   "kind": "transient",
   "summary": "The Google Drive archive step failed due to a temporary network hiccup or API timeout while attempting to upload and prune the episode bharat-ep20261226r1471.",
+  "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51986109409",
+  "date": "2026-12-26 18:10",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload or archiving step experienced a temporary network interruption or API hiccup during execution, causing the process to fail with exit code 1.",
   "action": "already a retry - waiting for the next scheduled run"
  }
 ]
