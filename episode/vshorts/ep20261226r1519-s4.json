@@ -1,0 +1,53 @@
+{
+ "title": "FIRST SPOTTED / IN 1802",
+ "shortTitle": [
+  "FIRST SPOTTED",
+  "IN 1802"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1519/alphonse_de_fleurieu_notes_s.jpg",
+   "caption": "Flinders expedition notes",
+   "sub": "1802",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "Matthew Flinders' expedition was the first to record Lake Hillier in writing on January 15, 1802, after climbing the island's peak.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1519/recherche_archipelago_map_17.jpg",
+   "caption": "Recherche Archipelago map",
+   "sub": "Historical survey",
+   "move": "left",
+   "old": true,
+   "narration": "His master, Mr. Thistle, reported that the shores were loaded with enough crystallized salt to fill an entire ship.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "RECHERCHE ARCHIPELAGO",
+   "narration": "Discover the full story behind Lake Hillier on Polo.",
+   "shots": [],
+   "bg": "images/ep20261226r1519/admiralty_chart_no_453_islan.jpg"
+  }
+ ]
+}

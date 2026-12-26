@@ -1,0 +1,751 @@
+{
+ "title": "Why Does This Australian Lake Stay Bubblegum PINK?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/lake_hillier_2_middle_island.jpg",
+   "caption": "Lake Hillier from above",
+   "sub": "Western Australia",
+   "move": "in",
+   "date": "1802",
+   "narration": "From the air, it looks like someone spilled a giant glass of strawberry milk right next to the deep blue ocean. I'm Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "milk",
+     "type": "image",
+     "src": "images/ep20261226r1519/pink_lake_lake_hillier_on_mi.jpg",
+     "caption": "Vibrant pink hue",
+     "sub": "Middle Island",
+     "move": "left"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WESTERN AUSTRALIA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/lake_hillier_shoreline_pink.jpg",
+   "caption": "Shoreline and pink water",
+   "sub": "Recherche Archipelago",
+   "move": "right",
+   "date": "1802",
+   "narration": "This is Lake Hillier. It sits on the edge of Middle Island, off the south coast of Western Australia. And it doesn't just look pink for a few weeks. It stays this exact bubblegum shade all year round.",
+   "shots": [
+    {
+     "cue": "island",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MIDDLE ISLAND"
+    },
+    {
+     "cue": "year",
+     "type": "image",
+     "src": "images/ep20261226r1519/middle_island_1_recherche_ar.jpg",
+     "caption": "Middle Island coastline",
+     "sub": "Nature Reserve",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FIRST EUROPEAN EYES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/alphonse_de_fleurieu_notes_s.jpg",
+   "caption": "Expedition notes",
+   "sub": "19th century",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "1802",
+   "narration": "For the longest time, people thought it was a trick of the light. But when the British navigator Matthew Flinders climbed the island's highest peak in January 1802, he wrote down what he saw.",
+   "shots": [
+    {
+     "cue": "navigator",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FLINDERS EXPEDITION"
+    },
+    {
+     "cue": "saw",
+     "type": "image",
+     "src": "images/ep20261226r1519/recherche_archipelago_map_17.jpg",
+     "caption": "Archipelago map",
+     "sub": "Historical chart",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/admiralty_chart_no_802_islan.jpg",
+   "caption": "Nautical chart",
+   "sub": "Southern Ocean",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "1802",
+   "narration": "His master, Mr. John Thistle, walked down to the shore. He reported back that the water was so saturated with salt that crystals lined the edges thick enough to load a ship. But the salt wasn't the weirdest part.",
+   "shots": [
+    {
+     "cue": "shore",
+     "type": "image",
+     "src": "images/ep20261226r1519/lake_hillier_shoreline_pink.jpg",
+     "caption": "Salt crust deposits",
+     "sub": "Lake Hillier",
+     "move": "out"
+    },
+    {
+     "cue": "salt",
+     "type": "image",
+     "src": "images/ep20261226r1519/pink_lake_lake_hillier_on_mi.jpg",
+     "caption": "Clear pink hue",
+     "sub": "Shoreline view",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MICROSCOPIC FACTORY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/lake_hillier_2_middle_island.jpg",
+   "caption": "Pink saline lake",
+   "sub": "Western Australia",
+   "move": "in",
+   "date": "2015",
+   "narration": "For generations, scientists argued over what caused the colour. Scoop some water into a glass bottle, and you'll see the secret. The water stays just as pink in a jar as it does in the lake.",
+   "shots": [
+    {
+     "cue": "glass",
+     "type": "image",
+     "src": "images/ep20261226r1519/australia_relief_map.jpg",
+     "caption": "Water sample view",
+     "move": "in",
+     "sub": "Lake edge"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/middle_island_1_recherche_ar.jpg",
+   "caption": "Woodland and lake edge",
+   "sub": "Middle Island",
+   "move": "out",
+   "date": "2015",
+   "narration": "In 2015, the Extreme Microbiome Project finally ran DNA sequencing on the water. They found a microscopic workforce. Tiny red algae called Dunaliella salina thrive in the harsh brine.",
+   "shots": [
+    {
+     "cue": "workforce",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EXTREME MICROBIOME"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/australia_western_australia.jpg",
+   "caption": "Vibrant pink contrast",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Southern Ocean edge",
+   "date": "2015",
+   "narration": "These algae produce a red pigment that helps absorb sunlight. Plus, salt-loving bacteria like Salinibacter ruber coat the salt crusts with a pigment called bacterioruberin. Together, they turn the lake into a living dye factory.",
+   "shots": [
+    {
+     "cue": "sunlight",
+     "type": "image",
+     "src": "images/ep20261226r1519/islands_of_the_southern_ocea.jpg",
+     "caption": "Aerial view",
+     "move": "in",
+     "sub": "Middle Island"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SALT MINERS AND WRECKS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/southern_indian_ocean_island.jpg",
+   "caption": "Southern ocean region",
+   "sub": "Tundra ecoregion",
+   "move": "out",
+   "date": "1889",
+   "narration": "People didn't just look at the pink lake. In 1889, a man named Edward Andrews moved onto Middle Island with his sons to harvest the salt for commercial profit. But the venture didn't last.",
+   "shots": [
+    {
+     "cue": "sons",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MIDDLE ISLAND SETTLEMENT"
+    },
+    {
+     "cue": "profit",
+     "type": "image",
+     "src": "images/ep20261226r1519/south_shetland_2016_southern.jpg",
+     "caption": "Historic island site",
+     "move": "in",
+     "sub": "Western Australia"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/islands_of_the_southern_ocea.jpg",
+   "caption": "Southern waters",
+   "sub": "Island view",
+   "move": "left",
+   "date": "1889",
+   "narration": "The harvested salt proved too toxic for human consumption. Abandoned rails and old horse-drawn wagon parts still sit near the beach today. Right alongside the rusting wreck of the SS Penguin just offshore.",
+   "shots": [
+    {
+     "cue": "today",
+     "type": "image",
+     "src": "images/ep20261226r1519/admiralty_chart_no_453_islan.jpg",
+     "caption": "Shoreline salt crusts",
+     "move": "in",
+     "sub": "Lake Hillier"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CAN YOU SWIM HERE?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/australia_relief_map.jpg",
+   "caption": "Lake Hillier overview",
+   "move": "out",
+   "sub": "Western Australia",
+   "date": "TODAY",
+   "narration": "With salt levels comparable to the Dead Sea, you might expect your skin to sting. But Lake Hillier is actually completely safe to swim in.",
+   "shots": [
+    {
+     "cue": "sea",
+     "type": "image",
+     "src": "images/ep20261226r1519/recherche_archipelago_map_17.jpg",
+     "caption": "Pink water edge",
+     "move": "out",
+     "sub": "Middle Island"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/australia_western_australia.jpg",
+   "caption": "Western Australia map",
+   "sub": "Esperance region",
+   "move": "left",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "The catch? Getting there is nearly impossible by boat. There are no regular ferries, so most visitors catch a scenic aeroplane flight from Esperance to see the bright pink wonder from above. I'm Maya, this was Polo—what is the weirdest natural landscape you've ever seen in real life? Let me know in the comments, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "flight",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ESPERANCE AIRPORT"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261226r1519/south_shetland_2016_southern.jpg",
+     "caption": "Final lake view",
+     "move": "out",
+     "sub": "Middle Island"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE VANISHING PINK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/admiralty_chart_no_453_islan.jpg",
+   "caption": "Fading shoreline",
+   "move": "out",
+   "sub": "Middle Island",
+   "date": "TODAY",
+   "narration": "There is a catch to all this natural beauty. In recent years, park rangers noticed something alarming. The bubblegum pink colour of Lake Hillier is starting to fade.",
+   "shots": [
+    {
+     "cue": "alarming",
+     "type": "image",
+     "src": "images/ep20261226r1519/admiralty_chart_no_802_islan.jpg",
+     "caption": "Aerial overview",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Western Australia"
+    },
+    {
+     "cue": "fade",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RECHERCHE ARCHIPELAGO"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/southern_indian_ocean_island.jpg",
+   "caption": "Island woodland",
+   "move": "out",
+   "sub": "Nature Reserve",
+   "date": "TODAY",
+   "narration": "What causes the famous pigment to disappear? Scientists discovered it comes down to rainfall. When heavy downpours hit Middle Island, the fresh water dilutes the salt levels.",
+   "shots": [
+    {
+     "cue": "rainfall",
+     "type": "image",
+     "src": "images/ep20261226r1519/alphonse_de_fleurieu_notes_s.jpg",
+     "caption": "Ocean region",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Southern waters"
+    },
+    {
+     "cue": "levels",
+     "type": "image",
+     "src": "images/ep20261226r1519/australia_relief_map.jpg",
+     "caption": "Pink water edge",
+     "move": "left",
+     "sub": "Middle Island"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/middle_island_1_recherche_ar.jpg",
+   "caption": "Salt deposits",
+   "move": "left",
+   "sub": "Lake Hillier",
+   "date": "TODAY",
+   "narration": "When the salt concentration drops too low, the tiny red algae and halophilic bacteria simply cannot produce the same massive amounts of dye. But the fade isn't permanent.",
+   "shots": [
+    {
+     "cue": "dye",
+     "type": "image",
+     "src": "images/ep20261226r1519/recherche_archipelago_map_17.jpg",
+     "caption": "Lake surface",
+     "move": "left",
+     "sub": "Western Australia"
+    },
+    {
+     "cue": "permanent",
+     "type": "image",
+     "src": "images/ep20261226r1519/lake_hillier_2_middle_island.jpg",
+     "caption": "Historical chart",
+     "move": "left",
+     "sub": "Southern Ocean"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GUARDIANS OF THE ISLAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/lake_hillier_shoreline_pink.jpg",
+   "caption": "Western Australia map",
+   "move": "left",
+   "sub": "Cape Arid region",
+   "date": "2022",
+   "narration": "Middle Island isn't just about a pink lake. It also serves as a secret hideout for some of Australia's rarest endangered animals.",
+   "shots": [
+    {
+     "cue": "hideout",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CAPE ARID"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/pink_lake_lake_hillier_on_mi.jpg",
+   "caption": "Isolated coastline",
+   "move": "left",
+   "sub": "Middle Island",
+   "date": "2022",
+   "narration": "In recent years, conservationists established a brand new insurance population of Gilbert's potoroos right here on the island. Why choose Middle Island for such a delicate rescue mission?",
+   "shots": [
+    {
+     "cue": "potoroos",
+     "type": "image",
+     "src": "images/ep20261226r1519/australia_western_australia.jpg",
+     "caption": "Southern waters",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Archipelago"
+    },
+    {
+     "cue": "mission",
+     "type": "image",
+     "src": "images/ep20261226r1519/islands_of_the_southern_ocea.jpg",
+     "caption": "Protected shoreline",
+     "move": "left",
+     "sub": "Recherche Archipelago"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL SECRET",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/south_shetland_2016_southern.jpg",
+   "caption": "Island landscape",
+   "move": "left",
+   "sub": "Western Australia",
+   "date": "TODAY",
+   "narration": "The island has no mammalian predators and plenty of underground fungi for the potoroos to eat. Plus, Indigenous rangers help monitor the animals alongside the state government.",
+   "shots": [
+    {
+     "cue": "eat",
+     "type": "image",
+     "src": "images/ep20261226r1519/admiralty_chart_no_453_islan.jpg",
+     "caption": "Lake Hillier",
+     "move": "left",
+     "sub": "Middle Island"
+    },
+    {
+     "cue": "government",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TJALTJRAAK RANGERS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/admiralty_chart_no_802_islan.jpg",
+   "caption": "Vibrant pink lake",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Middle Island",
+   "date": "TODAY",
+   "narration": "So why does Lake Hillier stay bubblegum pink? It is all because microscopic red algae and salt-loving bacteria wage a constant chemical war in extreme brine. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "brine",
+     "type": "image",
+     "src": "images/ep20261226r1519/southern_indian_ocean_island.jpg",
+     "caption": "Final shore view",
+     "move": "left",
+     "sub": "Middle Island"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261226r1519/alphonse_de_fleurieu_notes_s.jpg",
+     "caption": "Lake Hillier aerial",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Western Australia"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WRECKED SHIPS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/australia_relief_map.jpg",
+   "caption": "Southern waters",
+   "move": "right",
+   "sub": "Western Australia",
+   "date": "1824",
+   "narration": "Middle Island is not just a quiet home for rare wallabies and pink lakes. It has a brutal history of trapping unsuspecting ships.",
+   "shots": [
+    {
+     "cue": "trapping",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MIDDLE ISLAND WATERS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/middle_island_1_recherche_ar.jpg",
+   "caption": "Historic nautical chart",
+   "move": "right",
+   "sub": "19th century",
+   "date": "1824",
+   "narration": "Back in 1824, the brig Belinda wrecked right off the coast. Two years later, eight Englishmen were marooned here by a ruthless ship captain.",
+   "shots": [
+    {
+     "cue": "coast",
+     "type": "image",
+     "src": "images/ep20261226r1519/lake_hillier_2_middle_island.jpg",
+     "caption": "Rugged coastline",
+     "move": "right",
+     "sub": "Middle Island"
+    },
+    {
+     "cue": "captain",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RECHERCHE ARCHIPELAGO"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/recherche_archipelago_map_17.jpg",
+   "caption": "Expedition logs",
+   "move": "right",
+   "sub": "French archives",
+   "date": "1824",
+   "narration": "French explorer Dumont d'Urville finally rescued the stranded men aboard his ship Astrolabe in 1826. But human trouble on the island was only just getting started.",
+   "shots": [
+    {
+     "cue": "men",
+     "type": "image",
+     "src": "images/ep20261226r1519/lake_hillier_shoreline_pink.jpg",
+     "caption": "Southern ocean expanse",
+     "move": "right",
+     "sub": "Open water"
+    },
+    {
+     "cue": "started",
+     "type": "image",
+     "src": "images/ep20261226r1519/pink_lake_lake_hillier_on_mi.jpg",
+     "caption": "Isolated island interior",
+     "move": "right",
+     "sub": "Western Australia"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PIRATE LEGEND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/islands_of_the_southern_ocea.jpg",
+   "caption": "Western Australia coast",
+   "move": "right",
+   "sub": "Esperance region",
+   "date": "1826",
+   "narration": "Local folklore insists that a notorious pirate named Black Jack Anderson made Middle Island his secret headquarters shortly after 1826.",
+   "shots": [
+    {
+     "cue": "pirate",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BLACK JACK ANDERSON"
+    },
+    {
+     "cue": "headquarters",
+     "type": "image",
+     "src": "images/ep20261226r1519/australia_western_australia.jpg",
+     "caption": "Hidden coves",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Middle Island"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/south_shetland_2016_southern.jpg",
+   "caption": "Island navigation chart",
+   "move": "right",
+   "sub": "Historical records",
+   "date": "1826",
+   "narration": "Fleeing murder charges from the British outpost at King Ground Sound, Anderson and his crew hunted seals for pelts and plotted raids on passing merchant ships.",
+   "shots": [
+    {
+     "cue": "pelts",
+     "type": "image",
+     "src": "images/ep20261226r1519/admiralty_chart_no_453_islan.jpg",
+     "caption": "Isolated sandy shore",
+     "move": "right",
+     "sub": "Middle Island"
+    },
+    {
+     "cue": "ships",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTHERN SEA LANES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1519/admiralty_chart_no_802_islan.jpg",
+   "caption": "Lake Hillier from above",
+   "move": "right",
+   "fit": "contain",
+   "sub": "Western Australia",
+   "date": "1826",
+   "narration": "Today, those pirates are long gone, leaving behind only rusting anchors, old brick fireplaces, and a brilliant pink lake. What is the most stunning natural wonder you have ever seen with your own eyes? Let me know in the comments, and subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "lake",
+     "type": "image",
+     "src": "images/ep20261226r1519/southern_indian_ocean_island.jpg",
+     "caption": "Bubblegum pink water",
+     "move": "right",
+     "sub": "Middle Island"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261226r1519/alphonse_de_fleurieu_notes_s.jpg",
+     "caption": "Final view of Lake Hillier",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Recherche Archipelago"
+    }
+   ]
+  }
+ ]
+}

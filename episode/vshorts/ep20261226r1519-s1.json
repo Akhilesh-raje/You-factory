@@ -1,0 +1,50 @@
+{
+ "title": "THE PINK LAKE / THAT STAYS PINK",
+ "shortTitle": [
+  "THE PINK LAKE",
+  "THAT STAYS PINK"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1519/lake_hillier_2_middle_island.jpg",
+   "caption": "Lake Hillier from above",
+   "sub": "Western Australia",
+   "move": "in",
+   "narration": "Lake Hillier in Western Australia stays vibrant pink, though its colour has noticeably faded in recent years. Even when you scoop the water into a glass jar, the pink colour doesn't fade.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1519/lake_hillier_shoreline_pink.jpg",
+   "caption": "Shoreline salt crusts",
+   "sub": "Middle Island",
+   "move": "left",
+   "narration": "DNA sequencing revealed the secret. Tiny red algae called Dunaliella salina and salt-loving bacteria create a natural dye factory inside the brine.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "MIDDLE ISLAND",
+   "narration": "Watch the full story on Polo to see how early explorers first discovered it.",
+   "shots": [],
+   "bg": "images/ep20261226r1519/admiralty_chart_no_453_islan.jpg"
+  }
+ ]
+}

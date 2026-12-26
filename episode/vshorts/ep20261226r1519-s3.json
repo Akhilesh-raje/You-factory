@@ -1,0 +1,51 @@
+{
+ "title": "SAFE TO SWIM IN? / THE DEAD SEA MATCH",
+ "shortTitle": [
+  "SAFE TO SWIM IN?",
+  "THE DEAD SEA MATCH"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1519/pink_lake_lake_hillier_on_mi.jpg",
+   "caption": "Pink lake shoreline",
+   "sub": "Middle Island",
+   "move": "in",
+   "narration": "Lake Hillier has salt levels comparable to the Dead Sea. But despite the extreme brine and bright pink hue, it is completely safe for humans to swim in.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1519/australia_western_australia.jpg",
+   "caption": "Western Australia map",
+   "sub": "Esperance",
+   "move": "left",
+   "fit": "contain",
+   "narration": "The catch is getting there. There are no regular ferries or roads to the island, so most people view it via scenic flights from Esperance.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ESPERANCE",
+   "narration": "Watch the full video on Polo for all the details.",
+   "shots": [],
+   "bg": "images/ep20261226r1519/admiralty_chart_no_453_islan.jpg"
+  }
+ ]
+}

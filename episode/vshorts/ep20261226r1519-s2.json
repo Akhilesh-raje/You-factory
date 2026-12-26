@@ -1,0 +1,52 @@
+{
+ "title": "TOO TOXIC TO EAT / THE SALT MINE FAIL",
+ "shortTitle": [
+  "TOO TOXIC TO EAT",
+  "THE SALT MINE FAIL"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1519/middle_island_1_recherche_ar.jpg",
+   "caption": "Middle Island settlement",
+   "sub": "Western Australia",
+   "move": "in",
+   "narration": "In 1889, settlers tried to mine the thick salt crusts around Lake Hillier on Middle Island. They lived on the island for an entire year.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1519/admiralty_chart_no_802_islan.jpg",
+   "caption": "Historical chart",
+   "sub": "Southern Ocean",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "narration": "The entire commercial salt enterprise failed. The reason? The harvested salt was discovered to be toxic for human consumption.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LAKE HILLIER",
+   "narration": "Head to Polo for the full breakdown of Australia's strangest pink lake.",
+   "shots": [],
+   "bg": "images/ep20261226r1519/admiralty_chart_no_453_islan.jpg"
+  }
+ ]
+}
