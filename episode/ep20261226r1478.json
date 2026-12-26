@@ -1,0 +1,1073 @@
+{
+ "title": "Why Can’t You DRIVE to This City of 400,000?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Brazil",
+    "Colombia"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IQUITOS, PERU",
+   "date": "MODERN DAY",
+   "narration": "If you want to drive to the city of Iquitos, you’re out of luck. There are no highways here. No backroads. No dirt tracks connecting it to the rest of Peru.",
+   "shots": [
+    {
+     "cue": "highways",
+     "type": "image",
+     "src": "images/ep20261226r1478/iquitos_desde_el_aire.jpg",
+     "caption": "A city trapped by green",
+     "sub": "Iquitos, Peru",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/iquitos_plaza_de_armas_cated.jpg",
+   "caption": "470,000 residents",
+   "sub": "Plaza de Armas",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "Placed off the island chains, this massive urban center lacks any highway connections, leaving planes and boats as the sole ways in. I’m Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "island",
+     "type": "image",
+     "src": "images/ep20261226r1478/iquitos_by_nasa_jpg.jpg",
+     "caption": "Surrounded by rivers",
+     "sub": "Satellite View",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/iquitos_per.jpg",
+   "caption": "The only way in",
+   "sub": "Amazon River",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "No highways lead to this sprawling global metropolis, making it completely cut off from the mainland road network. To get here, you have two choices: a long flight or a slow boat through the dense Amazon rainforest.",
+   "shots": [
+    {
+     "cue": "flight",
+     "type": "image",
+     "src": "images/ep20261226r1478/atardecer_jpg.jpg",
+     "caption": "Sunset over the basin",
+     "sub": "Iquitos",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/estadio_max_august_n.jpg",
+   "caption": "Max Augustin Stadium",
+   "sub": "Iquitos, Peru",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "But Iquitos isn't some tiny jungle outpost. It’s a bustling capital with grand architecture, a professional soccer stadium, and a history of extreme wealth. How did it even get here?",
+   "shots": [
+    {
+     "cue": "wealth",
+     "type": "image",
+     "src": "images/ep20261226r1478/ex_hotel_palace_de_iquitos_2.jpg",
+     "caption": "The Palace Hotel",
+     "sub": "Rubber Boom Era",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RIVER FRONTIER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "INDIGENOUS LANDS",
+   "date": "18TH CENTURY",
+   "narration": "Long before the city existed, this was the home of the Napeano and Iquito peoples. They were nomadic hunter-gatherers who lived in rhythm with the great rivers.",
+   "shots": [
+    {
+     "cue": "rhythm",
+     "type": "image",
+     "src": "images/ep20261226r1478/rio_itaya_ba_ando_las_orilla.jpg",
+     "caption": "The Itaya River",
+     "sub": "Amazon Basin",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/1730_covens_and_mortier_map.jpg",
+   "caption": "Early colonial mapping",
+   "sub": "c. 1730",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "18TH CENTURY",
+   "narration": "In the 1700s, Spanish Jesuit missionaries arrived. Their goal was to gather the local tribes into settled missions called 'reductions' to convert them to Christianity.",
+   "shots": [
+    {
+     "cue": "missions",
+     "type": "image",
+     "src": "images/ep20261226r1478/iglesia_san_agust_n_iquitos.jpg",
+     "caption": "San Agustin Church",
+     "sub": "Iquitos",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/catedral_de_iquitos_3.jpg",
+   "caption": "The Cathedral's legacy",
+   "sub": "Iquitos",
+   "move": "in",
+   "fit": "contain",
+   "date": "18TH CENTURY",
+   "narration": "A priest named José Bahamonde founded several of these missions, including one in 1757 called San Pablo de los Napeanos. This would eventually become the city we know.",
+   "shots": [
+    {
+     "cue": "eventually",
+     "type": "image",
+     "src": "images/ep20261226r1478/mpm_iquitos.jpg",
+     "caption": "Modern government",
+     "sub": "Maynas Province",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Brazil"
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SLAVE RAIDS",
+   "date": "18TH CENTURY",
+   "narration": "But when the Jesuits were expelled from South America in 1767, the missions were left undefended. They became targets for slave raids from Brazil. The jungle was about to get very dangerous.",
+   "shots": [
+    {
+     "cue": "dangerous",
+     "type": "image",
+     "src": "images/ep20261226r1478/amazon_rainforest_esa2321566.jpg",
+     "caption": "The deep canopy",
+     "sub": "Amazon Basin",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHITE GOLD FEVER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/the_booth_pier_iquitos.jpg",
+   "caption": "The Booth Pier",
+   "sub": "c. 1912",
+   "move": "in",
+   "date": "1880-1914",
+   "narration": "For decades, Iquitos was just a small trading village. But then, the world invented the car—and the world suddenly needed rubber. Lots of it.",
+   "shots": [
+    {
+     "cue": "rubber",
+     "type": "image",
+     "src": "images/ep20261226r1478/barracks_of_the_loreto_regim.jpg",
+     "caption": "Loreto Regiment",
+     "sub": "1912",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Brazil"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RUBBER BOOM",
+   "era": 1880,
+   "realm": "Russian Empire",
+   "date": "1880-1914",
+   "narration": "Iquitos sat right in the middle of the world’s only source of wild rubber trees. Almost overnight, it became one of the wealthiest cities in South America.",
+   "shots": [
+    {
+     "cue": "wealthiest",
+     "type": "image",
+     "src": "images/ep20261226r1478/iquitos_et_l_amazonie_983.jpg",
+     "caption": "Boom town architecture",
+     "sub": "Iquitos",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/ex_hotel_palace_de_iquitos_2.jpg",
+   "caption": "European influence",
+   "sub": "Iquitos",
+   "move": "in",
+   "date": "1880-1914",
+   "narration": "European merchants flocked here. They brought their fashion, their music, and their architecture. They even built an opera house to host performers from across the ocean.",
+   "shots": [
+    {
+     "cue": "ocean",
+     "type": "image",
+     "src": "images/ep20261226r1478/plaza_de_armas_en_iquitos.jpg",
+     "caption": "Plaza de Armas",
+     "sub": "Iquitos",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/casa_de_hierro_iquitos.jpg",
+   "caption": "The Iron House",
+   "sub": "Iquitos, Peru",
+   "move": "out",
+   "date": "1880-1914",
+   "narration": "One of the strangest sights is the Casa de Fierro, or the Iron House. It’s made of silver-colored iron plates that were supposedly designed by Gustave Eiffel himself.",
+   "shots": [
+    {
+     "cue": "eiffel",
+     "type": "image",
+     "src": "images/ep20261226r1478/mpm_iquitos.jpg",
+     "caption": "Gustave Eiffel?",
+     "sub": "Iquitos",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/iquitos_en_lluvia.jpg",
+   "caption": "Rain in the plaza",
+   "sub": "Iquitos",
+   "move": "in",
+   "date": "1880-1914",
+   "narration": "Imagine that: a pre-fabricated iron mansion, shipped from Europe, and reassembled in the middle of a roadless jungle. But the money behind it came at a terrifying price.",
+   "shots": [
+    {
+     "cue": "price",
+     "type": "image",
+     "src": "images/ep20261226r1478/illustration_of_the_rubber_b.jpg",
+     "caption": "Julio César Arana",
+     "sub": "Rubber Baron",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RUBBER BARONS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/tacacho_con_cecina_y_chorizo.jpg",
+   "caption": "The face of the boom",
+   "move": "in",
+   "sub": "1908",
+   "date": "EARLY 20TH CENTURY",
+   "narration": "The man who controlled much of this wealth was Julio César Arana. He ran the Peruvian Amazon Company, and to the outside world, he was a successful businessman.",
+   "shots": [
+    {
+     "cue": "businessman",
+     "type": "image",
+     "src": "images/ep20261226r1478/colegio_fernando_lores_iquit.jpg",
+     "caption": "Fernando Lores school",
+     "sub": "Iquitos",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/marbled_paper_from_viagem_da.jpg",
+   "caption": "Old documents",
+   "sub": "Amazon history",
+   "move": "in",
+   "fit": "contain",
+   "date": "EARLY 20TH CENTURY",
+   "narration": "But inside the jungle, his agents were conducting 'correrias'—slave raids. They captured indigenous people and forced them to work in near-slavery conditions to harvest rubber.",
+   "shots": [
+    {
+     "cue": "harvest",
+     "type": "image",
+     "src": "images/ep20261226r1478/amazon_rainforest_esa2321566.jpg",
+     "caption": "Deep in the trees",
+     "sub": "Amazon Basin",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/mapa_de_una_parte_de_la_hoya.jpg",
+   "caption": "Mapping the tragedy",
+   "sub": "19th century map",
+   "move": "out",
+   "date": "EARLY 20TH CENTURY",
+   "narration": "Thousands died from disease, exhaustion, and violence. Investigators like Roger Casement eventually exposed the horrors, calling it a genocide.",
+   "shots": [
+    {
+     "cue": "genocide",
+     "type": "image",
+     "src": "images/ep20261226r1478/iquitos_en_lluvia.jpg",
+     "caption": "A dark history",
+     "sub": "Plaza de Armas",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/plazuela_ram_n_castilla_2025.jpg",
+   "caption": "Ramón Castilla Square",
+   "sub": "Iquitos",
+   "move": "in",
+   "date": "EARLY 20TH CENTURY",
+   "narration": "The rubber barons thought they were untouchable. They were richer than almost anyone on the planet. But they didn't realize someone was about to steal their entire industry.",
+   "shots": [
+    {
+     "cue": "steal",
+     "type": "image",
+     "src": "images/ep20261226r1478/atardecer_jpg.jpg",
+     "caption": "The end of an era",
+     "sub": "Amazon Basin",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GREAT SEED THEFT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Malaysia",
+    "Indonesia"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE SEED ROUTE",
+   "date": "1910S",
+   "narration": "A British man named Henry Wickham managed to smuggle thousands of rubber seeds out of the Amazon. He brought them to Southeast Asia to start plantations.",
+   "shots": [
+    {
+     "cue": "plantations",
+     "type": "image",
+     "src": "images/ep20261226r1478/1730_covens_and_mortier_map.jpg",
+     "caption": "Global trade routes",
+     "sub": "Colonial era",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Rubber Market Crash",
+   "items": [
+    {
+     "label": "Amazon Wild Rubber",
+     "value": "Collapsed",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Asian Plantations",
+     "value": "Dominated",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1910S",
+   "narration": "Because those plantations were more efficient, the price of Peruvian rubber collapsed. Almost overnight, the wealth vanished from Iquitos.",
+   "shots": [
+    {
+     "cue": "vanished",
+     "type": "image",
+     "src": "images/ep20261226r1478/iquitos_et_l_amazonie_983.jpg",
+     "caption": "Emptying streets",
+     "sub": "Post-boom",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/escalinata_en_el_barrio_de_b.jpg",
+   "caption": "Belen District",
+   "sub": "Iquitos",
+   "move": "out",
+   "date": "1910S",
+   "narration": "Many merchants left. The grand mansions began to peel and fade in the humidity. The city that was once the 'capital of the Amazon' was suddenly just an isolated town again.",
+   "shots": [
+    {
+     "cue": "isolated",
+     "type": "image",
+     "src": "images/ep20261226r1478/rio_itaya_ba_ando_las_orilla.jpg",
+     "caption": "River life returns",
+     "sub": "Iquitos",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/avenida_jos_abelardo_qui_one.jpg",
+   "caption": "Modern Iquitos",
+   "sub": "Quiñones Avenue",
+   "move": "in",
+   "date": "1910S",
+   "narration": "But Iquitos didn't die. It adapted. And that adaptation created the strange, bustling, roadless world that exists today.",
+   "shots": [
+    {
+     "cue": "exists",
+     "type": "image",
+     "src": "images/ep20261226r1478/puente_nanay_iquitos.jpg",
+     "caption": "Nanay Bridge",
+     "sub": "Iquitos",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A CITY WITHOUT CARS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/avenida_jos_abelardo_qui_one.jpg",
+   "caption": "Mototaxi capital",
+   "sub": "Iquitos",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "Today, Iquitos is a thriving city of nearly half a million people. But because there are no roads out, you won't see many regular cars.",
+   "shots": [
+    {
+     "cue": "regular",
+     "type": "image",
+     "src": "images/ep20261226r1478/santa_clara_drone.jpg",
+     "caption": "Roads to nowhere",
+     "sub": "Iquitos suburbs",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/iquitos_per.jpg",
+   "caption": "Public water transport",
+   "sub": "Amazon Basin",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "Instead, the streets are flooded with thousands of mototaxis. Everything you see—every brick, every television, every bottle of soda—had to arrive by boat or plane.",
+   "shots": [
+    {
+     "cue": "soda",
+     "type": "image",
+     "src": "images/ep20261226r1478/tacacho_con_cecina_y_chorizo.jpg",
+     "caption": "Local food",
+     "sub": "Iquitos",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ROAD TO NAUTA",
+   "date": "TODAY",
+   "narration": "Flying or taking a boat are your only options for reaching Iquitos, the globe's biggest mainland city with zero highway access. It just ends in the jungle.",
+   "shots": [
+    {
+     "cue": "jungle",
+     "type": "image",
+     "src": "images/ep20261226r1478/lago_moronacocha_cerca_a_la.jpg",
+     "caption": "Lake Moronacocha",
+     "sub": "Iquitos",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/casa_de_fierro_en_iquitos_20.jpg",
+   "caption": "Tacacho con cecina",
+   "move": "in",
+   "sub": "Local delicacy",
+   "date": "TODAY",
+   "narration": "People here are used to it. They eat tacacho—mashed plantains—and live in floating houses in the Belén district, which is often called the 'Venice of the Amazon.'",
+   "shots": [
+    {
+     "cue": "belén",
+     "type": "image",
+     "src": "images/ep20261226r1478/escalinata_en_el_barrio_de_b.jpg",
+     "caption": "Belen stairs",
+     "sub": "Iquitos",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/iquitos_desde_el_aire.jpg",
+   "caption": "The roadless city",
+   "sub": "Iquitos, Peru",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "It’s a modern city that has chosen to stay connected to its rivers rather than the asphalt of the outside world. If you could live in a city with no roads, would you?",
+   "shots": [
+    {
+     "cue": "roads",
+     "type": "image",
+     "src": "images/ep20261226r1478/estadio_max_august_n.jpg",
+     "caption": "Amazon sunset",
+     "move": "out",
+     "sub": "Iquitos"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IQUITOS",
+   "date": "TODAY",
+   "narration": "I’m Maya, and this was Polo. Subscribe for a new story every day, and I’ll see you on the next map.",
+   "shots": [
+    {
+     "cue": "map",
+     "type": "image",
+     "src": "images/ep20261226r1478/iquitos_by_nasa_jpg.jpg",
+     "caption": "Thanks for watching",
+     "move": "out",
+     "sub": "Polo"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE VENICE OF THE AMAZON",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/iquitos_plaza_de_armas_cated.jpg",
+   "caption": "The rising Itaya",
+   "move": "out",
+   "sub": "Iquitos, Peru",
+   "date": "TODAY",
+   "narration": "But living without roads isn't just a quirk of geography. In the district of Belén, the very idea of a 'street' changes with the seasons. When the heavy rains arrive, the rivers swell and turn entire neighborhoods into a floating world that locals call the 'Venice of the Amazon'.",
+   "shots": [
+    {
+     "cue": "seasons",
+     "type": "image",
+     "src": "images/ep20261226r1478/santa_clara_drone.jpg",
+     "caption": "Heavy Amazon rains",
+     "move": "out",
+     "sub": "Plaza de Armas"
+    },
+    {
+     "cue": "neighborhoods",
+     "type": "image",
+     "src": "images/ep20261226r1478/casa_de_hierro_iquitos.jpg",
+     "caption": "The Belén district",
+     "move": "out",
+     "sub": "Iquitos"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/catedral_de_iquitos_3.jpg",
+   "caption": "Life on the water",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Amazon Basin",
+   "date": "TODAY",
+   "narration": "People here don't walk to the store; they paddle. You'll see houses built on stilts or floating platforms, a lifestyle that has existed here for thousands of years. It's a survival strategy that predates the rubber boom, the grand mansions, and the Spanish missions.",
+   "shots": [
+    {
+     "cue": "platforms",
+     "type": "image",
+     "src": "images/ep20261226r1478/lago_moronacocha_cerca_a_la.jpg",
+     "caption": "Moronacocha Lake",
+     "sub": "Iquitos",
+     "move": "out"
+    },
+    {
+     "cue": "missions",
+     "type": "image",
+     "src": "images/ep20261226r1478/iglesia_san_agust_n_iquitos.jpg",
+     "caption": "San Agustín Church",
+     "sub": "18th Century Legacy",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/illustration_of_the_rubber_b.jpg",
+   "caption": "The four districts",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Maynas Province",
+   "date": "TODAY",
+   "narration": "This water-based life is why Iquitos feels so different from the rest of Peru. Rather than standard streets, four distinct zones—Punchana, Belen, San Juan Bautista, and Iquitos proper—clinging to the Itaya and Nanay shores make up this urban area.",
+   "shots": [
+    {
+     "cue": "grid",
+     "type": "image",
+     "src": "images/ep20261226r1478/puente_nanay_iquitos.jpg",
+     "caption": "A city of 471,993",
+     "move": "out",
+     "sub": "Iquitos"
+    },
+    {
+     "cue": "riverbanks",
+     "type": "image",
+     "src": "images/ep20261226r1478/the_booth_pier_iquitos.jpg",
+     "caption": "Tied to the water",
+     "move": "out",
+     "sub": "Iquitos"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Iquitos Exports",
+   "sub": "Modern Economy",
+   "items": [
+    {
+     "label": "Timber",
+     "value": 35.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Fish",
+     "value": 25.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Oil",
+     "value": 40.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "TODAY",
+   "narration": "But this isolation means the city has to be incredibly resilient. While the region exports timber, fish, and oil today, everything coming in—from heavy machinery to basic supplies—must arrive by barge or plane. The city's heartbeat is the sound of boat engines.",
+   "shots": [
+    {
+     "cue": "supplies",
+     "type": "image",
+     "src": "images/ep20261226r1478/barracks_of_the_loreto_regim.jpg",
+     "caption": "River logistics",
+     "move": "out",
+     "sub": "The Booth Pier"
+    },
+    {
+     "cue": "engines",
+     "type": "image",
+     "src": "images/ep20261226r1478/casa_de_fierro_en_iquitos_20.jpg",
+     "caption": "Public boat transport",
+     "move": "out",
+     "sub": "Iquitos"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GREEN BARRIER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE GREAT PLAINS",
+   "date": "MODERN DAY",
+   "narration": "So, why hasn't anyone just built a highway? The answer lies in the geography of the Great Plains. Iquitos is effectively trapped between the Nanay, the Itaya, and the mighty Amazon River itself. The surrounding ground is a massive, shifting network of wetlands.",
+   "shots": [
+    {
+     "cue": "trapped",
+     "type": "image",
+     "src": "images/ep20261226r1478/colegio_fernando_lores_iquit.jpg",
+     "caption": "The river barrier",
+     "move": "out",
+     "sub": "Satellite View"
+    },
+    {
+     "cue": "wetlands",
+     "type": "image",
+     "src": "images/ep20261226r1478/plazuela_ram_n_castilla_2025.jpg",
+     "caption": "The flooded basin",
+     "move": "out",
+     "sub": "Amazon Basin"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/mapa_de_una_parte_de_la_hoya.jpg",
+   "caption": "Mapping the distance",
+   "sub": "19th Century",
+   "move": "left",
+   "date": "MODERN DAY",
+   "narration": "Historically, the lack of roads made this area almost impossible to reach from the capital in Quito, which once led to a political vacuum. Even today, the sheer distance and the cost of bridging these massive rivers makes road construction a multi-billion dollar challenge.",
+   "shots": [
+    {
+     "cue": "vacuum",
+     "type": "image",
+     "src": "images/ep20261226r1478/plaza_de_armas_en_iquitos.jpg",
+     "caption": "Loreto Regiment",
+     "move": "out",
+     "sub": "Military Presence"
+    },
+    {
+     "cue": "challenge",
+     "type": "image",
+     "src": "images/ep20261226r1478/marbled_paper_from_viagem_da.jpg",
+     "caption": "The Nanay Bridge",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Modern Engineering"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/tacacho_con_cecina_y_chorizo.jpg",
+   "caption": "The roadless capital",
+   "move": "left",
+   "sub": "Iquitos",
+   "date": "MODERN DAY",
+   "narration": "This is why Iquitos remains the world's largest roadless metropolis. It's a city that grew into a powerhouse during the rubber era without ever needing a single mile of asphalt to connect it to the outside world. For the residents, the river is the highway.",
+   "shots": [
+    {
+     "cue": "asphalt",
+     "type": "image",
+     "src": "images/ep20261226r1478/estadio_max_august_n.jpg",
+     "caption": "Santa Clara road",
+     "move": "left",
+     "sub": "Local access only"
+    },
+    {
+     "cue": "highway",
+     "type": "image",
+     "src": "images/ep20261226r1478/iquitos_et_l_amazonie_983.jpg",
+     "caption": "The river route",
+     "move": "left",
+     "sub": "Amazon Sunset"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/atardecer_jpg.jpg",
+   "caption": "471,993 residents",
+   "move": "left",
+   "sub": "Iquitos Metropolitan Area",
+   "date": "MODERN DAY",
+   "narration": "Home to 471,993 people, this metro region spans four local districts: San Juan Bautista, Belen, Punchana, and the central Iquitos sector. If a road finally reached Iquitos tomorrow, do you think it would stay the same? Let me know below.",
+   "shots": [
+    {
+     "cue": "four",
+     "type": "image",
+     "src": "images/ep20261226r1478/iquitos_en_lluvia.jpg",
+     "caption": "Jungle flavors",
+     "move": "left",
+     "sub": "Tacacho"
+    },
+    {
+     "cue": "below",
+     "type": "image",
+     "src": "images/ep20261226r1478/iquitos_per.jpg",
+     "caption": "The city's heart",
+     "move": "left",
+     "sub": "Plaza de Armas"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IQUITOS",
+   "date": "MODERN DAY",
+   "narration": "I'm Polo. Subscribe for a new story every day, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "map",
+     "type": "image",
+     "src": "images/ep20261226r1478/iquitos_by_nasa_jpg.jpg",
+     "caption": "Thanks for watching",
+     "move": "left",
+     "sub": "Polo"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE EIFFEL MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/mpm_iquitos.jpg",
+   "caption": "European echoes",
+   "move": "left",
+   "sub": "Iquitos",
+   "date": "LATE 19TH CENTURY",
+   "narration": "Walking through the city center feels like a fever dream of 1800s Europe. You’ll find an opera house and even a Jewish cemetery, remnants of a time when rubber money was flowing like water.",
+   "shots": [
+    {
+     "cue": "cemetery",
+     "type": "image",
+     "src": "images/ep20261226r1478/ex_hotel_palace_de_iquitos_2.jpg",
+     "caption": "Boom era plazas",
+     "move": "left",
+     "sub": "Iquitos"
+    },
+    {
+     "cue": "money",
+     "type": "image",
+     "src": "images/ep20261226r1478/rio_itaya_ba_ando_las_orilla.jpg",
+     "caption": "Ornate architecture",
+     "move": "left",
+     "sub": "Iquitos"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/escalinata_en_el_barrio_de_b.jpg",
+   "caption": "The Iron House",
+   "move": "left",
+   "sub": "Iquitos, Peru",
+   "date": "LATE 19TH CENTURY",
+   "narration": "The most famous relic is the Casa de Fierro, or Iron House. Local legend says it was designed by Gustave Eiffel for a Paris exhibition before being shipped piece by piece across the Atlantic.",
+   "shots": [
+    {
+     "cue": "eiffel",
+     "type": "image",
+     "src": "images/ep20261226r1478/iquitos_plaza_de_armas_cated.jpg",
+     "caption": "Scant evidence",
+     "move": "left",
+     "sub": "Iquitos"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/iquitos_desde_el_aire.jpg",
+   "caption": "Historical records",
+   "move": "left",
+   "sub": "Amazon Basin",
+   "date": "LATE 19TH CENTURY",
+   "narration": "Historians still argue if Eiffel actually drew the plans, but it stands as a symbol of the boom’s extreme ambition. But how does this grand, roadless city actually stay alive today?",
+   "shots": [
+    {
+     "cue": "alive",
+     "type": "image",
+     "src": "images/ep20261226r1478/santa_clara_drone.jpg",
+     "caption": "The city center",
+     "move": "left",
+     "sub": "Plaza de Armas"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ROAD TO NOWHERE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/casa_de_hierro_iquitos.jpg",
+   "caption": "The river lifeline",
+   "move": "left",
+   "sub": "Satellite View",
+   "date": "MODERN DAY",
+   "narration": "The secret to Iquitos’ survival is a constant, massive relay of barges and cargo planes. Since no highways exist, everything—from heavy trucks to bags of rice—must arrive by boat or air.",
+   "shots": [
+    {
+     "cue": "trucks",
+     "type": "image",
+     "src": "images/ep20261226r1478/catedral_de_iquitos_3.jpg",
+     "caption": "River logistics",
+     "move": "left",
+     "fit": "contain",
+     "sub": "The Booth Pier"
+    },
+    {
+     "cue": "air",
+     "type": "image",
+     "src": "images/ep20261226r1478/avenida_jos_abelardo_qui_one.jpg",
+     "caption": "Water transport",
+     "move": "left",
+     "sub": "Iquitos"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/lago_moronacocha_cerca_a_la.jpg",
+   "caption": "The road to Nauta",
+   "move": "left",
+   "sub": "Iquitos outskirts",
+   "date": "MODERN DAY",
+   "narration": "You can only get into Iquitos by flying or sailing, as this massive mainland settlement remains entirely disconnected from any highway system. It doesn't connect to the rest of Peru; it just ends where the jungle begins.",
+   "shots": [
+    {
+     "cue": "jungle",
+     "type": "image",
+     "src": "images/ep20261226r1478/iglesia_san_agust_n_iquitos.jpg",
+     "caption": "The Nanay Bridge",
+     "move": "left",
+     "sub": "Iquitos"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1478/illustration_of_the_rubber_b.jpg",
+   "caption": "A city apart",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Iquitos",
+   "date": "MODERN DAY",
+   "narration": "Iquitos is a city that stopped fighting the Amazon and started living with it. If you could live in a bustling metropolis with no roads out, would you? Let me know in the comments.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261226r1478/puente_nanay_iquitos.jpg",
+     "caption": "Life in Iquitos",
+     "move": "left",
+     "sub": "Plaza de Armas"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IQUITOS",
+   "date": "MODERN DAY",
+   "narration": "Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261226r1478/the_booth_pier_iquitos.jpg",
+     "caption": "Thanks for watching",
+     "move": "left",
+     "sub": "Polo"
+    }
+   ]
+  }
+ ]
+}
