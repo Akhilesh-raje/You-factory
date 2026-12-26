@@ -1,13 +1,5 @@
 [
  {
-  "run": "51705526460",
-  "date": "2026-12-25 02:10",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "Every free AI model the topic-picker tried was out of capacity at once: Google's free Gemini tier returned \"quota exceeded\" (429) and the OpenRouter free models were rate-limited upstream. Two of the Gemini model names in the list are also retired (404), so the fallback chain is thinner than it looks, but the run died because the free daily allowance was used up.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51705640458",
   "date": "2026-12-25 02:18",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The research script attempted to use a Wikipedia article that did not have enough source material for the topic 'Meghalaya rat-hole mining history and dangers', and the free LLM tier failed to return alternative fallback topics.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51997626521",
+  "date": "2026-12-26 19:50",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The image search service was temporarily overloaded, causing the script to retry multiple times until it exhausted the daily free limits for all available AI models.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
