@@ -793,10 +793,10 @@
  },
  {
   "run": "51921837620",
-  "date": "2026-12-26 09:06",
+  "date": "2026-12-26 09:07",
   "step": "6 Upload to YouTube",
-  "kind": "needs_user",
-  "summary": "Both the YouTube upload and Google Drive archive steps are failing with exit code 1, which indicates a shared authentication failure, likely an expired or revoked Google OAuth refresh token.",
-  "action": "opened an issue for you"
+  "kind": "quota",
+  "summary": "The YouTube Data API daily upload quota has been exceeded. The log shows multiple upload attempts for the same day (ep20261226), and the free tier limit of 10,000 units is typically exhausted after 6 video uploads.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
