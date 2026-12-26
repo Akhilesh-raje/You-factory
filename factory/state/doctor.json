@@ -1,13 +1,5 @@
 [
  {
-  "run": "51639057667",
-  "date": "2026-12-24 18:11",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "YouTube's daily video upload limit has been reached for this channel. The upload limit resets automatically after 24 hours.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51641117416",
   "date": "2026-12-24 18:56",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload or Google Drive archiving step encountered a temporary network timeout or API glitch, causing the process to fail on episode ep20261225r1408.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51870024947",
+  "date": "2026-12-26 00:32",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network or API glitch while attempting to push the videos and archive the episode.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
