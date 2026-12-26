@@ -1,0 +1,41 @@
+{
+ "title": "UNDERSEA TUNNEL? / BULLET TRAIN SECRET",
+ "shortTitle": [
+  "UNDERSEA TUNNEL?",
+  "BULLET TRAIN SECRET"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1498/thanecreek_august_2016.jpg",
+   "caption": "Thane Creek",
+   "sub": "Undersea Route",
+   "move": "in",
+   "narration": "भारत की पहली बुलेट ट्रेन ठाणे क्रीक के नीचे 7 किलोमीटर लंबी सुरंग से गुज़रेगी।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1498/lesser_flamingos_phoeniconai.jpg",
+   "caption": "Flamingo Sanctuary",
+   "sub": "Protected Area",
+   "move": "left",
+   "narration": "ये टनल फ्लेमिंगो पक्षियों और मैनग्रोव जंगलों को बचाने के लिए बनाई जा रही है।",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "WATCH FULL VIDEO ON POLO HINDI",
+   "narration": "पूरी कहानी जानने के लिए Polo Hindi पर अभी आएं!",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1498/lesser_flamingos_phoeniconai.jpg"
+  }
+ ]
+}

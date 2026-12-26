@@ -1,0 +1,41 @@
+{
+ "title": "HEAVY LUGGAGE? / THE SEAT PARADOX",
+ "shortTitle": [
+  "HEAVY LUGGAGE?",
+  "THE SEAT PARADOX"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1498/mumbai_central_history.jpg",
+   "caption": "Indian Travelers",
+   "sub": "Heavy Luggage",
+   "move": "in",
+   "fit": "contain",
+   "narration": "जापान के मुकाबले भारतीय यात्री ज़्यादा भारी सामान लेकर चलते हैं।",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "Extra Space",
+   "label": "For Luggage",
+   "narration": "इसलिए ट्रेन का वज़न बैलेंस करने के लिए हर कोच से कुछ सीटें कम की गई हैं।",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1498/lesser_flamingos_phoeniconai.jpg"
+  },
+  {
+   "type": "text",
+   "text": "VISIT POLO HINDI",
+   "narration": "बुलेट ट्रेन के और भी राज़ जानने के लिए Polo Hindi देखें!",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1498/thanecreek_august_2016.jpg"
+  }
+ ]
+}

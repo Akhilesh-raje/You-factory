@@ -1,0 +1,48 @@
+{
+ "title": "0.1% INTEREST! / THE JAPAN LOAN",
+ "shortTitle": [
+  "0.1% INTEREST!",
+  "THE JAPAN LOAN"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "narration": "भारत की बुलेट ट्रेन के लिए जापान सिर्फ 0.1% के ब्याज पर लोन दे रहा है।",
+   "shots": [],
+   "src": "images/bharat-ep20261226r1498/lesser_flamingos_phoeniconai.jpg"
+  },
+  {
+   "type": "stat",
+   "value": "50 Years",
+   "label": "Repayment Period",
+   "narration": "इसे चुकाने के लिए भारत के पास पूरे 50 साल का वक्त है।",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1498/thanecreek_august_2016.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Japan"
+   ],
+   "highlight": [
+    "India",
+    "Japan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "STRATEGIC PARTNERSHIP",
+   "narration": "क्या ये भारत के लिए एक अच्छी डील है? पूरी वीडियो Polo Hindi पर देखें!",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1498/railway_station_india.jpg"
+  }
+ ]
+}

@@ -1,0 +1,568 @@
+{
+ "title": "Samundar Ke Niche Bullet Train Kaise Chalegi? | The THANE CREEK Secret",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MUMBAI-AHMEDABAD ROUTE",
+   "date": "2024",
+   "narration": "इमेजिन करिए... आप एक ऐसी ट्रेन में बैठे हैं जो 320 किलोमीटर प्रति घंटे की रफ़्तार से दौड़ रही है। और सबसे हैरान कर देने वाली बात ये है कि आपके सिर के ऊपर लाखों लीटर समंदर का पानी है।",
+   "shots": [
+    {
+     "cue": "रफ़्तार",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/mumbai_central_history.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "पानी",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/thanecreek_august_2016.jpg",
+     "caption": "Thane Creek Waters",
+     "sub": "Mumbai Coast",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/railway_station_india.jpg",
+   "caption": "Indian Railway Heritage",
+   "sub": "Mumbai",
+   "move": "right",
+   "date": "2024",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—और आज की ये कहानी सुनकर आप सच में दंग रह जाएंगे। भारत अपनी पहली बुलेट ट्रेन के लिए ठाणे क्रीक के नीचे 7 किलोमीटर लंबी सुरंग खोद रहा है।",
+   "shots": [
+    {
+     "cue": "सुरंग",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/lascar_mumbai_suburban_railw.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/tanna_railway_viaduct_914269.jpg",
+   "caption": "Old Thane Viaduct",
+   "sub": "1860s Engineering",
+   "move": "left",
+   "old": true,
+   "date": "2024",
+   "narration": "ये कोई मामूली गड्ढा नहीं है। इंजीनियर्स समंदर के तल से करीब 70 मीटर नीचे खुदाई कर रहे हैं। लेकिन सवाल ये है कि आखिर इतना बड़ा रिस्क लेने की ज़रूरत क्या थी?",
+   "shots": [
+    {
+     "cue": "70",
+     "type": "info",
+     "kind": "bars",
+     "title": "Tunnel Depth",
+     "sub": "meters",
+     "items": [
+      {
+       "label": "Testing Depth",
+       "value": 70.0,
+       "color": "#d4a843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FLAMINGO SANCTUARY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/lesser_flamingos_phoeniconai.jpg",
+   "caption": "Thane Creek Flamingos",
+   "sub": "Sanctuary Area",
+   "move": "right",
+   "date": "2019",
+   "narration": "आमतौर पर ऐसे रास्तों पर पुल बनाना आसान होता है, लेकिन ठाणे क्रीक कोई आम जगह नहीं है। ये हज़ारों फ्लेमिंगो पक्षियों का घर है।",
+   "shots": [
+    {
+     "cue": "घर",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/lesser_flamingo_greater_flam.jpg",
+     "caption": "Flamingo Colony",
+     "sub": "Mumbai",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/thane_creeks_view_from_airol.jpg",
+   "caption": "Mangrove Forests",
+   "sub": "Thane Creek",
+   "move": "left",
+   "date": "2019",
+   "narration": "अगर यहाँ ऊपर से पुल बनाया जाता, तो शोर और कंस्ट्रक्शन से इन पक्षियों और यहाँ के मैनग्रोव जंगलों को भारी नुकसान पहुँचता। पहले तो 53,000 से ज़्यादा पेड़ों को काटने की बात हो रही थी।",
+   "shots": [
+    {
+     "cue": "पेड़ों",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/tanna_village_and_smaller_vi.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Mangroves Saved",
+   "items": [
+    {
+     "label": "Original Plan",
+     "value": "53,467",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "New Plan",
+     "value": "32,044",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2019",
+   "narration": "लेकिन फिर डिज़ाइन बदला गया। इससे 21,000 पेड़ बच गए। सरकार ने तय किया कि ट्रेन ऊपर से नहीं, बल्कि ज़मीन के काफी नीचे से गुज़रेगी ताकि ऊपर की हरियाली वैसी ही रहे।",
+   "shots": [
+    {
+     "cue": "हरियाली",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/tanna_village_and_smaller_vi.jpg",
+     "caption": "Thane Landscape",
+     "sub": "Historical View",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THANE CREEK AREA",
+   "date": "2019",
+   "narration": "पर क्या आप जानते हैं कि समंदर के नीचे इतनी गहरी सुरंग बनाना कितना मुश्किल काम है? असली चुनौती तो अब शुरू होने वाली थी।",
+   "shots": [
+    {
+     "cue": "मुश्किल",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/mumbai_central_history.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "JAPANESE TECH, INDIAN HEAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan",
+    "India"
+   ],
+   "highlight": [
+    "Japan",
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TECHNOLOGY TRANSFER",
+   "date": "2023",
+   "narration": "भारत इस प्रोजेक्ट के लिए जापान की मशहूर शिंकानसेन (Shinkansen) टेक्नोलॉजी का इस्तेमाल कर रहा है। लेकिन एक बड़ी समस्या थी—जापान का मौसम और भारत की गर्मी।",
+   "shots": [
+    {
+     "cue": "गर्मी",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/lascar_mumbai_suburban_railw.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Temperature Tolerance",
+   "items": [
+    {
+     "label": "Japan Standard",
+     "value": "35°C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "India Spec",
+     "value": "50°C+",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2023",
+   "narration": "जापान में ट्रेनें 35 डिग्री तक के तापमान के लिए बनी हैं। लेकिन भारत में पारा 50 डिग्री के पार चला जाता है। इसलिए इन ट्रेनों में स्पेशल कूलिंग सिस्टम और एयर कंडीशनर लगाए जा रहे हैं।",
+   "shots": [
+    {
+     "cue": "स्पेशल",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/tanna_railway_viaduct_914269.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/thanecreek_august_2016.jpg",
+   "caption": "Indian Rail Travel",
+   "move": "out",
+   "sub": "Historical Context",
+   "date": "2023",
+   "narration": "यही नहीं, धूल से बचने के लिए मशीनों में बारीक डस्ट फ़िल्टर भी लगाए गए हैं। और एक मज़ेदार बात—जापानी लोग हल्का सामान लेकर चलते हैं, पर हम इंडियंस? हमारे पास तो भारी बैग्स होते हैं!",
+   "shots": [
+    {
+     "cue": "बैग्स",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/lesser_flamingo_greater_flam.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/railway_station_india.jpg",
+   "caption": "Passenger Density",
+   "move": "out",
+   "sub": "Mumbai",
+   "date": "2023",
+   "narration": "इस वज़न को बैलेंस करने के लिए ट्रेन के हर कोच से कुछ सीटें कम की गई हैं ताकि ट्रेन की रफ़्तार पर कोई असर न पड़े। लेकिन ये सब तो सिर्फ ट्रेन की बात थी, असली खेल तो ज़मीन के नीचे चल रहा था।",
+   "shots": [
+    {
+     "cue": "ज़मीन",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/thane_creeks_view_from_airol.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DIGGING THE DEEP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "21 KM TOTAL TUNNEL",
+   "date": "2024",
+   "narration": "मुंबई के बांद्रा-कुर्ला कॉम्प्लेक्स यानी BKC से शुरू होकर ये सुरंग ठाणे तक 21 किलोमीटर लंबी होगी। इसमें से 7 किलोमीटर का हिस्सा समंदर के बिल्कुल नीचे है।",
+   "shots": [
+    {
+     "cue": "bkc",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/lesser_flamingos_phoeniconai.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/mumbai_central_history.jpg",
+   "caption": "Survey Site",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Thane Creek",
+   "date": "2024",
+   "narration": "इसे खोदने के लिए विशाल टनल बोरिंग मशीनों (TBM) का इस्तेमाल किया जा रहा है। इंजीनियर्स ने समंदर के नीचे मिट्टी और चट्टानों की जांच करने के लिए 70 मीटर गहराई तक टेस्ट किए हैं।",
+   "shots": [
+    {
+     "cue": "70",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/lascar_mumbai_suburban_railw.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/tanna_village_and_smaller_vi.jpg",
+   "caption": "Engineering Heritage",
+   "move": "left",
+   "sub": "Thane",
+   "date": "2024",
+   "narration": "सोचिए, ज़रा सी भी चूक हुई तो करोड़ों लीटर पानी सुरंग में भर सकता है। इसलिए जापानी और भारतीय इंजीनियर्स की टीमें दिन-रात इस पर काम कर रही हैं।",
+   "shots": [
+    {
+     "cue": "पानी",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/tanna_railway_viaduct_914269.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/thanecreek_august_2016.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "2024",
+   "narration": "लेकिन क्या इतने बड़े प्रोजेक्ट के लिए खर्च होने वाला पैसा सही है? कुछ लोग इसे 'व्हाइट एलीफेंट' यानी सफेद हाथी भी कह रहे हैं।",
+   "shots": [
+    {
+     "cue": "पैसा",
+     "type": "info",
+     "kind": "compare",
+     "title": "Cost Escalation",
+     "items": [
+      {
+       "label": "2017 Estimate",
+       "value": "₹1.1 Lakh Cr",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Current Estimate",
+       "value": "₹1.6 Lakh Cr",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PRICE OF PROGRESS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/lesser_flamingo_greater_flam.jpg",
+   "caption": "",
+   "move": "left",
+   "fit": "contain",
+   "date": "2024",
+   "narration": "शुरुआत में इस प्रोजेक्ट की कीमत 1.1 लाख करोड़ रुपये थी, जो अब बढ़कर करीब 1.6 लाख करोड़ हो गई है। लेकिन यहाँ एक ट्विस्ट है।",
+   "shots": [
+    {
+     "cue": "कीमत",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/railway_station_india.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Loan Terms",
+   "sub": "Interest Rate",
+   "items": [
+    {
+     "label": "JICA ODA Loan",
+     "value": 0.1,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "2024",
+   "narration": "जापान इस प्रोजेक्ट के लिए करीब 81% पैसा लोन के तौर पर दे रहा है। और ये कोई साधारण लोन नहीं है—इसका ब्याज सिर्फ 0.1% है और भारत के पास इसे चुकाने के लिए 50 साल का वक्त है।",
+   "shots": [
+    {
+     "cue": "50",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/thane_creeks_view_from_airol.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Travel Time",
+   "items": [
+    {
+     "label": "Current Fast Train",
+     "value": "6 hrs",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Bullet Train",
+     "value": "2 hrs",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2024",
+   "narration": "इस बुलेट ट्रेन से मुंबई और अहमदाबाद के बीच का 500 किलोमीटर से ज़्यादा का सफ़र सिर्फ 2 घंटे से कुछ अधिक समय में पूरा हो जाएगा। अभी सबसे तेज़ ट्रेन को भी इसमें करीब 5 घंटे 40 मिनट लगते हैं।",
+   "shots": [
+    {
+     "cue": "अधिक",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/lesser_flamingos_phoeniconai.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/lascar_mumbai_suburban_railw.jpg",
+   "caption": "Mumbai Transit Hub",
+   "move": "right",
+   "sub": "Future Terminal",
+   "date": "2024",
+   "narration": "लेकिन क्या ये ट्रेन समय पर शुरू हो पाएगी? ज़मीन अधिग्रहण और पॉलिटिक्स की वजह से ये प्रोजेक्ट पहले ही काफी लेट हो चुका है।",
+   "shots": [
+    {
+     "cue": "लेट",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/mumbai_central_history.jpg",
+     "caption": "",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL COUNTDOWN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SURAT-BILIMORA FIRST PHASE",
+   "date": "2029",
+   "narration": "अब काम तेज़ी से चल रहा है। गुजरात के सूरत और बिलिमोरा के बीच का पहला हिस्सा अगस्त 2027 तक खुलने की उम्मीद है। और पूरी लाइन 2029 तक तैयार हो सकती है।",
+   "shots": [
+    {
+     "cue": "2027",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/tanna_village_and_smaller_vi.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/tanna_railway_viaduct_914269.jpg",
+   "caption": "Indian Pride",
+   "move": "right",
+   "sub": "Modernization",
+   "date": "2029",
+   "narration": "जब ये ट्रेन शुरू होगी, तो ये सिर्फ एक रेल लाइन नहीं बल्कि भारत की इंजीनियरिंग ताकत का सबूत होगी। समंदर के नीचे से गुज़रती ये बुलेट ट्रेन दुनिया को दिखाएगी कि हम क्या कर सकते हैं।",
+   "shots": [
+    {
+     "cue": "ताकत",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/thanecreek_august_2016.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/lesser_flamingo_greater_flam.jpg",
+   "caption": "",
+   "move": "right",
+   "fit": "contain",
+   "date": "2029",
+   "narration": "तो क्या आपको लगता है कि 3,000 रुपये का टिकट देकर लोग इस ट्रेन में सफ़र करेंगे? या ये सिर्फ अमीरों के लिए एक लग्ज़री बनकर रह जाएगी?",
+   "shots": [
+    {
+     "cue": "सफ़र",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/railway_station_india.jpg",
+     "caption": "Common Man's Rail",
+     "move": "right",
+     "sub": "Mumbai"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1498/thane_creeks_view_from_airol.jpg",
+   "caption": "Future Undersea Path",
+   "move": "right",
+   "sub": "Polo Hindi",
+   "date": "2029",
+   "narration": "मैं हूँ मीरा, और ये थी Polo Hindi की आज की कहानी। कमेंट्स में अपनी राय ज़रूर बताएं और ऐसी ही और कहानियों के लिए सब्सक्राइब करें। मिलते हैं अगले मैप पर!",
+   "shots": [
+    {
+     "cue": "सब्सक्राइब",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1498/lesser_flamingos_phoeniconai.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  }
+ ]
+}
