@@ -1,0 +1,51 @@
+{
+ "title": "100 LEFT ALIVE / THE IBEX BOTTLENECK",
+ "shortTitle": [
+  "100 LEFT ALIVE",
+  "THE IBEX BOTTLENECK"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1523/group_of_animals_group_of_an.jpg",
+   "caption": "Historical illustration",
+   "sub": "Europe",
+   "move": "in",
+   "old": true,
+   "narration": "By the nineteenth century, human hunters with firearms drove the Alpine ibex near to total extinction.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "100",
+   "label": "surviving ibex",
+   "narration": "The entire global population crashed to fewer than one hundred individuals, all huddled in Gran Paradiso.",
+   "shots": [],
+   "bg": "images/ep20261226r1523/094_wild_female_alpine_ibex.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy",
+    "Switzerland"
+   ],
+   "highlight": [
+    "Italy"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "GRAN PARADISO",
+   "narration": "Strict royal protection saved them, and their numbers have since rebounded to over fifty thousand across the Alps.",
+   "shots": [],
+   "bg": "images/ep20261226r1523/003_wild_alpine_ibex_sunset.jpg"
+  }
+ ]
+}

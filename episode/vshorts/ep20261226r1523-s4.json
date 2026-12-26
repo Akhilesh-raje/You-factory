@@ -1,0 +1,43 @@
+{
+ "title": "HORNS OF WAR / THE IBEX RUT",
+ "shortTitle": [
+  "HORNS OF WAR",
+  "THE IBEX RUT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1523/046_male_alpine_ibexes_fight.jpg",
+   "caption": "Fighting ibexes",
+   "sub": "Switzerland",
+   "move": "in",
+   "narration": "Male Alpine ibexes grow massive, backwards-curving horns reaching nearly a meter in length.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "98 cm",
+   "label": "max horn length",
+   "narration": "During the winter breeding season, males use these heavy horns to clash head-to-head for access to females.",
+   "shots": [],
+   "bg": "images/ep20261226r1523/094_wild_female_alpine_ibex.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1523/red_deer_poing_jpg.jpg",
+   "caption": "Red deer stag",
+   "sub": "Alps",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Transverse growth rings on the front of the horns mark each year, revealing the exact age of the animal.",
+   "shots": []
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "title": "WHY DO GOATS / SCALE DAM WALLS?",
+ "shortTitle": [
+  "WHY DO GOATS",
+  "SCALE DAM WALLS?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1523/alpine_ibex_cima_di_terraros.jpg",
+   "caption": "Alpine ibex on slope",
+   "sub": "Italy",
+   "move": "in",
+   "narration": "Alpine ibexes scale vertical concrete dam walls fifty-seven degrees steep in the Italian Alps.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy",
+    "Switzerland"
+   ],
+   "highlight": [
+    "Italy"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "PIEDMONT",
+   "narration": "They do it entirely to lick mineral-rich salt deposits leaching right out of the concrete.",
+   "shots": [],
+   "bg": "images/ep20261226r1523/094_wild_female_alpine_ibex.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1523/094_wild_female_alpine_ibex.jpg",
+   "caption": "Female ibex",
+   "sub": "Creux du Van",
+   "move": "out",
+   "narration": "Only lighter females and young kids attempt the perilous climb, ascending nearly fifty meters in zig-zags.",
+   "shots": []
+  }
+ ]
+}

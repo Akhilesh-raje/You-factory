@@ -1,0 +1,686 @@
+{
+ "title": "Why Do These Mountain Goats Scale Vertical DAM Walls?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/alpine_ibex_cima_di_terraros.jpg",
+   "caption": "Alpine ibex in the Alps",
+   "sub": "Italy",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Picture a cliff face made of solid, poured concrete—rising at an impossible fifty-seven degrees straight up. I'm Maya, welcome to Polo, and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "concrete",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Switzerland"
+     ],
+     "highlight": [
+      "Italy"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ITALIAN ALPS"
+    },
+    {
+     "cue": "mind",
+     "type": "image",
+     "src": "images/ep20261226r1523/094_wild_female_alpine_ibex.jpg",
+     "caption": "Female Alpine ibex",
+     "sub": "Creux du Van",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/the_matterhorn_as_seen_from.jpg",
+   "caption": "The Matterhorn",
+   "sub": "Zermatt",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Now picture tiny, hooved animals walking casually across that vertical wall as if it were a flat meadow. But why would any animal risk a deadly fall here?",
+   "shots": [
+    {
+     "cue": "wall",
+     "type": "image",
+     "src": "images/ep20261226r1523/alpineibex_distribution.jpg",
+     "caption": "Ibex distribution map",
+     "sub": "Europe",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MASTERS OF EXTREME SLOPES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/capra_ibex_06_mwnh_1078.jpg",
+   "caption": "Alpine ibex skull specimen",
+   "sub": "Wiesbaden Museum",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "These are Alpine ibexes. They are stocky wild goats built with rubbery foot pads and sharp, split hooves designed specifically for climbing steep mountain ridges.",
+   "shots": [
+    {
+     "cue": "hooves",
+     "type": "image",
+     "src": "images/ep20261226r1523/003_wild_alpine_ibex_sunset.jpg",
+     "caption": "Ibex in snow at sunset",
+     "sub": "Creux du Van",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy",
+    "Switzerland"
+   ],
+   "highlight": [
+    "Italy"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PIEDMONT, ITALY",
+   "date": "MODERN ERA",
+   "narration": "They normally live on rocky slopes tilted between thirty and forty-five degrees. Yet observers spotted them scaling the Cingino Dam in Piedmont, Italy, for a very specific reason.",
+   "shots": [
+    {
+     "cue": "dam",
+     "type": "image",
+     "src": "images/ep20261226r1523/europe_topography_prehist_ma.jpg",
+     "caption": "Topography and distribution",
+     "sub": "Europe",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DANGEROUS SALT CRAVING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/honeybee_drinking_from_mount.jpg",
+   "caption": "Flower in mountain habitat",
+   "sub": "Alpine meadow",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "It turns out the concrete itself holds a secret. The dam walls leach mineral salts that the goats desperately need to balance their strict herbivorous diet.",
+   "shots": [
+    {
+     "cue": "salts",
+     "type": "image",
+     "src": "images/ep20261226r1523/red_deer_poing_jpg.jpg",
+     "caption": "Red deer stag",
+     "sub": "Alpine region",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/the_animals_of_the_world_bre.jpg",
+   "caption": "Brehm animal illustration",
+   "sub": "Historical archives",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "Only the lighter females and their young kids attempt the climb. Grown males are simply too heavy. Kids have been tracked ascending forty-nine meters in dizzying zig-zags just to lick the stone.",
+   "shots": [
+    {
+     "cue": "stone",
+     "type": "map",
+     "focus": [
+      "Italy"
+     ],
+     "highlight": [
+      "Italy"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CINGINO DAM"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FROM NEAR EXTINCTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/group_of_animals_group_of_an.jpg",
+   "caption": "Historical woodcut",
+   "sub": "Cosmographia",
+   "move": "left",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "Climbing sheer dams is daring, but it is nothing compared to what this species survived just two centuries ago. Human hunters with firearms nearly wiped them out entirely.",
+   "shots": [
+    {
+     "cue": "firearms",
+     "type": "map",
+     "focus": [
+      "Italy"
+     ],
+     "highlight": [
+      "Italy"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GRAN PARADISO"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/european_serin_serinus_serin.jpg",
+   "caption": "European serin",
+   "sub": "Cyprus mountains",
+   "move": "right",
+   "date": "19TH CENTURY",
+   "narration": "By the nineteenth century, only about one hundred Alpine ibexes remained alive, trapped in and around Gran Paradiso in Italy. The rest of their vast European range was completely empty.",
+   "shots": [
+    {
+     "cue": "italy",
+     "type": "image",
+     "src": "images/ep20261226r1523/european_goldfinch_carduelis.jpg",
+     "caption": "European goldfinch",
+     "sub": "Cyprus",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BACK FROM THE BRINK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/046_male_alpine_ibexes_fight.jpg",
+   "caption": "Male ibexes fighting",
+   "sub": "Switzerland",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Royal protection orders and careful breeding programs saved them. Today, tens of thousands roam the Alps once again, successfully reintroduced across several countries.",
+   "shots": [
+    {
+     "cue": "countries",
+     "type": "map",
+     "focus": [
+      "Switzerland",
+      "Austria",
+      "Italy",
+      "Germany",
+      "Slovenia"
+     ],
+     "highlight": [
+      "France",
+      "Switzerland",
+      "Austria",
+      "Italy",
+      "Germany",
+      "Slovenia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE ALPS RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/alpine_ibex_cima_di_terraros.jpg",
+   "caption": "Alpine ibex",
+   "sub": "Julian Alps",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "So next time you see a sheer concrete wall, remember that somewhere out there, a mountain goat might be scaling it just for a taste of salt. What strange animal behavior have you spotted? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "salt",
+     "type": "image",
+     "src": "images/ep20261226r1523/094_wild_female_alpine_ibex.jpg",
+     "caption": "Female ibex",
+     "sub": "Creux du Van",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GENETIC BOTTLENECK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/alpineibex_distribution.jpg",
+   "caption": "Distribution map",
+   "sub": "Europe",
+   "move": "left",
+   "date": "19TH CENTURY",
+   "narration": "Saving the Alpine ibex from the brink of extinction took massive effort, but it left a hidden scar on their DNA. Every single living ibex today traces back to that tiny group of fewer than one hundred survivors in Gran Paradiso.",
+   "shots": [
+    {
+     "cue": "dna",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Switzerland"
+     ],
+     "highlight": [
+      "Italy"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GRAN PARADISO"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/okapi2.jpg",
+   "caption": "Female Alpine ibex",
+   "move": "in",
+   "sub": "Creux du Van",
+   "date": "19TH CENTURY",
+   "narration": "This meant the species went through a severe population bottleneck. Their genetic diversity dropped to remarkably low levels across almost every newly established population.",
+   "shots": [
+    {
+     "cue": "levels",
+     "type": "image",
+     "src": "images/ep20261226r1523/capra_ibex_06_mwnh_1078.jpg",
+     "caption": "Ibex skull specimen",
+     "sub": "Wiesbaden",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/003_wild_alpine_ibex_sunset.jpg",
+   "caption": "Wild ibex at sunset",
+   "sub": "Creux du Van",
+   "move": "left",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "Scientists analyzing their genes in recent years discovered something fascinating about how animals adapt. While many harmful mutations vanished entirely during the bottleneck, the goats also picked up a few mild genetic flaws.",
+   "shots": [
+    {
+     "cue": "flaws",
+     "type": "image",
+     "src": "images/ep20261226r1523/okapi2.jpg",
+     "caption": "Alpine ibex",
+     "move": "out",
+     "sub": "Julian Alps"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/the_animals_of_the_world_bre.jpg",
+   "caption": "Historical animal engraving",
+   "sub": "Archives",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "Low genetic diversity can make animal populations far more vulnerable to disease. Their immune systems lack the usual variety needed to fight off new infections effectively.",
+   "shots": [
+    {
+     "cue": "infections",
+     "type": "image",
+     "src": "images/ep20261226r1523/european_serin_serinus_serin.jpg",
+     "caption": "European serin",
+     "sub": "Cyprus",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SURVIVAL IN THE MODERN ALPS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Switzerland",
+    "Italy"
+   ],
+   "highlight": [
+    "France"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FRENCH ALPS",
+   "date": "MODERN ERA",
+   "narration": "In the French Alps, outbreaks of bacterial infections like Brucella once threatened local colonies. Wildlife managers had to step in with careful test-and-cull programs to protect the herds.",
+   "shots": [
+    {
+     "cue": "herds",
+     "type": "image",
+     "src": "images/ep20261226r1523/046_male_alpine_ibexes_fight.jpg",
+     "caption": "Fighting male ibexes",
+     "sub": "Switzerland",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/red_deer_poing_jpg.jpg",
+   "caption": "Red deer stag",
+   "sub": "Alpine region",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Another unexpected threat to their survival comes from humanity's oldest farm animal. Domestic goats allowed to roam in alpine pastures sometimes crossbreed with wild ibexes.",
+   "shots": [
+    {
+     "cue": "ibexes",
+     "type": "image",
+     "src": "images/ep20261226r1523/honeybee_drinking_from_mount.jpg",
+     "caption": "Mountain flower",
+     "sub": "Alps",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/european_goldfinch_carduelis.jpg",
+   "caption": "European goldfinch",
+   "sub": "Cyprus",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "This hybridisation risks diluting the pure genetic line that conservationists fought so hard to rescue. Yet despite these ongoing modern challenges, the overall population numbers remain remarkably stable.",
+   "shots": [
+    {
+     "cue": "stable",
+     "type": "map",
+     "focus": [
+      "Switzerland",
+      "Austria",
+      "Italy",
+      "Germany",
+      "Slovenia"
+     ],
+     "highlight": [
+      "France",
+      "Switzerland",
+      "Austria",
+      "Italy",
+      "Germany",
+      "Slovenia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RECOVERED RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/the_matterhorn_as_seen_from.jpg",
+   "caption": "The Matterhorn",
+   "sub": "Zermatt",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Today, tens of thousands of Alpine ibexes roam the rocky cliffs and steep mountain meadows once more. They scale vertical concrete dams not just out of simple curiosity, but driven by a primal need for vital minerals that proves nature always finds a way. What is the strangest animal adaptation you have ever discovered? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "way",
+     "type": "image",
+     "src": "images/ep20261226r1523/europe_topography_prehist_ma.jpg",
+     "caption": "Alpine ibex",
+     "move": "out",
+     "sub": "Italy"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SEGREGATED SOCIAL LIFE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/group_of_animals_group_of_an.jpg",
+   "caption": "Female Alpine ibex",
+   "move": "out",
+   "sub": "Creux du Van",
+   "date": "MODERN ERA",
+   "narration": "To understand how these animals survive the frozen peaks year-round, you have to look at their bizarre social habits. For most of the year, adult males and females live in completely separate worlds.",
+   "shots": [
+    {
+     "cue": "worlds",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Switzerland"
+     ],
+     "highlight": [
+      "Italy"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ALPS REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/okapi2.jpg",
+   "caption": "Alpine ibex in hills",
+   "move": "left",
+   "sub": "Julian Alps",
+   "date": "MODERN ERA",
+   "narration": "Female groups are tight-knit, usually numbering five to ten members, with dependent kids trailing right behind them. These maternal herds prefer staying on the steepest, most precipitous rock slopes available.",
+   "shots": [
+    {
+     "cue": "slopes",
+     "type": "image",
+     "src": "images/ep20261226r1523/capra_ibex_06_mwnh_1078.jpg",
+     "caption": "Ibex in winter",
+     "move": "left",
+     "sub": "Creux du Van"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/the_matterhorn_as_seen_from.jpg",
+   "caption": "Red deer stag",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Alpine region",
+   "date": "MODERN ERA",
+   "narration": "Adult males, on the other hand, form bachelor groups ranging from two to sixteen members. Older males often wander entirely alone, preferring gentler lowland meadows during the lush spring months.",
+   "shots": [
+    {
+     "cue": "months",
+     "type": "image",
+     "src": "images/ep20261226r1523/alpine_ibex_cima_di_terraros.jpg",
+     "caption": "Brehm animal illustration",
+     "move": "left",
+     "sub": "Archives"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/003_wild_alpine_ibex_sunset.jpg",
+   "caption": "Mountain flower",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Alpine meadow",
+   "date": "MODERN ERA",
+   "narration": "Large adult males face a very specific physiological burden during warm weather. High temperatures cause severe heat stress, forcing them to drastically cut down their daytime feeding hours.",
+   "shots": [
+    {
+     "cue": "hours",
+     "type": "image",
+     "src": "images/ep20261226r1523/alpineibex_distribution.jpg",
+     "caption": "Ibex skull specimen",
+     "move": "left",
+     "sub": "Wiesbaden"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANATOMY OF A MOUNTAIN CLIMBER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/094_wild_female_alpine_ibex.jpg",
+   "caption": "The Matterhorn",
+   "move": "left",
+   "sub": "Zermatt",
+   "date": "MODERN ERA",
+   "narration": "How do their bodies pull off such physics-defying climbs without constantly slipping? Every single part of the Alpine ibex is engineered for vertical survival on ice and rock.",
+   "shots": [
+    {
+     "cue": "rock",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "Switzerland"
+     ],
+     "highlight": [
+      "Switzerland"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SWISS ALPS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/europe_topography_prehist_ma.jpg",
+   "caption": "Distribution map",
+   "move": "left",
+   "sub": "Europe",
+   "date": "MODERN ERA",
+   "narration": "They are stocky animals with tough necks and robust legs. Compared to normal goats, their snouts are wide and shortened, while their front feet hide a secret weapon.",
+   "shots": [
+    {
+     "cue": "weapon",
+     "type": "image",
+     "src": "images/ep20261226r1523/honeybee_drinking_from_mount.jpg",
+     "caption": "Fighting male ibexes",
+     "move": "left",
+     "sub": "Switzerland"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/046_male_alpine_ibexes_fight.jpg",
+   "caption": "European serin",
+   "move": "left",
+   "sub": "Cyprus mountains",
+   "date": "MODERN ERA",
+   "narration": "Hidden beneath their front hooves is a rubbery callus. Combined with sharp, deeply split outer edges, this pad grips onto microscopic ledges of stone and concrete like natural climbing shoes.",
+   "shots": [
+    {
+     "cue": "shoes",
+     "type": "image",
+     "src": "images/ep20261226r1523/red_deer_poing_jpg.jpg",
+     "caption": "European goldfinch",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Cyprus"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/the_animals_of_the_world_bre.jpg",
+   "caption": "Alpine ibex",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Italy",
+   "date": "MODERN ERA",
+   "narration": "So why scale the Cingino Dam wall specifically? Because concrete construction leaches mineral salts that are completely absent in their ordinary plant diet.",
+   "shots": [
+    {
+     "cue": "diet",
+     "type": "map",
+     "focus": [
+      "Italy"
+     ],
+     "highlight": [
+      "Italy"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CINGINO DAM"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1523/group_of_animals_group_of_an.jpg",
+   "caption": "Female Alpine ibex",
+   "move": "left",
+   "sub": "Creux du Van",
+   "date": "MODERN ERA",
+   "narration": "Only the light females and agile kids risk the fifty-seven-degree ascent, turning a sheer man-made barrier into a rocky mineral larder. What animal behavior amazes you the most? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261226r1523/european_serin_serinus_serin.jpg",
+     "caption": "Ibex at sunset",
+     "move": "left",
+     "sub": "Creux du Van"
+    }
+   ]
+  }
+ ]
+}
