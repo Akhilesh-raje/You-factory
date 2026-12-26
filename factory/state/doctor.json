@@ -1,13 +1,5 @@
 [
  {
-  "run": "51689280995",
-  "date": "2026-12-25 00:08",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51690537642",
   "date": "2026-12-25 00:12",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload or subsequent Google Drive archiving script encountered a temporary network or API timeout error during execution.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51990875188",
+  "date": "2026-12-26 19:10",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated run hit daily rate limit errors (HTTP 429) across all configured free LLM providers on OpenRouter and Gemini, and the quality gate repeatedly rejected short outputs.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
