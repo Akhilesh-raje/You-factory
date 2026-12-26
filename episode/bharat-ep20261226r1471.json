@@ -1,0 +1,961 @@
+{
+ "title": "Kya Ek Talwar LOHE Ko Kaat Sakti Thi? | Wootz Steel Ka Raaz",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/wootz_steel_detail.jpg",
+   "caption": "तलवार पर लहरों जैसा पैटर्न",
+   "sub": "17th Century Indian Tulwar",
+   "move": "in",
+   "fit": "contain",
+   "date": "500 BC",
+   "narration": "कल्पना कीजिए एक ऐसी तलवार की, जो हवा में गिरते हुए रेशम के धागे को दो टुकड़ों में काट दे। और सिर्फ रेशम ही नहीं, अगर सामने लोहे का खंभा आ जाए, तो उसे भी मक्खन की तरह चीर दे।",
+   "shots": [
+    {
+     "cue": "रेशम",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/indian_artifacts_weapons_and.jpg",
+     "caption": "प्राचीन भारतीय हथियार",
+     "sub": "1841 Collection",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/various_indian_weapons.jpg",
+   "caption": "भारतीय युद्ध कौशल का प्रतीक",
+   "sub": "Historic Weapons",
+   "move": "out",
+   "date": "500 BC",
+   "narration": "नमस्ते, मैं हूँ मीरा और आप देख रहे हैं Polo Hindi... ये बात कोई फिल्मी कहानी नहीं है, बल्कि दुनिया के सबसे महान स्टील का सच है। पर ये लोहा इतना ताकतवर बना कैसे?",
+   "shots": [
+    {
+     "cue": "स्टील",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/mughal_blade_weapons_indian.jpg",
+     "caption": "मुगल काल की तलवारें",
+     "sub": "ASI Monument Collection",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "मिट्टी के बर्तन का जादू",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "वूट्ज़ स्टील का जन्म स्थान",
+   "date": "MID-1ST MILLENNIUM B",
+   "narration": "इस स्टील का असली नाम था 'वूट्ज़' (Wootz), जो तमिल शब्द 'उरुक्कू' (Urukku) से आया है, जिसका मतलब है पिघलाना। इसकी शुरुआत आज से करीब mid-1st millennium BC में दक्षिण भारत में हुई थी।",
+   "shots": [
+    {
+     "cue": "तमिल",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/a_monolithic_temple_at_mahab.jpg",
+     "caption": "प्राचीन तमिलनाडु का शिल्प",
+     "sub": "Mahabalipuram",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/shivary_hills_near_salem_in.jpg",
+   "caption": "सलेम के पास की पहाड़ियाँ",
+   "sub": "Source of Iron Ore",
+   "move": "out",
+   "fit": "contain",
+   "date": "MID-1ST MILLENNIUM B",
+   "narration": "तमिलनाडु के कोडुमनाल (Kodumanal) जैसे इलाकों में खुदाई के दौरान वैज्ञानिकों को मिट्टी के छोटे-छोटे बर्तन मिले, जिन्हें क्रूसिबल (Crucible) कहा जाता है।",
+   "shots": [
+    {
+     "cue": "मिट्टी",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/fotothek_df_n_08_0000320.jpg",
+     "caption": "स्टील बनाने की प्राचीन विधि",
+     "sub": "Crucible Process",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/brahman_priests_at_rameswara.jpg",
+   "caption": "दक्षिण भारत के जंगलों का प्रभाव",
+   "sub": "Natural Resources",
+   "move": "in",
+   "date": "MID-1ST MILLENNIUM B",
+   "narration": "भारतीय कारीगर काले मैग्नेटाइट लोहे को इन मिट्टी के बर्तनों में भरते थे। लेकिन इसमें एक खास 'सीक्रेट इंग्रीडिएंट' डाला जाता था—बांस और 'आवारई' (Avarai) जैसे पौधों के पत्ते।",
+   "shots": [
+    {
+     "cue": "पत्ते",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/a_toda_temple_at_utakamand_i.jpg",
+     "caption": "प्राचीन निर्माण तकनीक",
+     "sub": "Southern India",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/brahman_priests_at_rameswara.jpg",
+   "caption": "परंपरा और ज्ञान का संगम",
+   "sub": "South India",
+   "move": "out",
+   "date": "MID-1ST MILLENNIUM B",
+   "narration": "इन्हें मिट्टी से सील करके भट्टी में घंटों तक बहुत तेज़ तापमान पर गर्म किया जाता था। जब बर्तन ठंडा होता, तो अंदर से निकलता था 'स्टील का केक'। पर क्या सिर्फ पत्तों से इतना मजबूत स्टील बन सकता था?",
+   "shots": [
+    {
+     "cue": "केक",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/wootz_steel_detail.jpg",
+     "caption": "तैयार स्टील की बनावट",
+     "sub": "Wootz Ingot Pattern",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "दमस्कस का नाम, भारत का काम",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Saudi Arabia",
+    "Syria",
+    "Iraq",
+    "Iran"
+   ],
+   "highlight": [
+    "India",
+    "Syria"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "पुराना व्यापार मार्ग",
+   "date": "12TH CENTURY",
+   "narration": "ये स्टील इतना मशहूर हुआ कि इसे अरब देशों और यूरोप तक एक्सपोर्ट किया जाने लगा। अरब के लोग इसे 'मुहन्नद' (Muhannad) या 'हिन्दी' (Hendeyy) कहते थे, जिसका मतलब था भारत का लोहा।",
+   "shots": [
+    {
+     "cue": "अरब",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/native_boatmen_landing_on_th.jpg",
+     "caption": "समुद्री व्यापार के रास्ते",
+     "sub": "Southern Coast of India",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/damascus_bladesmith.jpg",
+   "caption": "दमस्कस का एक तलवार बनाने वाला",
+   "sub": "Circa 1900",
+   "move": "out",
+   "fit": "contain",
+   "date": "12TH CENTURY",
+   "narration": "जब ये स्टील सीरिया के दमस्कस (Damascus) शहर पहुँचा, तो वहां के कारीगरों ने इससे ऐसी तलवारें बनाईं जिन पर पानी की लहरों जैसे निशान थे। इसी वजह से दुनिया इसे 'दमस्कस स्टील' कहने लगी।",
+   "shots": [
+    {
+     "cue": "लहरों",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/jimmy_fikes_damascus_fighter.jpg",
+     "caption": "तलवार पर लहरों का पैटर्न",
+     "sub": "Damascus Blade Detail",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/indian_weapons_at_athens_war.jpg",
+   "caption": "भारतीय तलवारों का जलवा",
+   "sub": "Athens War Museum",
+   "move": "in",
+   "date": "12TH CENTURY",
+   "narration": "12th सेंचुरी के अरब यात्री इदरीसी ने लिखा था कि पूरी दुनिया में 'हिन्दुवानी' यानी भारतीय स्टील से बेहतर कुछ भी नहीं है। फारस में तो एक मुहावरा चल पड़ा था—'भारतीय जवाब देना', जिसका मतलब था भारतीय तलवार से एक गहरा घाव।",
+   "shots": [
+    {
+     "cue": "जवाब",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/a_southern_indian_sword_hist.jpg",
+     "caption": "दक्षिण भारतीय तलवार",
+     "sub": "Ancient Design",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "प्राचीन नैनोटेक्नोलॉजी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/kristallstruktur_zementit.jpg",
+   "caption": "स्टील की माइक्रोस्कोपिक संरचना",
+   "sub": "Cementite Structure",
+   "move": "out",
+   "fit": "contain",
+   "date": "2006 RESEARCH",
+   "narration": "2006 ki ek German report ke mutabik, Damascus steel mein carbon nanotubes aur nanowires paye gaye, magar John Verhoeven ko is par shak hai.",
+   "shots": [
+    {
+     "cue": "blade",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/cementite_spheroid_aggregati.jpg",
+     "caption": "स्टील के अंदर की बनावट",
+     "sub": "Scanning Electron Micrograph",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "स्टील की मजबूती",
+   "sub": "Tensile Strength (MPa)",
+   "items": [
+    {
+     "label": "Hot-rolled Steel",
+     "value": 965.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Damascus Steel",
+     "value": 1070.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2006 RESEARCH",
+   "narration": "उन्हें उस तलवार के अंदर 'कार्बन नैनोट्यूब्स' (Carbon Nanotubes) और 'सीमेंटाइट नैनोवायर्स' मिले। ये वो टेक्नोलॉजी है जिसे आज के वैज्ञानिक सबसे एडवांस मानते हैं।",
+   "shots": [
+    {
+     "cue": "नैनोट्यूब्स",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/kristallstruktur_zementit.jpg",
+     "caption": "नैनो लेवल पर बनावट",
+     "sub": "Molecular View",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/shaiva_yogi_kolanupaka_villa.jpg",
+   "caption": "प्राचीन ज्ञान का केंद्र",
+   "sub": "Kolanupaka Village",
+   "move": "out",
+   "fit": "contain",
+   "date": "2006 RESEARCH",
+   "narration": "सोचिए, हमारे पूर्वज बिना किसी लैब या मशीन के, सिर्फ भट्टी और पत्तों की मदद से नैनोटेक्नोलॉजी का इस्तेमाल कर रहे थे। लेकिन अगर ये तकनीक इतनी महान थी, तो ये गायब कैसे हो गई?",
+   "shots": [
+    {
+     "cue": "गायब",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/one_of_many_9th_to_13th_cent.jpg",
+     "caption": "खोए हुए इतिहास के अवशेष",
+     "sub": "Ancient Artifacts",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "एक राज जो खो गया",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "19वीं सदी का भारत",
+   "date": "19TH CENTURY",
+   "narration": "In khas design wali talwaro ka nirmaan 1900 tak aate-aate khatam ho gaya. Coomaraswamy ne 1903 mein Sri Lanka se iska aakhiri record darj kiya tha.",
+   "shots": [
+    {
+     "cue": "last",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/shivary_hills_near_salem_in.jpg",
+     "caption": "पुराने खनन क्षेत्र",
+     "sub": "Southern India",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/joppen_map_india_in_1751_pub.jpg",
+   "caption": "ईस्ट इंडिया कंपनी का प्रभाव",
+   "sub": "Map of 1751",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "दूसरा बड़ा कारण था ब्रिटिश राज। अंग्रेजों ने भारतीय स्टील के प्रोडक्शन पर भारी टैक्स लगा दिए और इसे बाहर भेजने पर पाबंदी लगा दी ताकि उनका अपना लोहे का व्यापार फले-फूले।",
+   "shots": [
+    {
+     "cue": "पाबंदी",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/weapons_on_display_in_the_in.jpg",
+     "caption": "म्यूज़ियम में रखी तलवारें",
+     "sub": "Jaisalmer War Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/13th_century_prataprudra_gud.jpg",
+   "caption": "एक महान युग का अंत",
+   "sub": "Temple Sculpture",
+   "move": "in",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "धीरे-धीरे वो कारीगर भी नहीं रहे जो पीढ़ी-दर-पीढ़ी इस राज़ को संभालते आए थे। आज वैज्ञानिक कोशिश तो करते हैं, पर वो पुरानी 'वूट्ज़' जैसी तलवार दोबारा बनाना लगभग नामुमकिन है।",
+   "shots": [
+    {
+     "cue": "नामुमकिन",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/hellenic_war_museum_pacific.jpg",
+     "caption": "इतिहास का हिस्सा",
+     "sub": "War Museum Exhibit",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "भारत का असली लोहा",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/11th_century_trishul_with_sh.jpg",
+   "caption": "भारत की धातु कला",
+   "sub": "11th Century Artifact",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "Dakshin Bharat mein pehli millennium BC ke dauraan bana Wootz steel ek anokha alloy tha, jo apni khas chhap ke liye puri duniya mein mashhoor hua.",
+   "shots": [
+    {
+     "cue": "mid1st",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/sculptures_of_a_southern_ind.jpg",
+     "caption": "प्राचीन भारतीय तकनीक",
+     "sub": "South Indian Temple",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/larger_map_of_marathas_from.jpg",
+   "caption": "हमारा गौरवशाली इतिहास",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Wootz Steel",
+   "date": "PRESENT DAY",
+   "narration": "मैं हूँ मीरा, ये था Polo Hindi। क्या आपको लगता है कि हमें अपनी ऐसी पुरानी टेक्निक्स को फिर से ज़िंदा करने की कोशिश करनी चाहिए? कमेंट्स में ज़रूर बताइए। सब्सक्राइब करना मत भूलना, और मैं मिलूँगी आपसे अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "अगले",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/1751_map_of_india_from_histo.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "लैब की चुनौती",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/fotothek_df_n_08_0000320.jpg",
+   "caption": "स्टील की वैज्ञानिक जांच",
+   "sub": "1976 Laboratory Image",
+   "move": "out",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "माइकल फैराडे, जिन्हें हम बिजली के आविष्कारों के लिए जानते हैं, वो असल में भारतीय स्टील के दीवाने हो गए थे। उन्होंने 1800 के दशक में वूट्ज़ स्टील के टुकड़ों की गहराई से जांच की। उन्हें लगा कि इसमें एल्युमिनियम का कोई बड़ा रोल है।",
+   "shots": [
+    {
+     "cue": "एल्युमिनियम",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/indian_boomerang.jpg",
+     "caption": "स्टील का नैनो स्ट्रक्चर",
+     "move": "in",
+     "sub": "Molecular View"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "वूट्ज़ स्टील की बनावट",
+   "sub": "Chemical Elements (%)",
+   "items": [
+    {
+     "label": "Combined Carbon",
+     "value": 1.34,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Sulfur",
+     "value": 0.17,
+     "color": "#b83227"
+    },
+    {
+     "label": "Silicon",
+     "value": 0.04,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "19TH CENTURY",
+   "narration": "फैराडे का मानना था कि एल्युमिनियम ही इस स्टील को इतनी ताकत देता है। लेकिन बाद में पता चला कि वो जिसे एल्युमिनियम समझ रहे थे, वो असल में कचरा यानी स्लैग (Slag) था। असली राज़ तो कुछ और ही था जो उनकी पकड़ से बाहर था।",
+   "shots": [
+    {
+     "cue": "पकड़",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/cementite_spheroid_aggregati.jpg",
+     "caption": "माइक्रोस्कोपिक नज़ारा",
+     "sub": "Internal Structure",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/indian_artifacts_weapons_and.jpg",
+   "caption": "लंदन में प्रदर्शित हथियार",
+   "sub": "1841 Collection",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "वूट्ज़ की असली ताकत का अंदाज़ा तब लगा जब 1851 में लंदन की 'ग्रेट एग्जीबिशन' में भारतीय राजाओं ने अपनी तलवारें भेजीं। वहां मौजूद हर कोई दंग रह गया। ये तलवारें सिर्फ सुंदर नहीं थीं, बल्कि इनकी धार का कोई मुकाबला नहीं था।",
+   "shots": [
+    {
+     "cue": "राजाओं",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/various_indian_weapons.jpg",
+     "caption": "भारतीय युद्ध कला के नमूने",
+     "sub": "Historic Collection",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/mughal_blade_weapons_indian.jpg",
+   "caption": "लचीली और मजबूत धार",
+   "sub": "Mughal Era Blades",
+   "move": "in",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "वहां के रिकॉर्ड्स बताते हैं कि सिखों की तलवारें इतनी लचीली थीं कि उन्हें पूरा मोड़ा जा सकता था, लेकिन छोड़ते ही वो वापस अपनी शेप में आ जाती थीं। बिना एक खरोंच के! ये उस ज़माने के यूरोप के लिए किसी जादू से कम नहीं था।",
+   "shots": [
+    {
+     "cue": "सिखों",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/weapons_on_display_in_the_in.jpg",
+     "caption": "ऐतिहासिक भारतीय तलवारें",
+     "sub": "Jaisalmer Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Iran"
+   ],
+   "highlight": [
+    "Russia",
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "स्टील का वैश्विक सफर",
+   "era": 1600,
+   "realm": "Safavid Empire",
+   "date": "19TH CENTURY",
+   "narration": "रूस में भी ज़ार माइकल के पास एक खास हेलमेट था जिसे 'बुलात' (Bulat) स्टील से बनाया गया था। ये असल में भारतीय वूट्ज़ का ही रूसी भाई था। रूसी वैज्ञानिक पावेल एनोसोव ने सालों तक इसे लैब में दोबारा बनाने की कोशिश की।",
+   "shots": [
+    {
+     "cue": "हेलमेट",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/indian_weapons_at_athens_war.jpg",
+     "caption": "प्राचीन सुरक्षा कवच",
+     "sub": "War Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/damascus_bladesmith.jpg",
+   "caption": "कारीगरी का पुराना तरीका",
+   "sub": "Circa 1900",
+   "move": "in",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "एनोसोव ने चार अलग-अलग तरीके खोजे और अंत में वो लहरों वाला पैटर्न बनाने में कामयाब रहे। लेकिन फिर भी, भारतीय कारीगरों जैसा 'परफेक्ट' स्टील बनाना एक पहेली ही बना रहा। क्या भारतीय कारीगरों के पास कोई ऐसी मशीन थी जो यूरोप के पास नहीं थी?",
+   "shots": [
+    {
+     "cue": "पहेली",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/a_history_of_civilisation_in.jpg",
+     "caption": "अधूरा रह गया राज़",
+     "move": "in",
+     "sub": "Steel Pattern Detail"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "असली राज़ क्या है?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/joppen_map_india_in_1525_pub.jpg",
+   "caption": "नैनो लेवल पर जांच",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Modern Science",
+   "date": "MODERN RESEARCH",
+   "narration": "Beesvi sadi ke aakhiri saalo mein, J.D Verhoeven aur Alfred Pendray ne Damascus talwaro ka chemical test karke unhe banane ki vidhi ko phir se jeevit kiya. वेरहोवेन और अल्फ्रेड पेंड्रे ने इस राज़ को सुलझाने का बीड़ा उठाया। उन्होंने पाया कि असली जादू लोहे की शुद्धता में नहीं, बल्कि उसकी 'अशुद्धियों' (Impurities) में था।",
+   "shots": [
+    {
+     "cue": "राज़",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/joppen_map_india_in_1605_pub.jpg",
+     "caption": "कणों की बनावट",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Microscopic View"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "वैनेडियम की मात्रा",
+   "items": [
+    {
+     "label": "Common Steel",
+     "value": "0.00%",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Wootz Steel",
+     "value": "0.005%",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN RESEARCH",
+   "narration": "उन्होंने देखा कि दक्षिण भारतीय लोहे में वैनेडियम (Vanadium) नाम का एक तत्व बहुत कम मात्रा में था—सिर्फ 0.005%! ये इतना कम है कि कोई भी इसे कचरा समझ लेता। लेकिन यही वो चीज़ थी जो स्टील के अंदर नैनो-स्ट्रक्चर बना रही थी।",
+   "shots": [
+    {
+     "cue": "वैनेडियम",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/dc_mk_11_anti_submarine_dept.jpg",
+     "caption": "अयस्क का स्रोत",
+     "move": "in",
+     "sub": "Southern India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/rbu_1200_at_indian_naval_mar.jpg",
+   "caption": "भट्टी का तापमान",
+   "move": "in",
+   "sub": "Forging Process",
+   "date": "MODERN RESEARCH",
+   "narration": "सिर्फ वैनेडियम काफी नहीं था। असली खेल था 'थर्मल साइकिलिंग' यानी लोहे को बार-बार एक खास तापमान पर गर्म करना और ठंडा करना। भारतीय कारीगर इसे अपनी आंखों के अंदाज़ से करते थे, जो आज की मशीनों के लिए भी मुश्किल है।",
+   "shots": [
+    {
+     "cue": "ठंडा",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/a_toda_hut_at_utakamand_in_s.jpg",
+     "caption": "परंपरागत भट्टी",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Traditional Smith"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "ताकत का मुकाबला",
+   "sub": "Tensile Strength (MPa)",
+   "items": [
+    {
+     "label": "Hot-rolled Steel",
+     "value": 550.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Damascus Steel",
+     "value": 740.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "MODERN RESEARCH",
+   "narration": "Dresden Technical University ke vaigyaniko ne x-ray aur electron microscopy ki madad se Damascus steel ki jaanch ki, jisme unhe carbon nanotubes aur cementite nanowires mile.",
+   "shots": [
+    {
+     "cue": "microscopy",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/jimmy_fikes_damascus_fighter.jpg",
+     "caption": "नैनो तकनीक का जादू",
+     "sub": "High Detail Pattern",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/joppen_map_india_in_1751_pub.jpg",
+   "caption": "बदलता हुआ भारत",
+   "sub": "1751 Map",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN RESEARCH",
+   "narration": "तो वूट्ज़ स्टील का असली जवाब था—दक्षिण भारत का खास अयस्क, मिट्टी के बर्तनों में पौधों का कार्बन, और सदियों पुराना 'थर्मल साइकिलिंग' का हुनर। जब अंग्रेजों ने खदानों पर पाबंदी लगाई, तो ये पूरा ज्ञान ही खत्म हो गया।",
+   "shots": [
+    {
+     "cue": "पाबंदी",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/a_southern_indian_sword_hist.jpg",
+     "caption": "एक खोई हुई कला",
+     "sub": "Ancient Sword",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/larger_map_of_marathas_from.jpg",
+   "caption": "भारत का गौरव",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Wootz Steel",
+   "date": "MODERN RESEARCH",
+   "narration": "क्या आपको लगता है कि मॉडर्न लैब में इस प्राचीन भारतीय तकनीक को फिर से ज़िंदा करना चाहिए? अपनी राय कमेंट्स में ज़रूर बताएं। मैं हूँ मीरा, और आप देख रहे थे Polo Hindi। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "ज़िंदा",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/11th_century_trishul_with_sh.jpg",
+     "caption": "धातु विज्ञान का शिखर",
+     "sub": "Ancient Artifact",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "हवा की ताकत",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Sri Lanka"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "चेरा साम्राज्य और व्यापार",
+   "date": "5TH CENTURY BC",
+   "narration": "भारत के साथ-साथ श्रीलंका के चेरा राजाओं ने भी वूट्ज़ स्टील की तकनीक को पूरी दुनिया में फैलाया। लेकिन वहां स्टील बनाने का तरीका और भी हैरान करने वाला था।",
+   "shots": [
+    {
+     "cue": "श्रीलंका",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/native_boatmen_landing_on_th.jpg",
+     "caption": "समुद्री व्यापार का केंद्र",
+     "sub": "Southern Coast",
+     "move": "right"
+    },
+    {
+     "cue": "हैरान",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/1751_map_of_india_from_histo.jpg",
+     "caption": "श्रीलंकाई वूट्ज़ तलवार",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Ancient Design"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/shaiva_yogi_kolanupaka_villa.jpg",
+   "caption": "पहाड़ियों पर बनी भट्टियाँ",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Natural Wind Power",
+   "date": "5TH CENTURY BC",
+   "narration": "श्रीलंका के कारीगरों ने मॉनसून की तेज़ हवाओं का इस्तेमाल करना सीख लिया था। वो पहाड़ियों के ऊपर ऐसी खास भट्टियाँ बनाते थे, जिनमें हवा के झोंके आग को हज़ारों डिग्री तक गर्म कर देते थे।",
+   "shots": [
+    {
+     "cue": "कारीगरों",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/a_toda_hut_at_utakamand_in_s.jpg",
+     "caption": "प्राचीन निर्माण शैली",
+     "sub": "Southern India",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "भट्टियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/one_of_many_9th_to_13th_cent.jpg",
+     "caption": "तेज़ आंच का जादू",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Crucible Furnace"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/13th_century_prataprudra_gud.jpg",
+   "caption": "श्रीलंका में मिले अवशेष",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Archaeological Site",
+   "date": "5TH CENTURY BC",
+   "narration": "अनुराधापुरा और योधवेवा जैसी जगहों पर खुदाई में आज भी उन गोल भट्टियों के टुकड़े मिलते हैं। यहीं से ये फौलाद अरब पहुँचा, जहाँ कवियों ने इसे 'मुहन्नद' यानी भारत का लोहा कहकर अपनी शायरी में जगह दी।",
+   "shots": [
+    {
+     "cue": "खुदाई",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/indian_boomerang.jpg",
+     "caption": "इतिहास के सबूत",
+     "move": "out",
+     "sub": "Kolanupaka Village"
+    },
+    {
+     "cue": "फौलाद",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/a_history_of_civilisation_in.jpg",
+     "caption": "मजबूत भारतीय स्टील",
+     "move": "out",
+     "sub": "Wootz Blade"
+    },
+    {
+     "cue": "शायरी",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/joppen_map_india_in_1525_pub.jpg",
+     "caption": "अरब में भारतीय तलवारें",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Damascus, Syria"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "क्या ये दोबारा बन सकता है?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/joppen_map_india_in_1605_pub.jpg",
+   "caption": "आधुनिक पैटर्न वेल्डिंग",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Modern Replica",
+   "date": "MODERN DAY",
+   "narration": "आज कई लोग 'दमस्कस' स्टील बनाने का दावा करते हैं, लेकिन वो असल में लोहे की अलग-अलग परतों को वेल्डिंग करके बनाया जाता है। इसे 'पैटर्न वेल्डिंग' कहते हैं, जो असली वूट्ज़ जैसा बिल्कुल नहीं है।",
+   "shots": [
+    {
+     "cue": "दावा",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/hellenic_war_museum_pacific.jpg",
+     "caption": "असली बनाम नकली",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Weapon Collection"
+    },
+    {
+     "cue": "वेल्डिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/dc_mk_11_anti_submarine_dept.jpg",
+     "caption": "आधुनिक फैक्ट्री का काम",
+     "move": "out",
+     "sub": "Industrial Steel"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/rbu_1200_at_indian_naval_mar.jpg",
+   "caption": "नैनो लेवल का रहस्य",
+   "move": "out",
+   "sub": "Molecular Structure",
+   "date": "MODERN DAY",
+   "narration": "असली राज़ तो उन सूक्ष्म नैनोट्यूब्स में था, जो सिर्फ दक्षिण भारत के खास लोहे और पौधों की पत्तियों के मेल से बनते थे। वैज्ञानिकों का मानना है कि वैनेडियम जैसे तत्वों की ज़रा सी कमी ने इस तकनीक को नामुमकिन बना दिया।",
+   "shots": [
+    {
+     "cue": "नैनोट्यूब्स",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/a_monolithic_temple_at_mahab.jpg",
+     "caption": "स्टील के अंदर की परतें",
+     "move": "out",
+     "sub": "Microscopic View"
+    },
+    {
+     "cue": "पत्तियों",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/a_toda_temple_at_utakamand_i.jpg",
+     "caption": "प्राकृतिक संसाधनों का उपयोग",
+     "sub": "Southern India",
+     "move": "left"
+    },
+    {
+     "cue": "नामुमकिन",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/sculptures_of_a_southern_ind.jpg",
+     "caption": "एक खोई हुई पहेली",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Athens Museum"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/fotothek_df_n_08_0000320.jpg",
+   "caption": "इतिहास का बदलता दौर",
+   "move": "left",
+   "fit": "contain",
+   "sub": "1893 Illustration",
+   "date": "MODERN DAY",
+   "narration": "ब्रिटिश राज के टैक्स और व्यापारिक पाबंदियों ने इस महान कला की कमर तोड़ दी। पर क्या हमें आज की नैनोटेक्नोलॉजी की मदद से इसे फिर से शुरू करना चाहिए? कमेंट्स में अपनी राय दें।",
+   "shots": [
+    {
+     "cue": "पाबंदियों",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/kristallstruktur_zementit.jpg",
+     "caption": "औपनिवेशिक भारत",
+     "move": "left",
+     "fit": "contain",
+     "sub": "1751 Map"
+    },
+    {
+     "cue": "नैनोटेक्नोलॉजी",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/damascus_bladesmith.jpg",
+     "caption": "भविष्य की उम्मीद",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Scientific Model"
+    },
+    {
+     "cue": "राय",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/wootz_steel_detail.jpg",
+     "caption": "अपने ज्ञान पर गर्व",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Southern India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1471/cementite_spheroid_aggregati.jpg",
+   "caption": "भारत का असली फौलाद",
+   "move": "left",
+   "sub": "Wootz Steel",
+   "date": "MODERN DAY",
+   "narration": "मैं हूँ मीरा, और आप देख रहे थे Polo Hindi। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1471/jimmy_fikes_damascus_fighter.jpg",
+     "caption": "धातु कला का शिखर",
+     "move": "left",
+     "sub": "Ancient Artifact"
+    }
+   ]
+  }
+ ]
+}

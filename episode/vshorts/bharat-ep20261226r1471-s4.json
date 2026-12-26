@@ -1,0 +1,42 @@
+{
+ "title": "DAMASCUS STEEL / ASLIYAT KYA HAI?",
+ "shortTitle": [
+  "DAMASCUS STEEL",
+  "ASLIYAT KYA HAI?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "दुनिया जिसे 'दमस्कस स्टील' के नाम से जानती है, उसका असली कच्चा माल सीरिया में नहीं, बल्कि भारत में बनता था।",
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1471/rbu_1200_at_indian_naval_mar.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1471/damascus_bladesmith.jpg",
+   "caption": "Sword Making",
+   "sub": "Damascus",
+   "move": "left",
+   "fit": "contain",
+   "narration": "दक्षिण भारत के वूट्ज़ स्टील को अरब व्यापारी दमस्कस ले जाते थे, जहाँ उससे तलवारें बनाई जाती थीं।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1471/wootz_steel_detail.jpg",
+   "caption": "Indian Wootz",
+   "sub": "The Real Origin",
+   "move": "out",
+   "fit": "contain",
+   "narration": "यानी नाम विदेशी था, पर लोहा और टेक्नोलॉजी पूरी तरह भारतीय। ऐसी और कहानियों के लिए सब्सक्राइब करें Polo Hindi!",
+   "shots": []
+  }
+ ]
+}
