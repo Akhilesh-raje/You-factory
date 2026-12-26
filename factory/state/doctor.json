@@ -1,13 +1,5 @@
 [
  {
-  "run": "51648108842",
-  "date": "2026-12-24 19:09",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step failed due to a temporary network or API connection timeout during the upload process.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51650003838",
   "date": "2026-12-24 19:21",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or API connection timeout during the upload process, which often succeeds on a routine retry.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "51885365192",
+  "date": "2026-12-26 02:55",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The upload step printed the schedule for the long video plus three Shorts and then quit with an error before anything was actually uploaded, and the follow-up Drive archive step failed because there was nothing to archive. The most likely cause is the channel's free YouTube Data API daily quota being used up (each video upload costs ~1,600 of the 10,000 daily units, and this run tried to push four at once on top of earlier uploads today).",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
