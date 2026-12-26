@@ -796,7 +796,7 @@
   "date": "2026-12-26 17:57",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload or Google Drive archival step encountered a temporary network issue or API timeout during execution, which often succeeds on a retry.",
+  "summary": "The YouTube upload step failed due to a temporary network or API glitch during connection, which commonly succeeds upon a routine retry.",
   "action": "re-ran the factory once"
  }
 ]
