@@ -1,13 +1,5 @@
 [
  {
-  "run": "51690537642",
-  "date": "2026-12-25 00:12",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "Every free AI model the factory tried was out of quota or rate-limited at the same time — Google Gemini returned 429 'quota exceeded' on its free daily limit, and all the OpenRouter free models were rate-limited upstream. Two of the Gemini model names in the fallback list (gemini-2.5-flash, gemini-2.0-flash) are also permanently retired (404), which shrinks the fallback pool, but the run died because no provider had quota left.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51691671686",
   "date": "2026-12-25 01:53",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The automated run hit daily rate limit errors (HTTP 429) across all configured free LLM providers on OpenRouter and Gemini, and the quality gate repeatedly rejected short outputs.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51992606195",
+  "date": "2026-12-26 19:32",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network or API glitch while attempting to upload the video and its associated shorts.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
