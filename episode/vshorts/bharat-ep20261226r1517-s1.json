@@ -1,0 +1,43 @@
+{
+ "title": "पश्मीना शॉल का राज / अंगूठी से आर पार?",
+ "shortTitle": [
+  "पश्मीना शॉल का राज",
+  "अंगूठी से आर पार?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1517/cashmere12_8micronjos_fine.jpg",
+   "caption": "Fine Pashmina fibers",
+   "sub": "Micro view",
+   "move": "in",
+   "narration": "क्या आपने कभी ऐसी शॉल देखी है जो एक छोटी सी अँगूठी से पूरी बाहर आ जाए? असली पश्मीना का फाइबर सिर्फ 12 से 16 माइक्रोन पतला होता है।",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "-40°C",
+   "label": "Extreme cold",
+   "narration": "ये रेशे लद्दाख के 13,500 फीट ऊंचे पठार पर रहने वाली चांगथांगी बकरियों से आते हैं जहाँ तापमान माइनस 40 डिग्री तक पहुँच जाता है!",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1517/kashmir_indian_atlas_sheet_2.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1517/pashmina_goats.jpg",
+   "caption": "Changthangi goats",
+   "sub": "Ladakh",
+   "move": "out",
+   "fit": "contain",
+   "narration": "और इन्हें कभी काटा नहीं जाता—बहार के मौसम में ये खुद अपना अंडरकोट छोड़ती हैं जिसे चांगपा Nomads हाथ से कॉम्ब करते हैं।",
+   "shots": []
+  }
+ ]
+}
