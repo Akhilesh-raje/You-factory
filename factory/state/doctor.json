@@ -795,8 +795,8 @@
   "run": "51986342275",
   "date": "2026-12-26 18:24",
   "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube upload failed because the YouTube Data API daily upload quota has been exceeded for today. Earlier video and Shorts uploads on this date exhausted the channel's daily API quota limit.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network or API timeout while transmitting video files, which often succeeds on a routine retry.",
+  "action": "re-ran the factory once"
  }
 ]
