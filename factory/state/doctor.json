@@ -1,13 +1,5 @@
 [
  {
-  "run": "51691671686",
-  "date": "2026-12-25 01:53",
-  "step": "6 Upload to YouTube",
-  "kind": "bug",
-  "summary": "The YouTube upload script printed its four planned uploads and then quit with exit code 1 without printing any error at all, so nothing was uploaded and the follow-up Drive archive step failed too. Because the script swallows the real error and dies silently, this will keep failing the same way until the upload code is fixed to report and handle the failure.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/387 - auto-merged and re-ran"
- },
- {
   "run": "51705526460",
   "date": "2026-12-25 02:10",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or API glitch while attempting to upload the video and its associated shorts.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51986549192",
+  "date": "2026-12-26 19:38",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The research script attempted to use a Wikipedia article that did not have enough source material for the topic 'Meghalaya rat-hole mining history and dangers', and the free LLM tier failed to return alternative fallback topics.",
+  "action": "re-ran the factory once"
  }
 ]
