@@ -1,13 +1,5 @@
 [
  {
-  "run": "51636593212",
-  "date": "2026-12-24 17:59",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "All configured free-tier LLM providers and models have returned HTTP 429 (Rate Limit Exceeded) errors due to exceeding daily usage quotas.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51639057667",
   "date": "2026-12-24 18:11",
   "step": "6 Upload to YouTube",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The workflow encountered temporary rate limits and API service issues from free LLM providers and Wikimedia Commons during the writing stage, which caused subsequent generation rounds to fail.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "51868627027",
+  "date": "2026-12-26 00:20",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload or Google Drive archiving step encountered a temporary network timeout or API glitch, causing the process to fail on episode ep20261225r1408.",
   "action": "re-ran the factory once"
  }
 ]
