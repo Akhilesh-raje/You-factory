@@ -1,13 +1,5 @@
 [
  {
-  "run": "51650003838",
-  "date": "2026-12-24 19:21",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The daily YouTube Data API upload quota has been exceeded after multiple video uploads today. The factory will be able to resume uploads once Google resets the daily quota at midnight Pacific Time.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51648189700",
   "date": "2026-12-24 19:29",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "quota",
   "summary": "The upload step printed the schedule for the long video plus three Shorts and then quit with an error before anything was actually uploaded, and the follow-up Drive archive step failed because there was nothing to archive. The most likely cause is the channel's free YouTube Data API daily quota being used up (each video upload costs ~1,600 of the 10,000 daily units, and this run tried to push four at once on top of earlier uploads today).",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51891595134",
+  "date": "2026-12-26 03:53",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube channel has reached its daily upload limit (uploadLimitExceeded), causing all long-form and short video uploads to fail for this episode.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
