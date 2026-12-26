@@ -1,0 +1,50 @@
+{
+ "title": "WEAK JABDA? / FALSE SHEEP KILLER",
+ "shortTitle": [
+  "WEAK JABDA?",
+  "FALSE SHEEP KILLER"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1484/the_mammals_of_australia_sca.jpg",
+   "caption": "Historical plate",
+   "sub": "1863 illustration",
+   "move": "in",
+   "old": true,
+   "narration": "Farmers ko lagta tha ki thylacine unke sheep ko maarta hai... isliye government ne bounty rakh di thi.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "5 kg",
+   "label": "Max prey size",
+   "narration": "Lekin modern science kehti hai ki iska jabda itna weak tha ki yeh 5 kg se bade jaanwar ka shikaar nahi kar sakta tha!",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1484/the_blue_marble_as17_148_227.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "narration": "Poori sachai ke liye Polo Hindi dekho!",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1484/earth_day_flag.jpg"
+  }
+ ]
+}

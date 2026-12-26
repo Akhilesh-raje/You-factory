@@ -1,0 +1,49 @@
+{
+ "title": "AAKHRI TIGER KAHAN / HOBART ZOO 1936",
+ "shortTitle": [
+  "AAKHRI TIGER KAHAN",
+  "HOBART ZOO 1936"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1484/thylacine_at_beaumaris_zoo_1.jpg",
+   "caption": "Last thylacine in 1936",
+   "sub": "Hobart Zoo",
+   "move": "in",
+   "narration": "Tasmanian tiger ka aakhri jaanwar 7 September 1936 ko Hobart Zoo mein mara tha. Iske baad yeh poori tarah extinct ho gaya.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "1936",
+   "label": "Extinction Year",
+   "narration": "Australia mein National Threatened Species Day isi tareek ko manaya jata hai!",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1484/the_blue_marble_as17_148_227.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "narration": "Poori kahaani ke liye Polo Hindi par jao!",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1484/earth_day_flag.jpg"
+  }
+ ]
+}

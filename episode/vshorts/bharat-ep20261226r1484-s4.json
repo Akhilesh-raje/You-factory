@@ -1,0 +1,49 @@
+{
+ "title": "KYA YEH PHIR ZINDA / CLONING SCIENCE",
+ "shortTitle": [
+  "KYA YEH PHIR ZINDA",
+  "CLONING SCIENCE"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1484/thylacine_skull_8222699721.jpg",
+   "caption": "Thylacine skull",
+   "sub": "Museum specimen",
+   "move": "in",
+   "narration": "Thylacine ka poora genome sequence map ho chuka hai, aur scientists ise lab mein wapas lane ki koshish kar rahe hain.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "2020",
+   "label": "Recent study",
+   "narration": "Lekin kya ek extinct species ko wapas zinda karna mumkin hai?",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1484/the_blue_marble_as17_148_227.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "narration": "Aise amazing videos ke liye Polo Hindi par subscribe karo!",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1484/earth_day_flag.jpg"
+  }
+ ]
+}

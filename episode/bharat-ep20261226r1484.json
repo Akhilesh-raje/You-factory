@@ -1,0 +1,995 @@
+{
+ "title": "Aakhri Thylacine Ki Maut Ka Sach? | Tasmanian Tiger",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/thylacine_at_beaumaris_zoo_1.jpg",
+   "caption": "Last thylacine in 1936",
+   "sub": "Hobart Zoo",
+   "move": "in",
+   "date": "1936",
+   "narration": "September 1936 ki ek raat... Tasmania ke Hobart Zoo mein akele pinjre mein ek ajeeb jaanwar ne aakhri saans li.",
+   "shots": [
+    {
+     "cue": "raat",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TASMANIA"
+    },
+    {
+     "cue": "jaanwar",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/beaumaris_zoo_site.jpg",
+     "caption": "Old zoo gates",
+     "sub": "Hobart site",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/tasmanischertiger_naturhisto.jpg",
+   "caption": "Museum specimen",
+   "sub": "Vienna Museum",
+   "move": "right",
+   "date": "1936",
+   "narration": "Main hoon Meera, aur aap dekh rahe hain Polo Hindi... aur yeh kahaani sirf ek jaanwar ke ant ki nahi hai.",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/okapi2.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "kahaani",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/the_mammals_of_australia_sca.jpg",
+     "caption": "Historical illustration",
+     "sub": "1863 plate",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/thylacinus_cynocephalus.jpg",
+   "caption": "Thylacine engraving",
+   "sub": "Archival plate",
+   "move": "out",
+   "old": true,
+   "date": "1936",
+   "narration": "Yeh duniya ke sabse unique apex predator ke gayab hone ka raaz hai. Lekin kya yeh sach mein poori tarah khatam ho gaya?",
+   "shots": [
+    {
+     "cue": "predator",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AUSTRALIA"
+    },
+    {
+     "cue": "raaz",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/wapiti_from_wagon_trails.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MARSUPIAL YA WOLF?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/dasyuromorphia_portraits.jpg",
+   "caption": "Marsupial portraits",
+   "sub": "Historical archive",
+   "move": "left",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "Is jaanwar ko Tasmanian tiger kaha gaya kyunki iski peeth par dark stripes thi... par yeh dog nahi tha!",
+   "shots": [
+    {
+     "cue": "stripes",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/thylacinus_cropped.jpg",
+     "caption": "Male and female",
+     "sub": "Smithsonian Archives",
+     "move": "out"
+    },
+    {
+     "cue": "dog",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/thylacine_and_coyote_skulls.jpg",
+     "caption": "Skull comparison",
+     "sub": "Tyrell Museum",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/thylacine_skull_8222699721.jpg",
+   "caption": "Thylacine skull",
+   "sub": "Museum specimen",
+   "move": "in",
+   "date": "19TH CENTURY",
+   "narration": "Wait... ek marsupial hone ke bawajood, iska shakal wolf jaisa kaise ban gaya? Nature ka ek classic kamaal!",
+   "shots": [
+    {
+     "cue": "marsupial",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/dirkvdm_santa_fe_scorched.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "kamaal",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/thylacinefetus.jpg",
+     "caption": "Fetal specimen",
+     "sub": "Australian Museum",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/a_hand_book_to_the_marsupial.jpg",
+   "caption": "Numbat and marsupials",
+   "sub": "1896 book",
+   "move": "right",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "Dono male aur female ke paas pouch tha! Female bacho ke liye, aur male apne reproductive organs chupane ke liye.",
+   "shots": [
+    {
+     "cue": "pouch",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/cuvier_elephant_jaw.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BOUNTY AUR SHIKAAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TASMANIA BOUNTIES",
+   "date": "1888-1909",
+   "narration": "19th century mein settlers ko laga ki yeh jaanwar unke sheep aur poultry ko kha raha hai. Phir shuru hua shikaar.",
+   "shots": [
+    {
+     "cue": "settlers",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/darwin_s_finches_by_gould.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "shikaar",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/thylacine_skeleton_black_bac.jpg",
+     "caption": "Skeleton mount",
+     "sub": "Nancy Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/beaumaris_polarbear_jpg.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1888-1909",
+   "narration": "Government ne dead adult thylacine ke liye 1 pound ka bounty rakh diya. Pups ke liye 10 shillings.",
+   "shots": [
+    {
+     "cue": "bounty",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HOBART"
+    },
+    {
+     "cue": "shillings",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/beaumaris_polarbear_jpg.jpg",
+     "caption": "Zoo enclosure",
+     "sub": "Hobart Zoo",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/cuvier_elephant_jaw.jpg",
+   "caption": "Comparative jaws",
+   "sub": "Cuvier papers",
+   "move": "right",
+   "old": true,
+   "date": "1888-1909",
+   "narration": "Lekin scientific studies kehti hain ki inka jabda itna weak tha ki yeh bade sheep ka shikaar kar hi nahi sakte the!",
+   "shots": [
+    {
+     "cue": "weak",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/bufo_periglenes2.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BIMARI AUR GAYAB HONA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/manantenina_bushfire.jpg",
+   "caption": "Habitat pressure",
+   "sub": "Archive image",
+   "move": "left",
+   "date": "EARLY 20TH CENTURY",
+   "narration": "Shikaar ke alawa ek aur aafat aayi. Ek mysterious distemper-like disease ne poori population ko tabah kar diya.",
+   "shots": [
+    {
+     "cue": "disease",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DISEASE SPREAD"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/edwards_dodo.jpg",
+   "caption": "Extinction symbol",
+   "sub": "Historical painting",
+   "move": "in",
+   "old": true,
+   "date": "EARLY 20TH CENTURY",
+   "narration": "Yeh bimari east se west ki taraf feli. Pup mortality badh gayi aur lifespan choti ho gayi.",
+   "shots": [
+    {
+     "cue": "feli",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/earth_day_flag.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "choti",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/pyrenean_ibex.jpg",
+     "caption": "Extinct species",
+     "sub": "1898 book",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MAINLAND EXTINCTION",
+   "date": "EARLY 20TH CENTURY",
+   "narration": "Mainland Australia se toh yeh hazaro saal pehle dingoes ke aane ke baad hi gayab ho chuke the.",
+   "shots": [
+    {
+     "cue": "dingoes",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/bufo_periglenes2_cropped.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SIGHTING MYTH YA SACH?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/earth_day_flag.jpg",
+   "caption": "Conservation flag",
+   "sub": "Global symbol",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "The last known individual died at Hobart Zoo in Tasmania on 7 September 1936. Par aaj tak unconfirmed sightings rukne ka naam nahi le rahi!",
+   "shots": [
+    {
+     "cue": "tasmania",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/animal_life_in_the_sea_and_o.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "sightings",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/museum_of_natural_history_pa.jpg",
+     "caption": "Natural History Museum",
+     "sub": "Research archive",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TASMANIA SEARCH",
+   "date": "TODAY",
+   "narration": "Log aaj bhi claim karte hain ki unhone jungle mein strip waala jaanwar dekha hai... par ek bhi proof confirm nahi hua.",
+   "shots": [
+    {
+     "cue": "claim",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/the_zoology_of_the_voyage_of.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/animal_life_in_the_sea_and_o.jpg",
+   "caption": "Mammal distribution",
+   "sub": "Global study",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "TODAY",
+   "narration": "Aaj genome sequence map ho chuka hai aur scientists ise clone karne ki koshish kar rahe hain.",
+   "shots": [
+    {
+     "cue": "clone",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/thylacinus_cynocephalus_whit.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/the_blue_marble_as17_148_227.jpg",
+   "caption": "Earth view",
+   "sub": "Apollo 17",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "Kya science aakhri thylacine ko wapas la payegi? Comments mein batao! Main hoon Meera, Polo Hindi par — subscribe karo aur milte hain agle map par.",
+   "shots": [
+    {
+     "cue": "mein",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FUTURE CLONING"
+    },
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/caribou_from_wagon_trails.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DAMPIER SE ROCK ART TAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/thylacinus_cynocephalus_whit.jpg",
+   "caption": "Historical drawing",
+   "sub": "Madrid biodiversity archive",
+   "move": "right",
+   "date": "ANCIENT ERA",
+   "narration": "Sochiyega, yeh jaanwar sirf 1930s ki kahani nahi hai. Iske sabse purane saboot rock art mein milte hain jo hazaro saal purane hain.",
+   "shots": [
+    {
+     "cue": "kahani",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/decline_of_the_worlds_wild_m.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "saboot",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DAMPIER ROCK ART"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/leaf_1_web.jpg",
+   "caption": "Early engraving",
+   "move": "in",
+   "sub": "1887 publication",
+   "date": "ANCIENT ERA",
+   "narration": "Western Australia ke Dampier Rock Art Precinct aur Burrup Peninsula ki chataano par thylacine ki tasviren saaf bani hui hain.",
+   "shots": [
+    {
+     "cue": "tasviren",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/giant_haasts_eagle_attacking.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/the_zoology_of_the_voyage_of.jpg",
+   "caption": "Voyage illustration",
+   "sub": "Erebus and Terror",
+   "move": "left",
+   "old": true,
+   "date": "ANCIENT ERA",
+   "narration": "Aboriginal Australians ke paas iske liye 11 se zyada alag-alag local naam the... jaise coorinna, kanunnah aur kaparunina!",
+   "shots": [
+    {
+     "cue": "naam",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/lepidodendronohio.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "kaparunina",
+     "type": "map",
+     "focus": [
+      "Australia",
+      "Papua New Guinea"
+     ],
+     "highlight": [
+      "Papua New Guinea"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEW GUINEA RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/giant_haasts_eagle_attacking.jpg",
+   "caption": "Predator attack art",
+   "sub": "Historical reconstruction",
+   "move": "in",
+   "date": "ANCIENT ERA",
+   "narration": "Inke mutabik, yeh shandar shikaari jungle mein akele ya jodo mein ghumta tha aur raat ke andhere mein apna shikaar dhoondta tha.",
+   "shots": [
+    {
+     "cue": "shikaari",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/sphyrna_mokarran_fishing.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "andhere",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/the_earth_seen_from_apollo_1.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CLONING AUR SCIENTIFIC SANCH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/tyrannosaurus_rex_profile_st.jpg",
+   "caption": "Extinct reconstruction",
+   "sub": "Scientific model",
+   "move": "right",
+   "date": "FUTURE SCIENCE",
+   "narration": "Lekin ab sawal yeh uthta hai ki kya extinct ho chuke is creature ko wapas laya ja sakta hai? Science yahi koshish kar rahi hai.",
+   "shots": [
+    {
+     "cue": "sawal",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/okapi2.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "koshish",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GENOME MAPPING"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/lepidodendronohio.jpg",
+   "caption": "Fossil mold",
+   "sub": "Ohio specimen",
+   "move": "out",
+   "date": "FUTURE SCIENCE",
+   "narration": "Museums mein rakhe purane specimens aur DNA samples ki madad se scientists poora genome sequence map kar chuke hain.",
+   "shots": [
+    {
+     "cue": "samples",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/wapiti_from_wagon_trails.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "genome",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LABORATORY DNA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/sphyrna_mokarran_fishing.jpg",
+   "caption": "Predator in wild",
+   "sub": "Archive photo",
+   "move": "left",
+   "fit": "contain",
+   "date": "FUTURE SCIENCE",
+   "narration": "Toh kya agle kuch saalon mein humein fir se wohi dark stripes wala marsupial wolf dekhne ko milega?",
+   "shots": [
+    {
+     "cue": "saalon",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/dirkvdm_santa_fe_scorched.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "dekhne",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TASMANIAN TIGER"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/the_earth_seen_from_apollo_1.jpg",
+   "caption": "Planet Earth view",
+   "sub": "Space archive",
+   "move": "in",
+   "fit": "contain",
+   "date": "FUTURE SCIENCE",
+   "narration": "Aapko kya lagta hai, nature ki is galti ko sudharna chahiye ya beete kal ko waisa hi chhod dena chahiye? Comments mein zarur batana. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "lagta",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/beaumaris_zoo_site.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "batana",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GAIT AUR BIPEDAL HOP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/caribou_from_wagon_trails.jpg",
+   "caption": "Animal locomotion",
+   "sub": "Wildlife park",
+   "move": "right",
+   "date": "BIOMECHANICS",
+   "narration": "Sochiyega, kya yeh jaanwar dusrra wolf jaisa daud sakta tha? Bilkul nahi! Iska chalne ka tareeqa bilkul alag tha.",
+   "shots": [
+    {
+     "cue": "daud",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/darwin_s_finches_by_gould.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "alag",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GAIT ANALYSIS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/bufo_periglenes2.jpg",
+   "caption": "Movement study",
+   "move": "out",
+   "sub": "Archive footage",
+   "date": "BIOMECHANICS",
+   "narration": "Archival footage aur studies batati hain ki thylacine ka gait stiff aur thoda awkward tha. Yeh tezi se nahi bhaag pata tha.",
+   "shots": [
+    {
+     "cue": "gait",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/tasmanischertiger_naturhisto.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "bhaag",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STIFF GAIT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/bufo_periglenes2_cropped.jpg",
+   "caption": "Terrain habitat",
+   "move": "out",
+   "sub": "Panama field view",
+   "date": "BIOMECHANICS",
+   "narration": "Lekin jab yeh dar jata tha ya ghabra jata tha, toh yeh ek kangaroo ki tarah bipedal hop bhi kar sakta tha!",
+   "shots": [
+    {
+     "cue": "dar",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/a_hand_book_to_the_marsupial.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "hop",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BIPEDAL HOP"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/leaf_1_web.jpg",
+   "caption": "Leaf specimen",
+   "sub": "Forest floor",
+   "move": "in",
+   "date": "BIOMECHANICS",
+   "narration": "Iska stiff tail kangaroo ki tarah balance banane mein madad karta tha. Nature ne ise ek anokha design diya tha.",
+   "shots": [
+    {
+     "cue": "balance",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/dasyuromorphia_portraits.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "design",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STIFF TAIL"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AAKHRI SACH AUR VIRASAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/thylacine_at_beaumaris_zoo_1.jpg",
+   "caption": "Extinct species",
+   "move": "out",
+   "sub": "Golden toad archive",
+   "date": "LEGACY",
+   "narration": "Toh aakhirkar is shandar marsupial ke khatam hone ki asal wajah kya thi? Koi ek reason nahi tha.",
+   "shots": [
+    {
+     "cue": "khatam",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/thylacine_skeleton_black_bac.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "wajah",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MULTIPLE FACTORS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/the_mammals_of_australia_sca.jpg",
+   "caption": "Extinct amphibian",
+   "move": "out",
+   "sub": "Archive record",
+   "date": "LEGACY",
+   "narration": "Bounties, habitat loss, low genetic diversity aur bimari ne milkar isko duniya se mita diya. Aaj Tasmania ke coat of arms par yeh amar hai.",
+   "shots": [
+    {
+     "cue": "milkar",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/decline_of_the_worlds_wild_m.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "amar",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TASMANIA COAT OF ARMS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/thylacinefetus.jpg",
+   "caption": "Rare mammal",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Animal Kingdom archive",
+   "date": "LEGACY",
+   "narration": "Har saal 7 September ko National Threatened Species Day manaya jata hai taaki hum is galti ko kabhi na bhulein.",
+   "shots": [
+    {
+     "cue": "september",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/thylacine_and_coyote_skulls.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "bhulein",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THREATENED SPECIES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1484/the_blue_marble_as17_148_227.jpg",
+   "caption": "Planet Earth",
+   "sub": "Space view",
+   "move": "in",
+   "fit": "contain",
+   "date": "LEGACY",
+   "narration": "Kya aapko lagta hai ki insaan apni galtiyon se seekhta hai? Apne vichar comments mein bataiye. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "lagta",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1484/thylacinus_cropped.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "bataiye",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  }
+ ]
+}
