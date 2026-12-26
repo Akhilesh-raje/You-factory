@@ -1,0 +1,42 @@
+{
+ "title": "साझा संस्कृति / हिंदू और मुस्लिम भक्त",
+ "shortTitle": [
+  "साझा संस्कृति",
+  "हिंदू और मुस्लिम भक्त"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1524/photograph_of_a_punjabi_folk.jpg",
+   "caption": "Folk shrine",
+   "sub": "Punjab",
+   "move": "in",
+   "fit": "contain",
+   "narration": "गुग्गा पीर की मान्यता सिर्फ हिंदुओं तक सीमित नहीं है।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SHARED SHRINES",
+   "narration": "पंजाब और हरियाणा में लाखों मुसलमान और सिख भी इन्हें पीर मानकर पूजते हैं।",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1524/nag_at_nag_pokhari.jpg"
+  }
+ ]
+}

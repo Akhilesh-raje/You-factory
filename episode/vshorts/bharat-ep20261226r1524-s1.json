@@ -1,0 +1,42 @@
+{
+ "title": "गुग्गा पीर कौन थे? / अनसुना इतिहास",
+ "shortTitle": [
+  "गुग्गा पीर कौन थे?",
+  "अनसुना इतिहास"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261226r1524/gogaji_idol_at_gogamedi.jpg",
+   "caption": "Gogaji idol",
+   "sub": "Gogamedi",
+   "move": "in",
+   "fit": "contain",
+   "narration": "गोगाजी या गुग्गा पीर को उत्तर भारत का सबसे बड़ा सांपों का देवता माना जाता है।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "DADREWA KINGDOM",
+   "narration": "Gogaji (fl. 11th century), also known and Gugga Pir, Jahirpeer or Jaharveer Chauhan and Bagad Wala, is a folk Hindu deity in the northern India.",
+   "shots": [],
+   "bg": "images/bharat-ep20261226r1524/nag_at_nag_pokhari.jpg"
+  }
+ ]
+}
