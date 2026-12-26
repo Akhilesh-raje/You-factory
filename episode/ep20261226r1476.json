@@ -1,0 +1,887 @@
+{
+ "title": "Why Does This Desert Have Millions of \"GHOST CIRCLES\"?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/aerial_view_of_fairy_circles.jpg",
+   "caption": "View from above",
+   "sub": "Namib-Naukluft National Park",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "If you fly over the Namib desert, you’ll see something that looks like a giant skin disease. Millions of perfect, barren circles stretch across the orange sand. I'm Maya, welcome to Polo—and this mystery has kept scientists arguing for a hundred years.",
+   "shots": [
+    {
+     "cue": "disease",
+     "type": "image",
+     "src": "images/ep20261226r1476/fairy_circles_namibia.jpg",
+     "caption": "Barren patches",
+     "sub": "Marienflusstal, Namibia",
+     "move": "left"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Namibia",
+      "Angola",
+      "South Africa"
+     ],
+     "highlight": [
+      "Namibia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE NAMIB DESERT"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Angola",
+    "Namibia",
+    "South Africa"
+   ],
+   "highlight": [
+    "Namibia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "2,400 KM RANGE",
+   "date": "MODERN DAY",
+   "narration": "These aren't just random holes in the ground. They occur in a band lying about 160 kilometres inland and extending southward from Angola for about 2,400 kilometres down to South Africa. That’s a line of circles stretching from the north of Angola all the way down to South Africa.",
+   "shots": [
+    {
+     "cue": "inland",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_sentinel_2.jpg",
+     "caption": "Satellite patterns",
+     "sub": "Western Namibia",
+     "move": "in"
+    },
+    {
+     "cue": "angola",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_angola.jpg",
+     "caption": "Northern edge",
+     "sub": "Lubango to Namibe",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/fairy_circles_namibia.jpg",
+   "caption": "Grass rings",
+   "sub": "Marienflusstal area",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "Each circle is between 2 and 12 meters wide. Inside, the earth is totally dead. But around the edge, the grass grows taller and thicker than anywhere else. It’s like the desert is covered in millions of tiny, empty eyes. But for decades, scientists were looking at the wrong thing.",
+   "shots": [
+    {
+     "cue": "dead",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_5_jpg.jpg",
+     "caption": "Barren soil",
+     "sub": "Namib desert",
+     "move": "right"
+    },
+    {
+     "cue": "eyes",
+     "type": "image",
+     "src": "images/ep20261226r1476/aerial_view_of_fairy_circles.jpg",
+     "caption": "The pattern",
+     "sub": "Namib-Naukluft",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE OLDEST DESERT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/namib_desert_modis.jpg",
+   "caption": "Oldest desert",
+   "sub": "Satellite view",
+   "move": "left",
+   "fit": "contain",
+   "date": "55 MILLION YEARS AGO",
+   "narration": "To understand the circles, you have to understand where they live. This is the Namib. It might be the oldest desert in the world. It’s been bone-dry for about 55 to 80 million years. That is older than some mountain ranges.",
+   "shots": [
+    {
+     "cue": "namib",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_sand_sea_buiobuione.jpg",
+     "caption": "The Sand Sea",
+     "sub": "Namib coast",
+     "move": "out"
+    },
+    {
+     "cue": "years",
+     "type": "info",
+     "kind": "compare",
+     "title": "Desert Age",
+     "items": [
+      {
+       "label": "Sahara",
+       "value": "7M years",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Namib",
+       "value": "55M+ years",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/d_nen_namib.jpg",
+   "caption": "300m dunes",
+   "sub": "Namib Desert",
+   "move": "in",
+   "date": "55 MILLION YEARS AGO",
+   "narration": "It’s a place of extremes. Some dunes here are 300 meters high. Summer daytime temperatures can exceed 45 degrees Celsius. But at night, it can drop to freezing. The only reason anything survives is the fog that rolls in from the Atlantic Ocean.",
+   "shots": [
+    {
+     "cue": "celsius",
+     "type": "image",
+     "src": "images/ep20261226r1476/puesta_de_sol_desierto_de_na.jpg",
+     "caption": "Extreme heat",
+     "sub": "Sunset in Namibia",
+     "move": "left"
+    },
+    {
+     "cue": "fog",
+     "type": "image",
+     "src": "images/ep20261226r1476/oceanic_fog_sossusvlei4.jpg",
+     "caption": "Vital moisture",
+     "sub": "Sossusvlei area",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/low_clouds_along_the_namib_d.jpg",
+   "caption": "Ocean fog",
+   "sub": "Hyper-arid coast",
+   "move": "right",
+   "date": "55 MILLION YEARS AGO",
+   "narration": "This fog provides the tiny amount of water that keeps the grass alive. And these circles? They aren't just sitting there. They actually have a life cycle. They are born, they grow, and after about 60 years, they die.",
+   "shots": [
+    {
+     "cue": "grass",
+     "type": "image",
+     "src": "images/ep20261226r1476/plaine_des_welwitschia_namib.jpg",
+     "caption": "Sparse growth",
+     "sub": "Welwitschia plains",
+     "move": "in"
+    },
+    {
+     "cue": "die",
+     "type": "info",
+     "kind": "bars",
+     "title": "Circle Lifespan",
+     "sub": "years",
+     "items": [
+      {
+       "label": "Birth",
+       "value": 1.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Peak",
+       "value": 30.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Death",
+       "value": 60.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FOOTPRINTS OF GODS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/namib_naukluft_national_park.jpg",
+   "caption": "Ancient lands",
+   "sub": "Namib-Naukluft",
+   "move": "out",
+   "date": "1920S",
+   "narration": "The local Himba people have known about them forever. In their stories, the circles were created by their original ancestor, Mukuru. Or they are the footprints left by gods. Some tour guides even tell stories about a dragon living under the earth.",
+   "shots": [
+    {
+     "cue": "himba",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_55130899143.jpg",
+     "caption": "Kunene Region",
+     "sub": "Northern Namibia",
+     "move": "right"
+    },
+    {
+     "cue": "dragon",
+     "type": "image",
+     "src": "images/ep20261226r1476/mondlandschaft_namibia_01_jp.jpg",
+     "caption": "Moon landscape",
+     "sub": "Swakopmund area",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/namib_desert_panorama_201905.jpg",
+   "caption": "Open plains",
+   "sub": "Highway C14",
+   "move": "left",
+   "date": "1920S",
+   "narration": "The dragon's poisonous breath is supposed to be what kills the grass. It sounds like a legend, but the Himba actually use the circles. They build temporary fences around them to protect their young cattle from predators at night. They are perfect natural corrals.",
+   "shots": [
+    {
+     "cue": "kills",
+     "type": "image",
+     "src": "images/ep20261226r1476/welwitschia_mirabilis_2.jpg",
+     "caption": "Dead trees",
+     "sub": "Deadvlei",
+     "move": "out"
+    },
+    {
+     "cue": "cattle",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_feral_horses.jpg",
+     "caption": "Desert animals",
+     "sub": "Feral horses",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/quiver_trees_namib_desert.jpg",
+   "caption": "Quiver trees",
+   "sub": "Gravel plains",
+   "move": "in",
+   "date": "1920S",
+   "narration": "Scientists first wrote about them in the 1920s. For a long time, they thought it was radioactive soil or plant toxins. But then, a biologist found something deep underground that seemed to explain everything.",
+   "shots": [
+    {
+     "cue": "1920s",
+     "type": "image",
+     "src": "images/ep20261226r1476/oryx_gazella_namib_desert.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_modis.jpg",
+     "caption": "Hidden secrets",
+     "sub": "Satellite view",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TERMITE ARCHITECT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/namib_desert_and_ocean_jpg.jpg",
+   "caption": "Termite theory",
+   "move": "in",
+   "sub": "Namib-Naukluft",
+   "date": "2013",
+   "narration": "In 2013, a researcher named Norbert Juergens claimed he had the answer: termites. Specifically, a species called the sand termite. He found them in almost 100 percent of the circles he tested. He argued they were like beavers, but for the desert.",
+   "shots": [
+    {
+     "cue": "termites",
+     "type": "image",
+     "src": "images/ep20261226r1476/sossuvlei_deadvlei_2017.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "beavers",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_5_jpg.jpg",
+     "caption": "Ecosystem engineers",
+     "sub": "Namibian plains",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/oceanic_fog_sossusvlei4.jpg",
+   "caption": "Hidden water",
+   "sub": "Underground moisture",
+   "move": "out",
+   "date": "2013",
+   "narration": "The theory was that the termites eat the grass roots to kill the plants. This creates a barren patch where rain can soak deep into the sand instead of being sucked up by grass. This creates a secret underground reservoir of water that the termites use to survive the drought.",
+   "shots": [
+    {
+     "cue": "roots",
+     "type": "image",
+     "src": "images/ep20261226r1476/plaine_des_welwitschia_namib.jpg",
+     "caption": "Surface roots",
+     "sub": "Welwitschia plains",
+     "move": "right"
+    },
+    {
+     "cue": "survive",
+     "type": "image",
+     "src": "images/ep20261226r1476/oryx_gazella_namib_desert.jpg",
+     "caption": "Gemsbok",
+     "sub": "Sossusvlei",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/fairy_circles_newhaven_wildl.jpg",
+   "caption": "Tall grass rings",
+   "move": "in",
+   "sub": "Marienflusstal",
+   "date": "2013",
+   "narration": "It was a beautiful explanation. It even explained why the grass at the edge was so tall—it was drinking from the termites' private well. But there was one tiny detail that didn't fit the termite story. They found the exact same circles in Australia.",
+   "shots": [
+    {
+     "cue": "well",
+     "type": "image",
+     "src": "images/ep20261226r1476/welwitschia_mirabilis_2.jpg",
+     "caption": "Ancient plants",
+     "sub": "1,500 years old",
+     "move": "out"
+    },
+    {
+     "cue": "australia",
+     "type": "map",
+     "focus": [
+      "Australia",
+      "Namibia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEW DISCOVERY: 2014"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WAR FOR WATER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/fairy_circles_newhaven_wildl.jpg",
+   "caption": "Australian circles",
+   "sub": "Newhaven Sanctuary",
+   "move": "in",
+   "date": "2016",
+   "narration": "In 2014, scientists found fairy circles in the Pilbara region of Western Australia. The local Martu and Warlpiri people call them linyji. But here’s the problem: the Australian circles formed on clay, not sand. And they didn't have the same termites.",
+   "shots": [
+    {
+     "cue": "pilbara",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PILBARA REGION"
+    },
+    {
+     "cue": "clay",
+     "type": "image",
+     "src": "images/ep20261226r1476/mondlandschaft_namibia_01_jp.jpg",
+     "caption": "Different soil",
+     "sub": "Swakopmund",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/namib_desert_sentinel_2.jpg",
+   "caption": "Self-organization",
+   "sub": "Patterned growth",
+   "move": "right",
+   "date": "2016",
+   "narration": "If the same pattern was appearing on two different continents without the same bugs, the termites couldn't be the cause. A new theory emerged: vegetation self-organization. It’s the idea that plants are actually fighting each other for water.",
+   "shots": [
+    {
+     "cue": "bugs",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_and_ocean_jpg.jpg",
+     "caption": "Harsh coast",
+     "sub": "Namib desert",
+     "move": "in"
+    },
+    {
+     "cue": "fighting",
+     "type": "image",
+     "src": "images/ep20261226r1476/sossuvlei_deadvlei_2017.jpg",
+     "caption": "Resource war",
+     "move": "out",
+     "sub": "Welwitschia Plains"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/quiver_trees_namib_desert.jpg",
+   "caption": "Water funnel",
+   "move": "out",
+   "sub": "Grassy rings",
+   "date": "2016",
+   "narration": "Think of it like a crowd of people in a heatwave trying to get to one small fan. The plants 'organize' themselves to maximize their water. The bare patch acts as a funnel. Rain hits the dead center and flows out to the edges where the roots are. To prove it, they had to start digging up the desert.",
+   "shots": [
+    {
+     "cue": "fan",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_sand_sea_buiobuione.jpg",
+     "caption": "Sparse trees",
+     "move": "out",
+     "sub": "Namib desert"
+    },
+    {
+     "cue": "digging",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_naukluft_national_park.jpg",
+     "caption": "Field research",
+     "sub": "Namib-Naukluft",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL PROOF",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/namib_desert_panorama_201905.jpg",
+   "caption": "2022 Study",
+   "sub": "Root excavation",
+   "move": "left",
+   "date": "2022-2024",
+   "narration": "In 2022, researchers excavated hundreds of grass plants. They looked at the roots of the dying grass inside the circles. If termites were the killers, the roots should have been chewed off. But they weren't. The roots were perfectly healthy—they were just bone dry.",
+   "shots": [
+    {
+     "cue": "chewed",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_feral_horses.jpg",
+     "caption": "No insect damage",
+     "move": "out",
+     "sub": "Deadvlei"
+    },
+    {
+     "cue": "dry",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_55130899143.jpg",
+     "caption": "Water stress",
+     "sub": "Namibian desert",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/namib_desert_angola.jpg",
+   "caption": "Thirsty soil",
+   "move": "out",
+   "sub": "Namib-Naukluft",
+   "date": "2022-2024",
+   "narration": "Then in 2024, a study showed that the topsoil inside the circles is significantly drier than the soil outside. New seedlings try to grow in the center after a rain, but they die of thirst within days. The bigger plants at the edge are basically stealing all the water before the babies can get any.",
+   "shots": [
+    {
+     "cue": "2024",
+     "type": "image",
+     "src": "images/ep20261226r1476/d_nen_namib.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "stealing",
+     "type": "image",
+     "src": "images/ep20261226r1476/puesta_de_sol_desierto_de_na.jpg",
+     "caption": "Resource capture",
+     "move": "out",
+     "sub": "Marienflusstal"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/low_clouds_along_the_namib_d.jpg",
+   "caption": "Desertification",
+   "move": "out",
+   "sub": "Namib Sand Sea",
+   "date": "2022-2024",
+   "narration": "This 'self-organization' is the only theory that fits everything we see in the field. It’s a natural mechanism that happens when a landscape is on the edge of turning into a total wasteland. The circles are a sign that the desert is struggling to keep its last bits of life.",
+   "shots": [
+    {
+     "cue": "wasteland",
+     "type": "image",
+     "src": "images/ep20261226r1476/welwitschia_mirabilis_2.jpg",
+     "caption": "Moon landscape",
+     "move": "left",
+     "sub": "Namib desert"
+    },
+    {
+     "cue": "struggling",
+     "type": "image",
+     "src": "images/ep20261226r1476/mondlandschaft_namibia_01_jp.jpg",
+     "caption": "Life on the edge",
+     "move": "left",
+     "sub": "Welwitschia plains"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A LIVING DESERT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/fairy_circles_namibia.jpg",
+   "caption": "Nature's war",
+   "move": "left",
+   "sub": "Namib sunset",
+   "date": "PRESENT DAY",
+   "narration": "So, the 'Ghost Circles' aren't made by spirits or bugs. They are the result of a massive, silent war for survival. It shows that even in the oldest desert on Earth, nature is still finding clever ways to organize itself. I'm Maya, this was Polo.",
+   "shots": [
+    {
+     "cue": "survival",
+     "type": "image",
+     "src": "images/ep20261226r1476/oryx_gazella_namib_desert.jpg",
+     "caption": "The pattern",
+     "move": "left",
+     "sub": "Western Namibia"
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_modis.jpg",
+     "caption": "Polo",
+     "move": "left",
+     "fit": "contain",
+     "sub": "The Namib"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/oceanic_fog_sossusvlei4.jpg",
+   "caption": "Next adventure",
+   "move": "left",
+   "sub": "Namib-Naukluft",
+   "date": "PRESENT DAY",
+   "narration": "If you could visit any desert in the world, which one would you choose? Let me know in the comments. Subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_and_ocean_jpg.jpg",
+     "caption": "Subscribe",
+     "move": "left",
+     "sub": "Polo Geography"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE AUSTRALIAN TWIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE PILBARA REGION",
+   "date": "2014-2023",
+   "narration": "In 2014, the mystery jumped across the ocean. About 15 kilometers outside a town called Newman in Western Australia, people found the exact same rings. The local Martu people have a name for them: linyji. They have known about these circles for part of their 65,000-year history.",
+   "shots": [
+    {
+     "cue": "ocean",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_5_jpg.jpg",
+     "caption": "Across the Atlantic",
+     "move": "left",
+     "sub": "Namib coast"
+    },
+    {
+     "cue": "newman",
+     "type": "image",
+     "src": "images/ep20261226r1476/sossuvlei_deadvlei_2017.jpg",
+     "caption": "Australian rings",
+     "move": "left",
+     "sub": "Newhaven Sanctuary"
+    },
+    {
+     "cue": "history",
+     "type": "image",
+     "src": "images/ep20261226r1476/aerial_view_of_fairy_circles.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/quiver_trees_namib_desert.jpg",
+   "caption": "Clay vs Sand",
+   "move": "left",
+   "sub": "Different geology",
+   "date": "2014-2023",
+   "narration": "But the Australian circles have a different secret. They form on hard clay instead of sand. Scientists found that these bare gaps are caused by weathering that creates a thick clay crust. This crust stops grass from growing, but it also acts like a paved roof to catch water.",
+   "shots": [
+    {
+     "cue": "clay",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_sentinel_2.jpg",
+     "caption": "Soil types",
+     "move": "left",
+     "sub": "Namib-Naukluft"
+    },
+    {
+     "cue": "crust",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_sand_sea_buiobuione.jpg",
+     "caption": "Barren surface",
+     "move": "left",
+     "sub": "Hyper-arid soil"
+    },
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261226r1476/fairy_circles_newhaven_wildl.jpg",
+     "caption": "Resource capture",
+     "move": "left",
+     "sub": "Sossusvlei area"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/namib_desert_feral_horses.jpg",
+   "caption": "Linyji patterns",
+   "move": "left",
+   "sub": "Western Australia",
+   "date": "2014-2023",
+   "narration": "The Martu people say harvester termites actually live in these 'pavement nests.' It turns out the same pattern can have different causes on different continents. But whether it's bugs or clay, the goal is the same: survival. And that survival is becoming much harder.",
+   "shots": [
+    {
+     "cue": "termites",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_angola.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "continents",
+     "type": "map",
+     "focus": [
+      "Namibia",
+      "Australia"
+     ],
+     "highlight": [
+      "Namibia",
+      "Australia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLOBAL PHENOMENON"
+    },
+    {
+     "cue": "harder",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_naukluft_national_park.jpg",
+     "caption": "Extreme stress",
+     "move": "left",
+     "sub": "Deadvlei"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A WARNING IN THE SAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/d_nen_namib.jpg",
+   "caption": "Regime shift",
+   "move": "left",
+   "sub": "Namib Sand Sea",
+   "date": "PRESENT DAY",
+   "narration": "Scientists are now watching the 'birth and death' of these circles. Some last for centuries, but others vanish in less than 10 years. When new circles start appearing quickly, it is a warning. It means the landscape is undergoing a regime shift toward total desertification.",
+   "shots": [
+    {
+     "cue": "death",
+     "type": "info",
+     "kind": "bars",
+     "title": "Cycle Duration",
+     "sub": "Years",
+     "items": [
+      {
+       "label": "Rapid",
+       "value": 10.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Average",
+       "value": 45.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Ancient",
+       "value": 200.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "warning",
+     "type": "image",
+     "src": "images/ep20261226r1476/puesta_de_sol_desierto_de_na.jpg",
+     "caption": "Changing patterns",
+     "move": "left",
+     "sub": "Satellite monitoring"
+    },
+    {
+     "cue": "desertification",
+     "type": "image",
+     "src": "images/ep20261226r1476/plaine_des_welwitschia_namib.jpg",
+     "caption": "Advancing sands",
+     "move": "left",
+     "sub": "Namib edge"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/namib_desert_panorama_201905.jpg",
+   "caption": "Self-organization",
+   "move": "left",
+   "sub": "Namib-Naukluft",
+   "date": "PRESENT DAY",
+   "narration": "This is the Turing mechanism in action. It is a mathematical pattern of self-organization that happens when an ecosystem is about to collapse. The plants aren't just growing; they are huddling. They are organizing into rings to steal every drop of water before the desert takes over.",
+   "shots": [
+    {
+     "cue": "turing",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_55130899143.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "collapse",
+     "type": "image",
+     "src": "images/ep20261226r1476/low_clouds_along_the_namib_d.jpg",
+     "caption": "Vulnerable life",
+     "move": "left",
+     "sub": "Gravel plains"
+    },
+    {
+     "cue": "steal",
+     "type": "image",
+     "src": "images/ep20261226r1476/mondlandschaft_namibia_01_jp.jpg",
+     "caption": "Water war",
+     "move": "right",
+     "sub": "Marienflusstal"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1476/welwitschia_mirabilis_2.jpg",
+   "caption": "The final answer",
+   "move": "right",
+   "sub": "Namib sunset",
+   "date": "PRESENT DAY",
+   "narration": "So why do fairy circles exist? They are nature’s last-ditch effort to save itself from the sun. They are a beautiful, haunting map of a war for water. If you saw these from a plane, would you think they were footprints or a warning? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "sun",
+     "type": "image",
+     "src": "images/ep20261226r1476/fairy_circles_namibia.jpg",
+     "caption": "Heat stress",
+     "move": "right",
+     "sub": "Namibian desert"
+    },
+    {
+     "cue": "warning",
+     "type": "image",
+     "src": "images/ep20261226r1476/oryx_gazella_namib_desert.jpg",
+     "caption": "The mystery solved",
+     "move": "right",
+     "sub": "Highway C14"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261226r1476/namib_desert_modis.jpg",
+     "caption": "Follow Polo",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Welwitschia Plains"
+    }
+   ]
+  }
+ ]
+}
