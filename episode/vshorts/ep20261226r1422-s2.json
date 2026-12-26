@@ -1,0 +1,79 @@
+{
+ "title": "FACT 2 / FROM THE VIDEO",
+ "shortTitle": [
+  "FACT 2",
+  "FROM THE VIDEO"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Longitude lines are how the world cuts itself into time zones. At the Pole, every one of those lines meets in a single point. Its longitude is geometrically undefined — when a number is needed, maps just write zero. Its coordinates are simply 90 degrees south. Earth's axis even wobbles a tiny bit, so for super-precise work even the pole needs defining twice.",
+   "type": "photo",
+   "src": "images/ep20261226r1422/pole_markers.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1422/southpolestationdestinationa.jpg",
+   "caption": "DESTINATION ALPHA",
+   "sub": "2009",
+   "move": "left",
+   "narration": "Cold doesn't care about clocks either. January highs average about minus 26 degrees Celsius. Midwinter holds steady near minus 60. The warmest ever recorded at the station: minus 12.3 on Christmas Day 2011. The coldest: minus 82.8 in June 1982.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "WINTER-OVER",
+   "narration": "Wintering over is its own kind of time warp. Michele Raney became the first woman to winter at the Pole in 1979 — she arrived the summer before and stayed a full year as the station's physician. The first women to reach the Pole at all only made it in 1969. And in 2011, Barbara Hillary stood there at age 79, the first African-American woman on record to do it.",
+   "shots": [],
+   "bg": "images/ep20261226r1422/the_packet_antarctic_rmg_bhc.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ICE DRIFT",
+   "narration": "Here's the twist: the Pole doesn't stay put. The ice here is about three kilometers thick, and the whole sheet creeps about ten meters a year toward the Weddell Sea. So the geographic marker — a stake with a small sign — gets repositioned every New Year's Day in a ceremony, and staff design a brand-new stake each year.",
+   "shots": [],
+   "bg": "images/ep20261226r1422/a_tractor_at_scott_base_begi.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "New Zealand"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ONE CLOCK",
+   "narration": "So how do you tell time at the bottom of the world? You borrow New Zealand's — UTC plus twelve, plus thirteen in summer, because that's the clock the supply planes run on. Every schedule, every flight, every shift change syncs to Christchurch.",
+   "shots": [],
+   "bg": "images/ep20261226r1422/an_antarctic_sunset_in_the_p.jpg"
+  }
+ ]
+}

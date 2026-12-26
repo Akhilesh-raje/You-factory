@@ -1,0 +1,74 @@
+{
+ "title": "FACT 1 / FROM THE VIDEO",
+ "shortTitle": [
+  "FACT 1",
+  "FROM THE VIDEO"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Here's the thing nobody tells you: stand at the South Pole, and every direction you point is north. All longitude lines meet at your feet — and officially, the Pole belongs to none of them. I'm Maya, welcome to Polo — and this one honestly broke my brain. So how do the scientists living there actually tell time?",
+   "type": "photo",
+   "src": "images/ep20261226r1422/pole_markers.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1422/south_pole_telescope_during.jpg",
+   "caption": "POLAR NIGHT",
+   "sub": "telescope",
+   "move": "left",
+   "narration": "In winter, May through August, the Pole gets no sunlight at all — just darkness and moonlight. In summer, October through February, the Sun never sets. It circles low and slow, topping out around 23 and a half degrees at the December solstice, and it drifts right to left across the sky.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1422/statement_by_president_dwigh.jpg",
+   "caption": "IGY DECLARED",
+   "sub": "Eisenhower",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Shackleton had turned back 180 kilometers short back in 1909. Byrd flew over the Pole in 1929. But nobody stood there again until 31 October 1956, when a US Navy party led by Admiral George Dufek landed by plane. The Amundsen–Scott South Pole Station went up by air over 1956 and 1957 for the International Geophysical Year. It has been permanently staffed ever since.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "New Zealand",
+    "Antarctica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SUPPLY LINE",
+   "narration": "The reason is supply lines. America flies its resupply missions, Operation Deep Freeze, out of McMurdo Station. McMurdo itself is supplied from Christchurch, New Zealand. The Pole sits about 1,300 kilometers from the nearest open sea. Flights, cargo, shift changes — everything runs on the clock of the place that feeds you.",
+   "shots": [],
+   "bg": "images/ep20261226r1422/the_packet_antarctic_rmg_bhc.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "GRID NORTH",
+   "narration": "Directions get weird too. With all longitudes meeting, east and west are defined along tight circles around the Pole: clockwise is east, counterclockwise is west — the opposite of the North Pole. And 'grid north' points along the prime meridian, because true north is every way at once.",
+   "shots": [],
+   "bg": "images/ep20261226r1422/a_tractor_at_scott_base_begi.jpg"
+  }
+ ]
+}

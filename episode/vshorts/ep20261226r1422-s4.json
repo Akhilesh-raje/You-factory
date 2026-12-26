@@ -1,0 +1,70 @@
+{
+ "title": "FACT 4 / FROM THE VIDEO",
+ "shortTitle": [
+  "FACT 4",
+  "FROM THE VIDEO"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1422/south_pole_sundog.jpg",
+   "caption": "SUN DOG",
+   "sub": "Jan 18, 2010",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "Here's why the Pole breaks every clock rule: the Sun rises once a year and sets once a year. Solar elevation changes with the day of the year, never with the hour. There's no sunrise-to-sunset loop to sync a watch to. The Sun can't tell you the time — only the season.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1422/aan_de_zuidpool_p1913_160.jpg",
+   "caption": "AMUNDSEN'S CAMP",
+   "sub": "1911–12",
+   "move": "left",
+   "narration": "Time at the Pole has a short, brutal history. Roald Amundsen's Norwegian party reached it first, on 14 December 1911. Robert Falcon Scott arrived thirty-four days later, on 17 January 1912 — and on the walk home, Scott and his four companions all died of starvation and extreme cold.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "New Zealand"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "BORROWED CLOCK",
+   "narration": "So which time zone did they pick? Officially, none was ever assigned — any time could be local time there. But as a matter of practical convenience, the station keeps New Zealand time, UTC plus twelve — plus thirteen when New Zealand springs forward for summer.",
+   "shots": [],
+   "bg": "images/ep20261226r1422/pole_markers.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1422/spsm_05.jpg",
+   "caption": "STILTS UNDER SNOW",
+   "sub": "construction",
+   "move": "right",
+   "narration": "Snow buries everything because it never melts. The old station dome is half under snow; its entrance had to be bulldozed open. Newer buildings stand on stilts so drifts can't pile against them. Even Amundsen's tent from 1911 lies buried — maybe 17 meters down, somewhere about 1.8 to 2.5 kilometers from the Pole.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1422/south_pole_telescope_during.jpg",
+   "caption": "POLAR NIGHT",
+   "sub": "telescope",
+   "move": "in",
+   "narration": "At the Pole, the Sun sets in late March and doesn't rise again until late September. One sunset. One sunrise. A whole year apart. Temperatures slide with it — about minus 26 in January, minus 55 at sunset, a steady minus 60 through midwinter. So what happens to a Tuesday?",
+   "shots": []
+  }
+ ]
+}

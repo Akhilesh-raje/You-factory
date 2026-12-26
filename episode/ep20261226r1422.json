@@ -1,0 +1,904 @@
+{
+ "title": "How Do You Tell TIME When All 24 TIME ZONES Meet?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ALL LINES MEET",
+   "date": "PRESENT",
+   "narration": "Here's the thing nobody tells you: stand at the South Pole, and every direction you point is north. All longitude lines meet at your feet — and officially, the Pole belongs to none of them. I'm Maya, welcome to Polo — and this one honestly broke my brain. So how do the scientists living there actually tell time?",
+   "shots": [
+    {
+     "cue": "belongs",
+     "type": "image",
+     "src": "images/ep20261226r1422/coventry_time_zone_clock.jpg",
+     "caption": "WORLD CLOCKS",
+     "sub": "Coventry",
+     "move": "left"
+    },
+    {
+     "cue": "scientists",
+     "type": "image",
+     "src": "images/ep20261226r1422/2008_south_pole_marker_1.jpg",
+     "caption": "THE MARKER",
+     "sub": "Jan 2, 2008",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "90°S",
+   "date": "PRESENT",
+   "narration": "Longitude lines are how the world cuts itself into time zones. At the Pole, every one of those lines meets in a single point. Its longitude is geometrically undefined — when a number is needed, maps just write zero. Its coordinates are simply 90 degrees south. Earth's axis even wobbles a tiny bit, so for super-precise work even the pole needs defining twice.",
+   "shots": [
+    {
+     "cue": "zero",
+     "type": "image",
+     "src": "images/ep20261226r1422/ceremonial_south_pole.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "wobbles",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TINY WOBBLE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal"
+   ],
+   "highlight": [
+    "India",
+    "Nepal"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HALF-HOUR ZONES",
+   "date": "PRESENT",
+   "narration": "Normally local time follows longitude so midday matches the Sun. In practice time zones follow country borders instead, because neighbors in constant contact need the same clock. Offsets run from UTC minus twelve to UTC plus fourteen. India and Nepal even split their hours into halves — thirty and forty-five minutes.",
+   "shots": [
+    {
+     "cue": "borders",
+     "type": "image",
+     "src": "images/ep20261226r1422/daylightsaving_world_subdivi.jpg",
+     "caption": "SPRING FORWARD",
+     "sub": "world map",
+     "move": "right"
+    },
+    {
+     "cue": "fourteen",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "UTC OFFSETS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SUN THAT NEVER TELLS TIME",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/south_pole_sundog.jpg",
+   "caption": "SUN DOG",
+   "sub": "Jan 18, 2010",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "PRESENT",
+   "narration": "Here's why the Pole breaks every clock rule: the Sun rises once a year and sets once a year. Solar elevation changes with the day of the year, never with the hour. There's no sunrise-to-sunset loop to sync a watch to. The Sun can't tell you the time — only the season.",
+   "shots": [
+    {
+     "cue": "elevation",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUN ANGLE"
+    },
+    {
+     "cue": "season",
+     "type": "image",
+     "src": "images/ep20261226r1422/an_antarctic_sunset_in_the_p.jpg",
+     "caption": "POLAR SUNSET",
+     "sub": "drawing",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/south_pole_telescope_during.jpg",
+   "caption": "POLAR NIGHT",
+   "sub": "telescope",
+   "move": "in",
+   "date": "PRESENT",
+   "narration": "In winter, May through August, the Pole gets no sunlight at all — just darkness and moonlight. In summer, October through February, the Sun never sets. It circles low and slow, topping out around 23 and a half degrees at the December solstice, and it drifts right to left across the sky.",
+   "shots": [
+    {
+     "cue": "moonlight",
+     "type": "image",
+     "src": "images/ep20261226r1422/amundsen_scott_marsstation_r.jpg",
+     "caption": "FULL MOON",
+     "sub": "station at night",
+     "move": "left"
+    },
+    {
+     "cue": "solstice",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "23.5° MAX"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/southpolestationdestinationa.jpg",
+   "caption": "DESTINATION ALPHA",
+   "sub": "2009",
+   "move": "right",
+   "date": "PRESENT",
+   "narration": "Cold doesn't care about clocks either. January highs average about minus 26 degrees Celsius. Midwinter holds steady near minus 60. The warmest ever recorded at the station: minus 12.3 on Christmas Day 2011. The coldest: minus 82.8 in June 1982.",
+   "shots": [
+    {
+     "cue": "christmas",
+     "type": "image",
+     "src": "images/ep20261226r1422/amundsen_scott_south_pole_st.jpg",
+     "caption": "ELEVATED STATION",
+     "sub": "2007–08 summer",
+     "move": "in"
+    },
+    {
+     "cue": "coldest",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COLDEST NIGHT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/british_antarctic_survey_194.jpg",
+   "caption": "TABARIN SUPPLIES",
+   "sub": "1944",
+   "move": "out",
+   "date": "PRESENT",
+   "narration": "Why so cold? The Pole sits in the middle of a continent about 2,800 meters up, while the North Pole floats a few feet above sea level in the middle of an ocean. The air is so cold and thin it presses like 3,400 meters. Antarctica here is a desert — humidity near zero, about 7 centimeters of snow a year. Almost nothing lives here: no native plants or animals, just the occasional lost skua or snow petrel.",
+   "shots": [
+    {
+     "cue": "ocean",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CONTINENT VS SEA"
+    },
+    {
+     "cue": "petrel",
+     "type": "image",
+     "src": "images/ep20261226r1422/erebus_and_terror_in_the_ant.jpg",
+     "caption": "SHIPS IN THE ICE",
+     "sub": "1840s",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RACE TO THE BOTTOM OF THE MAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/aan_de_zuidpool_p1913_160.jpg",
+   "caption": "AMUNDSEN'S CAMP",
+   "sub": "1911–12",
+   "move": "left",
+   "date": "1911",
+   "narration": "Time at the Pole has a short, brutal history. Roald Amundsen's Norwegian party reached it first, on 14 December 1911. Robert Falcon Scott arrived thirty-four days later, on 17 January 1912 — and on the walk home, Scott and his four companions all died of starvation and extreme cold.",
+   "shots": [
+    {
+     "cue": "thirty-four",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1911 RACE"
+    },
+    {
+     "cue": "starvation",
+     "type": "image",
+     "src": "images/ep20261226r1422/a_tractor_at_scott_base_begi.jpg",
+     "caption": "TRACTOR TRAIN",
+     "sub": "Ross Ice Shelf",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/statement_by_president_dwigh.jpg",
+   "caption": "IGY DECLARED",
+   "sub": "Eisenhower",
+   "move": "in",
+   "fit": "contain",
+   "date": "1911",
+   "narration": "Shackleton had turned back 180 kilometers short back in 1909. Byrd flew over the Pole in 1929. But nobody stood there again until 31 October 1956, when a US Navy party led by Admiral George Dufek landed by plane. The Amundsen–Scott South Pole Station went up by air over 1956 and 1957 for the International Geophysical Year. It has been permanently staffed ever since.",
+   "shots": [
+    {
+     "cue": "dufek",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1956 LANDING"
+    },
+    {
+     "cue": "staffed",
+     "type": "image",
+     "src": "images/ep20261226r1422/south_pole_cargo.jpg",
+     "caption": "CARGO OFFLOAD",
+     "sub": "2004",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WINTER-OVER",
+   "date": "1911",
+   "narration": "Wintering over is its own kind of time warp. Michele Raney became the first woman to winter at the Pole in 1979 — she arrived the summer before and stayed a full year as the station's physician. The first women to reach the Pole at all only made it in 1969. And in 2011, Barbara Hillary stood there at age 79, the first African-American woman on record to do it.",
+   "shots": [
+    {
+     "cue": "physician",
+     "type": "image",
+     "src": "images/ep20261226r1422/amundsen_scott_marsstation_r.jpg",
+     "caption": "FULL MOON",
+     "sub": "station at night",
+     "move": "in"
+    },
+    {
+     "cue": "79",
+     "type": "image",
+     "src": "images/ep20261226r1422/pole_markers.jpg",
+     "caption": "MARKER HISTORY",
+     "sub": "designs",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RACE THE CALENDAR",
+   "date": "1911",
+   "narration": "Out on the ice, the clock is survival. The fastest unsupported trek from the ocean took 22 days, 6 hours and 8 minutes, set in 2024. Hannah McKeand did it solo in 39 days back in 2006. In January 2025, Karen Kyllesø became the youngest person to ski to the Pole solo and unassisted.",
+   "shots": [
+    {
+     "cue": "mckeand",
+     "type": "image",
+     "src": "images/ep20261226r1422/spsm_05.jpg",
+     "caption": "STILTS UNDER SNOW",
+     "sub": "construction",
+     "move": "right"
+    },
+    {
+     "cue": "kyllesø",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "YOUNGEST SOLO"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY NEW ZEALAND?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "New Zealand"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BORROWED CLOCK",
+   "date": "PRESENT",
+   "narration": "So which time zone did they pick? Officially, none was ever assigned — any time could be local time there. But as a matter of practical convenience, the station keeps New Zealand time, UTC plus twelve — plus thirteen when New Zealand springs forward for summer.",
+   "shots": [
+    {
+     "cue": "assigned",
+     "type": "image",
+     "src": "images/ep20261226r1422/coventry_time_zone_clock.jpg",
+     "caption": "WORLD CLOCKS",
+     "sub": "Coventry",
+     "move": "out"
+    },
+    {
+     "cue": "thirteen",
+     "type": "image",
+     "src": "images/ep20261226r1422/saludo_a_la_bandera_argentin.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "New Zealand",
+    "Antarctica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUPPLY LINE",
+   "date": "PRESENT",
+   "narration": "The reason is supply lines. America flies its resupply missions, Operation Deep Freeze, out of McMurdo Station. McMurdo itself is supplied from Christchurch, New Zealand. The Pole sits about 1,300 kilometers from the nearest open sea. Flights, cargo, shift changes — everything runs on the clock of the place that feeds you.",
+   "shots": [
+    {
+     "cue": "christchurch",
+     "type": "image",
+     "src": "images/ep20261226r1422/institute_for_marine_and_ant.jpg",
+     "caption": "HOBART BASE",
+     "sub": "Tasmania",
+     "move": "left"
+    },
+    {
+     "cue": "feeds",
+     "type": "image",
+     "src": "images/ep20261226r1422/south_pole_cargo.jpg",
+     "caption": "CARGO OFFLOAD",
+     "sub": "2004",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE POLE THAT MOVES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ICE DRIFT",
+   "date": "PRESENT",
+   "narration": "Here's the twist: the Pole doesn't stay put. The ice here is about three kilometers thick, and the whole sheet creeps about ten meters a year toward the Weddell Sea. So the geographic marker — a stake with a small sign — gets repositioned every New Year's Day in a ceremony, and staff design a brand-new stake each year.",
+   "shots": [
+    {
+     "cue": "ceremony",
+     "type": "image",
+     "src": "images/ep20261226r1422/pole_markers.jpg",
+     "caption": "MARKER HISTORY",
+     "sub": "designs",
+     "move": "in"
+    },
+    {
+     "cue": "brandnew",
+     "type": "image",
+     "src": "images/ep20261226r1422/2008_south_pole_marker_1.jpg",
+     "caption": "THE MARKER",
+     "sub": "Jan 2, 2008",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/ceremonial_south_pole.jpg",
+   "caption": "FLAGS AT THE POLE",
+   "sub": "Treaty nations",
+   "move": "out",
+   "date": "PRESENT",
+   "narration": "The sign records when Amundsen and Scott arrived, quotes each man, and gives the elevation: 9,301 feet. Nearby stands the Ceremonial South Pole — a metal sphere on a barber pole ringed by flags of the Antarctic Treaty nations. An Argentine expedition even planted a flagpole here in December 1965; it's a protected monument now.",
+   "shots": [
+    {
+     "cue": "sphere",
+     "type": "image",
+     "src": "images/ep20261226r1422/south_pole_sundog.jpg",
+     "caption": "SUN DOG",
+     "sub": "Jan 18, 2010",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "flagpole",
+     "type": "image",
+     "src": "images/ep20261226r1422/saludo_a_la_bandera_argentin.jpg",
+     "caption": "OLD FLAGPOLE",
+     "sub": "Dec 1965",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/spsm_05.jpg",
+   "caption": "STILTS UNDER SNOW",
+   "sub": "construction",
+   "move": "left",
+   "date": "PRESENT",
+   "narration": "Snow buries everything because it never melts. The old station dome is half under snow; its entrance had to be bulldozed open. Newer buildings stand on stilts so drifts can't pile against them. Even Amundsen's tent from 1911 lies buried — maybe 17 meters down, somewhere about 1.8 to 2.5 kilometers from the Pole.",
+   "shots": [
+    {
+     "cue": "bulldozed",
+     "type": "image",
+     "src": "images/ep20261226r1422/amundsen_scott_south_pole_st.jpg",
+     "caption": "ELEVATED STATION",
+     "sub": "2007–08 summer",
+     "move": "out"
+    },
+    {
+     "cue": "tent",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BURIED 1911"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAME CLOCK, EVERY DIRECTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GRID NORTH",
+   "date": "PRESENT",
+   "narration": "Directions get weird too. With all longitudes meeting, east and west are defined along tight circles around the Pole: clockwise is east, counterclockwise is west — the opposite of the North Pole. And 'grid north' points along the prime meridian, because true north is every way at once.",
+   "shots": [
+    {
+     "cue": "clockwise",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EAST IS CLOCKWISE"
+    },
+    {
+     "cue": "meridian",
+     "type": "image",
+     "src": "images/ep20261226r1422/dundee_antarctic_whaling_exp.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "New Zealand"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ONE CLOCK",
+   "date": "PRESENT",
+   "narration": "So how do you tell time at the bottom of the world? You borrow New Zealand's — UTC plus twelve, plus thirteen in summer, because that's the clock the supply planes run on. Every schedule, every flight, every shift change syncs to Christchurch.",
+   "shots": [
+    {
+     "cue": "syncs",
+     "type": "image",
+     "src": "images/ep20261226r1422/southpolestationdestinationa.jpg",
+     "caption": "DESTINATION ALPHA",
+     "sub": "2009",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/the_packet_antarctic_rmg_bhc.jpg",
+   "caption": "FLAGS AT THE POLE",
+   "move": "in",
+   "sub": "Treaty nations",
+   "date": "PRESENT",
+   "narration": "If you stood at the marker, which time would you set your watch to? Tell me in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "watch",
+     "type": "image",
+     "src": "images/ep20261226r1422/aan_de_zuidpool_p1913_160.jpg",
+     "caption": "THE MARKER",
+     "move": "out",
+     "sub": "Jan 2, 2008"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A DAY THAT LASTS A YEAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/south_pole_telescope_during.jpg",
+   "caption": "POLAR NIGHT",
+   "sub": "telescope",
+   "move": "right",
+   "date": "PRESENT",
+   "narration": "At the Pole, the Sun sets in late March and doesn't rise again until late September. One sunset. One sunrise. A whole year apart. Temperatures slide with it — about minus 26 in January, minus 55 at sunset, a steady minus 60 through midwinter. So what happens to a Tuesday?",
+   "shots": [
+    {
+     "cue": "september",
+     "type": "info",
+     "kind": "bars",
+     "title": "Average temps",
+     "sub": "°C, South Pole",
+     "items": [
+      {
+       "label": "January",
+       "value": 25.9,
+       "color": "#d4a843"
+      },
+      {
+       "label": "March",
+       "value": 55.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Midwinter",
+       "value": 60.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "tuesday",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NO TUESDAYS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/an_antarctic_sunset_in_the_p.jpg",
+   "caption": "POLAR SUNSET",
+   "sub": "drawing",
+   "move": "out",
+   "old": true,
+   "date": "PRESENT",
+   "narration": "Nothing up there marks an hour. The Sun drifts right to left, never higher than about 23 and a half degrees, and it only ever reports the season. So the station's day is a human agreement — a clock, a rota, a schedule on the wall. And that agreement is borrowed from somewhere else.",
+   "shots": [
+    {
+     "cue": "season",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUN MEANS SEASON"
+    },
+    {
+     "cue": "borrowed",
+     "type": "image",
+     "src": "images/ep20261226r1422/the_packet_antarctic_rmg_bhc.jpg",
+     "caption": "SUPPLY SHIP",
+     "sub": "built 1851",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NEW YEAR RESET",
+   "date": "PRESENT",
+   "narration": "Even the year gets restarted by hand. Every New Year's Day the crew plants a new marker stake — designed fresh each time — and the sign still lists Amundsen's and Scott's arrival dates and the elevation: 9,301 feet. The calendar here is a ceremony, not an orbit.",
+   "shots": [
+    {
+     "cue": "stake",
+     "type": "image",
+     "src": "images/ep20261226r1422/daylightsaving_world_subdivi.jpg",
+     "caption": "OLD FLAGPOLE",
+     "move": "out",
+     "sub": "Dec 1965"
+    },
+    {
+     "cue": "9,301",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "9,301 FT"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CLOCK THEY CHOSE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "New Zealand"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE ANSWER",
+   "date": "PRESENT",
+   "narration": "Here's the answer. No time zone was ever assigned to the South Pole — officially, any time could be local time there. The station chose New Zealand's: UTC plus twelve, plus thirteen in summer. Not because of the Sun. Because the planes that feed the Pole launch from McMurdo, and McMurdo is stocked from Christchurch.",
+   "shots": [
+    {
+     "cue": "officially",
+     "type": "image",
+     "src": "images/ep20261226r1422/statement_by_president_dwigh.jpg",
+     "caption": "STATION FOUNDED",
+     "sub": "IGY, 1956",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "christchurch",
+     "type": "image",
+     "src": "images/ep20261226r1422/a_tractor_at_scott_base_begi.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/dundee_antarctic_whaling_exp.jpg",
+   "caption": "AMUNDSEN'S CAMP",
+   "move": "out",
+   "sub": "1911–12",
+   "date": "PRESENT",
+   "narration": "So the Pole runs on a borrowed clock, on a marker that won't sit still. The ice creeps about ten meters a year toward the Weddell Sea. Every New Year's Day a new stake goes in. Amundsen's tent from 1911 is out there under the snow, maybe 17 meters down.",
+   "shots": [
+    {
+     "cue": "creeps",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "10 M A YEAR"
+    },
+    {
+     "cue": "tent",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BURIED TENT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1422/erebus_and_terror_in_the_ant.jpg",
+   "caption": "ELEVATED STATION",
+   "move": "out",
+   "sub": "2007–08 summer",
+   "date": "PRESENT",
+   "narration": "So at the bottom of the world, time isn't found. It's agreed. A clock borrowed from Christchurch, a marker replanted each New Year's Day, a schedule that keeps the planes flying. If you wintered there, would you keep New Zealand time or invent your own? Tell me in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ONE CLOCK"
+    }
+   ]
+  }
+ ]
+}
