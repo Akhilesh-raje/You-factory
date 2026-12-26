@@ -1,0 +1,67 @@
+{
+ "title": "FACT 3 / FROM THE VIDEO",
+ "shortTitle": [
+  "FACT 3",
+  "FROM THE VIDEO"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "In eighteen ninety-nine, the British and Egyptians drew a straight political boundary right along the twenty-second parallel.",
+   "type": "photo",
+   "src": "images/ep20261226r1521/guillaume_sanson_estats_de_l.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1521/topographic_map_of_bir_tawil.jpg",
+   "caption": "Topographic map of Bir Tawil",
+   "sub": "Desert terrain",
+   "move": "left",
+   "narration": "It has no surface water, temperatures hit forty-five degrees Celsius, and only passing gold miners and nomads walk its dust. I'm Maya, this was Polo—would you try to claim a desert like this? Let me know in the comments, and I'll see you in the next one.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1521/scramble_for_africa_1880_191.jpg",
+   "caption": "Scramble for Africa",
+   "sub": "Colonial legacy",
+   "move": "out",
+   "old": true,
+   "narration": "There is just one tiny catch. Planting a flag in the sand does not create a country under international law.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "BIR TAWIL GAP",
+   "narration": "They are armed and ready to repel outsiders. So why does this useless, scorching scrap of land stay completely empty of official states?",
+   "shots": [],
+   "bg": "images/ep20261226r1521/1513_map_of_north_africa_by.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1521/relief_of_jebel_sheikh_sulei.jpg",
+   "caption": "Mountainous terrain",
+   "sub": "Sudan heritage",
+   "move": "in",
+   "narration": "There is no surface water anywhere in the entire two thousand square kilometers. The terrain is a brutal mix of flat gravel plains and dry riverbeds. In the north, Mount Jabal Tawil rises four hundred fifty-nine meters. In the east, Gabal Hagar El Zarqa reaches six hundred sixty-two meters.",
+   "shots": []
+  }
+ ]
+}

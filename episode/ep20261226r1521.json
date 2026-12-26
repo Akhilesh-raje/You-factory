@@ -1,0 +1,1194 @@
+{
+ "title": "Why Does NO Country Want This Desert Land?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt",
+    "Sudan"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE DESERT GAP",
+   "date": "TODAY",
+   "narration": "There is a patch of land the size of a small country in the Sahara that literally nobody wants. I'm Maya, welcome to Polo—and this cartographic weirdness genuinely broke my brain.",
+   "shots": [
+    {
+     "cue": "sahara",
+     "type": "image",
+     "src": "images/ep20261226r1521/satellite_image_of_bir_tawil.jpg",
+     "caption": "Bir Tawil from space",
+     "sub": "Sahara Desert",
+     "move": "left"
+    },
+    {
+     "cue": "cartographic",
+     "type": "image",
+     "src": "images/ep20261226r1521/topographic_map_of_bir_tawil.jpg",
+     "caption": "Bir Tawil highlighted in red",
+     "sub": "Border anomaly",
+     "move": "out"
+    },
+    {
+     "cue": "brain",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TWO COUNTRIES"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TWO LINES, ONE MESS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/scramble_for_africa_1880_191.jpg",
+   "caption": "Scramble for Africa",
+   "sub": "Colonial era",
+   "move": "in",
+   "old": true,
+   "date": "1899",
+   "narration": "How does a piece of the Earth become unowned? It starts with two colonial maps drawn just a few years apart.",
+   "shots": [
+    {
+     "cue": "unowned",
+     "type": "image",
+     "src": "images/ep20261226r1521/punch_rhodes_colossus.jpg",
+     "caption": "Imperial ambitions",
+     "sub": "19th Century",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "maps",
+     "type": "image",
+     "src": "images/ep20261226r1521/map_of_north_and_west_africa.jpg",
+     "caption": "Colonial mapping",
+     "sub": "North Africa",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "apart",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1899 BORDER"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE POLITICAL BORDER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Sudan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "22ND PARALLEL",
+   "date": "1899",
+   "narration": "In eighteen ninety-nine, the British and Egyptians drew a straight political boundary right along the twenty-second parallel.",
+   "shots": [
+    {
+     "cue": "political",
+     "type": "image",
+     "src": "images/ep20261226r1521/1794_boulton_and_anville_wal.jpg",
+     "caption": "Historic map",
+     "sub": "Cartography",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "parallel",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STRAIGHT LINE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ADMINISTRATIVE FLIP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/14_ababda_6_c.jpg",
+   "caption": "Ababda people in Wadi Ghamis",
+   "sub": "1961 archive",
+   "move": "in",
+   "fit": "contain",
+   "date": "1902",
+   "narration": "But three years later, they drew a second, completely different administrative line to match where local tribes actually lived.",
+   "shots": [
+    {
+     "cue": "administrative",
+     "type": "image",
+     "src": "images/ep20261226r1521/ababda_beduine.jpg",
+     "caption": "Ababda Beduine",
+     "sub": "1884 archive",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "tribes",
+     "type": "image",
+     "src": "images/ep20261226r1521/encampment_of_beduins.jpg",
+     "caption": "Bedouin encampment",
+     "sub": "Traditional lands",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TRAP OF THE TRIANGLE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt",
+    "Sudan"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE BORDER DISPUTE",
+   "date": "TODAY",
+   "narration": "Now look at the map closely. Egypt claims the eighteen ninety-nine straight line. Sudan claims the nineteen-and-two jagged line.",
+   "shots": [
+    {
+     "cue": "closely",
+     "type": "image",
+     "src": "images/ep20261226r1521/map_of_halaib_triangle_en.jpg",
+     "caption": "Halaib Triangle map",
+     "sub": "Disputed region",
+     "move": "left"
+    },
+    {
+     "cue": "straight",
+     "type": "image",
+     "src": "images/ep20261226r1521/cut_map_of_the_hala_ib_trian.jpg",
+     "caption": "Original 1954 map",
+     "sub": "Border details",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY NOBODY CLAIMS BIR TAWIL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HALAIB TRIANGLE",
+   "date": "TODAY",
+   "narration": "That creates a trap. If Egypt takes Bir Tawil, it gives up the much larger Halaib Triangle on the coast. So neither country wants it, leaving Bir Tawil as one of the very last unclaimed patches of land on Earth.",
+   "shots": [
+    {
+     "cue": "trap",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BIR TAWIL GAP"
+    },
+    {
+     "cue": "coast",
+     "type": "image",
+     "src": "images/ep20261226r1521/italian_somaliland_horn_of_a.jpg",
+     "caption": "Red Sea region",
+     "sub": "Coastline",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "earth",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TERRA NULLIUS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIFE IN THE DESERT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/topographic_map_of_bir_tawil.jpg",
+   "caption": "Topographic map of Bir Tawil",
+   "sub": "Desert terrain",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "It has no surface water, temperatures hit forty-five degrees Celsius, and only passing gold miners and nomads walk its dust. I'm Maya, this was Polo—would you try to claim a desert like this? Let me know in the comments, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261226r1521/satellite_image_of_bir_tawil.jpg",
+     "caption": "Remote landscape",
+     "sub": "Bir Tawil",
+     "move": "left"
+    },
+    {
+     "cue": "dust",
+     "type": "image",
+     "src": "images/ep20261226r1521/portrait_of_shaigiya_woman_b.jpg",
+     "caption": "Regional portrait",
+     "sub": "Local inhabitants",
+     "move": "out"
+    },
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt",
+      "Sudan"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUBSCRIBE FOR MORE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE KINGDOM OF ONE DAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE DESERT FLAG",
+   "date": "2014",
+   "narration": "Because Bir Tawil has no government, people love trying to claim it. In fourteen, an American dad named Jeremiah Heaton drove deep into the desert to plant a flag.",
+   "shots": [
+    {
+     "cue": "government",
+     "type": "image",
+     "src": "images/ep20261226r1521/dispertion_du_peuple_ababdeh.jpg",
+     "caption": "Remote desert land",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Bir Tawil"
+    },
+    {
+     "cue": "desert",
+     "type": "image",
+     "src": "images/ep20261226r1521/guillaume_sanson_estats_de_l.jpg",
+     "caption": "Satellite view",
+     "move": "in",
+     "sub": "Sahara"
+    },
+    {
+     "cue": "flag",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MICRONATION CLAIM"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PRINCESS OF THE SANDBOX",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/portrait_of_shaigiya_woman_b.jpg",
+   "caption": "Local portrait",
+   "sub": "Regional culture",
+   "move": "in",
+   "date": "2014",
+   "narration": "He wanted to make his young daughter a real-life princess. So he designed a custom crest and declared the territory the Kingdom of North Sudan.",
+   "shots": [
+    {
+     "cue": "princess",
+     "type": "image",
+     "src": "images/ep20261226r1521/14_ababda_6_c.jpg",
+     "caption": "Ababda territory",
+     "sub": "Border nomads",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "crest",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KINGDOM CREST"
+    },
+    {
+     "cue": "sudan",
+     "type": "image",
+     "src": "images/ep20261226r1521/relief_of_jebel_sheikh_sulei.jpg",
+     "caption": "Historical relief",
+     "sub": "Museum of Sudan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE INTERNET CROWD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/map_of_halaib_triangle_en.jpg",
+   "caption": "Halaib and Bir Tawil",
+   "sub": "Disputed borders",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "He wasn't even close to the first. Reddit users, YouTubers, and eccentric dreamers have set up virtual kingdoms there by the dozens.",
+   "shots": [
+    {
+     "cue": "first",
+     "type": "image",
+     "src": "images/ep20261226r1521/cut_map_of_the_hala_ib_trian.jpg",
+     "caption": "Original map",
+     "sub": "Cartography",
+     "move": "left"
+    },
+    {
+     "cue": "dreamers",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VIRTUAL CLAIMS"
+    },
+    {
+     "cue": "dozens",
+     "type": "image",
+     "src": "images/ep20261226r1521/map_of_north_and_west_africa.jpg",
+     "caption": "Regional mapping",
+     "sub": "North Africa",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RULE OF LAW",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/scramble_for_africa_1880_191.jpg",
+   "caption": "Scramble for Africa",
+   "sub": "Colonial legacy",
+   "move": "in",
+   "old": true,
+   "date": "TODAY",
+   "narration": "There is just one tiny catch. Planting a flag in the sand does not create a country under international law.",
+   "shots": [
+    {
+     "cue": "catch",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "INTERNATIONAL LAW"
+    },
+    {
+     "cue": "sand",
+     "type": "image",
+     "src": "images/ep20261226r1521/sudan_juba_from_air_1936.jpg",
+     "caption": "Desert sands",
+     "move": "in",
+     "sub": "Bir Tawil"
+    },
+    {
+     "cue": "law",
+     "type": "image",
+     "src": "images/ep20261226r1521/e_003261_e_maoris_in_north_a.jpg",
+     "caption": "Unclaimed terrain",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Terra Nullius"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "REAL PEOPLE, REAL GOLD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/ababda_beduine.jpg",
+   "caption": "Ababda Beduine",
+   "sub": "Archive photo",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "TODAY",
+   "narration": "While internet jokers build fake kingdoms from their laptops, real people actually brave the brutal heat to dig for gold.",
+   "shots": [
+    {
+     "cue": "laptops",
+     "type": "image",
+     "src": "images/ep20261226r1521/encampment_of_beduins.jpg",
+     "caption": "Nomadic camp",
+     "sub": "Sahara desert",
+     "move": "left"
+    },
+    {
+     "cue": "heat",
+     "type": "image",
+     "src": "images/ep20261226r1521/the_daily_mail_commercial_ma.jpg",
+     "caption": "Ababda people",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Wadi Ghamis"
+    },
+    {
+     "cue": "gold",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MINING CAMPS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ARMED NOMADS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/afrika_1880.jpg",
+   "caption": "Regional inhabitants",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Borderlands",
+   "date": "TODAY",
+   "narration": "Members of the Ababda and Bishari tribes traverse the area, alongside unregulated miners and armed operators avoiding the civil war.",
+   "shots": [
+    {
+     "cue": "traverse",
+     "type": "image",
+     "src": "images/ep20261226r1521/relief_of_jebel_sheikh_sulei.jpg",
+     "caption": "Sudan heritage",
+     "sub": "Khartoum Museum",
+     "move": "left"
+    },
+    {
+     "cue": "miners",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DESERT TRACKS"
+    },
+    {
+     "cue": "war",
+     "type": "image",
+     "src": "images/ep20261226r1521/1513_map_of_north_africa_by.jpg",
+     "caption": "Topography",
+     "move": "in",
+     "sub": "Bir Tawil"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GUARDING THE DUST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/somalia_scramble_for_africa.jpg",
+   "caption": "Bedouin heritage",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Historical archive",
+   "date": "TODAY",
+   "narration": "And local tribesmen do not take kindly to foreign internet explorers trying to claim their ancestral grazing routes.",
+   "shots": [
+    {
+     "cue": "tribesmen",
+     "type": "image",
+     "src": "images/ep20261226r1521/anachronous_latter_scramble.jpg",
+     "caption": "Desert encampment",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Bedouin life"
+    },
+    {
+     "cue": "explorers",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LOCAL RESISTANCE"
+    },
+    {
+     "cue": "routes",
+     "type": "image",
+     "src": "images/ep20261226r1521/flag_map_of_british_north_af.jpg",
+     "caption": "Nomadic tribes",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Wadi Ghamis"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY BIR TAWIL STAYS EMPTY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BIR TAWIL GAP",
+   "date": "TODAY",
+   "narration": "They are armed and ready to repel outsiders. So why does this useless, scorching scrap of land stay completely empty of official states?",
+   "shots": [
+    {
+     "cue": "outsiders",
+     "type": "image",
+     "src": "images/ep20261226r1521/map_of_africa_in_1880.jpg",
+     "caption": "Satellite view",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Bir Tawil"
+    },
+    {
+     "cue": "scorching",
+     "type": "image",
+     "src": "images/ep20261226r1521/oral_history_and_wiki_names.jpg",
+     "caption": "Topographic map",
+     "move": "in",
+     "sub": "Desert region"
+    },
+    {
+     "cue": "states",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt",
+      "Sudan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE BORDER TRAP"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL VERDICT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HALAIB COAST",
+   "date": "TODAY",
+   "narration": "Because claiming two thousand square kilometers of bare rock means losing twenty thousand square kilometers of Red Sea coastline.",
+   "shots": [
+    {
+     "cue": "rock",
+     "type": "image",
+     "src": "images/ep20261226r1521/north_africa_orthographic_pr.jpg",
+     "caption": "Halaib Triangle",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Red Sea"
+    },
+    {
+     "cue": "coastline",
+     "type": "image",
+     "src": "images/ep20261226r1521/italian_somaliland_horn_of_a.jpg",
+     "caption": "Coastline region",
+     "sub": "East Africa",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE UNWANTED EARTH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUBSCRIBE TO POLO",
+   "date": "TODAY",
+   "narration": "A bad map from eighteen ninety-nine created a permanent diplomatic stalemate. Would you trade a coast for a desert? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "stalemate",
+     "type": "image",
+     "src": "images/ep20261226r1521/dispertion_du_peuple_ababdeh.jpg",
+     "caption": "Colonial history",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Africa"
+    },
+    {
+     "cue": "desert",
+     "type": "image",
+     "src": "images/ep20261226r1521/guillaume_sanson_estats_de_l.jpg",
+     "caption": "Bir Tawil",
+     "move": "out",
+     "sub": "Sahara desert"
+    },
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt",
+      "Sudan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEW STORY EVERY DAY"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HEAT OF THE SAHARA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/sudan_juba_from_air_1936.jpg",
+   "caption": "Bir Tawil from space",
+   "move": "out",
+   "sub": "Sahara Desert",
+   "date": "TODAY",
+   "narration": "To understand why nobody claims Bir Tawil, you have to look at what it feels like to stand there. For nine months of the year, daytime temperatures soar past forty degrees Celsius. In the peak summer months of June through August, thermometers can hit forty-five degrees.",
+   "shots": [
+    {
+     "cue": "look",
+     "type": "image",
+     "src": "images/ep20261226r1521/punch_rhodes_colossus.jpg",
+     "caption": "Topographic map",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Bir Tawil"
+    },
+    {
+     "cue": "forty",
+     "type": "image",
+     "src": "images/ep20261226r1521/e_003261_e_maoris_in_north_a.jpg",
+     "caption": "Desert heat",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Bedouin lands"
+    },
+    {
+     "cue": "forty-five",
+     "type": "image",
+     "src": "images/ep20261226r1521/1794_boulton_and_anville_wal.jpg",
+     "caption": "Ababda territory",
+     "move": "out",
+     "sub": "Wadi Ghamis"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WATERLESS MOUNTAINS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/the_daily_mail_commercial_ma.jpg",
+   "caption": "Mountainous terrain",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Sudan heritage",
+   "date": "TODAY",
+   "narration": "There is no surface water anywhere in the entire two thousand square kilometers. The terrain is a brutal mix of flat gravel plains and dry riverbeds. In the north, Mount Jabal Tawil rises four hundred fifty-nine meters. In the east, Gabal Hagar El Zarqa reaches six hundred sixty-two meters.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261226r1521/afrika_1880.jpg",
+     "caption": "Elevation map",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Bir Tawil"
+    },
+    {
+     "cue": "plains",
+     "type": "image",
+     "src": "images/ep20261226r1521/1513_map_of_north_africa_by.jpg",
+     "caption": "Gravel plains",
+     "move": "out",
+     "sub": "Sahara"
+    },
+    {
+     "cue": "meters",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MOUNTAIN PEAKS"
+    },
+    {
+     "cue": "six",
+     "type": "image",
+     "src": "images/ep20261226r1521/somalia_scramble_for_africa.jpg",
+     "caption": "Aerial perspective",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Regional view"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GOLDEN RUSH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1521/anachronous_latter_scramble.jpg",
+   "caption": "Ababda nomads",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Archive photo",
+   "date": "TODAY",
+   "narration": "Yet despite the lethal heat and complete lack of water, people still risk their lives crossing it. Unregulated mining camps have popped up across the territory. Prospectors scour the dry earth for gold deposits, hoping to strike it rich in the lawless vacuum between two nations.",
+   "shots": [
+    {
+     "cue": "heat",
+     "type": "image",
+     "src": "images/ep20261226r1521/flag_map_of_british_north_af.jpg",
+     "caption": "Local portrait",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Regional culture"
+    },
+    {
+     "cue": "camps",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GOLD MINING CAMPS"
+    },
+    {
+     "cue": "prospectors",
+     "type": "image",
+     "src": "images/ep20261226r1521/map_of_africa_in_1880.jpg",
+     "caption": "Desert camp",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Nomadic life"
+    },
+    {
+     "cue": "vacuum",
+     "type": "image",
+     "src": "images/ep20261226r1521/oral_history_and_wiki_names.jpg",
+     "caption": "Unclaimed terrain",
+     "move": "out",
+     "sub": "Terra Nullius"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SHADOWS OF WAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BORDER VACUUM",
+   "date": "TODAY",
+   "narration": "The isolation also attracts darker elements. Reports indicate that smugglers and mercenaries linked to the ongoing Sudanese civil war operate within the territory. Because no government patrols the border zone, it serves as a quiet corridor away from official eyes.",
+   "shots": [
+    {
+     "cue": "that",
+     "type": "image",
+     "src": "images/ep20261226r1521/north_africa_orthographic_pr.jpg",
+     "caption": "Remote landscape",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Bir Tawil"
+    },
+    {
+     "cue": "patrols",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NO MAN'S LAND"
+    },
+    {
+     "cue": "eyes",
+     "type": "image",
+     "src": "images/ep20261226r1521/cut_map_of_the_hala_ib_trian.jpg",
+     "caption": "Topography",
+     "move": "left",
+     "sub": "Bir Tawil"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ULTIMATE TRADE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HALAIB TRIANGLE",
+   "date": "TODAY",
+   "narration": "So why won't Egypt or Sudan just annex this extra slice of desert and end the dispute? Because the twenty thousand square kilometers of the Halaib Triangle on the Red Sea coast is worth infinitely more than a dry, empty sandbox. Accepting Bir Tawil means losing Halaib.",
+   "shots": [
+    {
+     "cue": "annex",
+     "type": "image",
+     "src": "images/ep20261226r1521/14_ababda_6_c.jpg",
+     "caption": "Halaib coastline",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Red Sea"
+    },
+    {
+     "cue": "coast",
+     "type": "image",
+     "src": "images/ep20261226r1521/map_of_halaib_triangle_en.jpg",
+     "caption": "Coastal region",
+     "move": "left",
+     "sub": "East Africa"
+    },
+    {
+     "cue": "sandbox",
+     "type": "image",
+     "src": "images/ep20261226r1521/ababda_beduine.jpg",
+     "caption": "Bir Tawil from space",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Sahara"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL ANSWER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt",
+    "Sudan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUBSCRIBE TO POLO",
+   "date": "TODAY",
+   "narration": "A careless colonial pen stroke in eighteen ninety-nine created a permanent cartographic puzzle that persists today. Would you trade a coastal paradise for a scorching desert? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "colonial",
+     "type": "image",
+     "src": "images/ep20261226r1521/topographic_map_of_bir_tawil.jpg",
+     "caption": "Historic map",
+     "move": "left",
+     "sub": "Cartography"
+    },
+    {
+     "cue": "puzzle",
+     "type": "image",
+     "src": "images/ep20261226r1521/dispertion_du_peuple_ababdeh.jpg",
+     "caption": "Scramble for Africa",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Colonial legacy"
+    },
+    {
+     "cue": "desert",
+     "type": "image",
+     "src": "images/ep20261226r1521/satellite_image_of_bir_tawil.jpg",
+     "caption": "Bir Tawil map",
+     "move": "left",
+     "sub": "Terra Nullius"
+    },
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEW STORY EVERY DAY"
+    }
+   ]
+  }
+ ]
+}

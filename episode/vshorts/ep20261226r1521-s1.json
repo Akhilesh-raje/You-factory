@@ -1,0 +1,75 @@
+{
+ "title": "FACT 1 / FROM THE VIDEO",
+ "shortTitle": [
+  "FACT 1",
+  "FROM THE VIDEO"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "There is a patch of land the size of a small country in the Sahara that literally nobody wants. I'm Maya, welcome to Polo—and this cartographic weirdness genuinely broke my brain.",
+   "type": "photo",
+   "src": "images/ep20261226r1521/guillaume_sanson_estats_de_l.jpg",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt",
+    "Sudan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "THE BORDER DISPUTE",
+   "narration": "Now look at the map closely. Egypt claims the eighteen ninety-nine straight line. Sudan claims the nineteen-and-two jagged line.",
+   "shots": [],
+   "bg": "images/ep20261226r1521/1513_map_of_north_africa_by.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1521/portrait_of_shaigiya_woman_b.jpg",
+   "caption": "Local portrait",
+   "sub": "Regional culture",
+   "move": "out",
+   "narration": "He wanted to make his young daughter a real-life princess. So he designed a custom crest and declared the territory the Kingdom of North Sudan.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1521/cut_map_of_the_hala_ib_trian.jpg",
+   "caption": "Regional inhabitants",
+   "sub": "Borderlands",
+   "move": "right",
+   "narration": "Members of the Ababda and Bishari tribes traverse the area, alongside unregulated miners and armed operators avoiding the civil war.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SUBSCRIBE TO POLO",
+   "narration": "A bad map from eighteen ninety-nine created a permanent diplomatic stalemate. Would you trade a coast for a desert? Subscribe to Polo for a new story every day.",
+   "shots": [],
+   "bg": "images/ep20261226r1521/map_of_north_and_west_africa.jpg"
+  }
+ ]
+}
