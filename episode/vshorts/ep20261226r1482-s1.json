@@ -1,0 +1,58 @@
+{
+ "title": "20 AIRPLANES / BURNED IN 40 DAYS",
+ "shortTitle": [
+  "20 AIRPLANES",
+  "BURNED IN 40 DAYS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1482/ts_inj_airbus_a320_of_libyan.jpg",
+   "caption": "Passenger jets in Tripoli",
+   "sub": "Pre-2014 fleet",
+   "move": "in",
+   "narration": "Twenty commercial passenger airliners were incinerated on a single runway during the 2014 Battle of Tripoli Airport.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "90%",
+   "label": "airport destroyed",
+   "narration": "Forty straight days of heavy rocket and artillery shelling destroyed ninety percent of the entire airport's facilities.",
+   "shots": [],
+   "bg": "images/ep20261226r1482/1513_map_of_north_africa_by.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Libya"
+   ],
+   "highlight": [
+    "Libya"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "FLIGHTS MOVED TO MITIGA",
+   "narration": "All international flights were instantly forced onto a seaside military base for over a decade.",
+   "shots": [],
+   "bg": "images/ep20261226r1482/1794_boulton_and_anville_wal.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1482/tripoli_airport.jpg",
+   "caption": "Full story on Polo",
+   "sub": "Tripoli Airport",
+   "move": "right",
+   "narration": "Discover how this capital hub finally reopened twelve years later on Polo.",
+   "shots": []
+  }
+ ]
+}

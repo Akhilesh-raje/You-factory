@@ -1,0 +1,912 @@
+{
+ "title": "Why Did This Capital AIRPORT Vanish for 12 Years?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/tripoli_airport.jpg",
+   "caption": "Tripoli International terminal",
+   "sub": "2009",
+   "move": "in",
+   "date": "JULY 2014",
+   "narration": "In July 2014, twenty commercial passenger airliners were blown to pieces on a single tarmac in North Africa. I'm Maya, welcome to Polo—and this story honestly stunned me. Within forty days of relentless fighting, at least ninety percent of Tripoli International Airport lay in smoking ruins.",
+   "shots": [
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261226r1482/ts_inj_airbus_a320_of_libyan.jpg",
+     "caption": "Libyan Airlines Airbus A320",
+     "sub": "Tripoli Airport",
+     "move": "left"
+    },
+    {
+     "cue": "ninety",
+     "type": "map",
+     "focus": [
+      "Libya",
+      "Tunisia",
+      "Algeria",
+      "Chad",
+      "Niger",
+      "Egypt"
+     ],
+     "highlight": [
+      "Libya"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LIBYA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/libyan_crj_900_5a_lad_387388.jpg",
+   "caption": "Libyan Arab Airlines CRJ900",
+   "sub": "Commercial service",
+   "move": "right",
+   "old": true,
+   "date": "JULY 2014",
+   "narration": "Tripoli International sits in Qasr bin Ghashir, about twenty-four kilometres south of central Tripoli. For years, it served as the thriving home base for carriers like Libyan Airlines, Afriqiyah Airways, and Buraq Air. But on July 14, 2014, rival militia brigades turned the civilian gateway into a slaughterhouse.",
+   "shots": [
+    {
+     "cue": "thriving",
+     "type": "map",
+     "focus": [
+      "Libya",
+      "Tunisia"
+     ],
+     "highlight": [
+      "Libya"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "QASR BIN GHASHIR"
+    },
+    {
+     "cue": "slaughterhouse",
+     "type": "image",
+     "src": "images/ep20261226r1482/tripoli_control_tower_panora.jpg",
+     "caption": "Airport control tower",
+     "sub": "Tripoli",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/tripoli_international.jpg",
+   "caption": "Tripoli International site",
+   "sub": "Tripoli",
+   "move": "out",
+   "date": "JULY 2014",
+   "narration": "Militias from Misrata assaulted the airport, battling the Zintan forces who had occupied the grounds since 2011. Heavy artillery and rocket fire pounded the terminals and aprons. By August 23, the Zintan fighters finally withdrew, leaving behind a field of charred metal and crushed concrete.",
+   "shots": [
+    {
+     "cue": "artillery",
+     "type": "info",
+     "kind": "bars",
+     "title": "Airport Destruction 2014",
+     "sub": "Estimated loss, August 2014",
+     "items": [
+      {
+       "label": "Facilities Destroyed",
+       "value": 90.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Airplanes Destroyed",
+       "value": 20.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "charred",
+     "type": "image",
+     "src": "images/ep20261226r1482/x.jpg",
+     "caption": "Runway grounds under construction",
+     "sub": "Tripoli runway view",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Libya",
+    "Tunisia",
+    "Malta",
+    "Italy"
+   ],
+   "highlight": [
+    "Libya"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FLIGHTS DIVERTED TO MITIGA",
+   "date": "JULY 2014",
+   "narration": "All scheduled commercial flights into the capital vanished instantly. Airlines relocated everything to Mitiga, an operational military base closer to the coast. The main passenger terminal was so utterly wrecked that satellite cameras showed empty passenger jetways hovering over absolute dust. But this was not the first time these runways survived total obliteration.",
+   "shots": [
+    {
+     "cue": "jetways",
+     "type": "image",
+     "src": "images/ep20261226r1482/airbus_a320_212_ts_inn_libya.jpg",
+     "caption": "Airbus A320 leased operations",
+     "sub": "Flight from Tripoli",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "survived",
+     "type": "image",
+     "src": "images/ep20261226r1482/1794_boulton_and_anville_wal.jpg",
+     "caption": "North Africa regional chart",
+     "sub": "Historical map",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CASTEL BENITO TO MODERN GATEWAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy",
+    "Libya",
+    "Tunisia",
+    "Malta"
+   ],
+   "highlight": [
+    "Italy",
+    "Libya"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CASTEL BENITO AIRFIELD",
+   "date": "1934 TO 1978",
+   "narration": "To understand why this specific patch of desert mattered so much, we have to look nearly a century back. In 1934, Italian forces built an airfield here called Tripoli-Castel Benito. Four years later, Italian governor Italo Balbo expanded it for civilian travel, launching pioneering routes to Rome, Tunis, and Malta.",
+   "shots": [
+    {
+     "cue": "civilian",
+     "type": "image",
+     "src": "images/ep20261226r1482/1513_map_of_north_africa_by.jpg",
+     "caption": "Early Mediterranean chart",
+     "sub": "1513 North Africa",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy",
+    "Libya",
+    "Egypt",
+    "Ethiopia",
+    "Somalia"
+   ],
+   "highlight": [
+    "Libya",
+    "Italy"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "1939 INTERCONTINENTAL ROUTE",
+   "date": "1934 TO 1978",
+   "narration": "By 1939, it handled one of the globe's earliest intercontinental flights, linking Rome to Ethiopia and Somalia. But World War Two turned the hub into a prime Allied bombing target. When the British Eighth Army captured the airfield in January 1943, Allied raids had already reduced the base to rubble.",
+   "shots": [
+    {
+     "cue": "british",
+     "type": "image",
+     "src": "images/ep20261226r1482/e_003261_e_maoris_in_north_a.jpg",
+     "caption": "Allied personnel in North Africa",
+     "sub": "Eighth Army era",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "rubble",
+     "type": "image",
+     "src": "images/ep20261226r1482/n90703_dc_6_lavco_libyan_avn.jpg",
+     "caption": "Early aircraft at Tripoli",
+     "sub": "Post-war tarmac",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/i_atim_f_27_200_kla_ati_seb.jpg",
+   "caption": "Kingdom of Libya Airlines service",
+   "sub": "Tripoli",
+   "move": "out",
+   "date": "1934 TO 1978",
+   "narration": "British Royal Engineers stepped in fast, building three crushed-stone runways over bitumen and sand. Just three days after capture, a civilian BOAC Lockheed 14 touched down on the newly leveled strip. In 1951, the newly independent nation renamed the base Idris the First, after Libya's monarch.",
+   "shots": [
+    {
+     "cue": "lockheed",
+     "type": "image",
+     "src": "images/ep20261226r1482/su_alc_dh104_comet_4c_united.jpg",
+     "caption": "Early regional commercial liner",
+     "sub": "North African skies",
+     "move": "right"
+    },
+    {
+     "cue": "monarch",
+     "type": "image",
+     "src": "images/ep20261226r1482/libyan_flag_construction_min.jpg",
+     "caption": "Kingdom of Libya booklet",
+     "sub": "Pre-1969 administration",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/5a_dae_sud_aviacion_se210_ca.jpg",
+   "caption": "Charter aircraft at Tripoli",
+   "sub": "1969 operations",
+   "move": "left",
+   "date": "1934 TO 1978",
+   "narration": "Yet maintaining runways in torrential seasonal rain proved maddening. Water pooled constantly, breaking apart asphalt and forcing crews to abandon whole taxiways. In 1966, planners finally began laying down a massive three-thousand-six-hundred-metre runway to support heavy modern aircraft—though a revolution in 1969 abruptly stalled the work.",
+   "shots": [
+    {
+     "cue": "runway",
+     "type": "info",
+     "kind": "compare",
+     "title": "East-West Runway Length",
+     "items": [
+      {
+       "label": "1943 Runway",
+       "value": "1,509 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "1969 Runway",
+       "value": "3,600 m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "stalled",
+     "type": "image",
+     "src": "images/ep20261226r1482/libyan_arab_airlines_boeing.jpg",
+     "caption": "Libyan Arab Airlines operations",
+     "sub": "1980s era",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/tripoli_airport.jpg",
+   "caption": "Main terminal opened in 1978",
+   "sub": "Tripoli International",
+   "move": "in",
+   "date": "1934 TO 1978",
+   "narration": "Renamed simply Tripoli International, the airport opened a sleek, five-story passenger terminal on July 28, 1978. It spanned thirty-three thousand square metres, complete with duty-free stores, prayer rooms, and a fourth-floor restaurant. It could handle three million passengers every year. But three decades later, Libya decided three million wasn't nearly enough.",
+   "shots": [
+    {
+     "cue": "thirty-three",
+     "type": "image",
+     "src": "images/ep20261226r1482/ts_inb_a320_214_nouvelair_tu.jpg",
+     "caption": "European flight from Tripoli",
+     "sub": "Commercial service",
+     "move": "left"
+    },
+    {
+     "cue": "enough",
+     "type": "image",
+     "src": "images/ep20261226r1482/tripoli_international_airpor.jpg",
+     "caption": "Mega terminal expansion",
+     "sub": "Under construction",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TWO-BILLION-DOLLAR DREAM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/aviacionavion.jpg",
+   "caption": "New passenger terminal work",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Construction site",
+   "date": "2007 TO 2011",
+   "narration": "In September 2007, authorities unveiled a staggering two-point-one billion dollar mega-project. They brought in an international consortium of construction giants from Brazil, Turkey, Greece, and France. The plan? Construct two colossal new terminals framing the old building, designed to handle twenty million passengers annually and park one hundred airliners at once.",
+   "shots": [
+    {
+     "cue": "consortium",
+     "type": "info",
+     "kind": "compare",
+     "title": "Annual Passenger Capacity",
+     "items": [
+      {
+       "label": "1978 Terminal",
+       "value": "3M",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "2007 Planned",
+       "value": "20M",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "airliners",
+     "type": "image",
+     "src": "images/ep20261226r1482/expo_2010_libya_pavilion.jpg",
+     "caption": "Libyan development display",
+     "sub": "Expo 2010",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/x.jpg",
+   "caption": "Unfinished terminal structures",
+   "sub": "Tripoli",
+   "move": "out",
+   "date": "2007 TO 2011",
+   "narration": "Officials labeled it a fast-track project, meaning contractors began pouring foundation concrete before engineers had even finished developing the full blueprints. Predictably, costs spiraled, triggering angry renegotiations. Then came March 2011—and the United Nations Security Council enforced a total no-fly zone across the country.",
+   "shots": [
+    {
+     "cue": "blueprints",
+     "type": "map",
+     "focus": [
+      "Libya",
+      "Tunisia",
+      "Egypt",
+      "Chad",
+      "Niger"
+     ],
+     "highlight": [
+      "Libya"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "2011 NO-FLY ZONE"
+    },
+    {
+     "cue": "enforced",
+     "type": "image",
+     "src": "images/ep20261226r1482/roman_artifacts_in_tripoli_m.jpg",
+     "caption": "Tripoli cultural heritage",
+     "sub": "Tripoli Museum",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Libya",
+    "Tunisia"
+   ],
+   "highlight": [
+    "Libya"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BRIGADE ADVANCE",
+   "date": "2007 TO 2011",
+   "narration": "Foreign contractors fled the country as fighting intensified. On August 21, 2011, the Zintan Brigade swept into Qasr bin Ghashir and seized the complex. Though commercial flights limped back online that October, the grand expansion project remained frozen in place. And worse, the airport now had an enormous bullseye on its back.",
+   "shots": [
+    {
+     "cue": "seized",
+     "type": "image",
+     "src": "images/ep20261226r1482/ts_inj_airbus_a320_of_libyan.jpg",
+     "caption": "Grounded commercial fleet",
+     "sub": "Tripoli International",
+     "move": "out"
+    },
+    {
+     "cue": "bullseye",
+     "type": "image",
+     "src": "images/ep20261226r1482/artifact_at_tripoli_museum.jpg",
+     "caption": "Tripoli historical archives",
+     "sub": "Tripoli",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FRONT LINE IN THE SAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/tripoli_control_tower_panora.jpg",
+   "caption": "Battered control tower",
+   "sub": "Tripoli International",
+   "move": "in",
+   "date": "2017 TO 2020",
+   "narration": "After the catastrophic 2014 shelling demolished the main building, you'd think combatants would leave the wreckage alone. Not even close. In February 2017, authorities managed to reopen the smaller VIP terminal, which had escaped the worst shelling. But full civilian operations remained completely impossible.",
+   "shots": [
+    {
+     "cue": "shelling",
+     "type": "image",
+     "src": "images/ep20261226r1482/libya_sire_2017.jpg",
+     "caption": "Pre-war terminal building",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Tripoli"
+    },
+    {
+     "cue": "civilian",
+     "type": "map",
+     "focus": [
+      "Libya",
+      "Tunisia",
+      "Algeria"
+     ],
+     "highlight": [
+      "Libya"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VIP TERMINAL USE ONLY"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Libya"
+   ],
+   "highlight": [
+    "Libya"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SOUTHERN TRIPOLI FRONT",
+   "date": "2017 TO 2020",
+   "narration": "The reason comes down to pure geography. Tripoli International sits right at the southern gateway of the metropolitan zone. Anyone trying to besiege or capture Tripoli naturally aims for Qasr bin Ghashir. And in April 2019, General Khalifa Haftar's Libyan National Army launched an assault that seized the airfield once again.",
+   "shots": [
+    {
+     "cue": "geography",
+     "type": "image",
+     "src": "images/ep20261226r1482/north_africa_orthographic_pr.jpg",
+     "caption": "North African coastline",
+     "sub": "Regional terrain",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "assault",
+     "type": "image",
+     "src": "images/ep20261226r1482/tripoli_international.jpg",
+     "caption": "Airport boundary perimeter",
+     "sub": "Qasr bin Ghashir",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/flag_of_the_rapid_support_fo.jpg",
+   "caption": "Damaged runway grounds",
+   "move": "in",
+   "sub": "Tripoli",
+   "date": "2017 TO 2020",
+   "narration": "For over an entire year, terminal skeletons served as military staging grounds. The open airfield was subjected to constant retaliatory bombings from opposing forces defending the capital. The runway wasn't an airport anymore; it was an active kill zone. But in June 2020, the tide abruptly turned.",
+   "shots": [
+    {
+     "cue": "bombings",
+     "type": "image",
+     "src": "images/ep20261226r1482/libya_sire_2017.jpg",
+     "caption": "Field site operations",
+     "sub": "Libya",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "turned",
+     "type": "map",
+     "focus": [
+      "Libya",
+      "Tunisia",
+      "Malta"
+     ],
+     "highlight": [
+      "Libya"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JUNE 2020 GNA OFFENSIVE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Libya"
+   ],
+   "highlight": [
+    "Libya"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TRIPOLI RECONNECTED",
+   "date": "2017 TO 2020",
+   "narration": "Forces aligned with the Government of National Accord recaptured Qasr bin Ghashir and the airport grounds, breaking the southern siege of Tripoli. Securing the airfield proved to the world that the capital was back under unified metropolitan control. Now, the government faced a monumental question: can you rebuild an airport that is ninety percent dust?",
+   "shots": [
+    {
+     "cue": "accord",
+     "type": "image",
+     "src": "images/ep20261226r1482/flag_of_the_rapid_support_fo.jpg",
+     "caption": "Regional armed faction symbol",
+     "sub": "North African conflict",
+     "move": "out"
+    },
+    {
+     "cue": "dust",
+     "type": "image",
+     "src": "images/ep20261226r1482/tripoli_international_airpor.jpg",
+     "caption": "Destroyed terminal sector",
+     "sub": "Reconstruction survey",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CLEARANCE, CONTRACTS, AND CHAOS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/or_tambo_international_airpo.jpg",
+   "caption": "Site engineering inspection",
+   "move": "in",
+   "sub": "Clearance operations",
+   "date": "2020 TO 2024",
+   "narration": "Starting over meant facing lethal obstacles beneath the soil. In May 2021, the Airports Authority announced that construction couldn't begin until military engineers swept every square metre for unexploded bombs and ordnance. Before pouring fresh concrete, teams had to ensure workers wouldn't trigger buried warheads.",
+   "shots": [
+    {
+     "cue": "engineers",
+     "type": "image",
+     "src": "images/ep20261226r1482/ancient_north_african_iberom.jpg",
+     "caption": "Regional terrain survey",
+     "sub": "Site groundwork",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "buried",
+     "type": "map",
+     "focus": [
+      "Libya"
+     ],
+     "highlight": [
+      "Libya"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MINE CLEARANCE ZONE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy",
+    "Libya",
+    "Malta"
+   ],
+   "highlight": [
+    "Italy",
+    "Libya"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ROME-TRIPOLI CONTRACT",
+   "date": "2020 TO 2024",
+   "narration": "Once the ground was cleared, diplomacy kicked into gear. In April 2022, Transport Minister Mohamed al-Shahoubi met with Italian officials to revive stalled contracts. By February 2023, an Italian consortium called Aeneas was awarded a seventy-eight million euro deal to build two brand-new terminals.",
+   "shots": [
+    {
+     "cue": "aeneas",
+     "type": "info",
+     "kind": "compare",
+     "title": "Terminal Construction Value",
+     "items": [
+      {
+       "label": "Aeneas Deal",
+       "value": "~€78M",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Metal Framing",
+       "value": "~€894K",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "terminals",
+     "type": "image",
+     "src": "images/ep20261226r1482/ancient_africa_or_libya_part.jpg",
+     "caption": "Terminal structural work",
+     "move": "in",
+     "sub": "Construction site"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/north_african_thekla_s_lark.jpg",
+   "caption": "Framing and runway tarmac",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Tripoli",
+   "date": "2020 TO 2024",
+   "narration": "The complex was designed to cover thirty thousand square metres, handling around six million travelers a year. Work was projected to finish in ten to fifteen months. But by mid-2024, serious payment disputes, missing financing, and severe delays paralyzed the project once more.",
+   "shots": [
+    {
+     "cue": "handling",
+     "type": "image",
+     "src": "images/ep20261226r1482/or_tambo_international_airpo.jpg",
+     "caption": "Modern international gateway",
+     "sub": "Hub comparison",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "paralyzed",
+     "type": "image",
+     "src": "images/ep20261226r1482/aviacionavion.jpg",
+     "caption": "Stalled reconstruction site",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Tripoli"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Framing Progress Nov 2024",
+   "sub": "Terminal metal structure",
+   "items": [
+    {
+     "label": "Completed Framing",
+     "value": 73.5,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Remaining Structure",
+     "value": 26.5,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2020 TO 2024",
+   "narration": "In August 2024, Libyan authorities revoked the Italian contract entirely. The consortium's president pointed to irregular payments and blocked funding, while the transport ministry cited unmet obligations. Even with the metal framing over seventy-three percent finished, the airport was suddenly left without a primary contractor.",
+   "shots": [
+    {
+     "cue": "irregular",
+     "type": "image",
+     "src": "images/ep20261226r1482/libyan_crj_900_5a_lad_387388.jpg",
+     "caption": "Perimeter fencing and works",
+     "move": "out",
+     "sub": "Tripoli International"
+    },
+    {
+     "cue": "contractor",
+     "type": "image",
+     "src": "images/ep20261226r1482/airbus_a320_212_ts_inn_libya.jpg",
+     "caption": "Commercial aviation signage",
+     "move": "out",
+     "sub": "Aviation reference"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RETURN OF THE CAPITAL GATEWAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/ts_inb_a320_214_nouvelair_tu.jpg",
+   "caption": "Fresh asphalt runway surface",
+   "move": "out",
+   "sub": "2025 resurfacing",
+   "date": "2025 TO 2026",
+   "narration": "Refusing to let the project die, Libya's Airports Authority brought in the OZMEN Group in July 2025 to cross the finish line. That September, crews laid down the runway's first fresh asphalt layer. Spanish firm ULMA Handling Systems moved in to install fifty-four check-in counters and modern baggage carousels.",
+   "shots": [
+    {
+     "cue": "ozmen",
+     "type": "map",
+     "focus": [
+      "Libya",
+      "Tunisia",
+      "Algeria",
+      "Egypt"
+     ],
+     "highlight": [
+      "Libya"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FINAL REBUILD PHASE"
+    },
+    {
+     "cue": "fifty-four",
+     "type": "image",
+     "src": "images/ep20261226r1482/i_atim_f_27_200_kla_ati_seb.jpg",
+     "caption": "Passenger operations aircraft",
+     "move": "out",
+     "sub": "Commercial fleet"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Libya",
+    "Egypt",
+    "Sudan",
+    "Chad"
+   ],
+   "highlight": [
+    "Libya"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "AIR TRAFFIC MANAGEMENT LINK",
+   "date": "2025 TO 2026",
+   "narration": "The new terminal design spans twenty-four thousand one hundred square metres, boasting seven international boarding gates and one domestic gate. In September 2026, Transport Minister al-Shahoubi inaugurated a brand-new Air Traffic Management Centre, establishing live communication with flights near Kufra and the Egyptian border.",
+   "shots": [
+    {
+     "cue": "twenty-four",
+     "type": "info",
+     "kind": "compare",
+     "title": "Terminal Floor Area",
+     "items": [
+      {
+       "label": "1978 Terminal",
+       "value": "33,000 m²",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "2026 Terminal",
+       "value": "24,100 m²",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "communication",
+     "type": "image",
+     "src": "images/ep20261226r1482/north_african_thekla_s_lark.jpg",
+     "caption": "Libyan desert borderlands",
+     "sub": "Interior airspace",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/su_alc_dh104_comet_4c_united.jpg",
+   "caption": "Operational tower communications",
+   "move": "out",
+   "sub": "December 2026",
+   "date": "2025 TO 2026",
+   "narration": "Then, a massive breakthrough: on October 23, 2026, the International Civil Aviation Organization formally lifted airspace restrictions on Tripoli International that had been locked down since 2015. On December 7, technicians calibrated the Instrument Landing System from the air, completing safety checks in just two days.",
+   "shots": [
+    {
+     "cue": "airspace",
+     "type": "map",
+     "focus": [
+      "Libya",
+      "Tunisia",
+      "Italy",
+      "Malta",
+      "Egypt"
+     ],
+     "highlight": [
+      "Libya"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ICAO RESTRICTIONS LIFTED"
+    },
+    {
+     "cue": "instrument",
+     "type": "image",
+     "src": "images/ep20261226r1482/n90703_dc_6_lavco_libyan_avn.jpg",
+     "caption": "Commercial airliner calibration",
+     "move": "out",
+     "sub": "Aviation readiness"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1482/5a_dae_sud_aviacion_se210_ca.jpg",
+   "caption": "Commercial flights resume",
+   "move": "out",
+   "sub": "December 2026 reopening",
+   "date": "2025 TO 2026",
+   "narration": "Finally, on December 26, 2026, commercial passenger flights touched down here for the first time in twelve years. From Italian colonial dirt strip to frontline warzone, Tripoli International survived fire, siege, and total demolition to open its doors again. Which shuttered airport anywhere in the world should we explore next? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "colonial",
+     "type": "image",
+     "src": "images/ep20261226r1482/libyan_arab_airlines_boeing.jpg",
+     "caption": "Tripoli gateway restored",
+     "move": "out",
+     "sub": "Capital airport"
+    },
+    {
+     "cue": "explore",
+     "type": "map",
+     "focus": [
+      "Libya",
+      "Tunisia",
+      "Italy",
+      "Egypt"
+     ],
+     "highlight": [
+      "Libya"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO: TRIPOLI MAP"
+    }
+   ]
+  }
+ ]
+}

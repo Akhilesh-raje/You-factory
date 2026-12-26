@@ -1,0 +1,58 @@
+{
+ "title": "A GHOST TERMINAL / REOPENED IN 2026",
+ "shortTitle": [
+  "A GHOST TERMINAL",
+  "REOPENED IN 2026"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1482/ts_inb_a320_214_nouvelair_tu.jpg",
+   "caption": "Commercial flights resume",
+   "sub": "December 26, 2026",
+   "move": "in",
+   "narration": "On December 26, 2026, commercial passenger jets touched down at Tripoli International Airport for the first time since 2014.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "24,100 m²",
+   "label": "new terminal area",
+   "narration": "After being turned into rubble, the brand-new terminal opened with twenty-four thousand square metres and eight boarding gates.",
+   "shots": [],
+   "bg": "images/ep20261226r1482/1513_map_of_north_africa_by.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Libya"
+   ],
+   "highlight": [
+    "Libya"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "AIRSPACE RESTRICTIONS LIFTED",
+   "narration": "International flight restrictions lasting eleven years were officially lifted just two months before opening day.",
+   "shots": [],
+   "bg": "images/ep20261226r1482/1794_boulton_and_anville_wal.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1482/tripoli_control_tower_panora.jpg",
+   "caption": "Watch full video on Polo",
+   "sub": "Tripoli",
+   "move": "right",
+   "narration": "See the whole incredible resurrection on Polo.",
+   "shots": []
+  }
+ ]
+}

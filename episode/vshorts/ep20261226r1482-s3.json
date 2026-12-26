@@ -1,0 +1,50 @@
+{
+ "title": "CLEANING BOMBS / UNDER THE TERMINAL",
+ "shortTitle": [
+  "CLEANING BOMBS",
+  "UNDER THE TERMINAL"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1482/libya_sire_2017.jpg",
+   "caption": "Field engineering teams",
+   "sub": "Munitions survey",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Contractors trying to rebuild Tripoli International Airport could not pour a single inch of concrete until military bomb squads swept the dirt.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Swept for unexploded ordnance in 2021",
+   "narration": "Years of front-line artillery barrages left unexploded munitions buried right under the passenger terminal foundations.",
+   "shots": [],
+   "bg": "images/ep20261226r1482/1513_map_of_north_africa_by.jpg"
+  },
+  {
+   "type": "stat",
+   "value": "12 Years",
+   "label": "abandoned",
+   "narration": "Between bomb disposal and cancelled seventy-eight-million-euro contracts, rebuilding took twelve long years.",
+   "shots": [],
+   "bg": "images/ep20261226r1482/1794_boulton_and_anville_wal.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1482/x.jpg",
+   "caption": "Full breakdown on Polo",
+   "sub": "Runway rebuild",
+   "move": "right",
+   "narration": "Explore how the capital airport was finally saved on Polo.",
+   "shots": []
+  }
+ ]
+}
