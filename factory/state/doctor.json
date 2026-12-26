@@ -1,13 +1,5 @@
 [
  {
-  "run": "51705640458",
-  "date": "2026-12-25 02:18",
-  "step": "6 Upload to YouTube",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue"
- },
- {
   "run": "51690610994",
   "date": "2026-12-25 02:21",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The image search service was temporarily overloaded, causing the script to retry multiple times until it exhausted the daily free limits for all available AI models.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51995562330",
+  "date": "2026-12-26 19:56",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "Wikimedia Commons encountered temporary CirrusSearch rate-limiting/busy errors, and the downstream free LLMs returned sporadic invalid JSON payloads during multiple retry attempts.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
