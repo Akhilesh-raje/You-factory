@@ -1,13 +1,5 @@
 [
  {
-  "run": "51680584018",
-  "date": "2026-12-24 23:01",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51681845665",
   "date": "2026-12-24 23:10",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube channel has reached its daily limit for the number of videos that can be uploaded. This is a restriction imposed by YouTube on the account for the current 24-hour period.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51983274638",
+  "date": "2026-12-26 17:47",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The Google Drive upload and prune step experienced a temporary network or API timeout while archiving the video files.",
+  "action": "re-ran the factory once"
  }
 ]
