@@ -1,13 +1,5 @@
 [
  {
-  "run": "51679143045",
-  "date": "2026-12-24 22:52",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51680584018",
   "date": "2026-12-24 23:01",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "quota",
   "summary": "The YouTube API daily upload quota (10,000 units) has likely been exhausted. Each video upload costs 1,600 units, and the high volume of manifest files for 2026-12-26 suggests the limit was reached after approximately 6 uploads.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51968765983",
+  "date": "2026-12-26 15:48",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube channel has reached its daily limit for the number of videos that can be uploaded. This is a restriction imposed by YouTube on the account for the current 24-hour period.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
