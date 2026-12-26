@@ -1,0 +1,52 @@
+{
+ "title": "POPCORN SCENT / WHY BEARCATS SMELL",
+ "shortTitle": [
+  "POPCORN SCENT",
+  "WHY BEARCATS SMELL"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1500/binturong_01.jpg",
+   "caption": "Popcorn-scented bearcat",
+   "sub": "Wildlife park",
+   "move": "in",
+   "old": true,
+   "narration": "The binturong smells exactly like fresh movie theater popcorn because its urine contains the exact same chemical compound created when corn pops at high temperatures.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Malaysia",
+    "Thailand"
+   ],
+   "highlight": [
+    "Malaysia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SOUTHEAST ASIA",
+   "narration": "The volatile compound is 2-acetyl-1-pyrroline in the urine, which is also produced in the Maillard reaction at high temperatures. The animal manufactures it naturally in its body without any heat whatsoever.",
+   "shots": [],
+   "bg": "images/ep20261226r1500/binturong_ubon_zoo.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1500/binturong_arctictis_binturon.jpg",
+   "caption": "Marking territory",
+   "sub": "Pakke Reserve",
+   "move": "out",
+   "narration": "It mixes this popcorn-scented urine with sticky oils from its scent glands, dragging its tail over branches to leave a lasting territorial marker in the high rainforest canopy.",
+   "shots": []
+  }
+ ]
+}

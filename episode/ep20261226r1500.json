@@ -1,0 +1,885 @@
+{
+ "title": "Why Does This BEARCAT Smell Like Fresh Popcorn?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/binturong_01.jpg",
+   "caption": "Binturong in the trees",
+   "sub": "Southeast Asia",
+   "move": "in",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "Walk through a dense rainforest in Southeast Asia, and you might catch the unmistakable scent of hot, freshly buttered movie theater popcorn. But there are no concession stands for miles. I'm Maya, welcome to Polo — and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "rainforest",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Thailand",
+      "Indonesia"
+     ],
+     "highlight": [
+      "Malaysia",
+      "Thailand",
+      "Indonesia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTHEAST ASIA"
+    },
+    {
+     "cue": "popcorn",
+     "type": "image",
+     "src": "images/ep20261226r1500/binturong_ubon_zoo.jpg",
+     "caption": "The mysterious bearcat",
+     "sub": "Zoo habitat",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/binturong_arctictis_binturon.jpg",
+   "caption": "Binturong on branch",
+   "sub": "Pakke Tiger Reserve",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "The source isn't a snack. It's an animal. Meet the binturong, often called the bearcat. It lives high up in the leafy canopy, carrying an aroma that completely defies biology.",
+   "shots": [
+    {
+     "cue": "bearcat",
+     "type": "image",
+     "src": "images/ep20261226r1500/cz_binturong.jpg",
+     "caption": "Captive binturong",
+     "sub": "Cincinnati Zoo",
+     "move": "in"
+    },
+    {
+     "cue": "canopy",
+     "type": "image",
+     "src": "images/ep20261226r1500/sleeping_well.jpg",
+     "caption": "Resting in trees",
+     "sub": "Canopy view",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANATOMY OF A BEARCAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/binturong001_jpg.jpg",
+   "caption": "Close-up of binturong",
+   "sub": "Zoo exhibit",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Taxonomists lump this strange beast into the family Viverridae. But it has unique traits that set it apart entirely. It grows up to 84 centimeters long, matched with a heavy, prehensile tail that acts like an extra limb.",
+   "shots": [
+    {
+     "cue": "viverridae",
+     "type": "image",
+     "src": "images/ep20261226r1500/asian_palm_civet_over_a_tree.jpg",
+     "caption": "Related palm civet",
+     "sub": "Kerala, India",
+     "move": "right"
+    },
+    {
+     "cue": "tail",
+     "type": "image",
+     "src": "images/ep20261226r1500/binturong_zoo_pont_scorff_17.jpg",
+     "caption": "Prehensile tail grip",
+     "sub": "Pont-Scorff",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/curious_masked_palm_civet_in.jpg",
+   "caption": "Masked palm civet",
+   "sub": "Forest view",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "With coarse black hair, rounded ears tipped in white, and stiff whiskers framing its short snout, it looks like a cross between a bear and a cat. Yet it moves with the slow, deliberate grace of an arboreal acrobat.",
+   "shots": [
+    {
+     "cue": "whiskers",
+     "type": "image",
+     "src": "images/ep20261226r1500/masked_palm_civet_resting_in.jpg",
+     "caption": "Resting in oak",
+     "sub": "Forest canopy",
+     "move": "out"
+    },
+    {
+     "cue": "acrobat",
+     "type": "image",
+     "src": "images/ep20261226r1500/civet_in_tree_dpla_03f4143cb.jpg",
+     "caption": "Climbing high",
+     "sub": "Asian forest",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CHEMISTRY OF BUTTER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/binturong_skeleton.jpg",
+   "caption": "Skeletal structure",
+   "sub": "Museum of Osteology",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "So how does a mammal in the jungle end up smelling like a movie snack? The secret lies in its urine. Scientists indicated it contains a volatile compound called 2-acetyl-1-pyrroline. Or 2-AP for short is not mentioned in the text.",
+   "shots": [
+    {
+     "cue": "urine",
+     "type": "image",
+     "src": "images/ep20261226r1500/young_pet_bear_cat_in_taman.jpg",
+     "caption": "Young binturong pet",
+     "sub": "Taman Negara",
+     "move": "left"
+    },
+    {
+     "cue": "2-ap",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Thailand"
+     ],
+     "highlight": [
+      "Malaysia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHEMICAL ORIGIN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/common_palm_civet_paradoxuru.jpg",
+   "caption": "Civet in habitat",
+   "sub": "Khao Yai National Park",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "It is the exact same chemical compound produced when corn kernels pop at high temperatures during the Maillard reaction. But the binturong manufactures it naturally in its body without any heat at all.",
+   "shots": [
+    {
+     "cue": "pop",
+     "type": "image",
+     "src": "images/ep20261226r1500/common_palm_civet_on_log_dpl.jpg",
+     "caption": "Moving on log",
+     "sub": "Forest floor",
+     "move": "in"
+    },
+    {
+     "cue": "heat",
+     "type": "image",
+     "src": "images/ep20261226r1500/civet_sitting_in_tree_dpla_b.jpg",
+     "caption": "Sitting in tree",
+     "sub": "Asian forest",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MARKING THE CANOPY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/map_of_malay_peninsula_1687.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "That popcorn scent doesn't just sit there. The binturong uses it to claim its territory. As it moves through the branches, it drags its heavy, muscular tail, which is coated in sticky oils from specialized scent glands.",
+   "shots": [
+    {
+     "cue": "territory",
+     "type": "image",
+     "src": "images/ep20261226r1500/asian_palm_civet_in_rabindra.jpg",
+     "caption": "Civet in tree",
+     "sub": "West Bengal",
+     "move": "right"
+    },
+    {
+     "cue": "tail",
+     "type": "image",
+     "src": "images/ep20261226r1500/binturong_01.jpg",
+     "caption": "Tail resting on branch",
+     "sub": "Safari Park",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/binturong_ubon_zoo.jpg",
+   "caption": "Binturong scent marking",
+   "sub": "Zoo habitat",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "By trailing its tail across branches, the binturong deposits a mix of oily musk and urine packed with 2-AP. The sticky secretion helps the popcorn scent adhere firmly to rough tree bark, making the territorial marker last much longer in the humid rainforest air.",
+   "shots": [
+    {
+     "cue": "urine",
+     "type": "image",
+     "src": "images/ep20261226r1500/binturong_arctictis_binturon.jpg",
+     "caption": "Fruiting Ficus tree",
+     "sub": "Pakke Reserve",
+     "move": "out"
+    },
+    {
+     "cue": "air",
+     "type": "image",
+     "src": "images/ep20261226r1500/sleeping_well.jpg",
+     "caption": "Sleeping securely",
+     "sub": "Canopy rest",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A FRAGRANT DEFENSE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/cz_binturong.jpg",
+   "caption": "Alert binturong",
+   "sub": "Cincinnati Zoo",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Beyond claiming trees, the buttery aroma serves a vital survival purpose. Tigers and dholes roam these forests looking for meals. But a strong, pervasive popcorn scent signals that a large, formidable animal lives nearby.",
+   "shots": [
+    {
+     "cue": "survival",
+     "type": "map",
+     "focus": [
+      "India",
+      "Myanmar",
+      "Thailand"
+     ],
+     "highlight": [
+      "India",
+      "Myanmar",
+      "Thailand"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTHERN RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/binturong001_jpg.jpg",
+   "caption": "Fierce expression",
+   "sub": "Zoo habitat",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "It prevents accidental face-to-face confrontations. And if cornered, the bearcat can unleash its scent or urine directly onto an attacker, combining an overwhelming chemical deterrent with fierce growls and hisses.",
+   "shots": [
+    {
+     "cue": "attacker",
+     "type": "image",
+     "src": "images/ep20261226r1500/young_pet_bear_cat_in_taman.jpg",
+     "caption": "Young bearcat",
+     "sub": "Taman Negara",
+     "move": "in"
+    },
+    {
+     "cue": "hisses",
+     "type": "image",
+     "src": "images/ep20261226r1500/binturong_skeleton.jpg",
+     "caption": "Carnivore skull structure",
+     "sub": "Osteology Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KEEPER OF THE FOREST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/iss028_e_29803.jpg",
+   "caption": "Feeding in Ficus tree",
+   "move": "in",
+   "sub": "Tiger Reserve",
+   "date": "PRESENT DAY",
+   "narration": "They also play an ecological role as keystone species. Feeding heavily on figs, they travel across fragments of forest and scarify tough seed coats in their digestive tracts, helping new trees grow across the canopy.",
+   "shots": [
+    {
+     "cue": "figs",
+     "type": "image",
+     "src": "images/ep20261226r1500/common_palm_civet_paradoxuru.jpg",
+     "caption": "Canopy forager",
+     "sub": "Khao Yai",
+     "move": "right"
+    },
+    {
+     "cue": "canopy",
+     "type": "map",
+     "focus": [
+      "China",
+      "Vietnam",
+      "Malaysia"
+     ],
+     "highlight": [
+      "China",
+      "Vietnam",
+      "Malaysia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FOREST HABITAT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/northern_malay_peninsular_18.jpg",
+   "caption": "Resting bearcat",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Safari Park",
+   "date": "PRESENT DAY",
+   "narration": "Assessed as vulnerable on the IUCN Red List due to habitat loss and illegal hunting, these popcorn-scented climbers need our protection. What other strange animal adaptations surprise you? I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "vulnerable",
+     "type": "image",
+     "src": "images/ep20261226r1500/map_of_malay_peninsula_1530.jpg",
+     "caption": "Protected binturong",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Wildlife sanctuary"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Indonesia"
+     ],
+     "highlight": [
+      "Malaysia",
+      "Indonesia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO WORLD"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET GENE POOL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Thailand",
+    "Malaysia",
+    "Indonesia"
+   ],
+   "highlight": [
+    "Thailand",
+    "Malaysia",
+    "Indonesia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUNDAIC SPLIT",
+   "date": "PRESENT DAY",
+   "narration": "There is a deeper puzzle hidden inside the binturong's family tree. Geneticists split these animals into two distinct groups across Asia. One group lives north of the Isthmus of Kra, while the other thrives in the southern Sundaic islands.",
+   "shots": [
+    {
+     "cue": "geneticists",
+     "type": "image",
+     "src": "images/ep20261226r1500/northern_malay_peninsular_18.jpg",
+     "caption": "Malay peninsula history",
+     "sub": "1850 map",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "islands",
+     "type": "image",
+     "src": "images/ep20261226r1500/iss028_e_29803.jpg",
+     "caption": "Night lights from space",
+     "sub": "Malay Peninsula",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/map_of_malay_peninsula_1530.jpg",
+   "caption": "Historical peninsula map",
+   "sub": "1530 mapping",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "Arctictis branched away from its closest relatives about 15.9 million years ago. But rising sea levels at the end of the Pleistocene epoch flooded ancient land bridges, cutting off gene flow between northern and southern bearcats.",
+   "shots": [
+    {
+     "cue": "rising",
+     "type": "image",
+     "src": "images/ep20261226r1500/map_of_malay_peninsula_1687.jpg",
+     "caption": "Colonial mapping",
+     "sub": "1687 chart",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "flooded",
+     "type": "image",
+     "src": "images/ep20261226r1500/malay_peninsula_map_british.jpg",
+     "caption": "British controlled territory",
+     "sub": "1889 map",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/map_of_the_malay_peninsula_s.jpg",
+   "caption": "Stanford peninsula map",
+   "sub": "1903 edition",
+   "move": "out",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "Today, nine separate subspecies are recognized across countries like China, India, and the Philippines. Yet conservation breeding programs face a major hurdle. Captive populations show remarkably low genetic diversity due to poor pedigree tracking.",
+   "shots": [
+    {
+     "cue": "subspecies",
+     "type": "image",
+     "src": "images/ep20261226r1500/british_straits_settlements.jpg",
+     "caption": "Straits settlements",
+     "sub": "1893 map",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "diversity",
+     "type": "map",
+     "focus": [
+      "China",
+      "India",
+      "Philippines"
+     ],
+     "highlight": [
+      "China",
+      "India",
+      "Philippines"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLOBAL RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/binturong_zoo_pont_scorff_17.jpg",
+   "caption": "Young rescued bearcat",
+   "move": "out",
+   "sub": "Taman Negara",
+   "date": "PRESENT DAY",
+   "narration": "Accidental inbreeding and hybridization threaten to weaken captive lines. Researchers on Palawan Island are running field studies to monitor wild populations and secure a future for these fragrant canopy dwellers.",
+   "shots": [
+    {
+     "cue": "palawan",
+     "type": "image",
+     "src": "images/ep20261226r1500/asian_palm_civet_over_a_tree.jpg",
+     "caption": "Camera trapped binturong",
+     "move": "out",
+     "sub": "Pakke Reserve"
+    },
+    {
+     "cue": "populations",
+     "type": "image",
+     "src": "images/ep20261226r1500/common_palm_civet_on_log_dpl.jpg",
+     "caption": "Studied in the wild",
+     "move": "out",
+     "sub": "Field research"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/civet_in_tree_dpla_03f4143cb.jpg",
+   "caption": "Captive adult binturong",
+   "move": "out",
+   "sub": "Pont-Scorff zoo",
+   "date": "PRESENT DAY",
+   "narration": "And reproduction holds even stranger tricks. Female binturongs can pause their own pregnancies for months when environmental conditions turn harsh.",
+   "shots": [
+    {
+     "cue": "binturongs",
+     "type": "image",
+     "src": "images/ep20261226r1500/civet_sitting_in_tree_dpla_b.jpg",
+     "caption": "Cincinnati Zoo bearcat",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Ohio habitat"
+    },
+    {
+     "cue": "harsh",
+     "type": "image",
+     "src": "images/ep20261226r1500/asian_palm_civet_in_rabindra.jpg",
+     "caption": "Skeletal adaptation",
+     "move": "out",
+     "sub": "Osteology Museum"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/malay_peninsula_map_british.jpg",
+   "caption": "Resting safely",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Canopy view",
+   "date": "PRESENT DAY",
+   "narration": "Delayed implantation ensures that tiny, blind binlets are only born when food is plentiful in the rainforest canopy. But human pressures continue to shrink their ancient forest homes.",
+   "shots": [
+    {
+     "cue": "binlets",
+     "type": "image",
+     "src": "images/ep20261226r1500/map_of_the_malay_peninsula_s.jpg",
+     "caption": "Safari park bearcat",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Wiltshire"
+    },
+    {
+     "cue": "pressures",
+     "type": "image",
+     "src": "images/ep20261226r1500/british_straits_settlements.jpg",
+     "caption": "Thai zoo habitat",
+     "move": "out",
+     "sub": "Wildlife display"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CHEMISTRY REVEALED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/curious_masked_palm_civet_in.jpg",
+   "caption": "Related civet species",
+   "move": "out",
+   "sub": "Kerala, India",
+   "date": "PRESENT DAY",
+   "narration": "So why does the binturong smell like buttered popcorn? High levels of the compound 2-Acetyl-1-pyrroline are found right in the animal's waste.",
+   "shots": [
+    {
+     "cue": "popcorn",
+     "type": "image",
+     "src": "images/ep20261226r1500/masked_palm_civet_resting_in.jpg",
+     "caption": "Khao Yai forager",
+     "move": "out",
+     "sub": "Thailand"
+    },
+    {
+     "cue": "which",
+     "type": "image",
+     "src": "images/ep20261226r1500/young_pet_bear_cat_in_taman.jpg",
+     "caption": "Moving along log",
+     "move": "left",
+     "sub": "Forest floor"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/binturong_arctictis_binturon.jpg",
+   "caption": "Climbing high",
+   "move": "left",
+   "sub": "Asian forest",
+   "date": "PRESENT DAY",
+   "narration": "This is the exact same molecule formed when popcorn pops at high heat. But the bearcat generates it naturally at body temperature, combining the chemical with sticky glandular oils.",
+   "shots": [
+    {
+     "cue": "heat",
+     "type": "image",
+     "src": "images/ep20261226r1500/binturong001_jpg.jpg",
+     "caption": "Sitting in branches",
+     "move": "left",
+     "sub": "Canopy view"
+    },
+    {
+     "cue": "oils",
+     "type": "image",
+     "src": "images/ep20261226r1500/binturong_zoo_pont_scorff_17.jpg",
+     "caption": "Civet in West Bengal",
+     "move": "left",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/cz_binturong.jpg",
+   "caption": "Masked palm civet",
+   "move": "left",
+   "sub": "Tree observation",
+   "date": "PRESENT DAY",
+   "narration": "By dragging its tail over branches, it leaves a long-lasting, fragrant warning sign for rivals and predators alike. It is a brilliant evolutionary trick that keeps the jungle smelling like a movie theater.",
+   "shots": [
+    {
+     "cue": "tail",
+     "type": "image",
+     "src": "images/ep20261226r1500/binturong_skeleton.jpg",
+     "caption": "Resting on oak",
+     "move": "left",
+     "sub": "Forest canopy"
+    },
+    {
+     "cue": "theater",
+     "type": "image",
+     "src": "images/ep20261226r1500/sleeping_well.jpg",
+     "caption": "Binturong in trees",
+     "move": "left",
+     "sub": "Tiger reserve"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/binturong_ubon_zoo.jpg",
+   "caption": "Final look at bearcat",
+   "move": "left",
+   "sub": "Safari Park",
+   "date": "PRESENT DAY",
+   "narration": "Would you want a popcorn-scented bearcat as a neighbor in the rainforest? Drop your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "neighbor",
+     "type": "image",
+     "src": "images/ep20261226r1500/binturong_01.jpg",
+     "caption": "Watching from enclosure",
+     "move": "left",
+     "sub": "Wildlife park"
+    },
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Indonesia",
+      "Thailand"
+     ],
+     "highlight": [
+      "Malaysia",
+      "Indonesia",
+      "Thailand"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO WORLD"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GOLDEN AGE OF RECORDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/asian_palm_civet_over_a_tree.jpg",
+   "caption": "Skeletal research",
+   "move": "left",
+   "sub": "Osteology Museum",
+   "date": "PRESENT DAY",
+   "narration": "To understand how deeply embedded this scent is in the animal kingdom, we have to look at how scientists first isolated the molecule. It took advanced gas chromatography to pin down what humans had smelled in zoos for decades.",
+   "shots": [
+    {
+     "cue": "gas",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Thailand"
+     ],
+     "highlight": [
+      "Malaysia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LABORATORY ANALYSIS"
+    },
+    {
+     "cue": "decades",
+     "type": "image",
+     "src": "images/ep20261226r1500/iss028_e_29803.jpg",
+     "caption": "Captive binturong study",
+     "move": "left",
+     "sub": "Cincinnati Zoo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/common_palm_civet_paradoxuru.jpg",
+   "caption": "Close-up observation",
+   "move": "left",
+   "sub": "Zoo habitat",
+   "date": "PRESENT DAY",
+   "narration": "While the urine holds concentrated 2-AP popcorn aroma, the scent glands produce a separate oily musk. It is far higher than in any other species tested. Because 2-Acetyl-1-pyrroline is present in its waste, this creature gives off a warm, buttery popcorn aroma.",
+   "shots": [
+    {
+     "cue": "different",
+     "type": "image",
+     "src": "images/ep20261226r1500/northern_malay_peninsular_18.jpg",
+     "caption": "Resting bearcat",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Pont-Scorff"
+    },
+    {
+     "cue": "tested",
+     "type": "image",
+     "src": "images/ep20261226r1500/map_of_malay_peninsula_1530.jpg",
+     "caption": "Sleeping in branches",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Canopy rest"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ULTIMATE MYSTERY SOLVED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/common_palm_civet_on_log_dpl.jpg",
+   "caption": "Binturong in rainforest",
+   "move": "left",
+   "sub": "Pakke Reserve",
+   "date": "PRESENT DAY",
+   "narration": "So why does the binturong smell like buttered popcorn? The answer is a masterclass in evolutionary chemistry. Glandular oils make the urine stick to tree bark so the scent lingers longer in damp jungle treetops.",
+   "shots": [
+    {
+     "cue": "masterclass",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Indonesia",
+      "Philippines"
+     ],
+     "highlight": [
+      "Malaysia",
+      "Indonesia",
+      "Philippines"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TROPICAL RAINFOREST"
+    },
+    {
+     "cue": "urine",
+     "type": "image",
+     "src": "images/ep20261226r1500/civet_in_tree_dpla_03f4143cb.jpg",
+     "caption": "Safari park bearcat",
+     "move": "left",
+     "sub": "Wiltshire"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261226r1500/civet_sitting_in_tree_dpla_b.jpg",
+   "caption": "Binturong in Thai zoo",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Wildlife display",
+   "date": "PRESENT DAY",
+   "narration": "It marks its home, keeps predators at a distance, and signals when it is ready to mate, all while smelling like a night out at the cinema. What is the weirdest animal fact you have ever heard? Drop it in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "cinema",
+     "type": "image",
+     "src": "images/ep20261226r1500/asian_palm_civet_in_rabindra.jpg",
+     "caption": "Young rescued bearcat",
+     "move": "left",
+     "sub": "Taman Negara"
+    },
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Malaysia",
+      "Thailand",
+      "Indonesia"
+     ],
+     "highlight": [
+      "Malaysia",
+      "Thailand",
+      "Indonesia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO WORLD"
+    }
+   ]
+  }
+ ]
+}
