@@ -1,0 +1,57 @@
+{
+ "title": "THE AMA WHISTLE / SECRET BREATH",
+ "shortTitle": [
+  "THE AMA WHISTLE",
+  "SECRET BREATH"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1487/ama2.jpg",
+   "caption": "Ama diver",
+   "sub": "Japan",
+   "move": "in",
+   "narration": "When surfacing from deep ocean dives, Japanese ama divers perform a unique breathing technique.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "JAPAN COAST",
+   "narration": "They release their stored air in a long, distinct whistle right as they break the surface.",
+   "shots": [],
+   "bg": "images/ep20261226r1487/general_map_of_central_asia.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1487/jpg.jpg",
+   "caption": "Diver boat",
+   "sub": "Japan",
+   "move": "out",
+   "narration": "This whistling technique is entirely unique to the ama and their harsh diving conditions.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Watch full video on Polo",
+   "narration": "Head over to Polo for the full deep dive into this ancient craft.",
+   "shots": [],
+   "bg": "images/ep20261226r1487/pearl_divers_australia_23_ma.jpg"
+  }
+ ]
+}
