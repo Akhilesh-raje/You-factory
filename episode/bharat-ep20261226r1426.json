@@ -1,0 +1,1686 @@
+{
+ "title": "Odisha Ke Kinare LAKHON KACHHUE Ek Saath Ande Kyun Dete Hain?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/turles_nesting_escobilla_oxa.jpg",
+   "caption": "सामूहिक नेस्टिंग",
+   "sub": "एक ही रात, हज़ारों कछुए",
+   "move": "in",
+   "date": "1991",
+   "narration": "1991 की बात है। ओडिशा के तट पर, सिर्फ़ एक हफ़्ते में... 6 लाख से ज़्यादा कछुए आए और अंडे देकर चले गए। छह लाख। एक हफ़्ते में। और अप्रैल 2017 में गहिरमाथा पर 24 घंटे के अंदर 2 लाख बच्चे अंडों से बाहर निकले।",
+   "shots": [
+    {
+     "cue": "ओडिशा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ओडिशा तट"
+    },
+    {
+     "cue": "कछुए",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/lepidochelys_olivacea.jpg",
+     "caption": "olive ridley",
+     "sub": "दूसरा सबसे छोटा समुद्री कछुआ",
+     "move": "out"
+    },
+    {
+     "cue": "बच्चे",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/b_b_tortue_oliv_tre.jpg",
+     "caption": "अंडों से निकलते बच्चे",
+     "sub": "45 से 51 दिन बाद",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/lepidochelys_olivacea_k_loni.jpg",
+   "caption": "olive ridley कछुआ",
+   "sub": "करीब 61 सेंटीमीटर",
+   "move": "in",
+   "date": "1991",
+   "narration": "नमस्ते! मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi। ये हैं olive ridley कछुए — दुनिया के सबसे छोटे समुद्री कछुओं में से एक, और सबसे ज़्यादा संख्या वाले भी। लेकिन सवाल ये है... ये लाखों की संख्या में, हर साल, लगभग उसी रात, उसी बीच पर क्यों आते हैं?",
+   "shots": [
+    {
+     "cue": "सवाल",
+     "type": "map",
+     "focus": [
+      "India",
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "यहीं होता है ये कमाल"
+    },
+    {
+     "cue": "रात",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "उसी रात, उसी बीच"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Mexico",
+    "Costa Rica"
+   ],
+   "highlight": [
+    "India",
+    "Mexico",
+    "Costa Rica"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ARRIBADA",
+   "date": "1991",
+   "narration": "और ये सिर्फ़ ओडिशा की कहानी नहीं है। मेक्सिको से कोस्टा रिका तक, कछुए ठीक यही हरकत करते हैं। इसका एक नाम है — arribada। स्पेनिश में इसका मतलब होता है 'आगमन'। लेकिन भारत का जो नज़ारा है... वो दुनिया में कहीं नहीं है।",
+   "shots": [
+    {
+     "cue": "मेक्सिको",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/turles_nesting_escobilla_oxa.jpg",
+     "caption": "मेक्सिको में नेस्टिंग",
+     "sub": "एस्कोबिया, ओआहाका",
+     "move": "in"
+    },
+    {
+     "cue": "नज़ारा",
+     "type": "map",
+     "focus": [
+      "India",
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "सबसे बड़ा नज़ारा"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/olive_ridley_turtles.jpg",
+   "caption": "समंदर में वापसी",
+   "sub": "विशाखापत्तनम",
+   "move": "out",
+   "date": "1991",
+   "narration": "तो चलिए, सवाल को थोड़ा तेज़ करते हैं। ये कछुए पानी में रहते हैं, समंदर में तैरते हैं, हज़ारों किलोमीटर का सफ़र करते हैं। फिर भी... वो ठीक उसी जगह लौटते हैं जहाँ वो पैदा हुए थे। कैसे पता चलता है उन्हें?",
+   "shots": [
+    {
+     "cue": "सफ़र",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "Sri Lanka"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "हज़ारों किलोमीटर"
+    },
+    {
+     "cue": "जगह",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "वही बीच"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "दुनिया का सबसे बड़ा रूकरी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "तीन नेस्टिंग बीच",
+   "date": "1997",
+   "narration": "ओडिशा के तट पर तीन जगहें हैं जहाँ ये कमाल होता है। गहिरमाथा... रुशिकुल्या नदी का मुहाना... और देवी नदी का मुहाना। और इनमें से एक है दुनिया का सबसे बड़ा ज्ञात rookery — समुद्री कछुओं की सबसे बड़ी प्रजनन जगह।",
+   "shots": [
+    {
+     "cue": "रुशिकुल्या",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/saint_martin_s_island_jpg.jpg",
+     "caption": "रेत का बीच",
+     "sub": "नेस्टिंग के लिए साफ़ ज़रूरी",
+     "move": "out"
+    },
+    {
+     "cue": "rookery",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/2017_guadalupe_stp_dsc_8276.jpg",
+     "caption": "समुद्री कछुआ",
+     "sub": "गहिरमाथा, ओडिशा",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "गहिरमाथा सैंक्चुअरी",
+   "date": "1997",
+   "narration": "गहिरमाथा केंद्रापारा ज़िले में है। ये बीच भितरकनिका के मैंग्रोव को बंगाल की खाड़ी से अलग करता है। 1997 में यहाँ Gahirmatha Marine Wildlife Sanctuary बना — करीब 1,435 वर्ग किलोमीटर। और इसमें से ज़्यादातर हिस्सा... पानी है।",
+   "shots": [
+    {
+     "cue": "मैंग्रोव",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/lieux_pontes_tortue_olivatre.jpg",
+     "caption": "नेस्टिंग लोकेशन",
+     "sub": "दुनिया भर के बीच",
+     "move": "left"
+    },
+    {
+     "cue": "1997",
+     "type": "info",
+     "kind": "bars",
+     "title": "सैंक्चुअरी का एरिया",
+     "sub": "वर्ग किमी, 1997",
+     "items": [
+      {
+       "label": "पानी",
+       "value": 1408.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "ज़मीन",
+       "value": 27.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Sri Lanka"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MIGRATION रूट",
+   "date": "1997",
+   "narration": "और कछुए यहाँ आते कहाँ से हैं? नवंबर की शुरुआत में ये हज़ारों की संख्या में श्रीलंका के पानी से निकलकर ओडिशा की तरफ़ तैरते हैं। मक़सद? पहले mating, फिर nesting। और mating का असली अड्डा है एकाकुला के पास का पानी।",
+   "shots": [
+    {
+     "cue": "नवंबर",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/2017_guadalupe_stp_dsc_8276.jpg",
+     "caption": "हर साल नवंबर में",
+     "sub": "वही सफ़र, वही रास्ता",
+     "move": "in"
+    },
+    {
+     "cue": "एकाकुला",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "एकाकुला के पास"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/lepidochelys_olivacea_landaa.jpg",
+   "caption": "जाल में फँसा कछुआ",
+   "sub": "मालदीव",
+   "move": "out",
+   "date": "1997",
+   "narration": "यहाँ एक अजीब बात है। कई बार एक मादा पर एक साथ कई नर चढ़े दिखते हैं। और वैज्ञानिकों ने कुछ ऐसे जोड़े भी देखे हैं जो किनारे से 1,000 किलोमीटर दूर... खुले समंदर में थे। मतलब पूरी कहानी बीच पर नहीं, बहुत पहले शुरू हो जाती है।",
+   "shots": [
+    {
+     "cue": "मादा",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/lepidochelys_olivacea_k_loni.jpg",
+     "caption": "मादा और नर",
+     "sub": "नर का पूँछ लंबा होता है",
+     "move": "right"
+    },
+    {
+     "cue": "1,000",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1,000 किमी दूर"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "गहिरमाथा पर सालाना नेस्टिंग",
+   "sub": "कछुए, हर साल",
+   "items": [
+    {
+     "label": "कम",
+     "value": 100000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "ज़्यादा",
+     "value": 500000.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1997",
+   "narration": "और यहाँ का सालाना आँकड़ा? 1 लाख से 5 लाख कछुए। कुछ साल कम, कुछ साल ज़्यादा। लेकिन ये इलाक़ा दुनिया के उन गिने-चुने अड्डों में है, जहाँ ये कमाल हर साल दोहराया जाता है।",
+   "shots": [
+    {
+     "cue": "दोहराया",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "हर साल वही"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "रास्ता याद कैसे रहता है",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/turtlekill1.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "right",
+   "date": "आज तक",
+   "narration": "तो",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "रास्ता याद कैसे रहता है",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HOMING",
+   "date": "आज तक",
+   "narration": "तो सवाल ये है — बिना नक्शे, बिना कंपास, हज़ारों किलोमीटर तैरकर ये ठीक उसी बीच पर कैसे पहुँच जाते हैं? वैज्ञानिक इसे 'homing' कहते हैं। और इसका जवाब उतना आसान नहीं, जितना लगता है।",
+   "shots": [
+    {
+     "cue": "कैसे",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "वही बीच, हर बार"
+    },
+    {
+     "cue": "जवाब",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/olive_ridley_hatchlings_in_c.jpg",
+     "caption": "अंडों से निकले बच्चे",
+     "sub": "सफ़र की शुरुआत",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/olive_ridley_hatchling_in_me.jpg",
+   "caption": "अंडे से निकला बच्चा",
+   "sub": "रोशनी से रास्ता",
+   "move": "right",
+   "date": "आज तक",
+   "narration": "नन्हा बच्चा जब अंडे से निकलता है, तो उसके पास कोई नक्शा नहीं होता। वो बस रोशनी देखता है। समंदर पर तारों का reflection... या क्षितिज की तरफ़ ज़्यादा उजाला। और वो सीधा पानी की तरफ़ भागता है।",
+   "shots": [
+    {
+     "cue": "रोशनी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "रोशनी का रास्ता"
+    },
+    {
+     "cue": "पानी",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/olive_ridley_turtles.jpg",
+     "caption": "समंदर की तरफ़",
+     "sub": "विशाखापत्तनम",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "वापसी",
+   "date": "आज तक",
+   "narration": "लेकिन असली पहेली ये है। ये बच्चे समंदर में गहरे उतर जाते हैं... और कई साल बाद वापस उसी बीच पर लौटते हैं, जहाँ इनका जन्म हुआ था। हर बार नहीं... पर ज़्यादातर बार।",
+   "shots": [
+    {
+     "cue": "पहेली",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/saint_martin_s_island_jpg.jpg",
+     "caption": "रेत का बीच",
+     "sub": "जन्म की जगह",
+     "move": "right"
+    },
+    {
+     "cue": "लौटते",
+     "type": "map",
+     "focus": [
+      "India",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "वही तट"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Sri Lanka"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MIGRATION रूट",
+   "date": "आज तक",
+   "narration": "और सफ़र छोटा नहीं है। श्रीलंका के पानी से गहिरमाथा तक — हज़ारों किलोमीटर। नवंबर की शुरुआत में ये निकलते हैं, और सीधे ओडिशा के तट पर पहुँचते हैं। खुले समंदर में रास्ता भूलते नहीं।",
+   "shots": [
+    {
+     "cue": "श्रीलंका",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/lepidochelys_olivacea_landaa.jpg",
+     "caption": "लंबा सफ़र",
+     "sub": "मालदीव के पास",
+     "move": "out"
+    },
+    {
+     "cue": "नवंबर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "हर नवंबर"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/turtlekill1.jpg",
+   "caption": "समंदर में मौत",
+   "sub": "अरब सागर",
+   "move": "in",
+   "date": "आज तक",
+   "narration": "एक बात याद रखिए — जो सफ़र सबसे सुरक्षित लगता है, वही सबसे ख़तरनाक भी है। यही homing इन्हें mass casualty के लिए तैयार कर देती है। सब एक ही रास्ते पर... एक ही समय पर।",
+   "shots": [
+    {
+     "cue": "ख़तरनाक",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "एक ही रास्ता"
+    },
+    {
+     "cue": "देती",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/mart_new.jpg",
+     "caption": "जाल में फँसा कछुआ",
+     "sub": "मालदीव",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "उस रात",
+   "date": "आज तक",
+   "narration": "तो अब ज़रा उस रात के अंदर चलते हैं। जब लाखों मादाएँ एक साथ बीच पर चढ़ती हैं... तो वहाँ असल में होता क्या है? और सबसे ज़रूरी — उनका पहला फ़ैसला क्या होता है?",
+   "shots": [
+    {
+     "cue": "रात",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "बीच पर चढ़ाई"
+    },
+    {
+     "cue": "फ़ैसला",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/lepidochelys_olivacea.jpg",
+     "caption": "घायल कछुआ",
+     "sub": "महाबलीपुरम",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "उस रात बीच पर क्या होता है",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/lieux_pontes_tortue_olivatre.jpg",
+   "caption": "नेस्टिंग की जगहें",
+   "sub": "दुनिया भर के बीच",
+   "move": "out",
+   "date": "एक रात",
+   "narration": "सबसे पहले मादा समंदर से बीच को देखती है। सूँघती है। अगर ख़तरे की गंध आई... तो वो उस बीच को छोड़ देती है। और अगली बार कहीं और अंडे देती है।",
+   "shots": [
+    {
+     "cue": "सूँघती",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ख़तरे की गंध"
+    },
+    {
+     "cue": "छोड़",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "दूसरा बीच"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/b_b_tortue_oliv_tre.jpg",
+   "caption": "गड्ढा और अंडे",
+   "sub": "45 सेंटीमीटर गहरा",
+   "move": "left",
+   "date": "एक रात",
+   "narration": "अगर सब ठीक लगा, तो काम शुरू। पिछले फ्लिपर से रेत खोदती है — करीब 45 सेंटीमीटर गहरा गड्ढा। उसमें 100 से 180 अंडे। और पूरा काम... सिर्फ़ 45 से 55 मिनट में।",
+   "shots": [
+    {
+     "cue": "अंडे",
+     "type": "info",
+     "kind": "bars",
+     "title": "एक घोंसला",
+     "sub": "अंडों की संख्या",
+     "items": [
+      {
+       "label": "कम",
+       "value": 100.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "ज़्यादा",
+       "value": 180.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "मिनट",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/olive_ridley_hatchlings_in_c.jpg",
+     "caption": "अंडों से निकले बच्चे",
+     "sub": "50 से 60 दिन बाद",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/olive_ridley_hatchling_in_me.jpg",
+   "caption": "अंडे से निकला बच्चा",
+   "sub": "50 से 60 दिन में हैच",
+   "move": "in",
+   "date": "एक रात",
+   "narration": "और एक अजीब बात — अंडे देते वक़्त मादा से हिसिंग की आवाज़ आती है। क्यों? क्योंकि उस वक़्त उसकी साँस सबसे तेज़ चल रही होती है। फिर वो गड्ढा रेत से ढक देती है, और शरीर से दबा देती है।",
+   "shots": [
+    {
+     "cue": "हिसिंग",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "अंधेरी रात"
+    },
+    {
+     "cue": "ढक",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "रेत से ढका गड्ढा"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DOOMED EGGS",
+   "date": "एक रात",
+   "narration": "लेकिन भीड़ की एक क़ीमत है। जब हज़ारों मादाएँ एक ही जगह खुदाई करती हैं, तो पहले वाले अंडे दूसरी मादा की खुदाई में बाहर आ जाते हैं। इन्हें 'doomed eggs' कहते हैं — जो कभी हैच नहीं होंगे।",
+   "shots": [
+    {
+     "cue": "खुदाई",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "भीड़ में खुदाई"
+    },
+    {
+     "cue": "जाते",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "कभी हैच नहीं"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "प्लाया नानसिटे, एक arribada",
+   "items": [
+    {
+     "label": "अंडे",
+     "value": "1.15 करोड़",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "हैच हुए",
+     "value": "0.2%",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "एक रात",
+   "narration": "और सबसे चौंकाने वाला आँकड़ा कोस्टा रिका से आता है। प्लाया नानसिटे में एक ही arribada में 1.15 करोड़ अंडे दिए गए। उनमें से कितने बच्चे बने? सिर्फ़ 0.2 प्रतिशत। यानी हज़ार में से दो।",
+   "shots": [
+    {
+     "cue": "arribada",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/animal_cruelty_sea_turtle.jpg",
+     "caption": "कछुओं का शिकार",
+     "sub": "घाना, 2019",
+     "move": "right"
+    },
+    {
+     "cue": "0.2",
+     "type": "map",
+     "focus": [
+      "India",
+      "Costa Rica",
+      "Mexico"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "सबसे कम हैचिंग"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Costa Rica",
+    "Mexico"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "क्यों?",
+   "date": "एक रात",
+   "narration": "तो सवाल ये है — अगर इतने अंडे बर्बाद होते हैं, तो ये कछुए इतनी मेहनत क्यों करते हैं? इसका जवाब वैज्ञानिकों के पास भी पक्का नहीं है। और यहीं से कहानी सबसे दिलचस्प हो जाती है।",
+   "shots": [
+    {
+     "cue": "कछुए",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "इतनी मेहनत क्यों"
+    },
+    {
+     "cue": "दिलचस्प",
+     "type": "map",
+     "focus": [
+      "India",
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "India",
+      "Mexico",
+      "Costa Rica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "तीन देश, एक कमाल"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "फिर ये सब क्यों",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "रात की हैचिंग",
+   "date": "आज",
+   "narration": "पहले बच्चों की क़िस्मत देखिए। अंडे 50 से 60 दिन में हैच होते हैं। और हैचिंग रात में या सुबह से पहले होती है — ताकि सियार, कुत्ते और पक्षी उन्हें देख न सकें। फिर सब एक साथ पानी की तरफ़।",
+   "shots": [
+    {
+     "cue": "सियार",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/mart_new.jpg",
+     "caption": "रास्ते में मौत",
+     "move": "out",
+     "sub": "अरब सागर"
+    },
+    {
+     "cue": "पानी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "सब एक साथ"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "कछुओं की मौत",
+   "items": [
+    {
+     "label": "ओडिशा, 1993-2003",
+     "value": "1 लाख+",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "मेक्सिको, 1968",
+     "value": "10 लाख+",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "आज",
+   "narration": "लेकिन असली दुश्मन ये जानवर नहीं हैं। 1993 से 2003 के बीच ओडिशा में 1 लाख से ज़्यादा olive ridley मरे — fishing nets और trawlers की वजह से। और सिर्फ़ 1968 में मेक्सिको के तट पर 10 लाख से ज़्यादा कछुए पकड़े गए थे।",
+   "shots": [
+    {
+     "cue": "ज़्यादा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "जाल और ट्रॉलर"
+    },
+    {
+     "cue": "मेक्सिको",
+     "type": "map",
+     "focus": [
+      "India",
+      "Mexico"
+     ],
+     "highlight": [
+      "Mexico"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1968, मेक्सिको"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "घोंसला बनाने वाली मादाएँ",
+   "sub": "दुनिया भर में",
+   "items": [
+    {
+     "label": "2004",
+     "value": 2000000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "2008",
+     "value": 852550.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "आज",
+   "narration": "और इसका असर? 2004 में दुनिया भर में करीब 20 लाख मादाएँ घोंसला बना रही थीं। 2008 तक ये संख्या गिरकर 8.5 लाख रह गई। यानी एक ही पीढ़ी में... करीब 30 प्रतिशत की गिरावट।",
+   "shots": [
+    {
+     "cue": "पीढ़ी",
+     "type": "map",
+     "focus": [
+      "India",
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "एक पीढ़ी में गिरावट"
+    },
+    {
+     "cue": "गिरावट",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "श्रेणी: VULNERABLE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "लाइट पॉल्यूशन",
+   "date": "आज",
+   "narration": "और एक नया ख़तरा है, जिस पर ज़्यादा बात नहीं होती — रोशनी। बच्चे समंदर की रोशनी देखकर रास्ता चुनते हैं। शहरों की लाइटें उन्हें उलटा ज़मीन की तरफ़ खींच लेती हैं। और वो रास्ते में ही मर जाते हैं।",
+   "shots": [
+    {
+     "cue": "रोशनी",
+     "type": "image",
+     "src": "images/bharat-ep20261226r1426/animal_cruelty_sea_turtle.jpg",
+     "caption": "इंसान सबसे बड़ा ख़तरा",
+     "sub": "घाना",
+     "move": "out"
+    },
+    {
+     "cue": "शहरों",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "शहरों की लाइटें"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "जवाब",
+   "date": "आज",
+   "narration": "तो आख़िर जवाब क्या है? पहला हिस्सा — ये उसी बीच पर लौटते हैं जहाँ पैदा हुए। ये homing है। दूसरा हिस्सा — वो अंधेरी रात और दक्षिणी हवा का इंतज़ार करते हैं। और तीसरा हिस्सा... अभी भी एक रहस्य है।",
+   "shots": [
+    {
+     "cue": "homing",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "वही बीच"
+    },
+    {
+     "cue": "इंतज़ार",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "दक्षिणी हवा"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/lieux_pontes_tortue_olivatre.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "आज",
+   "narration": "क्योंकि सवाल ये है — क्या लाखों का ये जमावड़ा population को बचात",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "भीड़ है या दांव",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Costa Rica",
+    "Mexico"
+   ],
+   "highlight": [
+    "India",
+    "Costa Rica",
+    "Mexico"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "वैज्ञानिकों की बहस",
+   "date": "आज",
+   "narration": "तो क्या ये लाखों का जमावड़ा population को बचाता है? यहीं वैज्ञानिक दो खेमों में बँटे हैं। एक कहता है — इतने अंडे, इतनी मौत... ये नुक़सान है। दूसरा कहता है — नहीं, यही तो इनकी ताक़त है। और दोनों के पास आँकड़े हैं।",
+   "shots": [
+    {
+     "cue": "खेमों",
+     "type": "map",
+     "focus": [
+      "India",
+      "Costa Rica",
+      "Mexico"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "दो खेमे"
+    },
+    {
+     "cue": "ताक़त",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "संख्या की ताक़त"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "अकेला घोंसला",
+   "sub": "घोंसलों की संख्या, एक बीच पर",
+   "items": [
+    {
+     "label": "कम",
+     "value": 100.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "ज़्यादा",
+     "value": 3000.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "आज",
+   "narration": "क्योंकि असल में ज़्यादातर कछुए अकेले घोंसला बनाते हैं। ऐसे बीच पर, जहाँ सिर्फ़ 100 से 3,000 घोंसले होते हैं। और मज़े की बात — अकेले बनाए घोंसलों में हैचिंग की दर ज़्यादा होती है। भीड़ वाले बीच पर... कम।",
+   "shots": [
+    {
+     "cue": "अकेले",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "अकेले घोंसले"
+    },
+    {
+     "cue": "हैचिंग",
+     "type": "info",
+     "kind": "compare",
+     "title": "हैचिंग की दर",
+     "items": [
+      {
+       "label": "अकेला बीच",
+       "value": "ज़्यादा",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "भीड़ वाला बीच",
+       "value": "कम",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "रेत का तापमान",
+   "sub": "डिग्री में, नर या मादा",
+   "items": [
+    {
+     "label": "सिर्फ़ नर",
+     "value": 28.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "मिक्स",
+     "value": 29.5,
+     "color": "#b83227"
+    },
+    {
+     "label": "सिर्फ़ मादा",
+     "value": 31.5,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "आज",
+   "narration": "और यहाँ एक बात है, जो सबको चौंका देती है। अंडे में बच्चा नर बनेगा या मादा... ये तय करती है रेत का तापमान। 31 से 32 डिग्री पर सिर्फ़ मादाएँ। 28 डिग्री या कम पर सिर्फ़ नर। बीच के तापमान पर... दोनों।",
+   "shots": [
+    {
+     "cue": "तापमान",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "रेत का तापमान"
+    },
+    {
+     "cue": "दोनों",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "नर और मादा"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "बदलता तापमान",
+   "date": "आज",
+   "narration": "अंडे 45 से 51 दिन में हैच होते हैं। ख़राब मौसम में ये 70 दिन तक खिंच सकता है। तो सोचिए ज़रा — अगर समंदर गर्म हो रहा है, बीच कट रहे हैं... तो रेत का तापमान बदलेगा। और फिर?",
+   "shots": [
+    {
+     "cue": "हैच",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "45 से 51 दिन"
+    },
+    {
+     "cue": "बीच",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "कटता बीच"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "ओस्तियोनाल, कोस्टा रिका",
+   "items": [
+    {
+     "label": "बेचे गए",
+     "value": "~30 लाख",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "छोड़े गए",
+     "value": "~2.7 करोड़",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "आज",
+   "narration": "कोस्टा रिका के ओस्तियोनाल में इसका एक अलग ही हल निकाला गया। 1987 से वहाँ अंडे इकट्ठा करना क़ानूनी है। गाँव वाले साल में करीब 30 लाख अंडे बेचते हैं — सिर्फ़ पहले 36 घंटों में। बाक़ी करीब 2.7 करोड़ अंडे वहीं रहने दिए जाते हैं।",
+   "shots": [
+    {
+     "cue": "क़ानूनी",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ओस्तियोनाल"
+    },
+    {
+     "cue": "36",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "पहले 36 घंटे"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Costa Rica"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "भारत में अलग",
+   "date": "आज",
+   "narration": "और सबसे अजीब बात — वही गाँव वाले उन घोंसलों की रखवाली भी करते हैं। शिकारियों से बचाते हैं। लेकिन भारत में तस्वीर बिल्कुल अलग है। यहाँ अंडे उठाना... अपराध है।",
+   "shots": [
+    {
+     "cue": "रखवाली",
+     "type": "map",
+     "focus": [
+      "Costa Rica"
+     ],
+     "highlight": [
+      "Costa Rica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "गाँव की रखवाली"
+    },
+    {
+     "cue": "अपराध",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "भारत में अपराध"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "असली जवाब",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SCHEDULE I",
+   "date": "आज",
+   "narration": "भारत में olive ridley को Wildlife Protection Act, 1972 की Schedule I में रखा गया है — यानी सबसे सख़्त सुरक्षा। 1991 में इसे और सख़्त किया गया। साथ ही CITES की Appendix I। और IUCN की लाल सूची में ये 'Vulnerable' है।",
+   "shots": [
+    {
+     "cue": "cites",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CITES APPENDIX I"
+    },
+    {
+     "cue": "सूची",
+     "type": "map",
+     "focus": [
+      "India",
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VULNERABLE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261226r1426/lepidochelys_olivacea_k_loni.jpg",
+   "caption": "जाल में फँसा कछुआ",
+   "move": "left",
+   "sub": "मालदीव",
+   "date": "आज",
+   "narration": "फिर भी मौतें रुकी नहीं। 1993 से 2003 के बीच ओडिशा में 1 लाख से ज़्यादा कछुए मरे — ट्रॉलर के जाल में। हल है turtle excluder device। जाल में एक दरवाज़ा... जहाँ से कछुआ निकल जाता है, मछली नहीं।",
+   "shots": [
+    {
+     "cue": "जाल",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ट्रॉलर के जाल"
+    },
+    {
+     "cue": "दरवाज़ा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "जाल का दरवाज़ा"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "चेन्नई, मरीना बीच",
+   "items": [
+    {
+     "label": "अंडे उठाए",
+     "value": "~10,000",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "बच्चे छोड़े",
+     "value": "8,834",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "आज",
+   "narration": "और जहाँ सरकार नहीं पहुँचती, वहाँ लोग आगे आए। चेन्नई में वाइल्डलाइफ़ टीम ने मरीना बीच से करीब 10,000 अंडे उठाए... और 8,834 बच्चे समंदर में छोड़े। मार्च 2023 में होन्नावर में 86 घोंसले मिले — 3 किलोमीटर में, 5,000 से ज़्यादा अंडे।",
+   "shots": [
+    {
+     "cue": "होन्नावर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "होन्नावर, कर्नाटक"
+    },
+    {
+     "cue": "किलोमीटर",
+     "type": "info",
+     "kind": "bars",
+     "title": "होन्नावर में घोंसले",
+     "sub": "3 किलोमीटर के बीच पर",
+     "items": [
+      {
+       "label": "2008",
+       "value": 34.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "2023",
+       "value": 86.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "जवाब",
+   "date": "आज",
+   "narration": "तो असली जवाब ये है। ये कछुए उसी बीच पर लौटते हैं, जहाँ पैदा हुए — ये homing है। वहाँ पहुँचकर वो अंधेरी रात और दक्षिणी हवा का इंतज़ार करते हैं। और फिर सब एक साथ निकल पड़ते हैं। क्यों? क्योंकि लाखों अंडों में से शायद दो ही बचते हैं। भीड़ ही इनका बीमा है।",
+   "shots": [
+    {
+     "cue": "homing",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "वही बीच"
+    },
+    {
+     "cue": "बीमा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "भीड़ ही बीमा"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Costa Rica",
+    "Mexico"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "बहस जारी है",
+   "date": "आज",
+   "narration": "लेकिन एक बात आज भी तय नहीं — कि ये भीड़ population को सँभालती है, या सिर्फ़ दिखती बड़ी है। वैज्ञानिक आज भी बहस कर रहे हैं। आपको क्या लगता है? कमेंट में बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "बहस",
+     "type": "map",
+     "focus": [
+      "India",
+      "Mexico",
+      "Costa Rica"
+     ],
+     "highlight": [
+      "India",
+      "Mexico",
+      "Costa Rica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "आज भी बहस"
+    },
+    {
+     "cue": "कमेंट",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "आपका जवाब?"
+    }
+   ]
+  }
+ ]
+}
