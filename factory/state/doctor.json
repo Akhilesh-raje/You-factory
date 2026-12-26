@@ -795,8 +795,8 @@
   "run": "51905964897",
   "date": "2026-12-26 06:09",
   "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step failed due to a temporary network or API connection timeout when attempting to publish the long-form video and its shorts.",
-  "action": "re-ran the factory once"
+  "kind": "quota",
+  "summary": "The YouTube Data API daily quota (10,000 units) has been exceeded. Each video upload costs approximately 1,600 units, and the logs show multiple successful uploads were already completed today.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
