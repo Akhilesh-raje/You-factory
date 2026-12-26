@@ -1,13 +1,5 @@
 [
  {
-  "run": "51667613770",
-  "date": "2026-12-24 21:28",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51669085824",
   "date": "2026-12-24 21:37",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "unknown",
   "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
   "action": "opened an issue"
+ },
+ {
+  "run": "51921837620",
+  "date": "2026-12-26 09:06",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "Both the YouTube upload and Google Drive archive steps are failing with exit code 1, which indicates a shared authentication failure, likely an expired or revoked Google OAuth refresh token.",
+  "action": "opened an issue for you"
  }
 ]
