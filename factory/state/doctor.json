@@ -1,13 +1,5 @@
 [
  {
-  "run": "51648189700",
-  "date": "2026-12-24 19:29",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated run failed because both the Google Gemini and OpenRouter free-tier LLMs exhausted their daily API request quotas (HTTP 429 rate limit exceeded), preventing the factory from writing the episode.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51650059796",
   "date": "2026-12-24 19:39",
   "step": "6 Upload to YouTube",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "quota",
   "summary": "The YouTube channel has reached its daily upload limit (uploadLimitExceeded), causing all long-form and short video uploads to fail for this episode.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51899303405",
+  "date": "2026-12-26 05:08",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube API rejected the video uploads because the daily upload limit for the channel has been exceeded.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
