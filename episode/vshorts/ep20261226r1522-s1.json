@@ -1,0 +1,50 @@
+{
+ "title": "THE HOLY VALLEY / WHERE IS LALISH?",
+ "shortTitle": [
+  "THE HOLY VALLEY",
+  "WHERE IS LALISH?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1522/lalish_the_holiest_site_in_e.jpg",
+   "caption": "Lalish valley",
+   "sub": "Northern Iraq",
+   "move": "in",
+   "narration": "Lalish is the holiest temple complex in the Yazidi religion, located about 60 kilometers north of Mosul.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iraq"
+   ],
+   "highlight": [
+    "Iraq"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "861 METERS",
+   "narration": "It sits at about 861 meters above sea level, nestled securely among three mountains in northern Iraq.",
+   "shots": [],
+   "bg": "images/ep20261226r1522/views_around_the_yezidi_shri.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1522/ezidis_celebrating_ezidi_new.jpg",
+   "caption": "Yazidi pilgrims",
+   "sub": "Lalish",
+   "move": "out",
+   "narration": "Yazidis are expected to make a pilgrimage to this luminous valley at least once in their lifetime.",
+   "shots": []
+  }
+ ]
+}

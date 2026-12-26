@@ -1,0 +1,51 @@
+{
+ "title": "THE NAME LALISH / SILENCE AND STONE",
+ "shortTitle": [
+  "THE NAME LALISH",
+  "SILENCE AND STONE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1522/lalish_the_holiest_site_in_e.jpg",
+   "caption": "Luminous Lalish",
+   "sub": "Sacred valley",
+   "move": "in",
+   "narration": "Yazidis call the sacred site Lalişa Nûranî, which translates directly to luminous Lalish.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iraq"
+   ],
+   "highlight": [
+    "Iraq"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "KURMANJI ROOTS",
+   "narration": "A popular explanation connects the name to two Kurmanji words: lal meaning mute and hiş meaning silence.",
+   "shots": [],
+   "bg": "images/ep20261226r1522/views_around_the_yezidi_shri.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261226r1522/ussher_1865_p454_gate_of_yez.jpg",
+   "caption": "Temple gate",
+   "sub": "Historical archive",
+   "move": "out",
+   "old": true,
+   "narration": "This serves as an ancient injunction to keep silent like a mute person inside the holy place.",
+   "shots": []
+  }
+ ]
+}
