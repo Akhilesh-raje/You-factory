@@ -1,13 +1,5 @@
 [
  {
-  "run": "51690610994",
-  "date": "2026-12-25 02:21",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "bug",
-  "summary": "The episode-writing script failed after four attempts because its Shorts section came back empty every time, and the script treats an empty Shorts list as a hard stop instead of retrying or falling back. One attempt also crashed on a missing 'scenes' field, showing the code doesn't handle incomplete AI responses.",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/389 - auto-merged and re-ran"
- },
- {
   "run": "51706690652",
   "date": "2026-12-25 03:24",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "Wikimedia Commons encountered temporary CirrusSearch rate-limiting/busy errors, and the downstream free LLMs returned sporadic invalid JSON payloads during multiple retry attempts.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "51998302614",
+  "date": "2026-12-26 21:54",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The automated factory exceeded the daily free quota limits on multiple LLM backends (Gemini and OpenRouter), resulting in request failures during script generation.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
