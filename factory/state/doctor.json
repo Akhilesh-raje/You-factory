@@ -1,13 +1,5 @@
 [
  {
-  "run": "51670373018",
-  "date": "2026-12-24 21:54",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51672801065",
   "date": "2026-12-24 22:04",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "quota",
   "summary": "The workflow exhausted the daily free usage limits for all configured AI models (Gemini and OpenRouter) and also encountered temporary capacity issues with the Wikimedia search API.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "51931372549",
+  "date": "2026-12-26 10:36",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "All available free LLM models (including Gemini and OpenRouter free tiers) failed due to rate limits and service quotas (HTTP 429 and HTTP 503 errors) while trying to write the episode.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
