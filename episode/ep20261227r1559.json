@@ -1,0 +1,1061 @@
+{
+ "title": "Why Do These Orcas Intentionally STRAND Themselves?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/killerwhales_jumping.jpg",
+   "caption": "Apex ocean predator",
+   "sub": "Aleutian waters",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "A six-ton apex predator deliberately charges straight out of the surf and throws its entire body onto dry stones. I'm Maya, welcome to Polo—and this hunting move honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "body",
+     "type": "image",
+     "src": "images/ep20261227r1559/panoramica_en_peninsula_vald.jpg",
+     "caption": "Valdés Peninsula",
+     "sub": "Chubut, Argentina",
+     "move": "left"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "Uruguay"
+     ],
+     "highlight": [
+      "Argentina"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PATAGONIAN COAST"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/female_orca_scale.jpg",
+   "caption": "Orca size comparison",
+   "sub": "Massive body mass",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "For almost any whale on Earth, stranding on a shoreline is a fatal accident. Their massive weight compresses their organs without seawater to support them, leaving them helpless.",
+   "shots": [
+    {
+     "cue": "fatal",
+     "type": "image",
+     "src": "images/ep20261227r1559/naturalis_biodiversity_cente.jpg",
+     "caption": "Heavy bone structure",
+     "sub": "Naturalis Museum",
+     "move": "in"
+    },
+    {
+     "cue": "organs",
+     "type": "image",
+     "src": "images/ep20261227r1559/whale_of_greifswald_from_rea.jpg",
+     "caption": "Stranded whale record",
+     "sub": "Greifswald, 1545",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Argentina"
+   ],
+   "highlight": [
+    "Argentina"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "VALDÉS PENINSULA",
+   "date": "PRESENT DAY",
+   "narration": "Yet along the gravel beaches of the Valdés Peninsula in Argentina, killer whales do not avoid the shallows. They accelerate right into them... but why risk everything for a single lunge?",
+   "shots": [
+    {
+     "cue": "accelerate",
+     "type": "image",
+     "src": "images/ep20261227r1559/waves_in_pacifica_1.jpg",
+     "caption": "Crashing surf zone",
+     "sub": "Shallow breaker line",
+     "move": "right"
+    },
+    {
+     "cue": "everything",
+     "type": "image",
+     "src": "images/ep20261227r1559/warren_garst_describes_kille.jpg",
+     "caption": "Hunting observation",
+     "sub": "Coastal Patagonia",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A TEN-TON MACHINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/orca_sexual_dimorphism.jpg",
+   "caption": "Male vs female anatomy",
+   "sub": "Sexual dimorphism",
+   "move": "left",
+   "date": "BIOLOGY",
+   "narration": "To understand the sheer danger of hitting land, look at what an orca actually is. Males typically range between six and eight meters long, weighing well in excess of six tons.",
+   "shots": [
+    {
+     "cue": "meters",
+     "type": "info",
+     "kind": "bars",
+     "title": "Orca Length Ranges",
+     "sub": "meters",
+     "items": [
+      {
+       "label": "Female Min",
+       "value": 5.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Male Typical",
+       "value": 8.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Record Male",
+       "value": 10.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "tons",
+     "type": "image",
+     "src": "images/ep20261227r1559/typical_killer_whale_marking.jpg",
+     "caption": "Orca pigmentation",
+     "sub": "Distinctive markings",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Body Mass Scale",
+   "items": [
+    {
+     "label": "Newborn Calf",
+     "value": "180 kg",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Record Male",
+     "value": ">10,000 kg",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "BIOLOGY",
+   "narration": "Large males can even surpass ten tons, while newborn calves start life weighing around one hundred and eighty kilograms. Their insulating layer of blubber alone measures up to ten centimeters thick.",
+   "shots": [
+    {
+     "cue": "calves",
+     "type": "image",
+     "src": "images/ep20261227r1559/091201_south_georgia_orca_52.jpg",
+     "caption": "Orca surfacing",
+     "sub": "Southern Ocean",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "blubber",
+     "type": "image",
+     "src": "images/ep20261227r1559/naturalis_biodiversity_cente.jpg",
+     "caption": "Robust skeleton",
+     "sub": "Museum specimen",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/orcinus_citoniensis_jpg.jpg",
+   "caption": "Dolphin family ancestor",
+   "sub": "Fossil record",
+   "move": "right",
+   "date": "BIOLOGY",
+   "narration": "They are the largest members of the oceanic dolphin family, propelled by paddle-shaped pectoral fins and immense tail flukes. In open water, nothing touches them. But an adult needs about two hundred and twenty-seven kilograms of food every single day.",
+   "shots": [
+    {
+     "cue": "flukes",
+     "type": "image",
+     "src": "images/ep20261227r1559/orcinus_orca_vestfjord.jpg",
+     "caption": "Tail fluke action",
+     "sub": "Vestfjord, Norway",
+     "move": "in"
+    },
+    {
+     "cue": "kilograms",
+     "type": "image",
+     "src": "images/ep20261227r1559/killer_whale_chasing_chinook.jpg",
+     "caption": "Active foraging",
+     "sub": "Salish Sea",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WORLDS APART",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iceland",
+    "Ireland"
+   ],
+   "highlight": [
+    "Iceland"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NORTH ATLANTIC RANGE",
+   "date": "GLOBAL OCEAN",
+   "narration": "With at least fifty thousand orcas worldwide, you might expect them to hunt whatever swims past. Instead, global populations split into strict specialists that refuse to eat like their neighbors.",
+   "shots": [
+    {
+     "cue": "specialists",
+     "type": "image",
+     "src": "images/ep20261227r1559/transient_orcas_3727711709.jpg",
+     "caption": "Transient pod",
+     "sub": "Mammal-eating type",
+     "move": "right"
+    },
+    {
+     "cue": "neighbors",
+     "type": "image",
+     "src": "images/ep20261227r1559/antarctic_killer_whale_types.jpg",
+     "caption": "Antarctic orca types",
+     "sub": "Morphological forms",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/killer_whale_chasing_chinook.jpg",
+   "caption": "Salmon specialist",
+   "sub": "Pacific Northwest",
+   "move": "left",
+   "date": "GLOBAL OCEAN",
+   "narration": "In the northeast Pacific, resident pods feed on fish, relying on Chinook salmon for about sixty-five percent of their salmon diet. They ignore marine mammals completely.",
+   "shots": [
+    {
+     "cue": "percent",
+     "type": "info",
+     "kind": "bars",
+     "title": "Resident Diet Composition",
+     "sub": "% of salmon eaten",
+     "items": [
+      {
+       "label": "Chinook Salmon",
+       "value": 65.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Other Salmon",
+       "value": 35.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "mammals",
+     "type": "image",
+     "src": "images/ep20261227r1559/killerwhales_jumping.jpg",
+     "caption": "Pacific residents",
+     "sub": "Coastal foragers",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/orcinus_orca_vestfjord.jpg",
+   "caption": "Carousel slap technique",
+   "sub": "Norway fjord",
+   "move": "in",
+   "date": "GLOBAL OCEAN",
+   "narration": "Meanwhile, Norwegian orcas gather herring by blowing bubble nets and slapping the school with their tails, stunning fifteen fish at a strike. Across New Zealand, they flip stingrays and sharks to paralyze them.",
+   "shots": [
+    {
+     "cue": "fifteen",
+     "type": "image",
+     "src": "images/ep20261227r1559/yellow_tang_arp.jpg",
+     "caption": "Prey tracking",
+     "sub": "Underwater focus",
+     "move": "left"
+    },
+    {
+     "cue": "paralyze",
+     "type": "image",
+     "src": "images/ep20261227r1559/kw_attack_stbw.jpg",
+     "caption": "Targeted predation",
+     "sub": "Open ocean hunt",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/transient_orcas_3727711709.jpg",
+   "caption": "Transient mammal hunters",
+   "sub": "Pacific waters",
+   "move": "right",
+   "date": "GLOBAL OCEAN",
+   "narration": "Mammal-eating transients hunt porpoises, dolphins, and even larger whales by chasing them to total exhaustion. Every population invents its own playbook—and in Patagonia, that playbook led straight to the shore.",
+   "shots": [
+    {
+     "cue": "exhaustion",
+     "type": "image",
+     "src": "images/ep20261227r1559/killer_whales_hunting_a_seal.jpg",
+     "caption": "Pursuing prey",
+     "sub": "Graham Coast",
+     "move": "in"
+    },
+    {
+     "cue": "patagonia",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "Uruguay"
+     ],
+     "highlight": [
+      "Argentina"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PATAGONIAN REGION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PATAGONIAN AMBUSH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/panoramica_en_peninsula_vald.jpg",
+   "caption": "Península Valdés coastline",
+   "sub": "Chubut, Argentina",
+   "move": "out",
+   "date": "VALDÉS PENINSULA",
+   "narration": "Off the coast of Chubut, Argentina, the Valdés Peninsula forms a protected nursery where marine life gathers by the thousands. Sea lions, elephant seals, and penguins crowd the water's edge, seemingly safe on dry land.",
+   "shots": [
+    {
+     "cue": "chubut",
+     "type": "map",
+     "focus": [
+      "Argentina"
+     ],
+     "highlight": [
+      "Argentina"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VALDÉS COASTLINE"
+    },
+    {
+     "cue": "penguins",
+     "type": "image",
+     "src": "images/ep20261227r1559/magellanic_penguin_valdes_pe.jpg",
+     "caption": "Magellanic penguin colony",
+     "sub": "Valdés Peninsula",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/warren_garst_describes_kille.jpg",
+   "caption": "Coastal hunting patrol",
+   "sub": "Shallow approach",
+   "move": "left",
+   "fit": "contain",
+   "date": "VALDÉS PENINSULA",
+   "narration": "Under the surf, a small group of orcas cruises silently. Instead of using clicks that alert their warm-blooded prey, they rely on eyesight and memory, timing incoming swells.",
+   "shots": [
+    {
+     "cue": "eyesight",
+     "type": "image",
+     "src": "images/ep20261227r1559/typical_killer_whale_marking.jpg",
+     "caption": "White eye patch",
+     "sub": "Sharp vision",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "swells",
+     "type": "image",
+     "src": "images/ep20261227r1559/waves_in_pacifica_1.jpg",
+     "caption": "Inshore breakers",
+     "sub": "Wave timing",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/killer_whales_hunting_a_seal.jpg",
+   "caption": "Inshore strike",
+   "sub": "Nearshore surface attack",
+   "move": "in",
+   "date": "VALDÉS PENINSULA",
+   "narration": "Then, in a burst of speed, an adult rides the wave crest straight onto the stones, seizing prey right from the wash. But grab your food... and you are now completely beached.",
+   "shots": [
+    {
+     "cue": "stones",
+     "type": "image",
+     "src": "images/ep20261227r1559/albert_bierstadt_seal_rock_c.jpg",
+     "caption": "Rocky surf line",
+     "sub": "Shore hazard",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "beached",
+     "type": "image",
+     "src": "images/ep20261227r1559/female_orca_scale.jpg",
+     "caption": "Vulnerable stranded body",
+     "sub": "Weight on land",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ART OF ESCAPE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/okapi2.jpg",
+   "caption": "Pebble shoreline slope",
+   "move": "in",
+   "sub": "Tidal trap zone",
+   "date": "SURVIVAL",
+   "narration": "This is where intentional beaching becomes terrifying. If the whale mistimes the tide or lands at the wrong angle, the receding water leaves tons of muscle and blubber pinned to the rocks.",
+   "shots": [
+    {
+     "cue": "angle",
+     "type": "image",
+     "src": "images/ep20261227r1559/killer_whales_hunting_a_crab.jpg",
+     "caption": "Retreating surf",
+     "move": "in",
+     "sub": "Rapid water drop"
+    },
+    {
+     "cue": "pinned",
+     "type": "image",
+     "src": "images/ep20261227r1559/mesoplodon_mirus_true_s_beak.jpg",
+     "caption": "Heavy bone cage",
+     "move": "in",
+     "sub": "Crushing gravity"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/urville_patagonians.jpg",
+   "caption": "Powerful caudal muscles",
+   "move": "in",
+   "sub": "Tail power",
+   "date": "SURVIVAL",
+   "narration": "To escape, the orca does something extraordinary. It violently arches its spine, thrashing its body from side to side to carve a trench into the loose gravel while waiting for the next breaker to lift it free.",
+   "shots": [
+    {
+     "cue": "trench",
+     "type": "image",
+     "src": "images/ep20261227r1559/1862_johnson_map_of_brazil_p.jpg",
+     "caption": "Beach maneuver",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Shallow water work"
+    },
+    {
+     "cue": "breaker",
+     "type": "image",
+     "src": "images/ep20261227r1559/091201_south_georgia_orca_52.jpg",
+     "caption": "Returning to water",
+     "sub": "Wave recovery",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/page35_historia_de_la_patago.jpg",
+   "caption": "Saddle patch ID",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Unique individual patterns",
+   "date": "SURVIVAL",
+   "narration": "Scientists studying these animals through photographic identification of their dorsal fins and saddle patches noticed something incredible. Only a handful of individuals in this specific pod actually perform the maneuver.",
+   "shots": [
+    {
+     "cue": "patches",
+     "type": "image",
+     "src": "images/ep20261227r1559/orca_sexual_dimorphism.jpg",
+     "caption": "Dorsal variations",
+     "sub": "Individual tracking",
+     "move": "out"
+    },
+    {
+     "cue": "maneuver",
+     "type": "image",
+     "src": "images/ep20261227r1559/page39_historia_de_la_patago.jpg",
+     "caption": "Pod members",
+     "move": "in",
+     "sub": "Family unit"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TAUGHT, NOT BORN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/page69_historia_de_la_patago.jpg",
+   "caption": "Mother and calf pod",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Matrilineal group",
+   "date": "ANIMAL CULTURE",
+   "narration": "Calves do not hatch this lethal skill from instinct. Matriarchs deliberately teach them. Mothers guide their young right into the breaker line, pushing them onto the shallows and supervising as the calves practice wriggling back into the tide.",
+   "shots": [
+    {
+     "cue": "instinct",
+     "type": "image",
+     "src": "images/ep20261227r1559/1787_map_of_south_america.jpg",
+     "caption": "Young orca surfacing",
+     "move": "in",
+     "sub": "Learning in surf"
+    },
+    {
+     "cue": "wriggling",
+     "type": "image",
+     "src": "images/ep20261227r1559/argentina_bei_specklin.jpg",
+     "caption": "Gravel training ground",
+     "move": "in",
+     "sub": "Patagonian beach"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/anales_de_la_sociedad_cient.jpg",
+   "caption": "Hunting lesson",
+   "move": "in",
+   "sub": "Coordinated beaching",
+   "date": "ANIMAL CULTURE",
+   "narration": "If a calf gets stuck, the mother charges in to nudge it loose. It takes years of perilous training before a young whale dares to beach itself during a real hunt.",
+   "shots": [
+    {
+     "cue": "nudge",
+     "type": "image",
+     "src": "images/ep20261227r1559/killer_whales_hunting_a_crab.jpg",
+     "caption": "Pod cooperation",
+     "sub": "Family assistance",
+     "move": "in"
+    },
+    {
+     "cue": "perilous",
+     "type": "image",
+     "src": "images/ep20261227r1559/fmib_41792_adirondack_black.jpg",
+     "caption": "Scale of commitment",
+     "move": "in",
+     "fit": "contain",
+     "sub": "High-risk maneuver"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Argentina",
+    "Uruguay"
+   ],
+   "highlight": [
+    "Argentina"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ISOLATED TRADITION",
+   "date": "ANIMAL CULTURE",
+   "narration": "Biologists consider this one of the clearest examples of animal culture anywhere on Earth. Because if this tiny family line ever vanished, the knowledge of how to walk on land would die with them.",
+   "shots": [
+    {
+     "cue": "earth",
+     "type": "image",
+     "src": "images/ep20261227r1559/through_the_heart_of_patagon.jpg",
+     "caption": "Distinct pod cultures",
+     "move": "in",
+     "sub": "Learned traditions"
+    },
+    {
+     "cue": "land",
+     "type": "image",
+     "src": "images/ep20261227r1559/tehuelche_chief_son_1864.jpg",
+     "caption": "Valdés shoreline",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Patagonia, Argentina"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/florence_dixie_across_patago.jpg",
+   "caption": "Polo journey",
+   "move": "in",
+   "sub": "Explore our world",
+   "date": "ANIMAL CULTURE",
+   "narration": "If you saw an eight-ton whale lunge onto the beach right in front of you, would you run or stay to watch? I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "watch",
+     "type": "image",
+     "src": "images/ep20261227r1559/magellanic_penguin_valdes_pe.jpg",
+     "caption": "Patagonian wildlife",
+     "sub": "Valdés shore",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "every",
+     "type": "map",
+     "focus": [
+      "Argentina"
+     ],
+     "highlight": [
+      "Argentina"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FRAGILE BLOODLINE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/perosa_argentina_platz.jpg",
+   "caption": "Specialized pod feeding",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Antarctic waters",
+   "date": "CONSERVATION",
+   "narration": "This extreme specialization comes with a terrifying downside. Because these advanced hunting strategies are cultural rather than programmed by genetics, a pod cannot simply change its diet when environmental conditions shift. If their traditional prey species collapses, the entire family line faces sudden, catastrophic starvation.",
+   "shots": [
+    {
+     "cue": "genetics",
+     "type": "image",
+     "src": "images/ep20261227r1559/mesoplodon_mirus_true_s_beak.jpg",
+     "caption": "Whale skeletal structure",
+     "sub": "Museum specimen",
+     "move": "left"
+    },
+    {
+     "cue": "starvation",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "United States of America"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PACIFIC COAST"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/text_page_argentina_ia_dr_te.jpg",
+   "caption": "Historic survey text",
+   "sub": "Patagonian records",
+   "move": "right",
+   "old": true,
+   "date": "CONSERVATION",
+   "narration": "Across the globe, mounting human pressures are pushing these specialized orca communities to the absolute brink. Populations face severe local prey depletion, habitat loss, conflicts with commercial fisheries, and toxic contamination from industrial PCBs, which steadily accumulate and concentrate inside their thick insulating layer of blubber.",
+   "shots": [
+    {
+     "cue": "depletion",
+     "type": "image",
+     "src": "images/ep20261227r1559/albert_bierstadt_seal_rock_c.jpg",
+     "caption": "Coastal seal colony",
+     "sub": "Shoreline habitat",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "blubber",
+     "type": "info",
+     "kind": "compare",
+     "title": "Orca Pulse Rate",
+     "items": [
+      {
+       "label": "Surface Pulse",
+       "value": "60 bpm",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Submerged Pulse",
+       "value": "30 bpm",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/anales_de_la_sociedad_cient.jpg",
+   "caption": "Scientific records",
+   "sub": "Marine study archives",
+   "move": "out",
+   "old": true,
+   "date": "CONSERVATION",
+   "narration": "Historically, captures for marine parks also devastated local groups by removing key young animals. In late 2005, the southern resident orcas were added to the US Endangered Species list. Despite intense protection efforts, recovering numbers remains an uphill battle when specialized food sources disappear.",
+   "shots": [
+    {
+     "cue": "endangered",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "United States of America"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SALISH SEA HABITAT"
+    },
+    {
+     "cue": "disappear",
+     "type": "info",
+     "kind": "bars",
+     "title": "Global Orca Distribution",
+     "sub": "individuals estimated",
+     "items": [
+      {
+       "label": "Antarctic",
+       "value": 25000.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Tropical Pacific",
+       "value": 8500.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "NE Pacific",
+       "value": 2700.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/antarctic_killer_whale_types.jpg",
+   "caption": "Distinct ecotypes",
+   "sub": "Antarctic studies",
+   "move": "left",
+   "fit": "contain",
+   "date": "CONSERVATION",
+   "narration": "Protecting these animals is further complicated by a massive scientific puzzle. The International Union for Conservation of Nature still classifies the orca's conservation status as data deficient. That is because scientists cannot agree on whether the killer whale is one single global species or several completely distinct ones.",
+   "shots": [
+    {
+     "cue": "deficient",
+     "type": "image",
+     "src": "images/ep20261227r1559/whale_of_greifswald_from_rea.jpg",
+     "caption": "Historical Greifswald record",
+     "sub": "1545 archive",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "species",
+     "type": "image",
+     "src": "images/ep20261227r1559/orcinus_citoniensis_jpg.jpg",
+     "caption": "Fossil ancestor",
+     "sub": "Extinct dolphin relative",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/1862_johnson_map_of_brazil_p.jpg",
+   "caption": "Historic South America",
+   "sub": "1862 Johnson map",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "CONSERVATION",
+   "narration": "Antarctic researchers have documented four separate types, labeled A through D, while eastern North Pacific residents and transients show clear genetic divides. When a localized hunting culture disappears, we are not just losing a behavioral quirk. We may be watching an entire evolutionary branch vanish into the dark.",
+   "shots": [
+    {
+     "cue": "transients",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "United States of America"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTH PACIFIC RANGE"
+    },
+    {
+     "cue": "branch",
+     "type": "image",
+     "src": "images/ep20261227r1559/page35_historia_de_la_patago.jpg",
+     "caption": "Patagonia chronicle",
+     "sub": "1841 historical account",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BEYOND INSTINCT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/page39_historia_de_la_patago.jpg",
+   "caption": "Patagonian exploration",
+   "sub": "Historical archive",
+   "move": "right",
+   "old": true,
+   "date": "ANIMAL MINDS",
+   "narration": "So why do Patagonian orcas take the lethal gamble of throwing their bodies onto dry gravel? The answer comes down to raw survival and basic energy math. An average adult killer whale must consume about two hundred and twenty-seven kilograms of fresh meat every single day.",
+   "shots": [
+    {
+     "cue": "energy",
+     "type": "info",
+     "kind": "compare",
+     "title": "Daily Calorie Demand",
+     "items": [
+      {
+       "label": "Adult Food/Day",
+       "value": "227 kg",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Newborn Calf",
+       "value": "180 kg",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "kilograms",
+     "type": "image",
+     "src": "images/ep20261227r1559/kw_attack_stbw.jpg",
+     "caption": "Marine mammal hunt",
+     "sub": "Open ocean chase",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/page69_historia_de_la_patago.jpg",
+   "caption": "Southern coast survey",
+   "sub": "1841 report",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "ANIMAL MINDS",
+   "narration": "Along the gravel coastlines of Chubut, thousands of seals and sea lions haul out onto the stones, assuming the surf line marks a boundary no ocean predator can cross. To unlock that rich supply of food, the Valdés Peninsula orcas turned beach stranding into a calculated ambush technique.",
+   "shots": [
+    {
+     "cue": "predator",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "Uruguay"
+     ],
+     "highlight": [
+      "Argentina"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PATAGONIAN COAST"
+    },
+    {
+     "cue": "technique",
+     "type": "image",
+     "src": "images/ep20261227r1559/through_the_heart_of_patagon.jpg",
+     "caption": "Patagonian frontier",
+     "sub": "1902 survey",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/urville_patagonians.jpg",
+   "caption": "Indigenous peoples record",
+   "sub": "Urville exploration",
+   "move": "left",
+   "date": "ANIMAL MINDS",
+   "narration": "Centuries ago, Basque sailors dubbed these creatures 'asesina ballena'—whale killer—after witnessing them hunt giant baleen whales in open seas. While Western sailors long feared them as ruthless sea monsters, indigenous peoples in Peru, Australia, and the Pacific Northwest revered them as powerful spiritual guardians.",
+   "shots": [
+    {
+     "cue": "feared",
+     "type": "image",
+     "src": "images/ep20261227r1559/tehuelche_chief_son_1864.jpg",
+     "caption": "Tehuelche leaders",
+     "sub": "Patagonia, 1864",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "australia",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTHERN OCEAN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/cacique_tehuelche_pap_n.jpg",
+   "caption": "Patagonian portrait",
+   "sub": "Historical archive",
+   "move": "in",
+   "fit": "contain",
+   "date": "ANIMAL MINDS",
+   "narration": "Yet despite their immense strength and bone-crushing bite, wild orcas have never treated humans as food. Not a single fatal attack on a human has ever been recorded in the wild. Captive whales have injured and killed handlers, but in nature, their violence is targeted strictly at learned prey.",
+   "shots": [
+    {
+     "cue": "wild",
+     "type": "image",
+     "src": "images/ep20261227r1559/florence_dixie_across_patago.jpg",
+     "caption": "Across Patagonia",
+     "sub": "Historical expedition",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "prey",
+     "type": "image",
+     "src": "images/ep20261227r1559/yellow_tang_arp.jpg",
+     "caption": "Target species",
+     "sub": "Marine fauna",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1559/1787_map_of_south_america.jpg",
+   "caption": "South American continent",
+   "sub": "1787 cartography",
+   "move": "right",
+   "date": "ANIMAL MINDS",
+   "narration": "Intentional beaching is not robotic instinct. It is genuine culture—a body of knowledge preserved by grandmothers and handed down across generations on the tide line. If you stood on that gravel beach, would you feel terror or amazement? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "generations",
+     "type": "map",
+     "focus": [
+      "Argentina"
+     ],
+     "highlight": [
+      "Argentina"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VALDÉS SHORES"
+    },
+    {
+     "cue": "amazement",
+     "type": "image",
+     "src": "images/ep20261227r1559/2019_03_01_01_armada_argenti.jpg",
+     "caption": "Patagonian coastlines",
+     "move": "in",
+     "sub": "Historical record"
+    }
+   ]
+  }
+ ]
+}
