@@ -1,0 +1,854 @@
+{
+ "title": "Kannauj ki MITTI se itni khushboodaar itr kaise banti hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/perfume_bottle_lacma_m_91_24.jpg",
+   "caption": "Kannauj perfume bottle",
+   "sub": "India",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "सोचिए... बारिश की पहली बूंदें जब सूखी ज़मीन पर गिरती हैं, तो जो सोंधी खुशबू उठती है, उसे आप किसी बोतल में बंद करके हमेशा के लिए रख लें! मैं हूँ मीरा, और Polo Hindi पर आज की कहानी इसी पर है।",
+   "shots": [
+    {
+     "cue": "खुशबू",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KANNADJ REGION"
+    },
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/theheritagearc.jpg",
+     "caption": "The Heritage ARC",
+     "sub": "Uttar Pradesh",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/019xzz000004324u00012000_svc.jpg",
+   "caption": "Kannauj on the bank of Ganges",
+   "sub": "Kannauj",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "उत्तर प्रदेश का एक पुराना शहर है—कन्नौज। यहाँ की हवाओं में सिर्फ इतिहास नहीं, बल्कि दुनिया के सबसे महंगे और पारंपरिक इत्र की महक घुली है। लेकिन यह जादू काम कैसे करता है?",
+   "shots": [
+    {
+     "cue": "इतिहास",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/statue_of_king_jaichand_of_k.jpg",
+     "caption": "Statue of King Jaichand",
+     "sub": "Kannauj",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MAHODAYA SE KANYAKUBJA TAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/varma_vishvamitra_meditation.jpg",
+   "caption": "Sage Vishwamitra meditating",
+   "sub": "Ancient India",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "ANCIENT ERA",
+   "narration": "रामायण काल में इसे 'महोदया' कहा जाता था। राजा कुशानाभ ने इस शहर की नींव रखी थी, जिनकी सौ बेटियों के कथा से इसका प्राचीन नाम कन्याकुब्ज पड़ा।",
+   "shots": [
+    {
+     "cue": "नींव",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT KANNAUJ",
+     "era": 400,
+     "realm": "Gupta Empire",
+     "date": "400 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/skanda_from_kannuaj.jpg",
+   "caption": "Sculpture from Kannauj",
+   "sub": "8th Century",
+   "move": "right",
+   "fit": "contain",
+   "date": "ANCIENT ERA",
+   "narration": "छठी शताब्दी आते-आते, मौखरी वंश ने यहाँ अपनी ताकत बढ़ाई। और फिर सम्राट हर्षवर्धन के राज में यह बड़े बौद्ध मठों वाला पूरे उत्तर भारत का सबसे समृद्ध शहर बन गया।",
+   "shots": [
+    {
+     "cue": "सम्राट",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/coin_of_samudragupta_battle.jpg",
+     "caption": "Gupta coin",
+     "sub": "Kannauj",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TRIPARTITE STRUGGLE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TRIPARTITE STRUGGLE",
+   "era": 800,
+   "realm": "Abbasid Caliphate",
+   "date": "8TH-10TH CENTURY",
+   "narration": "इस शहर की दौलत इतनी बड़ी थी कि आठवीं से दसवीं शताब्दी के बीच, तीन बड़े राजवंशों में इसे पाने के लिए खून-खराबा हुआ।",
+   "shots": [
+    {
+     "cue": "दौलत",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/chunar_fort_mirzapur_uttar_p.jpg",
+     "caption": "Chunar Fort",
+     "sub": "Uttar Pradesh",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/mughal_empire_flag_map.jpg",
+   "caption": "Historical map reference",
+   "sub": "India",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "8TH-10TH CENTURY",
+   "narration": "गुर्जर-प्रतिहार, पाल और राष्ट्रकूट राजवंशों के बीच इस त्रिपक्षीय संघर्ष का मकसद सिर्फ एक था—आर्यावर्त के इस सबसे बड़े और सबसे अमीर केंद्र पर कब्जा करना।",
+   "shots": [
+    {
+     "cue": "संघर्ष",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/residency_lucknow_uttar_prad.jpg",
+     "caption": "Residency Lucknow",
+     "sub": "Uttar Pradesh",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DEG AUR BHAPKA KI KALA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/indian_perfume_bottle_saam_1.jpg",
+   "caption": "Decorative artwork",
+   "sub": "India",
+   "move": "left",
+   "fit": "contain",
+   "date": "MUGHAL ERA",
+   "narration": "मुगल काल से यहाँ इत्र बनाने की कला अपने चरम पर पहुँची। आज भी कन्नौज में दो सौ से ज्यादा परफ्यूम डिस्टिलरीज इस विरासत को संभाल रही हैं।",
+   "shots": [
+    {
+     "cue": "कन्नौज",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/abbas_ii_of_persia_and_the_m.jpg",
+     "caption": "Mughal ambassador",
+     "sub": "17th Century",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/shah_abbas_the_great_receivi.jpg",
+   "caption": "Mughal reception",
+   "sub": "1618",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "MUGHAL ERA",
+   "narration": "यहाँ कोई आधुनिक मशीनें काम नहीं करतीं। कारीगर आज भी पुरानी 'देग' और 'भपका' विधि का इस्तेमाल करते हैं, जो पीढ़ियों से चली आ रही तांबे के बर्तनों की हाइड्रो-डिस्टिलेशन प्रक्रिया है।",
+   "shots": [
+    {
+     "cue": "विधि",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/shah_alam_ii_1759_1806_the_b.jpg",
+     "caption": "Shah Alam II",
+     "sub": "Delhi",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MITT KA ASLI JADOO",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/goddess_annapurna_temple_tir.jpg",
+   "caption": "Ancient temple",
+   "sub": "Uttar Pradesh",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "गुलाब, चमेली, खस, केवड़ा और मोगरा—हजारों लोग इस काम में सीधे जुड़े हैं। और जब तांबे की देग में फूल पकते हैं, तो उनकी असली रूह बूंद-बूंद करके बाहर आती है।",
+   "shots": [
+    {
+     "cue": "मोगरा",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/annapurna_temple_kannauj_utt.jpg",
+     "caption": "Panchayati temple",
+     "sub": "Kannauj",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/kanpur_central_railway_stati.jpg",
+   "caption": "Kanpur Central",
+   "sub": "Kanpur",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "2014 में कन्नौज के इत्र को जीआई टैग मिला, ताकि इसकी असली विरासत सुरक्षित रहे। क्या क्लाइमेट चेंज के इस दौर में यह प्राचीन खुशबू बच पाएगी? इतिहास इसका जवाब दे रहा है।",
+   "shots": [
+    {
+     "cue": "विरासत",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/painting_of_sher_shah_suri_f.jpg",
+     "caption": "Sher Shah Suri",
+     "sub": "Manuscript",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/indian_kathakar_storyteller.jpg",
+   "caption": "Indian storyteller",
+   "sub": "Traditional",
+   "move": "left",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "मैं हूँ मीरा। यह था Polo Hindi. क्या आपने कभी असली अत्तर सुंघा है? नीचे कमेंट्स में बताइए, और अगले मैप पर मिलने के लिए सब्सक्राइब करें!",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/theheritagearc.jpg",
+     "caption": "The Heritage ARC",
+     "sub": "Uttar Pradesh",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AADHUNIK CHUNAUTI AUR ASLI VIRASAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/kanpur_central_railway_stati.jpg",
+   "caption": "Kanpur Central",
+   "sub": "Kanpur",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "2011 की जनगणना के अनुसार करीब 84,862 लोगों की आबादी वाले इस शहर की साक्षरता दर भी लगभग 73 प्रतिशत है, जहाँ युवा अपनी नई तकदीर लिख रहे हैं।",
+   "shots": [
+    {
+     "cue": "आबादी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KANNAUJ DISTRICT",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/goddess_annapurna_temple_tir.jpg",
+   "caption": "Ancient temple",
+   "sub": "Uttar Pradesh",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "तिर्वा का सरकारी मेडिकल कॉलेज और इंजीनियरिंग कॉलेज यहाँ के युवाओं को नया भविष्य दे रहे हैं। जी टी रोड और दो रेलवे स्टेशन इसे देश से जोड़ते हैं।",
+   "shots": [
+    {
+     "cue": "कॉलेज",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/annapurna_temple_kannauj_utt.jpg",
+     "caption": "Panchayati temple",
+     "sub": "Kannauj",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/perfume_bottle_lacma_m_91_24.jpg",
+   "caption": "Perfume bottle",
+   "sub": "India",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "लेकिन सबसे बड़ा सवाल यह है कि क्या आने वाले समय में असली इत्र बच पाएगा? क्लाइमेट चेंज की वजह से फूलों के खिलने का मौसम unpredictable हो रहा है!",
+   "shots": [
+    {
+     "cue": "मौसम",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/havasupai_indian_man_dressin.jpg",
+     "caption": "Traditional hide dressing",
+     "sub": "Archive",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/indian_perfume_bottle_saam_1.jpg",
+   "caption": "Decorative artwork",
+   "sub": "India",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "फूल समय पर नहीं खिलेंगे, तो ताजे फूलों और मिट्टी से बनने वाला यह पारंपरिक अत्तर कैसे बनेगा? क्या केमिकल इसे पूरी तरह रिप्लेस कर देंगे?",
+   "shots": [
+    {
+     "cue": "केमिकल",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/varma_vishvamitra_meditation.jpg",
+     "caption": "Sage meditating",
+     "sub": "Ancient India",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/mughal_portuguese_treaty_166.jpg",
+   "caption": "Mughal Treaty",
+   "sub": "Historical",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "मिडिल ईस्ट, यूरोप और अमेरिका तक अपनी खुशबू भेजने वाला कन्नौज आज इस नई मुसीबत से जूझ रहा है। क्या हज़ारों कारीगरों की यह मेहनत कायम रहेगी?",
+   "shots": [
+    {
+     "cue": "मुसीबत",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/painting_of_mughal_emperor_a.jpg",
+     "caption": "Emperor Akbar meeting",
+     "sub": "1567",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/skanda_from_kannuaj.jpg",
+   "caption": "Skanda sculpture",
+   "sub": "8th Century",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "इतिहास गवाह है कि कन्नौज ने हर्षवर्धन के राज से लेकर सुरी तक के हमले झेले हैं। यह खुशबू भी इन बदलावों के बीच अपना रास्ता जरूर ढूंढ लेगी।",
+   "shots": [
+    {
+     "cue": "झेले",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/coin_of_samudragupta_battle.jpg",
+     "caption": "Gupta coin",
+     "sub": "Kannauj",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/indian_kathakar_storyteller.jpg",
+   "caption": "Storyteller",
+   "sub": "Traditional",
+   "move": "right",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "क्या आपने कभी असली 'मिट्टी अत्तर' या गुलाब के इत्र का इस्तेमाल किया है? नीचे कमेंट्स में लिखकर बताइए कि आपकी पसंदीदा खुशबू कौन सी है।",
+   "shots": [
+    {
+     "cue": "पसंद",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/chunar_uttar_pradesh_wikivoy.jpg",
+     "caption": "The Heritage ARC",
+     "move": "in",
+     "sub": "Uttar Pradesh"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/statue_of_king_jaichand_of_k.jpg",
+   "caption": "King Jaichand",
+   "sub": "Kannauj",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "मैं हूँ मीरा। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/019xzz000004324u00012000_svc.jpg",
+     "caption": "Ganges bank",
+     "sub": "Kannauj",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CHANDI SIKKA AUR SANNATA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/chunar_uttar_pradesh_wikivoy.jpg",
+   "caption": "Chunar Fort",
+   "sub": "Uttar Pradesh",
+   "move": "right",
+   "date": "MEDIEVAL ERA",
+   "narration": "इतिहास सिर्फ राजाओं की तलवारों से नहीं लिखा जाता। कभी-कभी एक शहर की बेमिसाल दौलत ही उसकी बर्बादी की सबसे बड़ी वजह बन जाती है।",
+   "shots": [
+    {
+     "cue": "बेमिसाल",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/william_baffin_northern_indi.jpg",
+     "caption": "Northern India Mughal Map",
+     "sub": "1625",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/situated_in_agra_uttar_prade.jpg",
+   "caption": "Agra architecture",
+   "sub": "Uttar Pradesh",
+   "move": "left",
+   "date": "MEDIEVAL ERA",
+   "narration": "1018 ईस्वी में, जब महमूद गज़नी ने कन्नौज पर हमला किया, तो उसने इस शहर की भव्यता अपनी आँखों से देखी थी, जो आसमान से बातें करता था।",
+   "shots": [
+    {
+     "cue": "गज़नी",
+     "type": "map",
+     "focus": [
+      "India",
+      "Afghanistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KANNAUJ ATTACK",
+     "era": 1000,
+     "realm": "Fatimid Caliphate",
+     "date": "1000 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/mughal_prince_visits_a_holy.jpg",
+   "caption": "Mughal prince and ascetic",
+   "sub": "Historical",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "MEDIEVAL ERA",
+   "narration": "उसने अपनी नजरों से देखा कि इस शहर की मजबूती और संरचना का कोई मुकाबला नहीं था, और फिर इस खजाने को बेरहमी से लूट लिया गया।",
+   "shots": [
+    {
+     "cue": "मुकाबला",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/chunar_fort_mirzapur_uttar_p.jpg",
+     "caption": "Chunar Fort",
+     "sub": "Mirzapur",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/residency_lucknow_uttar_prad.jpg",
+   "caption": "Residency Lucknow",
+   "sub": "Lucknow",
+   "move": "left",
+   "date": "MEDIEVAL ERA",
+   "narration": "लेकिन कन्नौज की मिट्टी सिर्फ राख बनकर नहीं रही। सदियाँ गुजरीं, नए राजा आए, और इस शहर की खुशबू ने हर तबाही के बाद अपनी राख से फिर जन्म लिया।",
+   "shots": [
+    {
+     "cue": "खुशबू",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/abbas_ii_of_persia_and_the_m.jpg",
+     "caption": "The Heritage ARC",
+     "move": "out",
+     "sub": "Uttar Pradesh"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/shah_alam_ii_1759_1806_the_b.jpg",
+   "caption": "Shah Alam II",
+   "sub": "Delhi",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "MEDIEVAL ERA",
+   "narration": "मुगल दरबारों से लेकर अवध के नवाबों तक, हर कोई यहाँ के पारंपरिक अत्तर का दीवाना था।",
+   "shots": [
+    {
+     "cue": "नवाब",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/shah_abbas_the_great_receivi.jpg",
+     "caption": "Shah Abbas",
+     "sub": "1618",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/mughal_empire_flag_map.jpg",
+   "caption": "Mughal Empire Flag Map",
+   "sub": "History",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "MEDIEVAL ERA",
+   "narration": "नवाब हाकिम मेहंदी अली खान ने तो शहर के विकास में अपनी पूरी ताकत झोंक दी थी। उनके बनाए घाट और मेटल रोड्स आज भी इस शहर की गवाही देते हैं।",
+   "shots": [
+    {
+     "cue": "उनके",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MEHDI GHAT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/mughal_portuguese_treaty_166.jpg",
+   "caption": "Mughal Treaty",
+   "sub": "1667",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "MEDIEVAL ERA",
+   "narration": "क्या आप जानते हैं कि अंग्रेजों के आने पर इस शहर को 'कैन्नौज' लिखा जाने लगा था? पर यहाँ के हुनरमंदों के हाथ और उनकी कला कभी नहीं बदले।",
+   "shots": [
+    {
+     "cue": "अंग्रेज",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/havasupai_indian_man_dressin.jpg",
+     "caption": "King Jaichand",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Kannauj"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/mughal_prince_visits_a_holy.jpg",
+   "caption": "Sage meditation",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Ancient India",
+   "date": "MEDIEVAL ERA",
+   "narration": "तांबे की देग में आग सुलगाना और बूंद-बूंद करके खुशबू निकालना कोई साधारण काम नहीं, बल्कि पीढ़ियों पुरानी तपस्या है।",
+   "shots": [
+    {
+     "cue": "तपस्या",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/william_baffin_northern_indi.jpg",
+     "caption": "Decorative artwork",
+     "move": "out",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/situated_in_agra_uttar_prade.jpg",
+   "caption": "Ancient temple",
+   "move": "out",
+   "sub": "Tirwa",
+   "date": "MEDIEVAL ERA",
+   "narration": "हजारों घरों के चूल्हे इसी इत्र कारोबार से जलते हैं। भारत की इस अनमोल विरासत ने दुनिया भर के बाजारों में अपनी एक अलग पहचान बनाई है।",
+   "shots": [
+    {
+     "cue": "बाजार",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/painting_of_mughal_emperor_a.jpg",
+     "caption": "Perfume bottle",
+     "move": "out",
+     "fit": "contain",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/painting_of_sher_shah_suri_f.jpg",
+   "caption": "Storyteller",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Traditional",
+   "date": "MEDIEVAL ERA",
+   "narration": "क्या आधुनिक दुनिया के सिंथेटिक परफ्यूम इस पारंपरिक हुनर को हरा पाएंगे? अगली कहानी में हम जानेंगे ऐसे ही एक और राज को।",
+   "shots": [
+    {
+     "cue": "हुनर",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/skanda_from_kannuaj.jpg",
+     "caption": "The Heritage ARC",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Uttar Pradesh"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AAKHRI BOOND AUR NAYA SAWAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/goddess_annapurna_temple_tir.jpg",
+   "caption": "Ganges bank",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Kannauj",
+   "date": "MODERN ERA",
+   "narration": "कन्नौज के गलियारों में आज भी सुबह की शुरुआत फूलों की खुशबू से होती है। यहाँ की हवाओं में सिर्फ गुलाब की महक नहीं, सदियों पुराना संघर्ष भी है।",
+   "shots": [
+    {
+     "cue": "संघर्ष",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MODERN KANNAUJ",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/annapurna_temple_kannauj_utt.jpg",
+   "caption": "Traditional hide dressing",
+   "move": "left",
+   "sub": "Archive",
+   "date": "MODERN ERA",
+   "narration": "मिट्टी अत्तर बनाने के लिए जो खास मिट्टी और तामझाम चाहिए, उसे तलाशना अब आसान नहीं रहा। बदलाव प्रकृति का नियम है, पर विरासत को बचाना इंसान की जिम्मेदारी है।",
+   "shots": [
+    {
+     "cue": "प्रकृति",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/varma_vishvamitra_meditation.jpg",
+     "caption": "Panchayati temple",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Kannauj"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/statue_of_king_jaichand_of_k.jpg",
+   "caption": "Decorative artwork",
+   "move": "left",
+   "sub": "India",
+   "date": "MODERN ERA",
+   "narration": "जब आप अगली बार किसी परफ्यूम की शीशी पर नजर डालें, तो सोचिए कि उसके पीछे सदियों पुराना इतिहास और हजारों कारीगरों की मेहनत छिपी है।",
+   "shots": [
+    {
+     "cue": "शीशी",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/019xzz000004324u00012000_svc.jpg",
+     "caption": "Perfume bottle",
+     "move": "left",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/coin_of_samudragupta_battle.jpg",
+   "caption": "Emperor Akbar",
+   "move": "left",
+   "sub": "1567",
+   "date": "MODERN ERA",
+   "narration": "क्या यह पारंपरिक कला आने वाले दशकों में भी जिंदा रह पाएगी? या फैक्ट्रियों के केमिकल इसे सिर्फ किताबों का इतिहास बना देंगी?",
+   "shots": [
+    {
+     "cue": "फैक्ट्रियों",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/abbas_ii_of_persia_and_the_m.jpg",
+     "caption": "Skanda sculpture",
+     "move": "left",
+     "sub": "8th Century"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/shah_alam_ii_1759_1806_the_b.jpg",
+   "caption": "Gupta coin",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Kannauj",
+   "date": "MODERN ERA",
+   "narration": "तारीखों और लड़ाइयों से आगे बढ़कर, यह खुशबू भारत की असली रूह बयां करती है। महोदय से लेकर कन्नौज तक का यह सफर वाकई अद्भुत रहा है।",
+   "shots": [
+    {
+     "cue": "सफर",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/havasupai_indian_man_dressin.jpg",
+     "caption": "King Jaichand",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Kannauj"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/perfume_bottle_lacma_m_91_24.jpg",
+   "caption": "Storyteller",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Traditional",
+   "date": "MODERN ERA",
+   "narration": "आपको क्या लगता है, क्या नेचुरल अत्तर का विकल्प कभी कोई केमिकल बन सकता है? नीचे कमेंट्स में अपनी राय जरूर शेयर करें।",
+   "shots": [
+    {
+     "cue": "राय",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/indian_kathakar_storyteller.jpg",
+     "caption": "The Heritage ARC",
+     "move": "left",
+     "sub": "Uttar Pradesh"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1566/theheritagearc.jpg",
+   "caption": "Kanpur Central",
+   "move": "left",
+   "sub": "Kanpur",
+   "date": "MODERN ERA",
+   "narration": "मैं हूँ मीरा। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1566/shah_abbas_the_great_receivi.jpg",
+     "caption": "Ganges bank",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Kannauj"
+    }
+   ]
+  }
+ ]
+}

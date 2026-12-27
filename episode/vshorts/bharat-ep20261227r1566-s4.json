@@ -1,0 +1,43 @@
+{
+ "title": "त्रिपक्षीय संघर्ष / कन्नौज की लड़ाई",
+ "shortTitle": [
+  "त्रिपक्षीय संघर्ष",
+  "कन्नौज की लड़ाई"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "आठवीं शताब्दी में तीन बड़े राजवंश कन्नौज को पाने के लिए आपस में भिड़ गए थे।",
+   "type": "photo",
+   "src": "images/bharat-ep20261227r1566/situated_in_agra_uttar_prade.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261227r1566/mughal_empire_flag_map.jpg",
+   "caption": "Map",
+   "sub": "India",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "narration": "गुर्जर-प्रतिहार, पाल और राष्ट्रकूट राजाओं के बीच इस खूनी खेल का मकसद सिर्फ एक था—कन्नौज की बेहिसाब दौलत।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261227r1566/indian_kathakar_storyteller.jpg",
+   "caption": "Storyteller",
+   "sub": "India",
+   "move": "out",
+   "old": true,
+   "narration": "इतिहास के इस बड़े राज को जानने के लिए Polo Hindi देखिए!",
+   "shots": []
+  }
+ ]
+}
