@@ -1,0 +1,52 @@
+{
+ "title": "STATUE HUNTING / IN AFRICAN SWAMPS",
+ "shortTitle": [
+  "STATUE HUNTING",
+  "IN AFRICAN SWAMPS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1543/balaeniceps_rex_ueno_zoo_tok.jpg",
+   "caption": "Standing shoebill",
+   "sub": "Ueno Zoo",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Shoebill storks hunt entirely by sight while standing on floating vegetation like giant jacanas.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Uganda",
+    "Tanzania"
+   ],
+   "highlight": [
+    "Uganda"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "UGANDA WETLANDS",
+   "narration": "Their huge keeled bill can slice open lungfish and even baby crocodiles in seconds.",
+   "shots": [],
+   "bg": "images/ep20261227r1543/an_aerial_of_nyabarongo_rive.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1543/wetland_pool_at_semuliki.jpg",
+   "caption": "Swamp habitat",
+   "sub": "Semuliki",
+   "move": "out",
+   "narration": "Find out more about this prehistoric bird on Polo.",
+   "shots": []
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "title": "NOT A STORK AT ALL / THE PELICAN SECRET",
+ "shortTitle": [
+  "NOT A STORK AT ALL",
+  "THE PELICAN SECRET"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1543/hammerkopf2.jpg",
+   "caption": "Hamerkop relative",
+   "sub": "Scopus",
+   "move": "in",
+   "narration": "For centuries, scientists grouped the shoebill with storks because of its long legs and grey feathers.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1543/cayley_pelecanus_conspicilla.jpg",
+   "caption": "Pelican anatomy",
+   "sub": "Cayley",
+   "move": "left",
+   "narration": "DNA and eggshell analysis proved they are actually close cousins of pelicans and herons.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ANCIENT EGYPT",
+   "narration": "Discover the hidden evolutionary tree on Polo.",
+   "shots": [],
+   "bg": "images/ep20261227r1543/an_aerial_of_nyabarongo_rive.jpg"
+  }
+ ]
+}

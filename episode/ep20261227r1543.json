@@ -1,0 +1,918 @@
+{
+ "title": "Why Does This Giant Stork Look Like a DINOSAUR?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/balaeniceps_rex_schuhschnabe.jpg",
+   "caption": "Shoebill front view",
+   "sub": "Walsrode Bird Park",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "It has the terrifying stare of a living theropod and a wooden clog for a face. I'm Maya, welcome to Polo—and this prehistoric-looking giant completely broke my brain. Meet the shoebill stork.",
+   "shots": [
+    {
+     "cue": "terrifying",
+     "type": "image",
+     "src": "images/ep20261227r1543/balaeniceps_rex_in_prague_zo.jpg",
+     "caption": "Shoebill profile",
+     "sub": "Prague Zoo",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Uganda",
+      "S. Sudan",
+      "Zambia"
+     ],
+     "highlight": [
+      "Uganda",
+      "S. Sudan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TROPICAL AFRICA SWAMPS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/balaeniceps_rex_ueno_zoo_tok.jpg",
+   "caption": "Shoebill standing",
+   "sub": "Ueno Zoo",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Standing up to 150 centimeters tall, this bird doesn't blend in with modern songbirds. But the real mystery isn't just its weird silhouette... it's how this creature hunts.",
+   "shots": [
+    {
+     "cue": "mystery",
+     "type": "image",
+     "src": "images/ep20261227r1543/wetland_pool_at_semuliki.jpg",
+     "caption": "African wetland",
+     "sub": "Semuliki",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIVING STATUE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "S. Sudan",
+    "Uganda",
+    "Dem. Rep. Congo"
+   ],
+   "highlight": [
+    "S. Sudan",
+    "Uganda"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE SUDD SWAMP",
+   "date": "MODERN ERA",
+   "narration": "Walk through the dense papyrus marshes of South Sudan or Uganda, and you might walk right past one. Shoebills are famous for being completely statue-like. They stand motionless for hours in poorly oxygenated water.",
+   "shots": [
+    {
+     "cue": "motionless",
+     "type": "image",
+     "src": "images/ep20261227r1543/burn_scars_in_sudan_and_sout.jpg",
+     "caption": "Sudan wetlands from space",
+     "sub": "NASA MODIS",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/mount_elgon_16044068524.jpg",
+   "caption": "East African highlands",
+   "sub": "Mount Elgon",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Why pick a bog where the water lacks oxygen? Because trapped fish have to surface for air constantly. But then... the waiting game pays off in a fraction of a second.",
+   "shots": [
+    {
+     "cue": "surface",
+     "type": "map",
+     "focus": [
+      "Uganda",
+      "Tanzania",
+      "Zambia"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MALAGARASI WETLANDS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TWENTY-INCH TRAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/cayley_pelecanus_conspicilla.jpg",
+   "caption": "Pelican relative anatomy",
+   "sub": "Cayley illustration",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "When a fish breaches the surface, the bird launches a violent strike. That massive pinkish bill measures up to 24 centimeters long. It is the third-longest beak of any living bird on Earth.",
+   "shots": [
+    {
+     "cue": "beak",
+     "type": "image",
+     "src": "images/ep20261227r1543/naturalis_biodiversity_cente.jpg",
+     "caption": "Specimen skull",
+     "sub": "Naturalis Museum",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Dem. Rep. Congo",
+    "Uganda",
+    "Rwanda"
+   ],
+   "highlight": [
+    "Rwanda"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NILE RIVER BASIN",
+   "date": "MODERN ERA",
+   "narration": "The upper mandible ends in a sharp nail designed to slice flesh. They target marbled lungfish, catfish, and even baby crocodiles. Handling a meter-long fish can take up to thirty minutes.",
+   "shots": [
+    {
+     "cue": "crocodiles",
+     "type": "image",
+     "src": "images/ep20261227r1543/an_aerial_of_nyabarongo_rive.jpg",
+     "caption": "Nyabarongo River aerial",
+     "sub": "Rwanda",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EVOLUTIONARY MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/hammerkopf2.jpg",
+   "caption": "Hamerkop cousin",
+   "sub": "Scopus umbretta",
+   "move": "left",
+   "date": "ANCIENT ROOTS",
+   "narration": "For centuries, naturalists assumed these giants were true storks. Their tall legs and grey plumage certainly look the part. But microscopes and DNA tell a completely different story.",
+   "shots": [
+    {
+     "cue": "storks",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan",
+      "Uganda"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT NILE RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/rhynchaeites_restoration.jpg",
+   "caption": "Ancient bird restoration",
+   "sub": "Eocene fossil",
+   "move": "right",
+   "date": "ANCIENT ROOTS",
+   "narration": "Eggshell analysis and modern genetics place the shoebill alongside pelicans and herons. Its closest living relative is the humble hamerkop. Yet fossilized relatives like Goliathia stretch back to the Oligocene of Egypt.",
+   "shots": [
+    {
+     "cue": "egypt",
+     "type": "image",
+     "src": "images/ep20261227r1543/coastal_ecosystems_in_northe.jpg",
+     "caption": "Nile Delta wetlands",
+     "sub": "Damietta branch",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SAHARA WETLANDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Libya",
+    "Niger"
+   ],
+   "highlight": [
+    "Algeria"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GREEN SAHARA WETLANDS",
+   "date": "EARLY HOLOCENE",
+   "narration": "The shoebill wasn't always trapped in central African swamps. Rock art in eastern Algeria proves they once roamed far to the north when the Sahara was a lush green wetland.",
+   "shots": [
+    {
+     "cue": "algeria",
+     "type": "image",
+     "src": "images/ep20261227r1543/inner_niger_delta_modis_2020.jpg",
+     "caption": "Sahara edge wetlands",
+     "sub": "NASA MODIS",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Zambia",
+    "Tanzania",
+    "Uganda"
+   ],
+   "highlight": [
+    "Zambia",
+    "Tanzania"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CURRENT STRONGHOLDS",
+   "date": "EARLY HOLOCENE",
+   "narration": "Today, only about 5,000 to 8,000 remain in the wild. Between wetland fires and habitat loss, these prehistoric survivors face a fragile future. What other hidden giants are lurking in African swamps? I'm Maya. This was Polo—let me know your thoughts in the comments, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "future",
+     "type": "image",
+     "src": "images/ep20261227r1543/the_greater_virunga_landscap.jpg",
+     "caption": "Virunga landscape",
+     "sub": "East Africa",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DINOSAUR FACE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/balaeniceps_rex_schuhschnabe.jpg",
+   "caption": "Shoebill front view",
+   "sub": "Walsrode Bird Park",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "It has the terrifying stare of a living theropod and a wooden clog for a face. I'm Maya, welcome to Polo—and this prehistoric-looking giant completely broke my brain. Meet the shoebill stork.",
+   "shots": [
+    {
+     "cue": "terrifying",
+     "type": "image",
+     "src": "images/ep20261227r1543/balaeniceps_rex_in_prague_zo.jpg",
+     "caption": "Shoebill profile",
+     "sub": "Prague Zoo",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Uganda",
+      "S. Sudan",
+      "Zambia"
+     ],
+     "highlight": [
+      "Uganda",
+      "S. Sudan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TROPICAL AFRICA SWAMPS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/balaeniceps_rex_ueno_zoo_tok.jpg",
+   "caption": "Shoebill standing",
+   "sub": "Ueno Zoo",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Standing up to 150 centimeters tall, this bird doesn't blend in with modern songbirds. But the real mystery isn't just its weird silhouette... it's how this creature hunts.",
+   "shots": [
+    {
+     "cue": "mystery",
+     "type": "image",
+     "src": "images/ep20261227r1543/wetland_pool_at_semuliki.jpg",
+     "caption": "African wetland",
+     "sub": "Semuliki",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIVING STATUE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "S. Sudan",
+    "Uganda",
+    "Dem. Rep. Congo"
+   ],
+   "highlight": [
+    "S. Sudan",
+    "Uganda"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE SUDD SWAMP",
+   "date": "MODERN ERA",
+   "narration": "Walk through the dense papyrus marshes of South Sudan or Uganda, and you might walk right past one. Shoebills are famous for being completely statue-like. They stand motionless for hours in poorly oxygenated water.",
+   "shots": [
+    {
+     "cue": "motionless",
+     "type": "image",
+     "src": "images/ep20261227r1543/burn_scars_in_sudan_and_sout.jpg",
+     "caption": "Sudan wetlands from space",
+     "sub": "NASA MODIS",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/mount_elgon_16044068524.jpg",
+   "caption": "East African highlands",
+   "sub": "Mount Elgon",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Why pick a bog where the water lacks oxygen? Because trapped fish have to surface for air constantly. But then... the waiting game pays off in a fraction of a second.",
+   "shots": [
+    {
+     "cue": "surface",
+     "type": "map",
+     "focus": [
+      "Uganda",
+      "Tanzania",
+      "Zambia"
+     ],
+     "highlight": [
+      "Tanzania"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MALAGARASI WETLANDS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TWENTY-INCH TRAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/cayley_pelecanus_conspicilla.jpg",
+   "caption": "Pelican relative anatomy",
+   "sub": "Cayley illustration",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "When a fish breaches the surface, the bird launches a violent strike. That massive pinkish bill measures up to 24 centimeters long. It is the third-longest beak of any living bird on Earth.",
+   "shots": [
+    {
+     "cue": "beak",
+     "type": "image",
+     "src": "images/ep20261227r1543/naturalis_biodiversity_cente.jpg",
+     "caption": "Specimen skull",
+     "sub": "Naturalis Museum",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Dem. Rep. Congo",
+    "Uganda",
+    "Rwanda"
+   ],
+   "highlight": [
+    "Rwanda"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NILE RIVER BASIN",
+   "date": "MODERN ERA",
+   "narration": "The upper mandible ends in a sharp nail designed to slice flesh. They target marbled lungfish, catfish, and even baby crocodiles. Handling a meter-long fish can take up to thirty minutes.",
+   "shots": [
+    {
+     "cue": "crocodiles",
+     "type": "image",
+     "src": "images/ep20261227r1543/an_aerial_of_nyabarongo_rive.jpg",
+     "caption": "Nyabarongo River aerial",
+     "sub": "Rwanda",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EVOLUTIONARY MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/hammerkopf2.jpg",
+   "caption": "Hamerkop cousin",
+   "sub": "Scopus umbretta",
+   "move": "out",
+   "date": "ANCIENT ROOTS",
+   "narration": "For centuries, naturalists assumed these giants were true storks. Their tall legs and grey plumage certainly look the part. But microscopes and DNA tell a completely different story.",
+   "shots": [
+    {
+     "cue": "storks",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan",
+      "Uganda"
+     ],
+     "highlight": [
+      "Egypt"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT NILE RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/rhynchaeites_restoration.jpg",
+   "caption": "Ancient bird restoration",
+   "sub": "Eocene fossil",
+   "move": "in",
+   "date": "ANCIENT ROOTS",
+   "narration": "Eggshell analysis and modern genetics place the shoebill alongside pelicans and herons. Its closest living relative is the humble hamerkop. Yet fossilized relatives like Goliathia stretch back to the Oligocene of Egypt.",
+   "shots": [
+    {
+     "cue": "egypt",
+     "type": "image",
+     "src": "images/ep20261227r1543/coastal_ecosystems_in_northe.jpg",
+     "caption": "Nile Delta wetlands",
+     "sub": "Damietta branch",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SAHARA WETLANDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Libya",
+    "Niger"
+   ],
+   "highlight": [
+    "Algeria"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GREEN SAHARA WETLANDS",
+   "date": "EARLY HOLOCENE",
+   "narration": "The shoebill wasn't always trapped in central African swamps. Rock art in eastern Algeria proves they once roamed far to the north when the Sahara was a lush green wetland.",
+   "shots": [
+    {
+     "cue": "algeria",
+     "type": "image",
+     "src": "images/ep20261227r1543/inner_niger_delta_modis_2020.jpg",
+     "caption": "Sahara edge wetlands",
+     "sub": "NASA MODIS",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Zambia",
+    "Tanzania",
+    "Uganda"
+   ],
+   "highlight": [
+    "Zambia",
+    "Tanzania"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CURRENT STRONGHOLDS",
+   "date": "EARLY HOLOCENE",
+   "narration": "Today, only about 5,000 to 8,000 remain in the wild. Between wetland fires and habitat loss, these prehistoric survivors face a fragile future. What other hidden giants are lurking in African swamps?",
+   "shots": [
+    {
+     "cue": "future",
+     "type": "image",
+     "src": "images/ep20261227r1543/the_greater_virunga_landscap.jpg",
+     "caption": "Virunga landscape",
+     "sub": "East Africa",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NESTING PARADOX",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Uganda",
+    "S. Sudan",
+    "Dem. Rep. Congo"
+   ],
+   "highlight": [
+    "Uganda"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BREEDING TERRITORIES",
+   "date": "MODERN ERA",
+   "narration": "Breeding season brings out a completely different side of these solitary birds. While storks and herons nest in massive noisy colonies, shoebills demand extreme personal space. A single pair vigorously defends up to four square kilometers.",
+   "shots": [
+    {
+     "cue": "space",
+     "type": "image",
+     "src": "images/ep20261227r1543/confluence_of_the_nile_86266.jpg",
+     "caption": "White Nile confluence",
+     "sub": "Khartoum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/the_physiography_of_the_rive.jpg",
+   "caption": "Nile basin map",
+   "sub": "Historical survey",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Together, parents clear a three-meter platform right on top of floating aquatic vegetation. They lay up to three white eggs. But raising a family in a swamp requires some seriously bizarre parenting tricks.",
+   "shots": [
+    {
+     "cue": "platform",
+     "type": "image",
+     "src": "images/ep20261227r1543/guineabissau_oli_2018137_lrg.jpg",
+     "caption": "Estuary maze",
+     "sub": "Wetland network",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sudan",
+    "Egypt",
+    "Chad"
+   ],
+   "highlight": [
+    "Sudan"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DESERT HEAT EDGE",
+   "date": "MODERN ERA",
+   "narration": "Shoebills use their mandibles to cool their eggs with water during days with high temperatures around 30–33 °C (86–91 °F). So the parents improvise an onboard air conditioning system using their own beaks.",
+   "shots": [
+    {
+     "cue": "parents",
+     "type": "image",
+     "src": "images/ep20261227r1543/the_basin_of_the_nile_river.jpg",
+     "caption": "Basin routes",
+     "sub": "Baker's discoveries",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WATER CARRIER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/mg_1469_blue_face_bee_eater.jpg",
+   "caption": "African wetland bird",
+   "sub": "Basai",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "The adult flies to open water, scoops up a mouthful in its massive bill, and swallows it. Then it scoops a second billful, holds it tight, and flies back to the scorching nest.",
+   "shots": [
+    {
+     "cue": "swallows",
+     "type": "map",
+     "focus": [
+      "Zambia",
+      "Tanzania",
+      "Malawi"
+     ],
+     "highlight": [
+      "Zambia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BANGWEULU SWAMPS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/confluence_of_the_nile_86266.jpg",
+   "caption": "Shoebill in enclosure",
+   "move": "out",
+   "sub": "Prague Zoo",
+   "date": "MODERN ERA",
+   "narration": "It pours the cool water over the eggs and regurgitates the swallowed water right on top of them. That is absolute dedication. But even with all that care, parents usually only raise a single chick.",
+   "shots": [
+    {
+     "cue": "dedication",
+     "type": "image",
+     "src": "images/ep20261227r1543/mg_1469_blue_face_bee_eater.jpg",
+     "caption": "Shoebill resting",
+     "move": "out",
+     "sub": "Ueno Zoo"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Uganda",
+    "Rwanda",
+    "Tanzania"
+   ],
+   "highlight": [
+    "Uganda",
+    "Rwanda"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EAST AFRICAN RIFT",
+   "date": "MODERN ERA",
+   "narration": "The younger chicks act purely as backups in case the oldest doesn't survive. Nature can be brutally practical. Would you want to come face to face with this living dinosaur in the wild? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "wild",
+     "type": "image",
+     "src": "images/ep20261227r1543/the_physiography_of_the_rive.jpg",
+     "caption": "Shoebill close up",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Walsrode"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE STOLEN CATCH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Zambia",
+    "Tanzania",
+    "Uganda"
+   ],
+   "highlight": [
+    "Zambia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BANGWEULU WETLANDS",
+   "date": "MODERN ERA",
+   "narration": "Catching a giant lungfish after a thirty-minute struggle is only half the battle. Because the shoebill's worst enemy has wings and a serious appetite for stolen food.",
+   "shots": [
+    {
+     "cue": "struggle",
+     "type": "image",
+     "src": "images/ep20261227r1543/guineabissau_oli_2018137_lrg.jpg",
+     "caption": "Swamp edge",
+     "move": "out",
+     "sub": "Semuliki"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/the_basin_of_the_nile_river.jpg",
+   "caption": "Wetland birds",
+   "move": "out",
+   "fit": "contain",
+   "sub": "East Africa",
+   "date": "MODERN ERA",
+   "narration": "Enter the African fish eagle. These aggressive thieves frequently ambush wading birds to rob them of their hard-earned meals. But the shoebill has another trick up its sleeve for surviving swamp life.",
+   "shots": [
+    {
+     "cue": "thieves",
+     "type": "image",
+     "src": "images/ep20261227r1543/hammerkopf2.jpg",
+     "caption": "Virunga range",
+     "move": "left",
+     "sub": "Congo basin"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GIANT'S FUTURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Uganda",
+    "S. Sudan",
+    "Dem. Rep. Congo"
+   ],
+   "highlight": [
+    "S. Sudan"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE SUDD STRONGHOLD",
+   "date": "MODERN ERA",
+   "narration": "Unlike many birds that panic around humans, shoebills are remarkably docile. Researchers have walked right up to nesting adults within two meters without triggering aggression.",
+   "shots": [
+    {
+     "cue": "docile",
+     "type": "image",
+     "src": "images/ep20261227r1543/balaeniceps_rex_ueno_zoo_tok.jpg",
+     "caption": "Captive shoebill",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Prague Zoo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1543/balaeniceps_rex_schuhschnabe.jpg",
+   "caption": "Shoebill at rest",
+   "move": "left",
+   "sub": "Ueno Zoo",
+   "date": "MODERN ERA",
+   "narration": "Yet that calm nature makes them easy targets for egg collectors and illegal trade. Captive breeding in zoos remains exceptionally rare, with only a few European and American parks cracking the code.",
+   "shots": [
+    {
+     "cue": "targets",
+     "type": "image",
+     "src": "images/ep20261227r1543/balaeniceps_rex_in_prague_zo.jpg",
+     "caption": "Detailed bill view",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Walsrode"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIVING DINOSAUR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan",
+    "Uganda"
+   ],
+   "highlight": [
+    "Uganda"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NILE MIGRATION PATH",
+   "date": "MODERN ERA",
+   "narration": "So why does this prehistoric giant look like a dinosaur and hunt like a statue? Because its unique combination of patience, a massive twenty-inch trap for a beak, and swamp mastery has kept it alive for millions of years.",
+   "shots": [
+    {
+     "cue": "patience",
+     "type": "image",
+     "src": "images/ep20261227r1543/naturalis_biodiversity_cente.jpg",
+     "caption": "Pelican relative",
+     "move": "left",
+     "sub": "Illustration"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Zambia",
+    "Tanzania",
+    "Botswana"
+   ],
+   "highlight": [
+    "Zambia"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SOUTHERN RANGE",
+   "date": "MODERN ERA",
+   "narration": "Would you brave the mosquito-infested swamps of Central Africa just to lock eyes with one? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "swamps",
+     "type": "image",
+     "src": "images/ep20261227r1543/cayley_pelecanus_conspicilla.jpg",
+     "caption": "Museum specimen",
+     "move": "left",
+     "sub": "Naturalis"
+    }
+   ]
+  }
+ ]
+}
