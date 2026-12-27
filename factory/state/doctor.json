@@ -1,13 +1,5 @@
 [
  {
-  "run": "51731214803",
-  "date": "2026-12-25 05:38",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51732422136",
   "date": "2026-12-25 05:48",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "Wikimedia Commons search failed with a temporary 'cirrussearch-too-busy-error' overload error, preventing the pipeline from finding enough photos for the episode visual gate.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52089127605",
+  "date": "2026-12-27 09:52",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "YouTube video upload failed immediately because the YouTube OAuth refresh token has expired or been revoked. No videos have been able to upload to the main channel since the credentials lapsed.",
+  "action": "opened an issue for you"
  }
 ]
