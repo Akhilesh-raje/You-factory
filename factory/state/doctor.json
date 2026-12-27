@@ -1,13 +1,5 @@
 [
  {
-  "run": "51733761089",
-  "date": "2026-12-25 05:59",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51734875097",
   "date": "2026-12-25 06:08",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "needs_user",
   "summary": "YouTube video upload failed immediately due to an expired or revoked YouTube OAuth refresh token for the main channel. The workflow cannot upload any videos until the account is re-authorized.",
+  "action": "opened an issue for you"
+ },
+ {
+  "run": "52120663228",
+  "date": "2026-12-27 14:22",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "Both YouTube and Google Drive API calls failed back-to-back, indicating that the Google OAuth refresh token has likely expired or been revoked.",
   "action": "opened an issue for you"
  }
 ]
