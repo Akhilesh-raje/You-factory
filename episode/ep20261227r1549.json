@@ -1,0 +1,723 @@
+{
+ "title": "Why Do These People Live on FLOATING Reed Islands?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/islas_flotantes_de_los_uros.jpg",
+   "caption": "Uros floating islands",
+   "sub": "Lake Titicaca, Peru",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Picture a town where the ground beneath your feet is literally rotting away. Every single day, you have to add more plants just to keep from sinking into the water. Welcome to Lake Titicaca... I'm Maya, and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "ground",
+     "type": "image",
+     "src": "images/ep20261227r1549/island_chief_explaining_the.jpg",
+     "caption": "Island structure",
+     "sub": "Titicaca",
+     "move": "left"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Bolivia"
+     ],
+     "highlight": [
+      "Peru",
+      "Bolivia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAKE TITICACA BASIN",
+     "era": 1530,
+     "realm": "Inca Empire",
+     "date": "1530 CE"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "3,810 METERS HIGH",
+   "era": 1530,
+   "realm": "Inca Empire",
+   "date": "PRESENT DAY",
+   "narration": "High up in the Andes mountains, at an altitude of about 3,810 meters, about 1,200 people call these self-fashioned floating islands home. But why build a town out of reeds in the middle of a freezing lake?",
+   "shots": [
+    {
+     "cue": "altitude",
+     "type": "image",
+     "src": "images/ep20261227r1549/lake_titicaca_esa22522896.jpg",
+     "caption": "Lake Titicaca from space",
+     "sub": "Andes",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ART OF REED ENGINEERING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/iles_flottantes_titicaca_pix.jpg",
+   "caption": "Harvesting totora reeds",
+   "sub": "Lake Titicaca",
+   "move": "left",
+   "date": "TRADITIONAL CRAFT",
+   "narration": "The secret lies in the totora reeds. The Uru people harvest thick roots that interweave into a natural layer called khili. This layer, about one to two meters thick, acts as the main flotation device.",
+   "shots": [
+    {
+     "cue": "roots",
+     "type": "image",
+     "src": "images/ep20261227r1549/scirpus_californicus_flowers.jpg",
+     "caption": "Totora flowers",
+     "sub": "Wetlands",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/urso_man_pulling_boat.jpg",
+   "caption": "Pulling a reed boat",
+   "sub": "Uros Islands",
+   "move": "right",
+   "date": "TRADITIONAL CRAFT",
+   "narration": "Blocks of khili measure roughly four by ten meters. Workers cut them using custom metal saws, tie them together with ropes, and anchor them using large eucalyptus poles driven right into the lake bottom.",
+   "shots": [
+    {
+     "cue": "ropes",
+     "type": "image",
+     "src": "images/ep20261227r1549/aymara_totora_reed_boat_on_d.jpg",
+     "caption": "Reed boat display",
+     "sub": "Museum",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A TOWN THAT SINKS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/uros3.jpg",
+   "caption": "Uros Islands view",
+   "sub": "Titicaca",
+   "move": "left",
+   "date": "EVERY 25 YEARS",
+   "narration": "Living on floating plants comes with a strict expiration date. The bottom layer of covering reeds rots away constantly. Residents must add new layers every few weeks, especially during the heavy rainy season.",
+   "shots": [
+    {
+     "cue": "season",
+     "type": "image",
+     "src": "images/ep20261227r1549/uros_floating_islands_puno_p.jpg",
+     "caption": "Aerial view of islands",
+     "sub": "Puno Port",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/cat_on_uros_islands_peru.jpg",
+   "caption": "Cat on reed island",
+   "sub": "Peru",
+   "move": "right",
+   "date": "EVERY 25 YEARS",
+   "narration": "After about 25 years, water seeps through the reeds and the inhabitants build a new island and let the old one sink. When that happens, the old island is left to sink to the bottom of the lake, and the inhabitants simply build a brand new one.",
+   "shots": [
+    {
+     "cue": "sink",
+     "type": "map",
+     "focus": [
+      "Peru"
+     ],
+     "highlight": [
+      "Peru"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PUNO COAST",
+     "era": 1530,
+     "realm": "Inca Empire",
+     "date": "1530 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ESCAPING EMPIRES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Peru",
+    "Bolivia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LAKE TITICACA",
+   "era": 1530,
+   "realm": "Inca Empire",
+   "date": "ANCIENT DEFENSE",
+   "narration": "Why go through all this trouble? The original purpose was pure defense. If a hostile force approached, the Uru could literally cut their moorings and move their entire village to another part of the lake.",
+   "shots": [
+    {
+     "cue": "defense",
+     "type": "image",
+     "src": "images/ep20261227r1549/isla_de_la_luna_from_isla_de.jpg",
+     "caption": "Isla de la Luna",
+     "sub": "Titicaca",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/copacabana_bolivia_at_sunset.jpg",
+   "caption": "Copacabana sunset",
+   "sub": "Bolivia",
+   "move": "right",
+   "date": "ANCIENT DEFENSE",
+   "narration": "When conquered by the Inca Empire, they had to pay taxes and were often enslaved. Many islands still feature watchtowers as a reminder of the eras when safety meant floating away from mainland conflicts.",
+   "shots": [
+    {
+     "cue": "watchtowers",
+     "type": "image",
+     "src": "images/ep20261227r1549/puerto_de_copacabana.jpg",
+     "caption": "Docks at port",
+     "sub": "Bolivia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIFE ON THE WATER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/indigenous_woman_from_peru_k.jpg",
+   "caption": "Traditional knitting",
+   "sub": "Peru",
+   "move": "left",
+   "fit": "contain",
+   "date": "THE URU TODAY",
+   "narration": "Today, life on the reeds includes modern touches like shared solar panels and motorboats. But the old customs remain. The white bottom of the totora reed, called chullo, is eaten for iodine or used as a remedy for pain.",
+   "shots": [
+    {
+     "cue": "pain",
+     "type": "image",
+     "src": "images/ep20261227r1549/indigenous_man_of_peru_showi.jpg",
+     "caption": "Handicrafts display",
+     "sub": "Peru",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/tethered_cormorant_domestica.jpg",
+   "caption": "Tethered cormorant",
+   "sub": "Titicaca",
+   "move": "right",
+   "fit": "contain",
+   "date": "THE URU TODAY",
+   "narration": "They also keep tethered cormorants to catch fish and domestic cats to control rats on the flammable islands. Tourism from nearby Puno has become their primary financial income.",
+   "shots": [
+    {
+     "cue": "income",
+     "type": "image",
+     "src": "images/ep20261227r1549/vista_de_puno_y_el_titicaca.jpg",
+     "caption": "View of Puno",
+     "sub": "Peru",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/a_child_from_the_uros_island.jpg",
+   "caption": "Child on Uros Island",
+   "sub": "High UV Levels",
+   "move": "left",
+   "date": "THE URU TODAY",
+   "narration": "From an ancient defensive strategy to a remarkable floating community... What surprised you the most about the Uru islands? I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Bolivia"
+     ],
+     "highlight": [
+      "Peru"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAKE TITICACA",
+     "era": 1530,
+     "realm": "Inca Empire",
+     "date": "1530 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BLACK BLOOD AND TOTORA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/isla_de_sol_lago_titicaca_3.jpg",
+   "caption": "Reed boat",
+   "sub": "Isla del Sol, Titicaca",
+   "move": "right",
+   "date": "LEGEND AND IDENTITY",
+   "narration": "Here's what the Uru used to say about themselves: they had black blood. Because they never felt the cold. They called themselves Lupihaques, sons of the Sun. And they believed they owned the lake itself, and all the water in it.",
+   "shots": [
+    {
+     "cue": "owned",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Bolivia"
+     ],
+     "highlight": [
+      "Peru"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "URU TERRITORY",
+     "era": 1530,
+     "realm": "Inca Empire",
+     "date": "1530 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/indigenous_woman_of_peru_sho.jpg",
+   "caption": "Traditional textiles",
+   "sub": "Peru",
+   "move": "left",
+   "fit": "contain",
+   "date": "LEGEND AND IDENTITY",
+   "narration": "Their skin is darker than their Aymara and Quechua neighbours. And their language is almost gone. By 2004, only two people still spoke Uru, a language closely related to Chipaya. They'd lost their original tongue about 500 years earlier. So what replaced it?",
+   "shots": [
+    {
+     "cue": "language",
+     "type": "image",
+     "src": "images/ep20261227r1549/amerindian_man_using_a_stone.jpg",
+     "caption": "Stone mortar",
+     "sub": "Peru",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Bolivia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "AYMARA MAINLAND",
+   "date": "LEGEND AND IDENTITY",
+   "narration": "Trade. The Uru traded with the Aymara on the mainland, intermarried with them, and switched to Aymara. Then came the Inca, with taxes and enslavement. Then, from 1722, a conflict with the Aymara that dragged on until the 1970s. Every neighbour they had, they eventually lost to.",
+   "shots": [
+    {
+     "cue": "mainland",
+     "type": "image",
+     "src": "images/ep20261227r1549/taquile_island.jpg",
+     "caption": "Taquile Island",
+     "sub": "Lake Titicaca",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/bird_on_the_uros_islands_339.jpg",
+   "caption": "Totora reeds",
+   "sub": "Lake Titicaca",
+   "move": "left",
+   "date": "LEGEND AND IDENTITY",
+   "narration": "So the lake wasn't a lifestyle choice. It was the one place that stayed theirs. And the totora reed gave them everything. Pull one up and the white bottom is called the chullo. They eat it for iodine, to prevent goitre. It's their coca leaf.",
+   "shots": [
+    {
+     "cue": "iodine",
+     "type": "image",
+     "src": "images/ep20261227r1549/indigenous_woman_of_peru_tra.jpg",
+     "caption": "Cooking by fire",
+     "sub": "Peru",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/amerindian_man_with_his_reed.jpg",
+   "caption": "Man with reed boat",
+   "sub": "Peru",
+   "move": "right",
+   "date": "LEGEND AND IDENTITY",
+   "narration": "Painful joint? Wrap a reed around it. Hot day? Roll the white part, split it open, lay it on your forehead. Cool to the touch. Rough night? The same reed for hangovers. They even brew a reed flower tea. One plant, doing the work of a pharmacy.",
+   "shots": [
+    {
+     "cue": "cool",
+     "type": "image",
+     "src": "images/ep20261227r1549/lake_titicaca_frog_1_jpg.jpg",
+     "caption": "Marbled water frog",
+     "sub": "Isla del Sol",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/criadero_de_peces_en_el_lago.jpg",
+   "caption": "Fish farming",
+   "sub": "Lake Titicaca",
+   "move": "left",
+   "date": "LEGEND AND IDENTITY",
+   "narration": "Food comes off the same plant. They fish ispi, carachi and catfish. Trout arrived from Canada in 1940; kingfish came from Argentina. They hunt gulls, ducks and flamingos, and graze cattle right on the floating islets. But the best fishermen here aren't people.",
+   "shots": [
+    {
+     "cue": "fish",
+     "type": "image",
+     "src": "images/ep20261227r1549/puna_ibis.jpg",
+     "caption": "Puna ibis",
+     "sub": "Uru islands",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/tethered_cormorant_domestica.jpg",
+   "caption": "Tethered cormorant",
+   "sub": "Titicaca",
+   "move": "right",
+   "fit": "contain",
+   "date": "LEGEND AND IDENTITY",
+   "narration": "Cormorants are kept tethered with wool tied to their feet, fishing for the family. Ibis are domesticated for eggs and meat. Cats patrol for rats. Some islands even have net-lined fish ponds built inside them.",
+   "shots": [
+    {
+     "cue": "cats",
+     "type": "image",
+     "src": "images/ep20261227r1549/cat_on_uros_islands_peru.jpg",
+     "caption": "Cat on the reeds",
+     "sub": "Peru",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Bolivia"
+   ],
+   "highlight": [
+    "Peru",
+    "Bolivia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SHRINKING LAKE",
+   "date": "LEGEND AND IDENTITY",
+   "narration": "But the lake itself is in trouble. Since 2000, water levels keep dropping. Between April and November 2009 it fell 81 centimetres, the lowest since 1949. Pollution is climbing. In 2012, Titicaca was named Threatened Lake of the Year.",
+   "shots": [
+    {
+     "cue": "levels",
+     "type": "image",
+     "src": "images/ep20261227r1549/lake_titicaca_road_to_bolivi.jpg",
+     "caption": "Lake Titicaca",
+     "sub": "Peru–Bolivia border",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/uros_floating_islands_puno_p.jpg",
+   "caption": "Aerial view",
+   "sub": "Puno, Peru",
+   "move": "right",
+   "date": "LEGEND AND IDENTITY",
+   "narration": "And one storm redrew the map. In 1986, a major storm wrecked the islands, and many Uru rebuilt much closer to shore. Which leaves the question this whole story has been circling: if the islands can move, who were they running from?",
+   "shots": [
+    {
+     "cue": "storm",
+     "type": "image",
+     "src": "images/ep20261227r1549/south_america_laea_relief_lo.jpg",
+     "caption": "South America relief",
+     "sub": "Andes",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHO WERE THEY RUNNING FROM?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "A MOVABLE VILLAGE",
+   "era": 1530,
+   "realm": "Inca Empire",
+   "date": "THE ANSWER",
+   "narration": "Here's the answer. The islands were a defense system. If a threat appeared, the Uru could cut the ropes and drift the whole village somewhere else. That's why so many islands have watchtowers. It's a town that can flee.",
+   "shots": [
+    {
+     "cue": "defense",
+     "type": "image",
+     "src": "images/ep20261227r1549/island_chief_explaining_the.jpg",
+     "caption": "Island structure",
+     "sub": "Titicaca, 2019",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/isla_de_la_luna_from_isla_de.jpg",
+   "caption": "Isla de la Luna",
+   "sub": "Lake Titicaca",
+   "move": "right",
+   "date": "THE ANSWER",
+   "narration": "And they needed that option. The Inca conquered them, taxed them, and often enslaved them. The Aymara fought them on and off from 1722 until the 1970s. On water, nobody can just march an army up to your front door.",
+   "shots": [
+    {
+     "cue": "army",
+     "type": "image",
+     "src": "images/ep20261227r1549/alpaca_y_la_isla_challeca.jpg",
+     "caption": "Llama on Isla del Sol",
+     "sub": "Bolivia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/uros3.jpg",
+   "caption": "Uros Islands",
+   "sub": "Titicaca",
+   "move": "left",
+   "date": "THE ANSWER",
+   "narration": "But floating has a price. The bottom reeds rot, so new layers go on every two weeks to three months, faster in the rains. After about 25 years, water wins, the island sinks, and they build another. It's a job that never ends.",
+   "shots": [
+    {
+     "cue": "rot",
+     "type": "image",
+     "src": "images/ep20261227r1549/islas_flotantes_de_los_uros.jpg",
+     "caption": "Floating islands",
+     "sub": "Peru",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/indigenous_woman_of_peru_tra.jpg",
+   "caption": "Cooking by fire",
+   "sub": "Peru",
+   "move": "right",
+   "fit": "contain",
+   "date": "THE ANSWER",
+   "narration": "Fire is the other enemy. Cooking happens in pots on pottery stoves, set on flat stones so the reeds don't catch. Toilets sit on tiny separate outhouse islands, and the root layer underneath absorbs the waste. And that's not the only thing they had to design around.",
+   "shots": [
+    {
+     "cue": "tiny",
+     "type": "image",
+     "src": "images/ep20261227r1549/amerindian_man_using_a_stone.jpg",
+     "caption": "Stone mortar",
+     "sub": "Peru",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/indigenous_woman_from_peru_k.jpg",
+   "caption": "Knitting",
+   "sub": "Peru",
+   "move": "left",
+   "fit": "contain",
+   "date": "THE ANSWER",
+   "narration": "Houses are reeds too, some with corrugated metal roofs. Few are insulated. So every house sits on an extra metre of dry reeds, to keep rheumatism out. Some islands have shower buildings with boilers and hot water. But the dead don't stay on the islands.",
+   "shots": [
+    {
+     "cue": "keep",
+     "type": "image",
+     "src": "images/ep20261227r1549/ss_yavari_in_puno_2002.jpg",
+     "caption": "SS Yavari",
+     "sub": "Puno, 2002",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/indigenous_man_of_peru_showi.jpg",
+   "caption": "Handicrafts",
+   "sub": "Peru",
+   "move": "right",
+   "date": "THE ANSWER",
+   "narration": "They bury their dead on the mainland, in special cemeteries. Small children go to school on the islands, then cross to Puno. Most boats have motors, most islands share solar panels, and one island runs its own FM radio station. So who's still out there?",
+   "shots": [
+    {
+     "cue": "school",
+     "type": "image",
+     "src": "images/ep20261227r1549/vista_de_puno_y_el_titicaca.jpg",
+     "caption": "View of Puno",
+     "sub": "Peru",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Uru population",
+   "sub": "people, 1997–2011",
+   "items": [
+    {
+     "label": "Descendants, 1997",
+     "value": 2000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "On islands, 2011",
+     "value": 1200.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "THE ANSWER",
+   "narration": "About 1,200 Uru on roughly 60 artificial islands, five kilometres from the port of Puno. In 1997, about 2,000 descendants were counted, but only a few hundred still live on the reeds. Most moved to land. And that's the twist.",
+   "shots": [
+    {
+     "cue": "reeds",
+     "type": "image",
+     "src": "images/ep20261227r1549/a_child_from_the_uros_island.jpg",
+     "caption": "Child on Uros",
+     "sub": "High UV, Peru",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/puerto_de_copacabana.jpg",
+   "caption": "Port of Copacabana",
+   "sub": "Bolivia",
+   "move": "right",
+   "date": "THE ANSWER",
+   "narration": "So there's your answer. They built floating islands so they could leave. The reeds gave them a home that could run. Then tourism arrived, boats from Puno, ten islands visited a year, and the islands stopped needing to run. Now the visitors come to them.",
+   "shots": [
+    {
+     "cue": "tourism",
+     "type": "image",
+     "src": "images/ep20261227r1549/lake_titicaca_esa22522896.jpg",
+     "caption": "Lake Titicaca from space",
+     "sub": "Andes",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1549/copacabana_bolivia_at_sunset.jpg",
+   "caption": "Copacabana sunset",
+   "sub": "Bolivia",
+   "move": "left",
+   "date": "THE ANSWER",
+   "narration": "So my question for you: would you trade solid ground for a home that can move? Tell me in the comments. I'm Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "Peru",
+      "Bolivia"
+     ],
+     "highlight": [
+      "Peru"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LAKE TITICACA",
+     "era": 1530,
+     "realm": "Inca Empire",
+     "date": "1530 CE"
+    }
+   ]
+  }
+ ]
+}
