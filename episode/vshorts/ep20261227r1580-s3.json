@@ -1,0 +1,42 @@
+{
+ "title": "BEAK / THERMOMETER",
+ "shortTitle": [
+  "BEAK",
+  "THERMOMETER"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1580/leipoa_ocellata_227027539.jpg",
+   "caption": "The sensor",
+   "sub": "Beak thermometer",
+   "move": "in",
+   "narration": "The male malleefowl uses his beak as a high-precision thermometer to hatch his eggs.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "33°C",
+   "label": "PERFECT HEAT",
+   "narration": "After rain, he turns and mixes the material to encourage decay, and if conditions allow, digs an egg chamber in August.",
+   "shots": [],
+   "bg": "images/ep20261227r1580/malleefowl_0a2a4564.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1580/malleefowl_standing_on_mound.jpg",
+   "caption": "Temperature control",
+   "sub": "Polo",
+   "move": "out",
+   "narration": "If it’s off by even a little, he adds or removes sand to fix it. Watch the full engineering marvel on Polo.",
+   "shots": []
+  }
+ ]
+}

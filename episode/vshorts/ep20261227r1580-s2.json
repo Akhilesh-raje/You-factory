@@ -1,0 +1,42 @@
+{
+ "title": "BURIED ALIVE / 15 HOUR DIG",
+ "shortTitle": [
+  "BURIED ALIVE",
+  "15 HOUR DIG"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1580/malleefowl_mound.jpg",
+   "caption": "Deeply buried",
+   "sub": "The nest",
+   "move": "in",
+   "narration": "Malleefowl chicks are born buried under a meter of sand and rotting sticks.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "15 Hours",
+   "label": "DIGGING TIME",
+   "narration": "They have to scratch their way to the surface, a process that can take up to 15 hours of non-stop work.",
+   "shots": [],
+   "bg": "images/ep20261227r1580/malleefowl_0a2a4564.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1580/malleefowl_0a2a4564.jpg",
+   "caption": "Born ready",
+   "sub": "Polo",
+   "move": "out",
+   "narration": "When they pop out, they can run within an hour and fly within a day. No parents needed. See how they do it on Polo.",
+   "shots": []
+  }
+ ]
+}
