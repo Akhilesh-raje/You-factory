@@ -1,13 +1,5 @@
 [
  {
-  "run": "51738863692",
-  "date": "2026-12-25 06:40",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51739951022",
   "date": "2026-12-25 06:53",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The archive and prune step experienced a temporary network timeout or API glitch while connecting to Google Drive, which typically succeeds on a subsequent run.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52147276839",
+  "date": "2026-12-27 18:00",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The Google Drive archive script encountered a temporary network timeout or API hiccup while uploading or pruning files.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
