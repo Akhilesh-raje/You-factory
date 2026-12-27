@@ -1,0 +1,42 @@
+{
+ "title": "HEART RATE 15 BPM / UNDERWATER\" YT_TITLE\":",
+ "shortTitle": [
+  "HEART RATE 15 BPM",
+  "UNDERWATER\" YT_TITLE\":"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1542/penguins_2_bg_111602.jpg",
+   "caption": "Aptenodytes forsteri",
+   "sub": "Archival",
+   "move": "in",
+   "narration": "When an emperor penguin plunges into the dark ocean, its heart rate drops to just fifteen beats per minute.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "15 BPM",
+   "label": "DIVE HEART RATE",
+   "narration": "Non-essential organs shut down entirely so the bird can stay submerged for about twenty minutes.",
+   "shots": [],
+   "bg": "images/ep20261227r1542/killer_whales_hunting_a_seal.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1542/penguin_in_antarctica_jumpin.jpg",
+   "caption": "Jumping penguin",
+   "sub": "Antarctica",
+   "move": "out",
+   "narration": "Find the full video on Polo for more incredible animal secrets.",
+   "shots": []
+  }
+ ]
+}

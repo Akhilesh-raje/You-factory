@@ -1,0 +1,992 @@
+{
+ "title": "Why Do Penguins FORM a Living Wave in -50°C?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/antarctica_landscape_5296679.jpg",
+   "caption": "Antarctic ice shelf landscape",
+   "sub": "Antarctica",
+   "move": "in",
+   "date": "ANTARCTIC WINTER",
+   "narration": "Picture standing outside at minus forty degrees while hurricane winds tear across the ice. I'm Maya, welcome to Polo—and this Antarctic puzzle honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "forty",
+     "type": "image",
+     "src": "images/ep20261227r1542/00_2121_antarktische_halbins.jpg",
+     "caption": "Drifting icebergs",
+     "sub": "Antarctica",
+     "move": "left"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANTARCTIC ICE SHELF",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/2007_snow_hill_island_luyten.jpg",
+   "caption": "Emperor penguin on Snow Hill",
+   "sub": "Snow Hill Island",
+   "move": "right",
+   "date": "ANTARCTIC WINTER",
+   "narration": "This is where the emperor penguin chooses to raise a family. No other bird on the planet breeds during the pitch-black Antarctic winter.",
+   "shots": [
+    {
+     "cue": "family",
+     "type": "image",
+     "src": "images/ep20261227r1542/kaiserpinguine_mit_jungen.jpg",
+     "caption": "Emperor penguins with chicks",
+     "sub": "Antarctica",
+     "move": "in"
+    },
+    {
+     "cue": "winter",
+     "type": "image",
+     "src": "images/ep20261227r1542/earth_from_space_terra_nova.jpg",
+     "caption": "Terra Nova Bay from space",
+     "sub": "East Antarctica",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BUILT FOR THE DEEP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/aptenodytes_forsteri_1.jpg",
+   "caption": "Wingless diver posture",
+   "sub": "Antarctica",
+   "move": "out",
+   "date": "OCEAN HABITAT",
+   "narration": "Adults stand up to one hundred centimeters tall. Their bones are completely solid instead of air-filled to prevent barotrauma on deep ocean dives.",
+   "shots": [
+    {
+     "cue": "tall",
+     "type": "image",
+     "src": "images/ep20261227r1542/penguin_in_antarctica_jumpin.jpg",
+     "caption": "Emperor penguin jumping",
+     "sub": "Antarctica",
+     "move": "right"
+    },
+    {
+     "cue": "dives",
+     "type": "image",
+     "src": "images/ep20261227r1542/fish8426_flickr_noaa_photo_l.jpg",
+     "caption": "Leopard seal and penguin",
+     "sub": "Southern Ocean",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/penguins_2_bg_111602.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "OCEAN HABITAT",
+   "narration": "They can stay submerged for about twenty minutes, plunging down to five hundred thirty-five meters while their heart rate drops to just fifteen beats per minute.",
+   "shots": [
+    {
+     "cue": "twenty",
+     "type": "image",
+     "src": "images/ep20261227r1542/emperorpenguinfeedingchick.jpg",
+     "caption": "Aptenodytes forsteri captive",
+     "move": "in",
+     "sub": "Archival"
+    },
+    {
+     "cue": "meters",
+     "type": "image",
+     "src": "images/ep20261227r1542/snuggling_garder_snakes_001.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LONG FAST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/aptenodytes_forsteri_mhnt.jpg",
+   "caption": "Emperor penguin egg",
+   "sub": "Collection",
+   "move": "in",
+   "fit": "contain",
+   "date": "BREEDING SEASON",
+   "narration": "After trekking fifty to one hundred twenty kilometers over the ice, the female lays a single egg and hands it straight to the male.",
+   "shots": [
+    {
+     "cue": "kilometers",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ICE TREK ROUTE",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "male",
+     "type": "image",
+     "src": "images/ep20261227r1542/emperor_penguins_in_antarcti.jpg",
+     "caption": "Adult tending to chicks",
+     "sub": "Antarctica",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/penguin_lifecycle_h_jpg.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "BREEDING SEASON",
+   "narration": "She heads back to the sea to feed. The male stands guard on the ice for over two months without eating a single bite.",
+   "shots": [
+    {
+     "cue": "feed",
+     "type": "image",
+     "src": "images/ep20261227r1542/emperorpenguinfeedingchick.jpg",
+     "caption": "Adult feeding chick",
+     "sub": "Antarctica",
+     "move": "in"
+    },
+    {
+     "cue": "months",
+     "type": "image",
+     "src": "images/ep20261227r1542/halley_emperor_penguin_colon.jpg",
+     "caption": "Halley Bay colony",
+     "sub": "Antarctica",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/bat_survey_in_ohio_02_10_201.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "BREEDING SEASON",
+   "narration": "While waiting, male emperors lose about twelve kilograms of body mass. How do they avoid turning into ice statues?",
+   "shots": [
+    {
+     "cue": "mass",
+     "type": "info",
+     "kind": "compare",
+     "title": "Male Weight Change",
+     "items": [
+      {
+       "label": "Start",
+       "value": "40 kg",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "After",
+       "value": "28 kg",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "statues",
+     "type": "image",
+     "src": "images/ep20261227r1542/2007_snow_hill_island_luyten.jpg",
+     "caption": "Emperor penguin on ice",
+     "sub": "Snow Hill",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIVING WAVE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/halley_emperor_penguin_colon.jpg",
+   "caption": "Colony density view",
+   "sub": "Halley Bay",
+   "move": "left",
+   "date": "HUDDLE MECHANICS",
+   "narration": "They form massive colonies containing up to several thousand individuals. When the wind speeds spike up to one hundred forty-four kilometers per hour, they lock together.",
+   "shots": [
+    {
+     "cue": "individuals",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BREEDING COLONIES",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "hour",
+     "type": "image",
+     "src": "images/ep20261227r1542/giant_petrel_and_emperor_pen.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/antarctica_penguin_flickr_sz.jpg",
+   "caption": "Feather detail",
+   "sub": "Antarctica",
+   "move": "in",
+   "date": "HUDDLE MECHANICS",
+   "narration": "Dense feathers provide eighty to ninety percent of their insulation. But standing still in minus forty is still lethal on the outside edge.",
+   "shots": [
+    {
+     "cue": "ninety",
+     "type": "image",
+     "src": "images/ep20261227r1542/killer_whales_hunting_a_seal.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "edge",
+     "type": "image",
+     "src": "images/ep20261227r1542/bat_survey_in_ohio_02_10_201.jpg",
+     "caption": "Dense cluster comparison",
+     "sub": "Archival",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/kaiserpinguine_mit_jungen.jpg",
+   "caption": "Huddled penguins",
+   "sub": "Antarctica",
+   "move": "right",
+   "date": "HUDDLE MECHANICS",
+   "narration": "So they create a living wave. Birds on the windward edge slowly shuffle sideways, stepping downwind and creating a continuous mechanical rotation through the entire crowd.",
+   "shots": [
+    {
+     "cue": "wave",
+     "type": "image",
+     "src": "images/ep20261227r1542/snuggling_garder_snakes_001.jpg",
+     "caption": "Dense biological cluster",
+     "sub": "Archival",
+     "move": "in"
+    },
+    {
+     "cue": "rotation",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HUDDLE DYNAMICS",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A FRAGILE FUTURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/fabr_cio_souza_campos_handli.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN STATUS",
+   "narration": "Every bird gets a turn in the freezing outer ring and every bird gets a turn in the warm core where temperatures reach a cozy thirty-seven degrees.",
+   "shots": [
+    {
+     "cue": "ring",
+     "type": "image",
+     "src": "images/ep20261227r1542/giant_petrel_and_emperor_pen.jpg",
+     "caption": "Chicks and adults",
+     "sub": "Antarctica",
+     "move": "right"
+    },
+    {
+     "cue": "degrees",
+     "type": "image",
+     "src": "images/ep20261227r1542/penguins_2_bg_111602.jpg",
+     "caption": "Parent and chick",
+     "move": "out",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/aptenodytes_forsteri_1.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "MODERN STATUS",
+   "narration": "Mathematics keeps them alive on the ice. But with sea ice breaking up early due to climate shifts, sixty-six known colonies face a shrinking world. I'm Maya, this was Polo—subscribe for a new story every day, and tell me in the comments: what animal survival trick amazes you the most? I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "ice",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CIRCUMPOLAR RANGE",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261227r1542/penguin_lifecycle_h_jpg.jpg",
+     "caption": "Emperor penguin lifecycle",
+     "sub": "Antarctica",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "INSIDE THE NUCLEAR CORE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/fish8426_flickr_noaa_photo_l.jpg",
+   "caption": "Huddle density test",
+   "move": "out",
+   "sub": "Antarctica",
+   "date": "WINTER DYNAMICS",
+   "narration": "Let us look closer at what happens inside that tight huddle when the storm hits peak velocity.",
+   "shots": [
+    {
+     "cue": "closer",
+     "type": "image",
+     "src": "images/ep20261227r1542/aptenodytes_forsteri_mhnt.jpg",
+     "caption": "Cluster thermal view",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Archival"
+    },
+    {
+     "cue": "velocity",
+     "type": "image",
+     "src": "images/ep20261227r1542/penguin_in_antarctica_jumpin.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/00_2121_antarktische_halbins.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "WINTER DYNAMICS",
+   "narration": "Scientists armed with thermal imaging cameras discovered something wild about the center of the crowd.",
+   "shots": [
+    {
+     "cue": "cameras",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FIELD STUDY SITES",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/killer_whales_hunting_a_seal.jpg",
+   "caption": "",
+   "move": "out",
+   "date": "WINTER DYNAMICS",
+   "narration": "The core gets so hot that penguins actually start panting in sub-zero air. They have to step out.",
+   "shots": [
+    {
+     "cue": "hot",
+     "type": "image",
+     "src": "images/ep20261227r1542/emperor_penguins_in_antarcti.jpg",
+     "caption": "Adult penguin breathing",
+     "move": "out",
+     "sub": "Antarctica"
+    },
+    {
+     "cue": "out",
+     "type": "image",
+     "src": "images/ep20261227r1542/antarctica_penguin_flickr_sz.jpg",
+     "caption": "Stepping from huddle",
+     "move": "out",
+     "sub": "Snow Hill"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GREAT MECHANICAL SHUFFLE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HUDDLE ROTATION",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "ROTATION PATTERN",
+   "narration": "This overheating triggers the rotation. The birds on the warm side shuffle outward to cool down.",
+   "shots": [
+    {
+     "cue": "triggers",
+     "type": "image",
+     "src": "images/ep20261227r1542/antarctica_landscape_5296679.jpg",
+     "caption": "Fluid biological movement",
+     "move": "out",
+     "sub": "Archival"
+    },
+    {
+     "cue": "outward",
+     "type": "image",
+     "src": "images/ep20261227r1542/fabr_cio_souza_campos_handli.jpg",
+     "caption": "Penguin stepping away",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/earth_from_space_terra_nova.jpg",
+   "caption": "Colony gap formation",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Halley Bay",
+   "date": "ROTATION PATTERN",
+   "narration": "Their movement creates tiny gaps in the formation. The freezing birds on the outer rim slide straight into those gaps.",
+   "shots": [
+    {
+     "cue": "gaps",
+     "type": "image",
+     "src": "images/ep20261227r1542/kaiserpinguine_mit_jungen.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "rim",
+     "type": "image",
+     "src": "images/ep20261227r1542/penguins_2_bg_111602.jpg",
+     "caption": "Outer ring birds",
+     "move": "left",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/emperorpenguinfeedingchick.jpg",
+   "caption": "Dynamic wave action",
+   "move": "left",
+   "sub": "Antarctica",
+   "date": "ROTATION PATTERN",
+   "narration": "Wave after wave ripples across the pack ice. Every individual trades places between the furnace and the freezer.",
+   "shots": [
+    {
+     "cue": "ripples",
+     "type": "info",
+     "kind": "compare",
+     "title": "Temperature Shift",
+     "items": [
+      {
+       "label": "Outer Edge",
+       "value": "-40°C",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Inner Core",
+       "value": "+37°C",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "freezer",
+     "type": "image",
+     "src": "images/ep20261227r1542/snuggling_garder_snakes_001.jpg",
+     "caption": "Ice pack expanse",
+     "move": "left",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SURVIVAL OF THE SMARTEST",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/aptenodytes_forsteri_1.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "EVOLUTIONARY TRIUMPH",
+   "narration": "Why do emperor penguins huddle together in the dark Antarctic winter? Because it turns a lethal frost into a shared engine.",
+   "shots": [
+    {
+     "cue": "winter",
+     "type": "image",
+     "src": "images/ep20261227r1542/fish8426_flickr_noaa_photo_l.jpg",
+     "caption": "Dark winter expanse",
+     "move": "left",
+     "sub": "Antarctica"
+    },
+    {
+     "cue": "engine",
+     "type": "image",
+     "src": "images/ep20261227r1542/aptenodytes_forsteri_mhnt.jpg",
+     "caption": "Complete huddle unit",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/penguin_lifecycle_h_jpg.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "EVOLUTIONARY TRIUMPH",
+   "narration": "Without this living architecture, no egg could hatch and no parent could survive the long polar night.",
+   "shots": [
+    {
+     "cue": "architecture",
+     "type": "image",
+     "src": "images/ep20261227r1542/penguin_in_antarctica_jumpin.jpg",
+     "caption": "Protected single egg",
+     "move": "left",
+     "sub": "Collection"
+    },
+    {
+     "cue": "night",
+     "type": "image",
+     "src": "images/ep20261227r1542/bat_survey_in_ohio_02_10_201.jpg",
+     "caption": "Polar night landscape",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/2007_snow_hill_island_luyten.jpg",
+   "caption": "Emperor lifecycle summary",
+   "move": "left",
+   "sub": "Antarctica",
+   "date": "EVOLUTIONARY TRIUMPH",
+   "narration": "What is the most extreme survival trick you have ever seen in nature? Drop your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261227r1542/halley_emperor_penguin_colon.jpg",
+     "caption": "Close-up profile",
+     "move": "left",
+     "sub": "Antarctica"
+    },
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLAR RANGE",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PRICE OF MOTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/giant_petrel_and_emperor_pen.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "WINTER SHUFFLE",
+   "narration": "Let us look at the energetic cost of this constant shuffling across the ice. Every step burns precious calories that cannot be replaced during the winter fast.",
+   "shots": [
+    {
+     "cue": "cost",
+     "type": "image",
+     "src": "images/ep20261227r1542/00_2121_antarktische_halbins.jpg",
+     "caption": "Penguin on ice",
+     "move": "left",
+     "sub": "Antarctica"
+    },
+    {
+     "cue": "fast",
+     "type": "image",
+     "src": "images/ep20261227r1542/killer_whales_hunting_a_seal.jpg",
+     "caption": "Protected egg",
+     "move": "left",
+     "sub": "Collection"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/antarctica_penguin_flickr_sz.jpg",
+   "caption": "Male guarding egg",
+   "move": "left",
+   "sub": "Antarctica",
+   "date": "WINTER SHUFFLE",
+   "narration": "If a male penguin exhausts his fat reserves before his mate returns from the open sea, he faces an impossible choice.",
+   "shots": [
+    {
+     "cue": "reserves",
+     "type": "info",
+     "kind": "compare",
+     "title": "Energy Reserves",
+     "items": [
+      {
+       "label": "Start",
+       "value": "45 kg",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Critical",
+       "value": "22 kg",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "choice",
+     "type": "image",
+     "src": "images/ep20261227r1542/emperor_penguins_in_antarcti.jpg",
+     "caption": "Colony edge",
+     "move": "left",
+     "sub": "Halley Bay"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/antarctica_landscape_5296679.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "WINTER SHUFFLE",
+   "narration": "Abandon the egg to save his own life, or stay and freeze. Most choose to stay, relying entirely on the collective warmth of the huddle.",
+   "shots": [
+    {
+     "cue": "life",
+     "type": "image",
+     "src": "images/ep20261227r1542/fabr_cio_souza_campos_handli.jpg",
+     "caption": "Snow Hill penguin",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Antarctica"
+    },
+    {
+     "cue": "huddle",
+     "type": "image",
+     "src": "images/ep20261227r1542/earth_from_space_terra_nova.jpg",
+     "caption": "Packed huddle",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANATOMY OF A COLONY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/kaiserpinguine_mit_jungen.jpg",
+   "caption": "",
+   "move": "right",
+   "date": "BREEDING COLONIES",
+   "narration": "How do thousands of birds coordinate their movement without a leader giving orders? It is all pure physics and individual instinct.",
+   "shots": [
+    {
+     "cue": "leader",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COLONY DISTRIBUTION",
+     "era": 1945,
+     "realm": "USSR",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "instinct",
+     "type": "image",
+     "src": "images/ep20261227r1542/penguins_2_bg_111602.jpg",
+     "caption": "Penguin breaking ice",
+     "move": "right",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/emperorpenguinfeedingchick.jpg",
+   "caption": "",
+   "move": "right",
+   "date": "BREEDING COLONIES",
+   "narration": "When the wind hits forty miles per hour from the south, the penguins on that side feel the drop in temperature first.",
+   "shots": [
+    {
+     "cue": "south",
+     "type": "image",
+     "src": "images/ep20261227r1542/snuggling_garder_snakes_001.jpg",
+     "caption": "Icebergs",
+     "move": "right",
+     "sub": "Antarctica"
+    },
+    {
+     "cue": "first",
+     "type": "image",
+     "src": "images/ep20261227r1542/aptenodytes_forsteri_1.jpg",
+     "caption": "Ice shelf view",
+     "move": "right",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/fish8426_flickr_noaa_photo_l.jpg",
+   "caption": "Biological cluster",
+   "move": "right",
+   "sub": "Archival",
+   "date": "BREEDING COLONIES",
+   "narration": "They lean forward and press against their neighbors. That pressure creates a domino effect that ripples through the entire assembly.",
+   "shots": [
+    {
+     "cue": "forward",
+     "type": "image",
+     "src": "images/ep20261227r1542/aptenodytes_forsteri_mhnt.jpg",
+     "caption": "Cluster density",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Archival"
+    },
+    {
+     "cue": "assembly",
+     "type": "image",
+     "src": "images/ep20261227r1542/penguin_lifecycle_h_jpg.jpg",
+     "caption": "Close-up feather detail",
+     "move": "right",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL ANSWER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/penguin_in_antarctica_jumpin.jpg",
+   "caption": "",
+   "move": "right",
+   "date": "POLAR SURVIVAL",
+   "narration": "Why do emperor penguins huddle together in the dark Antarctic winter? Because it drops their collective metabolic heat loss by up to fifty percent.",
+   "shots": [
+    {
+     "cue": "winter",
+     "type": "image",
+     "src": "images/ep20261227r1542/bat_survey_in_ohio_02_10_201.jpg",
+     "caption": "Terra Nova Bay",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Antarctica"
+    },
+    {
+     "cue": "percent",
+     "type": "image",
+     "src": "images/ep20261227r1542/2007_snow_hill_island_luyten.jpg",
+     "caption": "Chicks and adults",
+     "move": "right",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1542/halley_emperor_penguin_colon.jpg",
+   "caption": "",
+   "move": "right",
+   "date": "POLAR SURVIVAL",
+   "narration": "It turns freezing isolation into a living thermal blanket, letting life persist where nothing else can survive.",
+   "shots": [
+    {
+     "cue": "blanket",
+     "type": "image",
+     "src": "images/ep20261227r1542/giant_petrel_and_emperor_pen.jpg",
+     "caption": "Parent feeding",
+     "move": "right",
+     "sub": "Antarctica"
+    },
+    {
+     "cue": "survive",
+     "type": "image",
+     "src": "images/ep20261227r1542/00_2121_antarktische_halbins.jpg",
+     "caption": "Lifecycle summary",
+     "move": "right",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANTARCTIC RANGE",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "POLAR SURVIVAL",
+   "narration": "What is the most brutal climate you have ever visited? Drop your answer in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261227r1542/killer_whales_hunting_a_seal.jpg",
+     "caption": "Researcher with penguin",
+     "move": "right",
+     "sub": "Antarctica"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261227r1542/emperor_penguins_in_antarcti.jpg",
+     "caption": "Emperor huddle",
+     "move": "right",
+     "sub": "Antarctica"
+    }
+   ]
+  }
+ ]
+}

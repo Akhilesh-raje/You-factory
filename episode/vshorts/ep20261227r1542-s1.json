@@ -1,0 +1,42 @@
+{
+ "title": "DIVE 535 METERS / WITHOUT CRUSHING",
+ "shortTitle": [
+  "DIVE 535 METERS",
+  "WITHOUT CRUSHING"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1542/penguin_in_antarctica_jumpin.jpg",
+   "caption": "Emperor penguin jumping",
+   "sub": "Antarctica",
+   "move": "in",
+   "narration": "Emperor penguins dive down to five hundred thirty-five meters into the freezing Southern Ocean.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "535 m",
+   "label": "MAX DEPTH",
+   "narration": "Instead of air-filled spaces that collapse under forty times surface pressure, their bones are completely solid.",
+   "shots": [],
+   "bg": "images/ep20261227r1542/killer_whales_hunting_a_seal.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1542/fish8426_flickr_noaa_photo_l.jpg",
+   "caption": "Underwater in Antarctica",
+   "sub": "Southern Ocean",
+   "move": "out",
+   "narration": "Watch the full story on Polo to see how they conquer the ice.",
+   "shots": []
+  }
+ ]
+}
