@@ -1,0 +1,42 @@
+{
+ "title": "ICE DIVING / IN A FOREST",
+ "shortTitle": [
+  "ICE DIVING",
+  "IN A FOREST"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1562/karakol_36_49358687616.jpg",
+   "caption": "Extreme diving",
+   "sub": "",
+   "move": "in",
+   "narration": "Would you dive into a lake that stays near freezing just to see a 100-year-old forest?",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "2,000m",
+   "label": "Altitude",
+   "narration": "Lake Kaindy is 2,000 meters high in the mountains. In winter, divers cut holes in the ice to swim through these preserved branches.",
+   "shots": [],
+   "bg": "images/ep20261227r1562/boom_gorge_01.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1562/kz_kaindy_lake.jpg",
+   "caption": "Submerged spruce",
+   "sub": "",
+   "move": "out",
+   "narration": "It’s a natural time capsule that only exists because of a massive earthquake in 1911. Full story on Polo.",
+   "shots": []
+  }
+ ]
+}
