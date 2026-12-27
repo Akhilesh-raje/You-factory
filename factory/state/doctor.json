@@ -796,7 +796,7 @@
   "date": "2026-12-27 18:20",
   "step": "6 Upload to YouTube",
   "kind": "quota",
-  "summary": "The YouTube API daily upload quota (typically 10,000 units) has been exhausted by the high volume of videos generated today, causing both the upload and archival scripts to fail.",
+  "summary": "The YouTube API daily upload quota has been exhausted due to the high volume of video generation and upload attempts today.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
