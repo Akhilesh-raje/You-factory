@@ -1,0 +1,42 @@
+{
+ "title": "2,500 MILES / OF THORNS",
+ "shortTitle": [
+  "2,500 MILES",
+  "OF THORNS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1528/british_indian_empire_1909_i.jpg",
+   "caption": "British Indian Empire map",
+   "sub": "1909",
+   "move": "in",
+   "narration": "The British Empire once grew a living, 2,500-mile wall of thorns right across India.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "narration": "It was built to stop salt smuggling and collect a massive imperial tax.",
+   "shots": [],
+   "src": "images/ep20261227r1528/20191204_moat_and_walls_of_a.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1528/the_people_of_india_a_series.jpg",
+   "caption": "The people of India",
+   "sub": "Colonial era",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "narration": "At its peak, over 14,000 men patrolled the giant green barrier every single day.",
+   "shots": []
+  }
+ ]
+}

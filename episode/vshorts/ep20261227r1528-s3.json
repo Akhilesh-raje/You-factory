@@ -1,0 +1,47 @@
+{
+ "title": "12 FEET TALL / LIVING WALL",
+ "shortTitle": [
+  "12 FEET TALL",
+  "LIVING WALL"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "narration": "Some sections of the Great Hedge of India grew up to 3.7 metres (12 ft) high and 4.3 metres (14 ft) thick.",
+   "shots": [],
+   "src": "images/ep20261227r1528/20191204_moat_and_walls_of_a.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1528/british_colonial_architectur.jpg",
+   "caption": "Colonial architecture",
+   "sub": "Trivandrum",
+   "move": "left",
+   "narration": "It was so dense that Commissioner Allan Octavian Hume called it utterly impassable to man or beast.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "INLAND CUSTOMS LINE",
+   "narration": "Discover the hidden history of the Inland Customs Line on Polo.",
+   "shots": [],
+   "bg": "images/ep20261227r1528/1922_index_of_great_trigonom.jpg"
+  }
+ ]
+}

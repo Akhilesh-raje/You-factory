@@ -1,0 +1,53 @@
+{
+ "title": "ABANDONED / IN 1879",
+ "shortTitle": [
+  "ABANDONED",
+  "IN 1879"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1528/university_of_glasgow_old_an.jpg",
+   "caption": "Robert Bulwer-Lytton",
+   "sub": "1st Earl of Lytton",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "After costing a fortune to maintain, the Great Hedge was completely abandoned in 1879.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SAMBHAR SALT LAKE",
+   "narration": "The British finally seized direct control of the Sambhar Salt Lake and taxed salt at the source instead.",
+   "shots": [],
+   "bg": "images/ep20261227r1528/20191204_moat_and_walls_of_a.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1528/british_india_salt_revenue_1.jpg",
+   "caption": "Salt revenue data",
+   "sub": "Colonial records",
+   "move": "out",
+   "old": true,
+   "narration": "Head over to Polo for the full deep dive into history's strangest borders.",
+   "shots": []
+  }
+ ]
+}
