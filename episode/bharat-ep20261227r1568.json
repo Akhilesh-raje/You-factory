@@ -1,0 +1,783 @@
+{
+ "title": "Chhath Puja mein doobte huye Suraj ko ARGHYA kyun diya jata hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/surya_dev_puja_on_chhath.jpg",
+   "caption": "Worship of Surya on Chhath",
+   "sub": "Bihar",
+   "move": "in",
+   "fit": "contain",
+   "date": "VEDIC ERA",
+   "narration": "दुनिया भर के हर धर्म में उगते हुए सूरज की पूजा होती है। लेकिन भारत के इस एक प्राचीन त्योहार में... पहले डूबते सूरज को प्रणाम किया जाता है।",
+   "shots": [
+    {
+     "cue": "सूरज",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chatt_puja_celebration_1.jpg",
+     "caption": "Sun worship ritual",
+     "sub": "India",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chat_puja.jpg",
+   "caption": "Local festival of Bihar",
+   "sub": "Bihar",
+   "move": "out",
+   "date": "VEDIC ERA",
+   "narration": "मैं हूँ मीरा, और Polo Hindi पर आज हम बात कर रहे हैं उसी सवाल की जो हर साल छठ पूजा के वक्त सबके मन में आता है।",
+   "shots": [
+    {
+     "cue": "सवाल",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "India",
+      "Nepal"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BIHAR & NEPAL REGION"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CHHATH KI SHURUAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/janakpurchhathparvafestival.jpg",
+   "caption": "Chhath in Janakpur",
+   "sub": "Nepal",
+   "move": "in",
+   "date": "ANCIENT ERA",
+   "narration": "छठ पूजा मुख्य रूप से बिहार, झारखंड, पूर्वी उत्तर प्रदेश और नेपाल के मधेस क्षेत्र में मनाई जाती है। यह त्योहार कार्तिक शुक्ल पक्ष के दौरान पूरे चार दिनों तक चलता है।",
+   "shots": [
+    {
+     "cue": "झारखंड",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chhat_puja_at_inaruwa_06.jpg",
+     "caption": "Chhath in Inaruwa",
+     "sub": "Nepal",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhat_puja_worship_material.jpg",
+   "caption": "Puja materials",
+   "sub": "India",
+   "move": "out",
+   "date": "ANCIENT ERA",
+   "narration": "पहले दिन को नहाय खाय कहते हैं। इस दिन व्रती शुद्ध होकर कद्दू भात का प्रसाद बनाती हैं और यही उनका पूरे व्रत का आखिरी भोजन होता है, जो मन को संयम में रखता है।",
+   "shots": [
+    {
+     "cue": "भोजन",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chatt_7.jpg",
+     "caption": "Chhath celebration",
+     "sub": "Azimganj",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KHARNA AUR PRASAD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhath_puja_at_basuki_bihari.jpg",
+   "caption": "Basuki Bihari Ghat",
+   "sub": "Bihar",
+   "move": "in",
+   "date": "TRADITION",
+   "narration": "दूसरे दिन को खरना कहा जाता है। इस दिन शाम को एक भी बूंद पानी पिए बिना, गुड़ की खीर यानी रशियाव और रोटी का भोग लगाया जाता है।",
+   "shots": [
+    {
+     "cue": "खरना",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chhath_puja_sandhya_ghats_ma.jpg",
+     "caption": "Sandhya Ghats",
+     "sub": "Sarlahi",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/ranipokhari_img_3228.jpg",
+   "caption": "Pond celebration",
+   "sub": "Kathmandu",
+   "move": "out",
+   "date": "TRADITION",
+   "narration": "खास बात यह है कि इस दौरान घरों में ठेकुआ बनता है। गेहूं के आटे, गुड़ और घी से बनने वाला यह क्रिस्पी प्रसाद इस पर्व की सबसे बड़ी पहचान है, जो सदियों से पीढ़ी दर पीढ़ी बनता आ रहा है।",
+   "shots": [
+    {
+     "cue": "पहचान",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chatt_puja_celebration_2.jpg",
+     "caption": "Sun worship festival",
+     "sub": "India",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SANDHYA ARGHYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhath_pooja_in_delhi.jpg",
+   "caption": "Temporary pond in Delhi",
+   "sub": "Delhi",
+   "move": "in",
+   "fit": "contain",
+   "date": "RITUALS",
+   "narration": "तीसरे दिन आती है संध्या अर्घ्य की शाम। नदी के किनारे बांस की टोकरियों में फल, गन्ने और ठेकुआ सजाकर परिवार के साथ लोग पहुंचते हैं।",
+   "shots": [
+    {
+     "cue": "शाम",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DIASPORA CELEBRATIONS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/surya_dev_puja_on_chhath.jpg",
+   "caption": "Worship of Surya",
+   "sub": "India",
+   "move": "out",
+   "fit": "contain",
+   "date": "RITUALS",
+   "narration": "यहीं डूबते हुए सूरज को पहला अर्घ्य दिया जाता है। लेकिन सवाल यह है कि आखिर अस्त होते सूर्य को प्रणाम करने की परंपरा क्यों शुरू हुई?",
+   "shots": [
+    {
+     "cue": "अर्घ्य",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chat_puja.jpg",
+     "caption": "Chath Puja",
+     "sub": "Bihar",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ITIHAAS AUR MANYATAYEN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/bihar_government_banner.jpg",
+   "caption": "Bihar government banner",
+   "sub": "Bihar",
+   "move": "in",
+   "date": "EPIC ERA",
+   "narration": "पौराणिक कथाओं के अनुसार, रावण वध के बाद जब रामराज्य आया, तब माता सीता ने अयोध्या में कार्तिक शुक्ल षष्ठी को व्रत रखकर सूर्य षष्ठी की पूजा की थी और उन्हें पुत्र रत्न प्राप्त हुए थे।",
+   "shots": [
+    {
+     "cue": "पूजा",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AYODHYA TO MITHILA",
+     "era": 400,
+     "realm": "Gupta Empire",
+     "date": "400 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chatt_puja_celebration_1.jpg",
+   "caption": "Sun prayer",
+   "sub": "India",
+   "move": "out",
+   "date": "EPIC ERA",
+   "narration": "महाभारत काल में पांडवों की जीत के लिए द्रौपदी ने भी यह व्रत रखा था। मान्यता है कि सूर्य देव की बहन छठी मईया बच्चों की रक्षा करती हैं और उन्हें दीर्घायु देती हैं।",
+   "shots": [
+    {
+     "cue": "रक्षा",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/janakpurchhathparvafestival.jpg",
+     "caption": "Janakpur festival",
+     "sub": "Nepal",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "USHA ARGHYA AUR PARAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhat_puja_at_inaruwa_06.jpg",
+   "caption": "Morning arghya",
+   "sub": "Nepal",
+   "move": "in",
+   "date": "FINAL RITE",
+   "narration": "चौथे दिन सुबह उगते हुए सूर्य को दूसरा अर्घ्य दिया जाता है जिसे उषा अर्घ्य कहते हैं। इसके बाद थोड़ा सा प्रसाद खाकर व्रत खोला जाता है जिसे पारण कहते हैं।",
+   "shots": [
+    {
+     "cue": "पारण",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chhath_puja_sandhya_ghats_ma.jpg",
+     "caption": "Morning ghats",
+     "sub": "Madhesh",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/ranipokhari_img_3228.jpg",
+   "caption": "Final prayer",
+   "move": "out",
+   "sub": "India",
+   "date": "FINAL RITE",
+   "narration": "डूबते सूरज को अर्घ्य देने का संदेश साफ है। प्रकृति के हर रूप का आदर करना, चाहे वह जीवन का उत्थान हो या उसका ढलना। मैं हूँ मीरा, Polo Hindi पर यह थी छठ की पूरी कहानी। सब्सक्राइब करें और मिलते हैं अगली वीडियो में!",
+   "shots": [
+    {
+     "cue": "कहानी",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VIDESHO ME CHHATH UTSAV",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/bihar_government_banner.jpg",
+   "caption": "Pond celebration",
+   "move": "out",
+   "sub": "Kathmandu",
+   "date": "MODERN ERA",
+   "narration": "छठ सिर्फ भारत या नेपाल तक सीमित नहीं है। अब दुनिया भर के देशों में यह महापर्व मनाया जाता है।",
+   "shots": [
+    {
+     "cue": "देशों",
+     "type": "map",
+     "focus": [
+      "India",
+      "Canada"
+     ],
+     "highlight": [
+      "United States of America",
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLOBAL DIASPORA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chatt_puja_celebration_2.jpg",
+   "caption": "Chhath in Inaruwa",
+   "move": "out",
+   "sub": "Nepal",
+   "date": "MODERN ERA",
+   "narration": "अमेरिका, ब्रिटेन, कनाडा और सिंगापुर जैसे देशों में रहने वाले प्रवासी अपनी सांस्कृतिक विरासत को बचाए रखने के लिए नदी या तालाब के किनारे इकट्ठा होते हैं।",
+   "shots": [
+    {
+     "cue": "तालाब",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chhath_pooja_in_delhi.jpg",
+     "caption": "Temporary pond",
+     "sub": "Delhi",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhat_puja_worship_material.jpg",
+   "caption": "Janakpur festival",
+   "move": "out",
+   "sub": "Nepal",
+   "date": "MODERN ERA",
+   "narration": "जहाँ नदियां नहीं मिलतीं, वहाँ लोग अस्थायी कुंड बनाते हैं। परंपरा वही रहती है, बस विदेश की ज़मीन पर जगह बदल जाती है।",
+   "shots": [
+    {
+     "cue": "परंपरा",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chhath_puja_at_basuki_bihari.jpg",
+     "caption": "Sun worship",
+     "move": "out",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chatt_7.jpg",
+   "caption": "Surya puja",
+   "move": "out",
+   "sub": "India",
+   "date": "MODERN ERA",
+   "narration": "लेकिन क्या आपने कभी सोचा है कि इस व्रत को एक बार शुरू करने के बाद बंद क्यों नहीं किया जा सकता?",
+   "shots": [
+    {
+     "cue": "सोचा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BIHAR TRADITIONS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NIYAM AUR ATOOT BANDHAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/janakpurchhathparvafestival.jpg",
+   "caption": "Government banner",
+   "move": "left",
+   "sub": "Bihar",
+   "date": "CULTURAL INSIGHT",
+   "narration": "कुछ समुदायों में नियम बहुत कड़े हैं। अगर किसी ने एक बार छठ करना शुरू कर दिया, तो उसे हर साल यह निभाना ही होगा।",
+   "shots": [
+    {
+     "cue": "नियम",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/ranipokhari_img_3228.jpg",
+     "caption": "Worship materials",
+     "move": "left",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhat_puja_at_inaruwa_06.jpg",
+   "caption": "Basuki Bihari Ghat",
+   "move": "left",
+   "sub": "Bihar",
+   "date": "CULTURAL INSIGHT",
+   "narration": "व्रत केवल तभी छूटता है जब परिवार में किसी की मृत्यु हो जाए। अगर बीच में छोड़ दिया, तो दोबारा शुरू करने का रास्ता हमेशा के लिए बंद हो जाता है।",
+   "shots": [
+    {
+     "cue": "मृत्यु",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/bihar_government_banner.jpg",
+     "caption": "Azimganj Ghat",
+     "move": "left",
+     "sub": "West Bengal"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chat_puja.jpg",
+   "caption": "Sandhya Ghats",
+   "move": "left",
+   "sub": "Sarlahi",
+   "date": "CULTURAL INSIGHT",
+   "narration": "यह कोई डर नहीं, बल्कि पीढ़ियों से चली आ रही उस अटूट निष्ठा का प्रतीक है जो परिवारों और संस्कृति को जोड़े रखती है।",
+   "shots": [
+    {
+     "cue": "प्रतीक",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chatt_puja_celebration_1.jpg",
+     "caption": "Celebration",
+     "move": "left",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chatt_puja_celebration_2.jpg",
+   "caption": "Chath Puja",
+   "move": "left",
+   "sub": "Bihar",
+   "date": "CULTURAL INSIGHT",
+   "narration": "कमेंट में बताइए कि आपके यहाँ कौन सी अनोखी परंपरा पीढ़ी दर पीढ़ी निभाई जाती है? Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "निभाई",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SURYA PUJA KA RAHASYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhat_puja_worship_material.jpg",
+   "caption": "Surya dev worship",
+   "move": "left",
+   "sub": "India",
+   "date": "VEDIC ERA",
+   "narration": "वेदों में सूर्य देव को प्रत्यक्ष देवता कहा गया है। यानी ऐसे भगवान जो आँखों से दिखाई देते हैं और जिनके बिना पृथ्वी पर जीवन की कल्पना भी नहीं की जा सकती।",
+   "shots": [
+    {
+     "cue": "देवता",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VEDIC ROOTS",
+     "era": 1000,
+     "realm": "Chola Empire",
+     "date": "1000 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhath_puja_at_basuki_bihari.jpg",
+   "caption": "Chhath festival",
+   "move": "left",
+   "sub": "Nepal",
+   "date": "VEDIC ERA",
+   "narration": "लेकिन क्या आप जानते हैं कि छठ के दौरान साल में दो बार यह पर्व मनाया जाता है? एक बार कार्तिक महीने में और दूसरी बार चैत्र महीने में।",
+   "shots": [
+    {
+     "cue": "महीने",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chatt_7.jpg",
+     "caption": "Sun prayer",
+     "move": "left",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhath_puja_sandhya_ghats_ma.jpg",
+   "caption": "Pond in Kathmandu",
+   "move": "left",
+   "sub": "Nepal",
+   "date": "VEDIC ERA",
+   "narration": "चैत्र महीने में मनाए जाने वाले इस पर्व को चैती छठ कहते हैं। हालांकि कार्तिक छठ की तुलना में यह थोड़े छोटे पैमाने पर मनाई जाती है।",
+   "shots": [
+    {
+     "cue": "चैती",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BIHAR REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhath_pooja_in_delhi.jpg",
+   "caption": "Worship materials",
+   "move": "left",
+   "fit": "contain",
+   "sub": "India",
+   "date": "VEDIC ERA",
+   "narration": "लेकिन दोनों ही समय व्रतों के नियम बेहद कड़े होते हैं। खाने-पीने की शुद्धता से लेकर साफ-सफाई तक किसी भी चीज़ में ढील नहीं दी जाती।",
+   "shots": [
+    {
+     "cue": "नियम",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/surya_dev_puja_on_chhath.jpg",
+     "caption": "Basuki Bihari Ghat",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Bihar"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THEKUA KA ITIHAS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/janakpurchhathparvafestival.jpg",
+   "caption": "Azimganj Ghat",
+   "move": "right",
+   "sub": "West Bengal",
+   "date": "TRADITION",
+   "narration": "छठ के प्रसाद में सबसे खास नाम ठेकुआ का है। गेहूं का आटा, गुड़ और शुद्ध घी, बिना प्याज-लहसुन के केवल इन sattvik चीजों से यह तैयार होता है।",
+   "shots": [
+    {
+     "cue": "ठेकुआ",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EASTERN REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/ranipokhari_img_3228.jpg",
+   "caption": "Sandhya Ghats",
+   "move": "right",
+   "sub": "Madhesh",
+   "date": "TRADITION",
+   "narration": "इसे बनाने में पानी का इस्तेमाल बहुत कम होता है। चाशनी में गूंथे आटे को सांचों में ढालकर धीमी आंच पर तला जाता है ताकि यह हफ्तों चले।",
+   "shots": [
+    {
+     "cue": "आटे",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chhat_puja_at_inaruwa_06.jpg",
+     "caption": "Celebration",
+     "move": "right",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/bihar_government_banner.jpg",
+   "caption": "Delhi Chhath",
+   "move": "right",
+   "sub": "Delhi",
+   "date": "TRADITION",
+   "narration": "ठेकुआ सिर्फ एक प्रसाद नहीं है। यह उस प्राचीन खान-पान शैली का प्रतीक है जो शुद्धता और भक्ति की पराकाष्ठा को दर्शाती है।",
+   "shots": [
+    {
+     "cue": "प्रतीक",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chat_puja.jpg",
+     "caption": "Bihar banner",
+     "move": "right",
+     "sub": "Bihar"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chatt_puja_celebration_1.jpg",
+   "caption": "Chath Puja",
+   "move": "right",
+   "sub": "Bihar",
+   "date": "TRADITION",
+   "narration": "तो क्या यही वजह है कि लोग सदियों से इस कठिन व्रत को पूरी आस्था के साथ निभाते आ रहे हैं? आइए जानते हैं इसके पीछे की पूरी सच्चाई।",
+   "shots": [
+    {
+     "cue": "सच्चाई",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CHHATHI MAIYA KA RAHASYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chatt_puja_celebration_2.jpg",
+   "caption": "Surya puja",
+   "move": "right",
+   "sub": "India",
+   "date": "MYTHOLOGY",
+   "narration": "पुराणों के अनुसार छठ मईया को प्रकृति का छठा रूप और सूर्य देव की बहन माना गया है। वैदिक ज्योतिष में इन्हें बच्चों की रक्षक कहा गया है।",
+   "shots": [
+    {
+     "cue": "मईया",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal"
+     ],
+     "highlight": [
+      "Nepal"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MITHILA REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhat_puja_worship_material.jpg",
+   "caption": "Janakpur festival",
+   "move": "right",
+   "sub": "Nepal",
+   "date": "MYTHOLOGY",
+   "narration": "मान्यता है कि इनकी पूजा करने से संतान की लंबी उम्र और अच्छा स्वास्थ्य मिलता है। राजा प्रियव्रत की कथा भी इसी विश्वास से जुड़ी है।",
+   "shots": [
+    {
+     "cue": "संतान",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chhath_puja_at_basuki_bihari.jpg",
+     "caption": "Inaruwa Chhath",
+     "move": "right",
+     "sub": "Nepal"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chatt_7.jpg",
+   "caption": "Kathmandu pond",
+   "move": "right",
+   "sub": "Nepal",
+   "date": "MYTHOLOGY",
+   "narration": "जब राजा का मृत बच्चा छठी मईया के आशीर्वाद से जीवित हो गया था, तब से यह उत्सव धरती पर फैल गया। आज यह दुनिया भर के प्रवासियों का पर्व बन चुका है।",
+   "shots": [
+    {
+     "cue": "उत्सव",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1568/chhath_puja_sandhya_ghats_ma.jpg",
+     "caption": "Sun prayer",
+     "move": "right",
+     "sub": "India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1568/chhath_pooja_in_delhi.jpg",
+   "caption": "Chath Puja",
+   "move": "right",
+   "fit": "contain",
+   "sub": "Bihar",
+   "date": "MYTHOLOGY",
+   "narration": "कमेंट में बताइए कि क्या आपने कभी किसी नदी घाट पर छठ का यह अद्भुत नज़ारा देखा है? Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "अद्भुत",
+     "type": "map",
+     "focus": [
+      "India",
+      "Nepal"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  }
+ ]
+}
