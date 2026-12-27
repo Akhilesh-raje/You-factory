@@ -1,13 +1,5 @@
 [
  {
-  "run": "51719336993",
-  "date": "2026-12-25 04:02",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51720213637",
   "date": "2026-12-25 04:12",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "Google Drive API archive and pruning failed temporarily due to a possible network hiccup or temporary service unavailability.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52053197606",
+  "date": "2026-12-27 04:06",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube channel has hit its daily upload limit, triggering a 'uploadLimitExceeded' quota error from the YouTube Data API during the upload step.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
