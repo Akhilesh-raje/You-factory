@@ -1,0 +1,42 @@
+{
+ "title": "MOUTH OF HELL / 600 SHIPWRECKS",
+ "shortTitle": [
+  "MOUTH OF HELL",
+  "600 SHIPWRECKS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1555/rocky_terrain_outside_saint.jpg",
+   "caption": "Dangerous coast",
+   "sub": "Miquelon",
+   "move": "in",
+   "narration": "The waters between Saint Pierre and Miquelon were once known as the 'Mouth of Hell.'",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "600+",
+   "label": "Shipwrecks",
+   "narration": "The waters between Langlade and Saint-Pierre were called 'the Mouth of Hell' until about 1900, as more than 600 shipwrecks have been recorded in that point since 1800.",
+   "shots": [],
+   "bg": "images/ep20261227r1555/admiralty_chart_no_303_st_pi.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1555/pointe_aux_canons_lighthouse.jpg",
+   "caption": "Harbor light",
+   "sub": "Saint Pierre",
+   "move": "out",
+   "narration": "It’s one of the most dangerous stretches of water in the North Atlantic. See the full map on Polo.",
+   "shots": []
+  }
+ ]
+}

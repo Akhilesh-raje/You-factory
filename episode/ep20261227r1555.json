@@ -1,0 +1,836 @@
+{
+ "title": "Why Is This Tiny Island Still Part of FRANCE?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "12 MILES APART",
+   "date": "PRESENT DAY",
+   "narration": "If you stand on the southern tip of Newfoundland and look across the water, you can almost see it. Just 12 miles away sits a piece of Europe that refuses to leave. It is a place where people use Euros, drive with French license plates, and eat baguettes for breakfast.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261227r1555/rocky_terrain_outside_saint.jpg",
+     "caption": "View toward Newfoundland",
+     "sub": "Saint Pierre",
+     "move": "left"
+    },
+    {
+     "cue": "plates",
+     "type": "image",
+     "src": "images/ep20261227r1555/north_american_format_licens.jpg",
+     "caption": "French plates, US size",
+     "sub": "Saint Pierre",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/saint_pierre_village_and_har.jpg",
+   "caption": "The town of Saint Pierre",
+   "sub": "France's North American foothold",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "This is Saint Pierre and Miquelon. It is the last remnant of a French empire that once covered half of North America. I'm Maya, welcome to Polo—and this one honestly blew my mind. How did these tiny rocks survive when everything else was lost?",
+   "shots": [
+    {
+     "cue": "empire",
+     "type": "image",
+     "src": "images/ep20261227r1555/empirefrench.jpg",
+     "caption": "The French Colonial Empire",
+     "sub": "16th-20th Century",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "rocks",
+     "type": "image",
+     "src": "images/ep20261227r1555/pia24554_st_pierre_france.jpg",
+     "caption": "Satellite view of the rocks",
+     "sub": "Atlantic Ocean",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/the_prefecture_of_saint_pier.jpg",
+   "caption": "The French Prefecture",
+   "sub": "Saint Pierre",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Today, about 5,500 people live here. They are full French citizens who vote for the President in Paris, over 2,300 miles away. But to understand why they are still there, we have to look at a time when fish was worth more than gold. But first, the islands had to be found.",
+   "shots": [
+    {
+     "cue": "citizens",
+     "type": "image",
+     "src": "images/ep20261227r1555/place_du_g_n_ral_de_gaulle_i.jpg",
+     "caption": "Local residents in the square",
+     "sub": "Saint Pierre",
+     "move": "right"
+    },
+    {
+     "cue": "gold",
+     "type": "image",
+     "src": "images/ep20261227r1555/fishing_boats_in_saint_pierr.jpg",
+     "caption": "The 'White Gold' economy",
+     "sub": "Saint Pierre Harbour",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WHITE GOLD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "France"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CARTIER'S CLAIM",
+   "date": "16TH CENTURY",
+   "narration": "In 1536, Jacques Cartier claimed these islands for France. But for a long time, nobody really lived here year-round. It was just a summer camp for Basque, Breton, and Norman fishermen. They weren't looking for land; they were looking for cod.",
+   "shots": [
+    {
+     "cue": "camp",
+     "type": "image",
+     "src": "images/ep20261227r1555/st_pierre_le_quai_la_ronci_r.jpg",
+     "caption": "Early fishing docks",
+     "sub": "Saint Pierre",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/newfoundland1744.jpg",
+   "caption": "18th Century Map",
+   "sub": "Grand Banks region",
+   "move": "in",
+   "old": true,
+   "date": "16TH CENTURY",
+   "narration": "The islands sit right next to the Grand Banks. Back then, the water was so thick with fish you could practically walk on them. By 1670, there were only four permanent residents. But as the French empire grew, Britain started to notice these strategic rocks.",
+   "shots": [
+    {
+     "cue": "fish",
+     "type": "image",
+     "src": "images/ep20261227r1555/monument_to_saint_pierre_s_s.jpg",
+     "caption": "Sailors' Monument",
+     "sub": "Saint Pierre",
+     "move": "left"
+    },
+    {
+     "cue": "britain",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "United Kingdom"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BRITISH INTEREST"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/partition_of_america_hart_bo.jpg",
+   "caption": "The 1763 Partition",
+   "sub": "North America",
+   "move": "right",
+   "date": "16TH CENTURY",
+   "narration": "In 1763, France lost the Seven Years' War. They lost almost everything—Quebec, Louisiana, the whole deal. But they begged to keep Saint Pierre and Miquelon. Why? Because without them, French fishermen had nowhere to dry their cod. But keeping them would mean a century of fire.",
+   "shots": [
+    {
+     "cue": "begged",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LOST TERRITORY"
+    },
+    {
+     "cue": "fire",
+     "type": "image",
+     "src": "images/ep20261227r1555/cannons_at_pointe_aux_canons.jpg",
+     "caption": "Defending the harbour",
+     "sub": "Saint Pierre",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BURNING YEARS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/admiralty_chart_no_303_st_pi.jpg",
+   "caption": "British Admiralty Chart",
+   "sub": "Strategic survey",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "1778-1816",
+   "narration": "Between 1778 and 1816, the islands changed hands five times. Every time the British took them, they did something brutal. They didn't just capture the settlers; they burned every single building to the ground and deported everyone back to France.",
+   "shots": [
+    {
+     "cue": "building",
+     "type": "image",
+     "src": "images/ep20261227r1555/un_coin_de_saint_pierre.jpg",
+     "caption": "Old village street",
+     "sub": "Saint Pierre",
+     "move": "right"
+    },
+    {
+     "cue": "deported",
+     "type": "image",
+     "src": "images/ep20261227r1555/st_pierre_le_quai_la_ronci_r.jpg",
+     "caption": "The docks of departure",
+     "sub": "19th century",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/st_pierre_rooftops.jpg",
+   "caption": "Rebuilt from ruins",
+   "sub": "Saint Pierre",
+   "move": "left",
+   "date": "1778-1816",
+   "narration": "In 1816, the French finally came back for good. They found nothing but ruins. They had to rebuild from scratch. For the next few decades, it was a quiet, struggling fishing colony. But then, the 20th century arrived, and with it, a very different kind of liquid gold.",
+   "shots": [
+    {
+     "cue": "colony",
+     "type": "image",
+     "src": "images/ep20261227r1555/st_pierre_cathedral_in_saint.jpg",
+     "caption": "The town's cathedral",
+     "sub": "Opened in 1907",
+     "move": "out"
+    },
+    {
+     "cue": "liquid",
+     "type": "image",
+     "src": "images/ep20261227r1555/rue_albert_briand_a_pedestri.jpg",
+     "caption": "Modern street of bars",
+     "sub": "Saint Pierre",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BOOTLEGGERS' PARADISE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PROHIBITION ERA",
+   "date": "1920-1933",
+   "narration": "January 1920. The United States goes dry. Prohibition begins. Suddenly, these tiny French islands, perfectly positioned off the coast of North America, became the most important spot on the map for smugglers. Since they were French soil, U.S. laws didn't apply.",
+   "shots": [
+    {
+     "cue": "smugglers",
+     "type": "image",
+     "src": "images/ep20261227r1555/fishing_boats_in_saint_pierr.jpg",
+     "caption": "Boats turned to bootlegging",
+     "sub": "Saint Pierre Harbour",
+     "move": "left"
+    },
+    {
+     "cue": "soil",
+     "type": "image",
+     "src": "images/ep20261227r1555/the_prefecture_of_saint_pier.jpg",
+     "caption": "French Sovereignty",
+     "sub": "Saint Pierre",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Whiskey Imports",
+   "sub": "US Gallons, 1931",
+   "items": [
+    {
+     "label": "St. Pierre",
+     "value": 1815271.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "1920-1933",
+   "narration": "In just one year, 1931, the islands imported over 1.8 million gallons of whiskey from Canada. Most of it was destined for the U.S. black market. Al Capone’s associates were seen in the local cafes. The islands were richer than they had ever been. But the party ended in 1933.",
+   "shots": [
+    {
+     "cue": "whiskey",
+     "type": "image",
+     "src": "images/ep20261227r1555/rue_albert_briand_a_pedestri.jpg",
+     "caption": "Smugglers' hangout",
+     "sub": "Saint Pierre",
+     "move": "in"
+    },
+    {
+     "cue": "1933",
+     "type": "image",
+     "src": "images/ep20261227r1555/st_pierre_cathedral_in_saint.jpg",
+     "caption": "The boom ends",
+     "sub": "Saint Pierre",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/un_coin_de_saint_pierre.jpg",
+   "caption": "Quiet times return",
+   "sub": "1930s",
+   "move": "out",
+   "date": "1920-1933",
+   "narration": "When Prohibition was repealed, the economy crashed. The islands went from a millionaire's playground back to a struggling fishing village. And then, World War II broke out, and the islands were forced to choose between two different Frances.",
+   "shots": [
+    {
+     "cue": "village",
+     "type": "image",
+     "src": "images/ep20261227r1555/saint_pierre_village_from_th.jpg",
+     "caption": "Saint Pierre from above",
+     "sub": "Newfoundland coast",
+     "move": "right"
+    },
+    {
+     "cue": "frances",
+     "type": "image",
+     "src": "images/ep20261227r1555/saint_pierre_war_memorial_co.jpg",
+     "caption": "War Memorial",
+     "sub": "Saint Pierre",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CHRISTMAS EVE COUP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SECURITY RISK",
+   "date": "1941",
+   "narration": "In 1941, France was occupied by Germany. The governor of Saint Pierre pledged loyalty to the Vichy government—the guys collaborating with the Nazis. This terrified Canada and the U.S. They didn't want a pro-Nazi base so close to their shores.",
+   "shots": [
+    {
+     "cue": "vichy",
+     "type": "image",
+     "src": "images/ep20261227r1555/02.jpg",
+     "caption": "French colonial tension",
+     "sub": "1940s",
+     "move": "out"
+    },
+    {
+     "cue": "shores",
+     "type": "image",
+     "src": "images/ep20261227r1555/rocky_terrain_outside_saint.jpg",
+     "caption": "The coast of Miquelon",
+     "sub": "North Atlantic",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/saint_pierre_war_memorial_co.jpg",
+   "caption": "Honoring the fallen",
+   "sub": "World War II",
+   "move": "in",
+   "date": "1941",
+   "narration": "On Christmas Eve, 1941, Free French forces—the ones fighting for the Allies—launched a surprise invasion. They seized the islands without firing a single shot. The local people were thrilled. During the local referendums, more than 98 percent of the population voted in favor of joining the Free French forces.",
+   "shots": [
+    {
+     "cue": "invasion",
+     "type": "image",
+     "src": "images/ep20261227r1555/cannons_at_pointe_aux_canons.jpg",
+     "caption": "The harbor defense",
+     "sub": "Saint Pierre",
+     "move": "left"
+    },
+    {
+     "cue": "98%",
+     "type": "image",
+     "src": "images/ep20261227r1555/saint_pierre_and_miquelon_3d.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/place_du_g_n_ral_de_gaulle_i.jpg",
+   "caption": "Place de Gaulle",
+   "sub": "Saint Pierre",
+   "move": "right",
+   "date": "1941",
+   "narration": "But here is the crazy part: the U.S. government was actually angry about it. They didn't want the Free French acting on their own. It caused a massive diplomatic row. But the Free French stayed, and the islands were never returned to the Vichy regime. Peace finally came, but a new battle was brewing over the water itself.",
+   "shots": [
+    {
+     "cue": "row",
+     "type": "image",
+     "src": "images/ep20261227r1555/partial_price_list_saint_pie.jpg",
+     "caption": "The seat of power",
+     "move": "in",
+     "sub": "Saint Pierre"
+    },
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261227r1555/2022_09_21_01_suroit_suro_t.jpg",
+     "caption": "The modern ferry",
+     "sub": "Connecting the islands",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE KEYHOLE BORDER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MARITIME DISPUTE",
+   "date": "1992",
+   "narration": "As fishing technology improved, Canada and France started fighting over who owned the ocean floor. France wanted a huge zone for oil and cod. Canada said no. In 1992, an international panel finally stepped in to settle the border once and for all.",
+   "shots": [
+    {
+     "cue": "oil",
+     "type": "image",
+     "src": "images/ep20261227r1555/pia24554_st_pierre_france.jpg",
+     "caption": "Deep water access",
+     "sub": "North Atlantic",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "border",
+     "type": "image",
+     "src": "images/ep20261227r1555/admiralty_chart_no_303_st_pi.jpg",
+     "caption": "Mapping the depths",
+     "sub": "1992 Arbitration",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE KEYHOLE",
+   "date": "1992",
+   "narration": "The result is one of the strangest borders in the world. In 1992, an official panel resolved a long border row with Canada by granting the islands 12,348 square kilometers of water—only a fourth of what the French had requested. St. Saint Pierre sits only 19 kilometers, or ten and a half nautical miles, off the coast of Newfoundland’s Burin Peninsula at Point May. It looks like a long tail on the map.",
+   "shots": [
+    {
+     "cue": "tail",
+     "type": "image",
+     "src": "images/ep20261227r1555/air_saint_pierre_aircraft_ta.jpg",
+     "caption": "The fishing zone",
+     "move": "in",
+     "sub": "Saint Pierre"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/monument_to_saint_pierre_s_s.jpg",
+   "caption": "Lost at Sea",
+   "sub": "Saint Pierre",
+   "move": "in",
+   "date": "1992",
+   "narration": "Even with this zone, the fish started to disappear. The cod stocks collapsed. Today, the islands have had to reinvent themselves again, moving from fishing to tourism and government services. But the environment is still a challenge.",
+   "shots": [
+    {
+     "cue": "collapsed",
+     "type": "image",
+     "src": "images/ep20261227r1555/pointe_aux_canons_lighthouse.jpg",
+     "caption": "Quiet harbor",
+     "move": "in",
+     "sub": "Post-cod era"
+    },
+    {
+     "cue": "challenge",
+     "type": "image",
+     "src": "images/ep20261227r1555/euskal_etxea_basque_cultural.jpg",
+     "caption": "Barren landscape",
+     "move": "in",
+     "sub": "Miquelon"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MOUTH OF HELL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/pointe_aux_canons_lighthouse.jpg",
+   "caption": "Pointe aux Canons",
+   "sub": "Guiding the ships",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "Living here isn't easy. The waters between the islands were once called the 'Mouth of Hell.' Over 600 shipwrecks have been recorded there since 1800. Fog covers the islands about 100 days a year. It is a rugged, rocky place where the wind never stops.",
+   "shots": [
+    {
+     "cue": "hell",
+     "type": "image",
+     "src": "images/ep20261227r1555/zazpiak_bat_fronton_in_saint.jpg",
+     "caption": "The dangerous coast",
+     "move": "in",
+     "sub": "Miquelon"
+    },
+    {
+     "cue": "fog",
+     "type": "image",
+     "src": "images/ep20261227r1555/saint_pierre_village_from_th.jpg",
+     "caption": "Mist over the town",
+     "sub": "Saint Pierre",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/euskal_etxea_basque_cultural.jpg",
+   "caption": "Basque Center",
+   "sub": "Built 2018",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Yet, the people are fiercely proud of their identity. They are French, but they are also North American. They play Basque pelota and celebrate French holidays, all while looking out at the Canadian coast. It is a tiny, persistent piece of history that refused to fade away.",
+   "shots": [
+    {
+     "cue": "pelota",
+     "type": "image",
+     "src": "images/ep20261227r1555/zazpiak_bat_fronton_in_saint.jpg",
+     "caption": "The Pelota Fronton",
+     "sub": "Since 1906",
+     "move": "right"
+    },
+    {
+     "cue": "history",
+     "type": "image",
+     "src": "images/ep20261227r1555/coll_ge_saint_christophe_in.jpg",
+     "caption": "Cathedral of St. Pierre",
+     "move": "in",
+     "sub": "Cultural heart"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/st_pierre_and_miquelon_licen.jpg",
+   "caption": "The archipelago",
+   "move": "in",
+   "sub": "France's last foothold",
+   "date": "PRESENT DAY",
+   "narration": "Would you live in a place where your nearest neighbor is a different country, but your capital is across the ocean? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "ocean",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "2,300 MILES TO PARIS"
+    },
+    {
+     "cue": "next",
+     "type": "image",
+     "src": "images/ep20261227r1555/saint_pierre_village_and_har.jpg",
+     "caption": "Saint Pierre",
+     "sub": "See you next time",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE AMERICAN TEMPTATION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/portrait_d_antoine_barth_lem.jpg",
+   "caption": "A struggling colony",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Saint Pierre",
+   "date": "EARLY 1900S",
+   "narration": "The colony actually flirted with the notion of joining the United States back in 1903, but the plan eventually fizzled out. They were so broke they actually considered joining the United States. The fisheries were failing. Families were packing up and moving to Nova Scotia or Quebec just to survive.",
+   "shots": [
+    {
+     "cue": "they",
+     "type": "image",
+     "src": "images/ep20261227r1555/plan_d_alger_et_de_ses_envir.jpg",
+     "caption": "Early 20th Century",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Saint Pierre"
+    },
+    {
+     "cue": "survive",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "United States of America"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE 1903 PROPOSAL"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/cathedral_of_st_pierre_and_m.jpg",
+   "caption": "WWI Sacrifice",
+   "move": "in",
+   "sub": "Saint Pierre",
+   "date": "EARLY 1900S",
+   "narration": "Then came the Great War. Roughly 400 islanders joined the French military to fight in the war, and a total of 100 gave their lives. Nearly 400 residents served in the French military during the conflict, with 100 of those men making the ultimate sacrifice. With the men gone, the fishing industry collapsed because children and the elderly couldn't do the heavy work.",
+   "shots": [
+    {
+     "cue": "whom",
+     "type": "image",
+     "src": "images/ep20261227r1555/carte_aof_paul_morand_paris.jpg",
+     "caption": "The empty docks",
+     "move": "in",
+     "sub": "1914-1918"
+    },
+    {
+     "cue": "work",
+     "type": "image",
+     "src": "images/ep20261227r1555/prensa_0362_02.jpg",
+     "caption": "The idle fleet",
+     "move": "in",
+     "sub": "Saint Pierre"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/2022_09_21_02_suroit_suro_t.jpg",
+   "caption": "French Sovereignty",
+   "move": "in",
+   "sub": "Saint Pierre",
+   "date": "EARLY 1900S",
+   "narration": "But even at their lowest point, the islands stayed French. Why? Because to Paris, these rocks were more than just land. They were a legal claim to the richest fishing grounds on Earth. But the political map was about to shift.",
+   "shots": [
+    {
+     "cue": "land",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE FISHING CLAIM"
+    },
+    {
+     "cue": "shift",
+     "type": "image",
+     "src": "images/ep20261227r1555/saint_pierre_and_miquelon_3d.jpg",
+     "caption": "Post-war changes",
+     "move": "out",
+     "sub": "Saint Pierre"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAST FOOTHOLD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/st_pierre_and_miquelon_licen.jpg",
+   "caption": "Part of France",
+   "sub": "North America",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "In 1958, France gave the islands a choice. They could become an independent state or stay with France. They chose France. The territory officially became an overseas department on July 19, 1976. By June 11, 1985, it transitioned into a territorial collectivity, which meant exiting the European Communities.",
+   "shots": [
+    {
+     "cue": "choice",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "France"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE 1958 VOTE"
+    },
+    {
+     "cue": "july",
+     "type": "image",
+     "src": "images/ep20261227r1555/newfoundland1744.jpg",
+     "caption": "Local Administration",
+     "move": "out",
+     "sub": "Saint Pierre"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/partial_price_list_saint_pie.jpg",
+   "caption": "A resilient culture",
+   "move": "out",
+   "sub": "Saint Pierre",
+   "date": "PRESENT DAY",
+   "narration": "So, how did they survive? They were too small to fight for independence, but too valuable as a fishing base for France to ever abandon. They are a living reminder of the 'White Gold' that once built empires.",
+   "shots": [
+    {
+     "cue": "independence",
+     "type": "image",
+     "src": "images/ep20261227r1555/air_saint_pierre_aircraft_ta.jpg",
+     "caption": "Sailors' Legacy",
+     "move": "out",
+     "sub": "Saint Pierre"
+    },
+    {
+     "cue": "empires",
+     "type": "image",
+     "src": "images/ep20261227r1555/empirefrench.jpg",
+     "caption": "The Last Remnant",
+     "sub": "North America",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1555/2022_09_21_01_suroit_suro_t.jpg",
+   "caption": "Connecting to the world",
+   "move": "out",
+   "sub": "Miquelon Airport",
+   "date": "PRESENT DAY",
+   "narration": "Today, they use the Euro and drive with French plates, but their houses are built to survive Canadian winters. Would you move to a tiny island where the fog never lifts? Let me know in the comments. I'm Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "plates",
+     "type": "image",
+     "src": "images/ep20261227r1555/north_american_format_licens.jpg",
+     "caption": "Territorial Code 975",
+     "sub": "Saint Pierre",
+     "move": "in"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261227r1555/2022_09_21_02_suroit_suro_t.jpg",
+     "caption": "The daily ferry",
+     "sub": "Saint Pierre Harbour",
+     "move": "left"
+    }
+   ]
+  }
+ ]
+}
