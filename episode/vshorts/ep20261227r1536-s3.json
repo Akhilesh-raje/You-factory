@@ -1,0 +1,50 @@
+{
+ "title": "BROWN PANDAS / DO EXIST",
+ "shortTitle": [
+  "BROWN PANDAS",
+  "DO EXIST"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1536/quinlingpandabearr.jpg",
+   "caption": "The Brown Panda",
+   "sub": "Shaanxi",
+   "move": "in",
+   "narration": "Not every panda is black and white. In the Qinling Mountains, there’s a subspecies that’s actually brown.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "QINLING MOUNTAINS",
+   "narration": "They split from other pandas about 300,000 years ago and have smaller skulls but bigger teeth.",
+   "shots": [],
+   "bg": "images/ep20261227r1536/panda_g_ant_t_te_ailuropoda.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1536/qinling_panda.jpg",
+   "caption": "Qinling subspecies",
+   "sub": "China",
+   "move": "out",
+   "narration": "It’s a rare genetic twist that shows how much we still don't know about these bears. See the map on Polo.",
+   "shots": []
+  }
+ ]
+}
