@@ -796,7 +796,7 @@
   "date": "2026-12-27 18:38",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload step or the subsequent Google Drive archiving encountered a temporary network glitch or API rate limit while processing episode ep20261227r1560. Re-running the workflow should successfully complete the upload.",
+  "summary": "The YouTube upload step failed due to a temporary network hiccup or API rate limit during the automated upload process for episode ep20261227r1560.",
   "action": "re-ran the factory once"
  }
 ]
