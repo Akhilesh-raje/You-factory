@@ -1,0 +1,33 @@
+{
+ "title": "COOKING HORNETS / ALIVE WITH HEAT",
+ "shortTitle": [
+  "COOKING HORNETS",
+  "ALIVE WITH HEAT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1560/honeybee_thermal_defence01.jpg",
+   "caption": "Bee ball defense",
+   "sub": "Japan",
+   "move": "in",
+   "narration": "Japanese honeybees defeat giant hornets by cooking them alive at 46 degrees Celsius inside a thermal ball.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "46°C",
+   "label": "FATAL HEAT BALL",
+   "narration": "Hundreds of bees vibrate their flight muscles at once, trapping the hornet with intense heat and carbon dioxide.",
+   "shots": [],
+   "bg": "images/ep20261227r1560/dead_body_of_asian_giant_hor.jpg"
+  }
+ ]
+}
