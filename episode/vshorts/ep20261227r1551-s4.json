@@ -1,0 +1,61 @@
+{
+ "title": "THE 1687 MYSTERY / OF CARNIOLA",
+ "shortTitle": [
+  "THE 1687 MYSTERY",
+  "OF CARNIOLA"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1551/tabula_ducatus_carnioliae_vi.jpg",
+   "caption": "Valvasor's 1714 map",
+   "sub": "Duchy of Carniola",
+   "move": "in",
+   "old": true,
+   "narration": "In November 1687 the Carniolan polymath Johann Weikhard von Valvasor described the lake in his letter to the Royal Society, an excerpt of which was published in the Society's Philosophical Transactions in December that year.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1551/acta_eruditorum_xv_geologia.jpg",
+   "caption": "Valvasor's siphon model",
+   "sub": "Royal Society, 1687",
+   "move": "left",
+   "fit": "contain",
+   "narration": "Scholar Johann Weikhard von Valvasor drew mechanical diagrams to explain Lake Cerknica's underground siphons.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Valvasor introduces 'karst' in 1689",
+   "narration": "His account introduced the local name 'karst' to scholars across Europe for the very first time.",
+   "shots": [],
+   "bg": "images/ep20261227r1551/zadar_hr_krupa_canyon_2022_0.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Slovenia",
+    "Austria",
+    "Italy"
+   ],
+   "highlight": [
+    "Slovenia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO",
+   "narration": "Hear the full mystery on Polo!",
+   "shots": [],
+   "bg": "images/ep20261227r1551/slivnica_z_oblaki_in_odsevom.jpg"
+  }
+ ]
+}

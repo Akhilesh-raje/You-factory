@@ -1,0 +1,1163 @@
+{
+ "title": "Why Does Slovenia's Largest Lake VANISH Every Year?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/cerknica_lake_slovenia.jpg",
+   "caption": "Lake Cerknica filled with water",
+   "sub": "Cerknica, Slovenia",
+   "move": "in",
+   "date": "SOUTHWESTERN SLOVENI",
+   "narration": "You can sail a boat across a vast expanse of water thirty square kilometers wide, but return in July and find cows grazing on dry grass. I'm Maya, welcome to Polo — and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "cows",
+     "type": "image",
+     "src": "images/ep20261227r1551/grohar_larch.jpg",
+     "caption": "Lush meadows in Slovenia",
+     "sub": "Slovenian countryside",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "polo",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Italy",
+      "Croatia",
+      "Austria"
+     ],
+     "highlight": [
+      "Slovenia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CERKNICA REGION"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Slovenia",
+    "Croatia",
+    "Italy"
+   ],
+   "highlight": [
+    "Slovenia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "INNER CARNIOLA",
+   "date": "SOUTHWESTERN SLOVENI",
+   "narration": "This is Lake Cerknica, nestled down in Inner Carniola in southwestern Slovenia. When the lake fills up completely, it becomes the largest lake in the entire country.",
+   "shots": [
+    {
+     "cue": "country",
+     "type": "image",
+     "src": "images/ep20261227r1551/lake_bohinj.jpg",
+     "caption": "Slovenian lake landscapes",
+     "sub": "Slovenia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Lake Surface Area",
+   "sub": "Square kilometers",
+   "items": [
+    {
+     "label": "Ordinary",
+     "value": 26.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Maximum Swell",
+     "value": 38.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "SOUTHWESTERN SLOVENI",
+   "narration": "Under ordinary conditions, it covers roughly twenty-six square kilometers, but after heavy downpours, it can swell up to thirty-eight square kilometers. Its average depth reaches about six meters.",
+   "shots": [
+    {
+     "cue": "swell",
+     "type": "image",
+     "src": "images/ep20261227r1551/slivnica_z_oblaki_in_odsevom.jpg",
+     "caption": "Mount Slivnica over Cerknica",
+     "sub": "Lake Cerknica",
+     "move": "out"
+    },
+    {
+     "cue": "depth",
+     "type": "info",
+     "kind": "compare",
+     "title": "Lake Cerknica Water Level",
+     "items": [
+      {
+       "label": "Surface Elevation",
+       "value": "~551 meters",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Mean Water Depth",
+       "value": "~6.1 meters",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/slivnica_z_oblaki_in_odsevom.jpg",
+   "caption": "Peaks enclosing the polje",
+   "sub": "Cerknica, Slovenia",
+   "move": "in",
+   "date": "SOUTHWESTERN SLOVENI",
+   "narration": "People come here for water sports, rowing through clear channels surrounded by towering peaks. To the south rise the Javornik Hills, reaching over twelve hundred meters, while Mount Slivnica stands to the north.",
+   "shots": [
+    {
+     "cue": "javornik",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Croatia"
+     ],
+     "highlight": [
+      "Slovenia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JAVORNIK HILLS"
+    },
+    {
+     "cue": "slivnica",
+     "type": "image",
+     "src": "images/ep20261227r1551/valentin_hodnik_triglav_z_ve.jpg",
+     "caption": "Mountainous Slovenian terrain",
+     "sub": "Slovenia",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/cerknica_lake_slovenia.jpg",
+   "caption": "Northern shore of the lake",
+   "sub": "Cerknica, Slovenia",
+   "move": "right",
+   "date": "SOUTHWESTERN SLOVENI",
+   "narration": "The town of Cerknica sits right along the northern shore. Yet every single summer, as soon as the dry season rolls in, the lakebed starts draining like someone pulled a plug.",
+   "shots": [
+    {
+     "cue": "plug",
+     "type": "image",
+     "src": "images/ep20261227r1551/causse_de_sauveterre_doline.jpg",
+     "caption": "Sinkhole opening in limestone",
+     "sub": "Karst landscape",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VANISHING INTO THIN AIR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Cerknica Water Balance",
+   "items": [
+    {
+     "label": "Full Lake Area",
+     "value": "~26 sq km",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Annual Rain",
+     "value": "~1,700 mm",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "ANNUAL DRAINAGE",
+   "narration": "Where does all of that water actually go? It does not simply evaporate under the summer sun, because twenty-six square kilometers of water cannot vanish into the sky in a few weeks.",
+   "shots": [
+    {
+     "cue": "sun",
+     "type": "image",
+     "src": "images/ep20261227r1551/kostivere_karst_area.jpg",
+     "caption": "Dry exposed rock floor",
+     "sub": "Drained karst surface",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "weeks",
+     "type": "image",
+     "src": "images/ep20261227r1551/karstterrainusgs.jpg",
+     "caption": "Diagram of karst drainage",
+     "sub": "Underground sinkholes",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/grohar_larch_alt.jpg",
+   "caption": "Green vegetation sprouting",
+   "sub": "Slovenia",
+   "move": "in",
+   "fit": "contain",
+   "date": "ANNUAL DRAINAGE",
+   "narration": "Instead, the water gets swallowed by the earth itself. As the lake drains completely dry, its muddy basin transforms into rich green meadows blanketed with amphibious plants.",
+   "shots": [
+    {
+     "cue": "meadows",
+     "type": "image",
+     "src": "images/ep20261227r1551/ivan_vavpoti_krakovsko_predm.jpg",
+     "caption": "Lush grassy basin",
+     "sub": "Slovenian landscape",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/karst_dent_de_crolle_8.jpg",
+   "caption": "Inner Carniola Regional Park",
+   "move": "in",
+   "sub": "BirdLife protected zone",
+   "date": "ANNUAL DRAINAGE",
+   "narration": "The basin turns into vital wildlife habitat, recognized as an Important Bird Area by BirdLife International. Rare birds arrive to nest where fishing boats drifted just weeks earlier.",
+   "shots": [
+    {
+     "cue": "boats",
+     "type": "image",
+     "src": "images/ep20261227r1551/ivan_vavpoti_blejski_vintgar.jpg",
+     "caption": "Waterways through rock",
+     "sub": "Slovenian water channels",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/folded_woodcut_map_of_cerkni.jpg",
+   "caption": "1551 woodcut map of Cerknica",
+   "sub": "Historical depiction",
+   "move": "in",
+   "old": true,
+   "date": "ANNUAL DRAINAGE",
+   "narration": "And here is a detail that stunned travelers for centuries: the lake is famous for fish. When the water disappears, the fish vanish right along with it, only to reappear when it fills again.",
+   "shots": [
+    {
+     "cue": "disappears",
+     "type": "image",
+     "src": "images/ep20261227r1551/puerto_princesa_underground.jpg",
+     "caption": "Underground cavern mouth",
+     "sub": "Subterranean chamber",
+     "move": "left"
+    },
+    {
+     "cue": "again",
+     "type": "image",
+     "src": "images/ep20261227r1551/carbonate_outcrops_world.jpg",
+     "caption": "Lake Cerknica refilled",
+     "move": "in",
+     "sub": "Slovenia"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Cerknica Elevation Range",
+   "sub": "Meters above sea level",
+   "items": [
+    {
+     "label": "Low Surface",
+     "value": 546.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "High Surface",
+     "value": 551.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "ANNUAL DRAINAGE",
+   "narration": "The timing is never predictable. Sometimes the lake stays full for years, while other times it remains completely dry for over twelve months straight, as happened between 1834 and 1835.",
+   "shots": [
+    {
+     "cue": "1834",
+     "type": "image",
+     "src": "images/ep20261227r1551/the_eastern_alps_including_t.jpg",
+     "caption": "19th century Alpine record",
+     "sub": "Historical survey",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE STONE SPONGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/karstterrainusgs.jpg",
+   "caption": "Cross section of karst features",
+   "sub": "USGS geological survey",
+   "move": "left",
+   "date": "KARST TOPOGRAPHY",
+   "narration": "To understand where the water goes, we have to look directly below the grass. Lake Cerknica sits in a massive karst polje, an enormous flat depression carved into soluble carbonate bedrock.",
+   "shots": [
+    {
+     "cue": "depression",
+     "type": "image",
+     "src": "images/ep20261227r1551/karst_dent_de_crolle_8.jpg",
+     "caption": "Limestone pavement fractures",
+     "sub": "Exposed carbonate rock",
+     "move": "out"
+    },
+    {
+     "cue": "bedrock",
+     "type": "image",
+     "src": "images/ep20261227r1551/limestone_eocene_deposit_at.jpg",
+     "caption": "Dense limestone layers",
+     "sub": "Dinaric rock strata",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Slovenia",
+    "Italy",
+    "Croatia",
+    "Bosnia and Herz.",
+    "Montenegro",
+    "Albania"
+   ],
+   "highlight": [
+    "Slovenia",
+    "Croatia",
+    "Bosnia and Herz."
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DINARIC ALPS KARST ZONE",
+   "date": "KARST TOPOGRAPHY",
+   "narration": "In fact, the scientific term 'karst' comes right from this part of Europe. The German word Karst borrowed from the local Slavic name Kras, which stretches across the Dinaric Alps.",
+   "shots": [
+    {
+     "cue": "german",
+     "type": "image",
+     "src": "images/ep20261227r1551/tabula_ducatus_carnioliae_vi.jpg",
+     "caption": "1714 map of Duchy of Carniola",
+     "sub": "Historical Carniola",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "kras",
+     "type": "image",
+     "src": "images/ep20261227r1551/zadar_hr_krupa_canyon_2022_0.jpg",
+     "caption": "Karst canyon in Dinaric range",
+     "sub": "Croatia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/carbonate_outcrops_world.jpg",
+   "caption": "Global carbonate rock outcrops",
+   "sub": "Karst zones worldwide",
+   "move": "right",
+   "date": "KARST TOPOGRAPHY",
+   "narration": "The rock here is primarily limestone and dolomite. When rainwater falls through the atmosphere, it absorbs carbon dioxide, creating a weak carbonic acid solution that slowly dissolves calcium carbonate.",
+   "shots": [
+    {
+     "cue": "dioxide",
+     "type": "image",
+     "src": "images/ep20261227r1551/paisatge_c_rstic_2.jpg",
+     "caption": "Limestone mountain ridges",
+     "sub": "Carbonate formation",
+     "move": "in"
+    },
+    {
+     "cue": "dissolves",
+     "type": "image",
+     "src": "images/ep20261227r1551/source_de_la_loue3_jpg.jpg",
+     "caption": "Subterranean spring outlet",
+     "sub": "Dissolution conduit",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/puerto_princesa_underground.jpg",
+   "caption": "Subterranean cave channel",
+   "sub": "Dissolved hollow passage",
+   "move": "out",
+   "date": "KARST TOPOGRAPHY",
+   "narration": "Over thousands of years, water seeped into tiny fractures in the stone, hollowing out vertical shafts, sinkholes, and giant subterranean chambers.",
+   "shots": [
+    {
+     "cue": "sinkholes",
+     "type": "image",
+     "src": "images/ep20261227r1551/causse_de_sauveterre_doline.jpg",
+     "caption": "Natural sinkhole opening",
+     "sub": "Doline depression",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/acta_eruditorum_xv_geologia.jpg",
+   "caption": "Subterranean conduit network",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Karst hydrology diagram",
+   "date": "KARST TOPOGRAPHY",
+   "narration": "The ground beneath Lake Cerknica is not solid at all. It is a hollow stone sponge, honeycombed with vast underground caverns.",
+   "shots": [
+    {
+     "cue": "honeycombed",
+     "type": "image",
+     "src": "images/ep20261227r1551/karst_landscape_with_irregul.jpg",
+     "caption": "Weathered karst landscape",
+     "sub": "Fractured rock hills",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ROYAL INVESTIGATION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Slovenia",
+    "Italy",
+    "Greece"
+   ],
+   "highlight": [
+    "Slovenia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ROMAN ILLYRICUM",
+   "era": 100,
+   "realm": "Roman Empire",
+   "date": "1687 TO 1781",
+   "narration": "People have puzzled over this vanishing sea since antiquity. The ancient geographer Strabo recorded a mysterious marsh called Lugeon in his writings two thousand years ago.",
+   "shots": [
+    {
+     "cue": "strabo",
+     "type": "image",
+     "src": "images/ep20261227r1551/c_1450_holy_roman_empire_sou.jpg",
+     "caption": "Southeastern Alpine lands",
+     "sub": "Historical regional atlas",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "lugeon",
+     "type": "image",
+     "src": "images/ep20261227r1551/matej_sternen_devinski_grad.jpg",
+     "caption": "Adriatic coastal territory",
+     "sub": "Near the Karst plateau",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/acta_eruditorum_xv_geologia.jpg",
+   "caption": "Valvasor's mechanical diagram",
+   "sub": "Royal Society records, 1687",
+   "move": "left",
+   "fit": "contain",
+   "date": "1687 TO 1781",
+   "narration": "Back in November 1687, Carniolan scholar Johann Weikhard von Valvasor sent a letter to the Royal Society detailing the lake, and just a month later that December, an excerpt appeared in their journal, Philosophical Transactions. He sent a detailed report directly to the Royal Society in London.",
+   "shots": [
+    {
+     "cue": "royal",
+     "type": "image",
+     "src": "images/ep20261227r1551/tabula_ducatus_carnioliae_vi.jpg",
+     "caption": "Valvasor's Carniola survey",
+     "sub": "Published cartography",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/rubaksa_tufa_plug.jpg",
+   "caption": "Hydraulic siphon illustration",
+   "move": "in",
+   "sub": "Philosophical Transactions",
+   "date": "1687 TO 1781",
+   "narration": "The Royal Society published excerpts of his letter in their Philosophical Transactions that December. Valvasor proposed a mechanical system of underground siphons, introducing the word karst to European science.",
+   "shots": [
+    {
+     "cue": "siphons",
+     "type": "image",
+     "src": "images/ep20261227r1551/folded_woodcut_map_of_cerkni.jpg",
+     "caption": "Cerknica Lake early map",
+     "sub": "Carinthia and Carniola",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "karst",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Austria",
+      "Italy"
+     ],
+     "highlight": [
+      "Slovenia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CARNIOLA IN 1700"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/c_1450_austrian_region.jpg",
+   "caption": "Historical Austrian territory",
+   "sub": "Inner Carniola region",
+   "move": "out",
+   "old": true,
+   "date": "1687 TO 1781",
+   "narration": "Tobias Gruber became the very first person to correctly explain how Lake Cerknica works back in 1781, with Belsazar Hacquet providing his own account in 1784. But what they found proved reality was even stranger than Valvasor imagined.",
+   "shots": [
+    {
+     "cue": "gruber",
+     "type": "image",
+     "src": "images/ep20261227r1551/87340_li_river_29881879337.jpg",
+     "caption": "Underground karst cavities",
+     "move": "in",
+     "sub": "Hydrological pathways"
+    },
+    {
+     "cue": "stranger",
+     "type": "image",
+     "src": "images/ep20261227r1551/lake_bohinj.jpg",
+     "caption": "Concealed cavern vault",
+     "move": "out",
+     "sub": "Subterranean aquifer"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TWO-TIER SUBTERRANEAN PLUMBING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/source_de_la_loue3_jpg.jpg",
+   "caption": "Multi-tier karst aquifers",
+   "move": "out",
+   "sub": "Underground reservoirs",
+   "date": "THE MECHANISM",
+   "narration": "Lake Cerknica communicates with two entirely different sets of underground chambers: one reservoir network sitting lower than the lake floor, and another network high in the surrounding hills.",
+   "shots": [
+    {
+     "cue": "reservoir",
+     "type": "image",
+     "src": "images/ep20261227r1551/paisatge_c_rstic_2.jpg",
+     "caption": "Flooded cave cavern",
+     "move": "out",
+     "sub": "Subterranean basin"
+    },
+    {
+     "cue": "hills",
+     "type": "image",
+     "src": "images/ep20261227r1551/rubaksa_tufa_plug.jpg",
+     "caption": "Slivnica peak and slopes",
+     "move": "out",
+     "sub": "Upper recharge hills"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/limestone_eocene_deposit_at.jpg",
+   "caption": "Karst ponor sinkhole",
+   "move": "out",
+   "sub": "Natural drainage funnel",
+   "date": "THE MECHANISM",
+   "narration": "During summer, rain drops down to almost nothing in the continental climate. The lake level falls below the rim of several large sinkholes called ponors.",
+   "shots": [
+    {
+     "cue": "continental",
+     "type": "info",
+     "kind": "compare",
+     "title": "Cerknica Climate Profile",
+     "items": [
+      {
+       "label": "Mean Temperature",
+       "value": "~9.2 °C",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Annual Rainfall",
+       "value": "~1,700 mm",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "ponors",
+     "type": "image",
+     "src": "images/ep20261227r1551/kostivere_karst_area.jpg",
+     "caption": "Limestone fissures draining water",
+     "sub": "Dry swallow holes",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/zadar_hr_krupa_canyon_2022_0.jpg",
+   "caption": "Flooded subterranean chasm",
+   "move": "out",
+   "sub": "Underground cavern floor",
+   "date": "THE MECHANISM",
+   "narration": "Gravity takes over completely. Millions of cubic meters of water pour directly downward into the deep, lower caves, pulling the lake's fish down into total darkness.",
+   "shots": [
+    {
+     "cue": "darkness",
+     "type": "image",
+     "src": "images/ep20261227r1551/87340_li_river_29881879337.jpg",
+     "caption": "Fractured surface conduits",
+     "move": "out",
+     "sub": "Limestone sinkholes"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Karst Flow Rates",
+   "sub": "Kilometers per day",
+   "items": [
+    {
+     "label": "Minimum Flow",
+     "value": 0.8,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Maximum Measured",
+     "value": 11.3,
+     "color": "#b83227"
+    }
+   ],
+   "date": "THE MECHANISM",
+   "narration": "In fast karst aquifers, groundwater moves with terrifying speed, between point-eight and eleven kilometers per day. The lake drains out in days, leaving bare ground behind.",
+   "shots": [
+    {
+     "cue": "bare",
+     "type": "image",
+     "src": "images/ep20261227r1551/karst_landscape_with_irregul.jpg",
+     "caption": "Exposed karst lakebed",
+     "move": "out",
+     "sub": "Drained limestone floor"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PRESSURE VALVE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/grohar_larch.jpg",
+   "caption": "Surrounding mountain peaks",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Lake Cerknica polje",
+   "date": "AUTUMN REFILL",
+   "narration": "So how does a thirty-square-kilometer lake fill back up without a massive river feeding it from above? The answer hides inside the surrounding mountains.",
+   "shots": [
+    {
+     "cue": "river",
+     "type": "image",
+     "src": "images/ep20261227r1551/valentin_hodnik_triglav_z_ve.jpg",
+     "caption": "Surface karst riverbed",
+     "move": "out",
+     "sub": "Dinaric mountain drainage"
+    },
+    {
+     "cue": "mountains",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Croatia",
+      "Italy"
+     ],
+     "highlight": [
+      "Slovenia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JAVORNIK AND SLIVNICA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/the_eastern_alps_including_t.jpg",
+   "caption": "Karst spring overflowing",
+   "move": "out",
+   "fit": "contain",
+   "sub": "High mountain cavern outlet",
+   "date": "AUTUMN REFILL",
+   "narration": "When heavy autumn storms hit Slovenia, soaking the Javornik Hills with about seventeen hundred millimeters of annual precipitation, the higher subterranean reservoirs fill to maximum capacity.",
+   "shots": [
+    {
+     "cue": "precipitation",
+     "type": "image",
+     "src": "images/ep20261227r1551/ivan_vavpoti_blejski_vintgar.jpg",
+     "caption": "Rushing autumn waters",
+     "sub": "Alpine karst hydrology",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "capacity",
+     "type": "image",
+     "src": "images/ep20261227r1551/grohar_larch_alt.jpg",
+     "caption": "Flooded cavern interior",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Pressurized underground pool"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/ivan_vavpoti_krakovsko_predm.jpg",
+   "caption": "Pressurized upward discharge",
+   "move": "out",
+   "sub": "Subterranean spring eruption",
+   "date": "AUTUMN REFILL",
+   "narration": "Trapped underground above the lake's elevation, the hydrostatic pressure builds up behind narrow conduits until the caverns suddenly erupt. Torrents of water burst upward out of subterranean holes directly into the basin floor.",
+   "shots": [
+    {
+     "cue": "pressure",
+     "type": "image",
+     "src": "images/ep20261227r1551/matej_sternen_devinski_grad.jpg",
+     "caption": "Mineral spring discharge feature",
+     "move": "out",
+     "sub": "Karst spring formation"
+    },
+    {
+     "cue": "holes",
+     "type": "image",
+     "src": "images/ep20261227r1551/c_1450_holy_roman_empire_sou.jpg",
+     "caption": "Rising waters flooding polje",
+     "move": "out",
+     "sub": "Cerknica, Slovenia"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/c_1450_austrian_region.jpg",
+   "caption": "Full Lake Cerknica restored",
+   "move": "out",
+   "sub": "Inner Carniola, Slovenia",
+   "date": "AUTUMN REFILL",
+   "narration": "Within hours, the meadows vanish, the fish return from subterranean darkness, and Slovenia's largest lake is back. Would you ever take a boat across a lake that could drain beneath you? Tell me below. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "darkness",
+     "type": "image",
+     "src": "images/ep20261227r1551/lake_bohinj.jpg",
+     "caption": "Cerknica water mirror",
+     "move": "left",
+     "sub": "Slovenia"
+    },
+    {
+     "cue": "next",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Austria",
+      "Italy",
+      "Croatia"
+     ],
+     "highlight": [
+      "Slovenia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO INVESTIGATES"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE RIVER OF SEVEN NAMES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Slovenia",
+    "Croatia",
+    "Italy",
+    "Bosnia and Herz."
+   ],
+   "highlight": [
+    "Slovenia"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LJUBLJANICA REGION",
+   "date": "KARST HYDROLOGY",
+   "narration": "Lake Cerknica is not the only phantom water in this landscape. Across the Dinaric karst, entire rivers slip underground and re-emerge miles away, sometimes taking on brand new identities. In Slovenia, the Ljubljanica is known as the river of seven names because it vanishes and surfaces repeatedly.",
+   "shots": [
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261227r1551/karst_dent_de_crolle_8.jpg",
+     "caption": "Karst coastal landscape",
+     "move": "left",
+     "sub": "Slovenian littoral"
+    },
+    {
+     "cue": "names",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Croatia",
+      "Italy"
+     ],
+     "highlight": [
+      "Slovenia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RIVER LJUBLJANICA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/carbonate_outcrops_world.jpg",
+   "caption": "Layered limestone strata",
+   "move": "left",
+   "sub": "Carbonate bedrock",
+   "date": "KARST HYDROLOGY",
+   "narration": "The same bizarre plumbing occurs thousands of miles away. In Wyoming, the Popo Agie River pours into a limestone cavern at a site called The Sinks. Eight hundred meters down the canyon, the river suddenly boils up into a calm pool without flowing over ground.",
+   "shots": [
+    {
+     "cue": "sinks",
+     "type": "info",
+     "kind": "compare",
+     "title": "The Sinks Canyon Flow",
+     "items": [
+      {
+       "label": "Sink Entrance",
+       "value": "Limestone Cave",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Resurgence Pool",
+       "value": "~800 m Downhill",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "pool",
+     "type": "image",
+     "src": "images/ep20261227r1551/puerto_princesa_underground.jpg",
+     "caption": "Rising mineral spring outlet",
+     "move": "left",
+     "sub": "Karst water resurgence"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Hydrogeology Modeling",
+   "sub": "Predictive flow accuracy",
+   "items": [
+    {
+     "label": "Porous Aquifer Model",
+     "value": 15.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Karst Channel Flow",
+     "value": 85.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "KARST HYDROLOGY",
+   "narration": "In Ireland, seasonal karst lakes called turloughs fill and empty through the exact same underground dynamics. Scientists long struggled to map these hidden channels because conventional groundwater models assume water trickles slowly and evenly through dirt. Karst behaves completely differently.",
+   "shots": [
+    {
+     "cue": "channels",
+     "type": "image",
+     "src": "images/ep20261227r1551/causse_de_sauveterre_doline.jpg",
+     "caption": "Weathered karst river corridor",
+     "move": "left",
+     "sub": "Conduit drainage"
+    },
+    {
+     "cue": "differently",
+     "type": "image",
+     "src": "images/ep20261227r1551/folded_woodcut_map_of_cerkni.jpg",
+     "caption": "Global carbonate formations",
+     "move": "left",
+     "sub": "Karst regions worldwide"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/source_de_la_loue3_jpg.jpg",
+   "caption": "Historical Alpine surveys",
+   "move": "left",
+   "sub": "Early geological study",
+   "date": "KARST HYDROLOGY",
+   "narration": "Cave explorers, once dismissed by academics as mere hobbyists rather than scientists, began teaming up with hydrologists in the mid-twentieth century. By injecting fluorescent dye traces into sinkholes, researchers tracked water racing through subterranean conduits at up to eleven kilometers per day.",
+   "shots": [
+    {
+     "cue": "dye",
+     "type": "image",
+     "src": "images/ep20261227r1551/acta_eruditorum_xv_geologia.jpg",
+     "caption": "Irregular karst hill terrain",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Subterranean conduit field"
+    },
+    {
+     "cue": "conduits",
+     "type": "info",
+     "kind": "bars",
+     "title": "Karst Dye Trace Speed",
+     "sub": "Kilometers per day",
+     "items": [
+      {
+       "label": "Minimum Flow Rate",
+       "value": 0.8,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Maximum Recorded",
+       "value": 11.3,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NATURE'S FRAGILE PLUMBING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/rubaksa_tufa_plug.jpg",
+   "caption": "Permeable limestone surface",
+   "move": "left",
+   "sub": "Exposed karst plateau",
+   "date": "PROTECTING THE POLJE",
+   "narration": "That astonishing speed exposes a dangerous side to this natural wonder. Because karst bedrock is cavernous and highly permeable, water does not get filtered by dense soil. If pollutants enter a sinkhole in a cattle pasture, contaminated water rushes straight into drinking wells unimpeded.",
+   "shots": [
+    {
+     "cue": "filtered",
+     "type": "info",
+     "kind": "compare",
+     "title": "Groundwater Filtration",
+     "items": [
+      {
+       "label": "Porous Sand",
+       "value": "High Filter Rate",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Karst Conduits",
+       "value": "Near Zero Filter",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "wells",
+     "type": "image",
+     "src": "images/ep20261227r1551/paisatge_c_rstic_2.jpg",
+     "caption": "Mountain alpine runoff",
+     "move": "left",
+     "sub": "Slovenian headwaters"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Slovenia",
+    "Italy",
+    "Croatia",
+    "Austria"
+   ],
+   "highlight": [
+    "Slovenia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NATURA 2000 PARK",
+   "date": "PROTECTING THE POLJE",
+   "narration": "That is why Lake Cerknica is now guarded by two Natura 2000 protection zones. Its rare amphibious plants, high soil pH, and seasonal bird nesting grounds depend entirely on keeping this delicate subterranean siphon clean from modern development.",
+   "shots": [
+    {
+     "cue": "amphibious",
+     "type": "image",
+     "src": "images/ep20261227r1551/karstterrainusgs.jpg",
+     "caption": "Native Slovenian flora",
+     "move": "left",
+     "sub": "Protected wetland meadow"
+    },
+    {
+     "cue": "siphon",
+     "type": "image",
+     "src": "images/ep20261227r1551/cerknica_lake_slovenia.jpg",
+     "caption": "Rural Carniolan meadowland",
+     "move": "left",
+     "sub": "Regional polje basin"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/limestone_eocene_deposit_at.jpg",
+   "caption": "Historic Carniola region",
+   "move": "left",
+   "sub": "Illyrian karst plateau",
+   "date": "PROTECTING THE POLJE",
+   "narration": "From Strabo's ancient Roman writings to modern dye tracing, the mystery of Cerknica comes down to limestone dissolution and underground water pressure. It is a giant self-emptying bathtub carved by acidic rain over thousands of years.",
+   "shots": [
+    {
+     "cue": "dissolution",
+     "type": "image",
+     "src": "images/ep20261227r1551/zadar_hr_krupa_canyon_2022_0.jpg",
+     "caption": "Dissolved carbonate relief",
+     "move": "left",
+     "sub": "Limestone erosion features"
+    },
+    {
+     "cue": "bathtub",
+     "type": "image",
+     "src": "images/ep20261227r1551/87340_li_river_29881879337.jpg",
+     "caption": "Dry seasonal basin meadow",
+     "move": "left",
+     "sub": "Inner Carniola"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1551/kostivere_karst_area.jpg",
+   "caption": "Austrian and Carniolan lands",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Inner Carniola",
+   "date": "PROTECTING THE POLJE",
+   "narration": "When the autumn rains return, the mountains push the lake right back into the sunlight. If you lived on its shore, would you prefer the open water or the green pasture? Tell me what you think in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "pasture",
+     "type": "image",
+     "src": "images/ep20261227r1551/slivnica_z_oblaki_in_odsevom.jpg",
+     "caption": "Shifting alpine water levels",
+     "move": "left",
+     "sub": "Slovenia"
+    },
+    {
+     "cue": "subscribe",
+     "type": "map",
+     "focus": [
+      "Slovenia",
+      "Austria",
+      "Italy",
+      "Croatia"
+     ],
+     "highlight": [
+      "Slovenia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO"
+    }
+   ]
+  }
+ ]
+}

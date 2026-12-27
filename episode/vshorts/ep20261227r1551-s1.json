@@ -1,0 +1,51 @@
+{
+ "title": "WHERE DOES THIS / GIANT LAKE GO?",
+ "shortTitle": [
+  "WHERE DOES THIS",
+  "GIANT LAKE GO?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1551/cerknica_lake_slovenia.jpg",
+   "caption": "Lake Cerknica filled",
+   "sub": "Slovenia",
+   "move": "in",
+   "narration": "Every single summer, Slovenia's largest lake completely drains into the ground.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "38 km²",
+   "label": "Maximum Surface Area",
+   "narration": "Lake Cerknica can cover thirty-eight square kilometers and reach over six meters deep.",
+   "shots": [],
+   "bg": "images/ep20261227r1551/zadar_hr_krupa_canyon_2022_0.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1551/causse_de_sauveterre_doline.jpg",
+   "caption": "Subterranean drain hole",
+   "sub": "Karst doline",
+   "move": "out",
+   "narration": "When dry season arrives, vast limestone sinkholes swallow all of the water down into subterranean caverns, leaving rich green farmland behind.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1551/slivnica_z_oblaki_in_odsevom.jpg",
+   "caption": "Lake Cerknica returns",
+   "sub": "Polo",
+   "move": "right",
+   "narration": "See the full bizarre story on Polo!",
+   "shots": []
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "title": "CAVE FISH THAT / VANISH AND RETURN",
+ "shortTitle": [
+  "CAVE FISH THAT",
+  "VANISH AND RETURN"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1551/folded_woodcut_map_of_cerkni.jpg",
+   "caption": "1551 map of Cerknica",
+   "sub": "Carniolan record",
+   "move": "in",
+   "old": true,
+   "narration": "When Lake Cerknica drains empty every summer, its fish do not die on dry land.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1551/puerto_princesa_underground.jpg",
+   "caption": "Flooded cavern network",
+   "sub": "Underground habitat",
+   "move": "left",
+   "narration": "They get pulled down into subterranean reservoirs sitting beneath the lake bed.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1551/cerknica_lake_slovenia.jpg",
+   "caption": "Lake refills with fish",
+   "sub": "Cerknica, Slovenia",
+   "move": "out",
+   "narration": "When autumn rains fill the higher mountain caverns, water surges back up, bringing live fish straight back into the restored lake.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Slovenia",
+    "Croatia"
+   ],
+   "highlight": [
+    "Slovenia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO",
+   "narration": "Discover how it works on Polo!",
+   "shots": [],
+   "bg": "images/ep20261227r1551/zadar_hr_krupa_canyon_2022_0.jpg"
+  }
+ ]
+}

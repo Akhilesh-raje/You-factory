@@ -1,0 +1,51 @@
+{
+ "title": "HOW ACID RAIN / BUILDS EMPTY CAVES",
+ "shortTitle": [
+  "HOW ACID RAIN",
+  "BUILDS EMPTY CAVES"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1551/karstterrainusgs.jpg",
+   "caption": "Karst limestone dissolution",
+   "sub": "Geological diagram",
+   "move": "in",
+   "narration": "The reason Lake Cerknica disappears is simple chemistry: rainwater is slightly acidic.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1551/limestone_eocene_deposit_at.jpg",
+   "caption": "Soluble carbonate bedrock",
+   "sub": "Limestone formation",
+   "move": "left",
+   "narration": "Rain absorbs carbon dioxide from the air and soil, forming carbonic acid that quietly dissolves calcium carbonate in limestone.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "26 km²",
+   "label": "Lake swallowed underground",
+   "narration": "Over centuries, it carved a hollow underworld that can swallow twenty-six square kilometers of water in days.",
+   "shots": [],
+   "bg": "images/ep20261227r1551/zadar_hr_krupa_canyon_2022_0.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1551/source_de_la_loue3_jpg.jpg",
+   "caption": "Discharging karst conduit",
+   "sub": "Polo",
+   "move": "right",
+   "narration": "Explore the full geology on Polo!",
+   "shots": []
+  }
+ ]
+}
