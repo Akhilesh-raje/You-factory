@@ -1,0 +1,60 @@
+{
+ "title": "SILVER HAIR ARMOUR / TRIANGULAR, NOT ROUND",
+ "shortTitle": [
+  "SILVER HAIR ARMOUR",
+  "TRIANGULAR, NOT ROUND"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1583/saharan_silver_ants_erg_cheb.jpg",
+   "caption": "Silver coat",
+   "sub": "Erg Chebbi, Morocco",
+   "move": "in",
+   "narration": "The Saharan silver ant is covered in hairs with triangular cross-sections. Not round — triangular.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Niger",
+    "Mali"
+   ],
+   "highlight": [
+    "Algeria"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SUNLIGHT BOUNCES OFF",
+   "narration": "They're highly reflective in visible and near-infrared light — exactly where sunlight is strongest. So the sun's energy bounces off.",
+   "shots": [],
+   "bg": "images/ep20261227r1583/tanezrouft_basin_esa22416295.jpg"
+  },
+  {
+   "type": "stat",
+   "value": "2 ways",
+   "label": "reflective + emissive",
+   "narration": "They're also highly emissive in the mid-infrared, so body heat radiates out into the air instead of getting trapped.",
+   "shots": [],
+   "bg": "images/ep20261227r1583/iss048_e_220_view_of_maurita.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1583/corrosion_and_biofouling_on.jpg",
+   "caption": "Cooling research",
+   "sub": "Engineering study",
+   "move": "right",
+   "narration": "Passive cooling, in full sunlight, no power needed. Engineers are now copying it. Full story on Polo.",
+   "shots": []
+  }
+ ]
+}

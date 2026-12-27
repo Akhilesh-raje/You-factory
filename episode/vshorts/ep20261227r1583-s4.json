@@ -1,0 +1,48 @@
+{
+ "title": "TEN MINUTES ONLY / THEN THE HEAT WINS",
+ "shortTitle": [
+  "TEN MINUTES ONLY",
+  "THEN THE HEAT WINS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "The whole colony is above ground for about ten minutes a day. Ten minutes, then the heat becomes lethal.",
+   "type": "photo",
+   "src": "images/ep20261227r1583/tanezrouft_basin_esa22416295.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1583/erg_chebbi_silver_ant_nest.jpg",
+   "caption": "Scouts at the nest",
+   "sub": "Erg Chebbi, Morocco",
+   "move": "left",
+   "narration": "Scouts watch the ant-eating lizards. When the lizards hide in their burrows, hundreds of ants burst out at once.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "53.6°C",
+   "label": "critical limit",
+   "narration": "They have to finish before the temperature hits 53 degrees Celsius — 127 Fahrenheit. At that point, the heat can kill them.",
+   "shots": [],
+   "bg": "images/ep20261227r1583/iss048_e_220_view_of_maurita.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1583/saharan_silver_ants_capturin.jpg",
+   "caption": "Straight home",
+   "sub": "Erg Chebbi, Morocco",
+   "move": "right",
+   "narration": "So they run. 855 millimetres per second, straight home by the sun. Full story on Polo.",
+   "shots": []
+  }
+ ]
+}

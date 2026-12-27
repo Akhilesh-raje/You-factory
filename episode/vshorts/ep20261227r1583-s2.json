@@ -1,0 +1,60 @@
+{
+ "title": "BUILT FOR THE HEAT / BEFORE IT LEAVES",
+ "shortTitle": [
+  "BUILT FOR THE HEAT",
+  "BEFORE IT LEAVES"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1583/thermal_proteome_profiling.jpg",
+   "caption": "Heat shock proteins",
+   "sub": "Lab analysis",
+   "move": "in",
+   "fit": "contain",
+   "narration": "This ant builds its heat protection before it ever leaves the nest. Not after the heat hits — before.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria"
+   ],
+   "highlight": [
+    "Morocco"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "CELLS STILL WORKING",
+   "narration": "Heat shock proteins keep its cells working at temperatures that would shut down most animals.",
+   "shots": [],
+   "bg": "images/ep20261227r1583/tanezrouft_basin_esa22416295.jpg"
+  },
+  {
+   "type": "stat",
+   "value": "10 min",
+   "label": "outside per day",
+   "narration": "It has to. Its whole trip outside lasts about ten minutes — far too short to build a repair crew after the damage.",
+   "shots": [],
+   "bg": "images/ep20261227r1583/iss048_e_220_view_of_maurita.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1583/saharan_silver_ants_capturin.jpg",
+   "caption": "Ten-minute rush",
+   "sub": "Erg Chebbi, Morocco",
+   "move": "right",
+   "narration": "If it waited for the heat, it would die before the proteins took effect. Full story on Polo.",
+   "shots": []
+  }
+ ]
+}

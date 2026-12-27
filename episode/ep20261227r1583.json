@@ -1,0 +1,1093 @@
+{
+ "title": "Why Does This Ant Get Only 10 MINUTES Outside?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261227r1583/saharan_silver_ants_erg_cheb.jpg",
+   "caption": "The ten-minute rush",
+   "sub": "Erg Chebbi, Morocco",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "Hundreds of ants pour out of a single nest in the Sahara — and they have about ten minutes. Ten minutes to find food, drag it home, and get back underground before the heat kills them. That's the whole working day. I'm Maya, and this ant's trick genuinely surprised me.",
+   "shots": [
+    {
+     "cue": "sahara",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Sudan"
+     ],
+     "highlight": [
+      "Algeria",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Sudan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE SAHARA"
+    },
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261227r1583/erg_chebbi_silver_ant_nest.jpg",
+     "caption": "The nest entrance",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Niger",
+    "Mali",
+    "Libya",
+    "Chad"
+   ],
+   "highlight": [
+    "Algeria",
+    "Niger"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MIDDAY HEAT",
+   "date": "TODAY",
+   "narration": "They live in the Sahara, and their whole day is squeezed into a narrow band of temperature. Hot enough that the lizards are gone. Cool enough that the ants survive. The lizards that hunt them hide in burrows at midday — and that's the only reason the ants get to come out at all.",
+   "shots": [
+    {
+     "cue": "lizards",
+     "type": "image",
+     "src": "images/ep20261227r1583/iss028_e_10203_view_of_alger.jpg",
+     "caption": "Algeria from orbit",
+     "sub": "Sahara, 2011",
+     "move": "in"
+    },
+    {
+     "cue": "burrows",
+     "type": "image",
+     "src": "images/ep20261227r1583/desert_patterns_5182689540.jpg",
+     "caption": "Sahara from orbit",
+     "sub": "Satellite view",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1583/tanezrouft_basin_esa22416295.jpg",
+   "caption": "Tanezrouft Basin",
+   "sub": "One of the Sahara's emptiest corners",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "So how hot is it? Around 47 degrees Celsius — 117 Fahrenheit — in the air, at midday. And these ants are out in it, running across open sand. They're scavengers. When the heat kills something, they're the clean-up crew. Which sounds like a terrible job. It's actually a brilliant one.",
+   "shots": [
+    {
+     "cue": "scavengers",
+     "type": "image",
+     "src": "images/ep20261227r1583/saharan_silver_ants_capturin.jpg",
+     "caption": "Dismantling a beetle",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "right"
+    },
+    {
+     "cue": "brilliant",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "A BRILLIANT JOB"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1583/iss048_e_219_view_of_maurita.jpg",
+   "caption": "Mauritania from orbit",
+   "sub": "2016",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "Because while the lizards are underground, nothing else is hunting them. The window opens, and the whole colony sprints. But the window has a hard edge — and it isn't the lizards that close it. It's the thermometer.",
+   "shots": [
+    {
+     "cue": "colony",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Mauritania"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE COLONY SPRINTS"
+    },
+    {
+     "cue": "thermometer",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Niger",
+      "Chad"
+     ],
+     "highlight": [
+      "Algeria",
+      "Niger",
+      "Chad"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE THERMOMETER"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIZARD WINDOW",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Mauritania",
+    "Mali"
+   ],
+   "highlight": [
+    "Morocco",
+    "Algeria"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE COLONY'S RANGE",
+   "date": "TODAY",
+   "narration": "The colony doesn't just wander out. It waits. A few scouts keep watch, and the moment the ant-eating lizards take shelter in their burrows, the signal goes out. Then hundreds of ants leave the nest at once — one coordinated burst, all in the same direction. It's less a search party and more a stampede.",
+   "shots": [
+    {
+     "cue": "scouts",
+     "type": "image",
+     "src": "images/ep20261227r1583/saharan_silver_ants_capturin.jpg",
+     "caption": "The colony at work",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "left"
+    },
+    {
+     "cue": "coordinated",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ONE COORDINATED BURST"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1583/desert_patterns_5182689540.jpg",
+   "caption": "Sahara from orbit",
+   "sub": "Satellite view",
+   "move": "right",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "But here's the catch. The lizards go in, the ants come out — and the sand keeps getting hotter. They have to finish the whole job before the temperature hits 53 degrees Celsius. That's 127 Fahrenheit. At that point, the heat itself can kill them.",
+   "shots": [
+    {
+     "cue": "hotter",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Niger",
+      "Libya",
+      "Chad"
+     ],
+     "highlight": [
+      "Algeria",
+      "Niger",
+      "Libya",
+      "Chad"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GETTING HOTTER"
+    },
+    {
+     "cue": "fahrenheit",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Mauritania"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "127 FAHRENHEIT"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Mauritania",
+    "Mali",
+    "Algeria"
+   ],
+   "highlight": [
+    "Mauritania"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE DEADLINE",
+   "date": "TODAY",
+   "narration": "And that's a hard deadline. Their critical limit — the temperature where their bodies start to fail — is 53.6 degrees Celsius. So the whole colony is running a race against a thermometer, with a couple of degrees of margin. How do you win a race like that?",
+   "shots": [
+    {
+     "cue": "fail",
+     "type": "image",
+     "src": "images/ep20261227r1583/iss028_e_10203_view_of_alger.jpg",
+     "caption": "Algeria from orbit",
+     "sub": "2011",
+     "move": "right"
+    },
+    {
+     "cue": "margin",
+     "type": "image",
+     "src": "images/ep20261227r1583/erg_chech_002_meteorite.jpg",
+     "caption": "A Sahara stone",
+     "sub": "Erg Chech",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FASTEST ANT ALIVE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Tunisia",
+    "Libya",
+    "Egypt"
+   ],
+   "highlight": [
+    "Algeria",
+    "Morocco"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FASTEST ANT ON EARTH",
+   "date": "TODAY",
+   "narration": "You run. That's the answer. The Saharan silver ant is the fastest of the world's 12,000 known ant species. Top speed: 855 millimetres per second. That's about 3 kilometres an hour — nearly the walking pace of a human being. No other ant comes close.",
+   "shots": [
+    {
+     "cue": "12,000",
+     "type": "image",
+     "src": "images/ep20261227r1583/iss048_e_218_view_of_maurita.jpg",
+     "caption": "Mauritania from orbit",
+     "sub": "2016",
+     "move": "out"
+    },
+    {
+     "cue": "human",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HUMAN WALKING PACE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1583/erg_chebbi_silver_ant_nest.jpg",
+   "caption": "Ants at the nest",
+   "sub": "Erg Chebbi, Morocco",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "But speed isn't the strange part. At full sprint, these ants run on four legs. They lift their front pair off the ground, like a sprinter dropping onto all fours. They still have six legs. They just don't use the front two. And they take an enormous number of tiny steps. That's what makes them so fast.",
+   "shots": [
+    {
+     "cue": "four",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FOUR-LEGGED SPRINT"
+    },
+    {
+     "cue": "steps",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Tunisia",
+      "Libya"
+     ],
+     "highlight": [
+      "Algeria"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TINY STEPS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Tunisia"
+   ],
+   "highlight": [
+    "Algeria"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "108 BODY LENGTHS",
+   "date": "TODAY",
+   "narration": "Now scale that up to us. These ants cover 108 body lengths every second. A 180-centimetre human running at the same relative speed would be doing about 200 metres per second — roughly 720 kilometres an hour. On foot. And only two other animals on Earth beat that ratio: an Australian tiger beetle and a California coastal mite.",
+   "shots": [
+    {
+     "cue": "human",
+     "type": "image",
+     "src": "images/ep20261227r1583/iss048_e_220_view_of_maurita.jpg",
+     "caption": "Mauritania from orbit",
+     "sub": "2016",
+     "move": "in"
+    },
+    {
+     "cue": "tiger",
+     "type": "map",
+     "focus": [
+      "Australia"
+     ],
+     "highlight": [
+      "Australia",
+      "United States of America"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE ONLY RIVALS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Mauritania"
+   ],
+   "highlight": [
+    "Morocco",
+    "Mauritania"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HOT SANDS",
+   "date": "TODAY",
+   "narration": "So the ant is fast, four-legged, and working to a hard deadline. But running fast doesn't cool you down. It heats you up. So how does a small animal sprint across hot sand without cooking itself? The answer starts with knowing exactly where home is.",
+   "shots": [
+    {
+     "cue": "cool",
+     "type": "image",
+     "src": "images/ep20261227r1583/erg_chech_002_meteorite.jpg",
+     "caption": "Sahara stone",
+     "sub": "Erg Chech",
+     "move": "right"
+    },
+    {
+     "cue": "home",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FINDING HOME"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SUN COMPASS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Mauritania",
+    "Mali"
+   ],
+   "highlight": [
+    "Morocco"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SUN COMPASS",
+   "date": "TODAY",
+   "narration": "These ants keep track of the sun. They read its position in the sky and use it as a compass, so they always know the direct line back to the nest. No wandering. No searching. Just a straight sprint home. That matters, because every second spent looking for the door is a second in the heat.",
+   "shots": [
+    {
+     "cue": "compass",
+     "type": "image",
+     "src": "images/ep20261227r1583/iss048_e_219_view_of_maurita.jpg",
+     "caption": "Mauritania from orbit",
+     "sub": "2016",
+     "move": "out"
+    },
+    {
+     "cue": "door",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STRAIGHT HOME"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Tunisia",
+    "Libya"
+   ],
+   "highlight": [
+    "Algeria",
+    "Morocco"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE TEN-MINUTE PLAN",
+   "date": "TODAY",
+   "narration": "So the plan is simple. Wait for the lizards to hide. Sprint out. Grab whatever the heat has killed. Run straight home. All inside about ten minutes. Ten minutes, that's it. It's a good plan — but it has a problem that would kill almost any other animal in the first thirty seconds.",
+   "shots": [
+    {
+     "cue": "sprint",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OUTBOUND"
+    },
+    {
+     "cue": "thirty",
+     "type": "image",
+     "src": "images/ep20261227r1583/iss048_e_218_view_of_maurita.jpg",
+     "caption": "Desert from orbit",
+     "sub": "2016",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PROTEINS BEFORE THE HEAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261227r1583/thermal_proteome_profiling.jpg",
+   "caption": "Cellular protein samples",
+   "sub": "Lab analysis",
+   "move": "right",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "Here's the problem. When an animal's body temperature shoots up, its cells start to break down. Proteins unfold. The machinery inside the cell stops working. Most animals respond by making heat shock proteins — repair crews that arrive after the damage. That's the standard emergency plan.",
+   "shots": [
+    {
+     "cue": "unfold",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Niger",
+      "Mali"
+     ],
+     "highlight": [
+      "Algeria"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PROTEINS UNFOLD"
+    },
+    {
+     "cue": "repair",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Mauritania"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "REPAIR CREWS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria"
+   ],
+   "highlight": [
+    "Morocco"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BEFORE THE SUN",
+   "date": "TODAY",
+   "narration": "But the Saharan silver ant can't wait for a repair crew. Its whole trip outside lasts about ten minutes. By the time the proteins were built, it would already be dead. So it does something strange. It builds them before it leaves the nest.",
+   "shots": [
+    {
+     "cue": "lasts",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Mauritania"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TEN MINUTES"
+    },
+    {
+     "cue": "nest",
+     "type": "image",
+     "src": "images/ep20261227r1583/thermal_proteome_profiling.jpg",
+     "caption": "Heat shock proteins",
+     "sub": "Lab analysis",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Niger",
+    "Chad",
+    "Libya"
+   ],
+   "highlight": [
+    "Algeria",
+    "Niger"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "HEAT-RESISTANT",
+   "date": "TODAY",
+   "narration": "So the protection is already in place when the heat hits. Their cells keep working at temperatures that would shut down most animals. That's earned the ant a title: one of the most heat-resistant animals known. But there's still a problem — all that heat has to go somewhere.",
+   "shots": [
+    {
+     "cue": "title",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Sudan"
+     ],
+     "highlight": [
+      "Algeria",
+      "Morocco",
+      "Tunisia",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Sudan"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE SAHARA BELT"
+    },
+    {
+     "cue": "somewhere",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SHEDDING HEAT"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "HAIRS LIKE A MIRROR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria"
+   ],
+   "highlight": [
+    "Morocco"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE SILVER COAT",
+   "date": "TODAY",
+   "narration": "Here's the part that made me sit up. The ant isn't smooth. Its back and sides are covered in a dense coat of hairs — and every hair has a triangular cross-section. Not round. Triangular. And here's the thing: that shape is why the ant looks silver.",
+   "shots": [
+    {
+     "cue": "hairs",
+     "type": "image",
+     "src": "images/ep20261227r1583/corrosion_and_biofouling_on.jpg",
+     "caption": "Heat-exchange surfaces",
+     "sub": "Engineering study",
+     "move": "left"
+    },
+    {
+     "cue": "triangular",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRIANGULAR HAIRS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Niger",
+    "Mali"
+   ],
+   "highlight": [
+    "Algeria"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "REFLECTING SUNLIGHT",
+   "date": "TODAY",
+   "narration": "Those hairs do two jobs at once. First, they're extremely reflective in visible and near-infrared light — exactly the range where sunlight is strongest. So a big share of the sun's energy bounces straight off the ant before it ever turns into heat.",
+   "shots": [
+    {
+     "cue": "light",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TWO JOBS"
+    },
+    {
+     "cue": "bounces",
+     "type": "image",
+     "src": "images/ep20261227r1583/corrosion_and_biofouling_on.jpg",
+     "caption": "Reflective surfaces",
+     "sub": "Engineering study",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria"
+   ],
+   "highlight": [
+    "Morocco"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RADIATING HEAT OUT",
+   "date": "TODAY",
+   "narration": "Second — and this is the clever bit — the hairs are also highly emissive in the mid-infrared. So they act like a window for heat. The ant's body heat radiates out through them into the air, instead of getting trapped. It's passive cooling, in full sunlight, with no moving parts. No fans. No water. No shade.",
+   "shots": [
+    {
+     "cue": "mid-infrared",
+     "type": "map",
+     "focus": [
+      "Algeria",
+      "Mali",
+      "Niger"
+     ],
+     "highlight": [
+      "Algeria",
+      "Niger"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MID-INFRARED"
+    },
+    {
+     "cue": "instead",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Tunisia",
+      "Libya"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NO MOVING PARTS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANSWER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria"
+   ],
+   "highlight": [
+    "Morocco"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE FULL PICTURE",
+   "date": "TODAY",
+   "narration": "So let's put it together. Ten minutes outside, because that's the only gap between the lizards and the lethal heat. Four legs and 855 millimetres per second, to make those minutes count. A sun compass, so the run home is a straight line.",
+   "shots": [
+    {
+     "cue": "four",
+     "type": "image",
+     "src": "images/ep20261227r1583/saharan_silver_ants_erg_cheb.jpg",
+     "caption": "Saharan silver ants",
+     "sub": "Erg Chebbi, Morocco",
+     "move": "out"
+    },
+    {
+     "cue": "count",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Mauritania"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STRAIGHT HOME"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Algeria",
+    "Niger",
+    "Chad",
+    "Libya",
+    "Egypt"
+   ],
+   "highlight": [
+    "Algeria",
+    "Niger",
+    "Chad",
+    "Libya",
+    "Egypt"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FIVE TRICKS",
+   "date": "TODAY",
+   "narration": "Heat shock proteins built before the door opens, so the cells never shut down. And a coat of triangular silver hairs that reflects sunlight away and radiates body heat out. Five tricks, all running at once — and every one of them has to work, every single day.",
+   "shots": [
+    {
+     "cue": "triangular",
+     "type": "image",
+     "src": "images/ep20261227r1583/iss048_e_220_view_of_maurita.jpg",
+     "caption": "Mauritania from orbit",
+     "sub": "2016",
+     "move": "left"
+    },
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EVERY SINGLE DAY"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Tunisia",
+    "Libya"
+   ],
+   "highlight": [
+    "Morocco",
+    "Algeria"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COOLING RESEARCH",
+   "date": "TODAY",
+   "narration": "And here's the twist. Those hairs are now inspiring engineers. Researchers working on passive daytime radiative cooling — surfaces that shed heat without using any power — are studying the ant's trick. A ten-minute desert ant might end up cooling our buildings. That's the part I love.",
+   "shots": [
+    {
+     "cue": "engineers",
+     "type": "image",
+     "src": "images/ep20261227r1583/tanezrouft_basin_esa22416295.jpg",
+     "caption": "Tanezrouft Basin",
+     "sub": "Sahara",
+     "move": "in"
+    },
+    {
+     "cue": "buildings",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COOLING BUILDINGS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Morocco",
+    "Algeria",
+    "Mauritania",
+    "Mali"
+   ],
+   "highlight": [
+    "Morocco"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TEN MINUTES",
+   "date": "TODAY",
+   "narration": "So here's my question for you. If you had ten minutes outside before the heat turned deadly, what would you grab? Tell me in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "grab",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria"
+     ],
+     "highlight": [
+      "Morocco"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "YOUR ANSWER"
+    },
+    {
+     "cue": "subscribe",
+     "type": "map",
+     "focus": [
+      "Morocco",
+      "Algeria",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Sudan"
+     ],
+     "highlight": [
+      "Morocco",
+      "Algeria",
+      "Mali",
+      "Niger",
+      "Chad",
+      "Libya",
+      "Egypt",
+      "Mauritania",
+      "Sudan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEE YOU NEXT MAP"
+    }
+   ]
+  }
+ ]
+}
