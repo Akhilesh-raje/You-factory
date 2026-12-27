@@ -392,9 +392,12 @@ def convert(ep, name, photos):
             vis = to_visual(sc.get("visual", {}), name, photos, j, long_form=False) or {"type": "photo"}
             ss.append({**vis, "narration": nar, "shots": []})
         l1, l2 = cut_words(sh.get("title_line1", ""), 18).upper(), cut_words(sh.get("title_line2", ""), 22).upper()
+        yt_t = str(sh.get("yt_title") or f"{l1} {l2}").replace('"', '').split('"')[0].strip()[:55]
+        if "#shorts" not in yt_t.lower():
+            yt_t = (yt_t[:45] + " #shorts")
         shorts.append({"id": f"{name}-s{k}", "title": f"{l1} / {l2}", "shortTitle": [l1, l2], "localVoice": voice, **vx,
                        "localSpeed": CFG["voice_speed"], "captions": True, "guide": False, "scenes": ss,
-                       "yt_title": sh.get("yt_title", f"{l1} {l2}")[:55]})
+                       "yt_title": yt_t})
     return {**meta, "scenes": scenes}, shorts
 
 
