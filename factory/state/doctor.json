@@ -1,13 +1,5 @@
 [
  {
-  "run": "51706690652",
-  "date": "2026-12-25 03:24",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51715740114",
   "date": "2026-12-25 03:33",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "quota",
   "summary": "The automated factory exceeded the daily free quota limits on multiple LLM backends (Gemini and OpenRouter), resulting in request failures during script generation.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "52029099480",
+  "date": "2026-12-27 00:18",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube upload script successfully processed the long-form video and its shorts, but failed because the daily YouTube API quota limit was exceeded during the batch uploads.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
