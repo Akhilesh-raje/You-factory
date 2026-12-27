@@ -793,10 +793,10 @@
  },
  {
   "run": "52082171045",
-  "date": "2026-12-27 08:52",
+  "date": "2026-12-27 08:55",
   "step": "6 Upload to YouTube",
   "kind": "needs_user",
-  "summary": "Both YouTube upload and Google Drive archiving failed immediately during authentication because the Google OAuth refresh token has expired or been revoked.",
+  "summary": "The YouTube and Google Drive upload step failed because the Google OAuth refresh token has expired or been revoked.",
   "action": "opened an issue for you"
  }
 ]
