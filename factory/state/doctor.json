@@ -1,13 +1,5 @@
 [
  {
-  "run": "51720213637",
-  "date": "2026-12-25 04:12",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51721759062",
   "date": "2026-12-25 04:23",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube channel has hit its daily upload limit, triggering a 'uploadLimitExceeded' quota error from the YouTube Data API during the upload step.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "52064987436",
+  "date": "2026-12-27 06:01",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The workflow step failed due to a temporary network timeout or API rate limit during the YouTube upload, which can be resolved by re-running the job.",
+  "action": "re-ran the factory once"
  }
 ]
