@@ -1,0 +1,50 @@
+{
+ "title": "METHANE LEAK / 1,900 KG PER HOUR",
+ "shortTitle": [
+  "METHANE LEAK",
+  "1,900 KG PER HOUR"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Data collected from the Darvaza crater shows methane emissions of 1,960 kilograms per hour.",
+   "type": "photo",
+   "src": "images/ep20261227r1585/darvasa_gas_crater_panorama.jpg",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Turkmenistan"
+   ],
+   "highlight": [
+    "Turkmenistan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "METHANE EMISSIONS",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1945 CE",
+   "narration": "Turkmenistan has one of the highest levels of global methane emissions according to the International Energy Agency.",
+   "shots": [],
+   "bg": "images/ep20261227r1585/the_door_to_hell.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261227r1585/fires_reduce_in_the_darvaza.jpg",
+   "caption": "Fires reducing",
+   "sub": "Turkmenistan",
+   "move": "out",
+   "narration": "Discover the full investigation on Polo.",
+   "shots": []
+  }
+ ]
+}
