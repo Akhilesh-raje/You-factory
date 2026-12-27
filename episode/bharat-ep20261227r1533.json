@@ -1,0 +1,876 @@
+{
+ "title": "Jharkhand Ke Jungle Mein BHALU Ka Achanak CHARGE Kyun?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/wild_abode.jpg",
+   "caption": "डालमा का जंगल",
+   "sub": "झारखंड, 2015",
+   "move": "in",
+   "date": "झारखंड • 1975",
+   "narration": "झारखंड के छोटानागपुर पठार पर एक जंगल है — डालमा, जो 1975 में सैंक्चुअरी बना और करीब 195 वर्ग किलोमीटर में फैला है जहाँ हाथी और तेंदुए भी हैं, लेकिन सबसे ज़्यादा हमले एक ऐसे जानवर के हैं जो चलता है आलसी कदमों से... मैं हूँ मीरा, और सवाल ये है — भालू भागता क्यों नहीं?",
+   "shots": [
+    {
+     "cue": "1975",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/save_20190623_151408.jpg",
+     "caption": "डालमा के जंगल",
+     "sub": "2019",
+     "move": "left"
+    },
+    {
+     "cue": "195",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "झारखंड"
+    },
+    {
+     "cue": "आलसी",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/sloth_bear_jmzp.jpg",
+     "caption": "स्लॉथ भालू",
+     "sub": "भालू की चाल",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/bear_melursus_ursinus_at_ban.jpg",
+   "caption": "स्लॉथ भालू",
+   "sub": "बन्नेरघट्टा",
+   "move": "in",
+   "date": "झारखंड • 1975",
+   "narration": "इसका नाम है स्लॉथ भालू, जिसे झारखंड के ओराओं 'बिर मेंदी' और कोल 'बना' कहते हैं, और जिसके नाम में 'स्लॉथ' यानी आलस भले हो, पर ये दुनिया का सबसे ज़्यादा इंसानों पर हमला करने वाला भालू है, जिसकी वजह इसके जीने के तरीके में छुपी है।",
+   "shots": [
+    {
+     "cue": "ओराओं",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/linguistic_map_of_east_chota.jpg",
+     "caption": "छोटानागपुर की भाषाएँ",
+     "sub": "1903 का नक्शा",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "यानी",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/sloth_bear_washington_dc_jpg.jpg",
+     "caption": "स्लॉथ भालू",
+     "sub": "स्मिथसोनियन",
+     "move": "out"
+    },
+    {
+     "cue": "हमला",
+     "type": "info",
+     "kind": "compare",
+     "title": "सबसे ज़्यादा हमले",
+     "items": [
+      {
+       "label": "स्लॉथ भालू",
+       "value": "सबसे ज़्यादा",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "हिमालयी काला भालू",
+       "value": "लगभग उतना ही",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/sloth_bear_in_satpura_nation.jpg",
+   "caption": "सतपुड़ा का भालू",
+   "sub": "मध्य भारत",
+   "move": "in",
+   "date": "झारखंड • 1975",
+   "narration": "उसके पंजों पर 10 सेंटीमीटर लंबे, हँसिया जैसे नुकीले नाखून हैं जो पेड़ पर चढ़ने के लिए नहीं बने, इसलिए खतरे के वक्त ये भालू बाकी भालुओं की तरह पेड़ पर भागने के बजाय सीधा खड़ा होकर चार्ज कर देता है... तो फिर आखिर ये खतरनाक नाखून बने किसलिए हैं?",
+   "shots": [
+    {
+     "cue": "नाखून",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/077_sloth_bear_in_ranthambor.jpg",
+     "caption": "हँसिया जैसे नाखून",
+     "sub": "रणथंभौर",
+     "move": "left"
+    },
+    {
+     "cue": "चार्ज",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/sloth_bears_playing.jpg",
+     "caption": "भालुओं की लड़ाई",
+     "sub": "2016",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/a_fragile_co_existence_of_be.jpg",
+   "caption": "इंसान के पास भालू",
+   "sub": "जंगल का किनारा",
+   "move": "right",
+   "date": "झारखंड • 1975",
+   "narration": "ये भारी नाखून असल में दीमक के टीले खोदने के लिए बने हैं, क्योंकि इस भालू के ऊपर के दांत ही नहीं होते और ये कीड़ों को सीधे मुँह से चूसता है, जिसकी चूसने की आवाज़ 180 मीटर दूर तक सुनाई देती है... और यही आवाज़ जंगल के दूसरे शिकारी की भी नज़र खींच लेती है।",
+   "shots": [
+    {
+     "cue": "दांत",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/tremarctos_ornatus_1824_flip.jpg",
+     "caption": "पुराना चित्र",
+     "sub": "1700-1880",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "180",
+     "type": "info",
+     "kind": "compare",
+     "title": "चूसने की आवाज़",
+     "items": [
+      {
+       "label": "भालू",
+       "value": "180 मीटर तक सुनाई",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "इंसान",
+       "value": "बहुत कम सुनाई",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/sloth_bear_with_cubs_at_bor.jpg",
+   "caption": "माँ और बच्चे",
+   "sub": "बोर टाइगर रिज़र्व",
+   "move": "out",
+   "date": "झारखंड • 1975",
+   "narration": "बाघ अक्सर दीमक के टीले के पास छिपकर घात लगाता है, पर अगर भालू को पहले से भनक लग जाए, तो वो भागने के बजाय चीखता हुआ सीधा बाघ पर चार्ज कर देता है, जैसा कि 2011 में एक मादा ने दो बाघों का सामना करके साबित कर दिया था... तो सोचिए जब सामने इंसान आता है, तो भालू क्या करता है?",
+   "shots": [
+    {
+     "cue": "भागने",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/sloth_bear_in_bandhavgarh_na.jpg",
+     "caption": "बाघ के इलाके में",
+     "sub": "बांधवगढ़",
+     "move": "right"
+    },
+    {
+     "cue": "2011",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/melursusursinusfemalecub.jpg",
+     "caption": "माँ की पीठ पर बच्चा",
+     "sub": "दरोजी",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/bear_melursus_ursinus_at_ban.jpg",
+   "caption": "गुर्राता भालू",
+   "sub": "बन्नेरघट्टा",
+   "move": "left",
+   "date": "झारखंड • 1975",
+   "narration": "भालू इंसान को देखते ही गुर्राता है, पीछे हटता है या सीधा हमला बोल देता है, ठीक वैसे ही जैसे वो किसी तेंदुए या बाघ के सामने करता है, क्योंकि वैज्ञानिक मानते हैं कि भालू हमें किसी शिकारी की तरह देखता है... लेकिन जंगलों के बीच आखिर ऐसा क्या बदल गया?",
+   "shots": [
+    {
+     "cue": "वैसे",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/077_sloth_bear_in_ranthambor.jpg",
+     "caption": "चार्ज की मुद्रा",
+     "sub": "रणथंभौर",
+     "move": "out"
+    },
+    {
+     "cue": "शिकारी",
+     "type": "info",
+     "kind": "compare",
+     "title": "भालू की नज़र में",
+     "items": [
+      {
+       "label": "बाघ",
+       "value": "खतरा",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "इंसान",
+       "value": "खतरा",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "भालू शहर की तरफ़ क्यों आता है",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "भालू के हमले",
+   "sub": "मध्य प्रदेश, 1989-1994",
+   "items": [
+    {
+     "label": "मौतें",
+     "value": 48.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "घायल",
+     "value": 686.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "मध्य भारत • 1990S",
+   "narration": "मध्य प्रदेश में 1989 से 1994 के बीच महज़ पाँच सालों में स्लॉथ भालू के हमलों से 48 लोग मारे गए और 686 लोग घायल हुए, क्योंकि ये भालू घने जंगलों में छिपे नहीं रहते, बल्कि अक्सर इंसानी बस्तियों और खेतों के बिलकुल करीब अपना डेरा डालते हैं।",
+   "shots": [
+    {
+     "cue": "1989",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "मध्य प्रदेश"
+    },
+    {
+     "cue": "खेतों",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/a_fragile_co_existence_of_be.jpg",
+     "caption": "खेत के किनारे भालू",
+     "sub": "रात का वक्त",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/save_20190623_151408.jpg",
+   "caption": "जंगल का किनारा",
+   "sub": "डालमा, 2019",
+   "move": "right",
+   "date": "मध्य भारत • 1990S",
+   "narration": "छत्तीसगढ़ के नॉर्थ बिलासपुर फ़ॉरेस्ट डिवीज़न में अप्रैल 1998 से दिसंबर 2000 के बीच ऐसे 137 हमले हुए जिनमें 11 लोगों की जान गई, और ज़्यादातर ये अकेले भालू थे जो बारिश के मौसम में सीधे घर के पीछे के बगीचों और खेतों में आ धमके थे।",
+   "shots": [
+    {
+     "cue": "137",
+     "type": "info",
+     "kind": "bars",
+     "title": "नॉर्थ बिलासपुर",
+     "sub": "अप्रैल 1998 - दिसंबर 2000",
+     "items": [
+      {
+       "label": "हमले",
+       "value": 137.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "मौतें",
+       "value": 11.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "बारिश",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/wild_abode.jpg",
+     "caption": "बारिश के बाद",
+     "sub": "डालमा",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/sloth_bear_in_satpura_nation.jpg",
+   "caption": "जंगल का भालू",
+   "sub": "सतपुड़ा",
+   "move": "out",
+   "date": "मध्य भारत • 1990S",
+   "narration": "कर्नाटक के बेल्लारी ज़िले से लेकर देश के दूसरे हिस्सों तक, भालू अक्सर रातों-रात खेतों और बस्तियों में घुस आते हैं... और असल सवाल ये है कि आखिर क्यों ये जानवर अपनी रिहाइश छोड़कर बार-बार हमारे इलाकों का रुख कर रहा है?",
+   "shots": [
+    {
+     "cue": "बेल्लारी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "बेल्लारी, कर्नाटक"
+    },
+    {
+     "cue": "सवाल",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/sloth_bears_playing.jpg",
+     "caption": "पानी और खेल",
+     "sub": "2016",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/sri_lankan_sloth_bear_melurs.jpg",
+   "caption": "श्रीलंकाई स्लॉथ भालू",
+   "sub": "याल नेशनल पार्क",
+   "move": "left",
+   "date": "मध्य भारत • 1990S",
+   "narration": "IUCN की रेड लिस्ट में 'वल्नरेबल' बताए गए इन स्लॉथ भालुओं की कुल आबादी आज पूरे भारत, नेपाल और श्रीलंका में मिलाकर 20,000 से भी कम बची है, जिसकी सबसे बड़ी वजह उनके रहने की जगहों का लगातार नष्ट होना और पुराना शिकार है।",
+   "shots": [
+    {
+     "cue": "पूरे",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/sloth_bear_washington_dc_jpg.jpg",
+     "caption": "स्लॉथ भालू",
+     "sub": "स्मिथसोनियन",
+     "move": "out"
+    },
+    {
+     "cue": "20,000",
+     "type": "info",
+     "kind": "compare",
+     "title": "बचे स्लॉथ भालू",
+     "items": [
+      {
+       "label": "आज",
+       "value": "20,000 से कम",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "कानूनी सुरक्षा",
+       "value": "शेड्यूल I, 1972",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/india_relief_location_map.jpg",
+   "caption": "भारत का नक्शा",
+   "sub": "माउंट आबू, राजस्थान",
+   "move": "in",
+   "fit": "contain",
+   "date": "मध्य भारत • 1990S",
+   "narration": "राजस्थान के माउंट आबू में तो भालू शहर के अंदर तक आने लगे क्योंकि उन्हें होटलों के कचरे में मीठा खाना आसानी से मिलने लगा, और जब एक बार कोई जंगली जानवर इंसानी कचरे का आदी हो जाता है, तो उसकी हरकतें कितनी खतरनाक हो सकती हैं?",
+   "shots": [
+    {
+     "cue": "होटल",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/sloth_bear_jmzp.jpg",
+     "caption": "कूड़े की तरफ़",
+     "sub": "शहर का किनारा",
+     "move": "left"
+    },
+    {
+     "cue": "जानवर",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/melursusursinusfemalecub.jpg",
+     "caption": "माँ और बच्चा",
+     "sub": "दरोजी",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/sloth_bear_with_cubs_at_bor.jpg",
+   "caption": "मादा भालू",
+   "sub": "बोर टाइगर रिज़र्व",
+   "move": "right",
+   "date": "मध्य भारत • 1990S",
+   "narration": "साल 2016 में गुजरात के बनासकांठा ज़िले में एक मादा भालू ने तीन लोगों की जान ले ली और पाँच को घायल कर दिया, और जब उसे पकड़ने की कोशिश नाकाम हुई तो एक वन अधिकारी की भी जान चली गई, जिसके बाद टीम को उस भालू को गोली तक मारनी पड़ी... तो क्या इसका इकलौता हल सिर्फ बंदूक है?",
+   "shots": [
+    {
+     "cue": "बनासकांठा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "बनासकांठा, गुजरात"
+    },
+    {
+     "cue": "बंदूक",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/tremarctos_ornatus_1824_flip.jpg",
+     "caption": "पुराना चित्र",
+     "sub": "1700-1880",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "बंदूक क्यों काम नहीं करती",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/chota_nagpur_states_a.jpg",
+   "caption": "स्लॉथ भालू",
+   "move": "in",
+   "sub": "स्मिथसोनियन",
+   "date": "1884 • ब्रिटिश भारत",
+   "narration": "1884 में रॉबर्ट स्टर्नडेल ने अपनी किताब में लिखा था कि स्लॉथ भालू बिना उकसावे के इंसान पर हमला करने में बाकी सभी जानवरों से आगे है जो सीधे सिर और चेहरे को निशाना बनाता है, और ब्लैनफ़ोर्ड जैसे विशेषज्ञ तो इसे बाघ से भी ज़्यादा खतरनाक मानते थे।",
+   "shots": [
+    {
+     "cue": "सिर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1884 का भारत"
+    },
+    {
+     "cue": "बाघ",
+     "type": "info",
+     "kind": "compare",
+     "title": "ब्लैनफ़ोर्ड की राय",
+     "items": [
+      {
+       "label": "भालू",
+       "value": "ज़्यादा खतरनाक",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "बाघ",
+       "value": "कम खतरनाक",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/chota_nagpur_states_b.jpg",
+   "caption": "भालू की चाल",
+   "move": "in",
+   "sub": "महाराष्ट्र",
+   "date": "1884 • ब्रिटिश भारत",
+   "narration": "जब ये भालू हमला करता है, तो हाथ में बंदूक होना भी किसी काम नहीं आता क्योंकि वो इतनी भयानक तेज़ी से झपटता है कि इंसान संभल भी नहीं पाता और बंदूक दूर जा गिरती है — वो दिखने में भले ही आलसी लगे, पर वो दौड़ते हुए इंसान से भी तेज़ भाग सकता है।",
+   "shots": [
+    {
+     "cue": "बंदूक",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/chota_nagpur_plateau_igi.jpg",
+     "caption": "भालू का चेहरा",
+     "move": "in",
+     "sub": "जेएमज़ेडपी"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "भालू का डरावना किस्सा",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/chota_nagpur_area_igi.jpg",
+   "caption": "शिकार का पुराना चित्र",
+   "move": "in",
+   "sub": "ब्रिटिश भारत",
+   "date": "ब्रिटिश काल • 1800S",
+   "narration": "एक ब्रिटिश शिकारी वॉट्ज़ जोन्स ने अपनी आपबीती में लिखा कि जब उनका निशाना चूक गया, तो भालू ने उन्हें तीन-चार फीट दूर पटक दिया और उनके शब्दों में, 'भालू का पूरा वज़न मेरे ऊपर था और वो मेरी टाँग चबा रहा था, पर मुझे कोई दर्द महसूस नहीं हो रहा था।'",
+   "shots": [
+    {
+     "cue": "जोन्स",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ब्रिटिश भारत"
+    },
+    {
+     "cue": "दर्द",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/where_to_go.jpg",
+     "caption": "स्लॉथ भालू",
+     "move": "in",
+     "sub": "संग्रहालय"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/ursus_malayanus_1700_1880_pr.jpg",
+   "caption": "भालू का हमला",
+   "move": "in",
+   "sub": "बन्नेरघट्टा",
+   "date": "ब्रिटिश काल • 1800S",
+   "narration": "उन्होंने महसूस किया कि मांस बुरी तरह कुचल रहा है, पर वो किसी गैस से दांत निकलवाने जैसे सुन्नपन जैसा था और उन्हें लगा कि बस चंद लम्हे बाकी हैं, तभी उनके साथी ने आकर गोली चलाई और भालू हटा... पर मैसूर के एक दूसरे भालू की कहानी इससे भी कहीं ज़्यादा खौफनाक थी।",
+   "shots": [
+    {
+     "cue": "मैसूर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "मैसूर, कर्नाटक"
+    },
+    {
+     "cue": "कहानी",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/lossy_page1_2518px_ursus_mar.jpg",
+     "caption": "जंगल में भालू",
+     "move": "in",
+     "sub": "सतपुड़ा"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/recherches_pour_servir_l_his.jpg",
+   "caption": "जंगल का रास्ता",
+   "move": "in",
+   "sub": "डालमा",
+   "date": "ब्रिटिश काल • 1800S",
+   "narration": "केंथ एंडरसन द्वारा मारे गए 'मैसूर के भालू' ने अकेले 12 लोगों की जान ली थी और 24 को हमेशा के लिए अपंग कर दिया था, जो अपने शिकार को तुरंत मारने के बजाय उसके अंगों को तब तक चूसता और चबाता था जब तक वो खून का लोथड़ा न बन जाए... तो क्या इन हादसों के बाद भी लोग इनके साथ रह पाए?",
+   "shots": [
+    {
+     "cue": "12",
+     "type": "info",
+     "kind": "bars",
+     "title": "मैसूर का भालू",
+     "sub": "शिकार का रिकॉर्ड",
+     "items": [
+      {
+       "label": "मौतें",
+       "value": 12.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "घायल",
+       "value": 24.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "लोथड़ा",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/chhota_nagpur_1902.jpg",
+     "caption": "डालमा का घना जंगल",
+     "move": "in",
+     "sub": "झारखंड"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/chota_nagpore_gold_1890.jpg",
+   "caption": "भालू का बच्चा",
+   "move": "in",
+   "sub": "दरोजी",
+   "date": "ब्रिटिश काल • 1800S",
+   "narration": "केंथ एंडरसन की पत्नी ने एक बार एक अनाथ भालू के बच्चे 'ब्रूनो' को पाला था जो इंसानों के बीच बेहद प्यार से रहता और लकड़ी के टुकड़े से खेलता था, लेकिन जंगली भालुओं के लिए इंसानों के साथ ये दुनिया हमेशा इतनी आसान नहीं रही।",
+   "shots": [
+    {
+     "cue": "इंसानों",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/chota_nagpore.jpg",
+     "caption": "भालू की सादगी",
+     "move": "in",
+     "sub": "कैद में"
+    },
+    {
+     "cue": "जंगल",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/india_relief_location_map.jpg",
+     "caption": "जंगल में माँ और बच्चे",
+     "move": "out",
+     "fit": "contain",
+     "sub": "बोर रिज़र्व"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/ursus_malayanus_1700_1880_pr.jpg",
+   "caption": "सन भालू का पुराना चित्र",
+   "sub": "1700-1880",
+   "move": "right",
+   "old": true,
+   "date": "ब्रिटिश काल • 1800S",
+   "narration": "भारत में सदियों से भालुओं को नचाने का खेल चलता आ रहा था जहाँ 13वीं सदी से कलंदर समुदाय के लोग इन्हें पकड़कर तमाशा दिखाते थे, और मुग़ल दरबारों से लेकर आज़ादी के बाद तक यही हाल रहा, भले ही 1972 के कानून ने इस पर रोक लगाने की कोशिश की हो।",
+   "shots": [
+    {
+     "cue": "13वीं",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "मध्यकालीन भारत"
+    },
+    {
+     "cue": "1972",
+     "type": "info",
+     "kind": "compare",
+     "title": "कानून और वास्तविकता",
+     "items": [
+      {
+       "label": "वन्यजीव अधिनियम",
+       "value": "1972",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "सड़क पर भालू",
+       "value": "800 तक",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/chota_nagpur_states_a.jpg",
+   "caption": "स्लॉथ भालू",
+   "move": "out",
+   "sub": "स्मिथसोनियन",
+   "date": "ब्रिटिश काल • 1800S",
+   "narration": "महज़ छह महीने की उम्र में इन मासूम बच्चों को उनकी माँ से छीन लिया जाता था, उनके दूध के दांत तोड़ दिए जाते थे, नाक में गर्म लोहे का छल्ला डाला जाता था और भूखा रखकर नचना सिखाया जाता था, और साल 2009 में जाकर भारत का आखिरी 'डांसिंग बेयर' आज़ाद हो पाया।",
+   "shots": [
+    {
+     "cue": "छल्ला",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/chota_nagpur_states_b.jpg",
+     "caption": "आज़ाद भालू",
+     "move": "out",
+     "sub": "रणथंभौर"
+    },
+    {
+     "cue": "2009",
+     "type": "info",
+     "kind": "compare",
+     "title": "डांसिंग बेयर अभियान",
+     "items": [
+      {
+       "label": "अंतिम भालू मुक्त",
+       "value": "2009",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "लगातार प्रयास",
+       "value": "7 साल",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "भालू और जंगल का भविष्य",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/where_to_go.jpg",
+   "caption": "डालमा का पक्षी",
+   "sub": "झारखंड",
+   "move": "left",
+   "date": "भारत • आज",
+   "narration": "डालमा के जंगलों से लेकर देश के हर कोने तक आज भी इंसान और भालू का ये टकराव ज़िंदा है, जहाँ कर्नाटक के दरोजी और गुजरात के जेसोर जैसे सैंक्चुअरी इन्हें बचाने की कोशिश कर रहे हैं, पर क्या महज़ कुछ रिजर्व इस संकट को रोक सकते हैं?",
+   "shots": [
+    {
+     "cue": "टकराव",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "दरोजी, कर्नाटक"
+    },
+    {
+     "cue": "जेसोर",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/chota_nagpur_plateau_igi.jpg",
+     "caption": "सुरक्षित जंगल",
+     "move": "out",
+     "sub": "सतपुड़ा"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/sloth_bear_in_bandhavgarh_na.jpg",
+   "caption": "बाघ का रिज़र्व",
+   "sub": "बांधवगढ़",
+   "move": "in",
+   "date": "भारत • आज",
+   "narration": "इनकी संख्या बढ़ाने का सबसे पक्का रास्ता है — उन बड़े जंगलों और टाइगर रिजर्व्स को बचाना जहाँ बाघ और हाथी सुरक्षित हैं, क्योंकि जहाँ बड़े शिकारी फलते-फूलते हैं, वहीं स्लॉथ भालू भी पनपते हैं, बशर्ते हम खुला कचरा और होटलों का वेस्ट सड़कों पर फेंकना बंद कर दें।",
+   "shots": [
+    {
+     "cue": "टाइगर",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/chota_nagpur_area_igi.jpg",
+     "caption": "सुरक्षित माहौल",
+     "move": "out",
+     "sub": "बोर रिज़र्व"
+    },
+    {
+     "cue": "कचरा",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/lossy_page1_2518px_ursus_mar.jpg",
+     "caption": "शहर का किनारा",
+     "move": "out",
+     "sub": "झारखंड"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/recherches_pour_servir_l_his.jpg",
+   "caption": "खेलते भालू",
+   "move": "out",
+   "sub": "2016",
+   "date": "भारत • आज",
+   "narration": "तो आज का सवाल था — भालू भागता क्यों नहीं? जवाब साफ़ है कि उसके पास पेड़ों पर चढ़कर छिपने की वैसी फुर्ती नहीं है, उसके लंबे पंजे सिर्फ दीमक के टीले खोदने के लिए बने हैं, और इसलिए जब कोई भी खतरा सामने आता है, तो वो डरकर पीछे हटने के बजाय सीधे चार्ज करने को अपनी ढाल बनाता है।",
+   "shots": [
+    {
+     "cue": "वैसी",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/sri_lankan_sloth_bear_melurs.jpg",
+     "caption": "हँसिया नाखून",
+     "move": "out",
+     "sub": "रणथंभौर"
+    },
+    {
+     "cue": "चार्ज",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/chhota_nagpur_1902.jpg",
+     "caption": "खड़ा भालू",
+     "move": "out",
+     "sub": "बन्नेरघट्टा"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261227r1533/linguistic_map_of_east_chota.jpg",
+   "caption": "डालमा का पानी का स्त्रोत",
+   "move": "out",
+   "fit": "contain",
+   "sub": "झारखंड, 2015",
+   "date": "भारत • आज",
+   "narration": "क्या आपके इलाके में कभी किसी जंगली जानवर से अचानक आमना-सामना हुआ है? नीचे कमेंट बॉक्स में ज़रूर बताइए, और ऐसे ही गहरे सच जानने के लिए Polo Hindi को सब्सक्राइब कीजिए।",
+   "shots": [
+    {
+     "cue": "कमेंट",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "झारखंड के जंगल"
+    },
+    {
+     "cue": "जानने",
+     "type": "image",
+     "src": "images/bharat-ep20261227r1533/chota_nagpore_gold_1890.jpg",
+     "caption": "Polo Hindi",
+     "move": "out",
+     "sub": "हर दिन नई कहानी"
+    }
+   ]
+  }
+ ]
+}
