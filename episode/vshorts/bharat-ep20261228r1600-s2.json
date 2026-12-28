@@ -1,0 +1,66 @@
+{
+ "title": "FACT 2 / FROM THE VIDEO",
+ "shortTitle": [
+  "FACT 2",
+  "FROM THE VIDEO"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "ये पारी नवंबर 2026 में दोहा में हुई। भारत A बनाम UAE, एशिया कप राइज़िंग स्टार्स। टीम को 250 रन चाहिए थे... और उसने 53 गेंद में मैच ख़त्म कर दिया।",
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1600/hpca_stadium.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1600/patliputra_khel_parisar_patn.jpg",
+   "caption": "पाटलिपुत्र स्टेडियम",
+   "sub": "पटना, बिहार",
+   "move": "left",
+   "narration": "चलिए, सबसे पहले उस गाँव चलते हैं — जहाँ से सब शुरू हुआ। क्योंकि वैभव की कहानी असल में उसके पिता की कहानी से शुरू होती है।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "100 किमी का सफ़र",
+   "narration": "समस्तीपुर से पटना... लगभग 100 किलोमीटर। हर दूसरे दिन। बेटा और पिता, दोनों। ये सिलसिला सालों चला।",
+   "shots": [],
+   "bg": "images/bharat-ep20261228r1600/auqib_nabi_bowling_in_a_ranj.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1600/cricket_2305682483.jpg",
+   "caption": "बिहार का क्रिकेट",
+   "sub": "पटना",
+   "move": "right",
+   "narration": "ये छोटी बात नहीं है। क्योंकि उसके लगभग हर रिकॉर्ड पर एक ही टैग लगा है — 'सबसे कम उम्र'। उम्र बदली, तो रिकॉर्ड की कीमत बदल जाती है।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1600/cricketer_sudip_kumar_gharam.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "in",
+   "fit": "contain",
+   "narration": "लेकिन एक बात तो तय है। उम्र कोई भी हो — वो स्पीड,",
+   "shots": []
+  }
+ ]
+}
