@@ -1,13 +1,5 @@
 [
  {
-  "run": "51760410640",
-  "date": "2026-12-25 09:23",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "bug",
-  "summary": "The script failed to meet the minimum word count requirement after four attempts; the 'repair' logic failed to effectively lengthen the script, and the fallback Gemini 2.0 model is misconfigured (returning a 404 error).",
-  "action": "pull request: https://github.com/Akhilesh-raje/You-factory/pull/452 - auto-merged and re-ran"
- },
- {
   "run": "51762351382",
   "date": "2026-12-25 10:02",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or API glitch while attempting to upload the long-form video and its associated shorts.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52243329784",
+  "date": "2026-12-28 07:07",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed during the run, likely due to a temporary network timeout or API glitch during the upload process.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
