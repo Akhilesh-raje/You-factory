@@ -1,13 +1,5 @@
 [
  {
-  "run": "51835013548",
-  "date": "2026-12-25 19:48",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload and Google Drive archiving scripts encountered a temporary network or API timeout while processing episode ep20261225r1380.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51836607478",
   "date": "2026-12-25 20:02",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network timeout or API glitch, and the subsequent archive script failed because the upload artifacts weren't fully registered.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52403458926",
+  "date": "2026-12-28 23:29",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The workflow encountered rate limits and quota errors across all available free LLMs and Wikimedia Commons search APIs during script generation and expansion.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
