@@ -1,0 +1,650 @@
+{
+ "title": "Bharat ke EMBLEM me 4th Sher kahan gaya? | The Secret of Sarnath",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/sarnath_capital.jpg",
+   "caption": "सारनाथ का असली शेर स्तंभ",
+   "sub": "250 BCE",
+   "move": "in",
+   "fit": "contain",
+   "date": "250 BCE",
+   "narration": "आप हर रोज़ इसे अपने नोटों पर, पासपोर्ट पर और सरकारी ऑफिसों में देखते हैं। पर क्या आपने कभी गौर किया है कि भारत के नेशनल एम्बलम में दिखने वाले इन शेरों में से एक हमेशा गायब रहता है? लोग कहते हैं कि इसमें तीन शेर हैं, लेकिन सच ये है कि इसमें चार शेर हैं।",
+   "shots": [
+    {
+     "cue": "पासपोर्ट",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/dome_with_lion_capital_of_as.jpg",
+     "caption": "विधान सौधा पर लगा एम्बलम",
+     "sub": "Bengaluru",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/plan_of_excavation_sarnath.jpg",
+   "caption": "1904 की खुदाई का मैप",
+   "sub": "Sarnath",
+   "move": "out",
+   "date": "250 BCE",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi—और आज की ये कहानी मुझे वाकई हैरान कर गई। सोचिए, एक ऐसी मूर्ति जो करीब 2,000 सालों तक ज़मीन के नीचे दबी रही, वो अचानक एक दिन बाहर आती है और एक नए आज़ाद देश की पहचान बन जाती है।",
+   "shots": [
+    {
+     "cue": "ज़मीन",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/sarnath_excavation_site_1907.jpg",
+     "caption": "खुदाई की पुरानी फोटो",
+     "sub": "1907",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "सारनाथ, उत्तर प्रदेश",
+   "era": -500,
+   "realm": "Achaemenid Empire",
+   "date": "250 BCE",
+   "narration": "लेकिन ये शेर आए कहाँ से? और इन्हें ही क्यों चुना गया? बात सिर्फ शेरों की नहीं है, इन शेरों के ऊपर कभी एक बहुत बड़ा चक्र हुआ करता था, जो अब टूट चुका है। उस चक्र का क्या हुआ? चलिए मैप पर चलते हैं और इस राज़ को खोलते हैं।",
+   "shots": [
+    {
+     "cue": "चक्र",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/schematics_of_the_remains_of.jpg",
+     "caption": "टूटे हुए चक्र के अवशेष",
+     "sub": "Sarnath Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "मिट्टी में दबा खज़ाना",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/sarnath_dhamek_stupa_1814.jpg",
+   "caption": "सारनाथ का धमेक स्तूप",
+   "sub": "1814 का स्केच",
+   "move": "out",
+   "old": true,
+   "date": "1904",
+   "narration": "साल 1904 की सर्दियों की बात है। वाराणसी के पास सारनाथ में एक इंजीनियर, F. O. Oertel, खुदाई करवा रहे थे। उन्हें वहाँ कुछ पुराने पत्थर मिले थे, पर किसी ने नहीं सोचा था कि वहाँ सदियों पुराना इतिहास दबा हुआ है।",
+   "shots": [
+    {
+     "cue": "इतिहास",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/plan_of_excavation_sarnath.jpg",
+     "caption": "खुदाई का नक्शा",
+     "sub": "1904",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/sarnath_capital.jpg",
+   "caption": "खुदाई के वक्त की फोटो",
+   "sub": "1905",
+   "move": "in",
+   "fit": "contain",
+   "date": "1904",
+   "narration": "खुदाई करते-करते उन्हें एक पिलर का टुकड़ा मिला। और फिर, मिट्टी के नीचे से निकलकर आए चार चमकते हुए शेर। ये पत्थर इतना पॉलिश किया हुआ था कि Oertel को लगा ये कल ही बना हो। पर असल में ये 2,000 साल से ज़्यादा पुराना था।",
+   "shots": [
+    {
+     "cue": "पॉलिश",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/carving_of_ashokan_pillar_at.jpg",
+     "caption": "पत्थर की चमक",
+     "sub": "Sarnath",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/siddharta_gautama_borobudur.jpg",
+   "caption": "गौतम बुद्ध की कहानी",
+   "sub": "Borobudur",
+   "move": "out",
+   "date": "1904",
+   "narration": "ये पिलर सम्राट अशोक ने बनवाया था। वही अशोक, जिसने कलिंग की लड़ाई के बाद हिंसा छोड़ दी थी। उन्होंने ये पिलर ठीक उसी जगह बनवाया जहाँ गौतम बुद्ध ने अपना पहला उपदेश दिया था। लेकिन क्या ये शेर सिर्फ अशोक की ताकत दिखाने के लिए थे? नहीं, इसके पीछे एक बहुत गहरा मैसेज था।",
+   "shots": [
+    {
+     "cue": "अशोक",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan",
+      "Afghanistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "मौर्य साम्राज्य",
+     "era": -500,
+     "realm": "Achaemenid Empire",
+     "date": "500 BCE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "चिड़ियाघर का वो आर्टिस्ट",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/india_in_flanders_fields_ypr.jpg",
+   "caption": "आज़ादी के बाद का प्रतीक",
+   "sub": "1947",
+   "move": "in",
+   "date": "1947",
+   "narration": "अब वक्त में थोड़ा आगे चलते हैं—दिसंबर 1947। भारत आज़ाद हो चुका था। संविधान लिखा जा रहा था। नंदलाल बोस, जो एक महान आर्टिस्ट थे, उन्हें संविधान को सजाने की ज़िम्मेदारी मिली। वो चाहते थे कि सारनाथ के इन शेरों को पहले पन्ने पर जगह मिले।",
+   "shots": [
+    {
+     "cue": "सजाने",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/kushana_lion_capital_khokhra.jpg",
+     "caption": "भारतीय कला का नमूना",
+     "sub": "National Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/lion_capital_of_ashoka_2.jpg",
+   "caption": "शेरों की बनावट",
+   "sub": "Sanchi",
+   "move": "out",
+   "fit": "contain",
+   "date": "1947",
+   "narration": "उन्होंने अपने 21 साल के एक स्टूडेंट को बुलाया—दीनानाथ भार्गव। बोस चाहते थे कि एम्बलम के शेर एकदम असली लगें, जैसे वो अभी दहाड़ देंगे। इसके लिए दीनानाथ रोज़ कोलकाता के अलीपुर ज़ू जाने लगे।",
+   "shots": [
+    {
+     "cue": "दहाड़",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/lion_weight_sb_2718.jpg",
+     "caption": "शेर की आकृति",
+     "sub": "Achaemenid Period",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/mayadream.jpg",
+   "caption": "असली चार शेर",
+   "move": "in",
+   "sub": "Sarnath Museum",
+   "date": "1947",
+   "narration": "महीनों तक वो पिंजरे के सामने बैठकर शेरों के चेहरे के हाव-भाव, उनकी मांसपेशियों और उनकी आँखों को देखते रहे। तब जाकर वो स्केच तैयार हुआ जिसे आज हम अपने सिक्कों पर देखते हैं। पर यहाँ एक ट्विस्ट है। असली मूर्ति में तो चार शेर हैं, पर एम्बलम में सिर्फ तीन ही क्यों दिखते हैं?",
+   "shots": [
+    {
+     "cue": "सिक्कों",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/dome_with_lion_capital_of_as.jpg",
+     "caption": "एम्बलम का डिज़ाइन",
+     "sub": "Vidhana Soudha",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "चार जानवरों का रहस्य",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/dharmachakra_on_pillar_south.jpg",
+   "caption": "पिलर के नीचे का चक्र",
+   "sub": "Sarnath",
+   "move": "out",
+   "fit": "contain",
+   "date": "ANCIENT TIMES",
+   "narration": "जवाब बहुत सिंपल है—पर्सपेक्टिव। शेर पीठ सटाकर खड़े हैं, इसलिए आप चाहे जिस तरफ से देखें, चौथा शेर पीछे की तरफ छिप जाता है। लेकिन इन शेरों के नीचे जो गोल बेस है, उस पर चार और जानवर बने हैं। क्या आपने कभी उन पर ध्यान दिया?",
+   "shots": [
+    {
+     "cue": "जानवर",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/sanchi_ashoka_capital_mirror.jpg",
+     "caption": "नीचे की आकृतियाँ",
+     "sub": "Sanchi",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/mayadream.jpg",
+   "caption": "रानी माया का सपना",
+   "sub": "Gandhara Art",
+   "move": "in",
+   "date": "ANCIENT TIMES",
+   "narration": "वहाँ एक हाथी है, एक घोड़ा है, एक बैल है और एक शेर। ये चारों जानवर बुद्ध के जीवन की चार बड़ी घटनाओं को दिखाते हैं। हाथी उनकी माँ के सपने का प्रतीक है, घोड़ा उनके महल छोड़कर जाने का, और बैल उनकी पहली मेडिटेशन का।",
+   "shots": [
+    {
+     "cue": "घोड़ा",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/siddharta_gautama_borobudur.jpg",
+     "caption": "बुद्ध का त्याग",
+     "sub": "Borobudur",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/dharmachakra_on_pillar_south.jpg",
+   "caption": "अशोक चक्र",
+   "sub": "Sarnath",
+   "move": "out",
+   "fit": "contain",
+   "date": "ANCIENT TIMES",
+   "narration": "एम्बलम में हमें सिर्फ घोड़ा और बैल ही दिखाई देते हैं। बैल का मतलब है कड़ी मेहनत और घोड़ा वफ़ादारी और एनर्जी का प्रतीक है। इनके बीच में बना है वो चक्र, जिसे हम तिरंगे के बीच में भी देखते हैं। इस चक्र में 24 तीलियाँ हैं, जो बताती हैं कि समय कभी रुकता नहीं।",
+   "shots": [
+    {
+     "cue": "24",
+     "type": "info",
+     "kind": "compare",
+     "title": "चक्र का साइज़",
+     "items": [
+      {
+       "label": "एम्बलम चक्र",
+       "value": "24 spokes",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "गायब मुख्य चक्र",
+       "value": "32 spokes",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ईरान का कनेक्शन?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/statue1_in_persepolis.jpg",
+   "caption": "पर्सेपोलिस के शेर",
+   "sub": "Iran",
+   "move": "in",
+   "fit": "contain",
+   "date": "330 BCE",
+   "narration": "यहाँ एक विवाद भी है। कुछ इतिहासकार कहते हैं कि ये शेर भारतीय नहीं, बल्कि ईरानी डिज़ाइन से प्रेरित हैं। अगर आप ईरान के पर्सेपोलिस में बनी मूर्तियों को देखें, तो वहाँ भी ऐसे ही शेर मिलते हैं। क्या अशोक ने विदेशी कारीगरों को बुलाया था?",
+   "shots": [
+    {
+     "cue": "ईरान",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "India"
+     ],
+     "highlight": [
+      "Iran"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "अकेमेनिड साम्राज्य",
+     "era": -500,
+     "realm": "Achaemenid Empire",
+     "date": "500 BCE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/carving_of_ashokan_pillar_at.jpg",
+   "caption": "बारीक नक्काशी",
+   "sub": "Sarnath",
+   "move": "out",
+   "fit": "contain",
+   "date": "330 BCE",
+   "narration": "सच तो ये है कि उस दौर में आइडियाज़ और कारीगर एक देश से दूसरे देश जाते रहते थे। लेकिन सारनाथ के शेरों में जो 'इंडियन टच' है, वो कहीं और नहीं। इसकी पॉलिश इतनी ज़बरदस्त थी कि कुछ लोगों को लगा इसे बनाने के लिए पत्थर को गर्म किया गया था।",
+   "shots": [
+    {
+     "cue": "पॉलिश",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/mathura_lion_capital.jpg",
+     "caption": "मथुरा का शेर स्तंभ",
+     "sub": "British Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/sarnath_pillar_stump_and_the.jpg",
+   "caption": "पिलर के अवशेष",
+   "sub": "Sarnath",
+   "move": "in",
+   "date": "330 BCE",
+   "narration": "आज भी वैज्ञानिक हैरान हैं कि 2,000 साल पहले बिना बिजली के मशीनों के इतने बड़े पत्थर को शीशे जैसा कैसे चमकाया गया। ये हमारी इंजीनियरिंग का वो नमूना है जिसे दुनिया आज भी सलाम करती है।",
+   "shots": [
+    {
+     "cue": "इंजीनियरिंग",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/monument_at_sanchi_stupa_ind.jpg",
+     "caption": "सांची का स्तूप",
+     "sub": "Madhya Pradesh",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सत्यमेव जयते",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/pratap_singh_s_royal_seal_an.jpg",
+   "caption": "भारत का राजचिह्न",
+   "move": "in",
+   "sub": "New Delhi",
+   "date": "26 JAN 1950",
+   "narration": "26 जनवरी 1950 को, जब भारत एक रिपब्लिक बना, तब इसे आधिकारिक तौर पर अपनाया गया। शेरों के नीचे देवनागरी में लिखा गया—सत्यमेव जयते। ये शब्द मुंडक उपनिषद से लिए गए हैं, जिसका मतलब है—सत्य की ही जीत होती है।",
+   "shots": [
+    {
+     "cue": "लिखा",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/lion_capital_from_udayagiri.jpg",
+     "caption": "पुरानी शाही मुहर",
+     "move": "in",
+     "fit": "contain",
+     "sub": "1819"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/ashok_pillar_replica_in_chia.jpg",
+   "caption": "नीचे का कमल (Bell)",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Sarnath Museum",
+   "date": "26 JAN 1950",
+   "narration": "पर एक चीज़ जो हम अक्सर भूल जाते हैं, वो है लोटस। असली मूर्ति में शेरों के नीचे एक उल्टा कमल का फूल भी था। लेकिन जब इसे एम्बलम बनाया गया, तो उस कमल को हटा दिया गया। क्यों? शायद डिज़ाइन को सिंपल रखने के लिए।",
+   "shots": [
+    {
+     "cue": "कमल",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/lion_capital_from_udayagiri.jpg",
+     "caption": "उदयगिरि का शेर स्तंभ",
+     "sub": "Gupta Period",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/india_in_flanders_fields_ypr.jpg",
+   "caption": "सम्मान का प्रतीक",
+   "sub": "Ypres",
+   "move": "out",
+   "date": "26 JAN 1950",
+   "narration": "आज ये शेर सिर्फ एक मूर्ति नहीं, बल्कि भारत की ताकत, साहस और भरोसे का प्रतीक हैं। ये हमें याद दिलाते हैं कि हमारी जड़ें कितनी गहरी हैं और हमारा इतिहास कितना गौरवशाली है।",
+   "shots": [
+    {
+     "cue": "इतिहास",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "आधुनिक भारत",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "मीरा का सवाल",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/schematics_of_the_remains_of.jpg",
+   "caption": "32 तीलियों वाला चक्र",
+   "sub": "Lost Heritage",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "तो अगली बार जब आप 10 रुपये का सिक्का देखें, तो उन शेरों को गौर से देखिएगा। वो सिर्फ तीन नहीं, चार हैं, और उनके पीछे हज़ारों सालों की कहानी छिपी है। क्या आपको पता था कि इन शेरों के ऊपर कभी 32 तीलियों वाला एक और चक्र हुआ करता था?",
+   "shots": [
+    {
+     "cue": "32",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/old_termez_lion_capital_sche.jpg",
+     "caption": "पूर्ण मूर्ति की कल्पना",
+     "move": "in",
+     "sub": "Sarnath"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/ashok_pillar_replica_in_chia.jpg",
+   "caption": "थाईलैंड में बनी रेप्लिका",
+   "sub": "Chiang Mai",
+   "move": "out",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "कमेंट्स में मुझे बताइये कि क्या हमें वो गायब हुआ चक्र भी वापस जोड़ देना चाहिए? मैं हूँ मीरा, ये था Polo Hindi—हर रोज़ एक नई कहानी के लिए सब्सक्राइब ज़रूर करें। मिलते हैं अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "मैप",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "वो गायब हुआ महाचक्र",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/seal_of_shivaji.jpg",
+   "caption": "गायब हुए मुख्य चक्र का नक्शा",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Sarnath Museum",
+   "date": "250 BCE",
+   "narration": "इन शेरों के सिर के बीच में एक छोटा सा छेद है, करीब 20 सेंटीमीटर का। ये छेद किसी खास चीज़ के लिए बनाया गया था। इसके ऊपर पत्थर का एक विशाल 'धर्मचक्र' टिका हुआ था। आज हमें सिर्फ उसके टुकड़े मिलते हैं, लेकिन जब वो पूरा था, तो उसकी चमक देखने लायक रही होगी।",
+   "shots": [
+    {
+     "cue": "सिर",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/the_ancient_stone_implements.jpg",
+     "caption": "शेरों के बीच का हिस्सा",
+     "move": "in",
+     "sub": "250 BCE"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "चक्रों का अंतर",
+   "items": [
+    {
+     "label": "एम्बलम चक्र",
+     "value": "24 तीलियाँ",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "गायब महाचक्र",
+     "value": "32 तीलियाँ",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "250 BCE",
+   "narration": "उस गायब हो चुके चक्र में 32 तीलियाँ थीं, जो बहुत खास मानी जाती थीं। बौद्ध धर्म में ये 32 तीलियाँ एक 'महापुरुष' के 32 गुणों को दिखाती हैं। लेकिन 1947 में जब झंडे का डिज़ाइन बना, तो हमने नीचे वाले छोटे चक्र को चुना जिसमें 24 तीलियाँ हैं। आज भी वो 32 तीलियों वाला असली चक्र म्यूजियम में टुकड़ों में रखा है।",
+   "shots": [
+    {
+     "cue": "झंडे",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/map_of_ancient_india_during.jpg",
+     "caption": "एम्बलम वाला चक्र",
+     "move": "in",
+     "sub": "Sarnath"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/sarnath_pillar_stump_and_the.jpg",
+   "caption": "पिलर का बचा हुआ हिस्सा",
+   "sub": "Sarnath",
+   "move": "in",
+   "date": "250 BCE",
+   "narration": "ये पूरा पिलर करीब 7 फीट ऊँचा था और इसे चुनार के एक ही भारी पत्थर से तराशा गया था। सोचिए, उस ज़माने में एक सिंगल पत्थर से इतने बारीक शेर और ऊपर का भारी चक्र बनाना कितनी बड़ी इंजीनियरिंग रही होगी। पर ये चक्र नीचे कैसे गिरा? शायद वक्त की मार, ज़लज़ला या फिर पुराने हमलों की वजह से ये टूटकर मिट्टी में दब गया और सदियों तक छिपा रहा। लेकिन क्या इन जानवरों का कोई और भी गहरा मतलब था?",
+   "shots": [
+    {
+     "cue": "पत्थर",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/hampi_india_rocky_landscape.jpg",
+     "caption": "पत्थर की बारीक नक्काशी",
+     "move": "in",
+     "sub": "Sarnath"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "दिशाओं का पहिया",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/sanchi_ashoka_capital_mirror.jpg",
+   "caption": "नीचे की पट्टी के जानवर",
+   "sub": "Sanchi",
+   "move": "out",
+   "fit": "contain",
+   "date": "SYMBOLISM",
+   "narration": "अब ज़रा उन चार जानवरों को देखिए जो नीचे की पट्टी पर बने हैं। शेर, हाथी, बैल और घोड़ा। ये सिर्फ बुद्ध के जीवन की कहानियाँ नहीं हैं, बल्कि ये उस दौर का एक 'ग्लोबल मैसेज' था। इतिहासकारों का मानना है कि ये चारों जानवर दुनिया की चार अलग-अलग दिशाओं के रक्षक यानी 'गार्डियंस' माने जाते थे। इनके बीच में बने छोटे पहिए शायद साल के अलग-अलग मौसमों को दिखाते थे।",
+   "shots": [
+    {
+     "cue": "इतिहासकारों",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/mathura_lion_capital.jpg",
+     "caption": "मथुरा का शेर स्तंभ",
+     "sub": "British Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "चारों दिशाओं का संदेश",
+   "era": -500,
+   "realm": "Achaemenid Empire",
+   "date": "SYMBOLISM",
+   "narration": "एक पुरानी बौद्ध कहानी के मुताबिक, दुनिया के बीच में 'अनवतप्त' नाम की एक जादुई झील है। उस झील से चार नदियाँ निकलती हैं और उनका पानी इन्हीं चार जानवरों के मुँह से बाहर आता है। अशोक का ये पिलर भी उसी झील जैसा था, जहाँ से बुद्ध का संदेश और अशोक का कानून चारों दिशाओं—उत्तर, दक्षिण, पूर्व और पश्चिम—में बह रहा था।",
+   "shots": [
+    {
+     "cue": "नदियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/hampi_india_rocky_landscape.jpg",
+     "caption": "भारत का प्राचीन भूगोल",
+     "sub": "Hampi",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1617/physical_map_of_india_fronti.jpg",
+   "caption": "भारत का गौरव",
+   "move": "in",
+   "fit": "contain",
+   "sub": "New Delhi",
+   "date": "SYMBOLISM",
+   "narration": "तो इन शेरों का असली राज़ ये है कि ये सिर्फ राजा की ताकत नहीं, बल्कि 'धम्म' यानी सच्चाई के कानून की रक्षा कर रहे हैं। दिलचस्प बात ये है कि इन शेरों की आँखों में कभी कीमती रत्न जड़े हुए थे, जो अब गायब हैं। क्या आपको लगता है कि हमें सारनाथ के म्यूजियम में रखे उन असली शेरों पर फिर से वो 32 तीलियों वाला चक्र लगाकर उसे पूरा करना चाहिए? कमेंट्स में अपनी राय ज़रूर दीजिएगा। मैं हूँ मीरा, और आप देख रहे थे Polo Hindi। हर रोज़ एक नई और सच्ची कहानी के लिए सब्सक्राइब ज़रूर करें। मिलते हैं अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "चक्र",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1617/the_ancient_geography_of_ind.jpg",
+     "caption": "थाईलैंड में बनी रेप्लिका",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Chiang Mai"
+    }
+   ]
+  }
+ ]
+}
