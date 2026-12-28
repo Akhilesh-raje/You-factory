@@ -793,10 +793,10 @@
  },
  {
   "run": "52241622551",
-  "date": "2026-12-28 06:54",
+  "date": "2026-12-28 06:55",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload step or the subsequent Google Drive archival script encountered a temporary network glitch or timeout during execution.",
+  "summary": "The YouTube upload step failed due to a temporary network or API glitch while attempting to upload the long-form video and its associated shorts.",
   "action": "re-ran the factory once"
  }
 ]
