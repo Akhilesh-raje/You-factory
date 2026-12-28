@@ -1,13 +1,5 @@
 [
  {
-  "run": "51798145833",
-  "date": "2026-12-25 14:45",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated run failed because all available free LLM models and fallback providers hit their daily rate limits (HTTP 429) or returned JSON parsing errors during script execution.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51805569397",
   "date": "2026-12-25 15:40",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step or the subsequent Google Drive archiving step likely experienced a temporary network timeout or API glitch during execution.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52314217653",
+  "date": "2026-12-28 14:35",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload or Google Drive archival step experienced a temporary network timeout or API glitch during execution. Re-running the workflow should successfully complete the process.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
