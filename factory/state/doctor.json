@@ -1,13 +1,5 @@
 [
  {
-  "run": "51798234042",
-  "date": "2026-12-25 14:28",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step or subsequent drive archiving encountered a temporary network or API rate fluctuation that caused the process to exit with a non-zero status code. Retrying the workflow run should succeed once the transient infrastructure issue clears.",
-  "action": "already a retry - waiting for the next scheduled run"
- },
- {
   "run": "51798145833",
   "date": "2026-12-25 14:45",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube Data API daily quota (typically 10,000 units) has been exhausted. Each video upload costs 1,600 units, and the logs/file list indicate the factory is attempting to upload dozens of videos per day, far exceeding the free limit.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "52311864230",
+  "date": "2026-12-28 14:22",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step or the subsequent Google Drive archiving step likely experienced a temporary network timeout or API glitch during execution.",
+  "action": "re-ran the factory once"
  }
 ]
