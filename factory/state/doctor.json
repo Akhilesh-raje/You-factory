@@ -1,13 +1,5 @@
 [
  {
-  "run": "51833494131",
-  "date": "2026-12-25 19:16",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The upload step or archive script encountered a temporary network glitch or API timeout while connecting to Google Services, which should succeed upon a manual retry.",
-  "action": "already a retry - waiting for the next scheduled run"
- },
- {
   "run": "51833541536",
   "date": "2026-12-25 19:28",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step or subsequent drive archive command experienced a temporary failure or network disruption during execution.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52403524291",
+  "date": "2026-12-28 23:08",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube Data API daily upload limit (10,000 units) has been exceeded. Each video upload costs approximately 1,600 units, and the logs show multiple successful uploads earlier in the day.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
