@@ -1,13 +1,5 @@
 [
  {
-  "run": "51798388594",
-  "date": "2026-12-25 14:22",
-  "step": "1 Find topic",
-  "kind": "transient",
-  "summary": "The LLM failed to return a valid or novel topic, discarding the suggested topic because it duplicated a recent video's subject, causing the topic finder to exit without a selection.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51798234042",
   "date": "2026-12-25 14:28",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The Wikimedia image search service was temporarily overloaded (too busy), and the AI had a one-off formatting error, which prevented the system from finding enough photos and generating the required number of video segments.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52291695759",
+  "date": "2026-12-28 12:21",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube Data API daily quota (typically 10,000 units) has been exhausted. Each video upload costs 1,600 units, and the logs/file list indicate the factory is attempting to upload dozens of videos per day, far exceeding the free limit.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
