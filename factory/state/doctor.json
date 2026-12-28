@@ -1,13 +1,5 @@
 [
  {
-  "run": "51746437118",
-  "date": "2026-12-25 07:31",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "All available free LLM models on Gemini and Openrouter returned HTTP 429 (Rate limit exceeded) and HTTP 404 errors during topic discovery, exhausting the daily free quota.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51746902706",
   "date": "2026-12-25 07:41",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload encountered a temporary network or API glitch while trying to publish the video and its shorts, causing the upload script to exit with an error. Re-running the workflow or job will likely succeed once the YouTube API recovers.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52192127221",
+  "date": "2026-12-28 00:17",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step or the subsequent Google Drive archival step experienced a temporary network glitch or API hiccup during execution, causing the process to exit with an error code.",
+  "action": "re-ran the factory once"
  }
 ]
