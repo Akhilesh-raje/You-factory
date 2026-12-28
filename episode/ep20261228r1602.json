@@ -1,0 +1,784 @@
+{
+ "title": "Why Do These Bears HUNT Termites UPSIDE DOWN?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal",
+    "Sri Lanka",
+    "Bhutan"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SOUTH ASIA",
+   "date": "PRESENT DAY",
+   "narration": "Picture a medium-sized bear walking right up to a concrete-hard termite mound in the dry forests of India. Instead of clawing casually, it turns completely upside down to tackle the structure. Here's the thing nobody tells you... it's doing this on purpose.",
+   "shots": [
+    {
+     "cue": "india",
+     "type": "image",
+     "src": "images/ep20261228r1602/southern_tropical_dry_decidu.jpg",
+     "caption": "Dry deciduous forest",
+     "sub": "India",
+     "move": "left"
+    },
+    {
+     "cue": "purpose",
+     "type": "image",
+     "src": "images/ep20261228r1602/bear_melursus_ursinus_at_ban.jpg",
+     "caption": "Sloth bear at park",
+     "sub": "India",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/sloth_bear_washington_dc_jpg.jpg",
+   "caption": "Sloth bear in zoo",
+   "sub": "Washington D.C.",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "I'm Maya, welcome to Polo—and this incredible creature completely rewrites what we know about bears.",
+   "shots": [
+    {
+     "cue": "creature",
+     "type": "image",
+     "src": "images/ep20261228r1602/sloth_bears_playing.jpg",
+     "caption": "Sloth bears playing",
+     "sub": "Daroji Sanctuary",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BUILT LIKE A VACUUM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/sri_lankan_sloth_bear_melurs.jpg",
+   "caption": "Sri Lankan sloth bear",
+   "sub": "Yala National Park",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "The sloth bear—known scientifically as Melursus ursinus—doesn't look like your average grizzly. It is lankier, with shaggy black fur and a dramatic white Y-shaped mark on its chest. But look closely at its face. The muzzle is thick, long, and bulbous.",
+   "shots": [
+    {
+     "cue": "chest",
+     "type": "image",
+     "src": "images/ep20261228r1602/a_fragile_co_existence_of_be.jpg",
+     "caption": "Sloth bear in wild",
+     "sub": "India",
+     "move": "out"
+    },
+    {
+     "cue": "face",
+     "type": "image",
+     "src": "images/ep20261228r1602/coptotermes_formosanus_shira.jpg",
+     "caption": "Formosan termites",
+     "sub": "Macro view",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/termiteanatomy.jpg",
+   "caption": "Termite anatomy",
+   "sub": "Worker details",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "It lacks upper incisors entirely. That missing gap lets the bear create a living vacuum cleaner. It has a long lower lip that stretches right over the outer edge of its nose.",
+   "shots": [
+    {
+     "cue": "gap",
+     "type": "image",
+     "src": "images/ep20261228r1602/termitenhuegel.jpg",
+     "caption": "Termite mound",
+     "sub": "Australia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CLAWS AND SUCKING SOUNDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/termites_rush_to_damaged_por.jpg",
+   "caption": "Termites rushing",
+   "sub": "Colony defense",
+   "move": "out",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "When a sloth bear arrives at a termite mound, it relies on a phenomenal sense of smell. It scrapes open the hard earth using disproportionately large, sickle-shaped, blunt claws measuring about 10 centimeters in length.",
+   "shots": [
+    {
+     "cue": "smell",
+     "type": "image",
+     "src": "images/ep20261228r1602/termite_fecal_pellets.jpg",
+     "caption": "Termite pellets",
+     "sub": "Micro view",
+     "move": "right"
+    },
+    {
+     "cue": "length",
+     "type": "image",
+     "src": "images/ep20261228r1602/house_stumps_eaten_by_termit.jpg",
+     "caption": "Termite damage",
+     "sub": "Wood destruction",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/termites_in_a_mound.jpg",
+   "caption": "Termites in mound",
+   "sub": "Colony view",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Then comes the magic part. The bear disperses the soil with violent puffs, and sucks up the insects through its muzzle. The resulting sucking sound can actually be heard from about 180 meters away!",
+   "shots": [
+    {
+     "cue": "muzzle",
+     "type": "image",
+     "src": "images/ep20261228r1602/isoptera.jpg",
+     "caption": "Isoptera specimen",
+     "sub": "Macro view",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EVOLUTIONARY ODDITIES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FOSSIL FINDS",
+   "date": "PLEISTOCENE",
+   "narration": "How did a bear turn into an insect-eating specialist? Fossil evidence from the Early Pleistocene in India's Kurnool Basin reveals ancient ancestors remarkably similar to modern sloth bears. They underwent a rare convergent evolution.",
+   "shots": [
+    {
+     "cue": "ancestors",
+     "type": "image",
+     "src": "images/ep20261228r1602/termite_vs_ant_developmental.jpg",
+     "caption": "Development paths",
+     "sub": "Comparison",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/dry_deciduous_forest_in_para.jpg",
+   "caption": "Dry deciduous forest",
+   "sub": "Parambikulam",
+   "move": "left",
+   "date": "PLEISTOCENE",
+   "narration": "While brown bears and black bears chew heavy vegetation and meat, sloth bear teeth are smaller and often in poor condition from all the soil they accidentally suck up and chew along with their insect meals.",
+   "shots": [
+    {
+     "cue": "vegetation",
+     "type": "image",
+     "src": "images/ep20261228r1602/teak_and_dry_deciduous_fores.jpg",
+     "caption": "Teak forest",
+     "sub": "Tiger reserve",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CUBS ON THE BACK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/melursusursinusfemalecub.jpg",
+   "caption": "Cub on mother",
+   "sub": "Karnataka, India",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "Raising cubs in a forest full of tigers and leopards requires extreme teamwork. While brown bear cubs climb trees to escape, sloth bear mothers carry their tiny cubs right on their backs wherever they walk, run, or climb.",
+   "shots": [
+    {
+     "cue": "leopards",
+     "type": "image",
+     "src": "images/ep20261228r1602/dry_deciduous_forest_in_sri.jpg",
+     "caption": "Dry forest",
+     "sub": "Sri Lanka",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/apisdorsatahive.jpg",
+   "caption": "Giant honey bee hive",
+   "sub": "Mount Abu, India",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "Adult sloth bears don't back down easily either. When confronted face-to-face by big cats, they stand their ground, charge loudly, and use those four-inch claws to defend themselves. I'm Maya, this was Polo—what animal adaptation blows your mind the most? Let me know in the comments, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "themselves",
+     "type": "image",
+     "src": "images/ep20261228r1602/termite_nest_tulum_mexico.jpg",
+     "caption": "Arboreal nest",
+     "sub": "Tulum, Mexico",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SECRETS OF THE TERMITE MOUND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TERMITE HABITATS",
+   "date": "PRESENT DAY",
+   "narration": "Let's look closer at why these bears target termites instead of easier meals. Termite colonies in South Asia build dense, rock-hard earthen structures. Most predators can't even scratch the surface. But sloth bears have a specialized feeding strategy honed over millennia.",
+   "shots": [
+    {
+     "cue": "colonies",
+     "type": "image",
+     "src": "images/ep20261228r1602/termitenhuegel.jpg",
+     "caption": "Hard termite mound",
+     "sub": "Australia",
+     "move": "in"
+    },
+    {
+     "cue": "strategy",
+     "type": "image",
+     "src": "images/ep20261228r1602/nasute_termite_soldiers.jpg",
+     "caption": "Nasute soldiers",
+     "sub": "Log view",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/termite_damage_jpg.jpg",
+   "caption": "Termite structural damage",
+   "sub": "Wood rot",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "When a bear reaches the base of a mound, it doesn't just bite blindly. It uses its powerful sense of smell to locate the massive brood chambers deep inside. Then those four-inch sickle claws go to work, ripping open galleries where thousands of insects swarm.",
+   "shots": [
+    {
+     "cue": "chambers",
+     "type": "image",
+     "src": "images/ep20261228r1602/termites_in_a_mound.jpg",
+     "caption": "Colony interior",
+     "sub": "Madagascar",
+     "move": "right"
+    },
+    {
+     "cue": "galleries",
+     "type": "image",
+     "src": "images/ep20261228r1602/coptotermes_formosanus_shira.jpg",
+     "caption": "Formosan termites",
+     "sub": "Macro view",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE UPSIDE DOWN MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/termite_mound_on_runway_at_k.jpg",
+   "caption": "Mound structure",
+   "sub": "Namibia",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "That brings us right back to the central question. Why go upside down? When attacking towering mounds, tilting or flipping their bodies lets bears angle their long snouts directly into complex subterranean tunnels. It gives them leverage to puff air and suction insects upward.",
+   "shots": [
+    {
+     "cue": "tunnels",
+     "type": "image",
+     "src": "images/ep20261228r1602/termitenh_gel_namibia.jpg",
+     "caption": "African mound",
+     "sub": "Namibia",
+     "move": "out"
+    },
+    {
+     "cue": "upward",
+     "type": "image",
+     "src": "images/ep20261228r1602/termite_fecal_pellets.jpg",
+     "caption": "Termite pellets",
+     "sub": "Micro view",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FOREST GARDENERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/dry_deciduous_forest_in_sri.jpg",
+   "caption": "Dry forest",
+   "sub": "Sri Lanka",
+   "move": "in",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "Sloth bears also eat a lot of seasonal fruit, like mangoes, jackfruit, and mahua petals. Scientists studying bear scat found something fascinating. Seeds that pass through a sloth bear's gut often germinate much faster than seeds picked straight from plants.",
+   "shots": [
+    {
+     "cue": "fruit",
+     "type": "image",
+     "src": "images/ep20261228r1602/teak_and_dry_deciduous_fores.jpg",
+     "caption": "Teak canopy",
+     "sub": "Tiger reserve",
+     "move": "left"
+    },
+    {
+     "cue": "faster",
+     "type": "image",
+     "src": "images/ep20261228r1602/southern_tropical_dry_decidu.jpg",
+     "caption": "Deciduous reserve",
+     "sub": "Maharashtra",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/a_fragile_co_existence_of_be.jpg",
+   "caption": "Forest fringe",
+   "sub": "India",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "By wandering through tropical forests and dropping seeds miles away, these bears act as vital gardeners for their ecosystem. They help shape the very landscapes they call home, proving they are much more than just specialized insect vacuum cleaners.",
+   "shots": [
+    {
+     "cue": "ecosystem",
+     "type": "image",
+     "src": "images/ep20261228r1602/bear_melursus_ursinus_at_ban.jpg",
+     "caption": "Bear in sanctuary",
+     "sub": "Bannerghatta",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SURVIVING AGAINST THE ODDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal",
+    "Bhutan",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Nepal",
+    "Bhutan",
+    "Sri Lanka"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "VULNERABLE RANGE",
+   "date": "PRESENT DAY",
+   "narration": "Today, the IUCN lists the sloth bear as vulnerable. Human settlements encroach on their forest homes, and historical hunting has taken a heavy toll. Yet these resilient bears continue to forage across India, Nepal, Bhutan, and Sri Lanka.",
+   "shots": [
+    {
+     "cue": "vulnerable",
+     "type": "image",
+     "src": "images/ep20261228r1602/sri_lankan_sloth_bear_melurs.jpg",
+     "caption": "Sri Lankan sloth bear",
+     "sub": "Yala",
+     "move": "out"
+    },
+    {
+     "cue": "toll",
+     "type": "image",
+     "src": "images/ep20261228r1602/sloth_bear_washington_dc_jpg.jpg",
+     "caption": "Sloth bear",
+     "sub": "Washington D.C.",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ULTIMATE ADAPTATIONS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/sloth_bears_playing.jpg",
+   "caption": "Playing sloth bears",
+   "sub": "Daroji Sanctuary",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "So why do they feed upside down? Because flipping their heavy bodies unlocks the exact angle needed to vacuum out deep termite nests with maximum suction and zero wasted effort. I'm Maya. What wild animal behavior should we map next? Let me know below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "suction",
+     "type": "image",
+     "src": "images/ep20261228r1602/melursusursinusfemalecub.jpg",
+     "caption": "Cub riding mother",
+     "sub": "Karnataka",
+     "move": "left"
+    },
+    {
+     "cue": "below",
+     "type": "image",
+     "src": "images/ep20261228r1602/apisdorsatahive.jpg",
+     "caption": "Giant bee hive",
+     "sub": "Mount Abu",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TIGER'S WAITING SPOT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "AMBUSH COUNTRY",
+   "date": "PRESENT DAY",
+   "narration": "A termite mound should be the safest meal in the forest. It isn't. Tigers have learned to wait beside mounds, watching for bears too busy sucking insects to look up.",
+   "shots": [
+    {
+     "cue": "forest",
+     "type": "image",
+     "src": "images/ep20261228r1602/termite_magnetic_dsc03613.jpg",
+     "caption": "Magnetic mounds",
+     "sub": "Australia",
+     "move": "in"
+    },
+    {
+     "cue": "watching",
+     "type": "image",
+     "src": "images/ep20261228r1602/dry_deciduous_forest_in_para.jpg",
+     "caption": "Dry deciduous forest",
+     "sub": "Parambikulam",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/termite_mound_on_runway_at_k.jpg",
+   "caption": "Mound on a runway",
+   "sub": "Khorixas, Namibia",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "The attack comes from behind. A tiger creeps up on the feeding bear, grabs the back of its neck, and drives it down with its own weight. One tiger was reported to break a bear's back with a single paw.",
+   "shots": [
+    {
+     "cue": "behind",
+     "type": "image",
+     "src": "images/ep20261228r1602/termite_nest_tulum_mexico.jpg",
+     "caption": "Arboreal termite nest",
+     "sub": "Tulum, Mexico",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/tremarctos_ornatus_1824_flip.jpg",
+   "caption": "Sloth bear, old print",
+   "sub": "Archive illustration",
+   "move": "in",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "But a sloth bear that spots the tiger first doesn't run, and it doesn't climb. It charges, crying loudly, straight at the cat. Those sickle claws can open serious wounds. Most tigers call the hunt off.",
+   "shots": [
+    {
+     "cue": "claws",
+     "type": "image",
+     "src": "images/ep20261228r1602/termites_nasutitermes_sp_843.jpg",
+     "caption": "Termite colony",
+     "sub": "Sarawak, Malaysia",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/termite_damage_jpg.jpg",
+   "caption": "Termite damage to wood",
+   "sub": "2007",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "In 2011, a mother with cubs stood her ground against two tigers in a row, and won. Yet bears stay jumpy. Tigers mimic the calls of sambar deer to lure prey, so sloth bears flinch at the sound of deer themselves.",
+   "shots": [
+    {
+     "cue": "deer",
+     "type": "image",
+     "src": "images/ep20261228r1602/termite_magnetic_dsc03613.jpg",
+     "caption": "Mound towers",
+     "sub": "Australia",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/collecting_ngumbi.jpg",
+   "caption": "Termites as food",
+   "sub": "Archive photo",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "And unlike other bears, sloth bears don't feed in groups. No lookout, no backup. Mothers do share, though: they regurgitate a mix of half-digested jackfruit, wood apple and honeycomb that hardens into a bread-like mass locals call \"bear's bread\".",
+   "shots": [
+    {
+     "cue": "bread",
+     "type": "image",
+     "src": "images/ep20261228r1602/ngumbi.jpg",
+     "caption": "Insect dish",
+     "sub": "Archive photo",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/termiteanatomy.jpg",
+   "caption": "Termite anatomy",
+   "sub": "Worker and soldier",
+   "move": "out",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "Tigers aren't the only problem. Leopards can follow a bear up into the trees. Dhole packs try to cut off its escape into caves. And a sloth bear will still sometimes chase a leopard off its kill.",
+   "shots": [
+    {
+     "cue": "caves",
+     "type": "image",
+     "src": "images/ep20261228r1602/eastgate_centre_harare_zimba.jpg",
+     "caption": "Mound structure",
+     "move": "in",
+     "sub": "Namibia"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY UPSIDE DOWN, REALLY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/megaponera_analis_major_kill.jpg",
+   "caption": "Termite anatomy",
+   "move": "in",
+   "sub": "Worker and soldier",
+   "date": "PRESENT DAY",
+   "narration": "Now the real answer. A termite mound isn't a solid lump. Inside, termites build stacked combs at the bottom of twisting galleries, and that's exactly where the food sits.",
+   "shots": [
+    {
+     "cue": "galleries",
+     "type": "image",
+     "src": "images/ep20261228r1602/termites_rush_to_damaged_por.jpg",
+     "caption": "Workers rush in",
+     "sub": "Colony defense",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/isoptera.jpg",
+   "caption": "Termite, macro",
+   "sub": "Under a rock",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Finding it takes a nose. A sloth bear's sense of smell is sharp enough to detect grubs about three feet underground. So it knows exactly where to break in before it even touches the mound.",
+   "shots": [
+    {
+     "cue": "three",
+     "type": "image",
+     "src": "images/ep20261228r1602/house_stumps_eaten_by_termit.jpg",
+     "caption": "What termites eat",
+     "sub": "Brisbane, Australia",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/megaponera_analis_raid_colle.jpg",
+   "caption": "Termites raided",
+   "sub": "Archive",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Then the claws go to work, scraping until the bear reaches those combs. It blasts the loose soil away with violent puffs of breath. What's left is a tunnel packed with insects, and the bear has to get them out.",
+   "shots": [
+    {
+     "cue": "puffs",
+     "type": "image",
+     "src": "images/ep20261228r1602/megaponera_analis_major_kill.jpg",
+     "caption": "Soldier killed",
+     "sub": "Archive",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/tremarctos_ornatus_1824_flip.jpg",
+   "caption": "Sloth bear, old print",
+   "sub": "Archive illustration",
+   "move": "out",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "This is where upside down earns its keep. Sloth bears have no upper front teeth. Their long lower lip stretches right over the nose, sealing the mouth into a tube. And their knee-jointed back legs let them hold almost any angle.",
+   "shots": [
+    {
+     "cue": "tube",
+     "type": "image",
+     "src": "images/ep20261228r1602/termitenh_gel_namibia.jpg",
+     "caption": "Mound in Namibia",
+     "sub": "Namibia",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1602/termites_nasutitermes_sp_843.jpg",
+   "caption": "Termite colony",
+   "sub": "Sarawak, Malaysia",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Flipped and braced, the bear aims that tube up into the open galleries. Insects, soil and all get sucked in, a sound that carries about 180 metres through the forest. All that grit wears their teeth down, so older bears have terrible teeth.",
+   "shots": [
+    {
+     "cue": "180",
+     "type": "image",
+     "src": "images/ep20261228r1602/crab_spider_thomisidae_and_w.jpg",
+     "caption": "Mound towers",
+     "move": "in",
+     "sub": "Australia"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal",
+    "Bhutan",
+    "Sri Lanka"
+   ],
+   "highlight": [
+    "India",
+    "Nepal",
+    "Bhutan",
+    "Sri Lanka"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WHERE THEY LIVE",
+   "date": "PRESENT DAY",
+   "narration": "So that's the answer. Upside down is what lines the snout up with the tunnels, seals the lip, and lets suction do the work. Which animal should we map next? Tell me in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "tunnels",
+     "type": "image",
+     "src": "images/ep20261228r1602/collecting_ngumbi.jpg",
+     "caption": "Termites as food",
+     "sub": "Archive photo",
+     "move": "right"
+    },
+    {
+     "cue": "next",
+     "type": "image",
+     "src": "images/ep20261228r1602/crab_spider_thomisidae_and_w.jpg",
+     "caption": "Bushveld camp",
+     "sub": "Kruger NP, South Africa",
+     "move": "in"
+    }
+   ]
+  }
+ ]
+}
