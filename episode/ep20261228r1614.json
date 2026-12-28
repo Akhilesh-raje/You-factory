@@ -1,0 +1,624 @@
+{
+ "title": "How Do FISH Survive a DESERT That Vanishes Every Year?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/len_is_maranhenses_2018.jpg",
+   "caption": "Lagoons among dunes",
+   "sub": "Lençóis Maranhenses, Brazil",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "There's a desert in Brazil that floods every single year. Rain fills the valleys between the dunes with lagoons, and the lagoons fill with fish. It looks impossible. It looks wrong. But it's real. I'm Maya, welcome to Polo — and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "brazil",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTHEAST BRAZIL"
+    },
+    {
+     "cue": "lagoons",
+     "type": "image",
+     "src": "images/ep20261228r1614/lencois_01.jpg",
+     "caption": "Pools in the sand",
+     "sub": "2007",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil"
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MARANHÃO COAST",
+   "date": "PRESENT DAY",
+   "narration": "The park is Lençóis Maranhenses National Park, on Brazil's northeast coast, in Maranhão state, just east of a bay called Baía de São José. Seventy kilometres of Atlantic beach. Behind it, dunes rolling to the horizon. Protected since June 2nd, 1981, it covers 155,000 hectares — 380,000 acres. So why are these sand dunes full of fish? And how do they survive when the water disappears? To get there, start with the sand.",
+   "shots": [
+    {
+     "cue": "beach",
+     "type": "image",
+     "src": "images/ep20261228r1614/coastal_dunes_brazil_3889.jpg",
+     "caption": "Coast meets dunes",
+     "sub": "Lençóis Maranhenses",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "sand",
+     "type": "image",
+     "src": "images/ep20261228r1614/brazilian_dune_fields.jpg",
+     "caption": "Dune field",
+     "sub": "Parnaíba, Brazil",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAND FROM THE INTERIOR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/dunes_of_reserva_biologica_d.jpg",
+   "caption": "Dune ridges",
+   "sub": "Pirambu, Brazil",
+   "move": "out",
+   "date": "LATE QUATERNARY",
+   "narration": "The sand doesn't come from the sea. It comes from the heart of the continent. Rivers — the Parnaíba, the Preguiças — carry it from the interior out toward the coast. Then the wind takes over. It drives the sand back inland up to fifty kilometres, piling it into dunes forty metres tall. That's a thirteen-storey building made of sand. These are barchanoid dunes — crescent-shaped waves marching inland — and they formed during the late Quaternary period. This machine has been running a very long time.",
+   "shots": [
+    {
+     "cue": "parnaíba",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PARNAÍBA RIVER"
+    },
+    {
+     "cue": "fifty",
+     "type": "image",
+     "src": "images/ep20261228r1614/anarrichthysocellatus.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil"
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RIVERS OF MARANHÃO",
+   "date": "LATE QUATERNARY",
+   "narration": "Inland, the park is bordered by the Parnaíba River, the São José Basin, and the rivers Itapecuru, Munim, and Periá. Dune country between beach and river country. And the temperature barely moves all year — about 26 to 28.5 degrees Celsius, swinging about one degree annually. But rain? Rain is the whole story.",
+   "shots": [
+    {
+     "cue": "temperature",
+     "type": "image",
+     "src": "images/ep20261228r1614/relief_map_of_brazil.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "rain",
+     "type": "image",
+     "src": "images/ep20261228r1614/anarhichas_lupus_brest.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RAIN IN THE DESERT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/lencois_01.jpg",
+   "caption": "Dunes at rest",
+   "sub": "2007",
+   "move": "in",
+   "date": "JANUARY–JUNE",
+   "narration": "Here's the twist. This place looks like a desert and behaves like one — but it isn't. Real deserts get under 250 millimetres of rain a year. Lençóis Maranhenses gets about 1,200 — almost five times more. About seventy percent of it falls between January and May. For months the dunes bake under the sun. Then the sky opens.",
+   "shots": [
+    {
+     "cue": "desert",
+     "type": "info",
+     "kind": "compare",
+     "title": "rain per year",
+     "items": [
+      {
+       "label": "Lençóis Maranhenses",
+       "value": "~1,200 mm",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "a real desert",
+       "value": "under 250 mm",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "january",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAINY SEASON"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/len_is_maranhenses_2018.jpg",
+   "caption": "Fresh water in the valleys",
+   "sub": "2018",
+   "move": "right",
+   "fit": "contain",
+   "date": "JANUARY–JUNE",
+   "narration": "Between January and June, rainstorms fill the spaces among the dunes with freshwater lagoons. Some stretch a hundred metres long. Most are shallow — about three metres deep. Together, the lagoons cover as much as forty-one percent of the entire park. Nearly half a desert underwater. Why doesn't it all drain away? Under the sand lies a layer of impermeable rock. The water can't sink through. It just sits there, trapped between the dunes.",
+   "shots": [
+    {
+     "cue": "hundred",
+     "type": "image",
+     "src": "images/ep20261228r1614/ru_nas_1.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "rock",
+     "type": "image",
+     "src": "images/ep20261228r1614/parque_nacional_dos_len_is_m.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/coastal_dunes_brazil_3889.jpg",
+   "caption": "Shoreline dunes",
+   "sub": "Lençóis Maranhenses",
+   "move": "out",
+   "fit": "contain",
+   "date": "JANUARY–JUNE",
+   "narration": "The water is warm — between about 27.5 and 32 degrees Celsius. It's slightly acidic, pH between about 4.9 and 6.2, and low in nutrients. And the lagoons are not cut off from the world: they're often connected to one another and to the rivers running through the area. That's how the fish get in.",
+   "shots": [
+    {
+     "cue": "nutrients",
+     "type": "image",
+     "src": "images/ep20261228r1614/passeio_de_buggy_no_parque_d.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "rivers",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CONNECTED LAGOONS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FISH MOVE IN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/anarhichas_lupus_brest.jpg",
+   "caption": "Wolf fish",
+   "sub": "2012",
+   "move": "left",
+   "date": "RAINY SEASON",
+   "narration": "When the waters link up, fish swim in from the rivers. Wolf fish. Insects. All kinds of life move in for a few months, and this desert becomes one of the busiest wet places in Brazil. But remember the calendar. The rains stop. And the dry season hits hard.",
+   "shots": [
+    {
+     "cue": "insects",
+     "type": "image",
+     "src": "images/ep20261228r1614/sand_dunes_in_florian_polis.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/casal_de_turistas_caminha_em.jpg",
+   "caption": "Dunes at dusk",
+   "sub": "2019",
+   "move": "right",
+   "date": "RAINY SEASON",
+   "narration": "The pools evaporate fast — losing as much as one metre of depth per month. A lagoon three metres deep can be gone in about three months. The water shrinks. The sun beats down. The mud cracks. Most fish won't make it. But one fish has a trick.",
+   "shots": [
+    {
+     "cue": "evaporate",
+     "type": "image",
+     "src": "images/ep20261228r1614/anarrichthysocellatus.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "trick",
+     "type": "image",
+     "src": "images/ep20261228r1614/relief_map_of_brazil.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BURIED ALIVE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/brazilian_dune_fields.jpg",
+   "caption": "White dunes",
+   "sub": "Parnaíba, Brazil",
+   "move": "out",
+   "fit": "contain",
+   "date": "DRY SEASON",
+   "narration": "The wolf fish burrows down into wet layers of mud and stays dormant — buried alive, but asleep — through the whole dry season. Months pass. The dunes turn white and dry. Then January comes, the rains return, the lagoons refill, and the wolf fish wakes up, swims out, and starts again. That's how fish survive a desert that vanishes every year.",
+   "shots": [
+    {
+     "cue": "january",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAINS RETURN"
+    },
+    {
+     "cue": "wakes",
+     "type": "image",
+     "src": "images/ep20261228r1614/ru_nas_1.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WHOLE STRANGE PARK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/parque_nacional_dos_len_is_m.jpg",
+   "caption": "Park gateway",
+   "sub": "Barreirinhas, Brazil",
+   "move": "left",
+   "date": "2024",
+   "narration": "The park is bigger than its lagoons. Two oases hide inside the dunes: Queimada do Britos, about 1,100 hectares, and Baixa Grande, 850. Mangroves and restinga scrub fill the edges. One hundred thirty-three plant species. One hundred twelve birds. At least forty-two reptiles.",
+   "shots": [
+    {
+     "cue": "oases",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TWO OASES"
+    },
+    {
+     "cue": "reptiles",
+     "type": "image",
+     "src": "images/ep20261228r1614/passeio_de_buggy_no_parque_d.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/sand_dunes_in_florian_polis.jpg",
+   "caption": "Brazil",
+   "move": "out",
+   "sub": "location map",
+   "date": "2024",
+   "narration": "Four endangered animals live here, all on Brazil's endangered species list: the scarlet ibis, the neotropical otter, the oncilla, and the West Indian manatee. In July 2024, UNESCO declared the park a World Heritage Site — for its exceptional beauty, and because it is a unique natural aspect in the world.",
+   "shots": [
+    {
+     "cue": "manatee",
+     "type": "image",
+     "src": "images/ep20261228r1614/dunes_of_reserva_biologica_d.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "unesco",
+     "type": "image",
+     "src": "images/ep20261228r1614/casal_de_turistas_caminha_em.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/anarrichthysocellatus.jpg",
+   "caption": "Buggy in the dunes",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Rio Grande do Norte, Brazil",
+   "date": "2024",
+   "narration": "People come from everywhere. Up to 60,000 visitors a year — surfing, canoeing, horse riding between the dunes. The Brazilian film The House of Sand was shot here, and so was a song from the Tamil film Enthiran. Even Hollywood came: Avengers filmed its planet Vormir right in these dunes. A concert by RY X was filmed here in 2022.",
+   "shots": [
+    {
+     "cue": "surfing",
+     "type": "image",
+     "src": "images/ep20261228r1614/relief_map_of_brazil.jpg",
+     "caption": "",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "vormir",
+     "type": "image",
+     "src": "images/ep20261228r1614/anarhichas_lupus_brest.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/lencois_01.jpg",
+   "caption": "Last light on the dunes",
+   "move": "left",
+   "sub": "2019",
+   "date": "2024",
+   "narration": "So look at the whole cycle. Rain builds the lagoons. Fish swim in from the rivers. The sun empties them. The wolf fish sleeps in the mud. Then it all starts again — a desert that floods, empties, and floods again, fish riding along every time. If you could visit, would you swim in a lagoon you know will be gone in months? Tell me in the comments. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "cycle",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE CYCLE"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261228r1614/ru_nas_1.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SECRETS OF THE TIDES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/len_is_maranhenses_2018.jpg",
+   "caption": "Dune field waters",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Parnaíba",
+   "date": "PRESENT DAY",
+   "narration": "Let's look closer at how those rivers feed the dunes. The Parnaíba and Preguiças don't just drop sand and stop. They carry nutrients, tiny organisms, and life from inland forests right up to the Atlantic edge. When the winds push the dunes inland, they trap rainwater in hollow valleys. But not all water behaves the same way.",
+   "shots": [
+    {
+     "cue": "rivers",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RIVER CURRENTS"
+    },
+    {
+     "cue": "winds",
+     "type": "image",
+     "src": "images/ep20261228r1614/parque_nacional_dos_len_is_m.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/brazilian_dune_fields.jpg",
+   "caption": "Trapped water",
+   "move": "left",
+   "fit": "contain",
+   "sub": "2018",
+   "date": "PRESENT DAY",
+   "narration": "That impermeable rock layer beneath the sand is the unsung hero of the whole ecosystem. Without it, every drop of that twelve-hundred millimetres of annual rain would vanish straight down into the earth. Instead, the water pools on top, creating interconnected aquatic highways for miles across the white sand.",
+   "shots": [
+    {
+     "cue": "rock",
+     "type": "image",
+     "src": "images/ep20261228r1614/passeio_de_buggy_no_parque_d.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "highways",
+     "type": "image",
+     "src": "images/ep20261228r1614/sand_dunes_in_florian_polis.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/dunes_of_reserva_biologica_d.jpg",
+   "caption": "Wolf fish relative",
+   "move": "left",
+   "sub": "San Diego",
+   "date": "PRESENT DAY",
+   "narration": "And the creatures adapted to this rhythm have ancient roots. Take the wolf fish family. Across cold northern oceans, their distant relatives patrol icy depths. But here in tropical Brazil, the wolf fish learned to cheat the sun entirely by sleeping through the heat in damp clay.",
+   "shots": [
+    {
+     "cue": "oceans",
+     "type": "image",
+     "src": "images/ep20261228r1614/casal_de_turistas_caminha_em.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "clay",
+     "type": "image",
+     "src": "images/ep20261228r1614/coastal_dunes_brazil_3889.jpg",
+     "caption": "",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE VANISHING WORLD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/anarrichthysocellatus.jpg",
+   "caption": "Dry season approach",
+   "move": "right",
+   "fit": "contain",
+   "sub": "2007",
+   "date": "PRESENT DAY",
+   "narration": "Think about the sheer scale of the change. In May, forty-one percent of the park is glittering blue lagoons. By December, most are completely dry dust. It is one of the most dramatic seasonal transformations on Earth. But life always finds a way back through the mud.",
+   "shots": [
+    {
+     "cue": "may",
+     "type": "image",
+     "src": "images/ep20261228r1614/relief_map_of_brazil.jpg",
+     "caption": "",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "december",
+     "type": "image",
+     "src": "images/ep20261228r1614/anarhichas_lupus_brest.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1614/lencois_01.jpg",
+   "caption": "Dune walkers",
+   "move": "right",
+   "sub": "2019",
+   "date": "PRESENT DAY",
+   "narration": "So how does a desert flood with fish every single year? Because the desert isn't really a desert at all, and the fish never truly leave — they just wait underground for the rain to unlock their world once more. Would you camp out here knowing the landscape will vanish beneath your feet? Tell me your thoughts in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "underground",
+     "type": "image",
+     "src": "images/ep20261228r1614/ru_nas_1.jpg",
+     "caption": "",
+     "move": "right"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261228r1614/len_is_maranhenses_2018.jpg",
+     "caption": "",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  }
+ ]
+}
