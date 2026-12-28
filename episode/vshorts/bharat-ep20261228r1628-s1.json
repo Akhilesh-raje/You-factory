@@ -1,0 +1,41 @@
+{
+ "title": "साल में 3 बार / बिहू क्यों?",
+ "shortTitle": [
+  "साल में 3 बार",
+  "बिहू क्यों?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1628/rongali_bihu.jpg",
+   "caption": "Rongali Bihu",
+   "sub": "Assam",
+   "move": "in",
+   "narration": "असम में बिहू साल में तीन बार आता है! अप्रैल में रोंगली, अक्टूबर में कोंगली, और जनवरी में भोगली।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1628/kati_bihu_farmers_prayer_par.jpg",
+   "caption": "Kati Bihu",
+   "sub": "Assam",
+   "move": "left",
+   "narration": "हर एक बिहू का सीधा संबंध धान की खेती के अलग-अलग चरणों से जुड़ा हुआ है।",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Polo Hindi",
+   "narration": "पूरी कहानी जानने के लिए Polo Hindi पर पूरा वीडियो देखिए!",
+   "shots": [],
+   "bg": "images/bharat-ep20261228r1628/bihu_dance_festival_of_india.jpg"
+  }
+ ]
+}
