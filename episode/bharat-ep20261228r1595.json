@@ -1,0 +1,733 @@
+{
+ "title": "Japani Madhumakhiyan Badi Hornet Ko Kaise Maarti Hain? | 46°C Ka GOLA",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/honeybee_thermal_defence01.jpg",
+   "caption": "मधुमक्खियों का गोला",
+   "sub": "जापान",
+   "move": "in",
+   "date": "आज",
+   "narration": "46 डिग्री सेल्सियस। यही तापमान है जिस पर जापान की कुछ मधुमक्खियाँ अपने दुश्मन को ज़िंदा पका देती हैं। सैकड़ों मधुमक्खियाँ मिलकर एक गोला बनाती हैं, और उसके अंदर फँसा होता है दुनिया का सबसे बड़ा हॉर्नेट। मैं हूँ मीरा, और Polo Hindi में स्वागत है — ये कहानी सुनकर मुझे सच में हैरानी हुई।",
+   "shots": [
+    {
+     "cue": "तापमान",
+     "type": "info",
+     "kind": "bars",
+     "title": "गोले का तापमान",
+     "sub": "डिग्री सेल्सियस",
+     "items": [
+      {
+       "label": "हॉर्नेट की हद",
+       "value": 46.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "मधुमक्खी की हद",
+       "value": 50.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "सामान्य शरीर",
+       "value": 37.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "दुश्मन",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/asian_giant_hornet.jpg",
+     "caption": "एशियन जायंट हॉर्नेट",
+     "sub": "जापान",
+     "move": "out"
+    },
+    {
+     "cue": "गोला",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/honeybee_thermal_defence02.jpg",
+     "caption": "गोले के बाद",
+     "sub": "मरे हुए हॉर्नेट",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan",
+    "South Korea",
+    "China"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "जापान",
+   "date": "आज",
+   "narration": "अब सोचिए ज़रा। 46 डिग्री... इतनी गर्मी में मधुमक्खी ख़ुद कैसे ज़िंदा रहती है? और ये गोला बनता कैसे है? जवाब जानने से पहले आपको उस दुश्मन से मिलना पड़ेगा, जो जापान की मधुमक्खियों के लिए मौत बनकर आता है।",
+   "shots": [
+    {
+     "cue": "गर्मी",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/apis_cerana_japonica_yamanas.jpg",
+     "caption": "जापानी मधुमक्खी कॉलोनी",
+     "sub": "यामानाशी",
+     "move": "left"
+    },
+    {
+     "cue": "दुश्मन",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/vespa_mandarinia_japonica1.jpg",
+     "caption": "जायंट हॉर्नेट",
+     "sub": "जापान",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "दुनिया का सबसे बड़ा हॉर्नेट",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/vespa_mandarinia_japonica2.jpg",
+   "caption": "एशियन जायंट हॉर्नेट",
+   "sub": "ओसाका, जापान",
+   "move": "right",
+   "fit": "contain",
+   "date": "आज",
+   "narration": "इसका नाम है एशियन जायंट हॉर्नेट — Vespa mandarinia। दुनिया का सबसे बड़ा हॉर्नेट। शरीर 45 मिलीमीटर, पंखों का फैलाव लगभग 75 मिलीमीटर। और डंक? सिर्फ़ 6 मिलीमीटर लंबा — लेकिन ज़हर की एक बड़ी मात्रा अंदर डालता है।",
+   "shots": [
+    {
+     "cue": "शरीर",
+     "type": "info",
+     "kind": "bars",
+     "title": "हॉर्नेट का साइज़",
+     "sub": "मिलीमीटर",
+     "items": [
+      {
+       "label": "शरीर",
+       "value": 45.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "पंखों का फैलाव",
+       "value": 75.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "डंक",
+       "value": 6.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "डंक",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/asian_giant_hornet_dangerous.jpg",
+     "caption": "ख़तरनाक डंक",
+     "sub": "जापान",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/20200512_p1100071_vespa_mand.jpg",
+   "caption": "हॉर्नेट क्वीन",
+   "sub": "मई 2020, जापान",
+   "move": "out",
+   "date": "आज",
+   "narration": "क्वीन तो 50 मिलीमीटर से भी बड़ी हो सकती है। और डंक का एहसास? तमागावा यूनिवर्सिटी के एंटोमोलॉजिस्ट मासातो ओनो ने बताया — ऐसा लगता है जैसे पैर में कोई गरम कील ठोक दे। ये ज़हर टिश्यू को नुकसान पहुँचाता है, और कई डंक एक साथ लगें तो इंसान की जान भी जा सकती है।",
+   "shots": [
+    {
+     "cue": "ज़हर",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/asian_giant_hornet_vespa_man.jpg",
+     "caption": "हॉर्नेट पौधे पर",
+     "sub": "जापान",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Japan",
+    "Vietnam",
+    "Thailand"
+   ],
+   "highlight": [
+    "India",
+    "China",
+    "Japan",
+    "Vietnam",
+    "Thailand",
+    "Nepal",
+    "Sri Lanka"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "हॉर्नेट का दायरा",
+   "date": "आज",
+   "narration": "लेकिन असली ख़तरा एक हॉर्नेट नहीं है... पूरा समूह है। एक हॉर्नेट अकेला किसी मधुमक्खी के छत्ते को ख़त्म नहीं कर सकता, क्योंकि मधुमक्खियाँ मिलकर पलटवार करती हैं। इसीलिए हॉर्नेट्स ने एक ऐसी चाल सीखी, जो दुनिया का और कोई सोशल वॉस्प नहीं जानता।",
+   "shots": [
+    {
+     "cue": "छत्ते",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/apis_cerana_japonica_tokyo_p.jpg",
+     "caption": "मधुमक्खी कॉलोनी",
+     "sub": "टोक्यो",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/vespa_mandarinia_magnifica_f.jpg",
+   "caption": "हॉर्नेट वर्कर",
+   "sub": "स्पेसिमन",
+   "move": "out",
+   "fit": "contain",
+   "date": "आज",
+   "narration": "और ये हॉर्नेट सिर्फ़ मधुमक्खियों पर नहीं जीता। ये मिलकर शिकार करता है — मधुमक्खियाँ, अन्य हॉर्नेट और ततैया, बीटल, यहाँ तक कि मैंटिस भी। एक स्टडी में इन हॉर्नेट और कुछ अन्य कीटों के बीच 57 फ़ाइट्स देखी गईं। एशियन जायंट हॉर्नेट ने 56 जीतीं — यानी करीब 98 परसेंट।",
+   "shots": [
+    {
+     "cue": "मैंटिस",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/waspfeedingonmantis.jpg",
+     "caption": "मैंटिस पर हमला",
+     "sub": "जापान",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "स्काउट और ख़ुशबू का निशान",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/vespa_mandarinia_japonica_im.jpg",
+   "caption": "हॉर्नेट की बनावट",
+   "sub": "जापान",
+   "move": "in",
+   "date": "आज",
+   "narration": "एशियन जायंट हॉर्नेट दुनिया का अकेला ऐसा सोशल वॉस्प है, जो खाने की जगह पर ख़ुशबू का निशान लगाता है। वो अपने शरीर की छठी प्लेट पर बनी ग्रंथि से एक केमिकल निकालता है। पतझड़ में, जब हॉर्नेट्स अकेले की जगह समूह में शिकार करने लगते हैं, तब ये निशान लगना शुरू होता है।",
+   "shots": [
+    {
+     "cue": "केमिकल",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/asian_giant_hornet_vespa_man.jpg",
+     "caption": "ख़ुशबू का निशान",
+     "sub": "जापान",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/dead_body_of_asian_giant_hor.jpg",
+   "caption": "मरा हुआ हॉर्नेट",
+   "sub": "टोक्यो, 2011",
+   "move": "out",
+   "date": "आज",
+   "narration": "तो कहानी ऐसी है: एक स्काउट हॉर्नेट छत्ते के पास आता है, निशान लगाता है, और वापस जाकर अपनी पूरी कॉलोनी बुला लाता है। फिर जो होता है, उसे रोकना नामुमकिन है। हज़ारों मधुमक्खियों का छत्ता कुछ ही घंटों में ख़त्म हो जाता है। यानी मधुमक्खियों के पास सिर्फ़ एक मौक़ा है — स्काउट को घर लौटने ही न दो।",
+   "shots": [
+    {
+     "cue": "कॉलोनी",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/asian_giant_hornet.jpg",
+     "caption": "स्काउट हॉर्नेट",
+     "sub": "जापान",
+     "move": "right"
+    },
+    {
+     "cue": "घंटों",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "छत्ते तक"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/x.jpg",
+   "caption": "हॉर्नेट के लार्वा",
+   "sub": "घोंसले के अंदर",
+   "move": "left",
+   "date": "आज",
+   "narration": "और हॉर्नेट का घोंसला? ज़मीन के अंदर, अक्सर सड़ी हुई पाइन की जड़ों के पास। एक स्टडी में 31 घोंसलों में से 25 वहीं मिले। अप्रैल में क्वीन जागती है और ओक के पेड़ों का रस पीती है। अगस्त तक घोंसले में करीब 500 कोष्ठक और 100 वर्कर होते हैं। और अक्टूबर के आख़िर में क्वीन मर जाती है।",
+   "shots": [
+    {
+     "cue": "पेड़ों",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/vespa_mandarinia_japonica2.jpg",
+     "caption": "",
+     "sub": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "जापानी मधुमक्खी का वार",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/apis_cerana_japonica_tokyo_p.jpg",
+   "caption": "जापानी मधुमक्खी कॉलोनी",
+   "sub": "टोक्यो, जापान",
+   "move": "right",
+   "date": "आज",
+   "narration": "यानी अगर स्काउट हॉर्नेट छत्ते से ज़िंदा लौट गया, तो कुछ ही घंटों में बर्बादी पक्की है। लेकिन जापानी मधुमक्खियाँ — Apis cerana japonica — इस ख़तरे से निपटने के लिए हज़ारों सालों से तैयार बैठी हैं।",
+   "shots": [
+    {
+     "cue": "बर्बादी",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/vespa_mandarinia_japonica1.jpg",
+     "caption": "जायंट हॉर्नेट",
+     "sub": "जापान",
+     "move": "in"
+    },
+    {
+     "cue": "तैयार",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/blackish_honeybee_on_the_wal.jpg",
+     "caption": "निंजा मधुमक्खी",
+     "sub": "आइची, जापान",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "कॉलोनी का साइज़",
+   "sub": "वर्कर मधुमक्खियाँ",
+   "items": [
+    {
+     "label": "पश्चिमी मधुमक्खी",
+     "value": 50000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "जापानी मधुमक्खी",
+     "value": 7000.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "आज",
+   "narration": "इनका छत्ता भी अलग होता है। पश्चिमी मधुमक्खियों के छत्ते में पचास हज़ार तक वर्कर होते हैं, लेकिन जापानी मधुमक्खी की कॉलोनी में सिर्फ़ छह से सात हज़ार वर्कर ही मिलती हैं।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan",
+    "South Korea"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "जापान का सफर",
+   "date": "आज",
+   "narration": "इतना ही नहीं, ये पुरानी कॉलोनियों को छोड़कर नई जगह जाने से पहले पुराने छत्ते को पूरी तरह से तोड़-फोड़ कर खत्म कर देती हैं। और मजे की बात ये है कि ये जापान में आई कैसे, इस पर भी बड़ा दिलचस्प इतिहास है।",
+   "shots": [
+    {
+     "cue": "पूरी",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/apis_cerana_japonica_yamanas.jpg",
+     "caption": "गोलाकार छत्ता",
+     "sub": "यामानाशी",
+     "move": "left"
+    },
+    {
+     "cue": "इतिहास",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/japanese_honeybee_apis_ceran.jpg",
+     "caption": "प्लम के फूल",
+     "sub": "हाटोरिन",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "आर्टिफिशियल इंट्रोडक्शन",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/body_part_of_apis_cerana_asi.jpg",
+   "caption": "मधुमक्खी का शरीर",
+   "sub": "माइक्रोस्कोप",
+   "move": "right",
+   "date": "आज",
+   "narration": "पुराने दस्तावेज़ों की मानें तो जापान में मूल रूप से कोई हनीबी थी ही नहीं। यहाँ तक कि पुरानी जापानी भाषा में 'शहद' के लिए कोई शब्द तक नहीं था।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan",
+    "South Korea"
+   ],
+   "highlight": [
+    "South Korea",
+    "Japan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "कोरिया से जापान",
+   "date": "आज",
+   "narration": "पुराने ज़माने में जिन जीवों को हनीबी समझा जाता था, वे असल में बंबलबी या कारपेंटर बी थीं। फिर असली मधुमक्खियाँ कहाँ से आईं? माना जाता है कि इन्हें इम्जिन युद्ध के दौरान कोरियाई प्रायद्वीप से जापान लाया गया था।",
+   "shots": [
+    {
+     "cue": "कोरिया",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/japanese_honeybee_pollinatin.jpg",
+     "caption": "प्रूनस फूल",
+     "sub": "जापान",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/honeybee_thermal_defence01.jpg",
+   "caption": "मधुमक्खी सुरक्षा",
+   "sub": "जापान",
+   "move": "out",
+   "date": "आज",
+   "narration": "ओरोशी मागोदिरो और शिमाजु योशिहिरो जैसे नेताओं ने कोरियाई बीकीपिंग तकनीशियनों के साथ इन मधुमक्खियों को जापान में बसाया। और आज यही मधुमक्खियाँ जापान के जंगलों का अहम हिस्सा हैं — और सबसे खतरनाक हॉर्नेट की दुश्मन भी।",
+   "shots": [
+    {
+     "cue": "दुश्मन",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/male_vespa_mandarinia_dsc_15.jpg",
+     "caption": "जायंट हॉर्नेट",
+     "move": "in",
+     "sub": "ओसाका"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "आई सी यू रिश्ता और 46 डिग्री",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/trapping_and_tagging_asian_g.jpg",
+   "caption": "एशियन जायंट हॉर्नेट",
+   "move": "in",
+   "fit": "contain",
+   "sub": "जापान",
+   "date": "आज",
+   "narration": "लेकिन हॉर्नेट और मधुमक्खियों के बीच का रिश्ता सिर्फ़ जंग का नहीं है। हाल की स्टडीज़ बताती हैं कि इनके बीच एक 'I see you' यानी 'मैं तुम्हें देख रहा हूँ' वाला प्रीडेटर-प्रे प्रीति रिश्ता है।",
+   "shots": [
+    {
+     "cue": "रिश्ता",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/dead_body_of_asian_giant_hor.jpg",
+     "caption": "मरा हुआ हॉर्नेट",
+     "sub": "टोक्यो",
+     "move": "left"
+    },
+    {
+     "cue": "स्टडी",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/honeybee_thermal_defence02.jpg",
+     "caption": "युद्ध का मैदान",
+     "sub": "छत्ते का द्वार",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/vespa_mandarinia_japonica_im.jpg",
+   "caption": "हॉर्नेट का चेहरा",
+   "sub": "जापान",
+   "move": "right",
+   "date": "आज",
+   "narration": "जैसे ही कोई हॉर्नेट छत्ते के पास आता है, मधुमक्खियों के पंखों की आवाज़ तेज हो जाती है। हॉर्नेट जितना पास आता है, मधुमक्खियाँ उतनी ही तेज़ी से अपने पंख हिलाकर उसे चेतावनी देती हैं। ज़्यादातर समय, हॉर्नेट इस आवाज़ से डरकर खुद ही पीछे हट जाता है।",
+   "shots": [
+    {
+     "cue": "चेतावनी",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/blackish_honeybee_on_the_wal.jpg",
+     "caption": "सतर्क मधुमक्खी",
+     "sub": "जापान",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/lizard_tail_autotomy_jpg.jpg",
+   "caption": "बी बॉल",
+   "move": "in",
+   "sub": "जापान",
+   "date": "आज",
+   "narration": "लेकिन अगर हॉर्नेट नहीं मानता और छत्ते के अंदर घुसने की कोशिश करता है, तब शुरू होता है असली खेल। सैकड़ों मधुमक्खियाँ उस पर टूट पड़ती हैं और एक कड़कता हुआ गोला बना लेती हैं — जिसे 'बी बॉल' कहते हैं।",
+   "shots": [
+    {
+     "cue": "गोला",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/20200509_jaszczurka_zwinka_1.jpg",
+     "caption": "घिरा हुआ हॉर्नेट",
+     "move": "in",
+     "sub": "जापान"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "घातक तापमान",
+   "sub": "डिग्री सेल्सियस",
+   "items": [
+    {
+     "label": "हॉर्नेट की मौत",
+     "value": 46.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "मधुमक्खी सहनशक्ति",
+     "value": 50.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "आज",
+   "narration": "इस गोले के अंदर मधुमक्खियाँ अपनी उड़ान की मांसपेशियों को बेहद ज़ोर से वाइब्रेट कराती हैं। तापमान तेज़ी से बढ़ने लगता है — सीधे 46 डिग्री सेल्सियस पर पहुँच जाता है।",
+   "shots": []
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/akategani_autotomy_p7310470.jpg",
+   "caption": "सफल शिकार",
+   "move": "in",
+   "sub": "जापान",
+   "date": "आज",
+   "narration": "साथ ही, उनकी मेहनत से कार्बन डाइऑक्साइड का स्तर भी खतरनाक हद तक बढ़ जाता है। इस घुटन और 46 डिग्री की गर्मी में कुछ मधुमक्खियाँ भी मर सकती हैं, लेकिन हॉर्नेट वहीं दम तोड़ देता है!",
+   "shots": [
+    {
+     "cue": "गर्मी",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/asian_giant_hornet_dangerous.jpg",
+     "caption": "खतरनाक हॉर्नेट",
+     "sub": "जापान",
+     "move": "left"
+    },
+    {
+     "cue": "लेकिन",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/tarentola_mauritanica_202110.jpg",
+     "caption": "खत्म हुआ खतरा",
+     "move": "in",
+     "fit": "contain",
+     "sub": "टोक्यो"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "कुदरत का अनोखा संतुलन",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/japanese_honeybee_pollinatin.jpg",
+   "caption": "जापानी मधुमक्खी",
+   "sub": "जापान",
+   "move": "right",
+   "date": "आज",
+   "narration": "सोचिए, प्रकृति ने हर जीव को खुद को बचाने का कैसा नायाब तरीका दिया है। एक तरफ दुनिया का सबसे बड़ा और खतरनाक हॉर्नेट, तो दूसरी तरफ छोटी सी जापानी मधुमक्खी, जो अपनी एकता और गर्मी से बड़े शिकारी को भी धूल चटा देती है।",
+   "shots": [
+    {
+     "cue": "शिकारी",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/vespa_mandarinia_magnifica_f.jpg",
+     "caption": "विशाल हॉर्नेट",
+     "sub": "स्पेसिमन",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/eremias_intermedia.jpg",
+   "caption": "टोक्यो कॉलोनी",
+   "move": "in",
+   "sub": "जापान",
+   "date": "आज",
+   "narration": "क्या आपको लगता है कि अगर ऐसी तकनीक पश्चिमी मधुमक्खियों के पास होती, तो वे कभी हॉर्नेट से नहीं हारतीं? नीचे कमेंट्स में लिखकर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कमेंट",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/japanese_honeybee_apis_ceran.jpg",
+     "caption": "खिले हुए फूल",
+     "sub": "जापान",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "अनोखे नृत्य और छत्ते की घेराबंदी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/skink_with_lost_tail_mark.jpg",
+   "caption": "जापानी मधुमक्खी कॉलोनी",
+   "move": "in",
+   "fit": "contain",
+   "sub": "यामानाशी",
+   "date": "आज",
+   "narration": "बात सिर्फ़ बी बॉल बनाने पर ख़त्म नहीं होती। जब कोई हॉर्नेट या दुश्मन बी छत्ता ढूंढने आता है, तो जापानी मधुमक्खियाँ एक ख़ास तरह का वैगल डांस करती हैं। ये डांस सिर्फ़ खाने की जगह बताने के लिए नहीं होता, बल्कि छत्ते की सुरक्षा के लिए होता है।",
+   "shots": [
+    {
+     "cue": "डांस",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/waspfeedingonmantis.jpg",
+     "caption": "सतर्क मधुमक्खी",
+     "move": "out",
+     "sub": "जापान"
+    },
+    {
+     "cue": "सुरक्षा",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/male_vespa_mandarinia_dsc_15.jpg",
+     "caption": "छत्ते का द्वार",
+     "move": "out",
+     "sub": "टोक्यो"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "छत्ते पर पत्तियों का लेप",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/20200512_p1100071_vespa_mand.jpg",
+   "caption": "पौधों पर मधुमक्खी",
+   "move": "out",
+   "sub": "जापान",
+   "date": "आज",
+   "narration": "इस ख़तरे के सिग्नल मिलते ही मधुमक्खियाँ तुरंत छत्ते के आस-पास पौधे ढूँढने निकल पड़ती हैं। वे पौधे की बनावट या रंग नहीं देखतीं — बस उसे अपने मुँह से चबाकर उसका रस छत्ते के दरवाज़े पर पोत देती हैं।",
+   "shots": [
+    {
+     "cue": "पड़ती",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/x.jpg",
+     "caption": "फूल और मधुमक्खी",
+     "move": "out",
+     "sub": "हाटोरिन"
+    },
+    {
+     "cue": "अपने",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/trapping_and_tagging_asian_g.jpg",
+     "caption": "सुरक्षा लेप",
+     "move": "out",
+     "fit": "contain",
+     "sub": "जापान"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/lizard_tail_autotomy_jpg.jpg",
+   "caption": "पौधे पर हॉर्नेट",
+   "move": "out",
+   "sub": "जापान",
+   "date": "आज",
+   "narration": "ये लेप हॉर्नेट के स्काउट द्वारा छोड़े गए उस ख़तरनाक ख़ुशबू के निशान को छुपा देता है। जब हॉर्नेट अपनी कॉलोनी के साथियों को बुलाने के लिए वापस आता है, तो वो अपने ही निशान को पहचान नहीं पाता!",
+   "shots": [
+    {
+     "cue": "निशान",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/20200509_jaszczurka_zwinka_1.jpg",
+     "caption": "मरा हुआ हॉर्नेट",
+     "move": "out",
+     "sub": "टोक्यो"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1595/akategani_autotomy_p7310470.jpg",
+   "caption": "सफल बचाव",
+   "move": "out",
+   "sub": "जापान",
+   "date": "आज",
+   "narration": "सोचिए, एक छोटी सी मधुमक्खी कैसे अपनी समझ, एकता और विज्ञान से दुनिया के सबसे बड़े शिकारी को हरा देती है। क्या प्रकृति का इससे बेहतरीन डिफेंस मेकैनिज्म आपने कभी देखा है? नीचे कमेंट्स में लिखकर बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "शिकारी",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/tarentola_mauritanica_202110.jpg",
+     "caption": "विशाल हॉर्नेट",
+     "move": "out",
+     "fit": "contain",
+     "sub": "स्पेसिमन"
+    },
+    {
+     "cue": "नीचे",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1595/eremias_intermedia.jpg",
+     "caption": "एशियन जायंट हॉर्नेट",
+     "move": "out",
+     "sub": "जापान"
+    }
+   ]
+  }
+ ]
+}
