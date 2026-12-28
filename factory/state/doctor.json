@@ -1,13 +1,5 @@
 [
  {
-  "run": "51805569397",
-  "date": "2026-12-25 15:40",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated factory exceeded the daily free quota limits on both Gemini and OpenRouter LLMs during several retries while trying to write the episode.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51807971366",
   "date": "2026-12-25 15:50",
   "step": "7 Archive to Google Drive (one folder per video) and prune",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload or Google Drive archival step experienced a temporary network timeout or API glitch during execution. Re-running the workflow should successfully complete the process.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52328173491",
+  "date": "2026-12-28 15:54",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "bug",
+  "summary": "The archive script is being executed from the 'factory' subdirectory, which prevents it from locating the 'out/' directory at the root. Additionally, the environment variables for Google Drive credentials appear to be missing from this workflow step.",
+  "action": "couldn't produce a safe fix (bad edit target '.github/workflows/daily-factory.yml'); opened an issue"
  }
 ]
