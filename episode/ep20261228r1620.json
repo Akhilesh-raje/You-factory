@@ -1,0 +1,725 @@
+{
+ "title": "Why Does This Pig Grow a Thick WOOLLY Fleece?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/mangalitsa_jpg.jpg",
+   "caption": "The woolly Mangalica",
+   "sub": "Kadaň Monastery Gardens",
+   "move": "in",
+   "date": "MID-19TH CENTURY",
+   "narration": "If you saw this animal from a distance, you would swear you were looking at a sheep. But look closer. It has a snout. It has hooves. And it has a permanent perm. This is the Mangalica, the world’s only woolly pig. I’m Maya, welcome to Polo—and this story honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "snout",
+     "type": "image",
+     "src": "images/ep20261228r1620/hungarian_mangalica_pig.jpg",
+     "caption": "A curly-haired hog",
+     "sub": "Budapest Zoo",
+     "move": "left"
+    },
+    {
+     "cue": "perm",
+     "type": "image",
+     "src": "images/ep20261228r1620/wollschweine_mg_6465.jpg",
+     "caption": "Thick curly coat",
+     "sub": "Switzerland",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Hungary",
+    "Serbia",
+    "Austria"
+   ],
+   "highlight": [
+    "Hungary"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE PANNONIAN BASIN",
+   "date": "MID-19TH CENTURY",
+   "narration": "Why on earth would a hog need a thick, curly fleece? Most pigs have thin bristles that barely cover their skin. But the Mangalica is different. It’s built for a very specific, very cold corner of Europe. And the reason it exists at all starts with a royal gift back in 1833.",
+   "shots": [
+    {
+     "cue": "bristles",
+     "type": "image",
+     "src": "images/ep20261228r1620/20101119_mangalica_003.jpg",
+     "caption": "Coarse woolly hair",
+     "sub": "Germany",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "gift",
+     "type": "image",
+     "src": "images/ep20261228r1620/ignatios_of_hungary_wallachi.jpg",
+     "caption": "Era of Archdukes",
+     "sub": "19th Century Art",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A ROYAL CROSSBREED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Serbia",
+    "Hungary"
+   ],
+   "highlight": [
+    "Serbia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SERBIAN ORIGINS",
+   "date": "1833",
+   "narration": "In 1833, the Prince of Serbia, Miloš Obrenović, sent 12 pigs to the Archduke Joseph, the Palatine of Hungary. It was a pack of 12 pigs. Ten sows and two boars. They were from a hardy Serbian breed called the Šumadinka. The Archduke didn't just want them for bacon; he wanted to create a super-pig.",
+   "shots": [
+    {
+     "cue": "pack",
+     "type": "image",
+     "src": "images/ep20261228r1620/ethnographical_map_of_hungar.jpg",
+     "caption": "Map of the region",
+     "sub": "1910 Census Map",
+     "move": "right"
+    },
+    {
+     "cue": "super-pig",
+     "type": "image",
+     "src": "images/ep20261228r1620/wollschweinferkel.jpg",
+     "caption": "Mangalica piglets",
+     "sub": "Münsterland, Germany",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/pannonian_basin_early_mid_ho.jpg",
+   "caption": "Wild boar influence",
+   "sub": "Pannonian Basin",
+   "move": "left",
+   "date": "1833",
+   "narration": "He crossed these Serbian visitors with local Hungarian breeds like the Bakonyi and the Szalontai. But he added one more secret ingredient: the European wild boar. The result was a hog that could survive almost anything. It was quick-growing, tough, and it didn't need a fancy barn to stay alive. But the most striking feature was that coat.",
+   "shots": [
+    {
+     "cue": "tough",
+     "type": "image",
+     "src": "images/ep20261228r1620/road_in_rural_hungary.jpg",
+     "caption": "Rugged terrain",
+     "sub": "Rural Hungary",
+     "move": "out"
+    },
+    {
+     "cue": "coat",
+     "type": "image",
+     "src": "images/ep20261228r1620/wollschweine_mg_6465.jpg",
+     "caption": "Winter insulation",
+     "sub": "Switzerland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SCIENCE OF THE CURL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Hungary",
+    "Romania",
+    "Serbia",
+    "Austria",
+    "Slovakia"
+   ],
+   "highlight": [
+    "Hungary",
+    "Romania",
+    "Serbia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE CARPATHIAN BASIN",
+   "date": "19TH CENTURY",
+   "narration": "That thick, curly hair serves a purpose. The Mangalica was bred to live outdoors year-round in the Pannonian Basin. In the winter, these plains get incredibly cold. The wool traps heat against the skin, allowing the pig to forage in the snow while other breeds would freeze. It’s actually the only other pig breed in history known for this, besides one from England that's now extinct.",
+   "shots": [
+    {
+     "cue": "plains",
+     "type": "image",
+     "src": "images/ep20261228r1620/hydrography_of_the_carpathia.jpg",
+     "caption": "Carpathian wetlands",
+     "sub": "Pre-drainage map",
+     "move": "left"
+    },
+    {
+     "cue": "extinct",
+     "type": "image",
+     "src": "images/ep20261228r1620/ethnographic_museum_n_prajzi.jpg",
+     "caption": "Preserving history",
+     "sub": "Budapest",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/20101119_mangalica_003.jpg",
+   "caption": "Swallow-bellied variety",
+   "sub": "Germany",
+   "move": "right",
+   "fit": "contain",
+   "date": "19TH CENTURY",
+   "narration": "They come in three main colors: Blonde, Red, and Swallow-bellied. The Swallow-bellied ones are especially cool—they have a black back and a blonde belly. Locals started calling them 'Mangalica' from a Serbo-Croatian word that means 'roll-shaped.' And if you saw how much fat these pigs carry, you’d see why. They aren't just woolly; they are incredibly round.",
+   "shots": [
+    {
+     "cue": "red",
+     "type": "image",
+     "src": "images/ep20261228r1620/wollschweinferkel.jpg",
+     "caption": "Young piglets",
+     "sub": "Germany",
+     "move": "in"
+    },
+    {
+     "cue": "round",
+     "type": "image",
+     "src": "images/ep20261228r1620/mangalitsa_jpg.jpg",
+     "caption": "A well-fed hog",
+     "sub": "Czech Republic",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE KINGDOM OF FAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Pig Population in Hungary",
+   "sub": "Number of Mangalica",
+   "items": [
+    {
+     "label": "1943",
+     "value": 30000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "1991",
+     "value": 200.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1927-1943",
+   "narration": "By the early 20th century, the Mangalica was the most prominent swine breed in the region. In 1943, there were about 30,000 of them in Hungary alone. They were prized for their lard. Before modern vegetable oils, pig fat was gold. It was used for cooking, soap, and even candles. The Mangalica was a 'fat-type' hog, meaning it produced very little lean meat but massive amounts of high-quality lard.",
+   "shots": [
+    {
+     "cue": "them",
+     "type": "image",
+     "src": "images/ep20261228r1620/rural_summer_landscape.jpg",
+     "caption": "Hungarian farmland",
+     "sub": "Western Hungary",
+     "move": "right"
+    },
+    {
+     "cue": "lard",
+     "type": "image",
+     "src": "images/ep20261228r1620/wollschwein_09_11_2015_17_27.jpg",
+     "caption": "High-fat pork",
+     "sub": "Meat quality",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/rural_bicycle_komj_ti_zempl.jpg",
+   "caption": "Rural life",
+   "sub": "Zempléni mountains",
+   "move": "left",
+   "date": "1927-1943",
+   "narration": "Farmers loved them because they were easy to keep. You could just turn them out into a field of pumpkins or potatoes, and they’d thrive. They were the backbone of the rural economy. But the world was about to change. A new invention called the refrigerator was moving into kitchens, and suddenly, people didn't need all that lard anymore.",
+   "shots": [
+    {
+     "cue": "pumpkins",
+     "type": "image",
+     "src": "images/ep20261228r1620/road_in_rural_hungary.jpg",
+     "caption": "Farmland road",
+     "sub": "Near Rédics",
+     "move": "out"
+    },
+    {
+     "cue": "lard",
+     "type": "image",
+     "src": "images/ep20261228r1620/hungarian_rural_post_office.jpg",
+     "caption": "Rural Hungary",
+     "sub": "Post-war era",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NEAR EXTINCTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/ethnographic_museum_in_zagre.jpg",
+   "caption": "Changing traditions",
+   "sub": "Zagreb, Croatia",
+   "move": "in",
+   "fit": "contain",
+   "date": "1950-1991",
+   "narration": "After 1950, the Mangalica’s popularity plummeted. Modern tastes shifted toward lean meat. People wanted quick-growing pigs from modern domestic breeds, not curly-coated hogs that took beyond 12 months to reach slaughter weight. The Mangalica was too slow, too fat, and too expensive to raise for the modern world.",
+   "shots": [
+    {
+     "cue": "from",
+     "type": "image",
+     "src": "images/ep20261228r1620/office_for_rural_development.jpg",
+     "caption": "Modern rural development",
+     "sub": "Vác, Hungary",
+     "move": "left"
+    },
+    {
+     "cue": "slow",
+     "type": "image",
+     "src": "images/ep20261228r1620/ethnographic_map_of_austrian.jpg",
+     "caption": "A mature hog",
+     "move": "in",
+     "sub": "Germany"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/4048_pannonian_basin_locator.jpg",
+   "caption": "The Pannonian region",
+   "sub": "Habitat map",
+   "move": "right",
+   "date": "1950-1991",
+   "narration": "By 1991, the situation was dire. There were fewer than 200 Mangalica pigs left in all of Hungary. They were on the brink of vanishing forever. In Serbia, they almost completely died out by the 80s. The 'roll-shaped' pig was about to become a ghost of history. But then, an unlikely hero appeared from an unexpected place: Spain.",
+   "shots": [
+    {
+     "cue": "serbia",
+     "type": "map",
+     "focus": [
+      "Serbia"
+     ],
+     "highlight": [
+      "Serbia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SERBIAN POPULATION"
+    },
+    {
+     "cue": "spain",
+     "type": "map",
+     "focus": [
+      "Hungary"
+     ],
+     "highlight": [
+      "Spain"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SPANISH RESCUE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SPANISH RESCUE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/visit_by_raffaele_fitto_to_h.jpg",
+   "caption": "Diplomatic ties",
+   "sub": "Modern Hungary",
+   "move": "out",
+   "date": "1991-PRESENT",
+   "narration": "A Spanish company called Monte Nevado realized that the Mangalica’s fat wasn't a flaw—it was a feature. They knew that high-quality fat makes for incredible cured ham. They stepped in to fund the breeding and recovery of the Mangalica. It worked so well that the company was eventually awarded the Middle Cross of Hungary for saving a national treasure.",
+   "shots": [
+    {
+     "cue": "cured",
+     "type": "image",
+     "src": "images/ep20261228r1620/wollschwein_09_11_2015_17_27.jpg",
+     "caption": "Mangalica pork",
+     "sub": "High quality meat",
+     "move": "right"
+    },
+    {
+     "cue": "treasure",
+     "type": "image",
+     "src": "images/ep20261228r1620/ethnographic_museum_n_prajzi.jpg",
+     "caption": "National heritage",
+     "sub": "Budapest",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Hungary",
+    "Canada",
+    "Serbia"
+   ],
+   "highlight": [
+    "Hungary",
+    "Serbia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL SPREAD",
+   "date": "1991-PRESENT",
+   "narration": "Today, the Mangalica is back. There are about 7,000 sows in Hungary producing around 60,000 piglets every year. You can find them in the United States, Canada, and even the UK. In Serbia, they’ve been introduced to the Zasavica wetlands, where they roam free and sometimes even cross-breed with wild boars, with cases known.",
+   "shots": [
+    {
+     "cue": "sows",
+     "type": "image",
+     "src": "images/ep20261228r1620/ethnography_museum_of_ankara.jpg",
+     "caption": "New generation",
+     "move": "in",
+     "sub": "Piglets"
+    },
+    {
+     "cue": "wetlands",
+     "type": "image",
+     "src": "images/ep20261228r1620/hydrography_of_the_carpathia.jpg",
+     "caption": "Native habitat",
+     "sub": "Wetlands map",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A RARE BREED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/hungarian_mangalica_pig.jpg",
+   "caption": "The woolly survivor",
+   "sub": "Budapest",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "So, the pig that looks like a sheep exists because of a royal gift, a freezing climate, and a Spanish ham company that refused to let it die. It’s a survivor that reminds us that sometimes, being a little 'roll-shaped' and having a weird coat is exactly what you need to make it through. What do you think—is this the cutest pig on Earth? I’m Maya, this was Polo—subscribe for a new story every day, and I’ll see you in the next one.",
+   "shots": [
+    {
+     "cue": "survivor",
+     "type": "image",
+     "src": "images/ep20261228r1620/ethnographic_museum_split_p1.jpg",
+     "caption": "Mangalica hog",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Kadaň"
+    },
+    {
+     "cue": "coat",
+     "type": "image",
+     "src": "images/ep20261228r1620/pannonian_stratigraphy_gener.jpg",
+     "caption": "Winter coat",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Switzerland"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET KITCHEN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/pannonian_cross_section.jpg",
+   "caption": "Mangalica pork products",
+   "move": "in",
+   "sub": "Traditional butchery",
+   "date": "MODERN ERA",
+   "narration": "How do you actually cook with a pig that is mostly fat? In Hungary, the answer is an art form. Farmers don't just fry the meat. They turn the minced pork into sausages packed tightly into the pig's own duodenum. Then they season it with salt, pepper, and sweet paprika.",
+   "shots": [
+    {
+     "cue": "sausages",
+     "type": "image",
+     "src": "images/ep20261228r1620/visit_by_raffaele_fitto_to_h.jpg",
+     "caption": "Culinary heritage",
+     "sub": "Hungary",
+     "move": "in"
+    },
+    {
+     "cue": "paprika",
+     "type": "image",
+     "src": "images/ep20261228r1620/visit_by_roxana_m_nzatu_to_h.jpg",
+     "caption": "Local spices",
+     "sub": "Rural development",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/rural_summer_landscape.jpg",
+   "caption": "Hungarian countryside",
+   "sub": "Farmland",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Slice it up, and you eat it with pickled vegetables. Or you serve the fresh meat braised with sauerkraut, potatoes, and stuffed peppers as a side dish. Because of that wild boar ancestry, the meat has a strong, rich taste that sits right between a standard farm pig and a wild forest beast.",
+   "shots": [
+    {
+     "cue": "sauerkraut",
+     "type": "image",
+     "src": "images/ep20261228r1620/kingdom_of_hungary_ethnic_ma.jpg",
+     "caption": "Local ingredients",
+     "move": "in",
+     "sub": "Hungary"
+    },
+    {
+     "cue": "forest",
+     "type": "image",
+     "src": "images/ep20261228r1620/pannonian_basin_early_mid_ho.jpg",
+     "caption": "Wild boar roots",
+     "sub": "Pannonian Basin",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A LIVING RELIC",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/etnografski_muzej_u_zagrebu.jpg",
+   "caption": "Curly-haired survivor",
+   "move": "in",
+   "sub": "Monastery gardens",
+   "date": "TODAY",
+   "narration": "So why did this strange creature survive when dozens of other farm breeds vanished into history? It survived because unique genetics cannot be replaced once they are gone. The curly hair, the hardy constitution, and the fat-type body make it a hog from the 19th century.",
+   "shots": [
+    {
+     "cue": "genetics",
+     "type": "image",
+     "src": "images/ep20261228r1620/carpathian_pannonian_basins.jpg",
+     "caption": "Unique coat",
+     "move": "in",
+     "sub": "Budapest Zoo"
+    },
+    {
+     "cue": "constitution",
+     "type": "image",
+     "src": "images/ep20261228r1620/etnografski_muzej_u_zagrebu.jpg",
+     "caption": "Museum heritage",
+     "sub": "Zagreb",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/flag_map_of_the_soviet_repub.jpg",
+   "caption": "Winter coat in action",
+   "move": "in",
+   "sub": "Switzerland",
+   "date": "TODAY",
+   "narration": "Would you ever raise a woolly pig in your backyard, or is this curly beast best left to the Hungarian plains? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "backyard",
+     "type": "image",
+     "src": "images/ep20261228r1620/hungarian_rural_post_office.jpg",
+     "caption": "Playful piglets",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Germany"
+    },
+    {
+     "cue": "plains",
+     "type": "image",
+     "src": "images/ep20261228r1620/4048_pannonian_basin_locator.jpg",
+     "caption": "Home of the woolly pig",
+     "sub": "Pannonian Basin",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WILD COUSINS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Serbia",
+    "Hungary"
+   ],
+   "highlight": [
+    "Serbia"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ZASAVICA WETLANDS",
+   "date": "TODAY",
+   "narration": "What happens when you let these curly pigs roam free in a wild reservation? In the Zasavica wetlands of Serbia, they sometimes mate with actual wild boars. You get hybrid piglets that carry the ancient traits of their ancestors. They are fierce, fast, and completely at home in the mud.",
+   "shots": [
+    {
+     "cue": "wetlands",
+     "type": "image",
+     "src": "images/ep20261228r1620/ethnographic_map_of_austrian.jpg",
+     "caption": "Wild hybrid piglets",
+     "move": "out",
+     "sub": "Serbia"
+    },
+    {
+     "cue": "mud",
+     "type": "image",
+     "src": "images/ep20261228r1620/ethnography_museum_of_ankara.jpg",
+     "caption": "Wetland habitat",
+     "move": "out",
+     "sub": "Zasavica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/office_for_rural_development.jpg",
+   "caption": "Protected wetlands",
+   "move": "out",
+   "sub": "Balkan region",
+   "date": "TODAY",
+   "narration": "This unexpected return to the wild saved them from total oblivion in the Balkans. After almost dying out in the nineteen-eighties, their numbers rebounded. Now, over a thousand of them roam free in reservations and local farms across the Syrmia and Mačva regions.",
+   "shots": [
+    {
+     "cue": "rebound",
+     "type": "image",
+     "src": "images/ep20261228r1620/rural_bicycle_komj_ti_zempl.jpg",
+     "caption": "Free-roaming hog",
+     "move": "out",
+     "sub": "Serbia"
+    },
+    {
+     "cue": "farms",
+     "type": "image",
+     "src": "images/ep20261228r1620/ethnographical_map_of_hungar.jpg",
+     "caption": "Rural pasture",
+     "move": "out",
+     "sub": "Mačva region"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GLOBAL CURL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Hungary"
+   ],
+   "highlight": [
+    "United Kingdom",
+    "Sweden"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL SPREAD",
+   "date": "TODAY",
+   "narration": "So why is this woolly survivor suddenly popping up across the globe, from Swedish small-scale farms to British environmental projects? Because people everywhere want a connection to the old ways of farming. It proves that the strangest animals often have the toughest survival instincts.",
+   "shots": [
+    {
+     "cue": "farms",
+     "type": "image",
+     "src": "images/ep20261228r1620/ethnographic_museum_split_p1.jpg",
+     "caption": "Winter coat",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Sweden"
+    },
+    {
+     "cue": "instincts",
+     "type": "image",
+     "src": "images/ep20261228r1620/pannonian_stratigraphy_gener.jpg",
+     "caption": "Curly survivor",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Budapest Zoo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1620/pannonian_cross_section.jpg",
+   "caption": "The woolly pig",
+   "move": "out",
+   "sub": "Monastery Gardens",
+   "date": "TODAY",
+   "narration": "Would you ever travel to taste woolly pig ham, or is this curly beast best admired from a safe distance? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "ham",
+     "type": "image",
+     "src": "images/ep20261228r1620/kingdom_of_hungary_ethnic_ma.jpg",
+     "caption": "Cured meat",
+     "move": "out",
+     "sub": "Specialty shop"
+    },
+    {
+     "cue": "distance",
+     "type": "image",
+     "src": "images/ep20261228r1620/ethnographic_museum_in_zagre.jpg",
+     "caption": "Mangalica piglets",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Germany"
+    }
+   ]
+  }
+ ]
+}
