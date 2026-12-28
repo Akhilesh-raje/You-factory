@@ -1,13 +1,5 @@
 [
  {
-  "run": "51785144775",
-  "date": "2026-12-25 12:55",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The Wikimedia Commons search API experienced temporary rate-limiting ('cirrussearch-too-busy-error') and free LLMs returned intermittent parsing errors during the script's execution.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51796761191",
   "date": "2026-12-25 14:16",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube Data API daily quota (typically 10,000 units) has been exhausted. Each video upload costs approximately 1,600 units, and the logs show at least 8 episodes being processed today, which far exceeds the default limit.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "52260229617",
+  "date": "2026-12-28 09:59",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The Wikimedia Commons search API was overloaded ('too busy') and the free AI models failed to generate valid JSON structures across multiple retries, eventually leading to a crash when the script attempted to access a missing 'title' field.",
+  "action": "re-ran the factory once"
  }
 ]
