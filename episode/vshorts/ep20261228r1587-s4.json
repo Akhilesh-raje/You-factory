@@ -1,0 +1,42 @@
+{
+ "title": "HISTORIC PHARMACY / INSIDE LLÍVIA MUSEUM",
+ "shortTitle": [
+  "HISTORIC PHARMACY",
+  "INSIDE LLÍVIA MUSEUM"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1587/museo_de_la_ciudad_y_farmaci.jpg",
+   "caption": "Esteve Pharmacy",
+   "sub": "Municipal museum",
+   "move": "in",
+   "narration": "Llívia holds the Esteve Pharmacy inside its municipal museum collection.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1587/ll_via_des_del_castell.jpg",
+   "caption": "View of Llívia",
+   "sub": "Castle hill",
+   "move": "left",
+   "narration": "The museum houses a large albarello display, antique drugs, and historic prescription books.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "1,562",
+   "label": "Population (2025)",
+   "narration": "Today, 1,562 people live in this unique enclave, sharing hospitals and resources across the border.",
+   "shots": [],
+   "bg": "images/ep20261228r1587/primer_mapa_impr_s_de_catalu.jpg"
+  }
+ ]
+}

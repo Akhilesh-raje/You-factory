@@ -1,0 +1,42 @@
+{
+ "title": "THE SPANISH TOWN / TRAPPED IN FRANCE",
+ "shortTitle": [
+  "THE SPANISH TOWN",
+  "TRAPPED IN FRANCE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Llívia is a Spanish town completely surrounded by France, separated by about one point six kilometers of French land.",
+   "type": "photo",
+   "src": "images/ep20261228r1587/primer_mapa_impr_s_de_catalu.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1587/traite_pyrenees.jpg",
+   "caption": "Treaty of the Pyrenees",
+   "sub": "1659",
+   "move": "left",
+   "old": true,
+   "narration": "The odd border exists because the 1659 Treaty of the Pyrenees handed over 'villages' to France, but skipped Llívia.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1587/llivia_calle_mayor.jpg",
+   "caption": "Llívia street",
+   "sub": "Spain",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Because Llívia had the historic status of a town, it was accidentally left out of the treaty, staying Spanish forever.",
+   "shots": []
+  }
+ ]
+}
