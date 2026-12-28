@@ -1,13 +1,5 @@
 [
  {
-  "run": "51831921599",
-  "date": "2026-12-25 19:03",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload step failed due to a temporary network or API glitch during the video transfer, which often succeeds on a routine retry.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51833494131",
   "date": "2026-12-25 19:16",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "All configured free Gemini and OpenRouter LLM providers returned rate limit and quota exceeded errors (HTTP 429 and 404) while attempting to find a topic.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "52401403368",
+  "date": "2026-12-28 22:56",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step encountered a temporary execution failure during the run, which can be re-triggered safely as the assets and manifests are already prepared.",
+  "action": "re-ran the factory once"
  }
 ]
