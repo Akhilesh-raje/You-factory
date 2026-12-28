@@ -1,13 +1,5 @@
 [
  {
-  "run": "51841472116",
-  "date": "2026-12-25 20:30",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated writing process failed because free AI model rate limits and daily quotas were exceeded across available providers while attempting to expand the script past the minimum word count threshold.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51838934703",
   "date": "2026-12-25 20:45",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network timeout or API glitch while uploading the long video and its associated shorts.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52410530169",
+  "date": "2026-12-28 23:54",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "All configured free-tier LLM providers (Gemini and OpenRouter) hit their rate limits and daily quotas simultaneously, causing topic generation to fail.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
