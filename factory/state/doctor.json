@@ -1,13 +1,5 @@
 [
  {
-  "run": "51807971366",
-  "date": "2026-12-25 15:50",
-  "step": "7 Archive to Google Drive (one folder per video) and prune",
-  "kind": "transient",
-  "summary": "The Google Drive archive script encountered a temporary network or API timeout while uploading the video folder, which typically succeeds upon retry.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51809845271",
   "date": "2026-12-25 16:03",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "bug",
   "summary": "The archive script is being executed from the 'factory' subdirectory, which prevents it from locating the 'out/' directory at the root. Additionally, the environment variables for Google Drive credentials appear to be missing from this workflow step.",
   "action": "couldn't produce a safe fix (bad edit target '.github/workflows/daily-factory.yml'); opened an issue"
+ },
+ {
+  "run": "52330677654",
+  "date": "2026-12-28 16:29",
+  "step": "1 Find topic",
+  "kind": "transient",
+  "summary": "The Gemini LLM suggested a topic that was flagged as a duplicate of a recent video, causing the script to drop it and exit without generating any new valid topics.",
+  "action": "re-ran the factory once"
  }
 ]
