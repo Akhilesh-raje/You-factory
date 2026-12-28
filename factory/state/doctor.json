@@ -1,13 +1,5 @@
 [
  {
-  "run": "51750887851",
-  "date": "2026-12-25 08:07",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "The daily free usage limits for all configured AI models (Google Gemini and OpenRouter) have been exhausted, preventing the system from generating new topics.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51751615237",
   "date": "2026-12-25 08:38",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or API glitch during transmission, which frequently succeeds on a retry.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52217917870",
+  "date": "2026-12-28 03:49",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The Google Drive upload or prune step experienced a temporary network timeout or API error during the archive process.",
+  "action": "re-ran the factory once"
  }
 ]
