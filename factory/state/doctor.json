@@ -795,8 +795,8 @@
   "run": "52267681457",
   "date": "2026-12-28 09:51",
   "step": "6 Upload to YouTube",
-  "kind": "needs_user",
-  "summary": "The YouTube and Google Drive upload steps both failed, which indicates that the shared Google OAuth2 refresh token has likely expired or been revoked.",
-  "action": "opened an issue for you"
+  "kind": "quota",
+  "summary": "The YouTube Data API daily quota (typically 10,000 units) has been exhausted. Each video upload costs approximately 1,600 units, and the logs show at least 8 episodes being processed today, which far exceeds the default limit.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
