@@ -1,0 +1,33 @@
+{
+ "title": "10 FEET / NO FRIDGES HERE",
+ "shortTitle": [
+  "10 FEET",
+  "NO FRIDGES HERE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1622/digging_in_permafrost.jpg",
+   "caption": "Digging in permafrost",
+   "sub": "Alaska",
+   "move": "in",
+   "narration": "Ten feet beneath the Arctic tundra, the Iñupiat carve natural deep-freeze cellars out of solid permafrost.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "700,000",
+   "label": "Years frozen",
+   "narration": "Instead of electricity, they use ground that has stayed frozen for up to seven hundred thousand years.",
+   "shots": [],
+   "bg": "images/ep20261228r1622/peat_plateau_complex.jpg"
+  }
+ ]
+}
