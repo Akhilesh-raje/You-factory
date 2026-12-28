@@ -1,13 +1,5 @@
 [
  {
-  "run": "51773272639",
-  "date": "2026-12-25 10:55",
-  "step": "1 Find topic",
-  "kind": "transient",
-  "summary": "The LLM rejected the trending topic because it matched a recent video, and the scout failed to provide an alternative topic for the news lane on this run.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51782072521",
   "date": "2026-12-25 12:16",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload script started uploading the main video and three shorts successfully, but the step failed midway or the archive script encountered a temporary connection issue. Retrying the workflow or rerun the failed job should resolve it.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52252389587",
+  "date": "2026-12-28 08:15",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "The YouTube upload failed because the OAuth refresh token for the main channel has expired or been revoked, preventing any new videos from uploading.",
+  "action": "opened an issue for you"
  }
 ]
