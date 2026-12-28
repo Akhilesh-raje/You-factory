@@ -1,0 +1,602 @@
+{
+ "title": "Why Do Sámi Herders Cut Their Reindeer's Ears?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Finland"
+   ],
+   "highlight": [
+    "Norway",
+    "Sweden",
+    "Finland"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE ARCTIC SAPMI REGION",
+   "date": "MODERN ERA",
+   "narration": "Across the vast, snowy expanse of the Arctic, thousands of reindeer roam completely free without fences or walls. I'm Maya, welcome to Polo—and the system used to prove who owns them is older than most modern borders.",
+   "shots": [
+    {
+     "cue": "snowy",
+     "type": "image",
+     "src": "images/ep20261228r1591/sapmi_lappland.jpg",
+     "caption": "Sápmi landscape near Jokkmokk",
+     "sub": "Sweden",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/corrected_sami_map_4_png.jpg",
+   "caption": "Sámi language municipalities map",
+   "sub": "Sápmi",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "This region is Sápmi, stretching across northern Norway, Sweden, Finland, and the Kola Peninsula in Russia. For the indigenous Sámi people, these lands are home to a semi-nomadic livelihood that goes back generations.",
+   "shots": [
+    {
+     "cue": "sápmi",
+     "type": "image",
+     "src": "images/ep20261228r1591/nordkappsami.jpg",
+     "caption": "Sámi settlement near Nordkapp",
+     "sub": "Norway",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIFE ON THE MOVE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/saami_family_1900.jpg",
+   "caption": "Sámi family in traditional clothing",
+   "sub": "Norway, 1900",
+   "move": "in",
+   "old": true,
+   "date": "20TH CENTURY",
+   "narration": "As of 2007, about ten percent of the Sámi population was connected to reindeer herding. Around 2,800 people worked full-time in Norway alone, depending on the animals for meat, fur, and transportation.",
+   "shots": [
+    {
+     "cue": "transportation",
+     "type": "image",
+     "src": "images/ep20261228r1591/archangel_reindeer3.jpg",
+     "caption": "Traveling by reindeer sled",
+     "sub": "Arkhangelsk",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/reindeer_herding.jpg",
+   "caption": "Sámi reindeer herder at work",
+   "sub": "Sweden",
+   "move": "out",
+   "date": "20TH CENTURY",
+   "narration": "Because the herds mix together during seasonal migrations across open country, herders needed an absolute, undeniable way to identify their own animals from a distance.",
+   "shots": [
+    {
+     "cue": "migrations",
+     "type": "image",
+     "src": "images/ep20261228r1591/1928_lyngen_troms_norway_gro.jpg",
+     "caption": "Mountain Sámi group",
+     "sub": "Troms, Norway",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GEOMETRY OF EAR NOTCHING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/sami_child.jpg",
+   "caption": "Sámi boy in Frostviken",
+   "sub": "Sweden, 1923",
+   "move": "in",
+   "fit": "contain",
+   "date": "TRADITIONAL PRACTICE",
+   "narration": "The solution wasn't a brand on the hide or a tag that could fall off. Herders developed a precise system of ear-notching, cutting specific shapes into the cartilage of the reindeer's ears.",
+   "shots": [
+    {
+     "cue": "ear-notching",
+     "type": "image",
+     "src": "images/ep20261228r1591/lapper_og_reinsdyr.jpg",
+     "caption": "Sámi man and child",
+     "sub": "Finnmark",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/roundupnunivak1964fws.jpg",
+   "caption": "Reindeer herd in a corral",
+   "sub": "Arctic",
+   "move": "out",
+   "date": "TRADITIONAL PRACTICE",
+   "narration": "Every family has its own registered ear-mark pattern, passed down through generations like a family crest. Slits, holes, and crops combine into a unique geometric signature that legally proves ownership across the Arctic.",
+   "shots": [
+    {
+     "cue": "signature",
+     "type": "image",
+     "src": "images/ep20261228r1591/sami_family_finland_1936.jpg",
+     "caption": "Sámi family with dog",
+     "sub": "Finland, 1936",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PROTECTED TRADITIONS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/sametinget_sami_parliament_o.jpg",
+   "caption": "Sami Parliament building",
+   "sub": "Kiruna, Sweden",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Today, for traditional, environmental, cultural, and political reasons, reindeer herding is legally reserved for only the Sámi in specific regions of the Nordic countries.",
+   "shots": [
+    {
+     "cue": "reserved",
+     "type": "image",
+     "src": "images/ep20261228r1591/s_mediggi_jpg.jpg",
+     "caption": "Sámediggi Parliament of Norway",
+     "sub": "Kárášjohka",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/sami_family_easter.jpg",
+   "caption": "Sámi family at spring celebration",
+   "sub": "Sápmi",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "That ancient ear cut is still your legal title deed written right on the animal. What family tradition would you want to pass down for centuries? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261228r1591/riddu_ri_u_9.jpg",
+     "caption": "Festival of natural cultures",
+     "sub": "Norway",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET LANGUAGE OF SEAFLOOR MARKS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/sj_samisk_mann_finnmark_norg.jpg",
+   "caption": "Sea Sámi man",
+   "sub": "Finnmark, 1884",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "MEDIEVAL ERA",
+   "narration": "Reindeer aren't the only thing the Sámi navigate by memory. Along the northern coasts, Sea Sámi fishermen used to find rich fishing grounds without any modern GPS instruments.",
+   "shots": [
+    {
+     "cue": "memory",
+     "type": "image",
+     "src": "images/ep20261228r1591/suorvajaure_in_stora_sjofall.jpg",
+     "caption": "Suorvajaure lake view",
+     "sub": "Sweden",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/view_from_b_rr_s.jpg",
+   "caption": "Fells surrounding Bárrás",
+   "sub": "Norway",
+   "move": "out",
+   "date": "MEDIEVAL ERA",
+   "narration": "Instead of coordinates, they named spots topographically. They lined up coastal landmarks with the jagged contours of the seafloor below to hit the exact same spot twice.",
+   "shots": [
+    {
+     "cue": "topographically",
+     "type": "image",
+     "src": "images/ep20261228r1591/yllastunturi_finland.jpg",
+     "caption": "Ylläs mountain view",
+     "sub": "Finland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/laureus_lappalaisia_nuotioll.jpg",
+   "caption": "Sámi by a campfire",
+   "sub": "Historic painting",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "MEDIEVAL ERA",
+   "narration": "This generation-old knowledge relied entirely on accurate calculations of tidal currents and seasonal fish habits. But then, immense cultural pressure changed everything about how people fished.",
+   "shots": [
+    {
+     "cue": "calculations",
+     "type": "image",
+     "src": "images/ep20261228r1591/fran_ois_auguste_biard_un_la.jpg",
+     "caption": "Laplander family scene",
+     "sub": "Historic archive",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SURVIVING THE PLAGUE IN THE NORTH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Finland"
+   ],
+   "highlight": [
+    "Norway"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NORTHERN NORWAY",
+   "era": 1400,
+   "realm": "Timurid Empire",
+   "date": "14TH CENTURY",
+   "narration": "Centuries earlier, a silent crisis hit the coast while the interior remained untouched. When bubonic plague arrived in northern Norway in December 1349, it swept through European trade routes.",
+   "shots": [
+    {
+     "cue": "coast",
+     "type": "image",
+     "src": "images/ep20261228r1591/chibini_massif_and_lake_iman.jpg",
+     "caption": "Chibini mountains view",
+     "sub": "Lake Imandra",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/sami_clothing_3_jpg.jpg",
+   "caption": "Sámi clothing in museum",
+   "sub": "Rovaniemi",
+   "move": "in",
+   "date": "14TH CENTURY",
+   "narration": "Norwegian fishermen were closely connected to those southern trade ports. Fleas carrying the disease traveled northward hidden inside wooden barrels packed with wheat, rye, and wool.",
+   "shots": [
+    {
+     "cue": "ports",
+     "type": "image",
+     "src": "images/ep20261228r1591/sami_knives_arctic_museum.jpg",
+     "caption": "Traditional Sámi knives",
+     "sub": "Arctic Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/sami_belt_and_needle_cases_j.jpg",
+   "caption": "Sámi belt and needle case",
+   "sub": "Oslo Museum",
+   "move": "out",
+   "date": "14TH CENTURY",
+   "narration": "Depending on the parish, about sixty to seventy-six percent of northern Norwegian farms were completely abandoned. Yet the interior Sámi fared far better by staying detached from those trade routes.",
+   "shots": [
+    {
+     "cue": "abandoned",
+     "type": "image",
+     "src": "images/ep20261228r1591/ljungris_july_2013.jpg",
+     "caption": "Building in Ljungris",
+     "sub": "Jämtland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/nordic_sami_people_lavvu_190.jpg",
+   "caption": "Sámi people by Lavvu tents",
+   "sub": "Sápmi",
+   "move": "in",
+   "date": "14TH CENTURY",
+   "narration": "They lived entirely on local fish and reindeer meat instead of imported wheat or rye. That clever isolation protected them when the wider world around them was collapsing.",
+   "shots": [
+    {
+     "cue": "meat",
+     "type": "image",
+     "src": "images/ep20261228r1591/sami_people_in_h_rjedalen_sw.jpg",
+     "caption": "Sámi heritage site",
+     "sub": "Härjedalen",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/sami_woman_with_white_reinde.jpg",
+   "caption": "Sámi woman with white reindeer",
+   "sub": "Sápmi",
+   "move": "out",
+   "fit": "contain",
+   "date": "14TH CENTURY",
+   "narration": "What ancient survival skill do you think is most impressive? Tell me down below in the comments. I'm Maya, and this was Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261228r1591/johan_turi_muitalus_s_miid_b.jpg",
+     "caption": "Tale of Sámi life book",
+     "sub": "1907",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ROOTS OF SÁPMI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Finland"
+   ],
+   "highlight": [
+    "Norway",
+    "Sweden",
+    "Finland"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE SAPMI HOMELAND",
+   "date": "BRONZE AGE",
+   "narration": "Long before borders split the Arctic, the ancestors of the Sámi arrived in northern Scandinavia during the Bronze Age or early Iron Age. They brought western Uralic languages that slowly spread across the region.",
+   "shots": [
+    {
+     "cue": "bronze",
+     "type": "image",
+     "src": "images/ep20261228r1591/mapping_s_mi_languages.jpg",
+     "caption": "Sámi language distribution map",
+     "sub": "Sápmi",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/syterskalet.jpg",
+   "caption": "Dalgången Syterskalet mountain pass",
+   "sub": "Norra Storfjället",
+   "move": "out",
+   "date": "BRONZE AGE",
+   "narration": "They settled right alongside ancient hunter-gatherer communities known as the Komsa culture. Archaeological findings from about ten thousand BC show humans thriving in Lapland and Finnmark since ancient times.",
+   "shots": [
+    {
+     "cue": "komsa",
+     "type": "image",
+     "src": "images/ep20261228r1591/chibini_massif_and_lake_iman.jpg",
+     "caption": "Chibini mountains and lake",
+     "sub": "Russia",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/sami_people_in_h_rjedalen_sw.jpg",
+   "caption": "Sámi heritage site",
+   "sub": "Härjedalen, Sweden",
+   "move": "in",
+   "old": true,
+   "date": "BRONZE AGE",
+   "narration": "Historians and archaeologists have spent decades debating just how far south these early Sámi communities extended. Some nineteenth-century studies claimed they stayed far north until around fifteen hundred.",
+   "shots": [
+    {
+     "cue": "communities",
+     "type": "image",
+     "src": "images/ep20261228r1591/ljungris_july_2013.jpg",
+     "caption": "Building in Ljungris",
+     "sub": "Jämtland County",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/view_from_b_rr_s.jpg",
+   "caption": "Fells surrounding Bárrás",
+   "sub": "Norway",
+   "move": "out",
+   "date": "BRONZE AGE",
+   "narration": "But recent archaeological discoveries in southern Norway and Sweden tell a different story entirely. Finds in mountainous areas like Valdres and Hallingdal point to a mixed population of Norse and Sámi living together.",
+   "shots": [
+    {
+     "cue": "hallingdal",
+     "type": "image",
+     "src": "images/ep20261228r1591/yllastunturi_finland.jpg",
+     "caption": "Ylläs fells landscape",
+     "sub": "Finland",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/corrected_sami_map_4_png.jpg",
+   "caption": "Sámi municipalities map",
+   "sub": "Northern Europe",
+   "move": "in",
+   "fit": "contain",
+   "date": "BRONZE AGE",
+   "narration": "Even in Finland, a recent study showed Sámi habitation across the entire country until at least the fourteenth century. Their unique names and words still linger proudly in southern place names today.",
+   "shots": [
+    {
+     "cue": "fourteenth",
+     "type": "image",
+     "src": "images/ep20261228r1591/sami_clothing_3_jpg.jpg",
+     "caption": "Traditional Sámi clothing",
+     "sub": "Arctic Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DRUMS AND SHAMANS OF THE NORTH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/rune_drum_s_pmi_mek.jpg",
+   "caption": "Alleged Sámi drum from Torne",
+   "sub": "Frame drum archive",
+   "move": "out",
+   "fit": "contain",
+   "date": "HISTORICAL ERA",
+   "narration": "Deep connections to the spiritual world shaped daily life across the snowy plains. Sámi shamans used sacred frame drums decorated with intricate symbols to journey into hidden realms.",
+   "shots": [
+    {
+     "cue": "shamans",
+     "type": "image",
+     "src": "images/ep20261228r1591/shaman.jpg",
+     "caption": "Copper carving of Sámi shaman",
+     "sub": "Nord-Trøndelag",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/johan_turi_muitalus_s_miid_b.jpg",
+   "caption": "Tale of Sámi life book",
+   "sub": "1907 publication",
+   "move": "in",
+   "fit": "contain",
+   "date": "HISTORICAL ERA",
+   "narration": "These sacred instruments were played with a special hammer during rituals. Every design on the drumhead held deep meaning for the community, guiding hunters and herders through harsh winters.",
+   "shots": [
+    {
+     "cue": "hammer",
+     "type": "image",
+     "src": "images/ep20261228r1591/sami_belt_and_needle_cases_j.jpg",
+     "caption": "Sámi belt and needle case",
+     "sub": "Oslo Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/agnete_johnsen_esc2016_01.jpg",
+   "caption": "Agnete Saba performing",
+   "sub": "Eurovision 2016",
+   "move": "out",
+   "date": "HISTORICAL ERA",
+   "narration": "Governments and authorities later tried hard to suppress these spiritual traditions through forced assimilation policies. Yet the rich culture survived against heavy odds, adapting and enduring through every challenge.",
+   "shots": [
+    {
+     "cue": "assimilation",
+     "type": "image",
+     "src": "images/ep20261228r1591/nilsgaup.jpg",
+     "caption": "Director Nils Gaup",
+     "sub": "Göteborg Film Festival",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/sami_national_cultural_centr.jpg",
+   "caption": "National Cultural Center",
+   "sub": "Lovozero, Russia",
+   "move": "in",
+   "date": "HISTORICAL ERA",
+   "narration": "Modern parliaments now protect and celebrate that hard-fought heritage across the Nordic countries. From reindeer ear-marks to ancient language rights, the Sámi keep their identity stronger than ever.",
+   "shots": [
+    {
+     "cue": "identity",
+     "type": "image",
+     "src": "images/ep20261228r1591/portrait_of_nils_p_xavier_ch.jpg",
+     "caption": "Portrait of Sámi pastor",
+     "sub": "Chicago, Illinois",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1591/anja_p_rson_semmering_2008.jpg",
+   "caption": "Swedish alpine skier Anja Pärson",
+   "sub": "Semmering",
+   "move": "out",
+   "fit": "contain",
+   "date": "HISTORICAL ERA",
+   "narration": "What historic tradition inspires you the most when you look at the Arctic? Drop your thoughts down in the comments. I'm Maya, and this was Polo. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261228r1591/riddu_ri_u_9.jpg",
+     "caption": "Festival of natural cultures",
+     "sub": "Norway",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  }
+ ]
+}
