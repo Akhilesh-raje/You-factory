@@ -1,13 +1,5 @@
 [
  {
-  "run": "51746902706",
-  "date": "2026-12-25 07:41",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51748695342",
   "date": "2026-12-25 07:53",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step or the subsequent Google Drive archival step experienced a temporary network glitch or API hiccup during execution, causing the process to exit with an error code.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52193781626",
+  "date": "2026-12-28 00:29",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload or Google Drive archiving script encountered a temporary network timeout or API glitch during execution. Re-running the workflow or job should successfully complete the process.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
