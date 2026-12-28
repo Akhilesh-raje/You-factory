@@ -1,13 +1,5 @@
 [
  {
-  "run": "51823658233",
-  "date": "2026-12-25 18:13",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The workflow run failed because all free AI models and OpenRouter daily request quotas were exhausted, accompanied by intermittent Wikimedia search timeouts.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51831921599",
   "date": "2026-12-25 19:03",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The automated run experienced a combination of Wikimedia Commons busy rate limits, temporary Gemini service unavailability (HTTP 503), and daily OpenRouter quota limits on free models. These issues resolved themselves upon retries or require waiting for rate limits to reset.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52365726492",
+  "date": "2026-12-28 20:42",
+  "step": "1 Find topic",
+  "kind": "quota",
+  "summary": "All configured free Gemini and OpenRouter LLM providers returned rate limit and quota exceeded errors (HTTP 429 and 404) while attempting to find a topic.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
