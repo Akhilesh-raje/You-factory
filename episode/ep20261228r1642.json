@@ -1,0 +1,763 @@
+{
+ "title": "Why Do These Villagers Live Entirely on STILTS?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/blethrow_inle3_jpg.jpg",
+   "caption": "Stilt village over water",
+   "sub": "Asia",
+   "move": "in",
+   "date": "17TH CENTURY",
+   "narration": "Picture a lake so massive it completely swallowed an entire imperial city. I'm Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "lake",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JIANGSU PROVINCE",
+     "era": 1700,
+     "realm": "Manchu Empire",
+     "date": "1700 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/txu_oclc_10552568_ni50_12.jpg",
+   "caption": "Topographic map of region",
+   "sub": "China",
+   "move": "out",
+   "date": "17TH CENTURY",
+   "narration": "This is Hongze Lake in eastern China. It reaches an area of about 3 million mu when its depth reaches 12.5 meters.",
+   "shots": [
+    {
+     "cue": "area",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HONGZE LAKE",
+     "era": 1800,
+     "realm": "Qing Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ENGINEERING THE WATER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/ming_zuling.jpg",
+   "caption": "Ming Zuling diagram",
+   "sub": "Ancient site",
+   "move": "in",
+   "old": true,
+   "date": "1680",
+   "narration": "Back in 1680, increased silting caused the lake to expand so much that it entirely consumed the city of Sizhou.",
+   "shots": [
+    {
+     "cue": "expand",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SIZHOU SUBMERGED",
+     "era": 1700,
+     "realm": "Manchu Empire",
+     "date": "1700 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/tonle_sap_stilt_houses_jpg.jpg",
+   "caption": "Stilt homes on water",
+   "sub": "Wetlands",
+   "move": "out",
+   "date": "1680",
+   "narration": "But people didn't just leave. They adapted their entire way of building to survive the changing water levels.",
+   "shots": [
+    {
+     "cue": "adapt",
+     "type": "image",
+     "src": "images/ep20261228r1642/palafitos_lago_de_maracaibo.jpg",
+     "caption": "Palafitos in lake",
+     "sub": "Water dwellings",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIVING ON STILTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/cempa_stilthouses.jpg",
+   "caption": "Traditional stilt houses",
+   "sub": "Island dwellings",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Across riparian zones and shallow lakes worldwide, stilt houses are freestanding residential buildings held elevated above water.",
+   "shots": [
+    {
+     "cue": "elevated",
+     "type": "image",
+     "src": "images/ep20261228r1642/fecske_stra_e_holzh_tte_2021.jpg",
+     "caption": "Wooden stilt structure",
+     "sub": "Piles",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/elevated_houses_on_river_in.jpg",
+   "caption": "River stilt homes",
+   "sub": "Waterfront",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Why do this? The main structure is held up like a pier by thin pillars to protect against sudden flooding and keep out ground pests.",
+   "shots": [
+    {
+     "cue": "flooding",
+     "type": "image",
+     "src": "images/ep20261228r1642/puente_en_zona_de_palafitos.jpg",
+     "caption": "Wooden bridge and stilts",
+     "sub": "Wetlands",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BOAT COMMUTE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/inle_yawnghwe.jpg",
+   "caption": "Lake town waterways",
+   "sub": "Water transport",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "When your front door opens straight onto a lake, cars don't work very well. Residents rely entirely on boats for their daily commute.",
+   "shots": [
+    {
+     "cue": "boats",
+     "type": "image",
+     "src": "images/ep20261228r1642/palafitoscastro2016.jpg",
+     "caption": "Row of stilt houses",
+     "sub": "Water edge",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/suzhounorthtemplepagoda.jpg",
+   "caption": "Traditional pagoda",
+   "sub": "Jiangsu",
+   "move": "out",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "It is a masterclass in living with water rather than trying to beat it back with concrete walls.",
+   "shots": [
+    {
+     "cue": "walls",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HONGZE LAKE REGION",
+     "era": 1800,
+     "realm": "Qing Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AN ANCIENT TRADITION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/traditional_stilt_houses_in.jpg",
+   "caption": "Traditional stilt houses",
+   "sub": "Asia",
+   "move": "in",
+   "date": "ANCIENT ROOTS",
+   "narration": "From southern China's diaojiaolou to lake villages across Asia, these architectural styles have survived for thousands of years.",
+   "shots": [
+    {
+     "cue": "thousands",
+     "type": "image",
+     "src": "images/ep20261228r1642/pfahlbaumuseum_unteruhldinge.jpg",
+     "caption": "Reconstructed pile dwellings",
+     "sub": "Museum",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/master_of_the_nets_garden_su.jpg",
+   "caption": "Traditional garden pavilion",
+   "sub": "Suzhou",
+   "move": "out",
+   "date": "ANCIENT ROOTS",
+   "narration": "I'm Maya. This was Polo—drop a comment with your favorite geography fact, and I'll see you in the next one!",
+   "shots": [
+    {
+     "cue": "fact",
+     "type": "image",
+     "src": "images/ep20261228r1642/mishing_traditional_house_ma.jpg",
+     "caption": "",
+     "sub": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRETS OF LAKE RISE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/wuxi_taihu_lake_changchun_br.jpg",
+   "caption": "Calm lake waters",
+   "sub": "China",
+   "move": "in",
+   "date": "1850S",
+   "narration": "Here is the wildest part of the story. For centuries, the water level didn't just sit still. It surged and fell with absolute fury.",
+   "shots": [
+    {
+     "cue": "fury",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "QING WATERWAYS",
+     "era": 1800,
+     "realm": "Qing Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/palafitoscastro2016.jpg",
+   "caption": "Stilt houses in rows",
+   "sub": "Architecture",
+   "move": "out",
+   "date": "1850S",
+   "narration": "During the Qing dynasty, the massive embankments burst over 140 times. Entire villages had to rebuild their stilts higher and higher.",
+   "shots": [
+    {
+     "cue": "higher",
+     "type": "image",
+     "src": "images/ep20261228r1642/puente_en_zona_de_palafitos.jpg",
+     "caption": "Wooden bridge over water",
+     "sub": "Wetlands",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/tonle_sap_stilt_houses_jpg.jpg",
+   "caption": "Raised stilt homes",
+   "sub": "Asia",
+   "move": "in",
+   "date": "1850S",
+   "narration": "Imagine watching the lake swallow your town square. Then grabbing your tools to build your next home five feet higher in the air.",
+   "shots": [
+    {
+     "cue": "air",
+     "type": "image",
+     "src": "images/ep20261228r1642/fecske_stra_e_holzh_tte_2021.jpg",
+     "caption": "Stilt house foundation",
+     "sub": "Piles",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/chengxu_temple_zhou_zhuang_j.jpg",
+   "caption": "Temple bridge in China",
+   "sub": "Tradition",
+   "move": "out",
+   "date": "1850S",
+   "narration": "Local people even made prayers and offerings to nine dragons near Zhouqiao for protection against the relentless floods.",
+   "shots": [
+    {
+     "cue": "protection",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ZHOUQIAO SHRINE",
+     "era": 1800,
+     "realm": "Qing Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIVING ON THE WATER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/txu_oclc_10552568_ni50_12.jpg",
+   "caption": "Topographic map",
+   "sub": "Surveys",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "By the 1950s, the government stepped in. They redrew county borders to unify administration of the entire lake system.",
+   "shots": [
+    {
+     "cue": "system",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JIANGSU BORDER SHIFT",
+     "era": 1945,
+     "realm": "China",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/cempa_stilthouses.jpg",
+   "caption": "Traditional stilt houses",
+   "sub": "Islands",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "Today, residents still use wooden pillars and boats as their primary transit. But how do modern concrete stilt builds compare to ancient ones?",
+   "shots": [
+    {
+     "cue": "compare",
+     "type": "image",
+     "src": "images/ep20261228r1642/mishing_traditional_house_ma.jpg",
+     "caption": "Mishing stilt house",
+     "sub": "Assam",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/pfahlbaumuseum_unteruhldinge.jpg",
+   "caption": "Prehistoric pile dwellings",
+   "sub": "Museum",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "Ancient builders used dense timber and notched logs. Modern engineers mix in reinforced concrete to battle rising climate pressures.",
+   "shots": [
+    {
+     "cue": "pressures",
+     "type": "image",
+     "src": "images/ep20261228r1642/elevated_houses_on_river_in.jpg",
+     "caption": "River stilt structures",
+     "sub": "USA",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/inle_yawnghwe.jpg",
+   "caption": "Water village canals",
+   "sub": "Burma",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "Why do millions still choose to build over water instead of moving to dry land? Because the lake provides rich fishing and fertile soil.",
+   "shots": [
+    {
+     "cue": "soil",
+     "type": "image",
+     "src": "images/ep20261228r1642/blethrow_inle3_jpg.jpg",
+     "caption": "Inle lake stilt homes",
+     "sub": "Myanmar",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/master_of_the_nets_garden_su.jpg",
+   "caption": "Traditional garden",
+   "sub": "Suzhou",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "What is the most extreme place you would ever want to build a house? Drop your answer in the comments below.",
+   "shots": [
+    {
+     "cue": "below",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HONGZE LAKE",
+     "era": 1945,
+     "realm": "China",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/suzhounorthtemplepagoda.jpg",
+   "caption": "Ancient pagoda",
+   "sub": "China",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO CHANNEL",
+     "era": 1945,
+     "realm": "China",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DROWNING OF SIZHOU",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/nanjing_ming_xiaoling_2017_1.jpg",
+   "caption": "Imperial stone structure",
+   "sub": "China",
+   "move": "in",
+   "date": "17TH CENTURY",
+   "narration": "To truly understand why people build over water here, we have to look at what happened when the imperial city vanished.",
+   "shots": [
+    {
+     "cue": "vanished",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MING DYNASTY TOMBS",
+     "era": 1700,
+     "realm": "Manchu Empire",
+     "date": "1700 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/nanjing_cbd_from_city_wall.jpg",
+   "caption": "Historical city view",
+   "sub": "Jiangsu",
+   "move": "out",
+   "date": "17TH CENTURY",
+   "narration": "In 1680, the massive silting of the Yellow River merged with the lake and swallowed Sizhou whole.",
+   "shots": [
+    {
+     "cue": "whole",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUBMERGED SIZHOU",
+     "era": 1700,
+     "realm": "Manchu Empire",
+     "date": "1700 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/xiao_dan_turtle_in_the_tower.jpg",
+   "caption": "Ancient stone tortoise",
+   "sub": "Relic",
+   "move": "in",
+   "date": "17TH CENTURY",
+   "narration": "The Ming Zuling tombs of the imperial ancestors sank deep beneath the murky waves along with the city.",
+   "shots": [
+    {
+     "cue": "waves",
+     "type": "image",
+     "src": "images/ep20261228r1642/ganjiaxiang_industrial_panor.jpg",
+     "caption": "Waterfront area",
+     "sub": "China",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/tianfei_gong_main_courtyard.jpg",
+   "caption": "Ancient courtyard",
+   "sub": "Temple",
+   "move": "out",
+   "date": "17TH CENTURY",
+   "narration": "Emperors sent officials to fix the broken dikes, but the water kept rising against every human effort.",
+   "shots": [
+    {
+     "cue": "effort",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EMBANKMENT FAILURES",
+     "era": 1800,
+     "realm": "Qing Empire",
+     "date": "1800 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/italien_molina_di_ledro_by_n.jpg",
+   "caption": "Piles over water",
+   "sub": "Dwellings",
+   "move": "in",
+   "date": "17TH CENTURY",
+   "narration": "That is when locals realized solid ground was a myth here. Stile and boat became the only way forward.",
+   "shots": [
+    {
+     "cue": "forward",
+     "type": "image",
+     "src": "images/ep20261228r1642/tiger_hill.jpg",
+     "caption": "Pagoda near water",
+     "sub": "Jiangsu",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIFE ON THE STILTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/the_humble_administrator_s_g.jpg",
+   "caption": "Water pavilion garden",
+   "sub": "Suzhou",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Today, living entirely on stilts means every single household errand requires untying a mooring rope.",
+   "shots": [
+    {
+     "cue": "rope",
+     "type": "image",
+     "src": "images/ep20261228r1642/walden_pond_massachusetts_on.jpg",
+     "caption": "Calm water shore",
+     "sub": "Pond",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/diamonds_thudufushi_beach_an.jpg",
+   "caption": "Overwater structures",
+   "sub": "Resort style",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Children row to school before they learn to ride a bicycle. Groceries arrive in wooden skiffs.",
+   "shots": [
+    {
+     "cue": "skiffs",
+     "type": "image",
+     "src": "images/ep20261228r1642/bahnarrong.jpg",
+     "caption": "Traditional high roof",
+     "sub": "Architecture",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/haus_afrika_zoo_gelsenkirche.jpg",
+   "caption": "Elevated hut",
+   "sub": "Stilts",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "This answers our question: villagers built their entire community on stilts over a shallow lake because the water claimed their land centuries ago, turning boats into their cars.",
+   "shots": [
+    {
+     "cue": "cars",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HONGZE LAKE TODAY",
+     "era": 1945,
+     "realm": "China",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/rumoh_ac_h_di_piyeung_datu.jpg",
+   "caption": "Raised wooden home",
+   "sub": "Traditional",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Would you trade your car for a wooden boat to commute every single day? Let me know in the comments below.",
+   "shots": [
+    {
+     "cue": "below",
+     "type": "image",
+     "src": "images/ep20261228r1642/35.jpg",
+     "caption": "Historical regional map",
+     "sub": "Archive",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1642/maranao_torogan_c_1908_1924.jpg",
+   "caption": "Historic architecture",
+   "sub": "Asia",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO CHANNEL",
+     "era": 1945,
+     "realm": "China",
+     "date": "1945 CE"
+    }
+   ]
+  }
+ ]
+}

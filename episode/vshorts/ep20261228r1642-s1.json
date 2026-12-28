@@ -1,0 +1,45 @@
+{
+ "title": "THE LAKE THAT / SWALLOWED A CITY",
+ "shortTitle": [
+  "THE LAKE THAT",
+  "SWALLOWED A CITY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1642/ming_zuling.jpg",
+   "caption": "Ming Zuling site",
+   "sub": "China",
+   "move": "in",
+   "old": true,
+   "narration": "Hongze Lake in China grew so massive in 1680 that it entirely swallowed the ancient city of Sizhou and imperial tombs.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "HONGZE LAKE",
+   "era": 1700,
+   "realm": "Manchu Empire",
+   "date": "1700 CE",
+   "narration": "Silting from redirected rivers quadrupled the lake's original size.",
+   "shots": [],
+   "bg": "images/ep20261228r1642/the_humble_administrator_s_g.jpg"
+  }
+ ]
+}
