@@ -1,13 +1,5 @@
 [
  {
-  "run": "51756939750",
-  "date": "2026-12-25 09:08",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "quota",
-  "summary": "The automated run failed because all available free LLM models and backup options (including Gemini and OpenRouter free-tier quotas) hit their daily rate limits during script execution.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51760410640",
   "date": "2026-12-25 09:23",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube channel has hit its daily upload limit quota, resulting in an uploadLimitExceeded error from the YouTube Data API.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "52241622551",
+  "date": "2026-12-28 06:54",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step or the subsequent Google Drive archival script encountered a temporary network glitch or timeout during execution.",
+  "action": "re-ran the factory once"
  }
 ]
