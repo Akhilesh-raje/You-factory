@@ -1,0 +1,44 @@
+{
+ "title": "BIRDS KYUN NAHI / CAPSAICIN KA RAAZ",
+ "shortTitle": [
+  "BIRDS KYUN NAHI",
+  "CAPSAICIN KA RAAZ"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1634/habanero_closeup_edit2.jpg",
+   "caption": "Pepper close up",
+   "sub": "",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Capsaicin mammals ke TRPV1 receptors ko jala deti hai, par birds par iska koi asar nahi hota.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1634/bhut_jolokia_10_days_jpg.jpg",
+   "caption": "Young plant",
+   "sub": "",
+   "move": "left",
+   "narration": "Isliye birds seeds ko khati hain aur bina destroy kiye dur-dur tak faila deti hain.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1634/purple_bhut_jolokia_ghost_pe.jpg",
+   "caption": "Purple pepper",
+   "sub": "",
+   "move": "out",
+   "narration": "Evolution ka yeh sabse shandar kissa hai.",
+   "shots": []
+  }
+ ]
+}

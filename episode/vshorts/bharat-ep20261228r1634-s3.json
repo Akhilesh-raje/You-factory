@@ -1,0 +1,44 @@
+{
+ "title": "ARMY KI CHILI / ASALI SACH",
+ "shortTitle": [
+  "ARMY KI CHILI",
+  "ASALI SACH"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1634/kareng_ghar_sivasagar_assam.jpg",
+   "caption": "Kareng Ghar",
+   "sub": "",
+   "move": "in",
+   "narration": "2009 mein DRDO ne ghost pepper se chili grenades banane ki ghoshna ki thi.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1634/map_showing_rukmininagar_hil.jpg",
+   "caption": "Fortifications",
+   "sub": "",
+   "move": "left",
+   "fit": "contain",
+   "narration": "August 2015 mein Indian Army ne cave mein chhupe terrorist ko bahar nikalne ke liye ise use kiya.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1634/capsaicin_3d_vdw.jpg",
+   "caption": "Capsaicin structure",
+   "sub": "",
+   "move": "out",
+   "narration": "Yeh sirf khana banane ke liye nahi, balki security ke liye bhi kaam aati hai.",
+   "shots": []
+  }
+ ]
+}

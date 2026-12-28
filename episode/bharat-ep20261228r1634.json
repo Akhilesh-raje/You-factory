@@ -1,0 +1,682 @@
+{
+ "title": "North East Ki Is MIRCH Se Duniya Kyun Darti Hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/bhoot_jolokia_ghost_chili_pe.jpg",
+   "caption": "Ghost pepper",
+   "sub": "North East India",
+   "move": "in",
+   "fit": "contain",
+   "date": "2007",
+   "narration": "यह मिर्ंच Tabasco sauce se lagbhag 170 guna zyaada tez hai! Main hoon Meera, aur Polo Hindi par aaj hum baat karne waale hain ek aisi mirch ki jisse dekhkar hi aankhon mein paani aa jaye... par kya aap jaante hain ki iski asali kahani kya hai?",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/red_bhut_jolokia_ghost_peppe.jpg",
+     "caption": "Red ghost pepper",
+     "sub": "Assam",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/bhut_jolokia_pc.jpg",
+   "caption": "Harvested ghost peppers",
+   "sub": "Assam",
+   "move": "out",
+   "date": "2007",
+   "narration": "2007 mein Guinness World Records ne isse duniya ki sabse hottest chili pepper mana tha. Lekin iska naam bhut jolokia kaise pada? Assamese mein 'bhut' ka matlab Bhutanese hota hai, jise galati se log 'ghost' yaani bhoot samajh baithe!",
+   "shots": [
+    {
+     "cue": "guinness",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/bjhut_jolokia.jpg",
+     "caption": "Fresh peppers",
+     "sub": "USA",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "bhut",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/bhut_jolokia_plant.jpg",
+     "caption": "Pepper plant",
+     "sub": "India",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/ao_naga_lady_in_her_traditio.jpg",
+   "caption": "Naga woman",
+   "sub": "Nagaland",
+   "move": "left",
+   "fit": "contain",
+   "date": "2007",
+   "narration": "Assam mein ise bih zôlôkia yaani poison chili bhi kaha jata hai. Manipur mein ise umorok kehte hain, aur Hindi mein Raja Mircha. Par aakhir iski yeh aag aati kahan se hai? Jawab chhipa hai iski biological structure ke andar.",
+   "shots": [
+    {
+     "cue": "poison",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/an_ao_naga_lady_in_her_tradi.jpg",
+     "caption": "Traditional attire",
+     "sub": "Nagaland",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "biological",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/capsaicin_3d_vdw.jpg",
+     "caption": "Capsaicin molecule",
+     "sub": "3D model",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SCOVILLE SCALE KA KING",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/habanero_closeup_edit2.jpg",
+   "caption": "Habanero close up",
+   "sub": "Comparison",
+   "move": "in",
+   "fit": "contain",
+   "date": "2004",
+   "narration": "Scoville scale par iski rating dekhiye. 2004 mein HPLC analysis se pata chala ki iska heat level 1,041,427 SHUs hai! Tabasco sauce sirf 2,500 se 5,000 ke beech hota hai. Sochiyega zra, yeh kitna khanaknak ho sakta hai.",
+   "shots": [
+    {
+     "cue": "tabasco",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/purple_bhut_jolokia_ghost_pe.jpg",
+     "caption": "Purple ghost pepper",
+     "sub": "Variety",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/bhutjolokia09_asit.jpg",
+   "caption": "Pot grown peppers",
+   "sub": "Research",
+   "move": "out",
+   "date": "2004",
+   "narration": "Zyaadatar mirchiyon mein capsaicin sirf seeds ke paas wali placenta mein hota hai. Lekin ghost pepper mein yeh pooray fruit ki flesh yaani pericarp ke andar vesicles mein bhara hota hai. Iska matlab har ek tukda aag hai!",
+   "shots": [
+    {
+     "cue": "capsaicin",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/bhut_jolokia_10_days_jpg.jpg",
+     "caption": "Young plant",
+     "sub": "10 days old",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/bhut_jolokia_leaf_jpg.jpg",
+   "caption": "Pepper leaf",
+   "sub": "30 days old",
+   "move": "in",
+   "date": "2004",
+   "narration": "Iska pod size 60 se 85 millimeter tak hota hai, aur skin bahut thin hoti hai. Unselected strains mein plants ki height aur fruit type alag-alag milte hain. Kuch rough fruit wale hote hain, kuch smooth.",
+   "shots": [
+    {
+     "cue": "millimeter",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/bhut_jolokia_plant_40_days_j.jpg",
+     "caption": "Plant growth",
+     "sub": "40 days old",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NATURE KA DEFENSE MECHANISM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/gurudongmar_lake_sikkim_indi.jpg",
+   "caption": "High altitude lake",
+   "sub": "Sikkim",
+   "move": "out",
+   "date": "19.6 MILLION YEARS A",
+   "narration": "Nature ne yeh tezz mirch bina kisi wajah ke nahi banayi. Capsicum genus lagbhag 19.6 million saal pehle split hua tha. Yeh capsaicin ek chemical toxin hai jo plants ko bachata hai.",
+   "shots": [
+    {
+     "cue": "toxin",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/capsaicin_3d_vdw.jpg",
+     "caption": "Capsaicin structure",
+     "sub": "Molecule",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/a_kuki_boy_in_traditional_at.jpg",
+   "caption": "Traditional attire",
+   "sub": "North East",
+   "move": "in",
+   "fit": "contain",
+   "date": "19.6 MILLION YEARS A",
+   "narration": "Mammals ke teeth seeds ko tod kar destroy kar dete hain. Lekin birds ke TRPV1 receptors capsaicin par react nahi karte! Birds aaram se mirch khaate hain aur seeds ko dur faila dete hain.",
+   "shots": [
+    {
+     "cue": "react",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/kabui_naga_dance_at_central.jpg",
+     "caption": "Cultural dance",
+     "sub": "Nagaland",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/naga_girl.jpg",
+   "caption": "Local woman",
+   "sub": "Nagaland",
+   "move": "out",
+   "fit": "contain",
+   "date": "19.6 MILLION YEARS A",
+   "narration": "Itna hi nahi, capsaicin fungal pathogens jaise Fusarium ko bhi rokti hai jo seeds ki viability khatam kar dete hain. Yeh plant ka ek zabardast survival trick hai.",
+   "shots": [
+    {
+     "cue": "fungal",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/ne_view_stongdey_zanskar_jun.jpg",
+     "caption": "Zanskar range",
+     "sub": "Geography",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KHANE SE LEKAR ARMY TAK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/karnatakadishes.jpg",
+   "caption": "Food dishes",
+   "sub": "India",
+   "move": "in",
+   "fit": "contain",
+   "date": "2015",
+   "narration": "Khaane mein iska use purana hai. North East mein pork ya fermented fish ke saath iska alag hi mazaa hai. Aur iska aroma apricots aur bubblegum jaisa fruity hota hai! Par iske uses sirf kitchen tak seemit nahi hain.",
+   "shots": [
+    {
+     "cue": "pork",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/vendor_selling_bhang_tea_in.jpg",
+     "caption": "Local market",
+     "sub": "Guwahati",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/british_india_1940_assam_bih.jpg",
+   "caption": "Historical map",
+   "sub": "Assam region",
+   "move": "out",
+   "date": "2015",
+   "narration": "North East India mein, yeh mirch hathi yaani elephants ko dur rakhne ke liye fences par lagayi jaati hai. Wild elephants iski tezz smell se dur rehte hain. Kitna unique tarika hai na?",
+   "shots": [
+    {
+     "cue": "elephants",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/100_of_topography_of_assam_1.jpg",
+     "caption": "Topography",
+     "sub": "Assam",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/kareng_ghar_sivasagar_assam.jpg",
+   "caption": "Kareng Ghar",
+   "sub": "Sivasagar Assam",
+   "move": "in",
+   "date": "2015",
+   "narration": "Aur baat sirf janwaron ki nahi hai. 2009 mein DRDO ne announced kiya ki isse non-lethal chili grenades banaye jayenge. August 2015 mein Indian Army ne cave mein chhupe terrorist ko bahar nikalne ke liye inhi grenades ka successfully use kiya tha!",
+   "shots": [
+    {
+     "cue": "drdo",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/map_showing_rukmininagar_hil.jpg",
+     "caption": "Hill fortifications",
+     "sub": "Assam",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SCIENCE AUR MEDICINE KA SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/nothing_becomes_old_fashione.jpg",
+   "caption": "Capsaicin",
+   "move": "in",
+   "sub": "Receptor interaction",
+   "date": "2009",
+   "narration": "Human body mein capsaicin kaise kaam karti hai? Yeh hamare TRPV1 nerve receptors se bind hoti hai, jo heat aur pain detect karte hain. Isliye dimaag ko lagta hai ki skin jal rahi hai.",
+   "shots": [
+    {
+     "cue": "receptors",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/habanero_closeup_edit2.jpg",
+     "caption": "Pepper close up",
+     "sub": "Detail",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/bhut_jolokia_pc.jpg",
+   "caption": "Ghost peppers",
+   "sub": "Display",
+   "move": "in",
+   "date": "2009",
+   "narration": "Is mechanism ko samajhne ke liye 2021 ka Nobel Prize bhi diya gaya tha. Aur medicine mein, Qutenza naam ka capsaicin patch post-herpetic neuralgia aur nerve pain ke ilaaj ke liye approved hai.",
+   "shots": [
+    {
+     "cue": "nobel",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/red_bhut_jolokia_ghost_peppe.jpg",
+     "caption": "Red pepper",
+     "sub": "Close up",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/bhoot_jolokia_ghost_chili_pe.jpg",
+   "caption": "Ghost chilli",
+   "sub": "Final view",
+   "move": "out",
+   "fit": "contain",
+   "date": "2009",
+   "narration": "Toh yeh thi bhut jolokia ki asli kahani—ek simple plant se lekar ek powerful biological weapon aur medicine tak ka safar. Kya aapne kabhi yeh mirch khayi hai? Mujhe comments mein zaroor batayiyega. Main hoon Meera, yeh tha Polo Hindi - subscribe kariye rozana ek nayi kahani ke liye, aur milte hain agle map par!",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/bjhut_jolokia.jpg",
+     "caption": "Harvested pods",
+     "sub": "End",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MIRCH KI CHEMISTRY AUR ASAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/146_of_the_student_s_geograp.jpg",
+   "caption": "Molecular structure",
+   "move": "in",
+   "sub": "1816 discovery",
+   "date": "1816",
+   "narration": "Lekin yeh chemical compounds asal mein body par kaam kaise karte hain? 1816 mein Christian Friedrich Bucholz ne pehli baar isse impure form mein extract kiya tha. Tab kisi ko nahi pata tha ki yeh body mein kya tahalika machayega.",
+   "shots": [
+    {
+     "cue": "chemical",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/easter_bengal_and_assam_with.jpg",
+     "caption": "Chili pepper",
+     "move": "in",
+     "sub": "Extract source"
+    },
+    {
+     "cue": "extract",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/purple_bhut_jolokia_ghost_pe.jpg",
+     "caption": "Purple pepper",
+     "sub": "Laboratory sample",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/bhut_jolokia_10_days_jpg.jpg",
+   "caption": "Germinating plant",
+   "sub": "Growth phase",
+   "move": "right",
+   "date": "1816",
+   "narration": "German pharmacologist Rudolf Buchheim ne 1873 mein bataya ki yeh 'capsicol' mucosa ke contact mein aate hi aag laga deta hai aur acid badhata hai. Jism mein enter hote hi yeh receptors ko confuse kar deta hai.",
+   "shots": [
+    {
+     "cue": "rudolf",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/bhut_jolokia_leaf_jpg.jpg",
+     "caption": "Young leaf",
+     "sub": "Lab study",
+     "move": "in"
+    },
+    {
+     "cue": "mucosa",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/bhut_jolokia_plant_40_days_j.jpg",
+     "caption": "Plant tracking",
+     "sub": "Growth metrics",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/bhutjolokia09_asit.jpg",
+   "caption": "Planted pots",
+   "sub": "Research collection",
+   "move": "out",
+   "date": "1816",
+   "narration": "Iske capsaicinoids mein sabse bada hissa capsaicin ka hota hai, jo lagbhag 69 percent hai. Dihydrocapsaicin iska 22 percent hota hai. Yeh dono duniya ke sabse pungent compounds maane jaate hain jo aag ugalte hain.",
+   "shots": [
+    {
+     "cue": "percent",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/the_universal_geography_the.jpg",
+     "caption": "Red pod",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Compound analysis"
+    },
+    {
+     "cue": "pungent",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/geographic_distribution_of_b.jpg",
+     "caption": "Fresh pods",
+     "move": "in",
+     "sub": "Scoville testing"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DUNIYA KE DUSRE SUPERHOTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/map_of_the_tea_countries_of.jpg",
+   "caption": "Harvested pods",
+   "move": "in",
+   "sub": "Global records",
+   "date": "2023",
+   "narration": "Ek waqt tha jab ghost pepper duniya ka king tha. Lekin 2011 mein Trinidad Scorpion Butch T ne ise pichhe chhod diya. Fir 2013 mein Carolina Reaper aayi, aur 2023 mein Pepper X ne saare record tod diye!",
+   "shots": [
+    {
+     "cue": "trinidad",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/bhut_jolokia_plant.jpg",
+     "caption": "Grown plant",
+     "sub": "Comparison",
+     "move": "out"
+    },
+    {
+     "cue": "reaper",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/x.jpg",
+     "caption": "Ghost pepper",
+     "move": "in",
+     "sub": "World stage"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/ao_naga_lady_in_her_traditio.jpg",
+   "caption": "Traditional skirt",
+   "sub": "Nagaland culture",
+   "move": "in",
+   "fit": "contain",
+   "date": "2023",
+   "narration": "Par race chahe kitni bhi aage nikal jaye, ghost pepper ka North East ki culture aur survival mein jo role hai, woh koi aur replace nahi kar sakta. Yeh sirf ek mirch nahi, ek pura ecosystem hai.",
+   "shots": [
+    {
+     "cue": "culture",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/an_ao_naga_lady_in_her_tradi.jpg",
+     "caption": "Nagaland woman",
+     "sub": "Heritage",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/kareng_ghar_sivasagar_assam.jpg",
+   "caption": "Kareng Ghar",
+   "sub": "Assam heritage",
+   "move": "out",
+   "date": "2023",
+   "narration": "Toh kya aapne kabhi socha tha ki ek choti si mirch hathi bhagane se lekar army ke grenades tak mein kaam aa sakti hai? Humein comments mein zaroor batayiyega ki aapko yeh kahani kaisi lagi. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/vendor_selling_bhang_tea_in.jpg",
+     "caption": "Local market",
+     "sub": "Guwahati",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MIRCH KI KHETI AUR ANOKHE HAADSE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/1946_national_geographic_map.jpg",
+   "caption": "Germination stage",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Research setup",
+   "date": "TODAY",
+   "narration": "Kya aapne kabhi socha hai ki itni tezz mirch ko ugana kitna mushkil hota hai? Iske beejon ko germinate hone mein lagbhag 7 se 12 din lagte hain, aur iske liye taapman 32 se 38 degree Celsius tak chahiye hota hai!",
+   "shots": [
+    {
+     "cue": "iske",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/principal_tea_growing_tracks.jpg",
+     "caption": "Leaf growth",
+     "move": "in",
+     "sub": "30 days"
+    },
+    {
+     "cue": "celsius",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/fields_hazy_mountains_marlim.jpg",
+     "caption": "Plant tracking",
+     "move": "in",
+     "sub": "40 days"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/james_rennell_1776_northern.jpg",
+   "caption": "Molecular warning",
+   "move": "in",
+   "sub": "Safety standards",
+   "date": "TODAY",
+   "narration": "Lekin kheti karte waqt kitni saavdhani baratni padti hai? Capsaicin itna strong irritant hai ki iske liye proper protective goggles aur hazardous material handling ki zaroorat padti hai warna skin aur aankhon mein aag lag sakti hai.",
+   "shots": [
+    {
+     "cue": "goggles",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/map_of_lord_wavell_s_propose.jpg",
+     "caption": "Red pod",
+     "move": "in",
+     "sub": "Handling"
+    },
+    {
+     "cue": "warna",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/a_woman_picking_leaves_in_a.jpg",
+     "caption": "Chili texture",
+     "move": "in",
+     "sub": "Detail"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/pratapgarh_kingdom_map_ar.jpg",
+   "caption": "Harvested ghost peppers",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Poison control data",
+   "date": "TODAY",
+   "narration": "Agar galti se koi ise zyaada kha le, toh poison centers tak mein mamle pahunch jaate hain. Ulte, ulti, aur pet dard ke alawa skin par jalan aur aankhon mein intense tearing ho sakti hai. Par iska ilaj kya hai?",
+   "shots": [
+    {
+     "cue": "tearing",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/pratapgarh_kingdom_map_syl.jpg",
+     "caption": "Dried pods",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Effects"
+    },
+    {
+     "cue": "ilaj",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/karnatakadishes.jpg",
+     "caption": "Purple variety",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Relief"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AAG BUJHANE KE ASLI TARIKE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/gurudongmar_lake_sikkim_indi.jpg",
+   "caption": "Water source",
+   "sub": "Experiment",
+   "move": "left",
+   "date": "EXPERIMENT",
+   "narration": "Paani se mirch ki aag kabhi nahi bujhti! Kyunki capsaicin pani mein ghulta nahi hai. Agar aapne mirch khane ke baad paani piya, toh jalan aur badh jayegi. Phir kya karein?",
+   "shots": [
+    {
+     "cue": "ghulta",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/ne_view_stongdey_zanskar_jun.jpg",
+     "caption": "Zanskar range",
+     "sub": "Context",
+     "move": "out"
+    },
+    {
+     "cue": "piya",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/fields_hazy_mountains_marlim.jpg",
+     "caption": "Mountain view",
+     "sub": "Landscape",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/nothing_becomes_old_fashione.jpg",
+   "caption": "Local vendor",
+   "move": "out",
+   "sub": "Guwahati",
+   "date": "EXPERIMENT",
+   "narration": "Iska asli ilaaj hai thanda doodh! Doodh ke andar caseins hote hain jo capsaicin ke saath milkar emulsion bana lete hain, aur doodh ka paani surfactant ki tarah kaam karta hai. Alcohol bhi isse saaf karne mein madad karta hai.",
+   "shots": [
+    {
+     "cue": "doodh",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/x.jpg",
+     "caption": "Tea culture",
+     "sub": "Assam",
+     "move": "left"
+    },
+    {
+     "cue": "emulsion",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/kabui_naga_dance_at_central.jpg",
+     "caption": "Food dishes",
+     "move": "out",
+     "sub": "South India"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1634/naga_girl.jpg",
+   "caption": "Kareng Ghar",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Assam legacy",
+   "date": "EXPERIMENT",
+   "narration": "Toh yeh thi bhut jolokia ki poori sachai—khet se lekar lab tak, aur khaanpan se lekar defense weapons tak! Kya aapne kabhi yeh challenge liya hai? Humein comments mein zaroor batayiyega. Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "challenge",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1634/a_kuki_boy_in_traditional_at.jpg",
+     "caption": "Ghost pepper",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Final view"
+    }
+   ]
+  }
+ ]
+}
