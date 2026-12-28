@@ -1,13 +1,5 @@
 [
  {
-  "run": "51809845271",
-  "date": "2026-12-25 16:03",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The Wikimedia Commons search API temporarily failed due to high load (CirrusSearch too busy), resulting in insufficient free-license photo candidates for the selected topic and causing the research step to abort.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51809895018",
   "date": "2026-12-25 16:06",
   "step": "7 Archive to Google Drive (one folder per video) and prune",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The Gemini LLM suggested a topic that was flagged as a duplicate of a recent video, causing the script to drop it and exit without generating any new valid topics.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52337083607",
+  "date": "2026-12-28 17:10",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "quota",
+  "summary": "The workflow failed because the free daily rate limit was exceeded on all configured Gemini and OpenRouter free LLM providers, resulting in API errors.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
