@@ -1,13 +1,5 @@
 [
  {
-  "run": "51811768785",
-  "date": "2026-12-25 17:42",
-  "step": "1 Find topic",
-  "kind": "transient",
-  "summary": "The Gemini topic finder scout returned 0 trending Wikipedia signals and the LLM deemed the generated topic a duplicate of a recent video, causing find_topic.py to fail without providing new topics.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51825302260",
   "date": "2026-12-25 18:10",
   "step": "7 Archive to Google Drive (one folder per video) and prune",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The Google Drive upload and archiving step encountered a temporary network or API glitch during execution. Re-running the workflow or job should successfully complete the archive and prune step.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52352434446",
+  "date": "2026-12-28 18:09",
+  "step": "7 Archive to Google Drive (one folder per video) and prune",
+  "kind": "transient",
+  "summary": "The Google Drive archiving and pruning step experienced a temporary network timeout or connection reset while attempting to upload assets for episode bharat-ep20261228r1600.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
