@@ -1,0 +1,730 @@
+{
+ "title": "Why Did an African GIRAFFE End Up in the Forbidden City?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/tribute_giraffe_with_attenda.jpg",
+   "caption": "The Giraffe arrives in China",
+   "sub": "1414, Ming Court",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "1414",
+   "narration": "Ming troops successfully overran Yunnan during the fall of 1382, toppling the local Mongol ruler, Basalawarmi, the Prince of Liang. It stood nearly six meters tall with a neck like a dragon and skin like a sunset. Polo here. I'm Maya, and this story of a 'living god' on a wooden boat honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "basalawarmi",
+     "type": "map",
+     "focus": [
+      "China"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MING EMPIRE"
+    },
+    {
+     "cue": "dragon",
+     "type": "image",
+     "src": "images/ep20261228r1610/giraffacamelopardalistippels.jpg",
+     "caption": "A giraffe in the wild",
+     "sub": "East Africa",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/2018.jpg",
+   "caption": "Zheng He's return",
+   "sub": "Modern illustration",
+   "move": "right",
+   "date": "1414",
+   "narration": "The Emperor, Zhu Di, didn't see a giraffe. He saw a Qilin. In Chinese mythology, the Qilin is a magical beast that only appears when a ruler is perfectly just. Its arrival was proof that the Emperor had the 'Mandate of Heaven.' But there was one problem.",
+   "shots": [
+    {
+     "cue": "qilin",
+     "type": "image",
+     "src": "images/ep20261228r1610/giraffe_ithala_kzn_south_afr.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "problem",
+     "type": "map",
+     "focus": [
+      "China",
+      "Kenya"
+     ],
+     "highlight": [
+      "China",
+      "Kenya"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE 8,000 KM GAP"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kenya",
+    "China"
+   ],
+   "highlight": [
+    "Kenya",
+    "China"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE VOYAGE ROUTE",
+   "date": "1414",
+   "narration": "Giraffes don't live in China. This one had come from Malindi, a port city in modern-day Kenya. The text does not mention an exact distance of 8,000 kilometers away. To get there, it had to survive months on the open ocean. And the man who brought it back had a story even more unbelievable than the animal itself.",
+   "shots": [
+    {
+     "cue": "kenya",
+     "type": "image",
+     "src": "images/ep20261228r1610/malindi.jpg",
+     "caption": "The coast of Malindi",
+     "sub": "Kenya",
+     "move": "right"
+    },
+    {
+     "cue": "man",
+     "type": "image",
+     "src": "images/ep20261228r1610/admiral_zhenghe.jpg",
+     "caption": "Admiral Zheng He",
+     "sub": "Quanzhou Maritime Museum",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE CAPTURED BOY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "YUNNAN PROVINCE",
+   "date": "1381",
+   "narration": "The man was Zheng He. He wasn't born a noble admiral. He was born Ma He, a Muslim boy in the mountains of Yunnan. After being seized by Ming soldiers in Yunnan in 1381, a young Zheng He was castrated between ten and fourteen years of age. His father died in the fighting, and the young boy was taken prisoner.",
+   "shots": [
+    {
+     "cue": "muslim",
+     "type": "image",
+     "src": "images/ep20261228r1610/kunyang_zheng_he_park_p13505.jpg",
+     "caption": "Zheng He's birthplace",
+     "sub": "Kunyang, China",
+     "move": "out"
+    },
+    {
+     "cue": "prisoner",
+     "type": "image",
+     "src": "images/ep20261228r1610/framauro1420ship.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/zheng_he_gallery_in_malacca.jpg",
+   "caption": "Zheng He's early life",
+   "sub": "Malacca Museum",
+   "move": "in",
+   "date": "1381",
+   "narration": "The soldiers didn't just capture him. They castrated him. It was a brutal practice to create eunuch servants for the imperial court. He was sent to serve a prince named Zhu Di. Most people would have been broken by this, but Ma He was different. He was smart, and he was tall—about seven chi, or over two meters.",
+   "shots": [
+    {
+     "cue": "eunuch",
+     "type": "image",
+     "src": "images/ep20261228r1610/giraffa_camelopardalis_angol.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "meters",
+     "type": "info",
+     "kind": "compare",
+     "title": "Zheng He's Height",
+     "items": [
+      {
+       "label": "Average Man",
+       "value": "1.6m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Zheng He",
+       "value": "2.0m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/2018.jpg",
+   "caption": "Zheng He and the Prince",
+   "sub": "Ming Dynasty context",
+   "move": "right",
+   "date": "1381",
+   "narration": "He fought alongside the prince in bloody border wars. He became a master of strategy. When the prince eventually overthrew the emperor to take the throne for himself, he didn't forget the man who helped him. He gave him a new name—Zheng He—and a mission that would change the world. But first, he needed a fleet.",
+   "shots": [
+    {
+     "cue": "throne",
+     "type": "image",
+     "src": "images/ep20261228r1610/pillar_of_vasco_da_gama.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "fleet",
+     "type": "image",
+     "src": "images/ep20261228r1610/framauro1420ship.jpg",
+     "caption": "A Ming Treasure Ship",
+     "sub": "15th Century",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FLOATING CITIES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "The Treasure Fleet",
+   "sub": "Number of Ships",
+   "items": [
+    {
+     "label": "Columbus (1492)",
+     "value": 3.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Zheng He (1405)",
+     "value": 317.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1405",
+   "narration": "The Emperor wanted to show the world that China was the center of the universe. He ordered the construction of the 'Treasure Fleet.' This wasn't just a few boats. It was about 317 ships carrying nearly 28,000 men. Imagine a city of wood and silk moving across the water.",
+   "shots": [
+    {
+     "cue": "317",
+     "type": "image",
+     "src": "images/ep20261228r1610/malindi_town_view.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "28,000",
+     "type": "image",
+     "src": "images/ep20261228r1610/zheng_he_s_tomb_nanjing.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/voyages_of_zheng_he.jpg",
+   "caption": "The Seven Voyages",
+   "sub": "1405 - 1433",
+   "move": "left",
+   "old": true,
+   "date": "1405",
+   "narration": "The biggest vessels in the fleet were actually double the length of any other wooden craft found in historical records. They had nine masts and four decks. They carried doctors, linguists, and even specialized ships just to carry fresh water. Zheng He wasn't just exploring; he was imposing imperial control over the Indian Ocean. But as they sailed further west, they found something they never expected.",
+   "shots": [
+    {
+     "cue": "masts",
+     "type": "image",
+     "src": "images/ep20261228r1610/cakra_donya_jpg.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "expected",
+     "type": "image",
+     "src": "images/ep20261228r1610/gall_trilingual_inscription.jpg",
+     "caption": "The Cakra Donya Bell",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Gift from Zheng He"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE AFRICAN SULTAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kenya",
+    "Tanzania",
+    "Somalia"
+   ],
+   "highlight": [
+    "Kenya"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SWAHILI COAST",
+   "date": "1414",
+   "narration": "By the fourth voyage, the fleet reached the Swahili coast of Africa. In the port of Malindi, the local Sultan saw these giant ships appearing on the horizon. He was a smart diplomat. He knew that making an ally of the Ming Emperor would give him a massive advantage in trade and protection.",
+   "shots": [
+    {
+     "cue": "malindi",
+     "type": "image",
+     "src": "images/ep20261228r1610/malindi_town_view.jpg",
+     "caption": "Malindi, Kenya",
+     "sub": "Modern view",
+     "move": "left"
+    },
+    {
+     "cue": "diplomat",
+     "type": "image",
+     "src": "images/ep20261228r1610/vasco_da_gama_e_o_rei_de_mel.jpg",
+     "caption": "Meeting the King of Malindi",
+     "sub": "Depiction of later contact",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/giraffa_camelopardalis_retic.jpg",
+   "caption": "The Somali Giraffe",
+   "sub": "Native to the region",
+   "move": "right",
+   "fit": "contain",
+   "date": "1414",
+   "narration": "He offered gifts: ivory, gold, and zebras. But then, he presented the ultimate prize—a live giraffe. To the Sultan, it was a local animal. To Zheng He, it was a political miracle. He knew exactly how the Emperor would react to a 'Qilin.' But now, they had to get a five-meter-tall animal across the ocean without it dying.",
+   "shots": [
+    {
+     "cue": "zebras",
+     "type": "image",
+     "src": "images/ep20261228r1610/angolan_giraffe_giraffa_came.jpg",
+     "caption": "African wildlife",
+     "sub": "Chobe National Park",
+     "move": "in"
+    },
+    {
+     "cue": "miracle",
+     "type": "image",
+     "src": "images/ep20261228r1610/robinson_island_kenya.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE IMPOSSIBLE VOYAGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/sun_rise_malindi.jpg",
+   "caption": "Ming Ship Design",
+   "move": "in",
+   "sub": "1420 Map Detail",
+   "date": "15TH CENTURY",
+   "narration": "How do you keep a giraffe alive on a wooden ship for three months? You need a massive amount of fresh leaves and even more fresh water. The ship's deck had to be modified so the giraffe's head wouldn't hit the beams. One bad storm could have ended the mission. Honestly? It's a miracle they made it.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261228r1610/colours_of_the_sea.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "miracle",
+     "type": "image",
+     "src": "images/ep20261228r1610/sun_rise_malindi.jpg",
+     "caption": "Sunrise over the Indian Ocean",
+     "sub": "Kenya",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/tribute_giraffe_with_attenda.jpg",
+   "caption": "The Giraffe in China",
+   "sub": "1414 Painting",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "15TH CENTURY",
+   "narration": "When the fleet finally returned to China, the impact was massive. The Emperor himself came out to meet the giraffe. It wasn't just about the animal; it was about what the animal represented. If a Qilin had come from the ends of the earth to pay tribute, then Zhu Di was the rightful ruler of the world. But the glory didn't last.",
+   "shots": [
+    {
+     "cue": "tribute",
+     "type": "image",
+     "src": "images/ep20261228r1610/giraffe_giraffa_camelopardal.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "last",
+     "type": "image",
+     "src": "images/ep20261228r1610/zheng_he_s_tomb_nanjing.jpg",
+     "caption": "Zheng He's Tomb",
+     "sub": "Nanjing, China",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE END OF THE WORLD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/2016_malakka_stadhuys_09.jpg",
+   "caption": "Legacy of Zheng He",
+   "sub": "Malaysia",
+   "move": "in",
+   "fit": "contain",
+   "date": "1433",
+   "narration": "Soon after Zheng He's seventh voyage, the political winds in China shifted. The Confucian scholars hated the expeditions. They thought they were a waste of money and violated ancient rules. When the Emperor died, the new administration ordered the fleet to be dismantled. They even tried to burn the records of Zheng He's travels.",
+   "shots": [
+    {
+     "cue": "scholars",
+     "type": "image",
+     "src": "images/ep20261228r1610/giraffa_camelopardalis_camel.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "burn",
+     "type": "image",
+     "src": "images/ep20261228r1610/gall_trilingual_inscription.jpg",
+     "caption": "The Trilingual Inscription",
+     "sub": "Evidence of the voyages",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/giraffa_camelopardis_distrib.jpg",
+   "caption": "The Tomb of the Admiral",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Nanjing",
+   "date": "1433",
+   "narration": "China turned inward and stayed that way for centuries. The giraffe was forgotten, and the great ships rotted away. Today, all that remains are a few stone inscriptions and the legend of the boy from Yunnan who became a giant of the sea. What do you think—would the world be different if China had kept exploring?",
+   "shots": [
+    {
+     "cue": "stone",
+     "type": "image",
+     "src": "images/ep20261228r1610/giraffe_oxpeckers_lupande_za.jpg",
+     "caption": "Galle Inscription",
+     "move": "in",
+     "sub": "Sri Lanka"
+    },
+    {
+     "cue": "exploring",
+     "type": "map",
+     "focus": [
+      "China",
+      "India",
+      "Kenya"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE MING LEGACY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/admiral_zhenghe.jpg",
+   "caption": "Zheng He",
+   "sub": "The Great Navigator",
+   "move": "out",
+   "fit": "contain",
+   "date": "1433",
+   "narration": "I'm Maya, and this was Polo. Let me know in the comments if you think the Qilin was the best diplomatic gift ever. Subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/ep20261228r1610/admiralty_chart_no_667_port.jpg",
+     "caption": "The Malindi Giraffe",
+     "move": "in",
+     "fit": "contain",
+     "sub": "1414"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FLOATING ZOO",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/giraffe_oxpeckers_lupande_za.jpg",
+   "caption": "African wildlife",
+   "sub": "Swahili Coast",
+   "move": "in",
+   "date": "1414",
+   "narration": "Let’s look closer at the ship that carried this 'god.' It wasn't just one giraffe. Zheng He’s fleet brought back ostriches, zebras, and camels from the Swahili coast. To keep them alive, the ships became floating ecosystems. They had to carry enough fodder to feed a small forest for months at sea.",
+   "shots": [
+    {
+     "cue": "ostriches",
+     "type": "map",
+     "focus": [
+      "Kenya",
+      "Somalia",
+      "Tanzania"
+     ],
+     "highlight": [
+      "Kenya"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE SOURCE"
+    },
+    {
+     "cue": "forest",
+     "type": "image",
+     "src": "images/ep20261228r1610/giraffe_koure_niger_2006.jpg",
+     "caption": "Giraffe in the bush",
+     "sub": "Feeding habits",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/rothschild_s_giraffe_giraffa.jpg",
+   "caption": "A five-meter giant",
+   "sub": "Physical scale",
+   "move": "right",
+   "fit": "contain",
+   "date": "1414",
+   "narration": "The giraffe was the biggest challenge. Its neck stood about five meters high, meaning the sailors had to remove the deck beams above its enclosure. They essentially built a custom, open-topped stable in the middle of a massive wooden ship. Imagine navigating a storm with a five-meter animal swaying in the hold.",
+   "shots": [
+    {
+     "cue": "beams",
+     "type": "image",
+     "src": "images/ep20261228r1610/melinda_in_melinda_chart_187.jpg",
+     "caption": "Treasure Ship design",
+     "move": "in",
+     "fit": "contain",
+     "sub": "15th Century"
+    },
+    {
+     "cue": "storm",
+     "type": "image",
+     "src": "images/ep20261228r1610/colours_of_the_sea.jpg",
+     "caption": "The Indian Ocean",
+     "sub": "The trade route",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/admiralty_chart_no_667_port.jpg",
+   "caption": "Chart of Malindi",
+   "sub": "Coastal navigation",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "1414",
+   "narration": "The text does not mention specialized water ships or how much a single giraffe can drink a day. The text does not mention the fleet's water consumption or a zoo on board. They used huge wooden vats to store fresh water, which were refilled at every port along the well-mapped Indian Ocean trade route.",
+   "shots": [
+    {
+     "cue": "fleet's",
+     "type": "image",
+     "src": "images/ep20261228r1610/giraffe_standing.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "route",
+     "type": "map",
+     "focus": [
+      "India",
+      "Kenya",
+      "China"
+     ],
+     "highlight": [
+      "India",
+      "Kenya",
+      "China"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE WATER ROUTE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE QILIN'S SHADOW",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/giraffe_cave_art.jpg",
+   "caption": "The Qilin in Court",
+   "move": "in",
+   "sub": "1414 Illustration",
+   "date": "1433",
+   "narration": "But why go through all this trouble for a long-necked animal? The answer lies in political power. The Emperor used the 'Qilin' as proof of his divine right to rule. It was a propaganda tool. If nature itself sent a magical beast to his court, how could anyone question his throne?",
+   "shots": [
+    {
+     "cue": "power",
+     "type": "image",
+     "src": "images/ep20261228r1610/lioness_with_giraffe_kill_ja.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "throne",
+     "type": "image",
+     "src": "images/ep20261228r1610/giraffidcomparison.jpg",
+     "caption": "Grand Director Zheng He",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Imperial Advisor"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1610/giraffe_ithala_kzn_south_afr.jpg",
+   "caption": "The end of the era",
+   "sub": "Political shift",
+   "move": "in",
+   "date": "1433",
+   "narration": "The giraffe actually protected Zheng He for years. As long as the 'Qilin' lived in the palace, the Admiral’s expensive voyages were seen as a religious success. But when the animal eventually died, that protection vanished. The Confucian scholars, who saw the voyages as a waste of silver, pounced on the opportunity.",
+   "shots": [
+    {
+     "cue": "silver",
+     "type": "info",
+     "kind": "bars",
+     "title": "Voyage Costs",
+     "sub": "Silver Taels",
+     "items": [
+      {
+       "label": "Fleet Cost",
+       "value": 100.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Local Budget",
+       "value": 20.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "opportunity",
+     "type": "image",
+     "src": "images/ep20261228r1610/zoo_de_vincennes_paris_franc.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China",
+    "Kenya"
+   ],
+   "highlight": [
+    "China",
+    "Kenya"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE GLOBAL REACH",
+   "date": "1433",
+   "narration": "So, why did a giraffe change history? It was the peak of Chinese global reach. For a brief moment, the world was connected from Beijing to Malindi. I'm Polo. If you could bring back one thing from the other side of the world to impress a king, what would it be? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "beijing",
+     "type": "image",
+     "src": "images/ep20261228r1610/voyages_of_zheng_he.jpg",
+     "caption": "The Seven Voyages",
+     "sub": "1405-1433",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "king",
+     "type": "image",
+     "src": "images/ep20261228r1610/south_african_giraffe_giraff.jpg",
+     "caption": "Zheng He's Legacy",
+     "move": "in",
+     "sub": "Nanjing"
+    }
+   ]
+  }
+ ]
+}

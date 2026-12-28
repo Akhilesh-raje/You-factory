@@ -1,0 +1,41 @@
+{
+ "title": "FROM SLAVE / TO ADMIRAL",
+ "shortTitle": [
+  "FROM SLAVE",
+  "TO ADMIRAL"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "narration": "Zheng He was captured by the Ming armies, castrated between the ages of 10 and 14, and placed in the service of the Prince of Yan. But he didn't stay a servant.",
+   "type": "photo",
+   "src": "images/ep20261228r1610/giraffe_giraffa_camelopardal.jpg",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1610/admiral_zhenghe.jpg",
+   "caption": "The Admiral",
+   "sub": "",
+   "move": "left",
+   "fit": "contain",
+   "narration": "He grew to be two meters tall, became a master general, and eventually commanded the world's largest navy.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1610/kunyang_zheng_he_park_p13505.jpg",
+   "caption": "Zheng He Park",
+   "sub": "",
+   "move": "out",
+   "narration": "Discover the man behind the myth on Polo.",
+   "shots": []
+  }
+ ]
+}
