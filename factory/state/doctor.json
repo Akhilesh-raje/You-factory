@@ -793,10 +793,10 @@
  },
  {
   "run": "52252389587",
-  "date": "2026-12-28 08:15",
+  "date": "2026-12-28 08:17",
   "step": "6 Upload to YouTube",
   "kind": "needs_user",
-  "summary": "The YouTube upload failed because the OAuth refresh token for the main channel has expired or been revoked, preventing any new videos from uploading.",
+  "summary": "Both the YouTube upload and Google Drive archive scripts failed simultaneously, which typically indicates that the shared Google OAuth2 refresh token has expired or been revoked.",
   "action": "opened an issue for you"
  }
 ]
