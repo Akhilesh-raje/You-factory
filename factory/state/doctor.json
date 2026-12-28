@@ -1,13 +1,5 @@
 [
  {
-  "run": "51762351382",
-  "date": "2026-12-25 10:02",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "Gemini experienced temporary service overload (HTTP 503) and generated malformed JSON responses across retry attempts. Because the primary AI model had intermittent server issues, the script exhausted its attempts.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51773272639",
   "date": "2026-12-25 10:55",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "transient",
   "summary": "The YouTube upload step failed during the run, likely due to a temporary network timeout or API glitch during the upload process.",
+  "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52243408752",
+  "date": "2026-12-28 07:19",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload script started uploading the main video and three shorts successfully, but the step failed midway or the archive script encountered a temporary connection issue. Retrying the workflow or rerun the failed job should resolve it.",
   "action": "already a retry - waiting for the next scheduled run"
  }
 ]
