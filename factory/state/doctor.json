@@ -1,13 +1,5 @@
 [
  {
-  "run": "51825302260",
-  "date": "2026-12-25 18:10",
-  "step": "7 Archive to Google Drive (one folder per video) and prune",
-  "kind": "needs_user",
-  "summary": "The Google Drive archive step failed because authentication credentials (like a service account token or refresh token) are missing, expired, or lack permission.",
-  "action": "opened an issue for you"
- },
- {
   "run": "51823658233",
   "date": "2026-12-25 18:13",
   "step": "2 Research, write, fact-check, quality gate",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The Google Drive archiving and pruning step experienced a temporary network timeout or connection reset while attempting to upload assets for episode bharat-ep20261228r1600.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52354882926",
+  "date": "2026-12-28 19:11",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The automated run experienced a combination of Wikimedia Commons busy rate limits, temporary Gemini service unavailability (HTTP 503), and daily OpenRouter quota limits on free models. These issues resolved themselves upon retries or require waiting for rate limits to reset.",
+  "action": "re-ran the factory once"
  }
 ]
