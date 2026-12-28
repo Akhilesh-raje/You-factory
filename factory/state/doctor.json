@@ -1,13 +1,5 @@
 [
  {
-  "run": "51758133036",
-  "date": "2026-12-25 09:06",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube Data API daily quota limit was exceeded after multiple uploads were processed today. YouTube uploads will resume once the 10,000 unit quota resets at midnight Pacific Time.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51756939750",
   "date": "2026-12-25 09:08",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "quota",
   "summary": "YouTube has blocked further uploads for the day because the account has reached its daily limit for the number of videos allowed.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "52235417139",
+  "date": "2026-12-28 06:12",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "The YouTube channel has hit its daily upload limit quota, resulting in an uploadLimitExceeded error from the YouTube Data API.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
