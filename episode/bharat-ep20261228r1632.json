@@ -1,0 +1,1111 @@
+{
+ "title": "Samundar Ka Asli DON: Shark Kyun Haar Jati Hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/great_white_shark_1473074439.jpg",
+   "caption": "Great White Shark",
+   "sub": "Pacific Ocean",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Ocean ke sabse bade predator ki laash bina liver ke kinare milti hai... aur iske peeche ek hi shikar hai, kyunki orcas ko sirf wahi hissa pasand hai.",
+   "shots": [
+    {
+     "cue": "liver",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_shark_displaying.jpg",
+     "caption": "Bite Wound",
+     "sub": "Marine Study",
+     "move": "left"
+    },
+    {
+     "cue": "shikar",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/killerwhales_jumping.jpg",
+     "caption": "Orcas jumping",
+     "sub": "Alaskan waters",
+     "move": "out"
+    },
+    {
+     "cue": "sirf",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Australia"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SHARK AND ORCA OVERLAP",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/female_orca_scale.jpg",
+   "caption": "Female Orca scale",
+   "sub": "Size comparison",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Main hoon Meera, aur Polo Hindi par aaj hum baat karenge samundar ke sabse bade mystery ki.",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/orcinus_orca_vestfjord.jpg",
+     "caption": "Orca tail slap",
+     "sub": "Norway",
+     "move": "left"
+    },
+    {
+     "cue": "mystery",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/transient_orcas_3727711709.jpg",
+     "caption": "Transient Orcas",
+     "sub": "Pacific Northwest",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/typical_killer_whale_marking.jpg",
+   "caption": "Orca markings",
+   "sub": "Anatomy",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Orca ko log killer whale kehte hain, par kya aap jante hain ki yeh asli mein dolphins ki family ka hissa hain?",
+   "shots": [
+    {
+     "cue": "dolphins",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/naturalis_biodiversity_cente.jpg",
+     "caption": "Orca skeleton",
+     "sub": "Museum",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Orca Size",
+   "items": [
+    {
+     "label": "Weight",
+     "value": "",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Length",
+     "value": "8 Meter",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "Inka weight 6 ton tak ho sakta hai aur lambai lagabhag 8 meter tak pahunch jati hai.",
+   "shots": [
+    {
+     "cue": "sakta",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/carcharodon_carcharias_skele.jpg",
+     "caption": "Shark skeleton",
+     "sub": "Archive",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "meter",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/bc_095_great_white_jaw_r2_lo.jpg",
+     "caption": "Shark Jaw",
+     "sub": "Bone Clones",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/killer_whales_hunting_a_crab.jpg",
+   "caption": "Orcas hunting",
+   "sub": "Antarctica",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Lekin size se zyada khatarnak hai inki akal aur hunting team.",
+   "shots": [
+    {
+     "cue": "akal",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/antarctic_killer_whale_types.jpg",
+     "caption": "Antarctic Types",
+     "sub": "Research",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SHARK KAISE HAAR JATI HAI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/white_shark.jpg",
+   "caption": "Great White Shark",
+   "sub": "Guadalupe Island",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Sochiye zara. Ek taraf hai samundar ka darr... Great White Shark. Doosri taraf hai orca ka pod.",
+   "shots": [
+    {
+     "cue": "darr",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_aqurium.jpg",
+     "caption": "Shark in Aquarium",
+     "sub": "Monterey Bay",
+     "move": "left"
+    },
+    {
+     "cue": "pod",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/091201_south_georgia_orca_52.jpg",
+     "caption": "Orcas in South Georgia",
+     "sub": "Antarctic",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/guadalupe_island_great_white.jpg",
+   "caption": "Shark underwater",
+   "sub": "Mexico",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Jab orca kisi shark ko dekhti hai, toh woh akeli nahi hoti. Pura group mil kar attack karta hai.",
+   "shots": [
+    {
+     "cue": "group",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/killer_whale_chasing_chinook.jpg",
+     "caption": "Orca chasing prey",
+     "sub": "Salish Sea",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/chuming_the_water.jpg",
+   "caption": "Chumming water",
+   "sub": "Guadalupe",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Aur phir shuru hota hai ek ajeeb khel. Orca shark ko upar ki taraf flip kar deti hai.",
+   "shots": [
+    {
+     "cue": "khel",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/waves_in_pacifica_1.jpg",
+     "caption": "Pacific Storm",
+     "sub": "California",
+     "move": "in"
+    },
+    {
+     "cue": "flip",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_shark_dyer_islan.jpg",
+     "caption": "Shark near Dyer Island",
+     "sub": "South Africa",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/great_white_dyer_island_2010.jpg",
+   "caption": "Shark and divers",
+   "sub": "South Africa",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Jaise hi shark peeth ke bal girti hai, usko ek paralysis ho jata hai jise kehte hain tonic immobility.",
+   "shots": [
+    {
+     "cue": "paralysis",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/lamna_nasus2.jpg",
+     "caption": "Lamna nasus",
+     "sub": "Species",
+     "move": "right"
+    },
+    {
+     "cue": "immobility",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/carcharodon_carcharias_sizes.jpg",
+     "caption": "Shark size comparison",
+     "sub": "Research",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SIRF LIVER KYUN CHAHIYE?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/salmon_shark.jpg",
+   "caption": "Salmon shark comparison",
+   "sub": "Marine study",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Wait... yeh sirf shikar nahi hai. Orca ko shark ka poora meat nahi chahiye hota.",
+   "shots": [
+    {
+     "cue": "nahi",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/se_farallon_island.jpg",
+     "caption": "Farallon Islands",
+     "sub": "California",
+     "move": "out"
+    },
+    {
+     "cue": "meat",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/north_farallon_islands.jpg",
+     "caption": "North Farallon",
+     "sub": "California",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/white_shark_carcharodon_carc.jpg",
+   "caption": "Shark scavenging",
+   "sub": "False Bay",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Inhe chahiye hota hai shark ka bada sa liver. Kyunki usme energy aur fat sabse zyada hota hai.",
+   "shots": [
+    {
+     "cue": "liver",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/zalophus_californianus_swimm.jpg",
+     "caption": "Sea lion",
+     "sub": "California",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Namibia",
+    "Botswana"
+   ],
+   "highlight": [
+    "South Africa"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SOUTH AFRICA COAST",
+   "era": 1945,
+   "realm": "India",
+   "date": "MODERN ERA",
+   "narration": "South Africa ke coast par jab bhi orca aati hain, saari great white sharks wahan se bhaag jati hain.",
+   "shots": [
+    {
+     "cue": "bhaag",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_shark_1491704507.jpg",
+     "caption": "Great White Shark",
+     "sub": "Ocean",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/evolution_of_the_great_white.jpg",
+   "caption": "Shark evolution",
+   "sub": "Fossil record",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Mahino tak wahan ek bhi shark nahi dikhti. Sochiye, samundar ke sabse bade dar ko bhi kisi se darr lagta hai.",
+   "shots": [
+    {
+     "cue": "dikhti",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/orcinus_citoniensis_jpg.jpg",
+     "caption": "Fossil of Orcinus",
+     "sub": "Museum",
+     "move": "right"
+    },
+    {
+     "cue": "lagta",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/whale_of_greifswald_from_rea.jpg",
+     "caption": "Old whale depiction",
+     "sub": "1545 archive",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAMUNDAR KI CULTURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/transient_orcas_3727711709.jpg",
+   "caption": "Transient pods",
+   "sub": "Pacific Northwest",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Yeh sab koi aam baat nahi hai. Yeh orca ki animal culture hai jo ek generation se doosri ko milti hai.",
+   "shots": [
+    {
+     "cue": "baat",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/atlantic_shortfin_mako.jpg",
+     "caption": "Orcas breaching",
+     "sub": "Alaska",
+     "move": "out"
+    },
+    {
+     "cue": "milti",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/orcinus_orca_vestfjord.jpg",
+     "caption": "Vestfjord orcas",
+     "sub": "Norway",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/okapi2.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Kuch orca sirf fish khati hain, kuch marine mammals, aur kuch specialized shark hunters ban chuki hain.",
+   "shots": [
+    {
+     "cue": " mammals",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/female_orca_scale.jpg",
+     "caption": "Orca scale",
+     "sub": "Anatomy",
+     "move": "left"
+    },
+    {
+     "cue": "hunters",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/091201_south_georgia_orca_52.jpg",
+     "caption": "South Georgia orcas",
+     "sub": "Antarctic",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/killer_whales_hunting_a_crab.jpg",
+   "caption": "Antarctic hunt",
+   "sub": "Graham Land",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Inki yeh hunting techniques aapas mein sikhaayi jati hain. Jaise koi school ya training camp ho.",
+   "shots": [
+    {
+     "cue": "techniques",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/typical_killer_whale_marking.jpg",
+     "caption": "Markings",
+     "sub": "Study",
+     "move": "in",
+     "fit": "contain"
+    },
+    {
+     "cue": "camp",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/antarctic_killer_whale_types.jpg",
+     "caption": "Antarctic types",
+     "sub": "Research",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/great_white_shark_1473074439.jpg",
+   "caption": "Great White",
+   "sub": "Ocean",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Aur isliye jab bhi ek nayi shark ka shikar hota hai, samundar ka balance badal jata hai.",
+   "shots": [
+    {
+     "cue": "shikar",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_aqurium.jpg",
+     "caption": "Aquarium shark",
+     "sub": "California",
+     "move": "right"
+    },
+    {
+     "cue": "badal",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/waves_in_pacifica_1.jpg",
+     "caption": "Waves",
+     "sub": "Pacific",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ASLI KHEL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia",
+    "South Africa",
+    "Argentina"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL WATERS",
+   "era": 1945,
+   "realm": "India",
+   "date": "MODERN ERA",
+   "narration": "Toh agli baar jab aap samundar ko dekhein, toh yaad rakhiyega...",
+   "shots": [
+    {
+     "cue": "dekhein",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/white_shark.jpg",
+     "caption": "Guadalupe shark",
+     "sub": "Mexico",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/guadalupe_island_great_white.jpg",
+   "caption": "Guadalupe shark",
+   "sub": "Mexico",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Wahan pani ke neeche ek aisi duniya hai jahan shark bhi kisi ka shikar ban sakti hai.",
+   "shots": [
+    {
+     "cue": "duniya",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/carcharodon_carcharias_skele.jpg",
+     "caption": "Shark skeleton",
+     "sub": "Museum",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "sakti",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/bc_095_great_white_jaw_r2_lo.jpg",
+     "caption": "Jaw",
+     "sub": "Bone Clones",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/yellow_tang_arp.jpg",
+   "caption": "Orca vestfjord",
+   "move": "in",
+   "sub": "Norway",
+   "date": "MODERN ERA",
+   "narration": "Main hoon Meera. Aapko kya lagta hai, orca ki yeh intelligence kahan tak jayegi?",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_shark_carcharodo.jpg",
+     "caption": "Female orca",
+     "move": "in",
+     "sub": "Scale"
+    },
+    {
+     "cue": "intelligence",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/kw_attack_stbw.jpg",
+     "caption": "Transient pod",
+     "move": "in",
+     "sub": "Pacific Northwest"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Australia",
+    "South Africa"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI",
+   "era": 1945,
+   "realm": "India",
+   "date": "MODERN ERA",
+   "narration": "Comments mein zaroor bataiye. Yeh tha Polo Hindi, milte hain agle map par!",
+   "shots": [
+    {
+     "cue": "bataiye",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/naturalis_biodiversity_cente.jpg",
+     "caption": "Skeleton display",
+     "sub": "Museum",
+     "move": "right"
+    },
+    {
+     "cue": "map",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/orca_sexual_dimorphism.jpg",
+     "caption": "South Georgia orcas",
+     "move": "in",
+     "sub": "Antarctic"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AKAL KI TAKAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/figure_s2_rex_et_al_white_sh.jpg",
+   "caption": "Pod in Pacific",
+   "move": "in",
+   "sub": "North America",
+   "date": "MODERN ERA",
+   "narration": "Lekin sirf shark ka shikar karna hi inki kahani nahi hai. Inka dimaag kisi supercomputer se kam nahi hai.",
+   "shots": [
+    {
+     "cue": "shikar",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/humorous_sign_on_underwater.jpg",
+     "caption": "Orca scale",
+     "move": "in",
+     "sub": "Marine study"
+    },
+    {
+     "cue": "dimaag",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/okapi2.jpg",
+     "caption": "Skeleton display",
+     "move": "out",
+     "sub": "Museum"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/yellow_tang_arp.jpg",
+   "caption": "Vestfjord orcas",
+   "move": "out",
+   "sub": "Norway",
+   "date": "MODERN ERA",
+   "narration": "Inke paas darti par kisi bhi mammal se zyada cortical neurons hote hain. Yahan tak ki humans se bhi zyada!",
+   "shots": [
+    {
+     "cue": "mammal",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/killerwhales_jumping.jpg",
+     "caption": "Jumping orcas",
+     "sub": "Alaska",
+     "move": "left"
+    },
+    {
+     "cue": "humans",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/chuming_the_water.jpg",
+     "caption": "Markings",
+     "move": "out",
+     "sub": "Research"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada"
+   ],
+   "highlight": [
+    "United States of America"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ALASKAN WATERS",
+   "date": "MODERN ERA",
+   "narration": "Alaska ke fishermen ke sath inka ek alag hi daldal chalta hai. Longline fishing se machli churane ka naya tarika dhoond liya hai.",
+   "shots": [
+    {
+     "cue": "fishermen",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/killer_whale_chasing_chinook.jpg",
+     "caption": "Chasing chinook",
+     "sub": "Salish Sea",
+     "move": "in"
+    },
+    {
+     "cue": "tarika",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/whale_of_greifswald_from_rea.jpg",
+     "caption": "Antarctic hunt",
+     "move": "out",
+     "sub": "Graham Land"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/lamna_nasus2.jpg",
+   "caption": "South Georgia orcas",
+   "move": "out",
+   "sub": "Antarctic",
+   "date": "MODERN ERA",
+   "narration": "Fishermen ne boats ke beech me meelo ka fasla rakha, taaki orca ek boat se doosri boat tak na pahunch sakein.",
+   "shots": [
+    {
+     "cue": "fasla",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_dyer_island_2010.jpg",
+     "caption": "Antarctic types",
+     "move": "out",
+     "sub": "Research"
+    },
+    {
+     "cue": "doosri",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/orca_sexual_dimorphism.jpg",
+     "caption": "Sexual dimorphism",
+     "sub": "Comparison",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/atlantic_shortfin_mako.jpg",
+   "caption": "Shortfin mako",
+   "sub": "Atlantic",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Lekin orcas ne kya kiya? Unhone apni teams ko divide kar liya aur dono boats par ek sath dhabha bol diya!",
+   "shots": [
+    {
+     "cue": "kiya",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/orcinus_citoniensis_jpg.jpg",
+     "caption": "Lamna nasus",
+     "move": "out",
+     "sub": "Species"
+    },
+    {
+     "cue": "dhabha",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_shark_1491704507.jpg",
+     "caption": "Shark skeleton",
+     "move": "out",
+     "sub": "Archive"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/great_white_shark_carcharodo.jpg",
+   "caption": "Shark jaw",
+   "move": "out",
+   "sub": "Bone Clones",
+   "date": "MODERN ERA",
+   "narration": "Yeh sirf ek shikar nahi tha. Yeh thi ek aisi strategy jo inke bacchon ko sikhayi jati hai.",
+   "shots": [
+    {
+     "cue": "shikar",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_shark_dyer_islan.jpg",
+     "caption": "Aquarium shark",
+     "move": "out",
+     "sub": "Monterey Bay"
+    },
+    {
+     "cue": "sikhayi",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_shark_displaying.jpg",
+     "caption": "Great White",
+     "move": "out",
+     "sub": "Ocean"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/figure_s2_rex_et_al_white_sh.jpg",
+   "caption": "Shark near surfers",
+   "sub": "Research",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Salish Sea me ek orca ko bull kelp ke strands tod kar apne sharir par lapete hue dekha gaya.",
+   "shots": [
+    {
+     "cue": "strands",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/kw_attack_stbw.jpg",
+     "caption": "Guadalupe shark",
+     "move": "out",
+     "sub": "Mexico"
+    },
+    {
+     "cue": "dekha",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/evolution_of_the_great_white.jpg",
+     "caption": "Guadalupe shark",
+     "move": "out",
+     "sub": "Mexico"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Canada",
+    "Mexico"
+   ],
+   "highlight": [
+    "Canada"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SALISH SEA",
+   "date": "MODERN ERA",
+   "narration": "Science ki duniya me ise kehte hain allokelping. Yaani jaanwaron ke dwara tools ka istemal karna.",
+   "shots": [
+    {
+     "cue": "allokelping",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/se_farallon_island.jpg",
+     "caption": "Farallon Islands",
+     "sub": "California",
+     "move": "right"
+    },
+    {
+     "cue": "istemal",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/north_farallon_islands.jpg",
+     "caption": "North Farallon",
+     "sub": "California",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAMUNDAR KA ASLI MALIK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/white_shark_carcharodon_carc.jpg",
+   "caption": "Shark scavenging",
+   "sub": "False Bay",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Toh kya orca sach me samundar ki sabse khatarnak taqat hain? Jawab thoda alag hai.",
+   "shots": [
+    {
+     "cue": "taqat",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/zalophus_californianus_swimm.jpg",
+     "caption": "Sea lion",
+     "sub": "California",
+     "move": "out"
+    },
+    {
+     "cue": "alag",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/humorous_sign_on_underwater.jpg",
+     "caption": "Underwater sign",
+     "sub": "Research",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/salmon_shark.jpg",
+   "caption": "Salmon shark",
+   "sub": "Marine study",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Wild me inka koi bhi natural predator nahi hai. Yeh apne hi dum par samundar ke top par baithi hain.",
+   "shots": [
+    {
+     "cue": "predator",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/carcharodon_carcharias_sizes.jpg",
+     "caption": "Dyer Island shark",
+     "move": "out",
+     "sub": "South Africa"
+    },
+    {
+     "cue": "baithi",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/okapi2.jpg",
+     "caption": "Shark and divers",
+     "move": "left",
+     "sub": "South Africa"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/yellow_tang_arp.jpg",
+   "caption": "Fossil of Orcinus",
+   "move": "left",
+   "sub": "Museum",
+   "date": "MODERN ERA",
+   "narration": "Lekin insaanon ke sath inka rishta poori tarah alag raha hai. Indigeneous logon ne inki pooja ki hai.",
+   "shots": [
+    {
+     "cue": "rishta",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/killerwhales_jumping.jpg",
+     "caption": "Old whale depiction",
+     "move": "left",
+     "sub": "1545 archive"
+    },
+    {
+     "cue": "pooja",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_aqurium.jpg",
+     "caption": "Shark evolution",
+     "move": "left",
+     "sub": "Fossil record"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/chuming_the_water.jpg",
+   "caption": "Shark sizes",
+   "move": "left",
+   "sub": "Research",
+   "date": "MODERN ERA",
+   "narration": "Jabki 1960s se pehle Western cultures inhe ek darawani bala maanti thi. Tabhi inka naam killer whale pada.",
+   "shots": [
+    {
+     "cue": "cultures",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/waves_in_pacifica_1.jpg",
+     "caption": "Lamna nasus",
+     "move": "left",
+     "sub": "Species"
+    },
+    {
+     "cue": "pada",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/whale_of_greifswald_from_rea.jpg",
+     "caption": "Shark skeleton",
+     "move": "left",
+     "sub": "Archive"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/lamna_nasus2.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "Aaj hum samajhte hain ki wild me yeh insaanon par hamla nahi karti hain. Ek bhi fatal attack record nahi hai.",
+   "shots": [
+    {
+     "cue": "samajhte",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_dyer_island_2010.jpg",
+     "caption": "Shark jaw",
+     "move": "left",
+     "sub": "Bone Clones"
+    },
+    {
+     "cue": "record",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/orcinus_citoniensis_jpg.jpg",
+     "caption": "Great White Shark",
+     "move": "left",
+     "sub": "Ocean"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/carcharodon_carcharias_skele.jpg",
+   "caption": "Antarctic hunt",
+   "move": "left",
+   "sub": "Graham Land",
+   "date": "MODERN ERA",
+   "narration": "Par captive environment me inhi orcas ne apne trainers ko nuksan pahunchaya hai. Qaid me rehna inke swabhav ke khilaf hai.",
+   "shots": [
+    {
+     "cue": "trainers",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/091201_south_georgia_orca_52.jpg",
+     "caption": "Female orca scale",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Size comparison"
+    },
+    {
+     "cue": "khilaf",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/orcinus_orca_vestfjord.jpg",
+     "caption": "Transient Orcas",
+     "move": "left",
+     "sub": "Pacific Northwest"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/transient_orcas_3727711709.jpg",
+   "caption": "Orcas jumping",
+   "move": "left",
+   "sub": "Alaskan waters",
+   "date": "MODERN ERA",
+   "narration": "Aakhirkar, ek aisi species jo poori duniya ke samundaron me apni culture aur language ke sath rahti ho...",
+   "shots": [
+    {
+     "cue": "duniya",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/bc_095_great_white_jaw_r2_lo.jpg",
+     "caption": "Orca tail slap",
+     "move": "left",
+     "sub": "Norway"
+    },
+    {
+     "cue": "rahti",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_shark_1473074439.jpg",
+     "caption": "Orca markings",
+     "move": "left",
+     "sub": "Anatomy"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261228r1632/great_white_shark_1491704507.jpg",
+   "caption": "South Georgia orcas",
+   "move": "left",
+   "sub": "Antarctic",
+   "date": "MODERN ERA",
+   "narration": "Kya aapko lagta hai ki aane wale samay me yeh sharks ke alawa aur bhi bade prey ko target karengi? Comments mein zaroor batayein.",
+   "shots": [
+    {
+     "cue": "target",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/naturalis_biodiversity_cente.jpg",
+     "caption": "Antarctic Types",
+     "move": "left",
+     "sub": "Research"
+    },
+    {
+     "cue": "batayein",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_shark_carcharodo.jpg",
+     "caption": "Sexual dimorphism",
+     "move": "left",
+     "sub": "Comparison"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Australia",
+    "South Africa"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI",
+   "era": 1945,
+   "realm": "India",
+   "date": "MODERN ERA",
+   "narration": "Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/bharat-ep20261228r1632/great_white_shark_dyer_islan.jpg",
+     "caption": "Orca skeleton",
+     "move": "left",
+     "sub": "Museum"
+    }
+   ]
+  }
+ ]
+}

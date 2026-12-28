@@ -1,0 +1,54 @@
+{
+ "title": "SAMUNDAR KA DARR / SHARKS BHAAG JATI HAIN",
+ "shortTitle": [
+  "SAMUNDAR KA DARR",
+  "SHARKS BHAAG JATI HAIN"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1632/great_white_shark_carcharodo.jpg",
+   "caption": "Great white shark",
+   "sub": "South Africa",
+   "move": "in",
+   "narration": "South Africa ke coast par jab bhi orca aati hain, saari great white sharks wahan se bhaag jati hain.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261228r1632/guadalupe_island_great_white.jpg",
+   "caption": "Guadalupe shark",
+   "sub": "Mexico",
+   "move": "left",
+   "narration": "Mahino tak wahan ek bhi shark nahi dikhti, kyunki orca se bada darr koi nahi hai.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "South Africa"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "era": 1945,
+   "realm": "India",
+   "date": "1945 CE",
+   "narration": "Poora video zaroor dekhein Polo Hindi par!",
+   "shots": [],
+   "bg": "images/bharat-ep20261228r1632/evolution_of_the_great_white.jpg"
+  }
+ ]
+}
