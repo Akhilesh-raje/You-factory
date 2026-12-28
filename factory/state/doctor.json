@@ -1,13 +1,5 @@
 [
  {
-  "run": "51796761191",
-  "date": "2026-12-25 14:16",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload or Google Drive archiving script encountered a temporary network glitch or API rate limit while processing episode ep20261225r1361.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51798388594",
   "date": "2026-12-25 14:22",
   "step": "1 Find topic",
@@ -797,6 +789,14 @@
   "step": "2 Research, write, fact-check, quality gate",
   "kind": "transient",
   "summary": "The Wikimedia Commons search API was overloaded ('too busy') and the free AI models failed to generate valid JSON structures across multiple retries, eventually leading to a crash when the script attempted to access a missing 'title' field.",
+  "action": "re-ran the factory once"
+ },
+ {
+  "run": "52271177865",
+  "date": "2026-12-28 10:59",
+  "step": "2 Research, write, fact-check, quality gate",
+  "kind": "transient",
+  "summary": "The Wikimedia image search service was temporarily overloaded (too busy), and the AI had a one-off formatting error, which prevented the system from finding enough photos and generating the required number of video segments.",
   "action": "re-ran the factory once"
  }
 ]
