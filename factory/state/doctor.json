@@ -1,13 +1,5 @@
 [
  {
-  "run": "51910780929",
-  "date": "2026-12-26 07:00",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51911940481",
   "date": "2026-12-26 07:12",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "YouTube Data API daily upload quota or channel daily upload limit was exceeded while uploading the episode's videos and shorts.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "52460550806",
+  "date": "2026-12-29 11:14",
+  "step": "5b Store in the backup buffer (fill runs)",
+  "kind": "bug",
+  "summary": "The backup buffer tarball creation step attempts to upload an archive exceeding GitHub's 2GB asset size limit (HTTP 422: size must be less than 2147483648), meaning the video assets or temporary files bundled into the tar are too large.",
+  "action": "couldn't produce a safe fix (bad edit target '.github/workflows/daily-factory.yml'); opened an issue"
  }
 ]
