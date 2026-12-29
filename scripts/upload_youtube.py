@@ -149,8 +149,6 @@ def plan_times(n_shorts, tz):
     if long_at.hour >= QUIET_START or long_at.hour < QUIET_END:
         day = long_at.date() + dt.timedelta(days=1 if long_at.hour >= QUIET_START else 0)
         long_at = dt.datetime.combine(day, dt.time(QUIET_END, 0), zone)
-    last_f.parent.mkdir(parents=True, exist_ok=True)
-    last_f.write_text(json.dumps({"long": long_at.isoformat()}))
     shorts = []
     for i in range(n_shorts):
         t = long_at + dt.timedelta(hours=1 + 2 * i)
@@ -159,6 +157,15 @@ def plan_times(n_shorts, tz):
                                     dt.time(QUIET_END, 0), zone) + dt.timedelta(minutes=40 * (i + 1))
         shorts.append(t)
     return long_at, shorts
+
+
+def remember_publish(when):
+    """Move the publish queue on only after a video really uploaded: failed attempts used to push it
+    2 h later each time, until new videos were scheduled days ahead."""
+    ch = os.environ.get("CHANNEL") or "main"
+    f = ROOT / "factory" / "state" / ("" if ch == "main" else ch) / "last_publish.json"
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps({"long": when.isoformat()}))
 
 
 def upload(yt, file, title, desc, tags, when, private_only, made_for_kids=False):
@@ -254,6 +261,7 @@ def main():
         done[key] = vid
         if key == "long" and not a.private_only:
             done["publish_at"] = w.isoformat()
+            remember_publish(w)
         done_f.write_text(json.dumps(done, indent=1))
         print(f"  -> https://youtu.be/{vid}")
         if key == "long":
