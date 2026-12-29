@@ -1,0 +1,43 @@
+{
+ "title": "CAN WE SAVE IT? / THE NORTH ARAL DAM",
+ "shortTitle": [
+  "CAN WE SAVE IT?",
+  "THE NORTH ARAL DAM"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1648/dike_kokaral_2021_05_08_sent.jpg",
+   "caption": "Dike Kokaral",
+   "sub": "Kazakhstan",
+   "move": "in",
+   "narration": "Kazakhstan built the Dike Kokaral dam to trap water and save the northern part of the sea.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "12 m",
+   "label": "WATER LEVEL RISE",
+   "narration": "By two thousand eight, water levels had risen twelve meters, and fish finally returned to the waters.",
+   "shots": [],
+   "bg": "images/ep20261228r1648/operational_navigation_chart.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1648/kazakh_fisherman_aralsk.jpg",
+   "caption": "Fisherman in Aralsk",
+   "sub": "Kazakhstan",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Catch the full breakdown over on Polo.",
+   "shots": []
+  }
+ ]
+}

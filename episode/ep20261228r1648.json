@@ -1,0 +1,687 @@
+{
+ "title": "How Did This Massive Sea Completely VANISH?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan",
+    "Uzbekistan"
+   ],
+   "highlight": [
+    "Kazakhstan",
+    "Uzbekistan"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE ARAL SEA BASIN",
+   "date": "1960",
+   "narration": "Picture a body of water so vast it held over eleven hundred islands. I'm Maya, welcome to Polo—and this story is wild.",
+   "shots": [
+    {
+     "cue": "islands",
+     "type": "image",
+     "src": "images/ep20261228r1648/aral_sea_1964_nasa_space_ima.jpg",
+     "caption": "Aral Sea at full size",
+     "sub": "1964",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/aralsea_1997_nasa_sts085_503.jpg",
+   "caption": "Aral Sea from space",
+   "sub": "1997",
+   "move": "out",
+   "date": "1960",
+   "narration": "This was the Aral Sea. It sat right between Kazakhstan and Uzbekistan as the fourth-largest lake on the entire planet.",
+   "shots": [
+    {
+     "cue": "planet",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan",
+      "Turkmenistan"
+     ],
+     "highlight": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FOURTH LARGEST LAKE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHITE GOLD AMBITIONS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/cotton_handle_peeling_buka_d.jpg",
+   "caption": "Manual cotton harvest",
+   "sub": "Uzbekistan",
+   "move": "in",
+   "date": "1965",
+   "narration": "Then Soviet planners made a massive gamble. They wanted cotton to become their ultimate export, nicknamed white gold.",
+   "shots": [
+    {
+     "cue": "export",
+     "type": "map",
+     "focus": [
+      "Uzbekistan",
+      "Turkmenistan",
+      "Tajikistan"
+     ],
+     "highlight": [
+      "Uzbekistan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COTTON EXPANSION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/karakalpakstan_kyzyl_qala_co.jpg",
+   "caption": "Irrigated farmland",
+   "sub": "Central Asia",
+   "move": "out",
+   "date": "1965",
+   "narration": "Huge canals diverted the Amu Darya and Syr Darya rivers away from the sea to irrigate the surrounding desert.",
+   "shots": [
+    {
+     "cue": "desert",
+     "type": "image",
+     "src": "images/ep20261228r1648/operational_navigation_chart.jpg",
+     "caption": "Regional navigation chart",
+     "sub": "Aral Basin",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DOOMED FROM THE START",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/aral_sea_continues_to_shrink.jpg",
+   "caption": "Shrinking basin",
+   "sub": "August 2009",
+   "move": "in",
+   "fit": "contain",
+   "date": "1980",
+   "narration": "Did anyone know it would dry up? Absolutely. Soviet experts calculated the lake was doomed as early as nineteen sixty-four.",
+   "shots": [
+    {
+     "cue": "doomed",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "highlight": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAPID RECESSION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/aral_harbour.jpg",
+   "caption": "Former harbor of Aralsk",
+   "sub": "Kazakhstan",
+   "move": "out",
+   "date": "1980",
+   "narration": "Officials considered the lake a nature's error. Lower-level engineers didn't dare question the official five-year plans.",
+   "shots": [
+    {
+     "cue": "plans",
+     "type": "image",
+     "src": "images/ep20261228r1648/aralskharbor.jpg",
+     "caption": "Dry waterfront",
+     "sub": "Aralsk",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SHIPS IN THE SAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/aralship2.jpg",
+   "caption": "Orphaned ship in desert",
+   "sub": "Kazakhstan",
+   "move": "in",
+   "date": "2007",
+   "narration": "By two thousand seven, the sea had shrunk to just ten percent of its original size. It split into separate disconnected lakes.",
+   "shots": [
+    {
+     "cue": "lakes",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "highlight": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SPLIT INTO FRAGMENTS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/aralsea_tmo_2014231_lrg.jpg",
+   "caption": "Completely dried eastern basin",
+   "sub": "August 2014",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "2007",
+   "narration": "NASA satellite images in twenty fourteen revealed something historic. The eastern basin had completely vanished, becoming the Aralkum Desert.",
+   "shots": [
+    {
+     "cue": "desert",
+     "type": "image",
+     "src": "images/ep20261228r1648/aralseamodis.jpg",
+     "caption": "Dust plumes on dry lakebed",
+     "sub": "March 2010",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A SPARK OF HOPE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/dike_kokaral_2021_05_08_sent.jpg",
+   "caption": "Dike Kokaral dam",
+   "sub": "Kazakhstan",
+   "move": "in",
+   "date": "2013",
+   "narration": "Is all hope lost? Not quite. Kazakhstan built the Dike Kokaral dam in two thousand five to save the northern part.",
+   "shots": [
+    {
+     "cue": "part",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "highlight": [
+      "Kazakhstan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTH ARAL RECOVERY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/kazakh_fisherman_aralsk.jpg",
+   "caption": "Local fisherman with catch",
+   "sub": "Aralsk",
+   "move": "out",
+   "fit": "contain",
+   "date": "2013",
+   "narration": "Water levels rose dramatically. Fish returned, and local fishing became viable once again. I'm Maya, this was Polo—what unexpected place should we map next? See you in the next one.",
+   "shots": [
+    {
+     "cue": "again",
+     "type": "image",
+     "src": "images/ep20261228r1648/fish_factory_aralsk_kazakhst.jpg",
+     "caption": "Fish factory",
+     "sub": "Aralsk",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GHOST SHIPS AND DUST STORMS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/big_rusty_boat_in_moynaq_jpg.jpg",
+   "caption": "Rusty boat in Moynaq",
+   "sub": "Uzbekistan",
+   "move": "in",
+   "fit": "contain",
+   "date": "2010",
+   "narration": "What happens when an entire sea vanishes overnight? Communities that once thrived on boatbuilding and fish processing found themselves miles from the nearest drop of water, staring across a barren expanse of rust and salt.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "highlight": [
+      "Uzbekistan"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MUYNAQ HARBOR"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/aralsquare_jpg.jpg",
+   "caption": "Public square in Aral",
+   "sub": "Kazakhstan",
+   "move": "out",
+   "date": "2010",
+   "narration": "United Nations Secretary General Ban Ki-moon visited Muynak in twenty ten. He called the disaster one of the planet's worst environmental tragedies, leaving devastation and high unemployment in its wake.",
+   "shots": [
+    {
+     "cue": "tragedies",
+     "type": "image",
+     "src": "images/ep20261228r1648/emblem_aral.jpg",
+     "caption": "Coat of Arms of Aral",
+     "sub": "Town emblem",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ECOLOGICAL COLLAPSE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/pseudoscaphirhynchus_fedtsch.jpg",
+   "caption": "Syr Darya sturgeon",
+   "sub": "Historical record",
+   "move": "in",
+   "old": true,
+   "date": "2012",
+   "narration": "Before the diversions, over twenty native fish species lived here. But as salt levels skyrocketed from ten to thirty grams per liter, nearly all of them vanished completely.",
+   "shots": [
+    {
+     "cue": "liter",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "highlight": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SALINITY SPIKE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/ukrainian_stickleback_pungit.jpg",
+   "caption": "Ukrainian stickleback",
+   "sub": "Dniester Estuary",
+   "move": "out",
+   "date": "2012",
+   "narration": "Only tough survivors like the Ukrainian stickleback held on. To salvage the collapsing fisheries, resilient species like European flounder were intentionally introduced into the changing waters.",
+   "shots": [
+    {
+     "cue": "waters",
+     "type": "image",
+     "src": "images/ep20261228r1648/platichthys_flesus_1.jpg",
+     "caption": "European flounder",
+     "sub": "North Sea",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "STORMS ACROSS THE BASIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/aral_sea_august_2017.jpg",
+   "caption": "Satellite view of basin",
+   "sub": "August 2017",
+   "move": "in",
+   "fit": "contain",
+   "date": "2015",
+   "narration": "The dried seabed left behind a toxic legacy of heavy agro-chemicals and dioxins from decades of cotton farming. Violent winds now whip these exposed sediments into massive, choking dust storms.",
+   "shots": [
+    {
+     "cue": "storms",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan",
+      "Turkmenistan"
+     ],
+     "highlight": [
+      "Uzbekistan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TOXIC DUST PLAINS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/operational_navigation_chart.jpg",
+   "caption": "Aral Sea satellite image",
+   "sub": "April 2018",
+   "move": "out",
+   "date": "2015",
+   "narration": "These airborne salt plumes drift across neighboring villages, causing severe public health crises. Yet the rivers keep flowing into vast irrigation networks for the Ferghana Valley's massive harvests.",
+   "shots": [
+    {
+     "cue": "harvests",
+     "type": "image",
+     "src": "images/ep20261228r1648/karakalpakstan_kyzyl_qala_co.jpg",
+     "caption": "Cotton picking",
+     "sub": "Karakalpakstan",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MAPPING THE FUTURE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/adib_i_sani.jpg",
+   "caption": "Historical manuscript",
+   "sub": "Nasta'liq script",
+   "move": "in",
+   "fit": "contain",
+   "date": "2026",
+   "narration": "Can historical documents preserve the memory of what was lost? UNESCO added the Aral Sea archives to its Memory of the World Register so future generations can study this unprecedented ecological shift.",
+   "shots": [
+    {
+     "cue": "shift",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "highlight": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "UNESCO MEMORY REGISTER"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/aral_sea_from_august_25_2026.jpg",
+   "caption": "Aral Sea remaining waters",
+   "sub": "August 2026",
+   "move": "out",
+   "fit": "contain",
+   "date": "2026",
+   "narration": "Recent satellite imagery from August twenty twenty-six shows the eastern basin remains largely desert while the northern lake holds its ground behind the dam. Will the southern basin ever fully return to life, or is this new geography permanent? Let us know your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "permanent",
+     "type": "image",
+     "src": "images/ep20261228r1648/aral_sea_1964_vs_august_25_2.jpg",
+     "caption": "Comparison 1964 to 2026",
+     "sub": "Satellite collage",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SCHOONERS IN THE STEPPE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan",
+    "Uzbekistan"
+   ],
+   "highlight": [
+    "Kazakhstan"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IMPERIAL RUSSIAN SURVEY",
+   "date": "1848",
+   "narration": "Long before Soviet canals ever diverted a single drop, explorers looked at this inland sea with pure ambition.",
+   "shots": [
+    {
+     "cue": "ambition",
+     "type": "image",
+     "src": "images/ep20261228r1648/michell_russian_steam_barges.jpg",
+     "caption": "Russian naval vessels",
+     "sub": "1850s illustration",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/1848_10_70_schooners_near_ko.jpg",
+   "caption": "Schooners near Kosaral fort",
+   "sub": "Autumn 1848",
+   "move": "out",
+   "old": true,
+   "date": "1848",
+   "narration": "In eighteen forty-seven, the Russian Navy wanted to map these unknown waters. But how do you launch warships into a basin with zero river connections to the ocean?",
+   "shots": [
+    {
+     "cue": "ocean",
+     "type": "map",
+     "focus": [
+      "Kazakhstan"
+     ],
+     "highlight": [
+      "Russia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OVERLAND TRANSPORT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/waves_in_pacifica_1.jpg",
+   "caption": "Regional navigation chart",
+   "move": "in",
+   "sub": "Orenburg to Aral",
+   "date": "1848",
+   "narration": "They built the ships hundreds of miles away in Orenburg, tore them completely apart piece by piece, and dragged them across the brutal desert on carts.",
+   "shots": [
+    {
+     "cue": "carts",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "highlight": [
+      "Kazakhstan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RECONSTRUCTION AT ARALSK"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/aral_harbour.jpg",
+   "caption": "Former Aralsk harbor",
+   "sub": "Kazakhstan",
+   "move": "out",
+   "date": "1848",
+   "narration": "Lieutenant Alexey Butakov commanded the survey fleet, mapping all eleven hundred islands. Even the famous exiled Ukrainian poet Taras Shevchenko joined the expedition to sketch the shores.",
+   "shots": [
+    {
+     "cue": "shores",
+     "type": "image",
+     "src": "images/ep20261228r1648/aralskharbor.jpg",
+     "caption": "Historic waterfront",
+     "sub": "Aralsk",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RETURN OF THE WATERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/aral_sea_2021.jpg",
+   "caption": "Satellite view of basin",
+   "sub": "August 2021",
+   "move": "in",
+   "fit": "contain",
+   "date": "2021",
+   "narration": "Can a dead sea actually come back from the dead? For the northern half, the answer is a surprising yes.",
+   "shots": [
+    {
+     "cue": "yes",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "highlight": [
+      "Kazakhstan"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTHERN RESTORATION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/dike_kokaral_2021_05_08_sent.jpg",
+   "caption": "Dike Kokaral structure",
+   "sub": "May 2021",
+   "move": "out",
+   "date": "2021",
+   "narration": "By building the concrete Dike Kokaral, local engineers trapped the incoming flow from the Syr Darya river. Water levels jumped by twelve meters in just a few short years.",
+   "shots": [
+    {
+     "cue": "years",
+     "type": "image",
+     "src": "images/ep20261228r1648/the_aral_sea_modis_2019_10_1.jpg",
+     "caption": "MODIS satellite capture",
+     "sub": "October 2019",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/zebra_mussel_8741971412.jpg",
+   "caption": "Zebra mussel",
+   "sub": "Freshwater habitat",
+   "move": "in",
+   "date": "2021",
+   "narration": "Salinity dropped so much that native creatures swum back up the river channels. Plankton, rotifers, and zebra mussels naturally repopulated the revived northern basin.",
+   "shots": [
+    {
+     "cue": "basin",
+     "type": "image",
+     "src": "images/ep20261228r1648/fish_factory_aralsk_kazakhst.jpg",
+     "caption": "Active fish processing",
+     "sub": "Aralsk plant",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261228r1648/kazakh_fisherman_aralsk.jpg",
+   "caption": "Thriving local catch",
+   "sub": "Kazakhstan",
+   "move": "out",
+   "fit": "contain",
+   "date": "2021",
+   "narration": "While the vast southern basin remains a dusty warning of man-made climate shifts, the North Aral proves targeted engineering can heal environmental wounds. What other vanished landscapes deserve a second chance? Let us know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261228r1648/aral_sea_1964_vs_august_25_2.jpg",
+     "caption": "Decades of change",
+     "sub": "Satellite comparison",
+     "move": "right"
+    }
+   ]
+  }
+ ]
+}

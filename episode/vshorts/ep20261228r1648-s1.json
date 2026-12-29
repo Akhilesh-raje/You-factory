@@ -1,0 +1,53 @@
+{
+ "title": "SHIPS IN SAND / THE VANISHED SEA",
+ "shortTitle": [
+  "SHIPS IN SAND",
+  "THE VANISHED SEA"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1648/big_rusty_boat_in_moynaq_jpg.jpg",
+   "caption": "Rusty boat in Moynaq",
+   "sub": "Uzbekistan",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Fishing boats now sit stranded miles from any water in the middle of a stark desert.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan",
+    "Uzbekistan"
+   ],
+   "highlight": [
+    "Kazakhstan",
+    "Uzbekistan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ARAL SEA BASIN",
+   "narration": "This was once the Aral Sea, the fourth-largest lake on Earth before Soviet irrigation projects drained it.",
+   "shots": [],
+   "bg": "images/ep20261228r1648/operational_navigation_chart.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1648/aral_sea_1964_vs_august_25_2.jpg",
+   "caption": "Sea shrinkage comparison",
+   "sub": "1964 vs 2026",
+   "move": "out",
+   "narration": "Head over to Polo for the full story on how a massive sea was wiped off the map.",
+   "shots": []
+  }
+ ]
+}

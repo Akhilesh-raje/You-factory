@@ -1,0 +1,53 @@
+{
+ "title": "THE NEW DESERT / ARALKUM DESERT",
+ "shortTitle": [
+  "THE NEW DESERT",
+  "ARALKUM DESERT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1648/aralsea_tmo_2014231_lrg.jpg",
+   "caption": "Completely dry basin",
+   "sub": "August 2014",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "In twenty fourteen, NASA satellite images revealed the eastern basin had completely dried up for the first time.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan",
+    "Uzbekistan"
+   ],
+   "highlight": [
+    "Uzbekistan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ARALKUM DESERT",
+   "narration": "This brand new desert was officially named the Aralkum Desert, born entirely from human engineering.",
+   "shots": [],
+   "bg": "images/ep20261228r1648/operational_navigation_chart.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261228r1648/aralseamodis.jpg",
+   "caption": "Dust storms from lakebed",
+   "sub": "March 2010",
+   "move": "out",
+   "narration": "Subscribe to Polo for more unbelievable stories from around the world.",
+   "shots": []
+  }
+ ]
+}
