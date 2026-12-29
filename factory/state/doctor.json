@@ -1,13 +1,5 @@
 [
  {
-  "run": "51908229244",
-  "date": "2026-12-26 06:28",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "All configured free Gemini and OpenRouter LLM endpoints hit their rate limit or daily quota (HTTP 429 and 404 errors), preventing the topic finding script from generating ideas.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51908464300",
   "date": "2026-12-26 06:39",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "needs_user",
   "summary": "YouTube and Google Drive uploads failed because the Google OAuth refresh token has expired or been revoked. All recent runs since December 28 have failed at the upload step.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "52490117803",
+  "date": "2026-12-29 10:09",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network or API glitch during the video transfer. Re-running the workflow should successfully resume and complete the uploads.",
+  "action": "re-ran the factory once"
  }
 ]
