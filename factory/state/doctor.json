@@ -1,13 +1,5 @@
 [
  {
-  "run": "51913137712",
-  "date": "2026-12-26 07:16",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "The free API quotas and daily rate limits for all configured Gemini and OpenRouter models have been completely exhausted.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51913508166",
   "date": "2026-12-26 07:19",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step or the subsequent Google Drive archival script encountered a temporary network glitch or timeout during execution.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52520840082",
+  "date": "2026-12-29 12:43",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network or API glitch while attempting to publish the long-form video and its associated shorts.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
