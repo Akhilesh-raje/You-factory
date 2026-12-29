@@ -1,0 +1,48 @@
+{
+ "title": "3 SOVEREIGN STATES / COMPLETELY ENCLAVED",
+ "shortTitle": [
+  "3 SOVEREIGN STATES",
+  "COMPLETELY ENCLAVED"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "narration": "Only three sovereign states exist globally that are completely enclaved by just one other country.",
+   "shots": [],
+   "src": "images/ep20261229r1675/street_plan_of_grantham_linc.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Lesotho"
+   ],
+   "highlight": [
+    "Lesotho"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LESOTHO",
+   "narration": "Lesotho is enclaved entirely by South Africa. San Marino and Vatican City are both enclaved by Italy.",
+   "shots": [],
+   "bg": "images/ep20261229r1675/rural_landscape_of_mongausy.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1675/medingen_rural_landscape_202.jpg",
+   "caption": "Border landscape",
+   "sub": "Europe",
+   "move": "out",
+   "narration": "That is the strict definition of a true enclave in international law.",
+   "shots": []
+  }
+ ]
+}

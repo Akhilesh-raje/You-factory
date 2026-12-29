@@ -1,0 +1,49 @@
+{
+ "title": "270 PIECES OF LAND / ONE SINGLE KINGDOM",
+ "shortTitle": [
+  "270 PIECES OF LAND",
+  "ONE SINGLE KINGDOM"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1675/an_1806_view_over_grantham_l.jpg",
+   "caption": "Historical view",
+   "sub": "1806",
+   "move": "in",
+   "old": true,
+   "narration": "Prior to eighteen sixty-six, Prussia consisted of an unbelievable number of disconnected territories.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany",
+    "Poland"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "PRUSSIA",
+   "narration": "Feudal domains were partitioned through inheritance and sales over centuries.",
+   "shots": [],
+   "bg": "images/ep20261229r1675/street_plan_of_grantham_linc.jpg"
+  },
+  {
+   "type": "photo",
+   "narration": "Prussia alone was made up of more than two hundred seventy discontiguous pieces of land.",
+   "shots": [],
+   "src": "images/ep20261229r1675/rural_landscape_of_mongausy.jpg"
+  }
+ ]
+}

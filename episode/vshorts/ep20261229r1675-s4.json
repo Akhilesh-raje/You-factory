@@ -1,0 +1,59 @@
+{
+ "title": "VALLEY WITH NO / ONLY THROUGH GERMANY",
+ "shortTitle": [
+  "VALLEY WITH NO",
+  "ONLY THROUGH GERMANY"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1675/sicily_rural_landscape_south.jpg",
+   "caption": "Mountainous terrain",
+   "sub": "Europe",
+   "move": "in",
+   "narration": "Some places are pene-exclaves, meaning they can only be reached conveniently through another country.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Austria",
+    "Germany"
+   ],
+   "highlight": [
+    "Austria"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "AUSTRIAN VALLEY",
+   "narration": "The Kleinwalsertal is a valley belonging to Austria. But high mountains block all road access from the rest of the country.",
+   "shots": [],
+   "bg": "images/ep20261229r1675/street_plan_of_grantham_linc.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Austria",
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "GERMAN ACCESS",
+   "narration": "You can only drive into it from Germany to the north!",
+   "shots": [],
+   "bg": "images/ep20261229r1675/rural_landscape_of_mongausy.jpg"
+  }
+ ]
+}

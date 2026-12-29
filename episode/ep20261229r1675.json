@@ -1,0 +1,1363 @@
+{
+ "title": "Why Does This Town Have Two Completely Different Time Zones?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Lesotho"
+   ],
+   "highlight": [
+    "Lesotho"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LESOTHO",
+   "date": "15TH CENTURY",
+   "narration": "Imagine living inside a country... but not actually belonging to it. I'm Maya, welcome to Polo — and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261229r1675/lincolnshire_map.jpg",
+     "caption": "Traditional map",
+     "sub": "United Kingdom",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Sovereign Enclaves",
+   "sub": "Global count",
+   "items": [
+    {
+     "label": "Total States",
+     "value": 3.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "15TH CENTURY",
+   "narration": "An enclave is a territory entirely surrounded by just one other state. Only three sovereign states fit this exact rule globally.",
+   "shots": [
+    {
+     "cue": "territory",
+     "type": "map",
+     "focus": [
+      "Italy",
+      "San Marino"
+     ],
+     "highlight": [
+      "San Marino"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EUROPE ENCLAVES"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Lesotho"
+   ],
+   "highlight": [
+    "Lesotho"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SOUTH AFRICA",
+   "date": "15TH CENTURY",
+   "narration": "Lesotho is completely enclaved by South Africa. San Marino and Vatican City are both completely enclaved by Italy.",
+   "shots": [
+    {
+     "cue": "italy",
+     "type": "image",
+     "src": "images/ep20261229r1675/medingen_rural_landscape_202.jpg",
+     "caption": "Rural border landscape",
+     "sub": "Europe",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ENCLAVE VERSUS EXCLAVE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Azerbaijan",
+    "Armenia",
+    "Iran",
+    "Turkey"
+   ],
+   "highlight": [
+    "Azerbaijan"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NAKHCHIVAN",
+   "date": "MODERN ERA",
+   "narration": "But then we have exclaves. That is a portion of a state separated from the main land by some surrounding alien territory.",
+   "shots": [
+    {
+     "cue": "exclaves",
+     "type": "image",
+     "src": "images/ep20261229r1675/lincolnshire_history_separat.jpg",
+     "caption": "Historical separation",
+     "sub": "Archive",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Azerbaijan",
+    "Armenia",
+    "Iran",
+    "Turkey"
+   ],
+   "highlight": [
+    "Azerbaijan"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "AZERBAIJAN BORDERS",
+   "date": "MODERN ERA",
+   "narration": "Many exclaves are also enclaves. But look at Nakhchivan, an Azerbaijani exclave bordering Armenia, Iran, and Turkey at once.",
+   "shots": [
+    {
+     "cue": "armenia",
+     "type": "info",
+     "kind": "bars",
+     "title": "Border Count",
+     "sub": "Nakhchivan neighbors",
+     "items": [
+      {
+       "label": "Border States",
+       "value": 3.0,
+       "color": "#d4a843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Azerbaijan",
+    "Iran"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IRAN BORDER",
+   "date": "MODERN ERA",
+   "narration": "Because it borders three countries, it is an exclave. But it is definitely not an enclave.",
+   "shots": [
+    {
+     "cue": "exclave",
+     "type": "image",
+     "src": "images/ep20261229r1675/rural_landscape_in_aveyron.jpg",
+     "caption": "Border region",
+     "sub": "Europe",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE KEY TO CLOSED LAND",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/historic_gateway_in_north_ro.jpg",
+   "caption": "Historic gateway",
+   "sub": "Bourne",
+   "move": "in",
+   "date": "15TH CENTURY",
+   "narration": "Where did this strange word even come from? It's French, appearing in the mid-fifteenth century from the Latin inclavare.",
+   "shots": [
+    {
+     "cue": "french",
+     "type": "image",
+     "src": "images/ep20261229r1675/cook_monument_kealakekua.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/historic_shop_premises_at_bo.jpg",
+   "caption": "Historic property",
+   "sub": "Market area",
+   "move": "out",
+   "date": "15TH CENTURY",
+   "narration": "It meant to close with a key. Originally, it was a property law term for land surrounded completely by someone else's property.",
+   "shots": [
+    {
+     "cue": "property",
+     "type": "image",
+     "src": "images/ep20261229r1675/historic_water_pump_at_bourn.jpg",
+     "caption": "Water pump",
+     "sub": "Old town",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/grantham_market_place_with_a.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "15TH CENTURY",
+   "narration": "You literally needed a legal right of passage just to reach your own farm. The first diplomatic document using it was the Treaty of Madrid.",
+   "shots": [
+    {
+     "cue": "madrid",
+     "type": "image",
+     "src": "images/ep20261229r1675/kings_school_grantham_lincol.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FEUDAL PUZZLE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/grantham_market_place_with_a.jpg",
+   "caption": "Market place",
+   "sub": "Lincolnshire",
+   "move": "out",
+   "old": true,
+   "date": "19TH CENTURY",
+   "narration": "In the old feudal system, European land changed hands constantly through inheritance, purchase, and royal marriages.",
+   "shots": [
+    {
+     "cue": "feudal",
+     "type": "image",
+     "src": "images/ep20261229r1675/st_wulfram_s_church_grantham.jpg",
+     "caption": "St Wulfram's Church",
+     "sub": "Grantham",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany",
+    "Poland"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PRUSSIA TERRITORY",
+   "date": "19TH CENTURY",
+   "narration": "Domains ended up completely surrounded by rival principalities. Look at Prussia before eighteen sixty-six.",
+   "shots": [
+    {
+     "cue": "prussia",
+     "type": "info",
+     "kind": "bars",
+     "title": "Prussian Fragments",
+     "sub": "Discontiguous pieces",
+     "items": [
+      {
+       "label": "Territories",
+       "value": 270.0,
+       "color": "#d4a843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Prussia Fragment Scale",
+   "items": [
+    {
+     "label": "Mainland",
+     "value": "1 Piece",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Total Pieces",
+     "value": "270+ Pieces",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "19TH CENTURY",
+   "narration": "Prussia alone consisted of more than two hundred seventy discontiguous pieces of territory scattered across Europe.",
+   "shots": [
+    {
+     "cue": "europe",
+     "type": "image",
+     "src": "images/ep20261229r1675/an_1806_view_over_grantham_l.jpg",
+     "caption": "Rural view",
+     "sub": "1806",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VANISHING BORDERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/historic_milestone_vandalise.jpg",
+   "caption": "Historic milestone",
+   "sub": "Bourne",
+   "move": "in",
+   "date": "2015",
+   "narration": "Living inside an enclave was a logistical nightmare. Residents faced strict border checks, currency issues, and blocked utilities.",
+   "shots": [
+    {
+     "cue": "nightmare",
+     "type": "image",
+     "src": "images/ep20261229r1675/1800_population_table_for_th.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India",
+    "Bangladesh"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "INDIA BANGLADESH BORDER",
+   "date": "2015",
+   "narration": "So nations started eliminating them. On August first, twenty fifteen, India and Bangladesh signed a massive land boundary agreement.",
+   "shots": [
+    {
+     "cue": "agreement",
+     "type": "info",
+     "kind": "bars",
+     "title": "Enclaves Exchanged",
+     "sub": "2015 Agreement",
+     "items": [
+      {
+       "label": "Exchanged",
+       "value": 162.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Total Removed",
+       "value": 197.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/rural_landscape_upper_tenthi.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2015",
+   "narration": "That single day wiped out one hundred sixty-two first-order enclaves and dozens of nested ones—eliminating one hundred ninety-seven enclaves in total.",
+   "shots": [
+    {
+     "cue": "total",
+     "type": "image",
+     "src": "images/ep20261229r1675/historic_poplars_at_bourne_l.jpg",
+     "caption": "Rural landscape",
+     "move": "in",
+     "sub": "Upper Tenthill"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PRACTICAL ANOMALIES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Austria",
+    "Germany"
+   ],
+   "highlight": [
+    "Austria"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KLEINWALSERTAL",
+   "date": "MODERN ERA",
+   "narration": "Some borders are simply impossible to cross directly. Meet the pene-exclave—places where you must drive through another country just to get home.",
+   "shots": [
+    {
+     "cue": "home",
+     "type": "image",
+     "src": "images/ep20261229r1675/rural_landscape_of_mongausy.jpg",
+     "caption": "Valley landscape",
+     "sub": "Gers",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Austria",
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GERMAN ACCESS",
+   "date": "MODERN ERA",
+   "narration": "Take the Kleinwalsertal, an Austrian valley separated by massive mountains with zero roads connecting it to the rest of Austria.",
+   "shots": [
+    {
+     "cue": "austria",
+     "type": "image",
+     "src": "images/ep20261229r1675/sicily_rural_landscape_south.jpg",
+     "caption": "Mountainous rural view",
+     "sub": "Europe",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/rural_landscape_in_druelle_b.jpg",
+   "caption": "Rural commune",
+   "sub": "France",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "You can only reach it by driving north through Germany. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "germany",
+     "type": "map",
+     "focus": [
+      "Austria",
+      "Germany"
+     ],
+     "highlight": [
+      "Austria",
+      "Germany"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FINAL MAP"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE EUROPEAN EXCEPTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium"
+   ],
+   "highlight": [
+    "Netherlands",
+    "Belgium"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BAARLE BORDERS",
+   "date": "MODERN ERA",
+   "narration": "Most fragmented borders cause endless bureaucratic headaches. But Europe found a way to make the strangest setup on earth completely seamless.",
+   "shots": [
+    {
+     "cue": "seamless",
+     "type": "image",
+     "src": "images/ep20261229r1675/medingen_rural_landscape_202.jpg",
+     "caption": "Border lands",
+     "sub": "Europe",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium"
+   ],
+   "highlight": [
+    "Netherlands"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BAARLE TOWN",
+   "date": "MODERN ERA",
+   "narration": "Welcome to Baarle. Here, the border between the Netherlands and Belgium zigzags straight through houses, coffee shops, and quiet suburban streets.",
+   "shots": [
+    {
+     "cue": "baarle",
+     "type": "image",
+     "src": "images/ep20261229r1675/street_plan_of_grantham_linc.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Baarle Enclaves",
+   "sub": "Total fragments",
+   "items": [
+    {
+     "label": "Belgian Enclaves",
+     "value": 22.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Dutch Counter-Enclaves",
+     "value": 8.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "You can sit in a Dutch kitchen and watch television, while your dining room table sits legally inside Belgium just feet away.",
+   "shots": [
+    {
+     "cue": "kitchen",
+     "type": "image",
+     "src": "images/ep20261229r1675/historic_gateway_in_north_ro.jpg",
+     "caption": "Town gateway",
+     "sub": "Europe",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium"
+   ],
+   "highlight": [
+    "Belgium"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "COUNTER ENCLAVES",
+   "date": "MODERN ERA",
+   "narration": "There are twenty-two Belgian enclaves sitting inside the Netherlands. And inside those, eight Dutch counter-enclaves exist in a complex loop.",
+   "shots": [
+    {
+     "cue": "loop",
+     "type": "image",
+     "src": "images/ep20261229r1675/cook_monument_kealakekua.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/historic_shop_premises_at_bo.jpg",
+   "caption": "Old shop front",
+   "sub": "Baarle",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Back in the day, a front door's exact location decided which country collected your taxes. People actually moved their front doors to pay less.",
+   "shots": [
+    {
+     "cue": "taxes",
+     "type": "image",
+     "src": "images/ep20261229r1675/kings_school_grantham_lincol.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium"
+   ],
+   "highlight": [
+    "Netherlands"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "JURISDICTION SHIFT",
+   "date": "MODERN ERA",
+   "narration": "If tax collectors knocked, residents simply walked through their living room into the other country to escape local jurisdiction entirely.",
+   "shots": [
+    {
+     "cue": "jurisdiction",
+     "type": "image",
+     "src": "images/ep20261229r1675/historic_water_pump_at_bourn.jpg",
+     "caption": "Town pump",
+     "sub": "Archive",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Border Restrictions",
+   "items": [
+    {
+     "label": "Historic checks",
+     "value": "Strict",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Modern flow",
+     "value": "Zero stops",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "Today, both nations belong to the European Union and the Schengen Area. Goods, services, and citizens flow freely with zero restrictions.",
+   "shots": [
+    {
+     "cue": "restrictions",
+     "type": "image",
+     "src": "images/ep20261229r1675/1800_population_table_for_th.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/historic_milestone_vandalise.jpg",
+   "caption": "Boundary marker",
+   "sub": "Baarle",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "You barely notice you crossed an international line unless you look down at the white crosses painted directly onto the pavement.",
+   "shots": [
+    {
+     "cue": "pavement",
+     "type": "map",
+     "focus": [
+      "Belgium"
+     ],
+     "highlight": [
+      "Netherlands",
+      "Belgium"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CROSSING POINT"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ULTIMATE BOUNDARY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/lincolnshire_history_separat.jpg",
+   "caption": "Divided history",
+   "sub": "Archive",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "So why do these bizarre territorial fragments survive at all? Because borders are permanent scars left behind by ancient medieval deals.",
+   "shots": [
+    {
+     "cue": "scars",
+     "type": "image",
+     "src": "images/ep20261229r1675/st_wulfram_s_church_grantham.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany",
+    "Switzerland"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BUSINGEN AM HOCHRHEIN",
+   "date": "MODERN ERA",
+   "narration": "Land was property long before it was a nation-state. Lords traded fields and forests like trading cards without ever checking the map.",
+   "shots": [
+    {
+     "cue": "cards",
+     "type": "image",
+     "src": "images/ep20261229r1675/sicily_rural_landscape_south.jpg",
+     "caption": "Alpine hills",
+     "sub": "Europe",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany",
+    "Switzerland"
+   ],
+   "highlight": [
+    "Switzerland"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SWISS ENCLAVE",
+   "date": "MODERN ERA",
+   "narration": "Take Busingen am Hochrhein, a German town completely surrounded by Switzerland. It uses Swiss francs and even gets its mail through Switzerland.",
+   "shots": [
+    {
+     "cue": "switzerland",
+     "type": "info",
+     "kind": "bars",
+     "title": "Busingen Currencies",
+     "sub": "Local usage",
+     "items": [
+      {
+       "label": "Swiss Franc",
+       "value": 1.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Euro",
+       "value": 1.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "francs",
+     "type": "map",
+     "focus": [
+      "Germany",
+      "Switzerland"
+     ],
+     "highlight": [
+      "Germany"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GERMAN VOTE"
+    },
+    {
+     "cue": "mail",
+     "type": "map",
+     "focus": [
+      "Germany",
+      "Switzerland"
+     ],
+     "highlight": [
+      "Germany",
+      "Switzerland"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO MAP"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GHOST OF BERLIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GERMANY DIVISION",
+   "date": "1945",
+   "narration": "Some enclaves are not just quirks of medieval history. They are the terrifying scars of twentieth-century cold wars.",
+   "shots": [
+    {
+     "cue": "scars",
+     "type": "image",
+     "src": "images/ep20261229r1675/an_1806_view_over_grantham_l.jpg",
+     "caption": "Divided territory",
+     "move": "out",
+     "sub": "Archive"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ALLIED BERLIN",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1945",
+   "narration": "Look at West Berlin after nineteen forty-five. All of Berlin was legally ruled by four Allied powers.",
+   "shots": [
+    {
+     "cue": "allied",
+     "type": "image",
+     "src": "images/ep20261229r1675/rural_landscape_in_aveyron.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EAST BERLIN",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1945",
+   "narration": "But the Soviet Union and East Germany treated East Berlin as an integral part of East Germany.",
+   "shots": [
+    {
+     "cue": "soviet",
+     "type": "info",
+     "kind": "bars",
+     "title": "Berlin Split",
+     "sub": "Post-war status",
+     "items": [
+      {
+       "label": "Sectors",
+       "value": 4.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Soviets",
+       "value": 1.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WEST BERLIN ENCLAVE",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1945",
+   "narration": "That meant West Berlin became a massive de facto enclave surrounded completely by hostile communist territory.",
+   "shots": [
+    {
+     "cue": "enclave",
+     "type": "image",
+     "src": "images/ep20261229r1675/rural_landscape_upper_tenthi.jpg",
+     "caption": "Border zone",
+     "move": "out",
+     "sub": "Europe"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TINY ENCLAVES",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "1945",
+   "narration": "And it gets crazier. Twelve even smaller West Berlin enclaves sat completely separated from the city itself.",
+   "shots": [
+    {
+     "cue": "smaller",
+     "type": "image",
+     "src": "images/ep20261229r1675/historic_poplars_at_bourne_l.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "STEINSTUCKEN'S ISOLATION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "STEINSTUCKEN",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "COLD WAR",
+   "narration": "Take Steinstucken, a tiny hamlet belonging to West Berlin. It was separated from the city by just a few meters of farmland.",
+   "shots": [
+    {
+     "cue": "separated",
+     "type": "image",
+     "src": "images/ep20261229r1675/rural_landscape_of_mongausy.jpg",
+     "caption": "Isolated farmland",
+     "move": "out",
+     "sub": "Europe"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/street_plan_of_grantham_linc.jpg",
+   "caption": "Guarded border",
+   "move": "out",
+   "sub": "Archive",
+   "date": "COLD WAR",
+   "narration": "Residents lived entirely cut off. To get groceries or go to school, they had to cross international borders guarded by armed guards.",
+   "shots": [
+    {
+     "cue": "guards",
+     "type": "image",
+     "src": "images/ep20261229r1675/lincolnshire_map.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "AIRLIFT ACCESS",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "COLD WAR",
+   "narration": "Things got so desperate that the American military had to fly helicopters in and out just to supply the isolated villagers.",
+   "shots": [
+    {
+     "cue": "helicopters",
+     "type": "info",
+     "kind": "bars",
+     "title": "Supply Method",
+     "sub": "Cold War",
+     "items": [
+      {
+       "label": "Road Access",
+       "value": 0.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Air Access",
+       "value": 1.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NEW ROAD",
+   "era": 1945,
+   "realm": "USSR",
+   "date": "COLD WAR",
+   "narration": "Eventually, West Berlin traded a strip of land with East Germany just to build a single connecting road.",
+   "shots": [
+    {
+     "cue": "road",
+     "type": "image",
+     "src": "images/ep20261229r1675/rural_landscape_in_druelle_b.jpg",
+     "caption": "Road connection",
+     "move": "out",
+     "sub": "Archive"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/cook_monument_kealakekua.jpg",
+   "caption": "Reunited city",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Berlin",
+   "date": "COLD WAR",
+   "narration": "That ended Steinstucken's isolation until the Berlin Wall fell and erased the enclave forever.",
+   "shots": [
+    {
+     "cue": "wall",
+     "type": "image",
+     "src": "images/ep20261229r1675/grantham_market_place_with_a.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE STATELESS MILLIONS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/kings_school_grantham_lincol.jpg",
+   "caption": "Stateless lives",
+   "move": "left",
+   "sub": "Archive",
+   "date": "2015",
+   "narration": "Imagine living your entire life without a country. That was the grim reality for thousands trapped inside border enclaves.",
+   "shots": [
+    {
+     "cue": "grim",
+     "type": "image",
+     "src": "images/ep20261229r1675/1800_population_table_for_th.jpg",
+     "caption": "",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India",
+    "Bangladesh"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BORDER POCKETS",
+   "date": "2015",
+   "narration": "Before the twenty fifteen India-Bangladesh agreement, people lived in pockets where police could never enter.",
+   "shots": [
+    {
+     "cue": "agreement",
+     "type": "info",
+     "kind": "bars",
+     "title": "Life in Pockets",
+     "sub": "Before 2015",
+     "items": [
+      {
+       "label": "Schools",
+       "value": 0.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Electricity",
+       "value": 0.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/st_wulfram_s_church_grantham.jpg",
+   "caption": "Neglected well",
+   "move": "left",
+   "sub": "Archive",
+   "date": "2015",
+   "narration": "Hospitals, schools, and electricity were completely non-existent because no government claimed responsibility for the land.",
+   "shots": [
+    {
+     "cue": "government",
+     "type": "image",
+     "src": "images/ep20261229r1675/an_1806_view_over_grantham_l.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Bangladesh"
+   ],
+   "highlight": [
+    "India",
+    "Bangladesh"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE SWAP",
+   "date": "2015",
+   "narration": "When the two governments finally swapped one hundred sixty-two enclaves, residents were given a simple choice.",
+   "shots": [
+    {
+     "cue": "choice",
+     "type": "image",
+     "src": "images/ep20261229r1675/rural_landscape_in_aveyron.jpg",
+     "caption": "Resettled lands",
+     "move": "left",
+     "sub": "South Asia"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Citizen Choice",
+   "sub": "2015 Swap",
+   "items": [
+    {
+     "label": "Stay",
+     "value": 37000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Move",
+     "value": 0.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2015",
+   "narration": "They could stay put and take the nationality of the country surrounding them, or pack up and move.",
+   "shots": [
+    {
+     "cue": "nationality",
+     "type": "image",
+     "src": "images/ep20261229r1675/lincolnshire_history_separat.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ULTIMATE BOUNDARY ANSWER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1675/historic_milestone_vandalise.jpg",
+   "caption": "Chaotic borders",
+   "move": "left",
+   "sub": "Europe",
+   "date": "MODERN ERA",
+   "narration": "So why do enclaves and exclaves exist at all? Because human history is written in chaotic land ownership, not neat lines.",
+   "shots": [
+    {
+     "cue": "ownership",
+     "type": "image",
+     "src": "images/ep20261229r1675/rural_landscape_upper_tenthi.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Germany",
+    "Switzerland"
+   ],
+   "highlight": [
+    "Germany"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FINAL PUZZLE",
+   "date": "MODERN ERA",
+   "narration": "Lords traded medieval fields like trading cards, and those eccentric property deeds somehow turned into modern international borders.",
+   "shots": [
+    {
+     "cue": "deeds",
+     "type": "image",
+     "src": "images/ep20261229r1675/historic_poplars_at_bourne_l.jpg",
+     "caption": "Border hills",
+     "move": "left",
+     "sub": "Europe"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Enclave Totals",
+   "items": [
+    {
+     "label": "Before 2015",
+     "value": "200+",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Today",
+     "value": "Rare",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN ERA",
+   "narration": "Most have vanished through massive diplomatic swaps, but a few survive as living museums of our messy past.",
+   "shots": [
+    {
+     "cue": "survive",
+     "type": "image",
+     "src": "images/ep20261229r1675/historic_gateway_in_north_ro.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Belgium"
+   ],
+   "highlight": [
+    "Netherlands",
+    "Belgium"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FINAL MAP",
+   "date": "MODERN ERA",
+   "narration": "What is the weirdest border quirk near where you live? Let me know in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261229r1675/historic_shop_premises_at_bo.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  }
+ ]
+}
