@@ -1,0 +1,50 @@
+{
+ "title": " / FROM ONE PEAK",
+ "shortTitle": [
+  "",
+  "FROM ONE PEAK"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1670/the_hills_of_the_isle_of_man.jpg",
+   "caption": "Hills of Man",
+   "sub": "Isle of Man",
+   "move": "in",
+   "narration": "From the summit of Snaefell, an old saying claims you can see six kingdoms.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1670/sound_iom_jpg.jpg",
+   "caption": "The Sound",
+   "sub": "Isle of Man",
+   "move": "left",
+   "narration": "Those include Man, Scotland, England, Ireland, Wales, and Heaven itself.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Isle of Man"
+   ],
+   "highlight": [
+    "Isle of Man"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SNAEFELL",
+   "narration": "Catch the full breakdown on the main Polo channel right now.",
+   "shots": [],
+   "bg": "images/ep20261229r1670/10_isle_of_wight_ia_dr_10_is.jpg"
+  }
+ ]
+}

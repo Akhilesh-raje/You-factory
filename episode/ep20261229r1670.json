@@ -1,0 +1,844 @@
+{
+ "title": "Why Is It ILLEGAL to Own a Cat on This Island?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "map",
+   "focus": [
+    "Isle of Man"
+   ],
+   "highlight": [
+    "Isle of Man"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IRISH SEA",
+   "date": "PRESENT DAY",
+   "narration": "Picture an island sitting right in the middle of the Irish Sea. I'm Maya, welcome to Polo—and this story honestly surprised me.",
+   "shots": [
+    {
+     "cue": "island",
+     "type": "image",
+     "src": "images/ep20261229r1670/isle_of_man_west_coast_geogr.jpg",
+     "caption": "Rugged coast",
+     "sub": "Isle of Man",
+     "move": "left"
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261229r1670/cmglee_douglas_isle_of_man_a.jpg",
+     "caption": "Aerial view",
+     "sub": "Douglas",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TAILLESS CAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/a_rumpy_manx_cat.jpg",
+   "caption": "Rumpy Manx cat",
+   "sub": "Isle of Man",
+   "move": "right",
+   "date": "HISTORIC TIMES",
+   "narration": "Humans have lived here since before 6500 BC. But today, the island is most famous for a very specific feline with no tail at all.",
+   "shots": [
+    {
+     "cue": "feline",
+     "type": "image",
+     "src": "images/ep20261229r1670/orange_stumpy_tail_manx.jpg",
+     "caption": "Stumpy tail Manx",
+     "sub": "Isle of Man",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NORSE KINGS AND PARLIAMENT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/isle_of_man_peel_castle.jpg",
+   "caption": "Peel Castle",
+   "sub": "Isle of Man",
+   "move": "out",
+   "date": "979 AD",
+   "narration": "Vikings raided these shores in the eighth century. They set up Tynwald, which claims to be the oldest continuously governing parliament in the world.",
+   "shots": [
+    {
+     "cue": "they",
+     "type": "image",
+     "src": "images/ep20261229r1670/peel_cathedral_01_jpg.jpg",
+     "caption": "Peel Cathedral",
+     "sub": "Isle of Man",
+     "move": "right"
+    },
+    {
+     "cue": "parliament",
+     "type": "image",
+     "src": "images/ep20261229r1670/isle_of_man_token_from_1813.jpg",
+     "caption": "Historic token",
+     "sub": "Isle of Man",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CROWN DEPENDENCY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/isle_of_man_passport_blue.jpg",
+   "caption": "Manx passport",
+   "sub": "Isle of Man",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "The United Kingdom handles its defense. Yet the island retains its own government, laws, and separate international identity as a Crown Dependency.",
+   "shots": [
+    {
+     "cue": "defense",
+     "type": "image",
+     "src": "images/ep20261229r1670/douglas_sea_terminal_isle_of.jpg",
+     "caption": "Sea terminal",
+     "sub": "Douglas",
+     "move": "out"
+    },
+    {
+     "cue": "dependency",
+     "type": "image",
+     "src": "images/ep20261229r1670/isle_of_man_constabulary_con.jpg",
+     "caption": "Traffic stop",
+     "sub": "Douglas",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SANCTUARIES OF THE SEA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/calf_of_man.jpg",
+   "caption": "Calf of Man aerial",
+   "sub": "Irish Sea",
+   "move": "in",
+   "fit": "contain",
+   "date": "2016",
+   "narration": "UNESCO awarded the island biosphere reserve status. Nearby protected islets like the Calf of Man act as sensitive bird sanctuaries where cats are strictly kept out to save nesting seabirds!",
+   "shots": [
+    {
+     "cue": "biosphere",
+     "type": "image",
+     "src": "images/ep20261229r1670/sound_iom_jpg.jpg",
+     "caption": "The Sound",
+     "sub": "Isle of Man",
+     "move": "left"
+    },
+    {
+     "cue": "sensitive",
+     "type": "image",
+     "src": "images/ep20261229r1670/the_hills_of_the_isle_of_man.jpg",
+     "caption": "Hills of Man",
+     "sub": "Isle of Man",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE FINAL QUESTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/isle_of_man_1_crown_1970_eli.jpg",
+   "caption": "One Crown coin",
+   "sub": "Isle of Man",
+   "move": "right",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "So would you visit an island ruled by cats and kings? I'm Maya, this was Polo—subscribe for a new story every day, and let me know in the comments what you think!",
+   "shots": [
+    {
+     "cue": "kings",
+     "type": "image",
+     "src": "images/ep20261229r1670/the_legs_of_man_isle_of_man.jpg",
+     "caption": "Legs of Man sculpture",
+     "sub": "Isle of Man",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRETS OF THE IRISH SEA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Isle of Man"
+   ],
+   "highlight": [
+    "Isle of Man"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "IRISH SEA",
+   "date": "BRITISH DEPENDENCY",
+   "narration": "Let us dig deeper into this self-governing British Crown Dependency nestled right between Great Britain and Ireland.",
+   "shots": [
+    {
+     "cue": "dependency",
+     "type": "image",
+     "src": "images/ep20261229r1670/100_isle_of_man_ia_dr_100_is.jpg",
+     "caption": "Historic mapping",
+     "sub": "Isle of Man",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "ireland",
+     "type": "image",
+     "src": "images/ep20261229r1670/1780_raynal_and_bonne_map_of.jpg",
+     "caption": "British Isles map",
+     "sub": "18th Century",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VIKINGS AND ROYAL PASTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/peel_peel_bay_beach_geograph.jpg",
+   "caption": "Peel Bay",
+   "sub": "Isle of Man",
+   "move": "in",
+   "date": "MEDIEVAL ERA",
+   "narration": "Norsemen founded the Kingdom of the Isles here centuries ago. They left behind a legacy of kings, castles, and coastal strongholds.",
+   "shots": [
+    {
+     "cue": "here",
+     "type": "image",
+     "src": "images/ep20261229r1670/138_of_abrisz_der_brandenbur.jpg",
+     "caption": "Antique engraving",
+     "sub": "European Archive",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "strongholds",
+     "type": "image",
+     "src": "images/ep20261229r1670/shivering_timbers_since_the.jpg",
+     "caption": "Historic timber",
+     "sub": "Isle of Man",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FENCIBLES AND FORTRESSES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/isle_of_man_by_sentinel_2.jpg",
+   "caption": "Satellite view",
+   "sub": "Isle of Man",
+   "move": "right",
+   "fit": "contain",
+   "date": "18TH CENTURY",
+   "narration": "During the Napoleonic Wars, local regiments like the Royal Manx Fencibles were raised to protect these remote shores from foreign fleets.",
+   "shots": [
+    {
+     "cue": "wars",
+     "type": "image",
+     "src": "images/ep20261229r1670/print_map_bm_1848_0212_6.jpg",
+     "caption": "Classical ruins",
+     "sub": "Archive",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "fleets",
+     "type": "image",
+     "src": "images/ep20261229r1670/nautical_chart_of_mediterran.jpg",
+     "caption": "Nautical chart",
+     "sub": "Mediterranean",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MODERN FINANCE AND HERITAGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/the_national_sports_centre_g.jpg",
+   "caption": "National Sports Centre",
+   "sub": "Isle of Man",
+   "move": "out",
+   "date": "RECENT DECADES",
+   "narration": "Today, the island is known for low taxes, offshore banking, and the famous TT Motorcycle Races that draw crowds every single year.",
+   "shots": [
+    {
+     "cue": "banking",
+     "type": "image",
+     "src": "images/ep20261229r1670/bee_gees_plaque_union_mills.jpg",
+     "caption": "Bee Gees plaque",
+     "sub": "Union Mills",
+     "move": "right"
+    },
+    {
+     "cue": "races",
+     "type": "image",
+     "src": "images/ep20261229r1670/manx_loaghtan.jpg",
+     "caption": "Manx Loaghtan sheep",
+     "sub": "Ramsey",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANSWERING THE GREAT MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/manx_cat_latte.jpg",
+   "caption": "Adult Manx cat",
+   "sub": "Isle of Man",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "Does this island really have no cats at all? The truth is, it actually does have cats—specifically the world-famous tailless Manx cat.",
+   "shots": [
+    {
+     "cue": "truth",
+     "type": "image",
+     "src": "images/ep20261229r1670/a_rumpy_manx_cat.jpg",
+     "caption": "Rumpy Manx cat",
+     "sub": "Isle of Man",
+     "move": "out"
+    },
+    {
+     "cue": "tailless",
+     "type": "image",
+     "src": "images/ep20261229r1670/orange_stumpy_tail_manx.jpg",
+     "caption": "Stumpy tail cat",
+     "sub": "Isle of Man",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CLOSING THE LOOP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/model_of_the_church_of_the_h.jpg",
+   "caption": "Historic model",
+   "sub": "British Museum",
+   "move": "in",
+   "old": true,
+   "date": "PRESENT DAY",
+   "narration": "So why do people ask if there are none? Perhaps because protected wildlife islets like the Calf of Man keep predators out to save seabirds. What other strange island secrets should we uncover next? Drop your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "seabirds",
+     "type": "image",
+     "src": "images/ep20261229r1670/10_isle_of_wight_ia_dr_10_is.jpg",
+     "caption": "Archive map",
+     "sub": "British Isles",
+     "move": "left"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261229r1670/ile_de_man_btv1b530103337.jpg",
+     "caption": "Antique map",
+     "sub": "18th Century",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LANGUAGE OF MANN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ireland",
+    "Isle of Man"
+   ],
+   "highlight": [
+    "Isle of Man"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GAELIC ROOTS",
+   "date": "5TH CENTURY AD",
+   "narration": "Let us trace the ancient roots of this isolated island in the Irish Sea. Gaelic cultural influences arrived by the fifth century AD, bringing a distinct language that shaped local identity for generations to come.",
+   "shots": [
+    {
+     "cue": "island",
+     "type": "image",
+     "src": "images/ep20261229r1670/1780_raynal_and_bonne_map_of.jpg",
+     "caption": "British Isles map",
+     "sub": "18th Century",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "language",
+     "type": "image",
+     "src": "images/ep20261229r1670/100_isle_of_man_ia_dr_100_is.jpg",
+     "caption": "Historic mapping",
+     "sub": "Isle of Man",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CHRISTIAN MISSIONARIES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/peel_cathedral_01_jpg.jpg",
+   "caption": "Peel Cathedral",
+   "sub": "Isle of Man",
+   "move": "out",
+   "date": "MEDIEVAL TIMES",
+   "narration": "Irish missionaries followed Saint Patrick to spread Christianity across the rocky shores. They built more than two hundred small chapels known as keeills, dotting the rugged landscape with quiet sanctuaries.",
+   "shots": [
+    {
+     "cue": "chapels",
+     "type": "image",
+     "src": "images/ep20261229r1670/peel_peel_bay_beach_geograph.jpg",
+     "caption": "Peel Bay",
+     "sub": "Isle of Man",
+     "move": "right"
+    },
+    {
+     "cue": "sanctuaries",
+     "type": "image",
+     "src": "images/ep20261229r1670/isle_of_man_peel_castle.jpg",
+     "caption": "Peel Castle",
+     "sub": "Isle of Man",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SCOTTISH AND ENGLISH STRUGGLES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Isle of Man"
+   ],
+   "highlight": [
+    "Isle of Man"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KINGDOM OF THE ISLES",
+   "date": "13TH CENTURY",
+   "narration": "Control shifted dramatically between Scotland and England over the centuries. In twelve sixty-six, Norway sold its suzerainty to Scotland, leading to years of sieges and battles at historic strongholds like Castle Rushen.",
+   "shots": [
+    {
+     "cue": "scotland",
+     "type": "image",
+     "src": "images/ep20261229r1670/shivering_timbers_since_the.jpg",
+     "caption": "Historic timber",
+     "sub": "Isle of Man",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "strongholds",
+     "type": "image",
+     "src": "images/ep20261229r1670/print_map_bm_1848_0212_6.jpg",
+     "caption": "Classical ruins",
+     "sub": "Archive",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VOTES FOR WOMEN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/isle_of_man_token_from_1813.jpg",
+   "caption": "Historic token",
+   "sub": "Isle of Man",
+   "move": "in",
+   "old": true,
+   "date": "1881 AD",
+   "narration": "By eighteen eighty-one, the island's parliament made history. Tynwald became the first national legislative body in the world to give women the right to vote in a general election.",
+   "shots": [
+    {
+     "cue": "parliament",
+     "type": "image",
+     "src": "images/ep20261229r1670/ile_de_man_btv1b530103337.jpg",
+     "caption": "Antique map",
+     "sub": "18th Century",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "vote",
+     "type": "image",
+     "src": "images/ep20261229r1670/post_medieval_to_early_moder.jpg",
+     "caption": "Seal matrix",
+     "sub": "Historic Artifact",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ISLAND GEOGRAPHY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/the_hills_of_the_isle_of_man.jpg",
+   "caption": "Hills of Man",
+   "sub": "Isle of Man",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "The landscape spans fifty-two kilometers in length with a single mountain higher than six hundred meters called Snaefell. Legend says you can see six different kingdoms from its windy summit on a clear day.",
+   "shots": [
+    {
+     "cue": "mountain",
+     "type": "image",
+     "src": "images/ep20261229r1670/isle_of_man_west_coast_geogr.jpg",
+     "caption": "West coast",
+     "sub": "Isle of Man",
+     "move": "in"
+    },
+    {
+     "cue": "summit",
+     "type": "image",
+     "src": "images/ep20261229r1670/sound_iom_jpg.jpg",
+     "caption": "The Sound",
+     "sub": "Isle of Man",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CLIMATE AND WEATHER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/isle_of_man_by_sentinel_2.jpg",
+   "caption": "Satellite view",
+   "sub": "Isle of Man",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "Mild oceanic conditions keep air frost rare thanks to the surrounding Irish Sea. Yet prevailing south-westerly winds bring higher average rainfall than the rest of the British Isles combined.",
+   "shots": [
+    {
+     "cue": "sea",
+     "type": "image",
+     "src": "images/ep20261229r1670/calf_of_man.jpg",
+     "caption": "Calf of Man aerial",
+     "sub": "Irish Sea",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "rainfall",
+     "type": "image",
+     "src": "images/ep20261229r1670/the_rugged_coast_of_the_isle.jpg",
+     "caption": "Rugged coast",
+     "sub": "Isle of Man",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MODERN ECONOMY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/douglas_sea_terminal_isle_of.jpg",
+   "caption": "Sea terminal",
+   "sub": "Douglas",
+   "move": "left",
+   "date": "RECENT DECADES",
+   "narration": "Today's economy thrives on low taxes and offshore banking. Insurance, online gambling, and information technology each generate substantial shares of the gross national income, attracting wealth from across the globe.",
+   "shots": [
+    {
+     "cue": "banking",
+     "type": "image",
+     "src": "images/ep20261229r1670/cmglee_douglas_isle_of_man_a.jpg",
+     "caption": "Aerial view",
+     "sub": "Douglas",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "gross",
+     "type": "image",
+     "src": "images/ep20261229r1670/the_national_sports_centre_g.jpg",
+     "caption": "National Sports Centre",
+     "sub": "Isle of Man",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WORLD WAR INTERINTERNMENT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/isle_of_man_constabulary_con.jpg",
+   "caption": "Traffic stop",
+   "sub": "Douglas",
+   "move": "in",
+   "date": "20TH CENTURY",
+   "narration": "During both World Wars, the island served a very different purpose. It held the second largest number of civilian internees in the British Isles within its secure detention camps.",
+   "shots": [
+    {
+     "cue": "purpose",
+     "type": "image",
+     "src": "images/ep20261229r1670/10_isle_of_wight_ia_dr_10_is.jpg",
+     "caption": "Archive map",
+     "sub": "British Isles",
+     "move": "left"
+    },
+    {
+     "cue": "camps",
+     "type": "image",
+     "src": "images/ep20261229r1670/england_illustrated_or_a_com.jpg",
+     "caption": "Illustrated book",
+     "sub": "Archive",
+     "move": "out",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WILDLIFE RESERVES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/manx_loaghtan.jpg",
+   "caption": "Manx Loaghtan sheep",
+   "sub": "Ramsey",
+   "move": "right",
+   "date": "2016",
+   "narration": "UNESCO recognition in twenty sixteen protected its rich biodiversity. Strict conservation rules on nearby islets ensure that vulnerable nesting seabirds remain safe from introduced predatory mammals.",
+   "shots": [
+    {
+     "cue": "biodiversity",
+     "type": "image",
+     "src": "images/ep20261229r1670/bee_gees_plaque_union_mills.jpg",
+     "caption": "Bee Gees plaque",
+     "sub": "Union Mills",
+     "move": "in"
+    },
+    {
+     "cue": "seabirds",
+     "type": "image",
+     "src": "images/ep20261229r1670/the_legs_of_man_isle_of_man.jpg",
+     "caption": "Legs of Man sculpture",
+     "sub": "Isle of Man",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TAILLESS BREED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/manx_cat_latte.jpg",
+   "caption": "Adult Manx cat",
+   "sub": "Isle of Man",
+   "move": "out",
+   "date": "HISTORIC TIMES",
+   "narration": "So why do people wonder if cats live here at all? The famous Manx cat evolved its iconic short or absent tail right on these isolated shores centuries ago.",
+   "shots": [
+    {
+     "cue": "famous",
+     "type": "image",
+     "src": "images/ep20261229r1670/1696_coronelli_map_of_the_gr.jpg",
+     "caption": "Rumpy Manx cat",
+     "move": "in",
+     "sub": "Isle of Man"
+    },
+    {
+     "cue": "tail",
+     "type": "image",
+     "src": "images/ep20261229r1670/rumpy_riser_manx_kitten.jpg",
+     "caption": "Stumpy tail cat",
+     "move": "in",
+     "sub": "Isle of Man"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ISLAND LEGENDS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/1696_coronelli_map_of_the_gr.jpg",
+   "caption": "Manx kitten",
+   "move": "out",
+   "sub": "Isle of Man",
+   "date": "ANCIENT MYTH",
+   "narration": "Legends even connect the island to Manannán mac Lir, the Gaelic god of the sea. Some myths say the land took its very name from this powerful maritime deity.",
+   "shots": [
+    {
+     "cue": "gaelic",
+     "type": "image",
+     "src": "images/ep20261229r1670/138_of_abrisz_der_brandenbur.jpg",
+     "caption": "Antique engraving",
+     "sub": "European Archive",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "deity",
+     "type": "image",
+     "src": "images/ep20261229r1670/rumpy_riser_manx_kitten.jpg",
+     "caption": "Great Lakes map",
+     "move": "out",
+     "sub": "Historical Archive"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANSWERING THE MYSTERY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1670/isle_of_man_1_crown_1970_eli.jpg",
+   "caption": "One Crown coin",
+   "sub": "Isle of Man",
+   "move": "in",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "The island actually has plenty of cats—just uniquely tailless ones. What other hidden island oddities should we explore next? Drop your thoughts in the comments below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "oddities",
+     "type": "image",
+     "src": "images/ep20261229r1670/model_of_the_church_of_the_h.jpg",
+     "caption": "Historic model",
+     "sub": "British Museum",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261229r1670/isle_of_man_passport_blue.jpg",
+     "caption": "Manx passport",
+     "sub": "Isle of Man",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "title": " / ON THIS ISLAND",
+ "shortTitle": [
+  "",
+  "ON THIS ISLAND"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1670/calf_of_man.jpg",
+   "caption": "Calf of Man",
+   "sub": "Isle of Man",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Certain sensitive bird sanctuaries on the Isle of Man ban cats entirely to protect nesting seabirds.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1670/a_rumpy_manx_cat.jpg",
+   "caption": "Manx cat",
+   "sub": "Isle of Man",
+   "move": "left",
+   "narration": "The island is also famous for the Manx cat, a unique breed with short or missing tails.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Isle of Man"
+   ],
+   "highlight": [
+    "Isle of Man"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "IRISH SEA",
+   "narration": "Watch the full story on Polo to discover more unusual island secrets!",
+   "shots": [],
+   "bg": "images/ep20261229r1670/10_isle_of_wight_ia_dr_10_is.jpg"
+  }
+ ]
+}

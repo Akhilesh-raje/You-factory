@@ -1,0 +1,51 @@
+{
+ "title": " / IN THE WORLD",
+ "shortTitle": [
+  "",
+  "IN THE WORLD"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1670/isle_of_man_peel_castle.jpg",
+   "caption": "Peel Castle",
+   "sub": "Isle of Man",
+   "move": "in",
+   "narration": "The Isle of Man parliament, Tynwald, claims continuous existence since 979 or earlier.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Isle of Man"
+   ],
+   "highlight": [
+    "Isle of Man"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "IRISH SEA",
+   "narration": "It is a self-governing British Crown Dependency located right in the Irish Sea.",
+   "shots": [],
+   "bg": "images/ep20261229r1670/10_isle_of_wight_ia_dr_10_is.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1670/isle_of_man_token_from_1813.jpg",
+   "caption": "Historic token",
+   "sub": "Isle of Man",
+   "move": "out",
+   "old": true,
+   "narration": "Subscribe to Polo for more untold histories every single day.",
+   "shots": []
+  }
+ ]
+}
