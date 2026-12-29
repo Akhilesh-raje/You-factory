@@ -793,10 +793,10 @@
  },
  {
   "run": "52409284259",
-  "date": "2026-12-29 00:07",
+  "date": "2026-12-29 00:08",
   "step": "6 Upload to YouTube",
   "kind": "transient",
-  "summary": "The YouTube upload step and the Google Drive archiving step failed, likely due to a temporary network timeout or API hiccup while connecting to Google services.",
+  "summary": "The YouTube upload step failed due to a temporary network timeout or API hiccup while communicating with the YouTube Data API.",
   "action": "re-ran the factory once"
  }
 ]
