@@ -1,0 +1,52 @@
+{
+ "title": "THE YELLOW GLOW / OF WHITE BATS",
+ "shortTitle": [
+  "THE YELLOW GLOW",
+  "OF WHITE BATS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1652/ectophylla_alba_costa_rica.jpg",
+   "caption": "White bat in Tortuguero",
+   "sub": "Costa Rica",
+   "move": "in",
+   "narration": "Their ears, nose-leaf, and lips blaze with a bright yellowish-orange color. They are the first mammal known to have enough pigments in their skin to generate conspicuous color.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1652/ectophylla_alba_in_hand.jpg",
+   "caption": "White bat in hand",
+   "sub": "Costa Rica",
+   "move": "left",
+   "fit": "contain",
+   "narration": "They isolate these carotenoids directly from their strict diet, eating almost exclusively the fruits of a single species of wild fig tree.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Costa Rica",
+    "Honduras"
+   ],
+   "highlight": [
+    "Costa Rica"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "RESEARCH SITES",
+   "narration": "Scientists are even researching how these bats process pigments to better understand treatments for human macular degeneration.",
+   "shots": [],
+   "bg": "images/ep20261229r1652/brown_throated_three_toed_sl.jpg"
+  }
+ ]
+}
