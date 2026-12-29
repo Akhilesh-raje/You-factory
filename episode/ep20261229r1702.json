@@ -1,0 +1,662 @@
+{
+ "title": "Why Does This 1.5-Meter SALAMANDER Breathe Through Its Skin?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/japanese_giant_salamander_in.jpg",
+   "caption": "The giant in the stream",
+   "sub": "Tottori Prefecture",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "This giant predator is about the size of a grown man. It lives in cold mountain streams. But it almost never uses its lungs to breathe. Polo here. I'm Maya, and this story honestly blew my mind. How does a 1.5-meter animal survive without venturing out of the water onto land?",
+   "shots": [
+    {
+     "cue": "lungs",
+     "type": "image",
+     "src": "images/ep20261229r1702/andrias_japonicus_mhnt_amp_1.jpg",
+     "caption": "Skull of a giant",
+     "sub": "Honshu, Japan",
+     "move": "left"
+    },
+    {
+     "cue": "maya",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HOME OF THE GIANT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/japanese_giant_salamanders_i.jpg",
+   "caption": "Camouflaged predator",
+   "sub": "Western Japan",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "Imagine you are standing in a clear stream in Japan. You look down at the rocks. Suddenly, a patch of brown mud starts to move. It has a huge, flat head. Its mouth is as wide as its entire body. This is the Japanese giant salamander.",
+   "shots": [
+    {
+     "cue": "head",
+     "type": "image",
+     "src": "images/ep20261229r1702/andrias_japonicus_temminck_1.jpg",
+     "caption": "Illustration from 1836",
+     "sub": "Early records",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Giant Size",
+   "items": [
+    {
+     "label": "House Cat",
+     "value": "0.5 meters",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Giant Salamander",
+     "value": "1.5 meters",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "It is the third-largest amphibian on Earth. It can grow to about 1.5 meters long. That is nearly 5 feet. It can weigh about 25 kilograms. But for a long time, the rest of the world had no idea it even existed. Then, a doctor arrived in Nagasaki.",
+   "shots": [
+    {
+     "cue": "nagasaki",
+     "type": "map",
+     "focus": [
+      "Japan"
+     ],
+     "highlight": [
+      "Japan"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DEJIMA ISLAND"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DOCTOR'S PRIZE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DEJIMA TRADING POST",
+   "date": "1820S",
+   "narration": "In the 1820s, a German physician named Philipp Franz von Siebold was living on Dejima. That was a tiny artificial island in Nagasaki harbor. Japan was mostly closed to the world. But Siebold was curious. He saw a creature the locals called the 'hanzaki'.",
+   "shots": [
+    {
+     "cue": "siebold",
+     "type": "image",
+     "src": "images/ep20261229r1702/andrias_japonicus_temminck_1.jpg",
+     "caption": "First European records",
+     "sub": "1830s",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Netherlands"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "JOURNEY TO LEIDEN",
+   "date": "1820S",
+   "narration": "He managed to capture one. He didn't just study it. He shipped it all the way back to the Netherlands. It ended up in Leiden. People were stunned. This wasn't just a big lizard. It was a living relic. But they soon noticed something very strange about how it lived.",
+   "shots": [
+    {
+     "cue": "relic",
+     "type": "image",
+     "src": "images/ep20261229r1702/andrias_japonicus_mhnt_amp_1.jpg",
+     "caption": "Ancient anatomy",
+     "sub": "Leiden Museum",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/japanese_giant_salamander_in.jpg",
+   "caption": "Wrinkled skin",
+   "sub": "Close-up view",
+   "move": "right",
+   "date": "1820S",
+   "narration": "These salamanders are fully aquatic. They never leave the water. They have lungs, but they rarely use them to breathe air. Instead, they have evolved a much more efficient trick. It is all about their skin. If you look closely, you will see it is covered in deep, heavy wrinkles.",
+   "shots": [
+    {
+     "cue": "wrinkles",
+     "type": "image",
+     "src": "images/ep20261229r1702/the_biology_of_the_amphibia.jpg",
+     "caption": "Amphibian anatomy",
+     "sub": "1931 Diagram",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/axolot_s_skin_ambystoma_mexi.jpg",
+   "caption": "Related skin types",
+   "sub": "Aquatic breathing",
+   "move": "left",
+   "date": "1820S",
+   "narration": "These aren't just for looks. Those folds of skin are there to increase the total surface area of the body. Think of it like a radiator. The more skin that touches the water, the more oxygen the salamander can pull directly into its blood. But this trick only works in one specific place.",
+   "shots": [
+    {
+     "cue": "radiator",
+     "type": "info",
+     "kind": "bars",
+     "title": "Breathing Methods",
+     "sub": "Oxygen Source",
+     "items": [
+      {
+       "label": "Lungs",
+       "value": 10.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Skin",
+       "value": 90.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MOUNTAIN HABITATS",
+   "date": "1820S",
+   "narration": "They need fast-flowing water. Why? Because moving water is full of oxygen. If the water stops moving, the salamander can't get enough air through its skin. It is trapped. This is why you only find them in cold mountain streams. But how do they find food in the pitch black?",
+   "shots": [
+    {
+     "cue": "trapped",
+     "type": "image",
+     "src": "images/ep20261229r1702/japanese_giant_salamanders_i.jpg",
+     "caption": "Flowing stream habitat",
+     "sub": "Tottori",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EYES LIKE STONES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/hanagami_danjo_no_jo_arakage.jpg",
+   "caption": "Tiny eyes",
+   "move": "in",
+   "fit": "contain",
+   "sub": "No eyelids",
+   "date": "BIOLOGY",
+   "narration": "The Japanese giant salamander is almost entirely nocturnal. It hunts at night. But here is the problem. It has tiny, bead-like eyes. It has no eyelids. And honestly? Its eyesight is terrible. It can barely see what is right in front of its face.",
+   "shots": [
+    {
+     "cue": "terrible",
+     "type": "image",
+     "src": "images/ep20261229r1702/wilsons_promontory_national.jpg",
+     "caption": "Skull structure",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Limited vision"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/axolot_s_skin_ambystoma_mexi.jpg",
+   "caption": "Sensory skin",
+   "sub": "Lateral line system",
+   "move": "right",
+   "date": "BIOLOGY",
+   "narration": "So, it uses a sixth sense. Its skin is covered in special sensory cells called the lateral line system. These are shaped like tiny hairs. They are actually very similar to the hair cells inside your own inner ear. They don't hear sound, though. They feel vibrations.",
+   "shots": [
+    {
+     "cue": "vibrations",
+     "type": "image",
+     "src": "images/ep20261229r1702/the_biology_of_the_amphibia.jpg",
+     "caption": "Nervous system",
+     "sub": "1930s study",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/sydney_au_darling_harbour_20.jpg",
+   "caption": "Wait and strike",
+   "move": "in",
+   "sub": "Nocturnal hunter",
+   "date": "BIOLOGY",
+   "narration": "When a crab or a fish swims nearby, it creates a tiny ripple in the water. The salamander feels that ripple on its skin. It knows exactly where the prey is without ever seeing it. Then, it strikes. Its mouth opens as wide as its body. It creates a vacuum that sucks the prey inside.",
+   "shots": [
+    {
+     "cue": "vacuum",
+     "type": "image",
+     "src": "images/ep20261229r1702/screenshot_20210421_155139_g.jpg",
+     "caption": "Amphibian feeding",
+     "sub": "Suction mechanism",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Life Expectancy",
+   "sub": "Years",
+   "items": [
+    {
+     "label": "Wild",
+     "value": 80.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Captive",
+     "value": 52.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "BIOLOGY",
+   "narration": "It eats almost anything. Freshwater crabs, insects, frogs, and even small mammals. But it doesn't need to eat often. It has an incredibly slow metabolism. If food is scarce, it can go for weeks without a single meal. This patience is what lets it live so long.",
+   "shots": [
+    {
+     "cue": "patience",
+     "type": "image",
+     "src": "images/ep20261229r1702/hanagami_danjo_no_jo_arakage.jpg",
+     "caption": "Slow life",
+     "move": "out",
+     "fit": "contain",
+     "sub": "80-year lifespan"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/wilsons_promontory_national.jpg",
+   "caption": "",
+   "move": "out",
+   "fit": "contain",
+   "date": "BIOLOGY",
+   "narration": "In the wild, these giants can live for nearly 80 years. One individual in the Netherlands lived in a zoo for 52 years. They have no natural competitors in their streams. They are the kings of the river. But once a year, the kings have to fight for a home.",
+   "shots": [
+    {
+     "cue": "fight",
+     "type": "image",
+     "src": "images/ep20261229r1702/sydney_au_darling_harbour_20.jpg",
+     "caption": "Legendary struggle",
+     "move": "out",
+     "sub": "1830s Art"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DEN MASTER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BREEDING GROUNDS",
+   "date": "LATE AUGUST",
+   "narration": "Mating season starts in late August. This is when things get aggressive. The large males find underwater burrows. These are the best nesting sites. Only the biggest, strongest males can hold onto them. We call these successful males 'den masters'.",
+   "shots": [
+    {
+     "cue": "masters",
+     "type": "image",
+     "src": "images/ep20261229r1702/screenshot_20210421_155139_g.jpg",
+     "caption": "Competing for space",
+     "move": "out",
+     "fit": "contain",
+     "sub": "River bed"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/hanagami_danjo_no_jo_arakage.jpg",
+   "caption": "Guarding the den",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Parental care",
+   "date": "LATE AUGUST",
+   "narration": "The den master cleans his home perfectly. He guards the entrance against other males. When a female enters, they mate. But the den master's job is just beginning. After the female leaves, he stays behind. He is the one who raises the kids.",
+   "shots": [
+    {
+     "cue": "raises",
+     "type": "image",
+     "src": "images/ep20261229r1702/andrias_japonicus_mhnt_amp_1.jpg",
+     "caption": "Life cycle",
+     "move": "left",
+     "sub": "1931 study"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/japanese_giant_salamander_in.jpg",
+   "caption": "Fanning the eggs",
+   "move": "left",
+   "sub": "Oxygen flow",
+   "date": "LATE AUGUST",
+   "narration": "For months, he guards the eggs. He uses his big tail to fan the water over them. This keeps the water fresh and full of oxygen. He even kicks his legs to sweep away debris. If he didn't do this, the eggs would grow mold and die. But he is also a harsh judge.",
+   "shots": [
+    {
+     "cue": "mold",
+     "type": "image",
+     "src": "images/ep20261229r1702/japanese_giant_salamanders_i.jpg",
+     "caption": "Egg development",
+     "move": "left",
+     "sub": "Amphibian health"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/andrias_japonicus_temminck_1.jpg",
+   "caption": "The predator's jaw",
+   "move": "left",
+   "sub": "Cleaning the nest",
+   "date": "LATE AUGUST",
+   "narration": "If the den master sees an egg that is dead or infected, he eats it. Scientists call this 'hygienic filial cannibalism'. By eating the bad eggs, he stops the infection from spreading to the healthy ones. He stays in that den until the following spring. It is a long, lonely vigil.",
+   "shots": [
+    {
+     "cue": "spring",
+     "type": "image",
+     "src": "images/ep20261229r1702/the_biology_of_the_amphibia.jpg",
+     "caption": "Hatchling stage",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Survival"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CHANGING RIVERS",
+   "date": "LATE AUGUST",
+   "narration": "This dedication has kept the species alive for millions of years. They are like living fossils. But today, they are facing a threat that their skin-breathing trick can't solve. Their rivers are changing. And it is happening faster than they can adapt.",
+   "shots": [
+    {
+     "cue": "adapt",
+     "type": "image",
+     "src": "images/ep20261229r1702/axolot_s_skin_ambystoma_mexi.jpg",
+     "caption": "Ancient struggle",
+     "move": "left",
+     "sub": "Modern threats"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HALF-SPLIT FISH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/wilsons_promontory_national.jpg",
+   "caption": "The Hanzaki legend",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Izumo, Japan",
+   "date": "MODERN DAY",
+   "narration": "In Japan, the giant salamander is a legend. In some towns, they call it the 'hanzaki'. This literally means 'half-split'. There was a belief that even if you ripped one in half, it would continue to live. That isn't true, of course. But it shows how tough people thought they were.",
+   "shots": [
+    {
+     "cue": "tough",
+     "type": "image",
+     "src": "images/ep20261229r1702/sydney_au_darling_harbour_20.jpg",
+     "caption": "Resilient giant",
+     "move": "left",
+     "sub": "Natural monument"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DAMMED RIVERS",
+   "date": "MODERN DAY",
+   "narration": "Some people even think these creatures inspired the legend of the Kappa. That is a famous Japanese water monster. But today, the monster is the one in trouble. Humans have built concrete banks and dams along the rivers. These dams block the salamanders from migrating upstream.",
+   "shots": [
+    {
+     "cue": "kappa",
+     "type": "image",
+     "src": "images/ep20261229r1702/screenshot_20210421_155139_g.jpg",
+     "caption": "Mythical inspiration",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Folklore"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KAMO RIVER, KYOTO",
+   "date": "MODERN DAY",
+   "narration": "There is another problem. In 1972, Chinese giant salamanders were brought to Japan for food. Some escaped. Now, they are breeding with the native Japanese species. In the Kamo River in Kyoto, about 95% of the salamanders captured recently were actually hybrids.",
+   "shots": [
+    {
+     "cue": "hybrids",
+     "type": "image",
+     "src": "images/ep20261229r1702/hanagami_danjo_no_jo_arakage.jpg",
+     "caption": "Genetic mixing",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Species threat"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/andrias_japonicus_mhnt_amp_1.jpg",
+   "caption": "Pure species",
+   "move": "right",
+   "sub": "Distinctive bumps",
+   "date": "MODERN DAY",
+   "narration": "You can tell them apart by the bumps on their heads. The Japanese species has larger, more frequent tubercles on its throat. It is a subtle difference. But it means the pure Japanese giant salamander is slowly disappearing. It is now listed as Vulnerable.",
+   "shots": [
+    {
+     "cue": "vulnerable",
+     "type": "image",
+     "src": "images/ep20261229r1702/japanese_giant_salamanders_i.jpg",
+     "caption": "Special Natural Monument",
+     "move": "right",
+     "sub": "Protected status"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "OKAYAMA PREFECTURE",
+   "date": "MODERN DAY",
+   "narration": "Japan designated them as a Special Natural Monument in 1951. People love them. There is even a Giant Salamander Festival every year on August 8. They carry huge floats shaped like the animals through the streets. But saving them in the wild is a much harder task.",
+   "shots": [
+    {
+     "cue": "floats",
+     "type": "image",
+     "src": "images/ep20261229r1702/japanese_giant_salamander_in.jpg",
+     "caption": "Cultural icon",
+     "move": "right",
+     "sub": "Annual festival"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LIVING FOSSIL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/andrias_japonicus_temminck_1.jpg",
+   "caption": "Perfectly adapted",
+   "move": "right",
+   "sub": "Skin breathing",
+   "date": "TODAY",
+   "narration": "So, why does the Japanese giant salamander breathe through its skin? Because it is a master of its environment. It has traded eyesight for vibration sensing. It has traded lungs for high-surface-area skin. It is built perfectly for a cold, fast-moving river.",
+   "shots": [
+    {
+     "cue": "sensing",
+     "type": "image",
+     "src": "images/ep20261229r1702/the_biology_of_the_amphibia.jpg",
+     "caption": "Evolutionary design",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Skin folds"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1702/axolot_s_skin_ambystoma_mexi.jpg",
+   "caption": "Ancient survivor",
+   "move": "right",
+   "sub": "Japan's giant",
+   "date": "TODAY",
+   "narration": "It is a reminder that the most successful animals aren't always the fastest or the smartest. Sometimes, they are just the ones that can wait the longest in the dark. If you saw one of these 1.5-meter giants in a stream, would you be scared or amazed?",
+   "shots": [
+    {
+     "cue": "amazed",
+     "type": "image",
+     "src": "images/ep20261229r1702/wilsons_promontory_national.jpg",
+     "caption": "Awe-inspiring beast",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Artistic view"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SEE YOU ON THE NEXT MAP",
+   "date": "TODAY",
+   "narration": "Let me know in the comments. I'm Maya, this was Polo - subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261229r1702/sydney_au_darling_harbour_20.jpg",
+     "caption": "The giant watches",
+     "move": "right",
+     "sub": "Polo"
+    }
+   ]
+  }
+ ]
+}
