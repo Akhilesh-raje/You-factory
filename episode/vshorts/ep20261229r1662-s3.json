@@ -1,0 +1,45 @@
+{
+ "title": "SAHARA CAVE ART / TEN THOUSAND YEARS",
+ "shortTitle": [
+  "SAHARA CAVE ART",
+  "TEN THOUSAND YEARS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1662/algeria_sahara_desert_photo.jpg",
+   "caption": "Sahara desert from above",
+   "sub": "Algeria",
+   "move": "in",
+   "narration": "Ten thousand years ago, the Sahara was green, wet, and filled with human life.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1662/hoggar_peinture_rupestre1_jp.jpg",
+   "caption": "Tassili rock art",
+   "sub": "Algeria",
+   "move": "left",
+   "fit": "contain",
+   "narration": "Prehistoric cave paintings in Algeria and Libya show a thriving Neolithic society.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1662/journal_pone_0076514_g004.jpg",
+   "caption": "Climate history data",
+   "sub": "Africa",
+   "move": "out",
+   "fit": "contain",
+   "narration": "These early agricultural societies formed the direct genetic roots of modern Amazigh populations.",
+   "shots": []
+  }
+ ]
+}

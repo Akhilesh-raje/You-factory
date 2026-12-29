@@ -1,0 +1,44 @@
+{
+ "title": "ROYAL TOMBS / ANCIENT KINGDOMS",
+ "shortTitle": [
+  "ROYAL TOMBS",
+  "ANCIENT KINGDOMS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1662/east_numidia.jpg",
+   "caption": "Numidia map",
+   "sub": "Ancient Rome",
+   "move": "in",
+   "old": true,
+   "narration": "Long before foreign empires conquered North Africa, powerful Berber kingdoms ruled the region.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1662/mausol_e_medghassen.jpg",
+   "caption": "Numidian royal tomb",
+   "sub": "Algeria",
+   "move": "left",
+   "narration": "Kings like Masinissa united the Numidian tribes and minted their own coins.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1662/berber_village_atlas.jpg",
+   "caption": "Berber village",
+   "sub": "Morocco",
+   "move": "out",
+   "narration": "Their descendants kept their distinct languages alive through thousands of years of imperial rule.",
+   "shots": []
+  }
+ ]
+}
