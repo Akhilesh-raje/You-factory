@@ -1,0 +1,961 @@
+{
+ "title": "Why These Two RIVERS Refuse to Mix",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/encontro_das_guas_manaus.jpg",
+   "caption": "The Meeting of Waters",
+   "sub": "Manaus, Brazil",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "For about six kilometres, the two largest rivers on Earth touch each other, but they absolutely refuse to mix. I'm Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "refuse",
+     "type": "image",
+     "src": "images/ep20261229r1692/encontro_guas_rio_negro_e_ri.jpg",
+     "caption": "A sharp divide",
+     "sub": "Amazon Basin",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/rio_negro_encontro_das_guas.jpg",
+   "caption": "Black vs Sandy water",
+   "sub": "Brazil",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "On your left, the water is the color of dark tea, almost black. On your right, it looks like milky coffee or pale sand. They share the same bed, but the line between them is as sharp as a knife.",
+   "shots": [
+    {
+     "cue": "sharp",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazonas_rio_negro.jpg",
+     "caption": "The liquid boundary",
+     "sub": "Manaus",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil"
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MANAUS",
+   "date": "MODERN DAY",
+   "narration": "This is the 'Meeting of Waters' near Manaus, Brazil. It’s where the Rio Negro joins what Brazilians call the Solimões—the main stem of the Amazon. But why don't they just blend immediately?",
+   "shots": [
+    {
+     "cue": "solimões",
+     "type": "image",
+     "src": "images/ep20261229r1692/aerial_view_of_the_amazon_ra.jpg",
+     "caption": "The Solimões winding through jungle",
+     "sub": "Amazonas State",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TEA-COLORED GIANT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil",
+    "Colombia",
+    "Venezuela"
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "RIO NEGRO BASIN",
+   "date": "1541",
+   "narration": "The Rio Negro is the largest blackwater river in the world. It’s so big it accounts for about 14 percent of all the water in the entire Amazon basin. But where does that ink-black color come from?",
+   "shots": [
+    {
+     "cue": "blackwater",
+     "type": "image",
+     "src": "images/ep20261229r1692/rio_negro_em_manaus_3.jpg",
+     "caption": "The deep black Rio Negro",
+     "sub": "Manaus",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Colombia",
+    "Venezuela"
+   ],
+   "highlight": [
+    "Colombia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GUAINÍA REGION",
+   "date": "1541",
+   "narration": "It starts high in the Colombian hills and flows through dense rainforests. As it moves, it washes over millions of tons of decaying leaves and plant matter. This releases humic acid, which dyes the water like a giant pot of tea.",
+   "shots": [
+    {
+     "cue": "leaves",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazonia_por_flaviz_guerra_0.jpg",
+     "caption": "The jungle floor",
+     "sub": "Amazon Rainforest",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/anavilhanas2.jpg",
+   "caption": "Anavilhanas Archipelago",
+   "sub": "Rio Negro",
+   "move": "out",
+   "date": "1541",
+   "narration": "Despite its dark look, the water is incredibly clear. It has almost no sediment—no mud, no sand, just pure jungle tannins. But the river it’s about to hit is the exact opposite.",
+   "shots": [
+    {
+     "cue": "opposite",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazonas_iquitos_leticia_kol.jpg",
+     "caption": "Crossing into muddy waters",
+     "sub": "Amazon Main Stem",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MOUNTAIN GRINDER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/amazon_river_nasa.jpg",
+   "caption": "The sandy Solimões",
+   "sub": "Western Brazil",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "The Solimões River is what scientists call a 'whitewater' river. It doesn't look white, though—it looks like a thick, sandy soup. That’s because it’s carrying the weight of a mountain range.",
+   "shots": [
+    {
+     "cue": "soup",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazon_river_taxi.jpg",
+     "caption": "Navigating the silt",
+     "sub": "Peru",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Brazil"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANDES SOURCE",
+   "date": "MODERN DAY",
+   "narration": "Its journey begins thousands of kilometres away in the Andes Mountains of Peru. As the water rushes down, it grinds up rocks and soil, carrying massive amounts of sediment all the way to the Atlantic.",
+   "shots": [
+    {
+     "cue": "grinds",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazonas_und_reliefkarte.jpg",
+     "caption": "Amazon Relief Map",
+     "sub": "South America",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/city_of_carauari_the_juru_ri.jpg",
+   "caption": "Silt-heavy currents",
+   "sub": "Amazon Basin",
+   "move": "in",
+   "old": true,
+   "date": "MODERN DAY",
+   "narration": "By the time it reaches Manaus, it’s a heavy, churning beast. It’s faster, colder, and much denser than the Rio Negro. And that’s exactly why they can’t get along.",
+   "shots": [
+    {
+     "cue": "along",
+     "type": "image",
+     "src": "images/ep20261229r1692/rio_negro_amazonas.jpg",
+     "caption": "The point of contact",
+     "sub": "Meeting of Waters",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PHYSICS OF STUBBORNNESS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "River Speed Comparison",
+   "sub": "km/h",
+   "items": [
+    {
+     "label": "Rio Negro",
+     "value": 2.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Solimões",
+     "value": 5.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "When these two rivers collide, three things keep them from mixing. First is speed. The Rio Negro is a slow crawler, moving at about 2 kilometres per hour.",
+   "shots": [
+    {
+     "cue": "crawler",
+     "type": "image",
+     "src": "images/ep20261229r1692/vit_rias_r_gia.jpg",
+     "caption": "Still waters of the Negro",
+     "sub": "Jaú National Park",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/amazon_river_esa387332.jpg",
+   "caption": "Satellite view of the flow",
+   "sub": "Northern Brazil",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "The Solimões, however, is a sprinter. It barrels through at 4 to 6 kilometres per hour. Because they are moving at such different paces, they tend to bounce off each other rather than merge.",
+   "shots": [
+    {
+     "cue": "sprinter",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazon_river_delta_nasa.jpg",
+     "caption": "High-velocity discharge",
+     "sub": "Amazon Mouth",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Water Temperature",
+   "items": [
+    {
+     "label": "Rio Negro",
+     "value": "28°C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Solimões",
+     "value": "22°C",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN DAY",
+   "narration": "Then there’s the temperature. The black water of the Rio Negro is warm—about 28 degrees Celsius. The sandy Solimões is much cooler, sitting at around 22 degrees. Just like oil and vinegar, they have different densities.",
+   "shots": [
+    {
+     "cue": "densities",
+     "type": "image",
+     "src": "images/ep20261229r1692/rio_negro_amazonas.jpg",
+     "caption": "The thermal divide",
+     "sub": "Manaus",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LONG GOODBYE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil"
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ORELLANA'S ROUTE",
+   "date": "16TH CENTURY",
+   "narration": "The first European to see this was Francisco de Orellana in 1541. He named the Rio Negro for its color, but he couldn't have known the scale of what he'd found. This isn't just a local anomaly.",
+   "shots": [
+    {
+     "cue": "color",
+     "type": "image",
+     "src": "images/ep20261229r1692/rio_negro_em_manaus_3.jpg",
+     "caption": "Orellana's namesake",
+     "sub": "Rio Negro",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Brazil"
+   ],
+   "highlight": [
+    "Brazil"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "60KM MIXING ZONE",
+   "date": "16TH CENTURY",
+   "narration": "The two rivers flow side-by-side for 6 kilometres with a perfect line between them. But even after that, they don't fully mix for another 60 kilometres. That's longer than some entire rivers in Europe.",
+   "shots": [
+    {
+     "cue": "europe",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazonia_fotos_a_rea_regi_o.jpg",
+     "caption": "Aerial of the confluence",
+     "sub": "Amazonas",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/anaconda_eunectes_murinus_89.jpg",
+   "caption": "Green Anaconda",
+   "sub": "Amazon Basin",
+   "move": "in",
+   "date": "16TH CENTURY",
+   "narration": "In the wet season, the Rio Negro can flood the surrounding forest to a width of 30 kilometres. It creates a massive, dark lagoon system teeming with life—and some of the world's most famous predators.",
+   "shots": [
+    {
+     "cue": "lagoon",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazon_ciat_2.jpg",
+     "caption": "Flooded rainforest",
+     "sub": "Near Manaus",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A HUNGER RIVER?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/vit_rias_r_gia.jpg",
+   "caption": "Life in the blackwater",
+   "sub": "Amazon",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "For a long time, explorers called blackwater rivers 'hunger rivers.' They thought the dark, acidic water couldn't support life. But we now know that was a total myth.",
+   "shots": [
+    {
+     "cue": "myth",
+     "type": "image",
+     "src": "images/ep20261229r1692/rio_negro_basin.jpg",
+     "caption": "The vast watershed",
+     "sub": "Rio Negro",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/city_of_carauari_the_juru_ri.jpg",
+   "caption": "Riverside communities",
+   "sub": "Amazonas",
+   "move": "in",
+   "old": true,
+   "date": "MODERN DAY",
+   "narration": "The Rio Negro actually supports a massive fishing industry and is home to about 700 documented fish species. Scientists estimate that the total is 800-900 fish species, including several undescribed species.",
+   "shots": [
+    {
+     "cue": "species",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazon_river_taxi.jpg",
+     "caption": "Local transport",
+     "sub": "Peru",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/encontro_das_guas_manaus.jpg",
+   "caption": "The final blend",
+   "sub": "Brazil",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "Eventually, the power of the Solimões wins. The sediment spreads, the temperature evens out, and the black water is swallowed by the muddy giant. But for those 60 kilometres, it’s a standoff.",
+   "shots": [
+    {
+     "cue": "standoff",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazon_river_nasa.jpg",
+     "caption": "The unified Amazon",
+     "sub": "Brazil",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/encontro_guas_rio_negro_e_ri.jpg",
+   "caption": "The meeting point",
+   "sub": "Amazonas",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "If you were on a boat right on that line, you could dip your left hand in warm, black tea and your right hand in cold, muddy soup. Would you jump in? Let me know in the comments. I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "soup",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazonas_rio_negro.jpg",
+     "caption": "Two worlds meeting",
+     "sub": "Manaus",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN CITY OF SOIL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/amazon_river_delta_nasa.jpg",
+   "caption": "The mouth of the giant",
+   "sub": "Atlantic Ocean",
+   "move": "out",
+   "date": "1541",
+   "narration": "Orellana wasn't looking for a 'Meeting of Waters' when he first saw this black river in 1541. He was hunting for the legendary City of Gold, El Dorado. But the real treasure was right under his boat—an empire of about three million people living in the jungle.",
+   "shots": [
+    {
+     "cue": "waters",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MANAUS REGION"
+    },
+    {
+     "cue": "gold",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EL DORADO EXPEDITION"
+    },
+    {
+     "cue": "boat",
+     "type": "image",
+     "src": "images/ep20261229r1692/aerial_view_of_the_amazon_ra.jpg",
+     "caption": "The winding Solimões",
+     "sub": "Amazonas",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/amazonia_por_flaviz_guerra_0.jpg",
+   "caption": "Pristine rainforest",
+   "sub": "Amazon Basin",
+   "move": "right",
+   "date": "1541",
+   "narration": "For centuries, explorers thought the Amazon was just a pristine, empty wilderness. But modern researchers found massive patches of 'Terra Preta'—Indian Black Earth. It is a man-made soil that is much richer and more fertile than the surrounding jungle dirt.",
+   "shots": [
+    {
+     "cue": "wilderness",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazon_ciat_2.jpg",
+     "caption": "The dense canopy",
+     "sub": "Near Manaus",
+     "move": "in"
+    },
+    {
+     "cue": "preta",
+     "type": "image",
+     "src": "images/ep20261229r1692/rio_negro_basin.jpg",
+     "caption": "The blackwater basin",
+     "sub": "Rio Negro",
+     "move": "left"
+    },
+    {
+     "cue": "richer",
+     "type": "info",
+     "kind": "compare",
+     "title": "Soil Fertility",
+     "items": [
+      {
+       "label": "Jungle Soil",
+       "value": "Low Nutrients",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Terra Preta",
+       "value": "High Nutrients",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/anavilhanas2.jpg",
+   "caption": "The black islands",
+   "sub": "Rio Negro",
+   "move": "in",
+   "date": "1541",
+   "narration": "This soil was first created about 11,000 years ago. Indigenous communities used controlled fires and selective farming to transform the landscape. This allowed them to grow enough food for massive cities, like the 100,000 people who once lived on Marajó Island.",
+   "shots": [
+    {
+     "cue": "11,000",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT SETTLEMENTS"
+    },
+    {
+     "cue": "fires",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SELECTIVE CULTIVATION"
+    },
+    {
+     "cue": "cities",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AMAZON CHIEFDOMS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/amazon_river_esa387332.jpg",
+   "caption": "Satellite view of the flow",
+   "sub": "Brazil",
+   "move": "left",
+   "fit": "contain",
+   "date": "1541",
+   "narration": "These societies were so advanced they actually changed the regional climate. Scientists think a specific band of lower rainfall in the basin was caused by how these ancient farmers managed the forest. It wasn't just a wild river; it was a massive, living civilization.",
+   "shots": [
+    {
+     "cue": "advanced",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazonas_und_reliefkarte.jpg",
+     "caption": "Relief of the basin",
+     "sub": "South America",
+     "move": "out"
+    },
+    {
+     "cue": "climate",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAINFALL BAND"
+    },
+    {
+     "cue": "rainfall",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FOREST MANAGEMENT"
+    },
+    {
+     "cue": "civilization",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazonia_fotos_a_rea_regi_o.jpg",
+     "caption": "The living forest",
+     "sub": "Manaus Region",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE IMPOSSIBLE CANAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/negroamazonrivermap.jpg",
+   "caption": "The Rio Negro watershed",
+   "sub": "Amazon Basin",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN DAY",
+   "narration": "If you travel further up the Rio Negro, you find something even stranger than the color. It’s the Casiquiare canal. Famous explorers like Alexander von Humboldt and later Alexander Rice mapped this unique natural waterway that connects the Amazon basin directly to the Orinoco river system.",
+   "shots": [
+    {
+     "cue": "color",
+     "type": "map",
+     "focus": [
+      "Colombia",
+      "Venezuela"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "HUMBOLDT'S ROUTE"
+    },
+    {
+     "cue": "canal",
+     "type": "map",
+     "focus": [
+      "Brazil",
+      "Colombia",
+      "Venezuela"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RICE EXPEDITION 1924"
+    },
+    {
+     "cue": "waterway",
+     "type": "map",
+     "focus": [
+      "Venezuela"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CASIQUIARE CANAL"
+    },
+    {
+     "cue": "system",
+     "type": "map",
+     "focus": [
+      "Brazil",
+      "Venezuela"
+     ],
+     "highlight": [
+      "Brazil",
+      "Venezuela"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RIVER BASIN LINK"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/anaconda_eunectes_murinus_89.jpg",
+   "caption": "The Green Anaconda",
+   "sub": "Amazon Basin",
+   "move": "right",
+   "date": "MODERN DAY",
+   "narration": "This canal acts like a liquid highway for wildlife. Because of this link, many aquatic species live in both river systems. Scientists have documented about 700 species in the Rio Negro alone, but they estimate the real number is closer to 900 different fish species.",
+   "shots": [
+    {
+     "cue": "highway",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WILDLIFE HIGHWAY"
+    },
+    {
+     "cue": "systems",
+     "type": "image",
+     "src": "images/ep20261229r1692/negroamazonrivermap.jpg",
+     "caption": "",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE DELICATE TRAVELERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/amazonas_iquitos_leticia_kol.jpg",
+   "caption": "The river system",
+   "move": "out",
+   "sub": "Amazon Basin",
+   "date": "MODERN DAY",
+   "narration": "Only tough creatures make it through the Casiquiare canal. Because the waters shift from black to clear, only adaptable species survive the trip between river basins. Among them are tiny fish that end up in pet stores worldwide.",
+   "shots": [
+    {
+     "cue": "waters",
+     "type": "map",
+     "focus": [
+      "Venezuela",
+      "Brazil"
+     ],
+     "highlight": [
+      "Venezuela"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CASIQUIARE ROUTE"
+    },
+    {
+     "cue": "adaptable",
+     "type": "image",
+     "src": "images/ep20261229r1692/rio_negro_encontro_das_guas.jpg",
+     "caption": "Leticia border",
+     "move": "out",
+     "sub": "Colombia"
+    },
+    {
+     "cue": "worldwide",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazon_river_delta_nasa.jpg",
+     "caption": "Transport boat",
+     "move": "left",
+     "sub": "Peru"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/amazon_river_nasa.jpg",
+   "caption": "The Rio Negro watershed",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Brazil",
+   "date": "MODERN DAY",
+   "narration": "The Rio Negro is famous for the cardinal tetra. These tiny, bright neon fish are pulled by the millions for the global aquarium trade. They thrive in the dark, acidic tea water that looks so empty to outsiders.",
+   "shots": [
+    {
+     "cue": "cardinal",
+     "type": "map",
+     "focus": [
+      "Brazil"
+     ],
+     "highlight": [
+      "Brazil"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NEGRO BASIN FISHING"
+    },
+    {
+     "cue": "millions",
+     "type": "image",
+     "src": "images/ep20261229r1692/negroamazonrivermap.jpg",
+     "caption": "River community",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Amazonas"
+    },
+    {
+     "cue": "outsiders",
+     "type": "image",
+     "src": "images/ep20261229r1692/city_of_carauari_the_juru_ri.jpg",
+     "caption": "Giant water lilies",
+     "move": "left",
+     "sub": "Jaú National Park"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ULTIMATE STANDOFF",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/anavilhanas2.jpg",
+   "caption": "The Meeting of Waters",
+   "move": "left",
+   "sub": "Manaus, Brazil",
+   "date": "MODERN DAY",
+   "narration": "So why don't they mix? It all comes down to chemistry and speed. The warm, slow, sediment-free blackwater of the Rio Negro refuses to surrender to the cold, fast, muddy rush of the Solimões for 60 kilometres.",
+   "shots": [
+    {
+     "cue": "chemistry",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazonas_und_reliefkarte.jpg",
+     "caption": "Sharp color boundary",
+     "move": "left",
+     "sub": "Manaus"
+    },
+    {
+     "cue": "surrender",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazon_river_taxi.jpg",
+     "caption": "Satellite view",
+     "move": "left",
+     "sub": "Brazil"
+    },
+    {
+     "cue": "kilometres",
+     "type": "image",
+     "src": "images/ep20261229r1692/aerial_view_of_the_amazon_ra.jpg",
+     "caption": "The great divide",
+     "move": "left",
+     "sub": "Manaus"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1692/amazon_ciat_2.jpg",
+   "caption": "The split river",
+   "move": "left",
+   "sub": "Amazonas",
+   "date": "MODERN DAY",
+   "narration": "Nature draws a knife right through the heart of the jungle. Would you dare to swim in water where one hand freezes and the other stays warm? Let me know below. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "knife",
+     "type": "image",
+     "src": "images/ep20261229r1692/anaconda_eunectes_murinus_89.jpg",
+     "caption": "Two rivers as one",
+     "move": "left",
+     "sub": "Manaus"
+    },
+    {
+     "cue": "warm",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazonas_iquitos_leticia_kol.jpg",
+     "caption": "From above",
+     "move": "left",
+     "sub": "Brazil"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261229r1692/amazonia_por_flaviz_guerra_0.jpg",
+     "caption": "The winding Amazon",
+     "move": "left",
+     "sub": "Amazonas State"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "title": "THE 6KM / LIQUID BORDER",
+ "shortTitle": [
+  "THE 6KM",
+  "LIQUID BORDER"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1692/encontro_das_guas_manaus.jpg",
+   "caption": "The Meeting of Waters",
+   "sub": "",
+   "move": "in",
+   "narration": "For 6 km the waters of the two rivers run side by side without mixing.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "narration": "The Rio Negro is a warm 28 degrees, while the Solimões is a cool 22.",
+   "shots": [],
+   "src": "images/ep20261229r1692/amazonas_rio_negro.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1692/rio_negro_encontro_das_guas.jpg",
+   "caption": "The standoff",
+   "sub": "",
+   "move": "out",
+   "narration": "One is slow and tea-colored, the other is fast and sandy. They only fully blend after 60 kilometres of travel.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "FULL STORY ON POLO",
+   "narration": "Check out the full story of the Amazon's liquid border on Polo.",
+   "shots": [],
+   "bg": "images/ep20261229r1692/amazon_river_delta_nasa.jpg"
+  }
+ ]
+}

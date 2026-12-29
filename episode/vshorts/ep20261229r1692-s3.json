@@ -1,0 +1,60 @@
+{
+ "title": "MOUNTAIN MUD / VS JUNGLE TEA",
+ "shortTitle": [
+  "MOUNTAIN MUD",
+  "VS JUNGLE TEA"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1692/amazon_river_nasa.jpg",
+   "caption": "Sandy Solimões",
+   "sub": "",
+   "move": "in",
+   "fit": "contain",
+   "narration": "The Amazon River looks like sandy soup because it's carrying the Andes Mountains to the sea.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Peru",
+    "Brazil"
+   ],
+   "highlight": [
+    "Peru"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SEDIMENT SOURCE",
+   "narration": "The water grinds up rocks in Peru and carries millions of tonnes of sediment across Brazil.",
+   "shots": [],
+   "bg": "images/ep20261229r1692/amazonas_rio_negro.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1692/amazon_river_esa387332.jpg",
+   "caption": "Visible from Space",
+   "sub": "",
+   "move": "out",
+   "fit": "contain",
+   "narration": "When it hits the sediment-free Rio Negro, the two worlds collide in a visible line you can see from space.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "POLO",
+   "narration": "See the full map of this collision on Polo.",
+   "shots": [],
+   "bg": "images/ep20261229r1692/amazon_river_delta_nasa.jpg"
+  }
+ ]
+}
