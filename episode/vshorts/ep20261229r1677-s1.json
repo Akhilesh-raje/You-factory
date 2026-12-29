@@ -1,0 +1,41 @@
+{
+ "title": "2CM OF ASH / STOPS TOKYO",
+ "shortTitle": [
+  "2CM OF ASH",
+  "STOPS TOKYO"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1677/mt_fuji_nasa_iss002_e_6971_l.jpg",
+   "caption": "Fuji from space",
+   "sub": "",
+   "move": "in",
+   "narration": "Two centimeters of volcanic ash from Mount Fuji would effectively end life in Tokyo as we know it.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1677/volcanic_ash_from_mount_st_h.jpg",
+   "caption": "Microscopic glass",
+   "sub": "",
+   "move": "left",
+   "narration": "It's not dust—it's tiny shards of glass that short out power lines and make train tracks as slick as ice.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "WATCH THE FULL STORY",
+   "narration": "The last recorded eruption was the Hōei eruption which started on December 16, 1707 and ended about January 1, 1708.",
+   "shots": [],
+   "bg": "images/ep20261229r1677/aerial_panorama_of_mount_fuj.jpg"
+  }
+ ]
+}

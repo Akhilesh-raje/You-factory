@@ -1,0 +1,50 @@
+{
+ "title": "FUJI'S TRIPLE / JUNCTION",
+ "shortTitle": [
+  "FUJI'S TRIPLE",
+  "JUNCTION"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1677/geologycal_cross_section_of.jpg",
+   "caption": "Three plates meeting",
+   "sub": "",
+   "move": "in",
+   "narration": "Mount Fuji sits on one of the rarest geological spots on Earth: a triple junction.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Japan"
+   ],
+   "highlight": [
+    "Japan"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "THE JUNCTION",
+   "narration": "The Eurasian, North American, and Philippine Sea plates all collide right under the mountain, making it a ticking clock.",
+   "shots": [],
+   "bg": "images/ep20261229r1677/aerial_panorama_of_mount_fuj.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1677/view_of_mount_fuji_from_waku.jpg",
+   "caption": "Active vents",
+   "sub": "",
+   "move": "out",
+   "narration": "See how this pressure is building at Polo.",
+   "shots": []
+  }
+ ]
+}

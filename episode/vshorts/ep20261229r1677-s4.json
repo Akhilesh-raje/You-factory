@@ -1,0 +1,42 @@
+{
+ "title": "THE SUICIDE / FOREST",
+ "shortTitle": [
+  "THE SUICIDE",
+  "FOREST"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1677/mount_ashiwada_and_mount_fuj.jpg",
+   "caption": "Aokigahara forest",
+   "sub": "",
+   "move": "in",
+   "narration": "Aokigahara forest sits at Fuji's northwest base, where folk tales and legends tell of ghosts, demons, yūrei and yōkai haunting the forest.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1677/fuji_in_the_mountains_of_tai.jpg",
+   "caption": "Ancient Fuji",
+   "sub": "",
+   "move": "left",
+   "old": true,
+   "narration": "In the 19th century, Aokigahara was one of many places where poor families abandoned their young and elderly.",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "POLO: FULL STORY",
+   "narration": "The full history of Fuji's dark side is on Polo.",
+   "shots": [],
+   "bg": "images/ep20261229r1677/aerial_panorama_of_mount_fuj.jpg"
+  }
+ ]
+}
