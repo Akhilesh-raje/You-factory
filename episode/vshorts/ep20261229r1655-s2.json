@@ -1,0 +1,45 @@
+{
+ "title": "HOW WAS IT / PAID FOR?",
+ "shortTitle": [
+  "HOW WAS IT",
+  "PAID FOR?"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1655/colosseum_ses_titus_80ad_jpg.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "in",
+   "fit": "contain",
+   "narration": "Vespasian didn't use tax money to build Rome's greatest arena.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Italy"
+   ],
+   "highlight": [
+    "Italy"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ROME",
+   "era": 80,
+   "realm": "Roman Empire",
+   "date": "80 CE",
+   "narration": "The entire structure was funded by opulent spoils taken from the Jewish Temple in Jerusalem.",
+   "shots": [],
+   "bg": "images/ep20261229r1655/colosseo_2020.jpg"
+  }
+ ]
+}

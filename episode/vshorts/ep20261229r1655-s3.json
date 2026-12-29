@@ -1,0 +1,33 @@
+{
+ "title": "LIGHTNING STRUCK / THE ARENA",
+ "shortTitle": [
+  "LIGHTNING STRUCK",
+  "THE ARENA"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1655/0_colosseum_rome_111001_2_jp.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "in",
+   "narration": "In two hundred seventeen AD, lightning struck the Colosseum and started a massive fire.",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "23",
+   "label": "Years to Repair",
+   "narration": "It destroyed the wooden upper levels, and repairs took more than twenty years.",
+   "shots": [],
+   "bg": "images/ep20261229r1655/colosseo_2020.jpg"
+  }
+ ]
+}
