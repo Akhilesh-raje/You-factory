@@ -1,13 +1,5 @@
 [
  {
-  "run": "51900851361",
-  "date": "2026-12-26 06:05",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51906119689",
   "date": "2026-12-26 06:15",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or API connection hiccup during upload, which commonly succeeds upon a workflow rerun.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52477059125",
+  "date": "2026-12-29 08:20",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "The YouTube authentication token for the 'main' channel has expired or been revoked, as no uploads have succeeded for this channel since December 17th, while other channels continue to function.",
+  "action": "opened an issue for you"
  }
 ]
