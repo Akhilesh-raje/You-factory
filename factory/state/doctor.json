@@ -1,13 +1,5 @@
 [
  {
-  "run": "51891595134",
-  "date": "2026-12-26 03:53",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube channel has reached its daily upload limit (uploadLimitExceeded), causing all long-form and short video uploads to fail for this episode.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51899303405",
   "date": "2026-12-26 05:08",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step encountered a temporary failure or network glitch while attempting to publish the main video and its accompanying shorts.",
   "action": "re-ran the factory once"
+ },
+ {
+  "run": "52472600252",
+  "date": "2026-12-29 07:38",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network or API connection timeout while attempting to publish the main video and its shorts.",
+  "action": "already a retry - waiting for the next scheduled run"
  }
 ]
