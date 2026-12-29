@@ -1,0 +1,65 @@
+{
+ "title": "आख़िरी लड़ाई / KHONGJOM, 25 APRIL",
+ "shortTitle": [
+  "आख़िरी लड़ाई",
+  "KHONGJOM, 25 APRIL"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1706/khongjom_war_memorial_comple.jpg",
+   "caption": "Khongjom war memorial",
+   "sub": "Manipur",
+   "move": "in",
+   "narration": "25 अप्रैल 1891। Khongjom की पहाड़ी पर 500 Manipuri soldiers। सामने 350 infantry, 44 cavalry, 2 guns।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "narration": "Hand-to-hand fighting ensued, two British soldiers were killed and 11 were severely injured, while the Manipuri lost over 128 men.",
+   "shots": [],
+   "src": "images/bharat-ep20261229r1706/uttra_sanglen_jpg.jpg"
+  },
+  {
+   "type": "text",
+   "text": "Paona Brajabasi, Heirang Kongja, Chinglensana",
+   "narration": "उनमें Major Paona Brajabasi, Heirang Kongja और Chinglensana भी थे।",
+   "shots": [],
+   "bg": "images/bharat-ep20261229r1706/northern_view_of_the_statues.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Myanmar"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "KAKCHING • KHONGJOM",
+   "narration": "23 अप्रैल को Kakching में Poila Meiraba गिरा था। Manipur आज भी 23 अप्रैल को Khongjom Day मनाता है।",
+   "shots": [],
+   "bg": "images/bharat-ep20261229r1706/chingkhei_eekon_a_sacred_pon.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1706/a_monument_in_the_bir_tikend.jpg",
+   "caption": "Bir Tikendrajit Park",
+   "sub": "Imphal",
+   "move": "in",
+   "fit": "contain",
+   "narration": "पूरी कहानी Polo Hindi पर।",
+   "shots": []
+  }
+ ]
+}
