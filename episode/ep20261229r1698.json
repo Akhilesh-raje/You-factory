@@ -1,0 +1,984 @@
+{
+ "title": "Why Cuba Can't Take Back GUANTANAMO",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/satellite_image_of_cuba_in_n.jpg",
+   "caption": "Cuba from orbit",
+   "sub": "2001",
+   "move": "in",
+   "date": "1903–TODAY",
+   "narration": "Every year, the United States mails Cuba a rent check for about $98,000. Fidel Castro stated that a single rental payment from 1959 was cashed by mistake, and no others have been taken since the revolution. One. Spanning forty-five square miles of both land and sea, the facility sits right along Guantanamo Bay at Cuba's southeastern tip. Navy for more than a century. I'm Maya — and this lease is one of the strangest pieces of paper on Earth.",
+   "shots": [
+    {
+     "cue": "rent",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Jamaica",
+      "Haiti"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GUANTANAMO BAY"
+    },
+    {
+     "cue": "claimed",
+     "type": "image",
+     "src": "images/ep20261229r1698/guant_namobayterritory2021os.jpg",
+     "caption": "Base territory map",
+     "sub": "2021",
+     "move": "out"
+    },
+    {
+     "cue": "miles",
+     "type": "image",
+     "src": "images/ep20261229r1698/iss039_e_12553_view_of_cuba.jpg",
+     "caption": "Cuba from the ISS",
+     "sub": "2014",
+     "move": "right"
+    },
+    {
+     "cue": "maya",
+     "type": "image",
+     "src": "images/ep20261229r1698/guantanamo_bay_naval_base_cu.jpg",
+     "caption": "Naval base, 1916",
+     "sub": "1916",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/u_s_cuban_border_guantanamo.jpg",
+   "caption": "The U.S.–Cuban line",
+   "sub": "Guantanamo",
+   "move": "left",
+   "date": "1903–TODAY",
+   "narration": "Here's the part that gets me. That payment is frozen at a value set back in 1934 — roughly $4,085 a year in gold-era dollars. Havana says the base was forced on Cuba. Washington says the lease is perfectly legal. Both have said exactly that for more than sixty years.",
+   "shots": [
+    {
+     "cue": "frozen",
+     "type": "info",
+     "kind": "compare",
+     "title": "Annual lease payment",
+     "items": [
+      {
+       "label": "1934 gold value",
+       "value": "$4,085",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "2025 dollars",
+       "value": "~$98,000",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "forced",
+     "type": "image",
+     "src": "images/ep20261229r1698/1952_10_02_guantanamo_bay_a.jpg",
+     "caption": "Base, about 1952",
+     "sub": "1952",
+     "move": "right"
+    },
+    {
+     "cue": "legal",
+     "type": "image",
+     "src": "images/ep20261229r1698/cuba_topography.jpg",
+     "caption": "Cuba's terrain",
+     "sub": "2007",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Cuba",
+    "Jamaica"
+   ],
+   "highlight": [
+    "Cuba"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CUBA, 1898",
+   "date": "1903–TODAY",
+   "narration": "So how does a country end up renting its own coastline to a foreign navy... forever? The answer starts in 1898, with a war Spain lost, a harbor the U.S. Navy wanted for hurricane season, and a clause slipped into Cuba's own constitution. Hold on to that clause.",
+   "shots": [
+    {
+     "cue": "1898",
+     "type": "image",
+     "src": "images/ep20261229r1698/the_cuba_review_1907_1931_20.jpg",
+     "caption": "The Cuba Review",
+     "sub": "1907",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "hurricane",
+     "type": "image",
+     "src": "images/ep20261229r1698/iss036_e_3850_view_of_cuba_w.jpg",
+     "caption": "Cuba from orbit",
+     "sub": "2013",
+     "move": "right"
+    },
+    {
+     "cue": "constitution",
+     "type": "image",
+     "src": "images/ep20261229r1698/30b_sammlung_eybl_usa_james.jpg",
+     "caption": "U.S. Army poster",
+     "sub": "1917",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/guant_namobayterritory2021os.jpg",
+   "caption": "The base's territory",
+   "sub": "2021",
+   "move": "left",
+   "date": "1903–TODAY",
+   "narration": "Quick scale check. The base covers 45 square miles of land and water — three pieces: Leeward Point, Windward Point, and the bay itself. It's the oldest overseas naval base the United States has. And it's the only one sitting inside a socialist country. Which is exactly why the rent is so strange.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261229r1698/map_of_the_complete_island_o.jpg",
+     "caption": "Historic island chart",
+     "sub": "old map",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "leeward",
+     "type": "image",
+     "src": "images/ep20261229r1698/us_navy_100506_n_8241m_191_a.jpg",
+     "caption": "Bulkeley Hall",
+     "sub": "2010",
+     "move": "right"
+    },
+    {
+     "cue": "oldest",
+     "type": "image",
+     "src": "images/ep20261229r1698/guantanamo_bay_naval_base_cu.jpg",
+     "caption": "Naval base, 1916",
+     "sub": "1916",
+     "move": "in"
+    },
+    {
+     "cue": "socialist",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Jamaica"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE ONLY ONE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A WAR AND A CLAUSE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/puerto_del_guantanamo_ia_dr.jpg",
+   "caption": "Old chart of the bay",
+   "sub": "historic map",
+   "move": "out",
+   "old": true,
+   "date": "1898–1902",
+   "narration": "The bay was already old news by then. Taíno people lived around it. Columbus sailed in on his second voyage, in April 1494, spent the night, and named it Puerto Grande. The British briefly grabbed it during the War of Jenkins' Ear and renamed it Cumberland Bay. They didn't stay either.",
+   "shots": [
+    {
+     "cue": "taíno",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_22.jpg",
+     "caption": "Early map of the Americas",
+     "sub": "16th century",
+     "move": "right",
+     "old": true
+    },
+    {
+     "cue": "1494",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Haiti",
+      "Jamaica"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COLUMBUS, 1494"
+    },
+    {
+     "cue": "british",
+     "type": "image",
+     "src": "images/ep20261229r1698/map_of_the_complete_island_o.jpg",
+     "caption": "Island chart",
+     "sub": "historic",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Cuba"
+   ],
+   "highlight": [
+    "Cuba"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "WAR OF 1898",
+   "date": "1898–1902",
+   "narration": "In 1898, the U.S. fleet attacking Santiago needed a safe harbor for hurricane season. So Marines landed at Guantánamo Bay, and American and Cuban forces pushed out the Spanish defenders. Spain gave up Cuba in the Treaty of Paris that same year. But the Navy didn't leave.",
+   "shots": [
+    {
+     "cue": "fleet",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Jamaica"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SANTIAGO HARBOR"
+    },
+    {
+     "cue": "defenders",
+     "type": "image",
+     "src": "images/ep20261229r1698/1952_10_02_guantanamo_bay_a.jpg",
+     "caption": "Base, about 1952",
+     "sub": "1952",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Cuba"
+   ],
+   "highlight": [
+    "Cuba"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE PLATT AMENDMENT",
+   "date": "1898–1902",
+   "narration": "Then, in 1901, Congress attached the Platt Amendment to an Army spending bill. Section Seven said Cuba would sell or lease land for coaling or naval stations, at points to be agreed with the U.S. president. Cuba's constitutional convention pushed back hard. Then it folded, and wrote the whole thing into the new constitution.",
+   "shots": [
+    {
+     "cue": "seven",
+     "type": "info",
+     "kind": "compare",
+     "title": "What Section Seven demanded",
+     "items": [
+      {
+       "label": "Cuba must",
+       "value": "sell or lease land",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "For",
+       "value": "coaling or naval stations",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "president",
+     "type": "image",
+     "src": "images/ep20261229r1698/u_s_cuban_border_guantanamo.jpg",
+     "caption": "The border line",
+     "sub": "Guantanamo",
+     "move": "right"
+    },
+    {
+     "cue": "folded",
+     "type": "image",
+     "src": "images/ep20261229r1698/30b_sammlung_eybl_usa_james.jpg",
+     "caption": "U.S. Army poster",
+     "sub": "1917",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/cuba_topography.jpg",
+   "caption": "Cuba's terrain",
+   "sub": "2007",
+   "move": "left",
+   "date": "1898–1902",
+   "narration": "The constitution took effect in 1902. The land for a naval base at Guantánamo came the following year. Notice what the amendment actually claimed, though: the U.S. would lease the land to maintain the independence of Cuba. That was the official reason. A coaling station. For Cuba's own protection.",
+   "shots": [
+    {
+     "cue": "1902",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Jamaica",
+      "Haiti"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CONSTITUTION OF 1902"
+    },
+    {
+     "cue": "claimed",
+     "type": "image",
+     "src": "images/ep20261229r1698/iss036_e_3850_view_of_cuba_w.jpg",
+     "caption": "Cuba from orbit",
+     "sub": "2013",
+     "move": "right"
+    },
+    {
+     "cue": "protection",
+     "type": "image",
+     "src": "images/ep20261229r1698/shareds_1906_from_gitmo.jpg",
+     "caption": "Relic found on base",
+     "sub": "2022",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TWO PIECES OF PAPER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Cuba"
+   ],
+   "highlight": [
+    "Cuba"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE 1903 LEASE",
+   "date": "1903",
+   "narration": "The lease itself was signed in two parts, five months apart. The February agreement covered two bays: Guantánamo and Bahía Honda. Then Article Three does something odd. While Havana maintains its claim to supreme authority, American forces controlled the territory throughout the occupation. exercises sole jurisdiction. And there is no expiration date.",
+   "shots": [
+    {
+     "cue": "february",
+     "type": "image",
+     "src": "images/ep20261229r1698/puerto_del_guantanamo_ia_dr.jpg",
+     "caption": "Old chart of the bay",
+     "sub": "historic map",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "sovereignty",
+     "type": "image",
+     "src": "images/ep20261229r1698/shareds_1906_from_gitmo.jpg",
+     "caption": "Relic from the base",
+     "sub": "2022",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "expiration",
+     "type": "map",
+     "focus": [
+      "Cuba"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NO END DATE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/the_cuba_review_1907_1931_20.jpg",
+   "caption": "The Cuba Review",
+   "sub": "1907",
+   "move": "left",
+   "fit": "contain",
+   "date": "1903",
+   "narration": "Article Two is even tighter. The U.S. may occupy, use, and modify the land — but only as a coaling and naval station. No commercial business inside the leased area. Cuban ships get free passage through the bay. And Cuba keeps its port police. The July part was signed by Theodore Roosevelt and José M. García Montes.",
+   "shots": [
+    {
+     "cue": "commercial",
+     "type": "image",
+     "src": "images/ep20261229r1698/eastern_caribbean_nations_pa.jpg",
+     "caption": "Caribbean neighbors",
+     "sub": "2008",
+     "move": "out"
+    },
+    {
+     "cue": "passage",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Jamaica"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FREE PASSAGE"
+    },
+    {
+     "cue": "montes",
+     "type": "image",
+     "src": "images/ep20261229r1698/iss039_e_12553_view_of_cuba.jpg",
+     "caption": "Cuba from the ISS",
+     "sub": "2014",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/americae_pars_qvarta_24.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "left",
+   "old": true,
+   "date": "1903",
+   "narration": "That July part set the price: $2,000 a year, paid in gold coin. The U.S. even advanced rent money so Cuba could buy up private land inside the boundaries. Then, in 1934, Washington changed the payment to dollars on its own, pegged to the price of gold. Payments kept going out",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "THE CACTUS CURTAIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/camp_delta_guantanamo_bay_cu.jpg",
+   "caption": "Base before 1959",
+   "move": "in",
+   "sub": "1952",
+   "date": "1959–1996",
+   "narration": "Then came the Cuban Revolution in 1959. Suddenly thousands of daily commuters had to walk through the gates instead of driving. Fidel Castro cashed one rent check, apparently by accident, and never touched another. But that was just the beginning of the walls.",
+   "shots": [
+    {
+     "cue": "1959",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Jamaica"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE REVOLUTION"
+    },
+    {
+     "cue": "accident",
+     "type": "image",
+     "src": "images/ep20261229r1698/guantanamo_bay_windmills.jpg",
+     "caption": "Naval base, 1916",
+     "move": "in",
+     "fit": "contain",
+     "sub": "1916"
+    },
+    {
+     "cue": "walls",
+     "type": "image",
+     "src": "images/ep20261229r1698/marines_stack_mines_for_disp.jpg",
+     "caption": "The border line",
+     "move": "in",
+     "sub": "Guantanamo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/us_soviet_sailors_on_vj_day.jpg",
+   "caption": "Mines stacked for disposal",
+   "move": "in",
+   "sub": "Gitmo",
+   "date": "1959–1996",
+   "narration": "An eight-mile defensive hedge featuring sharp cacti was grown by Cuban soldiers near the northeastern boundary toward the close of 1961. They called it the Cactus Curtain. Both sides added something far deadlier right next to the plants: about 55,000 land mines. It became the largest minefield in the Western Hemisphere.",
+   "shots": [
+    {
+     "cue": "cacti",
+     "type": "image",
+     "src": "images/ep20261229r1698/celebrating_women_in_u_s_mil.jpg",
+     "caption": "U.S.-Cuban Border",
+     "move": "in",
+     "sub": "Guantanamo"
+    },
+    {
+     "cue": "plants",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Jamaica"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CACTUS CURTAIN"
+    },
+    {
+     "cue": "hemisphere",
+     "type": "image",
+     "src": "images/ep20261229r1698/marines_stack_mines_for_disp.jpg",
+     "caption": "Clearing the minefield",
+     "sub": "historic",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/us_navy_100506_n_8241m_191_a.jpg",
+   "caption": "Bulkeley Hall",
+   "sub": "2010",
+   "move": "out",
+   "date": "1959–1996",
+   "narration": "During the Cuban Missile Crisis in 1962, families of military personnel were evacuated with one suitcase each, leaving their pets tied in the yard. Then, in 1964, Cuba cut off the water pipeline coming from the Yateras River. Base commander John Bulkeley simply cut the pipes and ordered a desalination plant shipped in.",
+   "shots": [
+    {
+     "cue": "evacuated",
+     "type": "map",
+     "focus": [
+      "Cuba"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CRISIS OF 1962"
+    },
+    {
+     "cue": "pipeline",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_23.jpg",
+     "caption": "Territory map",
+     "move": "in",
+     "sub": "2021"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MINES TO WINDMILLS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/americae_pars_qvarta_15.jpg",
+   "caption": "Mine clearance",
+   "move": "in",
+   "sub": "Gitmo",
+   "date": "1996–TODAY",
+   "narration": "Decades later, the minefields finally started to shrink. In 1996, President Bill Clinton ordered the American mines cleared. They were replaced with motion sensors and sound detectors. Cuba left its own mines in place on the other side of the fence.",
+   "shots": [
+    {
+     "cue": "american",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Jamaica"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DEMINING"
+    },
+    {
+     "cue": "detectors",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_18.jpg",
+     "caption": "Border fence",
+     "move": "in",
+     "sub": "Guantanamo"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/guantanamo_bay_windmills.jpg",
+   "caption": "Wind turbines at Gitmo",
+   "sub": "2005",
+   "move": "in",
+   "fit": "contain",
+   "date": "1996–TODAY",
+   "narration": "Today, the base population sits at about 6,100 people. In 2005, the Navy put up four giant wind turbines, each 275 feet tall. That single green project cut diesel fuel consumption by about 650,000 gallons a year. A modern eco-project sitting right inside a Cold War relic.",
+   "shots": [
+    {
+     "cue": "people",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Haiti",
+      "Jamaica"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GITMO TODAY"
+    },
+    {
+     "cue": "turbines",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_08.jpg",
+     "caption": "Renewable energy",
+     "move": "in",
+     "sub": "2005"
+    },
+    {
+     "cue": "relic",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_12.jpg",
+     "caption": "Map of base",
+     "move": "in",
+     "sub": "2021"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/camp_delta_guantanamo_bay_cu.jpg",
+   "caption": "Camp Delta entrance",
+   "sub": "Gitmo",
+   "move": "in",
+   "date": "1996–TODAY",
+   "narration": "Since 2002, the base has also hosted the military detention camp. That sparked landmark Supreme Court battles over civil liberties and habeas corpus. But through every political storm, the core contradiction of the lease itself remained untouched.",
+   "shots": [
+    {
+     "cue": "detention",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_06.jpg",
+     "caption": "Detention camp",
+     "move": "in",
+     "sub": "Gitmo"
+    },
+    {
+     "cue": "battles",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_02.jpg",
+     "caption": "U.S.-Cuban border",
+     "move": "in",
+     "sub": "Guantanamo"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAST TWO WORKERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/rhine_crossing_us_navy_ferry.jpg",
+   "caption": "The North East Gate",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Guantanamo",
+   "date": "2006–2012",
+   "narration": "Long after the mines were planted and the water pipes cut, two elderly Cuban men still walked through the North East Gate every single morning. Their names were Luis Delarosa and Harry Henry. They were the very last local workers left on the base.",
+   "shots": [
+    {
+     "cue": "morning",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Jamaica"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTH EAST GATE"
+    },
+    {
+     "cue": "henry",
+     "type": "image",
+     "src": "images/ep20261229r1698/museum_building_vietnam_mili.jpg",
+     "caption": "Base map",
+     "move": "in",
+     "sub": "2021"
+    },
+    {
+     "cue": "base",
+     "type": "image",
+     "src": "images/ep20261229r1698/satellite_image_of_cuba_in_n.jpg",
+     "caption": "Historic base",
+     "move": "out",
+     "sub": "1916"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/celebrating_women_in_u_s_mil.jpg",
+   "caption": "Military history",
+   "sub": "archive",
+   "move": "right",
+   "date": "2006–2012",
+   "narration": "Because Havana prohibited any new recruitment after 1959, no replacement workers could ever be hired. For decades, Luis and Harry crossed the line while two governments refused to speak. That routine finally ended when both men retired at the end of 2012.",
+   "shots": [
+    {
+     "cue": "recruitment",
+     "type": "info",
+     "kind": "compare",
+     "title": "Local workforce",
+     "items": [
+      {
+       "label": "Before 1959",
+       "value": "Thousands daily",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "After 2012",
+       "value": "Zero workers",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "speak",
+     "type": "image",
+     "src": "images/ep20261229r1698/us_soviet_sailors_on_vj_day.jpg",
+     "caption": "Bulkeley Hall",
+     "move": "out",
+     "sub": "2010"
+    },
+    {
+     "cue": "2012",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Haiti"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "END OF AN ERA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/eastern_caribbean_nations_pa.jpg",
+   "caption": "Cuba from orbit",
+   "move": "out",
+   "sub": "2013",
+   "date": "2006–2012",
+   "narration": "Think about that scale for a second. More than three hundred burials rest in the base cemetery at Cuzco Wells, including Captain Henry Smith, killed when his ship was sunk by a German U-boat in 1942. A little corner of America frozen in the Caribbean.",
+   "shots": [
+    {
+     "cue": "cemetery",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_24.jpg",
+     "caption": "Cuban terrain",
+     "move": "out",
+     "sub": "2007"
+    },
+    {
+     "cue": "1942",
+     "type": "map",
+     "focus": [
+      "Cuba"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CUZCO WELLS"
+    },
+    {
+     "cue": "caribbean",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_23.jpg",
+     "caption": "Caribbean view",
+     "move": "out",
+     "sub": "2014"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "FOREVER LEASE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/americae_pars_qvarta_22.jpg",
+   "caption": "Base boundaries",
+   "move": "out",
+   "sub": "2021",
+   "date": "TODAY",
+   "narration": "So why does the United States still hold Guantánamo? The 1903 lease agreement has no fixed expiration date. It can only end in two ways: full U.S. military withdrawal, or mutual consent from both nations. Neither side is backing down.",
+   "shots": [
+    {
+     "cue": "guantánamo",
+     "type": "map",
+     "focus": [
+      "Cuba",
+      "Jamaica"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE LEASE TERMS"
+    },
+    {
+     "cue": "withdrawal",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_15.jpg",
+     "caption": "Border fence",
+     "move": "out",
+     "sub": "Guantanamo"
+    },
+    {
+     "cue": "down",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_18.jpg",
+     "caption": "Cuba satellite view",
+     "move": "out",
+     "sub": "2001"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1698/americae_pars_qvarta_08.jpg",
+   "caption": "Caribbean kiosks",
+   "move": "out",
+   "sub": "2008",
+   "date": "TODAY",
+   "narration": "Cuba demands the return of its land at the United Nations. Payments have been sent annually, but the Cuban government has not deposited any lease check since 1959. Would you ever sign a rental agreement that lasts forever with no way out? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "nations",
+     "type": "map",
+     "focus": [
+      "Cuba"
+     ],
+     "highlight": [
+      "Cuba"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "UN DEMANDS"
+    },
+    {
+     "cue": "lease",
+     "type": "info",
+     "kind": "compare",
+     "title": "Lease status",
+     "items": [
+      {
+       "label": "Checks mailed",
+       "value": "Every year",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Checks cashed",
+       "value": "Zero since 1959",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "out",
+     "type": "image",
+     "src": "images/ep20261229r1698/americae_pars_qvarta_12.jpg",
+     "caption": "Naval station",
+     "move": "out",
+     "sub": "1916"
+    }
+   ]
+  }
+ ]
+}
