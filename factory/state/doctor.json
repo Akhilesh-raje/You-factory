@@ -1,13 +1,5 @@
 [
  {
-  "run": "51909636170",
-  "date": "2026-12-26 06:49",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51910780929",
   "date": "2026-12-26 07:00",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "needs_user",
   "summary": "The Google OAuth refresh token has expired. This occurs every 7 days for unverified Google Cloud projects in 'Testing' mode, causing both YouTube and Google Drive API calls to fail.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "52498082845",
+  "date": "2026-12-29 10:55",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "YouTube Data API daily upload quota or channel daily upload limit was exceeded while uploading the episode's videos and shorts.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
