@@ -1,0 +1,77 @@
+{
+ "title": "FACT 2 / FROM THE VIDEO",
+ "shortTitle": [
+  "FACT 2",
+  "FROM THE VIDEO"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1667/thangkas_at_ralang_monastery.jpg",
+   "caption": "Ralang ki thangkaayein",
+   "sub": "Sikkim",
+   "move": "in",
+   "old": true,
+   "narration": "Main hoon Meera, aur aap dekh rahe hain Polo Hindi — aur ye kahani mujhe khud uljha gayi. Sikkim ke Ralang Monastery mein thangkaayein hain. Vaisravana jaise devtaon ke chitra — kapde par, sone aur prakritik rangon se bane. Par ye deewar par tange nahi rehte.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1667/diverse_forms_of_mahakala_an.jpg",
+   "caption": "Mahakala ke roop",
+   "sub": "Thangka",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "narration": "Aur rang? Yahan koi tel nahi, koi acrylic nahi. Pigment ko jaanwaron ki glue mein ghola jaata hai — paani mein ghulne wala madhyam. Paschim mein ise distemper technique kehte hain. Aur dhyan dijiye — ise gouache samajhna galat hai.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1667/tibetan_thangka_anonymous_pr.jpg",
+   "caption": "21 chehre, 42 bhujayein",
+   "sub": "19vi sadi",
+   "move": "out",
+   "fit": "contain",
+   "narration": "Aur yahan se jo nikalta hai, wo aur rochak hai. Ek trained artist ke paas options hote hain — bhiksha ka katoora, jaanwar, aankhon ka aakar, naak aur hoth ka kon. Ye sab pehle se tay items hain. Lagta hai mechanical kaam hai... par isme bhaav pakadne ke liye gehri samajh chahiye.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1667/trungkar_tsechu_festival.jpg",
+   "caption": "Trungkar Tsechu",
+   "sub": "Guru Rinpoche ka janmotsav",
+   "move": "right",
+   "narration": "Bhutan mein inhein thongdrels kehte hain. Aur ye kisi aam din nahi... kisi tyohar par kholi jaati hain. Jaise Trungkar Tsechu — jo Guru Rinpoche ke janm ka din maana jaata hai. Ek hi din, ek hi deewar, aur hazaaron aankhein upar uthti hain.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "China",
+    "India",
+    "Nepal"
+   ],
+   "highlight": [
+    "China"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "MOGAO CAVES",
+   "era": 800,
+   "realm": "Tibetan Empire",
+   "date": "800 CE",
+   "narration": "Ab thodi peeche chalein. Sabse purani Tibetan paintings jo kapde par bachi hain... wo Tibet mein nahi, China ke Mogao Caves mein mili. Silk Road ke us 'Library Cave' mein, jo 11vi sadi mein band kar di gayi thi. Aur wo paintings... lagbhag 781 se 848 ke beech ki hain.",
+   "shots": [],
+   "bg": "images/bharat-ep20261229r1667/buddha_vairocana_google_art.jpg"
+  }
+ ]
+}
