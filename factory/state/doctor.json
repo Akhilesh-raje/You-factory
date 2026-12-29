@@ -1,13 +1,5 @@
 [
  {
-  "run": "51899303405",
-  "date": "2026-12-26 05:08",
-  "step": "6 Upload to YouTube",
-  "kind": "quota",
-  "summary": "The YouTube API rejected the video uploads because the daily upload limit for the channel has been exceeded.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51900851361",
   "date": "2026-12-26 06:05",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or API connection timeout while attempting to publish the main video and its shorts.",
+  "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52472669234",
+  "date": "2026-12-29 07:50",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step failed due to a temporary network or API connection hiccup during upload, which commonly succeeds upon a workflow rerun.",
   "action": "already a retry - waiting for the next scheduled run"
  }
 ]
