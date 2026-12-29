@@ -1,13 +1,5 @@
 [
  {
-  "run": "51913508166",
-  "date": "2026-12-26 07:19",
-  "step": "1 Find topic",
-  "kind": "quota",
-  "summary": "All configured free Gemini models and OpenRouter free model endpoints have returned HTTP 429 and HTTP 404 rate limit or quota exceeded errors while trying to find a topic.",
-  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
- },
- {
   "run": "51914564850",
   "date": "2026-12-26 07:35",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step failed due to a temporary network or API glitch while attempting to publish the long-form video and its associated shorts.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52543271817",
+  "date": "2026-12-29 14:54",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "The YouTube upload failed because the Google/YouTube OAuth authentication token has expired or been revoked, causing all upload attempts since December 28 to fail during authentication.",
+  "action": "opened an issue for you"
  }
 ]
