@@ -1,13 +1,5 @@
 [
  {
-  "run": "51838934703",
-  "date": "2026-12-25 20:45",
-  "step": "6 Upload to YouTube",
-  "kind": "transient",
-  "summary": "The YouTube upload or Google Drive archival step experienced a temporary network timeout or API glitch during execution. Re-running the workflow should complete successfully.",
-  "action": "already a retry - waiting for the next scheduled run"
- },
- {
   "run": "51840465902",
   "date": "2026-12-25 20:57",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "All configured free-tier LLM providers (Gemini and OpenRouter) hit their rate limits and daily quotas simultaneously, causing topic generation to fail.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "52409284259",
+  "date": "2026-12-29 00:07",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step and the Google Drive archiving step failed, likely due to a temporary network timeout or API hiccup while connecting to Google services.",
+  "action": "re-ran the factory once"
  }
 ]
