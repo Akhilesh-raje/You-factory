@@ -1,13 +1,5 @@
 [
  {
-  "run": "51860014257",
-  "date": "2026-12-25 23:09",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow encountered temporary rate limits and API service issues from free LLM providers and Wikimedia Commons during the writing stage, which caused subsequent generation rounds to fail.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51868627027",
   "date": "2026-12-26 00:20",
   "step": "6 Upload to YouTube",
@@ -798,5 +790,13 @@
   "kind": "transient",
   "summary": "The YouTube upload step or the subsequent Google Drive archival script encountered a temporary network or API glitch during execution. Re-running the workflow or job will likely succeed once service connectivity stabilizes.",
   "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52431363127",
+  "date": "2026-12-29 02:26",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step encountered a temporary execution or network interruption during the API call, which caused the process to exit with code 1.",
+  "action": "re-ran the factory once"
  }
 ]
