@@ -1,0 +1,843 @@
+{
+ "title": "Why Does This Volcano Burn With NEON BLUE Fire?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/blue_flames_in_the_ijen_cald.jpg",
+   "caption": "Electric blue flames",
+   "sub": "Kawah Ijen, Java",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "There's a volcano in Indonesia that burns electric blue at night. Not orange. Not red. Blue. Flames up to five metres high, hot enough to hurt your eyes — and they only show up in the dark. I'm Maya, and this one honestly stopped me in my tracks.",
+   "shots": [
+    {
+     "cue": "orange",
+     "type": "image",
+     "src": "images/ep20261229r1656/kawah_ijen_jpg.jpg",
+     "caption": "Not this color",
+     "sub": "Kawah Ijen",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "five",
+     "type": "image",
+     "src": "images/ep20261229r1656/the_blue_fire_of_kawah_ijen.jpg",
+     "caption": "Flames 5 m high",
+     "sub": "East Java",
+     "move": "out"
+    },
+    {
+     "cue": "dark",
+     "type": "image",
+     "src": "images/ep20261229r1656/kawah_ijen_indonesia.jpg",
+     "caption": "Only after sunset",
+     "sub": "Kawah Ijen",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Indonesia"
+   ],
+   "highlight": [
+    "Indonesia"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "API BIRU",
+   "date": "TODAY",
+   "narration": "Local people have a name for it: Api Biru. Blue Fire. It's the largest blue flame area anywhere in the world — and here's the part that surprised me. That fire isn't lava. It isn't molten rock at all. It's gas. Gas hot enough to ignite the second it touches air. So what you're watching is a gas fire, burning in the open, on a mountainside.",
+   "shots": [
+    {
+     "cue": "largest",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LARGEST BLUE FLAME AREA"
+    },
+    {
+     "cue": "lava",
+     "type": "image",
+     "src": "images/ep20261229r1656/summit_crater_of_villarrica.jpg",
+     "caption": "Ordinary volcanoes burn orange",
+     "sub": "Villarrica, Chile",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "gas",
+     "type": "image",
+     "src": "images/ep20261229r1656/vog_from_sulfur_dioxide_emis.jpg",
+     "caption": "Sulfur dioxide plume",
+     "sub": "Kilauea, Hawaii",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Ethiopia"
+   ],
+   "highlight": [
+    "Ethiopia"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DALLOL, ETHIOPIA",
+   "date": "TODAY",
+   "narration": "And there's only one other place on Earth where you can see this: a mountain in Ethiopia called Dallol. So why does sulfur burn blue here — and why does it need total darkness to show? The answer is sitting at the bottom of a crater full of acid. Let's go down.",
+   "shots": [
+    {
+     "cue": "dallol",
+     "type": "image",
+     "src": "images/ep20261229r1656/mudpots_at_hverar_nd.jpg",
+     "caption": "Sulfur ground",
+     "sub": "Hverarond, Iceland",
+     "move": "left"
+    },
+    {
+     "cue": "sulfur",
+     "type": "image",
+     "src": "images/ep20261229r1656/sulfur_el_desierto_mine_san.jpg",
+     "caption": "Pure sulfur crystals",
+     "sub": "San Pablo de Napa",
+     "move": "out"
+    },
+    {
+     "cue": "crater",
+     "type": "image",
+     "src": "images/ep20261229r1656/kawah_ijen_east_java_indones.jpg",
+     "caption": "Inside the crater",
+     "sub": "East Java, Indonesia",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHERE THE MOUNTAIN BURNS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Indonesia"
+   ],
+   "highlight": [
+    "Indonesia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EAST JAVA",
+   "date": "TODAY",
+   "narration": "Ijen sits on the eastern tip of Java, in Indonesia, right on the border between two districts — Banyuwangi and Bondowoso. And it isn't one volcano. It's a group of composite volcanoes, built inside an older caldera about twenty kilometres wide. In 2023, the whole area became a UNESCO Global Geopark.",
+   "shots": [
+    {
+     "cue": "banyuwangi",
+     "type": "image",
+     "src": "images/ep20261229r1656/indonesia_java_relief_locati.jpg",
+     "caption": "Java relief map",
+     "sub": "Indonesia",
+     "move": "left"
+    },
+    {
+     "cue": "caldera",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "20 KM WIDE CALDERA"
+    },
+    {
+     "cue": "unesco",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "UNESCO GEOPARK 2023"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/kawah_ijen_jpg.jpg",
+   "caption": "Kawah Ijen crater",
+   "sub": "East Java",
+   "move": "in",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "The highest point of the complex is a cone called Gunung Merapi. In Indonesian, that means 'mountain of fire'. There's another Mount Merapi in central Java, and a Marapi in Sumatra — same name, same meaning. Right next to it is the crater everyone comes for: Kawah Ijen. It's 722 metres across and 200 metres deep — with a volume of about 36 cubic hectometres. And at the bottom of it sits something you would not want to touch.",
+   "shots": [
+    {
+     "cue": "merapi",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GUNUNG MERAPI"
+    },
+    {
+     "cue": "722",
+     "type": "image",
+     "src": "images/ep20261229r1656/the_cauldron_of_ijen_mountai.jpg",
+     "caption": "Crater and lake",
+     "sub": "Kawah Ijen",
+     "move": "out"
+    },
+    {
+     "cue": "hectometres",
+     "type": "image",
+     "src": "images/ep20261229r1656/kawah_ijen_sulfur_miner_indo.jpg",
+     "caption": "Down inside",
+     "sub": "Kawah Ijen, 2018",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/etna_eruption_seen_from_the.jpg",
+   "caption": "Trail to the rim",
+   "move": "in",
+   "sub": "Kawah Ijen",
+   "date": "TODAY",
+   "narration": "Getting down there isn't a stroll. It's a two-hour hike up to the rim, then another forty-five minutes down to the crater floor. Most visitors start at midnight, with head torches, because the dark is the whole point. And the people who know this crater best aren't tourists at all.",
+   "shots": [
+    {
+     "cue": "two-hour",
+     "type": "image",
+     "src": "images/ep20261229r1656/menambang_belerang.jpg",
+     "caption": "The hike up",
+     "sub": "Ijen, East Java",
+     "move": "left"
+    },
+    {
+     "cue": "midnight",
+     "type": "image",
+     "src": "images/ep20261229r1656/sulphur_mine_worker_on_way_t.jpg",
+     "caption": "Night workers",
+     "sub": "Ijen, 2014",
+     "move": "out"
+    },
+    {
+     "cue": "tourists",
+     "type": "image",
+     "src": "images/ep20261229r1656/the_blue_fire_of_kawah_ijen.jpg",
+     "caption": "Blue fire at night",
+     "sub": "Kawah Ijen, 2018",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE LAKE THAT EATS METAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/the_cauldron_of_ijen_mountai.jpg",
+   "caption": "Turquoise acid lake",
+   "sub": "Kawah Ijen, 2013",
+   "move": "in",
+   "date": "2001–2008",
+   "narration": "Because the crater isn't empty. It holds a lake. Turquoise, beautiful — and the largest highly acidic crater lake in the world. On a scientific expedition in 2001, researchers measured its pH at less than 0.3. That's not water. That's acid, sitting in the open air on top of a volcano.",
+   "shots": [
+    {
+     "cue": "turquoise",
+     "type": "image",
+     "src": "images/ep20261229r1656/kawah_ijen_indonesia.jpg",
+     "caption": "Crater lake",
+     "sub": "Kawah Ijen",
+     "move": "left"
+    },
+    {
+     "cue": "2001",
+     "type": "image",
+     "src": "images/ep20261229r1656/acid_rain_woods1_jpg.jpg",
+     "caption": "Acid damage",
+     "sub": "Jizera Mountains, Czech Rep.",
+     "move": "out"
+    },
+    {
+     "cue": "sitting",
+     "type": "image",
+     "src": "images/ep20261229r1656/bergelut_dengan_asap_nan_ber.jpg",
+     "caption": "Fumes over the lake",
+     "sub": "Ijen, East Java",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/muncitorii_carand_bucatile_d.jpg",
+   "caption": "At the crater floor",
+   "sub": "Ijen, Java",
+   "move": "in",
+   "date": "2001–2008",
+   "narration": "In 2008, an explorer named George Kourounis took a small rubber boat out onto that lake to test it. At the edges he measured a pH of 0.5. In the middle — 0.13. And here's the thing about a lake inside a crater: it has to drain somewhere.",
+   "shots": [
+    {
+     "cue": "rubber",
+     "type": "image",
+     "src": "images/ep20261229r1656/kawah_ijen_sulfur_miner_indo.jpg",
+     "caption": "The lake's edge",
+     "sub": "Kawah Ijen",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "0.13",
+     "type": "info",
+     "kind": "compare",
+     "title": "Acidity of the lake",
+     "items": [
+      {
+       "label": "At the edge",
+       "value": "pH 0.5",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "In the middle",
+       "value": "pH 0.13",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "drain",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BANYUPAHIT RIVER"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/acid_rain_woods1_jpg.jpg",
+   "caption": "What acid does downstream",
+   "sub": "Jizera Mountains",
+   "move": "in",
+   "date": "2001–2008",
+   "narration": "It drains into a river called Banyupahit. The water stays acidic and picks up metals on the way down, and downstream the river ecosystem takes the damage. So this mountain isn't just burning. It's leaking. Which raises a bigger question — what exactly is burning up there?",
+   "shots": [
+    {
+     "cue": "banyupahit",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ACID RIVER"
+    },
+    {
+     "cue": "burning",
+     "type": "image",
+     "src": "images/ep20261229r1656/summit_crater_of_villarrica.jpg",
+     "caption": "Fire, but not blue",
+     "sub": "Villarrica, Chile",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "WHY IT BURNS BLUE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/sulfur_mining_in_kawah_ijen.jpg",
+   "caption": "Vent inside the crater",
+   "sub": "Kawah Ijen",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "Here's the answer. Cracks emerge with sulfuric gas at up to 600 degrees Celsius — that's 1,112 Fahrenheit. At that heat, the gas meets the air and ignites. No spark. No match. No flame source at all. It just burns. And because it's sulfur burning and not lava, the flame comes out blue. That's the whole trick — chemistry with a very short fuse.",
+   "shots": [
+    {
+     "cue": "600",
+     "type": "image",
+     "src": "images/ep20261229r1656/16_s_i_nist_asd_emission_spe.jpg",
+     "caption": "Sulfur emission spectrum",
+     "sub": "NIST data",
+     "move": "in"
+    },
+    {
+     "cue": "ignites",
+     "type": "image",
+     "src": "images/ep20261229r1656/cyclooctasulfur_above_3d_bal.jpg",
+     "caption": "Sulfur, molecule view",
+     "sub": "S8 ring",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/ornament_of_sulfur.jpg",
+   "caption": "Sulfur ornament",
+   "sub": "Kawah Ijen, 2013",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "The flames reach about five metres high. Some of the gas even cools into liquid sulfur and keeps burning anyway. Elsewhere in the crater, workers channel the gas through a network of ceramic pipes. The sulfur condenses inside, pours out deep red — and turns bright yellow as it cools.",
+   "shots": [
+    {
+     "cue": "five",
+     "type": "image",
+     "src": "images/ep20261229r1656/sulfur_mining_in_kawah_ijen.jpg",
+     "caption": "Pipes of sulfur",
+     "sub": "Kawah Ijen",
+     "move": "right"
+    },
+    {
+     "cue": "ceramic",
+     "type": "image",
+     "src": "images/ep20261229r1656/soufre_extraction_1.jpg",
+     "caption": "Sulfur extraction",
+     "sub": "Archival photo",
+     "move": "in"
+    },
+    {
+     "cue": "yellow",
+     "type": "image",
+     "src": "images/ep20261229r1656/sulfur_el_desierto_mine_san.jpg",
+     "caption": "Cooled sulfur crystals",
+     "sub": "San Pablo de Napa",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "What volcanic gas is made of",
+   "items": [
+    {
+     "label": "Water vapour",
+     "value": "over 60%",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Carbon dioxide",
+     "value": "10–40%",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "TODAY",
+   "narration": "Volcanic gas is mostly water vapour — more than 60% of it. Carbon dioxide makes up another 10 to 40%. The sulfur is the part that matters here, and it changes with temperature: sulfur dioxide in hot gas, hydrogen sulfide in cooler gas. Hot gas means blue fire.",
+   "shots": [
+    {
+     "cue": "sulfur",
+     "type": "image",
+     "src": "images/ep20261229r1656/cyclooctasulfur_above_3d_bal.jpg",
+     "caption": "Sulfur, molecule view",
+     "sub": "S8 ring",
+     "move": "right"
+    },
+    {
+     "cue": "temperature",
+     "type": "image",
+     "src": "images/ep20261229r1656/vog_from_sulfur_dioxide_emis.jpg",
+     "caption": "Sulfur dioxide plume",
+     "sub": "Kilauea, Hawaii",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Volcanic SO2 per year",
+   "sub": "teragrams, 2005–2015",
+   "items": [
+    {
+     "label": "Passive degassing",
+     "value": 23.2,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Eruptions",
+     "value": 2.6,
+     "color": "#b83227"
+    }
+   ],
+   "date": "TODAY",
+   "narration": "And this is happening constantly. Volcanoes actually release far more sulfur dioxide while quietly leaking than while erupting. One study put passive degassing at about 23 teragrams a year, against about 2.6 from eruptions. A teragram is a million tonnes. So the quiet volcano is the big one.",
+   "shots": [
+    {
+     "cue": "quietly",
+     "type": "image",
+     "src": "images/ep20261229r1656/sketch_showing_typical_co2_e.jpg",
+     "caption": "How gas escapes",
+     "sub": "Conceptual model",
+     "move": "out"
+    },
+    {
+     "cue": "million",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "IJEN'S PLUME"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MEN WHO CARRY IT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/exhausted_sulphur_miner.jpg",
+   "caption": "Climbing out at",
+   "sub": "",
+   "move": "in",
+   "date": "2010",
+   "narration": "Which brings us to the people who go down there for a living. About 200 miners work this crater. They break the cooled sulfur into large pieces and carry it away in baskets — loads of 75 to 90 kilograms, up a slope of 45 to 60 degrees.",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "THIRTEEN DOLLARS A DAY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/sulfur_worker_kawah_ijen.jpg",
+   "caption": "Carrying sulfur out",
+   "sub": "Kawah Ijen, Java",
+   "move": "left",
+   "date": "2010",
+   "narration": "The refinery pays by weight. As of 2010, a typical day's work came to about thirteen US dollars. That's decent money for this part of Java, against the local cost of living. But the job isn't done at the rim. From there it's still three kilometres down to Paltuding Valley, where the sulfur gets weighed.",
+   "shots": [
+    {
+     "cue": "thirteen",
+     "type": "image",
+     "src": "images/ep20261229r1656/ornament_of_sulfur.jpg",
+     "caption": "Sold as ornaments",
+     "sub": "Kawah Ijen, 2013",
+     "move": "out"
+    },
+    {
+     "cue": "paltuding",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PALTUDING VALLEY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/menambang_belerang.jpg",
+   "caption": "Twice a day",
+   "sub": "Ijen, East Java",
+   "move": "in",
+   "date": "2010",
+   "narration": "Most miners make that trip twice a day. Most miners make this journey twice a day, up a slope of 45 to 60 degrees, gaining 300 metres to the rim. All 200 of them together haul out about 14 tons of sulfur every day. Sounds like a lot — until you hear how much the volcano actually makes. Roughly 20% of it. The rest just keeps coming.",
+   "shots": [
+    {
+     "cue": "twice",
+     "type": "image",
+     "src": "images/ep20261229r1656/exhausted_sulphur_miner.jpg",
+     "caption": "Before dawn",
+     "sub": "Ijen crater",
+     "move": "left"
+    },
+    {
+     "cue": "tons",
+     "type": "info",
+     "kind": "compare",
+     "title": "Sulfur at Ijen",
+     "items": [
+      {
+       "label": "Carried out",
+       "value": "14 t a day",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Left in the crater",
+       "value": "about 80%",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "much",
+     "type": "image",
+     "src": "images/ep20261229r1656/nearly_exhausted_sulphur_vat.jpg",
+     "caption": "Sulfur, by the ton",
+     "sub": "Hoskins Mound, archival",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/bergelut_dengan_asap_nan_ber.jpg",
+   "caption": "Working in the fumes",
+   "sub": "Ijen, East Java",
+   "move": "in",
+   "fit": "contain",
+   "date": "2010",
+   "narration": "The cost is paid in lungs. Miners work around the vent with little protection and complain of breathing problems — the fumes are sulfur dioxide and worse. Film crews have struggled down there too. The 1991 IMAX film Ring of Fire, a BBC Human Planet episode, and Workingman's Death all filmed this crater. None of them stayed long.",
+   "shots": [
+    {
+     "cue": "lungs",
+     "type": "image",
+     "src": "images/ep20261229r1656/sketch_showing_typical_co2_e.jpg",
+     "caption": "Gas, up close",
+     "sub": "Degassing model",
+     "move": "left"
+    },
+    {
+     "cue": "ring",
+     "type": "image",
+     "src": "images/ep20261229r1656/b_r_arbunga_volcano_septembe.jpg",
+     "caption": "Volcanoes on film",
+     "sub": "Bardarbunga, 2014",
+     "move": "out"
+    },
+    {
+     "cue": "workingman's",
+     "type": "image",
+     "src": "images/ep20261229r1656/b_r_arbunga_holuhraun_149713.jpg",
+     "caption": "Lava from above",
+     "sub": "Holuhraun, 2014",
+     "move": "right",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANSWER IS SULFUR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/blue_flames_in_the_ijen_cald.jpg",
+   "caption": "Electric blue flames",
+   "sub": "Kawah Ijen",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "So here's the whole answer. Ijen emits sulfuric gas from cracks at temperatures up to 600 degrees Celsius. It hits the air and ignites on its own — no spark, no fuel, no lava. Sulfur burns blue, so the fire is blue. And it only shows against real darkness. That's why the tours start at midnight.",
+   "shots": [
+    {
+     "cue": "600",
+     "type": "image",
+     "src": "images/ep20261229r1656/16_s_i_nist_asd_emission_spe.jpg",
+     "caption": "Sulfur's blue light",
+     "sub": "Emission spectrum",
+     "move": "left"
+    },
+    {
+     "cue": "ignites",
+     "type": "image",
+     "src": "images/ep20261229r1656/soufre_extraction_1.jpg",
+     "caption": "Vent and pipes",
+     "sub": "Ijen, Java",
+     "move": "out"
+    },
+    {
+     "cue": "midnight",
+     "type": "image",
+     "src": "images/ep20261229r1656/sulphur_mine_worker_on_way_t.jpg",
+     "caption": "Night shift",
+     "sub": "Ijen, 2014",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/kawah_ijen_east_java_indones.jpg",
+   "caption": "Crater floor",
+   "sub": "Kawah Ijen",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "And the same gas does something else. It feeds the crater lake — the most acidic crater lake on Earth, pH under 0.3 in 2001, and 0.13 in the middle when an explorer tested it from a rubber boat in 2008. That lake drains into the Banyupahit river, and the acid goes with it. One mountain, one gas, two strange things.",
+   "shots": [
+    {
+     "cue": "0.13",
+     "type": "image",
+     "src": "images/ep20261229r1656/muncitorii_carand_bucatile_d.jpg",
+     "caption": "Baskets of sulfur",
+     "sub": "Ijen, Java",
+     "move": "left"
+    },
+    {
+     "cue": "banyupahit",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BANYUPAHIT RIVER"
+    },
+    {
+     "cue": "strange",
+     "type": "image",
+     "src": "images/ep20261229r1656/grand_prismatic_spring_11_au.jpg",
+     "caption": "Other extreme water",
+     "sub": "Yellowstone, USA",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/io_highest_resolution_true_c.jpg",
+   "caption": "The blue fire",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Kawah Ijen, 2018",
+   "date": "TODAY",
+   "narration": "People have known about this fire for a long time. What's new is the crowds. After National Geographic wrote about the blue flame, visitor numbers went up, and midnight hiking tours became a thing. Two hours up, forty-five minutes down — all to stand in the dark and watch gas burn.",
+   "shots": [
+    {
+     "cue": "crowds",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MIDNIGHT TOURS"
+    },
+    {
+     "cue": "dark",
+     "type": "image",
+     "src": "images/ep20261229r1656/mudpots_at_hverar_nd.jpg",
+     "caption": "Sulfur ground",
+     "sub": "Hverarond, Iceland",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1656/etna_eruption_seen_from_the.jpg",
+   "caption": "Volcanoes from orbit",
+   "sub": "Mount Etna, ISS",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "Which leaves one question I can't answer for you. Would you hike two hours in the dark to stand at the rim of a lake that eats metal, and watch sulfur burn blue? Tell me in the comments. And if you want another story like this tomorrow, you know what to do. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "dark",
+     "type": "map",
+     "focus": [
+      "Indonesia"
+     ],
+     "highlight": [
+      "Indonesia"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KAWAH IJEN"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261229r1656/sulfur_worker_kawah_ijen.jpg",
+     "caption": "See you on the next map",
+     "sub": "Kawah Ijen",
+     "move": "left"
+    }
+   ]
+  }
+ ]
+}
