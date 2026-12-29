@@ -1,0 +1,727 @@
+{
+ "title": "Why Does This Canadian Lake Turn Into POLKA DOTS?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/spotted_lake.jpg",
+   "caption": "Spotted Lake from Highway 3",
+   "sub": "British Columbia, Canada",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "During the heat of summer, this lake in British Columbia transforms into a polka-dot pattern of hundreds of colourful, solid-rimmed pools. I'm Maya, welcome to Polo — and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "british",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BRITISH COLUMBIA, CANADA"
+    },
+    {
+     "cue": "polka",
+     "type": "image",
+     "src": "images/ep20261229r1701/canada_british_columbia_reli.jpg",
+     "caption": "Relief map of British Columbia",
+     "sub": "Canada",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/gateway_to_ktlil_x_spotted_l.jpg",
+   "caption": "Gateway to Ktlil'x",
+   "sub": "Medicine lake",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "It looks completely fake. But every single spot is a natural chemical basin. But how does nature paint circles?",
+   "shots": [
+    {
+     "cue": "natural",
+     "type": "image",
+     "src": "images/ep20261229r1701/spotted_lake.jpg",
+     "caption": "Close-up of the spots",
+     "sub": "British Columbia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A MINERAL COCKTAIL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/water_salinity_diagram.jpg",
+   "caption": "Water salinity breakdown",
+   "sub": "Mineral analysis",
+   "move": "left",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "The secret is hiding right in the water. Packed with heavy concentrations of sodium, calcium, and magnesium sulfate, Spotted Lake is a landlocked alkali body of water.",
+   "shots": [
+    {
+     "cue": "magnesium",
+     "type": "image",
+     "src": "images/ep20261229r1701/soltan_salt_lake_iran.jpg",
+     "caption": "Mineral salt concentration",
+     "sub": "Saline lake",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/ethiopia_lake_assale.jpg",
+   "caption": "Salt formations",
+   "sub": "Mineral deposits",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "It also holds high concentrations of eight other minerals, plus lower amounts of silver and titanium. But then the summer sun steps in.",
+   "shots": [
+    {
+     "cue": "silver",
+     "type": "image",
+     "src": "images/ep20261229r1701/lake_hillier_shoreline_pink.jpg",
+     "caption": "Coloured shoreline",
+     "sub": "Natural minerals",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SUMMER EVAPORATION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/dimictic_lake.jpg",
+   "caption": "Seasonal water cycles",
+   "sub": "Evaporation stages",
+   "move": "left",
+   "date": "SUMMER MONTHS",
+   "narration": "When summer arrives, the vast majority of the lake's liquid simply dries up. This reveals colourful mineral deposits. Large spots appear and are coloured according to their specific mineral composition.",
+   "shots": [
+    {
+     "cue": "evaporates",
+     "type": "image",
+     "src": "images/ep20261229r1701/horseshoe_bend_tc_27_09_2012.jpg",
+     "caption": "Summer spots",
+     "move": "in",
+     "sub": "British Columbia"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/x.jpg",
+   "caption": "Hardened salt lake shore",
+   "sub": "Salt crystals",
+   "move": "right",
+   "date": "SUMMER MONTHS",
+   "narration": "Magnesium sulfate crystallizes in the summer, which is a major contributor to those bright spot colours. Solid minerals left behind create organic paths separating and surrounding the individual circles.",
+   "shots": [
+    {
+     "cue": "walkways",
+     "type": "image",
+     "src": "images/ep20261229r1701/gateway_to_ktlil_x_spotted_l.jpg",
+     "caption": "Natural pathways",
+     "sub": "Okanagan region",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KŁLIL’Xᵂ AND HISTORY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/roxanne_lindley_holding_an_e.jpg",
+   "caption": "Roxanne Lindley holding feather",
+   "sub": "Syilx Nation",
+   "move": "left",
+   "fit": "contain",
+   "date": "CENTURIES PAST",
+   "narration": "Long before anyone mapped it with modern science, the Syilx Okanagan Nation knew it by another name. In the Nsyilxcən language, it is Kłlil’xᵂ.",
+   "shots": [
+    {
+     "cue": "language",
+     "type": "image",
+     "src": "images/ep20261229r1701/roxanne_lindley_community_dr.jpg",
+     "caption": "Syilx community gathering",
+     "sub": "British Columbia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/roxanne_lindley_with_traditi.jpg",
+   "caption": "Traditional cultural items",
+   "sub": "Okanagan culture",
+   "move": "right",
+   "fit": "contain",
+   "date": "CENTURIES PAST",
+   "narration": "For centuries, and still today, it has been revered as a sacred medicine lake thought to provide therapeutic waters. But during World War I, its unique chemistry took a sudden turn.",
+   "shots": [
+    {
+     "cue": "therapeutic",
+     "type": "image",
+     "src": "images/ep20261229r1701/shiraz_and_areal.jpg",
+     "caption": "Sacred medicine lake",
+     "move": "in",
+     "sub": "Okanagan Syilx"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AMMUNITION AND OWNERSHIP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/salt_transport_by_a_camel_tr.jpg",
+   "caption": "Salt transport operations",
+   "sub": "Historical mining",
+   "move": "left",
+   "date": "20TH CENTURY",
+   "narration": "Munitions were actually manufactured using extracted elements from Spotted Lake throughout the First World War. Management of the region subsequently shifted to the Ernest Smith relatives for roughly four decades.",
+   "shots": [
+    {
+     "cue": "ammunition",
+     "type": "image",
+     "src": "images/ep20261229r1701/canada_british_columbia_reli.jpg",
+     "caption": "Similkameen Valley area",
+     "sub": "British Columbia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/walden_pond_massachusetts_on.jpg",
+   "caption": "Pond landscape",
+   "sub": "Water conservation",
+   "move": "right",
+   "fit": "contain",
+   "date": "20TH CENTURY",
+   "narration": "A wellness resort was proposed at the site by Smith in 1979. An initiative was launched by Indigenous communities to reacquire the water body.",
+   "shots": [
+    {
+     "cue": "spa",
+     "type": "image",
+     "src": "images/ep20261229r1701/water_salinity_diagram.jpg",
+     "caption": "Protected entrance",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Okanagan territory"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PROTECTING KŁLIL’Xᵂ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/roxanne_lindley_holding_an_e.jpg",
+   "caption": "Syilx leadership",
+   "sub": "Land purchase",
+   "move": "left",
+   "fit": "contain",
+   "date": "OCTOBER 2001",
+   "narration": "In October 2001, they struck a deal. A sum of $720,000 was paid to acquire 22 hectares, which equals roughly 54 acres.",
+   "shots": [
+    {
+     "cue": "deal",
+     "type": "image",
+     "src": "images/ep20261229r1701/roxanne_lindley_community_dr.jpg",
+     "caption": "Community leadership",
+     "sub": "British Columbia",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/horseshoe_bend_tc_27_09_2012.jpg",
+   "caption": "Sign at Spotted Lake",
+   "move": "out",
+   "sub": "Cultural site",
+   "date": "OCTOBER 2001",
+   "narration": "The First Nations contributed about 20% of the cost, and the Indian Affairs Department paid the remainder. Visitors currently learn via a posted sign that this fragile ecosystem holds deep cultural significance.",
+   "shots": [
+    {
+     "cue": "visitors",
+     "type": "image",
+     "src": "images/ep20261229r1701/shiraz_and_areal.jpg",
+     "caption": "Fence protecting lake",
+     "move": "out",
+     "sub": "Highway 3 view"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/walden_pond_massachusetts_on.jpg",
+   "caption": "Spotted Lake panoramic view",
+   "move": "out",
+   "fit": "contain",
+   "sub": "British Columbia",
+   "date": "OCTOBER 2001",
+   "narration": "You can view it from the fence erected for protection. I'm Maya, this was Polo — subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "fence",
+     "type": "image",
+     "src": "images/ep20261229r1701/x.jpg",
+     "caption": "Protected boundary",
+     "move": "out",
+     "sub": "Canada"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SCIENCE OF SALT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/lake_hillier_shoreline_pink.jpg",
+   "caption": "Water salinity breakdown",
+   "move": "out",
+   "sub": "Scientific classification",
+   "date": "EARTH SCIENCE",
+   "narration": "To understand why Spotted Lake looks like a painter's palette, we need to zoom out. Across the globe, salt lakes form through complex chemical and geological processes.",
+   "shots": [
+    {
+     "cue": "palette",
+     "type": "image",
+     "src": "images/ep20261229r1701/soltan_salt_lake_iran.jpg",
+     "caption": "Saline lake basin",
+     "sub": "Global salt lakes",
+     "move": "in"
+    },
+    {
+     "cue": "salt",
+     "type": "map",
+     "focus": [
+      "Canada"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NORTH AMERICAN BASINS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/dimictic_lake.jpg",
+   "caption": "Seasonal water dynamics",
+   "sub": "Evaporation cycles",
+   "move": "out",
+   "date": "EARTH SCIENCE",
+   "narration": "They need high evaporation rates and restricted water outflow. Water carries dissolved minerals like sodium, potassium, and magnesium into closed basins over thousands of years.",
+   "shots": [
+    {
+     "cue": "evaporation",
+     "type": "image",
+     "src": "images/ep20261229r1701/ethiopia_lake_assale.jpg",
+     "caption": "Mineral deposits",
+     "sub": "Evaporation zone",
+     "move": "right"
+    },
+    {
+     "cue": "magnesium",
+     "type": "image",
+     "src": "images/ep20261229r1701/salt_transport_by_a_camel_tr.jpg",
+     "caption": "Salt crust formation",
+     "move": "out",
+     "sub": "Mineral concentration"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/roxanne_lindley_with_traditi.jpg",
+   "caption": "Pink shoreline minerals",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Precipitation zones",
+   "date": "EARTH SCIENCE",
+   "narration": "As the water slowly bakes away under the sun, these minerals concentrate. Eventually, they precipitate out of the liquid and form solid salt deposits right on the lake bed.",
+   "shots": [
+    {
+     "cue": "concentrate",
+     "type": "image",
+     "src": "images/ep20261229r1701/water_salinity_diagram.jpg",
+     "caption": "Spotted Lake patterns",
+     "move": "left",
+     "fit": "contain",
+     "sub": "British Columbia"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EXTREMOPHILES AND SURVIVAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/horseshoe_bend_tc_27_09_2012.jpg",
+   "caption": "Natural water body",
+   "move": "left",
+   "sub": "Aquatic limits",
+   "date": "WILDLIFE SCIENCE",
+   "narration": "You might wonder if anything can actually live in water this salty. High salinity wrecks oxygen levels and increases water density, making movement exhausting for most animals.",
+   "shots": [
+    {
+     "cue": "salty",
+     "type": "image",
+     "src": "images/ep20261229r1701/canada_british_columbia_reli.jpg",
+     "caption": "Earth from space",
+     "move": "left",
+     "sub": "Global perspective"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/spotted_lake.jpg",
+   "caption": "Geological formations",
+   "move": "left",
+   "sub": "Natural habitats",
+   "date": "WILDLIFE SCIENCE",
+   "narration": "Yet, specialized organisms thrive here. Hypersaline lakes support extremophiles like halophilic bacteria and brine shrimp that rely on alternative metabolic processes without oxygen.",
+   "shots": [
+    {
+     "cue": "thrive",
+     "type": "image",
+     "src": "images/ep20261229r1701/gateway_to_ktlil_x_spotted_l.jpg",
+     "caption": "Salt flats and life",
+     "move": "left",
+     "sub": "Extreme environments"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/shiraz_and_areal.jpg",
+   "caption": "Protected ecosystem",
+   "move": "left",
+   "sub": "Okanagan territory",
+   "date": "WILDLIFE SCIENCE",
+   "narration": "These tiny creatures break down organic material and keep the ecosystem balanced. But what about the future of these fragile aquatic wonders around the world?",
+   "shots": [
+    {
+     "cue": "balanced",
+     "type": "image",
+     "src": "images/ep20261229r1701/walden_pond_massachusetts_on.jpg",
+     "caption": "Cultural protection",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Syilx stewardship"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/x.jpg",
+   "caption": "Spotted Lake aerial view",
+   "move": "left",
+   "sub": "British Columbia",
+   "date": "WILDLIFE SCIENCE",
+   "narration": "All over the planet, salt lakes face serious threats from climate change, pollution, and water diversion. But Kłlil’xᵂ is now safe under the watchful eye of the Syilx Nation. What natural wonder should we map out next? Drop your ideas in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "threats",
+     "type": "image",
+     "src": "images/ep20261229r1701/lake_hillier_shoreline_pink.jpg",
+     "caption": "Regional geography map",
+     "move": "left",
+     "sub": "Canada"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261229r1701/salt_transport_by_a_camel_tr.jpg",
+     "caption": "Protected sanctuary",
+     "move": "left",
+     "sub": "Final view"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SALINITY LEVELS EXPLAINED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/soltan_salt_lake_iran.jpg",
+   "caption": "Water salinity breakdown",
+   "move": "left",
+   "sub": "Scientific classification",
+   "date": "EARTH SCIENCE",
+   "narration": "To truly understand lakes like Kłlil’xᵂ, scientists divide saline waters into distinct categories based on salt content. Let's break down the scale.",
+   "shots": [
+    {
+     "cue": "divide",
+     "type": "image",
+     "src": "images/ep20261229r1701/dimictic_lake.jpg",
+     "caption": "Saline lake basin",
+     "move": "left",
+     "sub": "Global salt lakes"
+    },
+    {
+     "cue": "scale",
+     "type": "map",
+     "focus": [
+      "Canada",
+      "Mexico"
+     ],
+     "highlight": [
+      "Canada"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SALINITY ZONES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/ethiopia_lake_assale.jpg",
+   "caption": "Seasonal water dynamics",
+   "move": "left",
+   "sub": "Evaporation cycles",
+   "date": "EARTH SCIENCE",
+   "narration": "Subsaline lakes sit just above freshwater, ranging up to three grams of salt per liter. Hyposaline lakes stretch from three to twenty grams per liter.",
+   "shots": [
+    {
+     "cue": "freshwater",
+     "type": "image",
+     "src": "images/ep20261229r1701/roxanne_lindley_holding_an_e.jpg",
+     "caption": "Mineral deposits",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Evaporation zone"
+    },
+    {
+     "cue": "liter",
+     "type": "image",
+     "src": "images/ep20261229r1701/roxanne_lindley_community_dr.jpg",
+     "caption": "Salt crust formation",
+     "move": "left",
+     "sub": "Mineral concentration"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/roxanne_lindley_with_traditi.jpg",
+   "caption": "Pink shoreline minerals",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Precipitation zones",
+   "date": "EARTH SCIENCE",
+   "narration": "Mesosaline lakes range from twenty to fifty grams per liter. But hypersaline lakes smash past fifty grams, sometimes exceeding two hundred grams per liter.",
+   "shots": [
+    {
+     "cue": "liter",
+     "type": "image",
+     "src": "images/ep20261229r1701/water_salinity_diagram.jpg",
+     "caption": "Spotted Lake patterns",
+     "move": "right",
+     "fit": "contain",
+     "sub": "British Columbia"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GLOBAL CRISIS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/horseshoe_bend_tc_27_09_2012.jpg",
+   "caption": "Natural water body",
+   "move": "right",
+   "sub": "Aquatic limits",
+   "date": "MODERN ERA",
+   "narration": "These unique water bodies are vanishing across the planet. Take the Aral Sea, once one of the largest saline lakes on Earth.",
+   "shots": [
+    {
+     "cue": "vanishing",
+     "type": "image",
+     "src": "images/ep20261229r1701/canada_british_columbia_reli.jpg",
+     "caption": "Earth from space",
+     "move": "right",
+     "sub": "Global perspective"
+    },
+    {
+     "cue": "aral",
+     "type": "map",
+     "focus": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "highlight": [
+      "Kazakhstan",
+      "Uzbekistan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ARAL SEA BASIN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/spotted_lake.jpg",
+   "caption": "Salt flats and life",
+   "move": "right",
+   "sub": "Extreme environments",
+   "date": "MODERN ERA",
+   "narration": "In nineteen sixty, its surface area spanned nearly sixty-seven thousand square kilometers. By twenty sixteen, it plummeted to about seven thousand square kilometers.",
+   "shots": [
+    {
+     "cue": "sixty",
+     "type": "image",
+     "src": "images/ep20261229r1701/gateway_to_ktlil_x_spotted_l.jpg",
+     "caption": "Shrinking water levels",
+     "move": "right",
+     "sub": "Basin analysis"
+    },
+    {
+     "cue": "sixteen",
+     "type": "image",
+     "src": "images/ep20261229r1701/shiraz_and_areal.jpg",
+     "caption": "Drying lake bed",
+     "move": "right",
+     "sub": "Global crisis"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/walden_pond_massachusetts_on.jpg",
+   "caption": "Protected ecosystem",
+   "move": "right",
+   "fit": "contain",
+   "sub": "Okanagan territory",
+   "date": "MODERN ERA",
+   "narration": "Excess water extraction, global warming, pollution, and dam projects are causing salt lakes to shrink globally. But what about Utah's Great Salt Lake?",
+   "shots": [
+    {
+     "cue": "diversion",
+     "type": "image",
+     "src": "images/ep20261229r1701/x.jpg",
+     "caption": "Cultural protection",
+     "move": "right",
+     "sub": "Syilx stewardship"
+    },
+    {
+     "cue": "utah",
+     "type": "image",
+     "src": "images/ep20261229r1701/lake_hillier_shoreline_pink.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/salt_transport_by_a_camel_tr.jpg",
+   "caption": "Regional geography map",
+   "move": "right",
+   "sub": "Canada",
+   "date": "MODERN ERA",
+   "narration": "Experts warn that average inflows must increase by hundreds of thousands of acre-feet per year to save it. And that brings us right back to our polka-dot wonder in Canada.",
+   "shots": [
+    {
+     "cue": "inflows",
+     "type": "image",
+     "src": "images/ep20261229r1701/soltan_salt_lake_iran.jpg",
+     "caption": "Spotted Lake view",
+     "move": "right",
+     "sub": "British Columbia"
+    },
+    {
+     "cue": "canada",
+     "type": "image",
+     "src": "images/ep20261229r1701/dimictic_lake.jpg",
+     "caption": "Protected boundary",
+     "move": "right",
+     "sub": "Okanagan territory"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1701/ethiopia_lake_assale.jpg",
+   "caption": "Spotted Lake panoramic view",
+   "move": "right",
+   "sub": "British Columbia",
+   "date": "MODERN ERA",
+   "narration": "Spotted Lake survives because local stewardship and strict protection keep its mineral pools safe from the pressures facing other salt lakes. What natural wonder should we map out next? Drop your ideas in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "stewardship",
+     "type": "image",
+     "src": "images/ep20261229r1701/roxanne_lindley_holding_an_e.jpg",
+     "caption": "Community leadership",
+     "move": "right",
+     "fit": "contain",
+     "sub": "British Columbia"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261229r1701/roxanne_lindley_community_dr.jpg",
+     "caption": "Final protected view",
+     "move": "right",
+     "sub": "Okanagan Nation"
+    }
+   ]
+  }
+ ]
+}
