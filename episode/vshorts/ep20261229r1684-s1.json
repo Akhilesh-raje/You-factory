@@ -1,0 +1,48 @@
+{
+ "title": "CLEAR BLOOD / ANTARCTIC FISH",
+ "shortTitle": [
+  "CLEAR BLOOD",
+  "ANTARCTIC FISH"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1684/chaenocephalus_aceratus.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "in",
+   "narration": "The crocodile icefish lives in freezing Antarctic waters with completely clear blood and no red blood cells.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SOUTHERN OCEAN",
+   "narration": "They dropped hemoglobin entirely, leaving their veins transparent.",
+   "shots": [],
+   "bg": "images/ep20261229r1684/october_2022_southern_ocean.jpg"
+  },
+  {
+   "type": "text",
+   "text": "FULL STORY ON POLO",
+   "narration": "Watch the full story on Polo to see how their giant hearts keep them alive.",
+   "shots": [],
+   "bg": "images/ep20261229r1684/convention_for_the_conservat.jpg"
+  }
+ ]
+}

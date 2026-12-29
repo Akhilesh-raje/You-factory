@@ -1,0 +1,967 @@
+{
+ "title": "Why This Antarctic Fish Has CLEAR Blood",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/chaenocephalus_aceratus.jpg",
+   "caption": "Chaenocephalus aceratus",
+   "sub": "Southern Ocean",
+   "move": "in",
+   "date": "MODERN",
+   "narration": "Cut open a crocodile icefish, and you will find something impossible in vertebrate biology. I'm Maya, welcome to Polo — and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "biology",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTHERN OCEAN"
+    },
+    {
+     "cue": "mind",
+     "type": "image",
+     "src": "images/ep20261229r1684/southern_ocean_2_jpg.jpg",
+     "caption": "Southern Ocean clouds",
+     "sub": "Antarctica",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/chaenodraco_wilsoni.jpg",
+   "caption": "Chaenodraco wilsoni",
+   "sub": "Antarctica",
+   "move": "right",
+   "date": "MODERN",
+   "narration": "Its blood is completely clear. There is no red. There are no red blood cells. But that is just the start.",
+   "shots": [
+    {
+     "cue": "start",
+     "type": "image",
+     "src": "images/ep20261229r1684/ice_planet_and_antarctic_jel.jpg",
+     "caption": "Underwater biodiversity",
+     "sub": "Antarctica",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIVING WITHOUT HEMOGLOBIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/antarctic_sound_2016_brown_b.jpg",
+   "caption": "Antarctic Sound",
+   "sub": "Antarctica",
+   "move": "left",
+   "date": "MODERN",
+   "narration": "Hemoglobin is the protein that turns blood red and carries oxygen through your veins. Icefish dropped it entirely.",
+   "shots": [
+    {
+     "cue": "entirely",
+     "type": "map",
+     "focus": [
+      "Antarctica",
+      "Argentina"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "COLD WATERS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/nasa_satellite_view_of_south.jpg",
+   "caption": "Satellite view",
+   "sub": "Southern Ocean",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN",
+   "narration": "Their DNA still carries broken remnants of the hemoglobin genes. Fifteen species deleted the beta subunit completely.",
+   "shots": [
+    {
+     "cue": "completely",
+     "type": "image",
+     "src": "images/ep20261229r1684/bright_waters_of_the_souther.jpg",
+     "caption": "Great Calcite Belt",
+     "sub": "Southern Ocean",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "FREEZING WATERS",
+   "date": "MODERN",
+   "narration": "Without hemoglobin, how do they breathe? The water around Antarctica is freezing, ranging from minus two to two degrees.",
+   "shots": [
+    {
+     "cue": "freezing",
+     "type": "image",
+     "src": "images/ep20261229r1684/southern_ocean_32650862394.jpg",
+     "caption": "Southern Ocean",
+     "sub": "Antarctica",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE PHYSICS OF COLD WATER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/pellichero_2018_southern_oce.jpg",
+   "caption": "Mixed layer",
+   "sub": "Southern Ocean",
+   "move": "right",
+   "date": "MODERN",
+   "narration": "Cold water holds way more dissolved oxygen than warm water. Because their metabolic rate is so low, their plasma dissolves enough oxygen to survive.",
+   "shots": [
+    {
+     "cue": "survive",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "OXYGEN RICH"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Oxygen Capacity",
+   "items": [
+    {
+     "label": "Icefish",
+     "value": "<20%",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Normal fish",
+     "value": "100%",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "MODERN",
+   "narration": "But the oxygen-carrying capacity of their clear blood is less than twenty percent of a normal fish.",
+   "shots": [
+    {
+     "cue": "fish",
+     "type": "image",
+     "src": "images/ep20261229r1684/southern_ocean_seamounts.jpg",
+     "caption": "Seamounts",
+     "sub": "Southern Ocean",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EXTREME CARDIOVASCULAR UPGRADES",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/antarctic_ship_2007_on_the_m.jpg",
+   "caption": "Ship in Southern Ocean",
+   "sub": "Antarctica",
+   "move": "right",
+   "date": "MODERN",
+   "narration": "To make up for it, their bodies went through radical redesigns. Icefish evolved blood volumes four times larger than other fish.",
+   "shots": [
+    {
+     "cue": "fish",
+     "type": "info",
+     "kind": "bars",
+     "title": "Blood Volume Comparison",
+     "sub": "Multiplier",
+     "items": [
+      {
+       "label": "Icefish",
+       "value": 4.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Normal Fish",
+       "value": 1.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/east_antarctic_tundra_ecoreg.jpg",
+   "caption": "Antarctic tundra",
+   "sub": "Antarctica",
+   "move": "left",
+   "date": "MODERN",
+   "narration": "They pump it through much wider blood vessels with virtually zero resistance.",
+   "shots": [
+    {
+     "cue": "resistance",
+     "type": "image",
+     "src": "images/ep20261229r1684/october_2022_southern_ocean.jpg",
+     "caption": "Ocean cyclone",
+     "sub": "Antarctica",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GIANT HEARTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/monument_to_the_antarctic_tr.jpg",
+   "caption": "Protected Area monument",
+   "sub": "Antarctica",
+   "move": "right",
+   "fit": "contain",
+   "date": "MODERN",
+   "narration": "Their hearts are five times larger than those of related fish. They lack coronary arteries entirely.",
+   "shots": [
+    {
+     "cue": "entirely",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GIANT HEARTS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/antarctic_100_memorial_cardi.jpg",
+   "caption": "Antarctic memorial",
+   "sub": "Cardiff",
+   "move": "left",
+   "date": "MODERN",
+   "narration": "Instead, spongy ventricle muscles absorb oxygen directly from the blood they pump. It is a biological miracle born from freezing isolation.",
+   "shots": [
+    {
+     "cue": "isolation",
+     "type": "image",
+     "src": "images/ep20261229r1684/convention_for_the_conservat.jpg",
+     "caption": "AMLR Map",
+     "sub": "Southern Ocean",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SIXTY MILLION NESTS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/ice_planet_and_antarctic_jel.jpg",
+   "caption": "Biodiversity",
+   "sub": "Antarctica",
+   "move": "right",
+   "date": "MODERN",
+   "narration": "And down in the Weddell Sea, scientists found a breeding colony of sixty million active icefish nests covering ninety-two square miles.",
+   "shots": [
+    {
+     "cue": "miles",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "WEDDELL SEA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/chaenocephalus_aceratus.jpg",
+   "caption": "Icefish",
+   "sub": "Antarctica",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "Each nest guarded by a parent watching over nearly two thousand eggs in the dark. I'm Maya, this was Polo — what other strange animal secrets should we map next? Let me know in the comments, and I'll see you on the next map.",
+   "shots": [
+    {
+     "cue": "map",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO MAP"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE EVOLUTION TIMELINE DEBATE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/1978_cpa_4849.jpg",
+   "caption": "USSR stamp",
+   "sub": "Antarctica",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN",
+   "narration": "How long ago did these clear-blooded fish actually lose their red blood? Scientists are deeply divided on this question.",
+   "shots": [
+    {
+     "cue": "question",
+     "type": "map",
+     "focus": [
+      "Antarctica",
+      "Argentina"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TIMELINE DEBATE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/southern_ocean_32650862394.jpg",
+   "caption": "Southern Ocean",
+   "sub": "Antarctica",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "One group of researchers argues they are about six million years old, appearing only after the Southern Ocean froze over.",
+   "shots": [
+    {
+     "cue": "over",
+     "type": "image",
+     "src": "images/ep20261229r1684/antarctic_sound_2016_brown_b.jpg",
+     "caption": "Antarctic Sound",
+     "sub": "Antarctica",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/pellichero_2018_southern_oce.jpg",
+   "caption": "Mixed layer",
+   "sub": "Southern Ocean",
+   "move": "in",
+   "date": "MODERN",
+   "narration": "Another camp pushes the date back much further, claiming fifteen to twenty million years of solitary evolution.",
+   "shots": [
+    {
+     "cue": "evolution",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MILLIONS OF YEARS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/nasa_satellite_view_of_south.jpg",
+   "caption": "Satellite view",
+   "sub": "Southern Ocean",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN",
+   "narration": "The key to this ancient split lies in the formation of a massive natural wall circling the frozen continent.",
+   "shots": [
+    {
+     "cue": "continent",
+     "type": "image",
+     "src": "images/ep20261229r1684/bright_waters_of_the_souther.jpg",
+     "caption": "Great Calcite Belt",
+     "sub": "Southern Ocean",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE GREAT CIRCUMPOLAR CURRENT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/antarctic_ship_2007_on_the_m.jpg",
+   "caption": "Ship in Southern Ocean",
+   "sub": "Antarctica",
+   "move": "in",
+   "date": "MODERN",
+   "narration": "The Antarctic Circumpolar Current is a giant stream up to ten thousand kilometers wide moving in a clockwise direction.",
+   "shots": [
+    {
+     "cue": "direction",
+     "type": "map",
+     "focus": [
+      "Antarctica",
+      "Australia",
+      "South Africa"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CIRCUMPOLAR CURRENT"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/east_antarctic_tundra_ecoreg.jpg",
+   "caption": "Antarctic tundra",
+   "sub": "Antarctica",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "It formed between twenty-five and twenty-two million years ago, thermally isolating the Southern Ocean from warm northern waters.",
+   "shots": [
+    {
+     "cue": "waters",
+     "type": "image",
+     "src": "images/ep20261229r1684/october_2022_southern_ocean.jpg",
+     "caption": "Ocean cyclone",
+     "sub": "Antarctica",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/chaenodraco_wilsoni.jpg",
+   "caption": "Underwater biodiversity",
+   "move": "out",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "During a mid-Tertiary species crash, empty niches opened up across the freezing continental shelf.",
+   "shots": [
+    {
+     "cue": "shelf",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "EMPTY NICHES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/monument_to_the_antarctic_tr.jpg",
+   "caption": "Protected Area monument",
+   "sub": "Antarctica",
+   "move": "out",
+   "fit": "contain",
+   "date": "MODERN",
+   "narration": "Mutated fish lacking hemoglobin survived because there was zero competition left in the deep polar water.",
+   "shots": [
+    {
+     "cue": "water",
+     "type": "image",
+     "src": "images/ep20261229r1684/antarctic_100_memorial_cardi.jpg",
+     "caption": "Antarctic memorial",
+     "sub": "Cardiff",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "IRON CONSERVATION SECRETS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/convention_for_the_conservat.jpg",
+   "caption": "AMLR Map",
+   "sub": "Southern Ocean",
+   "move": "in",
+   "date": "MODERN",
+   "narration": "Was losing red blood actually an accidental mutation, or a brilliant survival strategy in an iron-poor sea?",
+   "shots": [
+    {
+     "cue": "sea",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "IRON STARVATION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/southern_ocean_seamounts.jpg",
+   "caption": "Seamounts",
+   "sub": "Antarctica",
+   "move": "out",
+   "date": "MODERN",
+   "narration": "Recent studies suggest that dropping hemoglobin minimized endogenous iron use, protecting them during ancient scarcity.",
+   "shots": [
+    {
+     "cue": "scarcity",
+     "type": "image",
+     "src": "images/ep20261229r1684/southern_ocean_2_jpg.jpg",
+     "caption": "Southern Ocean clouds",
+     "sub": "Antarctica",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/1978_cpa_4849.jpg",
+   "caption": "Chaenocephalus aceratus",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "Even now, scientists find trace fragments of hemoglobin gene instructions in their retinas, completely iron-free.",
+   "shots": [
+    {
+     "cue": "iron-free",
+     "type": "image",
+     "src": "images/ep20261229r1684/chaenocephalus_aceratus.jpg",
+     "caption": "Chaenodraco wilsoni",
+     "move": "left",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/chaenodraco_wilsoni.jpg",
+   "caption": "USSR stamp",
+   "move": "left",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "At the same time, a potent cellular chemical filled the void left by missing proteins.",
+   "shots": [
+    {
+     "cue": "proteins",
+     "type": "image",
+     "src": "images/ep20261229r1684/1978_cpa_4849.jpg",
+     "caption": "Biodiversity",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE NITRIC OXIDE GRACE PERIOD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/southern_ocean_2_jpg.jpg",
+   "caption": "Antarctic Sound",
+   "move": "left",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "Losing hemoglobin also caused total nitric oxide levels inside their bodies to skyrocket dramatically.",
+   "shots": [
+    {
+     "cue": "dramatically",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NITRIC OXIDE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/antarctic_100_memorial_cardi.jpg",
+   "caption": "Mixed layer",
+   "move": "left",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "Nitric oxide naturally dilates blood vessels, enlarges hearts, and triggers massive mitochondrial growth.",
+   "shots": [
+    {
+     "cue": "growth",
+     "type": "image",
+     "src": "images/ep20261229r1684/antarctic_sound_2016_brown_b.jpg",
+     "caption": "Great Calcite Belt",
+     "move": "left",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/monument_to_the_antarctic_tr.jpg",
+   "caption": "Ship in Southern Ocean",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "This chemical side effect gave icefish an immediate physiological rescue package before their genes could catch up.",
+   "shots": [
+    {
+     "cue": "up",
+     "type": "image",
+     "src": "images/ep20261229r1684/southern_ocean_32650862394.jpg",
+     "caption": "Antarctic tundra",
+     "move": "left",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/ice_planet_and_antarctic_jel.jpg",
+   "caption": "Ocean cyclone",
+   "move": "left",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "They survived a broken oxygen system by accidentally triggering their own radical cardiovascular evolution.",
+   "shots": [
+    {
+     "cue": "evolution",
+     "type": "image",
+     "src": "images/ep20261229r1684/nasa_satellite_view_of_south.jpg",
+     "caption": "Southern Ocean",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO MAP",
+   "date": "MODERN",
+   "narration": "Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261229r1684/antarctic_ship_2007_on_the_m.jpg",
+     "caption": "Protected Area monument",
+     "move": "left",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ANTIFREEZE SHIELD",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/convention_for_the_conservat.jpg",
+   "caption": "Antarctic Sound",
+   "move": "left",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "Cold water holds oxygen, but it also forms jagged ice crystals that tear living cells apart from the inside. How do icefish survive freezing solid?",
+   "shots": [
+    {
+     "cue": "solid",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FREEZING DEPTHS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/bright_waters_of_the_souther.jpg",
+   "caption": "Mixed layer",
+   "move": "left",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "Their bodies manufacture specialized antifreeze glycoproteins that coat internal ice crystals and stop them from growing.",
+   "shots": [
+    {
+     "cue": "growing",
+     "type": "image",
+     "src": "images/ep20261229r1684/pellichero_2018_southern_oce.jpg",
+     "caption": "Great Calcite Belt",
+     "move": "left",
+     "sub": "Southern Ocean"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/southern_ocean_seamounts.jpg",
+   "caption": "Ship in Southern Ocean",
+   "move": "left",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "Without this molecular shield, their blood would freeze instantly in waters dipping below minus one degree.",
+   "shots": [
+    {
+     "cue": "degree",
+     "type": "image",
+     "src": "images/ep20261229r1684/october_2022_southern_ocean.jpg",
+     "caption": "Antarctic tundra",
+     "move": "left",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/east_antarctic_tundra_ecoreg.jpg",
+   "caption": "Ocean cyclone",
+   "move": "left",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "Even their heart muscles underwent a bizarre evolutionary loss across at least four separate lineages.",
+   "shots": [
+    {
+     "cue": "lineages",
+     "type": "image",
+     "src": "images/ep20261229r1684/chaenocephalus_aceratus.jpg",
+     "caption": "Southern Ocean",
+     "move": "right",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE MYSTERY OF MISSING MYOGLOBIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/chaenodraco_wilsoni.jpg",
+   "caption": "Protected Area monument",
+   "move": "right",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "Myoglobin is the protein that stores oxygen inside muscle tissue, giving dark meat its deep red color. Icefish lost it too.",
+   "shots": [
+    {
+     "cue": "too",
+     "type": "map",
+     "focus": [
+      "Antarctica"
+     ],
+     "highlight": [
+      "Antarctica"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MUSCLE TISSUE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/1978_cpa_4849.jpg",
+   "caption": "Antarctic memorial",
+   "move": "right",
+   "fit": "contain",
+   "sub": "Cardiff",
+   "date": "MODERN",
+   "narration": "Ten species still keep a tiny bit of myoglobin in their heart ventricles, but many others dropped it completely.",
+   "shots": [
+    {
+     "cue": "completely",
+     "type": "image",
+     "src": "images/ep20261229r1684/southern_ocean_2_jpg.jpg",
+     "caption": "AMLR Map",
+     "move": "right",
+     "sub": "Southern Ocean"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/antarctic_100_memorial_cardi.jpg",
+   "caption": "Seamounts",
+   "move": "right",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "Lab experiments proved something shocking about this loss. Icefish that naturally lack myoglobin actually perform better without it.",
+   "shots": [
+    {
+     "cue": "it",
+     "type": "image",
+     "src": "images/ep20261229r1684/antarctic_sound_2016_brown_b.jpg",
+     "caption": "Southern Ocean clouds",
+     "move": "right",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1684/monument_to_the_antarctic_tr.jpg",
+   "caption": "Chaenocephalus aceratus",
+   "move": "right",
+   "fit": "contain",
+   "sub": "Antarctica",
+   "date": "MODERN",
+   "narration": "Their bodies rewired their cellular power plants to compensate. Mitochondria grew larger and packed closer together to bridge the gap.",
+   "shots": [
+    {
+     "cue": "gap",
+     "type": "image",
+     "src": "images/ep20261229r1684/southern_ocean_32650862394.jpg",
+     "caption": "Underwater biodiversity",
+     "move": "right",
+     "sub": "Antarctica"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Antarctica"
+   ],
+   "highlight": [
+    "Antarctica"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO MAP",
+   "date": "MODERN",
+   "narration": "They beat the odds by turning biological defects into a complete evolutionary win in the ice. What other extreme polar survivors should we map next? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261229r1684/ice_planet_and_antarctic_jel.jpg",
+     "caption": "Chaenodraco wilsoni",
+     "move": "right",
+     "sub": "Antarctica"
+    }
+   ]
+  }
+ ]
+}
