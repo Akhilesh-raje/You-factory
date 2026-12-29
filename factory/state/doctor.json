@@ -1,13 +1,5 @@
 [
  {
-  "run": "51856281028",
-  "date": "2026-12-25 22:50",
-  "step": "2 Research, write, fact-check, quality gate",
-  "kind": "transient",
-  "summary": "The workflow run failed because the Wikimedia Commons search API returned 'cirrussearch-too-busy-error' and the AI text generation models hit rate limits (HTTP 429) during multiple retries, ultimately causing the episode generation script to only produce 2 out of the required 4 Shorts.",
-  "action": "re-ran the factory once"
- },
- {
   "run": "51860014257",
   "date": "2026-12-25 23:09",
   "step": "2 Research, write, fact-check, quality gate",
@@ -797,6 +789,14 @@
   "step": "6 Upload to YouTube",
   "kind": "transient",
   "summary": "The YouTube upload step or subsequent drive archive script encountered a transient network or API failure during execution, which often succeeds upon a simple rerun.",
+  "action": "already a retry - waiting for the next scheduled run"
+ },
+ {
+  "run": "52414315767",
+  "date": "2026-12-29 00:43",
+  "step": "6 Upload to YouTube",
+  "kind": "transient",
+  "summary": "The YouTube upload step or the subsequent Google Drive archival script encountered a temporary network or API glitch during execution. Re-running the workflow or job will likely succeed once service connectivity stabilizes.",
   "action": "already a retry - waiting for the next scheduled run"
  }
 ]
