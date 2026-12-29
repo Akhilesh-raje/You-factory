@@ -1,0 +1,52 @@
+{
+ "title": "BRANDT'S HEDGEHOG / BUILT FOR THE DESERT",
+ "shortTitle": [
+  "BRANDT'S HEDGEHOG",
+  "BUILT FOR THE DESERT"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1663/brandt_s_hedgehog.jpg",
+   "caption": "Brandt's hedgehog",
+   "sub": "1836",
+   "move": "in",
+   "narration": "Named after Johann Friedrich von Brandt who described them in 1836, these hedgehogs are built for harsh arid mountains and deserts.",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1663/utah_dunes_landscape_west_de.jpg",
+   "caption": "Burrow environment",
+   "sub": "Desert",
+   "move": "left",
+   "narration": "They average about three years of life, spending a huge chunk of that time buried away underground.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran",
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO",
+   "narration": "Catch the full breakdown over on Polo!",
+   "shots": [],
+   "bg": "images/ep20261229r1663/caravan_in_the_desert.jpg"
+  }
+ ]
+}

@@ -1,0 +1,699 @@
+{
+ "title": "Why Do These Desert Hedgehogs Sleep for 10 MONTHS a Year?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/brandt_s_hedgehog.jpg",
+   "caption": "Brandt's hedgehog",
+   "sub": "Middle East",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Most animals try to beat the summer heat by finding some shade. But this little desert nomad takes things to a whole different level...",
+   "shots": [
+    {
+     "cue": "nomad",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "Afghanistan",
+      "Turkmenistan"
+     ],
+     "highlight": [
+      "Iran",
+      "Afghanistan",
+      "Turkmenistan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MIDDLE EAST DESERT RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/260_boa_vista.jpg",
+   "caption": "Arid desert landscape",
+   "sub": "Dry region",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "I'm Maya, welcome to Polo—and this creature's routine honestly blew my mind. It sleeps for nearly ten months straight.",
+   "shots": [
+    {
+     "cue": "straight",
+     "type": "map",
+     "focus": [
+      "Uzbekistan",
+      "Pakistan",
+      "Tajikistan"
+     ],
+     "highlight": [
+      "Uzbekistan",
+      "Pakistan",
+      "Tajikistan"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ARID HABITATS"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DESERT ANATOMY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/west_european_hedgehog_erina.jpg",
+   "caption": "Hedgehog comparison",
+   "sub": "Size reference",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Meet the Brandt's hedgehog. It tips the scales at about 500 to 1,000 grams and grows to about 25 centimeters long. But wait... look at those ears.",
+   "shots": [
+    {
+     "cue": "ears",
+     "type": "image",
+     "src": "images/ep20261229r1663/brandt_s_hedgehog.jpg",
+     "caption": "Large ears of desert hedgehog",
+     "sub": "Middle East",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/erinaceus_roumanicus_2020_g2.jpg",
+   "caption": "Hedgehog in grass",
+   "sub": "Reference",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "They look similar to the long-eared hedgehog. Yet they are much faster runners because their needle protection is far lighter.",
+   "shots": [
+    {
+     "cue": "lighter",
+     "type": "image",
+     "src": "images/ep20261229r1663/northern_white_breasted_hedg.jpg",
+     "caption": "Hedgehog walking",
+     "sub": "Wild",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NIGHT HUNTERS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran",
+    "Afghanistan",
+    "Iraq"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "NOCTURNAL RANGE",
+   "date": "MODERN ERA",
+   "narration": "Unlike their long-eared cousins, these little guys are predominantly nocturnal. When the sun goes down across Iran and Afghanistan, they get to work.",
+   "shots": [
+    {
+     "cue": "work",
+     "type": "image",
+     "src": "images/ep20261229r1663/western_desert_sahara_desert.jpg",
+     "caption": "Rocky desert habitat",
+     "sub": "Arid zone",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/desert_blonde_tarantula_in_b.jpg",
+   "caption": "Desert invertebrate",
+   "sub": "Prey",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "And their menu is surprisingly tough. They hunt down insects, eggs, fruits, and even dangerous prey like scorpions and snakes.",
+   "shots": [
+    {
+     "cue": "snakes",
+     "type": "image",
+     "src": "images/ep20261229r1663/nacktmull.jpg",
+     "caption": "Brandt's hedgehog",
+     "move": "in",
+     "sub": "Desert dweller"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "UNDERGROUND SUMMER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/western_sahara_desert_1.jpg",
+   "caption": "Scorching desert heat",
+   "sub": "Summer",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "So how do they survive the blistering Middle Eastern heat? They do something called aestivation. It is basically hibernation, but for the scorching summer.",
+   "shots": [
+    {
+     "cue": "summer",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "Turkmenistan",
+      "Kazakhstan"
+     ],
+     "highlight": [
+      "Turkmenistan",
+      "Kazakhstan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUMMER HEAT ZONE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/camping_in_the_desert_wester.jpg",
+   "caption": "Desert terrain",
+   "sub": "Burrow spots",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "They retreat into small rocky crevices and burrows in the ground. Their metabolism slows down drastically to save precious water and energy.",
+   "shots": [
+    {
+     "cue": "energy",
+     "type": "image",
+     "src": "images/ep20261229r1663/utah_dunes_landscape_west_de.jpg",
+     "caption": "Sandy terrain",
+     "sub": "Underground hideouts",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE WAKING HOUR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Kazakhstan",
+    "Pakistan",
+    "Uzbekistan"
+   ],
+   "highlight": [
+    "Pakistan",
+    "Uzbekistan"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DORMANCY ZONES",
+   "date": "MODERN ERA",
+   "narration": "And this isn't just a brief nap. Across the arid plains from Kazakhstan to Pakistan, these mammals can stay dormant for up to ten months.",
+   "shots": [
+    {
+     "cue": "months",
+     "type": "image",
+     "src": "images/ep20261229r1663/wapiti_from_wagon_trails.jpg",
+     "caption": "Brandt's hedgehog",
+     "move": "in",
+     "sub": "Active phase"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/caravan_in_the_desert.jpg",
+   "caption": "Desert journey",
+   "sub": "End of drought",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "When the harsh weather finally breaks, their bodies rapidly reverse the dormancy state. They bounce right back to normal in no time. I'm Maya, this was Polo—would you ever want to sleep through ten months of the year? Let me know in the comments, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "time",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "Afghanistan",
+      "Tajikistan"
+     ],
+     "highlight": [
+      "Iran",
+      "Afghanistan",
+      "Tajikistan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FULL RANGE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CELLULAR SURVIVAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/western_sahara_desert_2.jpg",
+   "caption": "Harsh desert landscape",
+   "sub": "Cellular stress",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "How does a living animal actually pull off ten months of zero food and scarce water without destroying its own organs? The secret lies deep inside the cellular machinery.",
+   "shots": [
+    {
+     "cue": "machinery",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "Turkmenistan",
+      "Afghanistan"
+     ],
+     "highlight": [
+      "Iran"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CELLULAR ADAPTATION ZONE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/western_sahara_desert_3.jpg",
+   "caption": "Extreme dry heat",
+   "sub": "Arid zone",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "When summer heat hits extreme levels, the hedgehog's body sharply drops its metabolic rate. This is pure hypometabolism at work.",
+   "shots": [
+    {
+     "cue": "work",
+     "type": "image",
+     "src": "images/ep20261229r1663/western_sahara_desert_4.jpg",
+     "caption": "Brandt's hedgehog",
+     "move": "in",
+     "sub": "Metabolic slowdown"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/kadina_snails_climb_fence_07.jpg",
+   "caption": "Barren desert terrain",
+   "move": "in",
+   "sub": "Cellular challenge",
+   "date": "MODERN ERA",
+   "narration": "Lowering metabolism triggers a dangerous drop in macromolecule synthesis and degradation. Left unchecked, cells would break down entirely during a ten-month stretch.",
+   "shots": [
+    {
+     "cue": "stretch",
+     "type": "image",
+     "src": "images/ep20261229r1663/desert_blonde_tarantula_in_b.jpg",
+     "caption": "Desert invertebrate",
+     "sub": "Surviving extremes",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/utah_dunes_landscape_west_de.jpg",
+   "caption": "Vast sand dunes",
+   "sub": "Heat defense",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "To stabilize its cells, the hedgehog ramps up antioxidant defenses. It also floods its system with chaperone proteins to protect delicate macromolecules from heat damage.",
+   "shots": [
+    {
+     "cue": "damage",
+     "type": "image",
+     "src": "images/ep20261229r1663/glanum_snail_climb_fence_576.jpg",
+     "caption": "Brandt's hedgehog",
+     "move": "in",
+     "sub": "Protein protection"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE ULTIMATE SLEEP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/113_cape_ground_squirrel_sta.jpg",
+   "caption": "Desert mammal",
+   "sub": "Rare adaptation",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Very few mammals on Earth pull off this trick. While lemurs and certain desert rodents dabble in long dormancy, Brandt's hedgehogs take the absolute crown for endurance.",
+   "shots": [
+    {
+     "cue": "endurance",
+     "type": "map",
+     "focus": [
+      "Afghanistan",
+      "Pakistan",
+      "Iran"
+     ],
+     "highlight": [
+      "Pakistan",
+      "Afghanistan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MAMMALIAN RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/camping_in_the_desert_wester.jpg",
+   "caption": "Rocky shelter zone",
+   "sub": "Burrow hideout",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "They spend almost the entire year hidden away in dark burrows and rocky crevices across Central Asia. Only a couple of active months remain for hunting scorpions, snakes, and insects.",
+   "shots": [
+    {
+     "cue": "insects",
+     "type": "image",
+     "src": "images/ep20261229r1663/theba_pisana_on_foeniculum_v.jpg",
+     "caption": "Brandt's hedgehog",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Active window"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/caravan_in_the_desert.jpg",
+   "caption": "Desert expanse",
+   "sub": "Climate challenge",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "So why do these desert hedgehogs sleep for ten months a year? To cheat an unforgiving climate where water vanishes and food simply ceases to exist.",
+   "shots": [
+    {
+     "cue": "exist",
+     "type": "image",
+     "src": "images/ep20261229r1663/260_boa_vista.jpg",
+     "caption": "Arid rocky desert",
+     "sub": "Extreme drought",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/earth_day_flag.jpg",
+   "caption": "Brandt's hedgehog",
+   "move": "in",
+   "sub": "Final look",
+   "date": "MODERN ERA",
+   "narration": "Could you survive locking yourself away in a dark room for ten straight months? Let me know your thoughts in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "comments",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "Uzbekistan",
+      "Tajikistan"
+     ],
+     "highlight": [
+      "Iran",
+      "Uzbekistan",
+      "Tajikistan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLOBAL RANGE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE HIDDEN SKIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/erinaceus_species_hro_2011_0.jpg",
+   "caption": "Hedgehog details",
+   "sub": "Microscopic view",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "There is an even stranger physical detail about these desert dwellers that scientists only recently uncovered.",
+   "shots": [
+    {
+     "cue": "uncovered",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "Turkmenistan",
+      "Uzbekistan"
+     ],
+     "highlight": [
+      "Iran"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RESEARCH SITES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/erinaceus_europaeus_linnaeus.jpg",
+   "caption": "Common hedgehog",
+   "sub": "Skin structure",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "Researchers examining their skin histology found something unexpected. Most hedgehogs have two layers of skin.",
+   "shots": [
+    {
+     "cue": "skin",
+     "type": "image",
+     "src": "images/ep20261229r1663/northern_white_breasted_hedg.jpg",
+     "caption": "Skin study subject",
+     "sub": "Lab analysis",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/mammaliatheirva00figu_orig_0.jpg",
+   "caption": "Historical illustration",
+   "sub": "Anatomy",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "date": "MODERN ERA",
+   "narration": "Brandt's hedgehog actually has three distinct layers. The epidermis, the dermis, and a thick hypodermis.",
+   "shots": [
+    {
+     "cue": "hypodermis",
+     "type": "image",
+     "src": "images/ep20261229r1663/caribou_from_wagon_trails.jpg",
+     "caption": "Brandt's hedgehog",
+     "move": "in",
+     "sub": "Extra layer"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/western_sahara_desert_1.jpg",
+   "caption": "Intense desert sun",
+   "sub": "Radiation shield",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "That extra layer acts as an advanced thermal blanket. It helps trap moisture and block intense solar radiation during their rare active weeks.",
+   "shots": [
+    {
+     "cue": "weeks",
+     "type": "image",
+     "src": "images/ep20261229r1663/model_of_naked_mole_rat_sold.jpg",
+     "caption": "Arid shelter",
+     "move": "in",
+     "sub": "Sun protection"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ISLANDS AND ISOLATION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran",
+    "Iraq",
+    "Saudi Arabia"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PERSIAN GULF ISLANDS",
+   "date": "MODERN ERA",
+   "narration": "Isolation plays a massive role in how these animals evolve across their harsh territory. Some populations live on isolated islands in the Persian Gulf.",
+   "shots": [
+    {
+     "cue": "territory",
+     "type": "image",
+     "src": "images/ep20261229r1663/desert_tortoise_from_the_moj.jpg",
+     "caption": "Isolated island rock",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Gulf habitat"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/west_european_hedgehog_erina.jpg",
+   "caption": "Size comparison",
+   "sub": "Population study",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "When scientists compared mainland hedgehogs to their island cousins, they found major differences in body size.",
+   "shots": [
+    {
+     "cue": "size",
+     "type": "image",
+     "src": "images/ep20261229r1663/desert_tortoise_in_the_mojav.jpg",
+     "caption": "Island hedgehog",
+     "move": "in",
+     "sub": "Trait variation"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/erinaceus_roumanicus_2020_g2.jpg",
+   "caption": "Hedgehog subspecies",
+   "sub": "Classification",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "These physical gaps are so distinct that researchers proposed entirely new subspecies classifications for the isolated groups.",
+   "shots": [
+    {
+     "cue": "groups",
+     "type": "map",
+     "focus": [
+      "Afghanistan",
+      "Pakistan",
+      "Iran"
+     ],
+     "highlight": [
+      "Afghanistan",
+      "Pakistan"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUBSPECIES RANGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/sonnenhut_rudbeckia_raureif.jpg",
+   "caption": "Desert journey",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Survival goal",
+   "date": "MODERN ERA",
+   "narration": "Why do these desert hedgehogs sleep for ten months a year? Because every single adaptation, from cellular chaperone proteins to triple-layered skin, is built for one ultimate goal.",
+   "shots": [
+    {
+     "cue": "goal",
+     "type": "image",
+     "src": "images/ep20261229r1663/western_desert_sahara_desert.jpg",
+     "caption": "Barren wasteland",
+     "sub": "Extreme survival",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1663/nacktmull.jpg",
+   "caption": "Brandt's hedgehog",
+   "move": "out",
+   "sub": "Final farewell",
+   "date": "MODERN ERA",
+   "narration": "To outlast a world where staying awake means certain death. Would you trade ten months of sleep to survive the ultimate drought? Let me know in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "day",
+     "type": "map",
+     "focus": [
+      "Iran",
+      "Afghanistan",
+      "Pakistan"
+     ],
+     "highlight": [
+      "Iran",
+      "Afghanistan",
+      "Pakistan"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE DESERT RANGE"
+    }
+   ]
+  }
+ ]
+}
