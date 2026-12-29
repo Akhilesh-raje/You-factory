@@ -1,0 +1,972 @@
+{
+ "title": "Why Did This WARSHIP Sink 1,300 Metres From Harbour?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_a_fully_intact_17th_cen.jpg",
+   "caption": "The Vasa today",
+   "sub": "Stockholm",
+   "move": "in",
+   "old": true,
+   "date": "1628",
+   "narration": "On 10 August 1628, a brand-new Swedish warship called Vasa left Stockholm harbour on her very first voyage. She sailed about 1,300 metres. Then a gust of wind — stronger than a breeze, nothing more — caught her sails. She tipped over and sank. I'm Maya, this is Polo, and this is one of the strangest disasters in naval history.",
+   "shots": [
+    {
+     "cue": "stockholm",
+     "type": "map",
+     "focus": [
+      "Sweden"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STOCKHOLM HARBOUR"
+    },
+    {
+     "cue": "gust",
+     "type": "image",
+     "src": "images/ep20261229r1694/half_masted_topsails_copy.jpg",
+     "caption": "Sails in strong wind",
+     "sub": "17th century",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "tipped",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_cohen_20006123a_hr.jpg",
+     "caption": "Explaining the sinking",
+     "sub": "Vasa Museum",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_above_bow1.jpg",
+   "caption": "The Vasa from above",
+   "sub": "Vasa Museum",
+   "move": "in",
+   "date": "1628",
+   "narration": "Here's what makes no sense. Vasa wasn't old. She wasn't rotten. She was new, richly decorated, and one of the most powerfully armed vessels in the world. And she sank in a few minutes. So what could possibly go wrong on a ship's first day out?",
+   "shots": [
+    {
+     "cue": "new",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_model_showing_colour_sc.jpg",
+     "caption": "Colour scheme, model",
+     "sub": "2017",
+     "move": "left"
+    },
+    {
+     "cue": "minutes",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_ship_1627_64_gun_warshi.jpg",
+     "caption": "A 64-gun warship",
+     "sub": "1627",
+     "move": "out",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE KING'S BAD YEAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Sweden"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SWEDEN GOES TO WAR",
+   "date": "1620S",
+   "narration": "To understand Vasa, you have to understand her king. Gustavus Adolphus. Between 1611 and 1718, Sweden went from a poor, sparsely populated corner of northern Europe to the dominant power in the Baltic. Historians call it stormaktstiden — the age of greatness. And in 1626, he was at war with Poland-Lithuania.",
+   "shots": [
+    {
+     "cue": "gustavus",
+     "type": "image",
+     "src": "images/ep20261229r1694/fo183451_002dig.jpg",
+     "caption": "Vasa, 1:10 model",
+     "sub": "Scale model",
+     "move": "in",
+     "old": true
+    },
+    {
+     "cue": "baltic",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland",
+      "Estonia",
+      "Latvia",
+      "Poland"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DOMINANT IN THE BALTIC"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_color_pigments.jpg",
+   "caption": "Pigments for a warship",
+   "sub": "Vasa Museum",
+   "move": "out",
+   "date": "1620S",
+   "narration": "Swedish historians describe this as one of the most extreme examples of an early modern state using almost all of its resources to wage war. A small, poor kingdom turned itself into a military machine. And Vasa was meant to be the showpiece — a ship that announced Sweden had arrived.",
+   "shots": [
+    {
+     "cue": "military",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland",
+      "Estonia",
+      "Latvia"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "A MILITARISED STATE"
+    },
+    {
+     "cue": "showpiece",
+     "type": "image",
+     "src": "images/ep20261229r1694/fo183451_002dig.jpg",
+     "caption": "The flagship, modelled",
+     "sub": "1:10 scale",
+     "move": "in",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Finland",
+    "Estonia",
+    "Latvia",
+    "Poland"
+   ],
+   "highlight": [
+    "Sweden"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE BALTIC, 1625",
+   "date": "1620S",
+   "narration": "And the Swedish navy was having a nightmare. In 1625, ten ships were wrecked in a storm in the Bay of Riga. In 1627, the Poles captured the admiral's flagship, and another ship was blown up by her own crew to stop her being taken. Then, in 1628, three more big ships were lost in less than a month.",
+   "shots": [
+    {
+     "cue": "1625",
+     "type": "map",
+     "focus": [
+      "Latvia",
+      "Estonia"
+     ],
+     "highlight": [
+      "Latvia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BAY OF RIGA"
+    },
+    {
+     "cue": "poles",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Sweden"
+     ],
+     "highlight": [
+      "Poland"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BATTLE OF OLIWA"
+    },
+    {
+     "cue": "month",
+     "type": "info",
+     "kind": "bars",
+     "title": "Swedish ships lost",
+     "sub": "ships, 1625–1628",
+     "items": [
+      {
+       "label": "1625",
+       "value": 10.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "1627",
+       "value": 2.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "1628",
+       "value": 3.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_lower_gun_deck_2.jpg",
+   "caption": "Lower gun deck",
+   "sub": "Vasa Museum",
+   "move": "left",
+   "date": "1620S",
+   "narration": "So the king had an idea. Until then, Swedish warships were small — one gun deck, light guns, built for boarding. Gustavus Adolphus was a keen artillerist. He wanted floating gun platforms: two full decks of heavy cannons. Vasa was the first. And that idea is where everything starts to go wrong.",
+   "shots": [
+    {
+     "cue": "boarding",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_top_deck.jpg",
+     "caption": "Top deck",
+     "sub": "Vasa Museum",
+     "move": "out"
+    },
+    {
+     "cue": "two",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasas_hull_profile.jpg",
+     "caption": "Hull profile model",
+     "sub": "Vasa Museum",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "wrong",
+     "type": "image",
+     "src": "images/ep20261229r1694/the_vasa_from_the_bow.jpg",
+     "caption": "The Vasa from the bow",
+     "sub": "2009",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MASTER HENRIK'S CONTRACT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_knightheads.jpg",
+   "caption": "Knightheads, weather deck",
+   "sub": "Vasa Museum",
+   "move": "left",
+   "date": "1626",
+   "narration": "The man in charge was a Dutch-born shipwright called Henrik Hybertsson — Master Henrik. In January 1625, he and his business partner signed a contract to build four ships. Timber came from Swedish estates. Planking came from Riga, Königsberg and Amsterdam. The rigging was hemp from Latvia. This was a ship built from half of Europe.",
+   "shots": [
+    {
+     "cue": "contract",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_a_fully_intact_64_gun_w.jpg",
+     "caption": "A 64-gun warship",
+     "sub": "Vasa Museum",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "riga",
+     "type": "map",
+     "focus": [
+      "Latvia",
+      "Lithuania",
+      "Poland",
+      "Sweden"
+     ],
+     "highlight": [
+      "Latvia",
+      "Lithuania",
+      "Poland"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TIMBER AND HEMP"
+    },
+    {
+     "cue": "latvia",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_rig_diagram.jpg",
+     "caption": "Rig and sails",
+     "sub": "Plan",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_ship_1627_64_gun_warshi.jpg",
+   "caption": "Vasa, 64 guns",
+   "sub": "1627",
+   "move": "left",
+   "old": true,
+   "date": "1626",
+   "narration": "Then, in August 1626, the king sent an order: seventy-two 24-pound cannons. That was too many for one gun deck. So Vasa got two. And here's the strange part — there's no sign she was stretched or rebuilt halfway through. Laser scans between 2007 and 2011 confirmed it. She was designed top-heavy from the very first timber.",
+   "shots": [
+    {
+     "cue": "seventy-two",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_lower_gun_deck_2.jpg",
+     "caption": "Two gun decks",
+     "sub": "Vasa Museum",
+     "move": "out"
+    },
+    {
+     "cue": "laser",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasas_hull_profile.jpg",
+     "caption": "Laser-scanned hull model",
+     "sub": "Vasa Museum",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "top-heavy",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_cohen_20006123a_hr.jpg",
+     "caption": "Centre of gravity",
+     "sub": "Vasa Museum",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/whipstaff_in_steerage_compar.jpg",
+   "caption": "The whipstaff, steering lever",
+   "sub": "Vasa Museum",
+   "move": "left",
+   "fit": "contain",
+   "date": "1626",
+   "narration": "Master Henrik never saw her finished. He fell ill, handed the yard to another Dutch shipwright, and died in the spring of 1627 — probably right around the time Vasa was launched. Work carried on: the upper deck, the sterncastle, the rigging. The king visited the shipyard in January 1628. It was probably the only time he ever stepped aboard.",
+   "shots": [
+    {
+     "cue": "ill",
+     "type": "image",
+     "src": "images/ep20261229r1694/block_vasamuseet_08651.jpg",
+     "caption": "A rigging block from Vasa",
+     "sub": "Vasa Museum",
+     "move": "out"
+    },
+    {
+     "cue": "rigging",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_rig_diagram.jpg",
+     "caption": "Rig plan",
+     "sub": "Vasa Museum",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/the_vasa_from_the_bow.jpg",
+   "caption": "The Vasa from the bow",
+   "sub": "2009",
+   "move": "in",
+   "date": "1626",
+   "narration": "One more thing. Her name isn't written anywhere on her. On the stern there's a carving of the coat of arms of the House of Vasa — and its central symbol is a sheaf of wheat, which people at the time called a vase. That's where the name comes from. And that stern was richly decorated. All of it high up. All of it heavy.",
+   "shots": [
+    {
+     "cue": "wheat",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasaskultpurrepliker.jpg",
+     "caption": "Stern sculptures",
+     "sub": "Replicas",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TOO HEAVY ON TOP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden"
+   ],
+   "highlight": [
+    "Sweden"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "VASA'S GUNS",
+   "date": "1628",
+   "narration": "Now, the guns. The plan kept changing. At one point the upper ports were cut for smaller 12-pounders. In the end she got fifty-six 24-pounders across two decks — and not all of them arrived in time. Some gun carriages were still empty when she sailed. From one side, Vasa could throw about 588 pounds of shot. The biggest battery in the Baltic.",
+   "shots": [
+    {
+     "cue": "fifty-six",
+     "type": "info",
+     "kind": "bars",
+     "title": "Guns for Vasa",
+     "sub": "cannons",
+     "items": [
+      {
+       "label": "Ordered",
+       "value": 72.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Aboard",
+       "value": 56.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "588",
+     "type": "info",
+     "kind": "compare",
+     "title": "Weight of shot, one side",
+     "items": [
+      {
+       "label": "Vasa",
+       "value": "588 lb",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Heaviest gun aboard",
+       "value": "24 lb",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "baltic",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland",
+      "Estonia",
+      "Latvia",
+      "Poland"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BIGGEST BATTERY IN THE BALTIC"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_above_bow1.jpg",
+   "caption": "The high stern",
+   "sub": "Vasa Museum",
+   "move": "out",
+   "date": "1628",
+   "narration": "But here's the problem. All that weight sat high up. Two full gun decks. A tall stern built as a firing platform. High superstructures. And a hull that was too narrow for what it carried. The centre of gravity was too high. You can't fix that with more ballast in the bottom. It would have needed a redesign.",
+   "shots": [
+    {
+     "cue": "gravity",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_model_showing_colour_sc.jpg",
+     "caption": "Stern, model",
+     "sub": "2017",
+     "move": "right"
+    },
+    {
+     "cue": "ballast",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_14_maj_1961.jpg",
+     "caption": "Raised in 1961",
+     "sub": "14 May 1961",
+     "move": "in"
+    },
+    {
+     "cue": "redesign",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasaskultpurrepliker.jpg",
+     "caption": "Stern sculptures",
+     "sub": "Replicas",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/whipstaff_in_steerage_compar.jpg",
+   "caption": "The whipstaff",
+   "sub": "Vasa Museum",
+   "move": "out",
+   "fit": "contain",
+   "date": "1628",
+   "narration": "And remember what year this is. 1628. The theory of shipbuilding was still poorly understood. Safety margins were nothing like today's. Warships were deliberately built with high superstructures, because high platforms were useful in a fight. Vasa wasn't one bad decision. She was a whole era of decisions, stacked on top of each other.",
+   "shots": [
+    {
+     "cue": "1628",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_1963.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THIRTY MEN, THREE TRIPS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_top_deck.jpg",
+   "caption": "The upper deck",
+   "sub": "Vasa Museum",
+   "move": "in",
+   "date": "1628",
+   "narration": "Before she ever sailed, someone tried to test her. In the summer of 1628, thirty men ran back and forth across the upper deck to make her roll. After three trips, Vice Admiral Klas Fleming stopped them. He was afraid she'd capsize. Then he said something strange — he wished the king were at home.",
+   "shots": [
+    {
+     "cue": "thirty",
+     "type": "image",
+     "src": "images/ep20261229r1694/fully_intact_17th_century_sh.jpg",
+     "caption": "Vasa, intact",
+     "sub": "1628",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "roll",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_a_fully_intact_64_gun_w.jpg",
+     "caption": "A 64-gun warship",
+     "sub": "Vasa Museum",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "king",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Poland"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE KING WAS ABROAD"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Sweden",
+    "Poland"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LETTERS FROM POLAND",
+   "date": "1628",
+   "narration": "Because the king wasn't home. Gustavus Adolphus was in Poland, leading his army in person. And he was sending a steady stream of letters to Stockholm, insisting the ship be put to sea as soon as possible. He wanted Vasa as flagship of the reserve squadron at Älvsnabben. And he wanted her there now.",
+   "shots": [
+    {
+     "cue": "poland",
+     "type": "map",
+     "focus": [
+      "Poland",
+      "Sweden"
+     ],
+     "highlight": [
+      "Poland"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE KING'S WAR"
+    },
+    {
+     "cue": "letters",
+     "type": "image",
+     "src": "images/ep20261229r1694/block_vasamuseet_08651.jpg",
+     "caption": "A rigging block",
+     "sub": "Vasa Museum",
+     "move": "out"
+    },
+    {
+     "cue": "älvsnabben",
+     "type": "map",
+     "focus": [
+      "Sweden"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ÄLVSNABBEN"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_a_fully_intact_17th_cen.jpg",
+   "caption": "The Vasa today",
+   "sub": "Stockholm",
+   "move": "in",
+   "old": true,
+   "date": "1628",
+   "narration": "And here's the part that's hard to swallow. The people around the king lacked the political courage to say the ship had a problem. Or to delay her sailing by a single day. So on 10 August 1628, Vasa left the harbour. She got about 1,300 metres. Then the wind picked up.",
+   "shots": [
+    {
+     "cue": "lacked",
+     "type": "map",
+     "focus": [
+      "Sweden"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STOCKHOLM HARBOUR"
+    },
+    {
+     "cue": "delay",
+     "type": "image",
+     "src": "images/ep20261229r1694/half_masted_topsails_copy.jpg",
+     "caption": "Wind in the sails",
+     "sub": "17th century",
+     "move": "out",
+     "old": true
+    },
+    {
+     "cue": "wind",
+     "type": "info",
+     "kind": "compare",
+     "title": "Her whole maiden voyage",
+     "items": [
+      {
+       "label": "Distance sailed",
+       "value": "~1,300 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Time afloat after the gust",
+       "value": "a few minutes",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NOBODY WAS PUNISHED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_beckholmen_stockholm_19.jpg",
+   "caption": "From the harbour mud",
+   "sub": "1961",
+   "move": "in",
+   "date": "1628–1961",
+   "narration": "After she sank, the Swedish Privy Council set up an inquiry. They wanted to know who was responsible. They questioned people. They took testimony — including from the ship's master, Göran Mattson. And then, at the end of it all, nobody was punished. Not one person.",
+   "shots": [
+    {
+     "cue": "wanted",
+     "type": "map",
+     "focus": [
+      "Sweden"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE INQUIRY"
+    },
+    {
+     "cue": "mattson",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_knightheads.jpg",
+     "caption": "Weather deck",
+     "sub": "Vasa Museum",
+     "move": "out"
+    },
+    {
+     "cue": "nobody",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_1963.jpg",
+     "caption": "Vasa, 1963",
+     "sub": "Conservation",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Sweden",
+    "Poland",
+    "Lithuania"
+   ],
+   "highlight": [
+    "Sweden"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE ANSWER",
+   "date": "1628–1961",
+   "narration": "So why did the people aboard end up in the water that morning? Not a storm. Not a rock. Not an enemy. Vasa sank because she was built too heavy on top, and because she was sent out anyway — by a king in a hurry, in a yard where nobody would say no.",
+   "shots": [
+    {
+     "cue": "storm",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Finland",
+      "Estonia",
+      "Latvia",
+      "Poland"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE BALTIC"
+    },
+    {
+     "cue": "heavy",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_on_lake_ashi.jpg",
+     "caption": "A model Vasa",
+     "sub": "2005",
+     "move": "out"
+    },
+    {
+     "cue": "king",
+     "type": "map",
+     "focus": [
+      "Sweden",
+      "Poland"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THE KING'S ORDER"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_merchandise.jpg",
+   "caption": "Conservation, 1963",
+   "move": "in",
+   "sub": "Stockholm",
+   "date": "1628–1961",
+   "narration": "Then she was forgotten. Most of her bronze cannons were hauled up in the 17th century, and after that she lay in the mud of Stockholm harbour. For 333 years. In the late 1950s, she was found again — sitting in a busy shipping area. In 1961, she came up.",
+   "shots": [
+    {
+     "cue": "cannons",
+     "type": "map",
+     "focus": [
+      "Sweden"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STOCKHOLM HARBOUR"
+    },
+    {
+     "cue": "stockholm",
+     "type": "info",
+     "kind": "compare",
+     "title": "Buried, then famous",
+     "items": [
+      {
+       "label": "Years on the seabed",
+       "value": "333",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Visitors since 1961",
+       "value": "45 million",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "1961",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_14_maj_1961.jpg",
+     "caption": "Into dry dock",
+     "sub": "14 May 1961",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_pewter_flask_17346_vasa.jpg",
+   "caption": "Pewter flask",
+   "sub": "From the hold",
+   "move": "in",
+   "old": true,
+   "date": "1628–1961",
+   "narration": "Divers and marine archaeologists found thousands of objects in and around the hull. Clothing. Weapons. Tools. Coins. Cutlery. Food and drink. Six of her ten sails. And the remains of at least fifteen people. Today she's the best-preserved 17th-century ship in the world.",
+   "shots": [
+    {
+     "cue": "coins",
+     "type": "image",
+     "src": "images/ep20261229r1694/br_dspel_vasamuseet_25364.jpg",
+     "caption": "A board-game piece",
+     "sub": "Vasa Museum",
+     "move": "left"
+    },
+    {
+     "cue": "sails",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_beckholmen_stockholm_19.jpg",
+     "caption": "Silt from the hull",
+     "sub": "1961",
+     "move": "out"
+    },
+    {
+     "cue": "best-preserved",
+     "type": "image",
+     "src": "images/ep20261229r1694/vasa_on_lake_ashi.jpg",
+     "caption": "Model Vasa",
+     "sub": "2005",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1694/vasa_merchandise.jpg",
+   "caption": "Vasa merchandise",
+   "sub": "Museum shop",
+   "move": "in",
+   "date": "1628–1961",
+   "narration": "Since 1961, more than 45 million people have come to look at her. A ship that never got to go anywhere. So here's my question for you: if you'd been in that shipyard in 1628, would you have told the king? Tell me in the comments. Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "ship",
+     "type": "info",
+     "kind": "compare",
+     "title": "The ship that stayed",
+     "items": [
+      {
+       "label": "Visitors since 1961",
+       "value": "45 million",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Years on the seabed",
+       "value": "333",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "you'd",
+     "type": "map",
+     "focus": [
+      "Sweden"
+     ],
+     "highlight": [
+      "Sweden"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "STOCKHOLM, 1628"
+    },
+    {
+     "cue": "comments",
+     "type": "image",
+     "src": "images/ep20261229r1694/fully_intact_17th_century_sh.jpg",
+     "caption": "Vasa, intact",
+     "sub": "Stockholm",
+     "move": "right",
+     "old": true
+    }
+   ]
+  }
+ ]
+}
