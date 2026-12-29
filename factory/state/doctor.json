@@ -1,13 +1,5 @@
 [
  {
-  "run": "51907206786",
-  "date": "2026-12-26 06:25",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51908229244",
   "date": "2026-12-26 06:28",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "quota",
   "summary": "The YouTube upload failed because the daily API quota (10,000 units) has been exhausted. Each video upload costs approximately 1,600 units, and the combined volume of uploads across multiple channels (main and bharat) is exceeding the free tier limit.",
   "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
+ },
+ {
+  "run": "52489579245",
+  "date": "2026-12-29 09:33",
+  "step": "6 Upload to YouTube",
+  "kind": "needs_user",
+  "summary": "YouTube and Google Drive uploads failed because the Google OAuth refresh token has expired or been revoked. All recent runs since December 28 have failed at the upload step.",
+  "action": "opened an issue for you"
  }
 ]
