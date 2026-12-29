@@ -1,0 +1,843 @@
+{
+ "title": "Why Is This Meteorite Crater Lake Both Saline and ALKALINE?",
+ "localVoice": "af_heart",
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/lonar_crater_lake_nasa.jpg",
+   "caption": "Lonar Crater Lake from space",
+   "sub": "Maharashtra, India",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "Water is not supposed to be both intensely salty and fiercely alkaline at the exact same time. Yet in western India, a strange body of water breaks every rule of chemistry. I'm Maya, welcome to Polo—and this one honestly blew my mind.",
+   "shots": [
+    {
+     "cue": "india",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MAHARASHTRA, INDIA",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "chemistry",
+     "type": "image",
+     "src": "images/ep20261229r1680/lonar_crater_panorama.jpg",
+     "caption": "Panoramic view of Lonar Lake",
+     "sub": "Buldhana district",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/lonar_sarovar_lake_maharastr.jpg",
+   "caption": "The town and lake basin",
+   "sub": "Lonar",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Deep in the Buldhana district of Maharashtra, Lonar Lake sits isolated inside a massive bowl. But how did water get trapped here with such extreme chemistry? The answer starts with a falling rock.",
+   "shots": [
+    {
+     "cue": "bowl",
+     "type": "image",
+     "src": "images/ep20261229r1680/buldhana_road_by_hrushikesh.jpg",
+     "caption": "Roads near Buldhana",
+     "sub": "Maharashtra",
+     "move": "in"
+    },
+    {
+     "cue": "rock",
+     "type": "image",
+     "src": "images/ep20261229r1680/sulagiri_meteorite_slice.jpg",
+     "caption": "Meteorite slice specimen",
+     "sub": "Impact material",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A TWO MILLION TONNE IMPACT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/india_lonar_crater_meteorite.jpg",
+   "caption": "Lonar Crater depression",
+   "sub": "Impact site",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "ANCIENT GEOLOGY",
+   "narration": "Long ago, a hypervelocity meteorite weighing about two million tonnes slammed into the region. It carved out a crater measuring about one point eight kilometers across. And it plunged about one hundred fifty meters deep into the earth.",
+   "shots": [
+    {
+     "cue": "crater",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "1.8 KM DIAMETER",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "earth",
+     "type": "info",
+     "kind": "bars",
+     "title": "CRATER DIMENSIONS",
+     "sub": "Meters",
+     "items": [
+      {
+       "label": "Diameter (km)",
+       "value": 1.8,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Depth (m)",
+       "value": 150.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/arizona_the_wonderland_the_h.jpg",
+   "caption": "Basalt landscape",
+   "sub": "Volcanic geology",
+   "move": "left",
+   "date": "ANCIENT GEOLOGY",
+   "narration": "This is the only terrestrial impact crater in the entire world formed entirely within basalt. The surrounding Deccan Plateau is made of volcanic lava flows dating to about sixty six million years ago.",
+   "shots": [
+    {
+     "cue": "basalt",
+     "type": "image",
+     "src": "images/ep20261229r1680/lonar_crater_panorama.jpg",
+     "caption": "Basalt crater walls",
+     "sub": "Deccan Traps",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TRAPPED MINERALS AND HIGH PH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/lonar_crater_lake_nasa.jpg",
+   "caption": "Endorheic basin view",
+   "sub": "No outflow",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "Once the dust settled, a closed drainage basin was left behind. The lake lacks any natural outflow at all. Every drop of water that flows in from surrounding freshwater springs stays right here.",
+   "shots": [
+    {
+     "cue": "basin",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ENDORHEIC BASIN",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/lonar_sarovar_lake_maharastr.jpg",
+   "caption": "Alkaline waters",
+   "sub": "Mineral concentration",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "As water evaporates under the Indian sun, dissolved minerals concentrate over thousands of years. This creates an intensely alkaline environment. Reported pH values generally range from about nine to ten point five.",
+   "shots": [
+    {
+     "cue": "sun",
+     "type": "info",
+     "kind": "bars",
+     "title": "WATER PH RANGE",
+     "sub": "Alkalinity scale",
+     "items": [
+      {
+       "label": "Neutral",
+       "value": 7.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Lonar Lake Min",
+       "value": 9.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Lonar Lake Max",
+       "value": 10.5,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LIFE IN THE CAUSTIC DEPTHS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/crab_nebula.jpg",
+   "caption": "Lakeshore vegetation",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Ecosystem",
+   "date": "MODERN ERA",
+   "narration": "You would expect nothing to survive in water this harsh. But look closer. The lake supports a thriving community of specialized microorganisms, including bacteria and archaea first discovered right here.",
+   "shots": [
+    {
+     "cue": "microorganisms",
+     "type": "image",
+     "src": "images/ep20261229r1680/india_lonar_crater_meteorite.jpg",
+     "caption": "Crater slopes",
+     "sub": "Biodiversity",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/top_20_most_poulated_places.jpg",
+   "caption": "Color-changing waters",
+   "move": "in",
+   "sub": "Algal bloom",
+   "date": "MODERN ERA",
+   "narration": "Dense blooms of cyanobacteria give the water a vibrant green color. Then, in June twenty twenty, something wild happened. The entire lake turned from green to a striking reddish pink in just two or three days.",
+   "shots": [
+    {
+     "cue": "pink",
+     "type": "info",
+     "kind": "compare",
+     "title": "LAKE COLOR SHIFT",
+     "items": [
+      {
+       "label": "Normal state",
+       "value": "Green",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "June 2020",
+       "value": "Red-Pink",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TEMPLES AND HISTORY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/temple_of_daitya_sudana_buld.jpg",
+   "caption": "Daitya Sudan Temple",
+   "sub": "Ancient architecture",
+   "move": "right",
+   "fit": "contain",
+   "date": "8TH CENTURY",
+   "narration": "Lower water levels and increased salinity favored Halobacterium growth and boosted carotenoid levels, causing the sudden color shift. And humans have watched this strange basin for centuries.",
+   "shots": [
+    {
+     "cue": "centuries",
+     "type": "image",
+     "src": "images/ep20261229r1680/bhand_deva_temple.jpg",
+     "caption": "Historic stonework",
+     "sub": "Hemadpanti style",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/balaji_temple_of_buldhana_cr.jpg",
+   "caption": "Temple architecture",
+   "sub": "Buldhana district",
+   "move": "left",
+   "date": "8TH CENTURY",
+   "narration": "Ancient descriptions in the eighth-century Skanda Purana have been associated with the lake. Elaborate stone temples built in Chalukya and Hemadpanti architectures stand along the crater slopes, including the partially submerged Shankar Ganesha temple.",
+   "shots": [
+    {
+     "cue": "temple",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ANCIENT TEMPLES"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A GEOLOGICAL MONUMENT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/crab_nebula.jpg",
+   "caption": "Protected crater boundary",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Geological monument",
+   "date": "MODERN ERA",
+   "narration": "A British officer named C.J.E. Alexander officially identified the crater in eighteen twenty three. Today, it is a protected Ramsar site and a designated Geological Heritage Site recognized worldwide.",
+   "shots": [
+    {
+     "cue": "site",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RAMSAR WETLAND",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/sulagiri_meteorite_slice.jpg",
+   "caption": "Lonar Lake aerial view",
+   "move": "out",
+   "sub": "Maharashtra",
+   "date": "MODERN ERA",
+   "narration": "A two million tonne impact in solid basalt created an endorheic basin with no outflow. That's why Lonar Lake remains a saline, alkaline anomaly. What other hidden geological secrets are waiting to be uncovered? I'm Maya, this was Polo—subscribe for a new story every day, and I'll see you in the next one.",
+   "shots": [
+    {
+     "cue": "anomaly",
+     "type": "image",
+     "src": "images/ep20261229r1680/top_20_most_poulated_places.jpg",
+     "caption": "Crater rim and lake",
+     "move": "out",
+     "sub": "Final view"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MOON ROCKS ON EARTH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/arizona_the_wonderland_the_h.jpg",
+   "caption": "Crater soil analysis",
+   "move": "out",
+   "sub": "IIT Bombay study",
+   "date": "MODERN ERA",
+   "narration": "The chemistry of the water is not even the strangest thing about Lonar. In twenty nineteen, scientists from the Indian Institute of Technology Bombay tested soil samples from inside the crater. The results stunned them.",
+   "shots": [
+    {
+     "cue": "soil",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "IIT BOMBAY STUDY",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "results",
+     "type": "info",
+     "kind": "bars",
+     "title": "MINERAL MATCH",
+     "sub": "Similarity percentage",
+     "items": [
+      {
+       "label": "Crater Soil",
+       "value": 95.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Apollo Moon Rocks",
+       "value": 95.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/buldhana_road_by_hrushikesh.jpg",
+   "caption": "Basalt landscape",
+   "move": "out",
+   "sub": "Lunar analog",
+   "date": "MODERN ERA",
+   "narration": "The minerals hidden in the crater dirt matched lunar rock samples brought back to Earth by the Apollo space missions. How did space dust end up trapped in a basalt bowl in Maharashtra?",
+   "shots": [
+    {
+     "cue": "dirt",
+     "type": "image",
+     "src": "images/ep20261229r1680/temple_of_daitya_sudana_buld.jpg",
+     "caption": "Impact rock samples",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Shock metamorphism"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/balaji_temple_of_buldhana_cr.jpg",
+   "caption": "Shocked minerals",
+   "move": "out",
+   "sub": "Impact breccia",
+   "date": "MODERN ERA",
+   "narration": "The extreme violence of the meteorite impact subjected the local basalt to intense shock pressures. It created maskelynite and coarse breccia containing shatter cones. These rare formations mimic conditions found on the Moon and Mars.",
+   "shots": [
+    {
+     "cue": "pressures",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SHATTER CONES",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "mars",
+     "type": "image",
+     "src": "images/ep20261229r1680/bhand_deva_temple.jpg",
+     "caption": "Ejecta blanket layers",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Planetary analogs"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/crab_nebula.jpg",
+   "caption": "Ejecta formations",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Martian parallels",
+   "date": "MODERN ERA",
+   "narration": "The ejecta blanket surrounding the crater even shows radial mass movement. It formed layered debris flows traveling at tens of meters per second. These structures look remarkably like debris flows photographed on the Martian surface.",
+   "shots": [
+    {
+     "cue": "movement",
+     "type": "info",
+     "kind": "bars",
+     "title": "DEBRIS FLOW SPEED",
+     "sub": "Meters per second",
+     "items": [
+      {
+       "label": "Estimated Speed",
+       "value": 30.0,
+       "color": "#d4a843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THREATS TO THE BASIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/india_lonar_crater_meteorite.jpg",
+   "caption": "Agricultural areas",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Buldhana district",
+   "date": "MODERN ERA",
+   "narration": "But this ancient geological marvel faces entirely modern pressures today. Agricultural runoff carrying fertilizers and pesticides drains directly into the basin. Sewage dumping and littering threaten the delicate balance of the water.",
+   "shots": [
+    {
+     "cue": "runoff",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AGRICULTURAL RUNOFF",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "basin",
+     "type": "image",
+     "src": "images/ep20261229r1680/lonar_crater_panorama.jpg",
+     "caption": "Surrounding landscape",
+     "move": "left",
+     "sub": "Pollution threats"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/lonar_crater_lake_nasa.jpg",
+   "caption": "Sanctuary boundary",
+   "move": "left",
+   "sub": "Wildlife protection",
+   "date": "MODERN ERA",
+   "narration": "Illegal logging and commercial construction have also altered the natural topography around the rim. Yet conservation efforts are fighting back to preserve the site. The government established a wildlife sanctuary covering twelve mammal species and one hundred sixty bird species.",
+   "shots": [
+    {
+     "cue": "preserve",
+     "type": "info",
+     "kind": "bars",
+     "title": "REPORTED SPECIES",
+     "sub": "Total count",
+     "items": [
+      {
+       "label": "Birds",
+       "value": 160.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Reptiles",
+       "value": 46.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Mammals",
+       "value": 12.0,
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/sulagiri_meteorite_slice.jpg",
+   "caption": "Lonar Lake aerial view",
+   "move": "left",
+   "sub": "Maharashtra, India",
+   "date": "MODERN ERA",
+   "narration": "From a two million tonne space rock hitting the Deccan Traps to waters swinging from green to pink, Lonar remains an unmatched natural laboratory. What other secrets are hidden in Earth's impact craters? Subscribe to Polo for a new story every day.",
+   "shots": [
+    {
+     "cue": "laboratory",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LONAR CRATER LAKE",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/ep20261229r1680/top_20_most_poulated_places.jpg",
+     "caption": "Crater rim panorama",
+     "move": "left",
+     "sub": "Final view"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE AGE DEBATE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/arizona_the_wonderland_the_h.jpg",
+   "caption": "Crater wall strata",
+   "move": "left",
+   "sub": "Geological dating",
+   "date": "GEOLOGICAL HISTORY",
+   "narration": "How old is this massive scar on the Indian landscape? For years, scientists debated the exact timeline of the Lonar impact. Early thermoluminescence tests pointed to about fifty two thousand years ago.",
+   "shots": [
+    {
+     "cue": "scar",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DATING THE CRATER",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "years",
+     "type": "info",
+     "kind": "bars",
+     "title": "EARLY AGE ESTIMATE",
+     "sub": "Thousand years ago",
+     "items": [
+      {
+       "label": "Thermoluminescence",
+       "value": 52.0,
+       "color": "#d4a843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/lonar_sarovar_lake_maharastr.jpg",
+   "caption": "Argon-argon samples",
+   "move": "left",
+   "sub": "Isotope analysis",
+   "date": "GEOLOGICAL HISTORY",
+   "narration": "Then, researchers used argon-argon dating on samples from the site. That technique yielded a much older age of about five hundred seventy thousand years. But even that number caused fierce scientific disagreement.",
+   "shots": [
+    {
+     "cue": "argon",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ARGON ISOTOPES",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "number",
+     "type": "info",
+     "kind": "bars",
+     "title": "DISPUTED AGE",
+     "sub": "Thousand years ago",
+     "items": [
+      {
+       "label": "Argon-Argon Dating",
+       "value": 570.0,
+       "color": "#d4a843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "INHERITED ARGON COMPLICATIONS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/buldhana_road_by_hrushikesh.jpg",
+   "caption": "Basalt crystal structure",
+   "move": "left",
+   "sub": "Mineral analysis",
+   "date": "SCIENTIFIC DEBATE",
+   "narration": "Why would argon dating fail to give a clean answer? Inherited argon trapped inside the basalt samples may have skewed the results. Geologists still argue about whether this overestimates the true age.",
+   "shots": [
+    {
+     "cue": "answer",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "INHERITED ARGON",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "results",
+     "type": "image",
+     "src": "images/ep20261229r1680/temple_of_daitya_sudana_buld.jpg",
+     "caption": "Crater cross-section",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Volcanic flows"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/balaji_temple_of_buldhana_cr.jpg",
+   "caption": "Volcanic rock layers",
+   "move": "left",
+   "sub": "Deccan Traps",
+   "date": "SCIENTIFIC DEBATE",
+   "narration": "Successive lava flows in the region are separated by red or bole colored beds. These layers tell a complex story of ancient volcanic activity long before the meteorite ever struck the Deccan Plateau.",
+   "shots": [
+    {
+     "cue": "flows",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BOLE BEDS",
+     "era": 1945,
+     "realm": "India",
+     "date": "1945 CE"
+    },
+    {
+     "cue": "plateau",
+     "type": "image",
+     "src": "images/ep20261229r1680/bhand_deva_temple.jpg",
+     "caption": "Plateau overview",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Maharashtra"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/ep20261229r1680/crab_nebula.jpg",
+   "caption": "Vesicular basalt flows",
+   "move": "right",
+   "fit": "contain",
+   "sub": "Crater walls",
+   "date": "SCIENTIFIC DEBATE",
+   "narration": "Within the crater walls, subhorizontal lava flows measure three to twenty meters thick. Their tops and bottoms are vesicular, while their interiors remain dense. These details help geologists piece together the impact mechanics.",
+   "shots": [
+    {
+     "cue": "thick",
+     "type": "info",
+     "kind": "bars",
+     "title": "LAVA FLOW THICKNESS",
+     "sub": "Meters",
+     "items": [
+      {
+       "label": "Min Thickness",
+       "value": 3.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Max Thickness",
+       "value": 20.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "dense",
+     "type": "image",
+     "src": "images/ep20261229r1680/india_lonar_crater_meteorite.jpg",
+     "caption": "Exposed rock face",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Crater interior"
+    }
+   ]
+  }
+ ]
+}

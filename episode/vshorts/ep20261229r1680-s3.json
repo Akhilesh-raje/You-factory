@@ -1,0 +1,53 @@
+{
+ "title": "EARTH ROCKS THAT / MATCH MOON ROCKS",
+ "shortTitle": [
+  "EARTH ROCKS THAT",
+  "MATCH MOON ROCKS"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1680/sulagiri_meteorite_slice.jpg",
+   "caption": "Impact rock sample",
+   "sub": "IIT Bombay study",
+   "move": "in",
+   "narration": "A study conducted by IIT Bombay found something extraordinary in soil samples from the Lonar crater.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LUNAR MINERALS",
+   "era": 1945,
+   "realm": "India",
+   "date": "1945 CE",
+   "narration": "The minerals in the crater soil were remarkably similar to rocks brought back from the Moon by Apollo missions.",
+   "shots": [],
+   "bg": "images/ep20261229r1680/buldhana_road_by_hrushikesh.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1680/lonar_crater_panorama.jpg",
+   "caption": "Crater wall strata",
+   "sub": "Shock metamorphism",
+   "move": "out",
+   "narration": "Extreme hypervelocity impact forces on basalt created shock metamorphism matching lunar conditions.",
+   "shots": []
+  }
+ ]
+}

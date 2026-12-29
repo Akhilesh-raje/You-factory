@@ -1,0 +1,52 @@
+{
+ "title": "THE 2 MILLION / TON METEORITE CRATER",
+ "shortTitle": [
+  "THE 2 MILLION",
+  "TON METEORITE CRATER"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1680/india_lonar_crater_meteorite.jpg",
+   "caption": "Lonar Crater basin",
+   "sub": "Maharashtra",
+   "move": "in",
+   "fit": "contain",
+   "old": true,
+   "narration": "Lonar Lake in Maharashtra is the only terrestrial impact crater in the entire world formed entirely within basalt.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "DECCAN PLATEAU",
+   "era": 1945,
+   "realm": "India",
+   "date": "1945 CE",
+   "narration": "It was carved by the hypervelocity impact of a two million tonne meteorite striking the Deccan Traps.",
+   "shots": [],
+   "bg": "images/ep20261229r1680/buldhana_road_by_hrushikesh.jpg"
+  },
+  {
+   "type": "photo",
+   "narration": "The basin measures about one point eight kilometers in diameter and plunges one hundred fifty meters deep.",
+   "shots": [],
+   "src": "images/ep20261229r1680/sulagiri_meteorite_slice.jpg"
+  }
+ ]
+}
