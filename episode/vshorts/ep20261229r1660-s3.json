@@ -1,0 +1,49 @@
+{
+ "title": "BLACK THURSDAY / 50,000 SQUARE",
+ "shortTitle": [
+  "BLACK THURSDAY",
+  "50,000 SQUARE"
+ ],
+ "localVoice": "af_heart",
+ "localVoiceFallback": "af_heart",
+ "languageCode": "en-IN",
+ "sarvamBudgetChars": 0,
+ "localSpeed": 1.22,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/ep20261229r1660/glenelg_oil_painting_gn00153.jpg",
+   "caption": "Colonial Glenelg",
+   "sub": "1830s painting",
+   "move": "in",
+   "old": true,
+   "narration": "Colonial disruption of traditional cool burning triggered massive ecological changes.",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "VICTORIA 1851",
+   "narration": "An early result of the disruption of cool burning was the devastating Black Thursday bushfires in February 1851, which burnt 50,000 square kilometres of the colony of Victoria.",
+   "shots": [],
+   "bg": "images/ep20261229r1660/admiralty_chart_no_1059_doub.jpg"
+  },
+  {
+   "type": "text",
+   "text": "Watch now on Polo",
+   "narration": "Head over to Polo for the complete historical breakdown.",
+   "shots": [],
+   "bg": "images/ep20261229r1660/patterdale_glover_slnsw_fl89.jpg"
+  }
+ ]
+}
