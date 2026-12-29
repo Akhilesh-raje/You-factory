@@ -1,0 +1,1747 @@
+{
+ "title": "4 Kilo Ki Chidiya, 5 Guna Zor? | SECRETARY BIRD Ki Laat",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/secretary_bird_with_open_bea.jpg",
+   "caption": "सेक्रेटरी बर्ड",
+   "sub": "अफ़्रीका",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "एक चिड़िया... जो अपने वज़न से पाँच गुना ज़ोर से लात मारती है। और वो लात ज़मीन से टकराती है सिर्फ़ 10 से 15 मिलीसेकंड के लिए। यानी पलक झपकने से भी तेज़। ये कोई डायनासोर नहीं... ये अफ़्रीका का सेक्रेटरी बर्ड है। और ये ज़हरीले कोबरा को इसी लात से ख़त्म कर देता है।",
+   "shots": [
+    {
+     "cue": "मिलीसेकंड",
+     "type": "info",
+     "kind": "compare",
+     "title": "एक ही वार",
+     "items": [
+      {
+       "label": "संपर्क समय",
+       "value": "10–15 मिलीसेकंड",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "ज़ोर",
+       "value": "वज़न का 5 गुना",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "कोबरा",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Kenya",
+      "Sudan",
+      "Senegal",
+      "Somalia"
+     ],
+     "highlight": [
+      "South Africa",
+      "Kenya",
+      "Sudan",
+      "Senegal",
+      "Somalia"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AFRICA MEIN ISKA GHAR"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/sagittarius_serpentarius_nam.jpg",
+   "caption": "नामीबिया में",
+   "sub": "Namib-Naukluft",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi। सच कहूँ? जब मैंने ये नंबर पहली बार पढ़ा... मुझे लगा कोई ग़लती है। क्योंकि 4 किलो की चिड़िया... और पाँच गुना ज़ोर? ये दिमाग़ में बैठता नहीं। तो चलिए, वजह ढूँढ़ते हैं।",
+   "shots": [
+    {
+     "cue": "किलो",
+     "type": "map",
+     "focus": [
+      "Namibia",
+      "South Africa",
+      "Botswana"
+     ],
+     "highlight": [
+      "Namibia"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NAMIBIA"
+    },
+    {
+     "cue": "दिमाग़",
+     "type": "info",
+     "kind": "compare",
+     "title": "आकार और ताक़त",
+     "items": [
+      {
+       "label": "वज़न",
+       "value": "~4 किलो",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "लात",
+       "value": "वज़न का 5 गुना",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/secretary_bird_mara_for_wc.jpg",
+   "caption": "मसाई मारा में",
+   "sub": "2023",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "बात ये है कि ये आम शिकारी पक्षी नहीं है। ईगल, बाज़, चील... ये सब उड़कर शिकार दबोचते हैं। लेकिन सेक्रेटरी बर्ड ज़मीन पर रहता है। दिन भर घास में चलता है। और शिकार को पकड़ता नहीं... पीटता है। पंजों से। बार-बार।",
+   "shots": [
+    {
+     "cue": "ईगल",
+     "type": "map",
+     "focus": [
+      "Kenya",
+      "Tanzania"
+     ],
+     "highlight": [
+      "Kenya"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MAASAI MARA"
+    },
+    {
+     "cue": "पीटता",
+     "type": "info",
+     "kind": "compare",
+     "title": "दो तरीक़े",
+     "items": [
+      {
+       "label": "बाज़",
+       "value": "उड़कर दबोचता है",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "सेक्रेटरी बर्ड",
+       "value": "चलकर पीटता है",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/secretary_bird_d_alton.jpg",
+   "caption": "कंकाल, 1821",
+   "sub": "1821",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "TODAY",
+   "narration": "लेकिन सवाल ये है... 4 किलो की चिड़िया, जो उड़ने के बजाय चलती है, जिसके पंजे कुछ पकड़ ही नहीं सकते... वो इतना ज़ोर कैसे लगाती है? और वो भी इतनी सटीक कि साँप का सिर एक ही वार में ख़त्म? जवाब उसके शरीर में छुपा है। और वो शरीर अजीब है।",
+   "shots": [
+    {
+     "cue": "पंजे",
+     "type": "info",
+     "kind": "compare",
+     "title": "पंजे",
+     "items": [
+      {
+       "label": "ईगल के पंजे",
+       "value": "लंबे, पकड़ने वाले",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "इसके पंजे",
+       "value": "~20% लंबे, मोटे",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "शरीर",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Kenya",
+      "Tanzania",
+      "Sudan"
+     ],
+     "highlight": [
+      "Kenya",
+      "Tanzania"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KHULI GHAAS KA ILAKA"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EAGLE KA SAR, CRANE KI TAANG",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/secretary_bird_with_open_bea.jpg",
+   "caption": "पंख फैलाए",
+   "sub": "केंट, इंग्लैंड",
+   "move": "in",
+   "date": "TODAY",
+   "narration": "देखने में ये लगता है जैसे किसी ने ईगल का सिर और सारस की टाँगें जोड़ दी हों। ऊँचाई... करीब 1.3 मीटर। यानी एक छोटे बच्चे जितना लंबा। पंख फैलाएँ तो 2 मीटर से ज़्यादा। और वज़न? सिर्फ़ 4 किलो के आसपास। ये दुनिया का सबसे लंबा शिकारी पक्षी है।",
+   "shots": [
+    {
+     "cue": "सारस",
+     "type": "info",
+     "kind": "compare",
+     "title": "नाप",
+     "items": [
+      {
+       "label": "ऊँचाई",
+       "value": "~1.3 मीटर",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "पंखों का फैलाव",
+       "value": "~2 मीटर",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "पक्षी",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Kenya",
+      "Sudan",
+      "Senegal"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SABSE LAMBA SHIKARI PAKSHI"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/secretarybird_pair.jpg",
+   "caption": "चेहरा और चोंच",
+   "sub": "2012",
+   "move": "right",
+   "date": "TODAY",
+   "narration": "चेहरा... बिना पंखों वाला, चमकीला नारंगी-लाल। गर्दन के पीछे काली, लंबी कलगी। टाँगों के ऊपर काले पंख। यानी ऊपर से नीचे तक एक अजीब सा डिज़ाइन... आधा ईगल, आधा सारस, थोड़ा सा क्लर्क।",
+   "shots": [
+    {
+     "cue": "कलगी",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1691/le_mangeur_de_serpents.jpg",
+     "caption": "1799 का चित्र",
+     "sub": "1799",
+     "move": "in",
+     "fit": "contain",
+     "old": true
+    },
+    {
+     "cue": "क्लर्क",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Namibia"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTH AFRICA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/accipiter_gentilisaap045ca.jpg",
+   "caption": "शिकारी पंजे",
+   "sub": "चित्र",
+   "move": "out",
+   "fit": "contain",
+   "date": "TODAY",
+   "narration": "अब सबसे अजीब हिस्सा... पंजे। ईगल के पंजे शिकार को दबोचने के लिए बने होते हैं। लेकिन इसके पंजे... उतने ही बड़े ईगल के मुक़ाबले सिर्फ़ 20 परसेंट लंबे। मोटे, छोटे... और बेकार। ये कुछ पकड़ ही नहीं सकते। तो शिकार कैसे होगा? पकड़ेगा नहीं... मारेगा।",
+   "shots": [
+    {
+     "cue": "परसेंट",
+     "type": "info",
+     "kind": "bars",
+     "title": "पंजे की लंबाई",
+     "sub": "प्रतिशत, ईगल के मुक़ाबले",
+     "items": [
+      {
+       "label": "सेक्रेटरी बर्ड",
+       "value": 20.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "ईगल",
+       "value": 100.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "मारेगा",
+     "type": "map",
+     "focus": [
+      "Kenya",
+      "Tanzania",
+      "South Africa"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ZAMEEN PAR SHIKAAR"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/sagittarius_serpentarius_310.jpg",
+   "caption": "उड़ान में",
+   "sub": "2018",
+   "move": "left",
+   "date": "TODAY",
+   "narration": "और उड़ान? ये उड़ सकता है, पर आलसी ढंग से। पंख धीरे-धीरे चलते हैं, और ज़्यादा देर तक उड़ना थका देता है। दिन की गर्मी में ये गरम हवा के झोंकों पर 3,800 मीटर तक ऊपर चला जाता है। पर शिकार... हमेशा ज़मीन पर।",
+   "shots": [
+    {
+     "cue": "आलसी",
+     "type": "info",
+     "kind": "compare",
+     "title": "ऊँचाई",
+     "items": [
+      {
+       "label": "ज़मीन पर शिकार",
+       "value": "0 मीटर",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "गरम हवा में",
+       "value": "~3,800 मीटर",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "ज़मीन",
+     "type": "map",
+     "focus": [
+      "Kenya",
+      "Somalia",
+      "South Africa"
+     ],
+     "highlight": [
+      "Somalia",
+      "Kenya"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PURVI AFRICA"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "NAAM KI KAHAANI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/20170525_pairi_daiza_sagitta.jpg",
+   "caption": "",
+   "sub": "",
+   "move": "in",
+   "date": "1769",
+   "narration": "नाम की कहानी भी मज़ेदार है। 1769 में डच प्रकृतिवादी वोस्मार ने इसके बारे में लिखा। कुछ लोगों का कहना था कि इसकी चाल तीरंदाज़ जैसी लगती है... इसलिए नाम पड़ा सैजिटेरियस, यानी तीरंदाज़। दूसरी तरफ़ किसान इसे 'सेक्रेटेरियस' कहते थे।",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "NAAM KA ASLI SACH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/iconesanimalium00mill_page_7.jpg",
+   "caption": "मिलर का चित्र",
+   "sub": "1782",
+   "move": "left",
+   "fit": "contain",
+   "old": true,
+   "date": "1780",
+   "narration": "1780 में फ़्रांसीसी वैज्ञानिक बुफ़ों ने एक और वजह बताई। गर्दन के पीछे जो लंबे, कलम जैसे पंख हैं... वो पुराने ज़माने के लिपिक, यानी scribe, के कान के पीछे रखी कलम जैसे लगते हैं। इसलिए नाम पड़ा... सेक्रेटरी।",
+   "shots": [
+    {
+     "cue": "बुफ़ों",
+     "type": "map",
+     "focus": [
+      "South Africa"
+     ],
+     "highlight": [
+      "France"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "FRANCE, 1780"
+    },
+    {
+     "cue": "कलम",
+     "type": "info",
+     "kind": "compare",
+     "title": "नाम की वजह",
+     "items": [
+      {
+       "label": "दिखावट",
+       "value": "कलम जैसे पंख",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "मतलब",
+       "value": "सेक्रेटरी",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Saudi Arabia",
+    "Sudan"
+   ],
+   "highlight": [
+    "United Kingdom"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ABERDEEN, 1977",
+   "date": "1780",
+   "narration": "1977 में एबरडीन यूनिवर्सिटी के सी. हिलेरी फ़्राई ने दूसरी थ्योरी दी। उनके मुताबिक़ ये फ़्रेंच शब्द 'सेक्रेटेयर' से आया... जो असल में अरबी 'सक़र एत-तैर' का बिगड़ा रूप है। मतलब... 'रेगिस्तान का बाज़'।",
+   "shots": [
+    {
+     "cue": "फ़्रेंच",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1691/faune_de_la_s_n_gambie_planc.jpg",
+     "caption": "1883 का चित्र",
+     "sub": "सेनगाम्बिया",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "बाज़",
+     "type": "info",
+     "kind": "compare",
+     "title": "अरबी मतलब",
+     "items": [
+      {
+       "label": "सक़र एत-तैर",
+       "value": "अरबी शब्द",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "मतलब",
+       "value": "रेगिस्तान का बाज़",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/secretarybird_pair.jpg",
+   "caption": "जोड़ी",
+   "sub": "2012",
+   "move": "right",
+   "date": "1780",
+   "narration": "लेकिन इयान ग्लेन ने इस पर सवाल उठाया। उनका कहना है... फ़्रेंच में इसके पहुँचने का कोई सबूत नहीं। सही शब्द है डच 'सेक्रेटारिस'... यानी सेक्रेटरी। वही शब्द जो साउथ अफ़्रीका के डच बसने वाले बोलते थे।",
+   "shots": [
+    {
+     "cue": "ग्लेन",
+     "type": "map",
+     "focus": [
+      "South Africa"
+     ],
+     "highlight": [
+      "South Africa",
+      "Netherlands"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DUTCH SETTLERS"
+    },
+    {
+     "cue": "डच",
+     "type": "info",
+     "kind": "compare",
+     "title": "दो दावे",
+     "items": [
+      {
+       "label": "फ़्रेंच थ्योरी",
+       "value": "सबूत नहीं",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "डच शब्द",
+       "value": "सेक्रेटारिस",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Egypt",
+    "Sudan",
+    "South Africa"
+   ],
+   "highlight": [
+    "Egypt"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "3200 BC KA CHAAKU",
+   "date": "1780",
+   "narration": "और मज़े की बात... नाम पर लोग झगड़ रहे हैं, पर चिड़िया ख़ुद बहुत पुरानी है। मिस्र में मिले हाथी दाँत के चाकू के हैंडल पर इसका चित्र है... करीब 3,200 ईसा पूर्व का। यानी नाम से हज़ारों साल पहले से ये पहचानी जाती थी।",
+   "shots": [
+    {
+     "cue": "मिस्र",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1691/20170525_pairi_daiza_sagitta.jpg",
+     "caption": "आज का रूप",
+     "sub": "बेल्जियम",
+     "move": "right"
+    },
+    {
+     "cue": "पहचानी",
+     "type": "map",
+     "focus": [
+      "Egypt",
+      "Sudan"
+     ],
+     "highlight": [
+      "Egypt",
+      "Sudan"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "NILE KE KINARE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/secretary_bird_mara_for_wc.jpg",
+   "caption": "मसाई मारा",
+   "sub": "2023",
+   "move": "left",
+   "date": "1780",
+   "narration": "मासाई लोग इसे कहते हैं 'ओल-एनबाई नाबो'... मतलब 'एक तीर'। क्यों? क्योंकि सिर की कलगी एक तीर जैसी दिखती है। ज़ुलू कहते हैं 'इंतुंगुनोनो'। और ख़ोसा इसे बहुत बुद्धिमान मानते हैं।",
+   "shots": [
+    {
+     "cue": "तीर",
+     "type": "info",
+     "kind": "compare",
+     "title": "मासाई नाम",
+     "items": [
+      {
+       "label": "ओल-एनबाई नाबो",
+       "value": "मासाई शब्द",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "मतलब",
+       "value": "एक तीर",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "ख़ोसा",
+     "type": "map",
+     "focus": [
+      "Kenya",
+      "Tanzania",
+      "South Africa"
+     ],
+     "highlight": [
+      "Kenya",
+      "Tanzania",
+      "South Africa"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TEEN NAAM"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/sagittarius_serpentarius_nam.jpg",
+   "caption": "नामीबिया में",
+   "sub": "2012",
+   "move": "in",
+   "date": "1780",
+   "narration": "तो नाम एक छोटी सी पहेली है... जिसका जवाब आज तक साफ़ नहीं। लेकिन असली राज़ नाम में नहीं... उस लात में है। जो 10 मिलीसेकंड में साँप का सिर तोड़ देती है। और उस लात के पीछे एक अजीब सा शरीर है।",
+   "shots": [
+    {
+     "cue": "राज़",
+     "type": "info",
+     "kind": "compare",
+     "title": "नाम बनाम लात",
+     "items": [
+      {
+       "label": "नाम",
+       "value": "अब भी बहस",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "लात",
+       "value": "10–15 मिलीसेकंड",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "शरीर",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Namibia",
+      "Kenya"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ASLI RAAZ"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LAAT KA MECHANIC",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/le_mangeur_de_serpents.jpg",
+   "caption": "साँप से भिड़ंत, 1799",
+   "sub": "1799",
+   "move": "right",
+   "fit": "contain",
+   "old": true,
+   "date": "TODAY",
+   "narration": "शिकार की शुरुआत भी अजीब है। ये छिपता नहीं... चलता है। ऊँची घास में ज़मीन पर पैर पटक-पटक कर शिकार को बाहर निकालता है। फिर पीछा करता है, पंख फैलाकर... और तेज़ वार से मारता है। छोटे शिकार को तो चोंच से उठा भी लेता है।",
+   "shots": [
+    {
+     "cue": "घास",
+     "type": "map",
+     "focus": [
+      "Kenya",
+      "Tanzania"
+     ],
+     "highlight": [
+      "Kenya"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GHAS MEIN SHIKAAR"
+    },
+    {
+     "cue": "चोंच",
+     "type": "info",
+     "kind": "compare",
+     "title": "हथियार",
+     "items": [
+      {
+       "label": "बड़ा शिकार",
+       "value": "पैरों से वार",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "छोटा शिकार",
+       "value": "चोंच से उठाना",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "लात का ज़ोर",
+   "sub": "अपने वज़न के गुने में",
+   "items": [
+    {
+     "label": "अपना वज़न",
+     "value": 1.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "लात का ज़ोर",
+     "value": 5.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "TODAY",
+   "narration": "एक नर सेक्रेटरी बर्ड को रबर के साँप पर वार करना सिखाया गया। नीचे एक फ़ोर्स प्लेट लगी थी... जो ज़ोर नापती है। नतीजा? वार का ज़ोर उसके अपने वज़न का पाँच गुना निकला। और संपर्क सिर्फ़ 10 से 15 मिलीसेकंड।",
+   "shots": [
+    {
+     "cue": "फ़ोर्स",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1691/argentavis_magnificens.jpg",
+     "caption": "पैरी डाइज़ा",
+     "move": "in",
+     "sub": "बेल्जियम"
+    },
+    {
+     "cue": "मिलीसेकंड",
+     "type": "info",
+     "kind": "compare",
+     "title": "एक वार",
+     "items": [
+      {
+       "label": "संपर्क समय",
+       "value": "10–15 ms",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "वज़न",
+       "value": "~4 किलो",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Kenya",
+    "Tanzania"
+   ],
+   "highlight": [
+    "South Africa"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SATEK NISHANA",
+   "date": "TODAY",
+   "narration": "इतना कम समय मतलब... ये ताक़त से ज़्यादा निशाने पर भरोसा करता है। आँखें आगे की तरफ़, दोनों एक साथ... यानी बायनोकुलर व्यू। शिकार के सिर की सटीक जगह पहचानना... यही असली कला है।",
+   "shots": [
+    {
+     "cue": "बायनोकुलर",
+     "type": "info",
+     "kind": "compare",
+     "title": "नज़र",
+     "items": [
+      {
+       "label": "फ़ील्ड",
+       "value": "बड़ा, आगे की तरफ़",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "काम",
+       "value": "सिर की सटीक जगह",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "कला",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1691/secretary_bird_d_alton.jpg",
+     "caption": "कंकाल, 1821",
+     "sub": "1821",
+     "move": "right",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "टाँगों की लंबाई",
+   "sub": "दूसरे ज़मीनी पक्षियों के मुक़ाबले",
+   "items": [
+    {
+     "label": "आम ज़मीनी पक्षी",
+     "value": 100.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "सेक्रेटरी बर्ड",
+     "value": 200.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "TODAY",
+   "narration": "और टाँगें? ये ज़मीन पर रहने वाले दूसरे पक्षियों से करीब दोगुनी लंबी हैं। लंबी टाँग मतलब लंबा लीवर... यानी ज़्यादा ज़ोर। और छोटे, मोटे पंजे... पकड़ने के लिए नहीं, हथौड़े की तरह।",
+   "shots": [
+    {
+     "cue": "लीवर",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1691/faune_de_la_s_n_gambie_planc.jpg",
+     "caption": "टाँगों वाला चित्र",
+     "sub": "1883",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "हथौड़े",
+     "type": "info",
+     "kind": "compare",
+     "title": "पंजे का काम",
+     "items": [
+      {
+       "label": "ईगल",
+       "value": "पकड़ना",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "सेक्रेटरी बर्ड",
+       "value": "हथौड़े की तरह मारना",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/accipiter_gentilisaap045ca.jpg",
+   "caption": "कलगी और ढाँचा",
+   "move": "out",
+   "fit": "contain",
+   "sub": "1821",
+   "date": "TODAY",
+   "narration": "शिकार के वक़्त कलगी के पंख खड़े हो जाते हैं। शायद शिकार को डराने के लिए... और चेहरे पर छाँव के लिए भी। और साँप? लोग सोचते हैं ये सिर्फ़ साँप खाता है। सच ये है... साँप उसके खाने का बहुत बड़ा हिस्सा नहीं हैं।",
+   "shots": [
+    {
+     "cue": "छाँव",
+     "type": "info",
+     "kind": "compare",
+     "title": "कलगी के काम",
+     "items": [
+      {
+       "label": "काम 1",
+       "value": "शिकार को डराना",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "काम 2",
+       "value": "चेहरे पर छाँव",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "हिस्सा",
+     "type": "info",
+     "kind": "compare",
+     "title": "साँप की असली जगह",
+     "items": [
+      {
+       "label": "आम धारणा",
+       "value": "सिर्फ़ साँप",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "सच",
+       "value": "कीड़े और छोटे जानवर मुख्य",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/sagittarius_serpentarius_310.jpg",
+   "caption": "शिकार की तलाश में",
+   "sub": "2018",
+   "move": "out",
+   "date": "TODAY",
+   "narration": "फिर भी कोबरा और एडर जैसे ज़हरीले साँप इसके मेन्यू में हैं। कीड़े, चूहे, छिपकलियाँ, हरे... और कभी-कभी चीते के बच्चे तक। ये मरे हुए जानवर नहीं खाता... सिर्फ़ ज़िंदा शिकार।",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "TERROR BIRDS KA KICK",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/argentavis_magnificens.jpg",
+   "caption": "विलुप्त विशाल पक्षी",
+   "sub": "पुनर्निर्माण",
+   "move": "right",
+   "date": "AAJ",
+   "narration": "ये लात शायद इस चिड़िया से भी पुरानी है। इकोफ़िज़ियोलॉजिस्ट स्टीव पुर्तगाल और उनके साथियों ने एक अजीब मिलान पकड़ा। दक्षिण अमेरिका के विलुप्त टेरर बर्ड्स... फ़ोरसरैसिडे... की हड्डियाँ इससे मिलती-जुलती हैं।",
+   "shots": [
+    {
+     "cue": "पुर्तगाल",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "Brazil",
+      "South Africa"
+     ],
+     "highlight": [
+      "Argentina",
+      "Brazil"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TERROR BIRDS KA ILAKA"
+    },
+    {
+     "cue": "हड्डियाँ",
+     "type": "info",
+     "kind": "compare",
+     "title": "शरीर का ढाँचा",
+     "items": [
+      {
+       "label": "टेरर बर्ड",
+       "value": "लंबी टाँगें, ज़मीनी",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "सेक्रेटरी बर्ड",
+       "value": "लंबी टाँगें, ज़मीनी",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "एक ही तरकीब",
+   "items": [
+    {
+     "label": "टेरर बर्ड",
+     "value": "विलुप्त",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "सेक्रेटरी बर्ड",
+     "value": "आज ज़िंदा",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "AAJ",
+   "narration": "लेकिन ये दोनों रिश्तेदार नहीं हैं। बस ढाँचा एक जैसा है... और शायद तरीक़ा भी। लंबी टाँगें, छोटे पंजे, ज़मीन पर दौड़कर वार। मतलब प्रकृति ने ये तरकीब एक बार नहीं... दो बार खोजी।",
+   "shots": [
+    {
+     "cue": "रिश्तेदार",
+     "type": "map",
+     "focus": [
+      "Argentina",
+      "Brazil",
+      "South Africa",
+      "Kenya"
+     ],
+     "highlight": [
+      "Argentina",
+      "Brazil"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DO ALAG MAHADWEEP"
+    },
+    {
+     "cue": "पंजे",
+     "type": "info",
+     "kind": "compare",
+     "title": "शिकार का तरीक़ा",
+     "items": [
+      {
+       "label": "आम शिकारी पक्षी",
+       "value": "उड़कर दबोचना",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "ये दोनों",
+       "value": "दौड़कर पीटना",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Kenya",
+    "Tanzania",
+    "Namibia"
+   ],
+   "highlight": [
+    "South Africa"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "50 SQ KM KA ILAKA",
+   "date": "AAJ",
+   "narration": "और ये अकेला शिकारी नहीं है। ये जोड़ी बनाता है... और दोनों मिलकर करीब 50 वर्ग किलोमीटर का इलाक़ा बचाते हैं। 19 वर्ग मील। सिर्फ़ दो चिड़ियों के लिए इतनी ज़मीन... और उस पर नज़र भी रखनी पड़ती है।",
+   "shots": [
+    {
+     "cue": "जोड़ी",
+     "type": "info",
+     "kind": "compare",
+     "title": "इलाक़ा",
+     "items": [
+      {
+       "label": "एक जोड़ी",
+       "value": "~50 वर्ग किलोमीटर",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "शहर का एक मोहल्ला",
+       "value": "इससे कई गुना छोटा",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "नज़र",
+     "type": "map",
+     "focus": [
+      "Kenya",
+      "Tanzania",
+      "South Africa"
+     ],
+     "highlight": [
+      "Kenya",
+      "Tanzania"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TERRITORY KI RAKSHA"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "अंडे",
+   "sub": "एक घोंसले में",
+   "items": [
+    {
+     "label": "कम",
+     "value": 1.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "ज़्यादा",
+     "value": 3.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "AAJ",
+   "narration": "घोंसला काँटेदार पेड़ की चोटी पर बनता है... 2.5 से 13 मीटर तक ऊँचा। मादा 1 से 3 अंडे देती है, हर 2-3 दिन में एक। दोनों मिलकर करीब 45 दिन सेते हैं। और अच्छे साल में... तीनों बच्चे ज़िंदा बच जाते हैं।",
+   "shots": [
+    {
+     "cue": "चोटी",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Kenya",
+      "Tanzania"
+     ],
+     "highlight": [
+      "Kenya"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PEED PAR GHONSLA"
+    },
+    {
+     "cue": "दोनों",
+     "type": "info",
+     "kind": "compare",
+     "title": "समय",
+     "items": [
+      {
+       "label": "अंडे सेने का समय",
+       "value": "~45 दिन",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "घोंसला छोड़ने का समय",
+       "value": "75–80 दिन",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Kenya",
+    "Tanzania"
+   ],
+   "highlight": [
+    "Tanzania"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GHONSLE SE BAHAR",
+   "date": "AAJ",
+   "narration": "बच्चे 75 से 80 दिन में घोंसला छोड़ते हैं। पर बाहर दुश्मन कम नहीं... कौवे, हॉर्नबिल, बड़े उल्लू। और अगर खाना कम मिला... तो एक-दो बच्चे भूख से मर जाते हैं। यहाँ कोई रियायत नहीं।",
+   "shots": [
+    {
+     "cue": "दुश्मन",
+     "type": "info",
+     "kind": "compare",
+     "title": "बच्चों पर ख़तरा",
+     "items": [
+      {
+       "label": "घोंसले में",
+       "value": "कौवे, हॉर्नबिल, उल्लू",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "खाना कम मिले",
+       "value": "भूख से मौत",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "रियायत",
+     "type": "info",
+     "kind": "compare",
+     "title": "जन्म से उड़ान",
+     "items": [
+      {
+       "label": "जन्म पर वज़न",
+       "value": "~56 ग्राम",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "70 दिन पर",
+       "value": "~3 किलो",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1691/iconesanimalium00mill_page_7.jpg",
+   "caption": "शिकारी पक्षी",
+   "move": "out",
+   "fit": "contain",
+   "sub": "चित्र",
+   "date": "AAJ",
+   "narration": "और एक दुश्मन है जो मेहनत का शिकार चुरा लेता है... टॉनी ईगल। अकेले सेक्रेटरी बर्ड को ये तंग करता है। पर जोड़ी मिलकर पलटवार करती है... कभी-कभी ईगल को ज़मीन पर गिराकर दबा भी देती है।",
+   "shots": [
+    {
+     "cue": "टॉनी",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Kenya",
+      "Tanzania"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TAWNY EAGLE KA ILAKA"
+    },
+    {
+     "cue": "पलटवार",
+     "type": "info",
+     "kind": "compare",
+     "title": "जोड़ी का जवाब",
+     "items": [
+      {
+       "label": "अकेला",
+       "value": "परेशान किया जाता है",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "जोड़ी",
+       "value": "ईगल को गिरा देती है",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KHATRA AUR AAKHRI JAWAB",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "IUCN की सूची",
+   "items": [
+    {
+     "label": "2016",
+     "value": "Vulnerable",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "2020",
+     "value": "Endangered",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2020",
+   "narration": "1968 में इस चिड़िया को संरक्षण मिला। 2016 में IUCN ने इसे vulnerable कहा। और सिर्फ़ चार साल बाद... 2020 में... endangered। यानी ख़तरे की सीढ़ी पर एक और कदम ऊपर।",
+   "shots": [
+    {
+     "cue": "vulnerable",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Kenya",
+      "Sudan",
+      "Senegal"
+     ],
+     "highlight": [
+      "South Africa",
+      "Kenya",
+      "Sudan",
+      "Senegal"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AFRICAN CONVENTION, 1968"
+    },
+    {
+     "cue": "endangered",
+     "type": "info",
+     "kind": "compare",
+     "title": "कितने बचे",
+     "items": [
+      {
+       "label": "कम अनुमान",
+       "value": "~6,700",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "ज़्यादा अनुमान",
+       "value": "~67,000",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "आबादी का अनुमान",
+   "sub": "2016",
+   "items": [
+    {
+     "label": "कम",
+     "value": 6700.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "ज़्यादा",
+     "value": 67000.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2020",
+   "narration": "कितने बचे हैं? अनुमान है... 6,700 से 67,000 के बीच। इतना बड़ा फ़ासला? हाँ... क्योंकि ये दिखता कम है, और इसका इलाक़ा पूरे अफ़्रीका में फैला है। सही गिनती शायद कभी नहीं होगी।",
+   "shots": [
+    {
+     "cue": "फ़ासला",
+     "type": "map",
+     "focus": [
+      "Senegal",
+      "Somalia",
+      "South Africa",
+      "Sudan"
+     ],
+     "highlight": [
+      "Senegal",
+      "Somalia",
+      "South Africa"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PURA AFRICA"
+    },
+    {
+     "cue": "गिनती",
+     "type": "info",
+     "kind": "compare",
+     "title": "एक ही सर्वे",
+     "items": [
+      {
+       "label": "कम",
+       "value": "~6,700",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "ज़्यादा",
+       "value": "~67,000",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Kenya",
+    "Tanzania"
+   ],
+   "highlight": [
+    "South Africa"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KRUGER, 1987–2013",
+   "date": "2020",
+   "narration": "वजह... खुली घास का ख़त्म होना। सड़कें, बसावट, और मवेशियों का ज़्यादा चरना। दक्षिण अफ़्रीका में 1987 से 2013 तक निगरानी हुई... और क्रूगर नेशनल पार्क जैसे सुरक्षित इलाक़ों में भी संख्या गिरी।",
+   "shots": [
+    {
+     "cue": "सड़कें",
+     "type": "info",
+     "kind": "compare",
+     "title": "घास पर दबाव",
+     "items": [
+      {
+       "label": "सड़कें और बसावट",
+       "value": "घास बँटती है",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "मवेशी",
+       "value": "ज़्यादा चरना",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "गिरी",
+     "type": "info",
+     "kind": "compare",
+     "title": "सुरक्षित इलाक़ा",
+     "items": [
+      {
+       "label": "क्रूगर",
+       "value": "फिर भी गिरावट",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "वजह",
+       "value": "झाड़ियाँ बढ़ रही हैं",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "पसंद का इलाक़ा",
+   "items": [
+    {
+     "label": "पसंद",
+     "value": "घास 0.5 मीटर से नीचे",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "नापसंद",
+     "value": "घास 1 मीटर से ऊपर",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2020",
+   "narration": "और असली मुसीबत अजीब है। झाड़ियाँ बढ़ रही हैं... खुली घास पर झाड़ी छा रही है। ये चिड़िया 1 मीटर से ऊँची घास से बचती है... और झाड़ी से भी। जिस ज़मीन पर ये दौड़ता है, वही सिकुड़ रही है।",
+   "shots": [
+    {
+     "cue": "झाड़ियाँ",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Namibia",
+      "Botswana"
+     ],
+     "highlight": [
+      "South Africa"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JHADIYON KA FAILAV"
+    },
+    {
+     "cue": "सिकुड़",
+     "type": "info",
+     "kind": "compare",
+     "title": "घर छोटा हो रहा",
+     "items": [
+      {
+       "label": "चाहिए",
+       "value": "खुली घास",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "मिल रहा",
+       "value": "झाड़ी और सड़कें",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Sudan",
+    "Egypt"
+   ],
+   "highlight": [
+    "South Africa",
+    "Sudan"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "DO DESHON KA NISHAN",
+   "date": "2020",
+   "narration": "और फिर भी... ये दो देशों के निशान पर जगह बनाए हुए है। सूडान का emblem, 1969 से। और साउथ अफ़्रीका का coat of arms, 2000 से... जहाँ फैले पंख बढ़ोतरी का मतलब रखते हैं, और साँप मारने की आदत... देश की हिफ़ाज़त का प्रतीक है।",
+   "shots": [
+    {
+     "cue": "सूडान",
+     "type": "info",
+     "kind": "compare",
+     "title": "निशान पर",
+     "items": [
+      {
+       "label": "सूडान",
+       "value": "1969",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "साउथ अफ़्रीका",
+       "value": "2000",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "हिफ़ाज़त",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1691/accipiter_gentilisaap045ca.jpg",
+     "caption": "मिलर का चित्र",
+     "move": "left",
+     "fit": "contain",
+     "sub": "1782"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa"
+   ],
+   "highlight": [
+    "United States of America",
+    "United Kingdom"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KAID MEIN PRJANAN",
+   "date": "2020",
+   "narration": "और इंसान इसे बचाने की कोशिश में लगा है। 1986 में ओक्लाहोमा चिड़ियाघर में पहली बार कैद में बच्चा पला। जून 2024 में इंग्लैंड के लॉन्गलीट सफ़ारी पार्क में एक और बच्चा हैच हुआ... जैनी और केविन के।",
+   "shots": [
+    {
+     "cue": "1986",
+     "type": "info",
+     "kind": "compare",
+     "title": "पहली बार",
+     "items": [
+      {
+       "label": "ओक्लाहोमा",
+       "value": "1986",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "लॉन्गलीट",
+       "value": "2024",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "केविन",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1691/secretary_bird_with_open_bea.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "जवाब",
+   "items": [
+    {
+     "label": "टाँगें",
+     "value": "लीवर, दोगुनी लंबी",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "पंजे",
+     "value": "हथौड़ा, छोटे और मोटे",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2020",
+   "narration": "तो जवाब क्या है? ये चिड़िया पंजों से नहीं... पूरे शरीर से मारती है। दोगुनी लंबी टाँगें लीवर बनाती हैं, छोटे मोटे पंजे हथौड़ा, और आगे की तरफ़ देखने वाली आँखें निशाना साधती हैं। वार सिर्फ़ 10 से 15 मिलीसेकंड का... ताक़त और सटीकता, एक साथ।",
+   "shots": [
+    {
+     "cue": "आँखें",
+     "type": "info",
+     "kind": "compare",
+     "title": "निशाना",
+     "items": [
+      {
+       "label": "नज़र",
+       "value": "आगे, बायनोकुलर",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "संपर्क समय",
+       "value": "10–15 मिलीसेकंड",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "मिलीसेकंड",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Kenya",
+      "Sudan",
+      "Senegal",
+      "Somalia"
+     ],
+     "highlight": [
+      "South Africa",
+      "Kenya",
+      "Sudan",
+      "Senegal",
+      "Somalia"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "AFRICA KI KHULI GHAS"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "South Africa",
+    "Kenya",
+    "Sudan",
+    "Senegal",
+    "Somalia"
+   ],
+   "highlight": [
+    "Kenya",
+    "Tanzania"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ISKI ZAMEEN",
+   "date": "2020",
+   "narration": "और सबसे बड़ी बात... ये कमाल उस खुली घास पर टिका है, जो तेज़ी से कम हो रही है। आपको क्या लगता है... इस चिड़िया को बचाने के लिए सबसे ज़रूरी क्या है? कमेंट में बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "कमेंट",
+     "type": "info",
+     "kind": "compare",
+     "title": "आपकी राय",
+     "items": [
+      {
+       "label": "खुली घास",
+       "value": "बचानी है",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "कैसे",
+       "value": "आप बताइए",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
