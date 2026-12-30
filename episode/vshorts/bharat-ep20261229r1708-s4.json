@@ -1,0 +1,75 @@
+{
+ "title": "FACT 4 / FROM THE VIDEO",
+ "shortTitle": [
+  "FACT 4",
+  "FROM THE VIDEO"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1708/fire_power_demo_by_artillery.jpg",
+   "caption": "फ़ायर पावर डेमो",
+   "sub": "भारतीय आर्टिलरी",
+   "move": "in",
+   "narration": "और सिर्फ़ रेंज नहीं चाहिए थी। आठ अलग-अलग तरह के वॉरहेड चाहिए थे। रीलोड 5 मिनट में होना चाहिए था। और एक चीज़ चाहिए थी जो उस ज़माने में बहुत मुश्किल थी — दुश्मन की गोलाबारी का जवाब तुरंत देना।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1708/indian_army_aviation_op_demo.jpg",
+   "caption": "सेना का डेमो",
+   "sub": "2016",
+   "move": "left",
+   "narration": "ये पिनाका का पहला असली इस्तेमाल था। फ़रवरी 2000 में पहला पिनाका रेजिमेंट खड़ा हो गया। और मज़े की बात — डेवलपमेंट 1986 में शुरू हुआ था, यानी टेस्टिंग से लेकर जंग तक, 13 साल।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1708/drdo_bhavan_delhi.jpg",
+   "caption": "DRDO भवन",
+   "sub": "दिल्ली",
+   "move": "out",
+   "narration": "दूसरा इलाज — नेविगेशन। जून 2010 में Sagem ने Sigma 30 नाम का लेज़र-गायरो सिस्टम दिया। ये बताता है कि लॉन्चर ठीक किस कोण पर है, कितना झुका है। और फ़ायरिंग की तैयारी मिनटों में हो जाती है।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "LRGR 120",
+   "narration": "अब आते हैं उस सवाल पर जो आपने शुरू में सुना था। 120 किलोमीटर। इसके लिए DRDO ने बनाया LRGR 120 — लॉन्ग रेंज गाइडेड रॉकेट। और इसके नंबर पढ़िए।",
+   "shots": [],
+   "bg": "images/bharat-ep20261229r1708/u_s_and_indian_army_demonstr.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "60 KM की रेंज",
+   "narration": "और अगला टेस्ट? 8 जुलाई 2026 — इस बार 60 किलोमीटर पर। ये 'यूज़र डिफ़ाइंड मिनिमम रेंज' थी। मतलब रॉकेट को दूर मारना आता है, और पास भी। फिर दिसंबर 2026 में एक और टेस्ट हुआ, जिसमें रॉकेट ने सेना की सारी शर्तें पूरी कर लीं।",
+   "shots": [],
+   "bg": "images/bharat-ep20261229r1708/indian_army_aviation_op_demo.jpg"
+  }
+ ]
+}

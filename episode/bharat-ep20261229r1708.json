@@ -1,0 +1,1431 @@
+{
+ "title": "120 KM Door Tak: PINAKA Ka Nishana Kaise Satta Hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "एक साल्वो",
+   "items": [
+    {
+     "label": "समय",
+     "value": "44 सेकंड",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "रॉकेट",
+     "value": "72",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1999",
+   "narration": "44 सेकंड। बस इतना वक़्त लगता है एक पूरी पिनाका बैटरी को 72 रॉकेट दागने में — और एक वर्ग किलोमीटर का इलाका साफ़ हो जाता है। 1999 की करगिल जंग में इसी सिस्टम ने पहाड़ की चोटियों पर बैठे निशानों को उखाड़ दिया था। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi — और आज का सवाल ये है: ये रॉकेट 120 किलोमीटर दूर जाकर सही निशाना कैसे लगाता है?",
+   "shots": [
+    {
+     "cue": "करगिल",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "करगिल, 1999"
+    },
+    {
+     "cue": "120",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "120 KM का सवाल"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1708/drdo_bhawan2.jpg",
+   "caption": "DRDO मुख्यालय",
+   "sub": "नई दिल्ली",
+   "move": "right",
+   "date": "1999",
+   "narration": "नाम है पिनाका — यानी भगवान शिव का धनुष। और ये कोई बाहर से मंगाया हुआ सामान नहीं है। ये पूरा सिस्टम भारत में बना है, DRDO ने बनाया है, भारतीय सेना के लिए। लेकिन इसकी कहानी 1999 से 16 साल पहले शुरू हुई थी... और वजह थी एक बहुत बड़ी कमी।",
+   "shots": [
+    {
+     "cue": "शिव",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1708/indian_army_artillery_barrel.jpg",
+     "caption": "धनुष से रॉकेट तक",
+     "sub": "भारतीय सेना",
+     "move": "in"
+    },
+    {
+     "cue": "drdo",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1708/drdo_bhavan_delhi.jpg",
+     "caption": "DRDO भवन",
+     "sub": "दिल्ली",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BM-21 की जगह",
+   "date": "1999",
+   "narration": "1983 में भारतीय सेना ने एक साफ़ माँग रखी — ऐसा रॉकेट सिस्टम जो 45 किलोमीटर तक मारे, और जिसकी गोलाबारी में गलती की गुंजाइश बहुत कम हो। उस वक़्त सेना के पास सोवियत BM-21 था, और पिनाका को भारतीय यूनिट्स की जगह लेना था।",
+   "shots": [
+    {
+     "cue": "45",
+     "type": "info",
+     "kind": "bars",
+     "title": "रेंज",
+     "sub": "किलोमीटर",
+     "items": [
+      {
+       "label": "BM-21 ग्रैड",
+       "value": 40.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "पिनाका माँग",
+       "value": 45.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "वक़्त",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1708/indian_army_field_artillery.jpg",
+     "caption": "पुरानी आर्टिलरी",
+     "sub": "भारतीय सेना",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1708/fire_power_demo_by_artillery.jpg",
+   "caption": "फ़ायर पावर डेमो",
+   "sub": "भारतीय आर्टिलरी",
+   "move": "left",
+   "date": "1999",
+   "narration": "और सिर्फ़ रेंज नहीं चाहिए थी। आठ अलग-अलग तरह के वॉरहेड चाहिए थे। रीलोड 5 मिनट में होना चाहिए था। और एक चीज़ चाहिए थी जो उस ज़माने में बहुत मुश्किल थी — दुश्मन की गोलाबारी का जवाब तुरंत देना।",
+   "shots": [
+    {
+     "cue": "आठ",
+     "type": "info",
+     "kind": "compare",
+     "title": "शर्तें",
+     "items": [
+      {
+       "label": "वॉरहेड",
+       "value": "8 तरह",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "रीलोड",
+       "value": "5 मिनट",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "रीलोड",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "रीलोड 5 मिनट"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "45 KM का सफ़र",
+   "date": "1999",
+   "narration": "लेकिन एक रॉकेट को 45 किलोमीटर दूर भेजना आसान है। उसे वहाँ जाकर ठीक उसी जगह गिराना — ये कठिन है। और यहीं पर पिनाका की सबसे दिलचस्प टेक्नोलॉजी छिपी है। पहले देखिए ये चीज़ असल में दिखती कैसी है।",
+   "shots": [
+    {
+     "cue": "गिराना",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1708/indian_army_artillery_barrel.jpg",
+     "caption": "निशाना",
+     "sub": "Pinaka",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ट्रक से बैटरी तक",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1708/indian_army_field_artillery.jpg",
+   "caption": "ट्रक पर लॉन्चर",
+   "sub": "Pinaka",
+   "move": "out",
+   "date": "1999",
+   "narration": "पिनाका असल में एक ट्रक है — टात्रा ट्रक — जिसके पीछे रॉकेट का पॉड लगा है। एक लॉन्चर में 12 रॉकेट। छह लॉन्चर मिलकर एक बैटरी बनाते हैं। और ये छह अलग-अलग दिशाओं में भी फ़ायर कर सकते हैं।",
+   "shots": [
+    {
+     "cue": "छह",
+     "type": "info",
+     "kind": "bars",
+     "title": "एक बैटरी",
+     "sub": "Pinaka",
+     "items": [
+      {
+       "label": "लॉन्चर",
+       "value": 6.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "रॉकेट",
+       "value": 72.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "दिशाओं",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "छह दिशाएँ"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Pakistan"
+   ],
+   "highlight": [
+    "Pakistan"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "करगिल सेक्टर",
+   "date": "1999",
+   "narration": "अब 1999। करगिल जंग। पहाड़, ऊँचाई, और दुश्मन की पोज़िशन चोटियों पर — जहाँ नीचे से मारना लगभग नामुमकिन था। 121 रॉकेट रेजिमेंट ने दो लॉन्चर वहाँ तैनात किए। और नतीजा? चोटियों पर बैठे निशाने टूट गए।",
+   "shots": [
+    {
+     "cue": "चोटियों",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1708/fire_power_demo_by_artillery.jpg",
+     "caption": "चोटियों पर वार",
+     "sub": "1999",
+     "move": "out"
+    },
+    {
+     "cue": "121",
+     "type": "map",
+     "focus": [
+      "India",
+      "Pakistan"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "121 रॉकेट रेजिमेंट"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1708/indian_army_aviation_op_demo.jpg",
+   "caption": "सेना का डेमो",
+   "sub": "2016",
+   "move": "in",
+   "date": "1999",
+   "narration": "ये पिनाका का पहला असली इस्तेमाल था। फ़रवरी 2000 में पहला पिनाका रेजिमेंट खड़ा हो गया। और मज़े की बात — डेवलपमेंट 1986 में शुरू हुआ था, यानी टेस्टिंग से लेकर जंग तक, 13 साल।",
+   "shots": [
+    {
+     "cue": "2000",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "पहला रेजिमेंट"
+    },
+    {
+     "cue": "1986",
+     "type": "info",
+     "kind": "compare",
+     "title": "टेस्टिंग से जंग तक",
+     "items": [
+      {
+       "label": "डेवलपमेंट शुरू",
+       "value": "1986",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "पहला रेजिमेंट",
+       "value": "2000",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1708/swathi_weapon_location_radar.jpg",
+   "caption": "स्वाति रडार",
+   "sub": "आर्टिलरी की आँख",
+   "move": "right",
+   "date": "1999",
+   "narration": "लेकिन असली सवाल अभी बाकी है। छह लॉन्चर एक कमांड पोस्ट से जुड़े होते हैं। साथ में एक मौसम रडार — DIGICORA MET — जो हवा की स्पीड बताता है। क्योंकि हवा रॉकेट को धकेल देती है। और ये सिर्फ़ शुरुआत है।",
+   "shots": [
+    {
+     "cue": "मौसम",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DIGICORA MET"
+    },
+    {
+     "cue": "हवा",
+     "type": "info",
+     "kind": "compare",
+     "title": "रडार का काम",
+     "items": [
+      {
+       "label": "मौसम",
+       "value": "हवा की स्पीड",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "टारगेट",
+       "value": "लोकेशन",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Pakistan"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "पिनाका बैटरी नेटवर्क",
+   "date": "1999",
+   "narration": "सोचिए ज़रा। रॉकेट 45 किलोमीटर का सफ़र तय करता है, और टारगेट तक पहुँचने में उसे मिनटों लगते हैं। इस बीच हवा का एक झोंका उसे सैकड़ों मीटर दूर कर सकता है। तो फिर ये निशाना कैसे सधता है?",
+   "shots": [
+    {
+     "cue": "मिनटों",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1708/u_s_and_indian_army_demonstr.jpg",
+     "caption": "संयुक्त अभ्यास",
+     "sub": "भारत-अमेरिका",
+     "move": "right"
+    },
+    {
+     "cue": "मीटर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "हवा का असर"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "निशाना कैसे सधता है",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Israel"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "TCS की शुरुआत",
+   "date": "2010",
+   "narration": "पहला इलाज — Trajectory Correction System। DRDO ने इसे इज़राइल की IMI के साथ मिलकर पिनाका पर लगाया। काम? उड़ान के बीच रॉकेट का रास्ता सुधारना। और नतीजा ये हुआ कि गोलाबारी की गलती की दूरी बहुत कम हो गई।",
+   "shots": [
+    {
+     "cue": "इज़राइल",
+     "type": "map",
+     "focus": [
+      "India",
+      "Israel"
+     ],
+     "highlight": [
+      "Israel"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "IMI का साथ"
+    },
+    {
+     "cue": "रास्ता",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "उड़ान में सुधार"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1708/drdo_bhavan_delhi.jpg",
+   "caption": "DRDO भवन",
+   "sub": "दिल्ली",
+   "move": "in",
+   "date": "2010",
+   "narration": "दूसरा इलाज — नेविगेशन। जून 2010 में Sagem ने Sigma 30 नाम का लेज़र-गायरो सिस्टम दिया। ये बताता है कि लॉन्चर ठीक किस कोण पर है, कितना झुका है। और फ़ायरिंग की तैयारी मिनटों में हो जाती है।",
+   "shots": [
+    {
+     "cue": "sigma",
+     "type": "info",
+     "kind": "compare",
+     "title": "Sigma 30",
+     "items": [
+      {
+       "label": "काम",
+       "value": "कोण और झुकाव",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "फ़ायदा",
+       "value": "मिनटों में तैयारी",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "कोण",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "लेज़र-गायरो"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GPS + INS",
+   "date": "2010",
+   "narration": "तीसरा — और सबसे बड़ा — GPS और INS। रॉकेट को उसकी जगह पता होती है, और उसे पता होता है कि उसे कहाँ पहुँचना है। DRDO ने इसके लिए एक खास एंटीना भी बनाया — wraparound microstrip antenna।",
+   "shots": [
+    {
+     "cue": "gps",
+     "type": "info",
+     "kind": "compare",
+     "title": "रॉकेट की आँखें",
+     "items": [
+      {
+       "label": "INS",
+       "value": "कहाँ है",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "GPS",
+       "value": "कहाँ जाना है",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "एंटीना",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1708/drdo_bhawan2.jpg",
+     "caption": "DRDO का डिज़ाइन",
+     "sub": "नई दिल्ली",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "पिनाका की रेंज",
+   "sub": "किलोमीटर",
+   "items": [
+    {
+     "label": "Mk-I",
+     "value": 45.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "गाइडेड",
+     "value": 80.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "LRGR 120",
+     "value": 120.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2010",
+   "narration": "इसी सब का नतीजा है गाइडेड पिनाका। रेंज 75 से 80 किलोमीटर। और गलती की गुंजाइश — हर रेंज पर सिर्फ़ 60 से 80 मीटर। यानी 80 किलोमीटर दूर से एक ऐसा रॉकेट, जो गिरता है किसी फ़ुटबॉल मैदान जितनी जगह में।",
+   "shots": [
+    {
+     "cue": "60",
+     "type": "info",
+     "kind": "compare",
+     "title": "गलती की गुंजाइश",
+     "items": [
+      {
+       "label": "रेंज",
+       "value": "75-80 किमी",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "गलती",
+       "value": "60-80 मीटर",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "फ़ुटबॉल",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "80 KM दूर से"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261229r1708/indian_army_aviation_op_demo.jpg",
+   "caption": "फ़ील्ड टेस्ट",
+   "sub": "2024",
+   "move": "left",
+   "date": "2010",
+   "narration": "और ये सिर्फ़ कागज़ पर नहीं है। नवंबर 2024 में DRDO ने गाइडेड पिनाका के फ़ाइनल फ़्लाइट टेस्ट पूरे किए। दो लॉन्चर, और हर प्रोडक्शन एजेंसी से 12-12 रॉकेट। टेस्ट में रेंज, एक्यूरेसी, और एक साथ कई टारगेट पर फ़ायर करने की स्पीड — तीनों चेक हुए।",
+   "shots": [
+    {
+     "cue": "नवंबर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "फ़्लाइट टेस्ट, 2024"
+    },
+    {
+     "cue": "लॉन्चर",
+     "type": "info",
+     "kind": "compare",
+     "title": "टेस्ट",
+     "items": [
+      {
+       "label": "लॉन्चर",
+       "value": "2",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "रॉकेट",
+       "value": "12 + 12",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "120 किलोमीटर का रॉकेट",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "LRGR 120",
+   "date": "2025",
+   "narration": "अब आते हैं उस सवाल पर जो आपने शुरू में सुना था। 120 किलोमीटर। इसके लिए DRDO ने बनाया LRGR 120 — लॉन्ग रेंज गाइडेड रॉकेट। और इसके नंबर पढ़िए।",
+   "shots": [
+    {
+     "cue": "drdo",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1708/vijay_kumar_saraswat_kolkata.jpg",
+     "caption": "DRDO की टीम",
+     "sub": "वैज्ञानिक",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "LRGR 120 के नंबर",
+   "items": [
+    {
+     "label": "वज़न",
+     "value": "535 किग्रा",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "वॉरहेड",
+     "value": "110 किग्रा",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2025",
+   "narration": "लंबाई 4.8 मीटर। कैलिबर 300 मिलीमीटर। वज़न 535 किलोग्राम, जिसमें 110 किलोग्राम का वॉरहेड। और सबसे ज़रूरी बात — गलती की गुंजाइश हर रेंज पर 30 मीटर से भी कम।",
+   "shots": [
+    {
+     "cue": "300",
+     "type": "info",
+     "kind": "bars",
+     "title": "रॉकेट का आकार",
+     "sub": "मिमी / सेमी",
+     "items": [
+      {
+       "label": "कैलिबर (मिमी)",
+       "value": 300.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "लंबाई (सेमी)",
+       "value": 480.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "गलती",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "गलती 30 मीटर से कम"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "दो पॉड, आठ रॉकेट",
+   "date": "2025",
+   "narration": "एक लॉन्चर पर LRGR के दो पॉड लगते हैं, हर पॉड में चार रॉकेट। यानी आठ रॉकेट, और हर एक 120 किलोमीटर तक। और खास बात — ये रॉकेट उन्हीं लॉन्चरों से चलते हैं जो सेना के पास पहले से हैं।",
+   "shots": [
+    {
+     "cue": "आठ",
+     "type": "info",
+     "kind": "bars",
+     "title": "एक लॉन्चर पर",
+     "sub": "LRGR 120",
+     "items": [
+      {
+       "label": "पॉड",
+       "value": 2.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "रॉकेट",
+       "value": 8.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "लॉन्चरों",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1708/u_s_and_indian_army_demonstr.jpg",
+     "caption": "इन-सर्विस लॉन्चर",
+     "sub": "भारतीय सेना",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "29 नवंबर 2025",
+   "date": "2025",
+   "narration": "29 नवंबर 2025। पहला फ़्लाइट टेस्ट। रॉकेट ने 120 किलोमीटर की पूरी रेंज पर निशाना लगाया, और उड़ान के सारे मैनूवर भी किए। लॉन्च किया गया एक ऐसे लॉन्चर से, जो सेना में पहले से लगा हुआ है।",
+   "shots": [
+    {
+     "cue": "120",
+     "type": "info",
+     "kind": "compare",
+     "title": "पहला टेस्ट",
+     "items": [
+      {
+       "label": "रेंज",
+       "value": "120 किमी",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "नतीजा",
+       "value": "टेक्स्टबुक प्रिसिज़न",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "मैनूवर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "इन-फ़्लाइट मैनूवर"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "60 KM की रेंज",
+   "date": "2025",
+   "narration": "और अगला टेस्ट? 8 जुलाई 2026 — इस बार 60 किलोमीटर पर। ये 'यूज़र डिफ़ाइंड मिनिमम रेंज' थी। मतलब रॉकेट को दूर मारना आता है, और पास भी। फिर दिसंबर 2026 में एक और टेस्ट हुआ, जिसमें रॉकेट ने सेना की सारी शर्तें पूरी कर लीं।",
+   "shots": [
+    {
+     "cue": "जुलाई",
+     "type": "info",
+     "kind": "compare",
+     "title": "दो रेंज",
+     "items": [
+      {
+       "label": "मैक्सिमम",
+       "value": "120 किमी",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "मिनिमम",
+       "value": "60 किमी",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "दिसंबर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "दिसंबर 2026 टेस्ट"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "अगला पड़ाव 300 किलोमीटर",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "300 KM की तरफ़",
+   "date": "2026",
+   "narration": "और ये कहानी 120 पर रुकती नहीं। 2024 में DRDO ने दो नए वैरिएंट का ऐलान किया — एक 120 किलोमीटर, और दूसरा 200 किलोमीटर से ज़्यादा। बाद में ये रेंज 300 किलोमीटर बताई गई। नाम — ELRGR।",
+   "shots": [
+    {
+     "cue": "2024",
+     "type": "info",
+     "kind": "bars",
+     "title": "पिनाका की रेंज",
+     "sub": "किलोमीटर",
+     "items": [
+      {
+       "label": "Mk-I",
+       "value": 45.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "गाइडेड",
+       "value": 80.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "LRGR 120",
+       "value": 120.0,
+       "color": "#2b8a57"
+      },
+      {
+       "label": "ELRGR",
+       "value": 300.0,
+       "color": "#2457a6"
+      }
+     ]
+    },
+    {
+     "cue": "elrgr",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1708/vijay_kumar_saraswat_kolkata.jpg",
+     "caption": "नई पीढ़ी",
+     "sub": "DRDO",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "दिल्ली से जयपुर",
+   "date": "2026",
+   "narration": "यानी एक ऐसा रॉकेट जो दिल्ली से जयपुर तक की दूरी पर भी निशाना लगा सके। और इससे भी आगे — फ़रवरी 2026 की रिपोर्ट के मुताबिक़ DRDO 450 किलोमीटर वाला वर्ज़न भी देख रहा है।",
+   "shots": [
+    {
+     "cue": "450",
+     "type": "info",
+     "kind": "compare",
+     "title": "अगला कदम",
+     "items": [
+      {
+       "label": "ELRGR",
+       "value": "300 किमी",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "रिपोर्ट",
+       "value": "450 किमी",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "रैमजेट, IIT मद्रास",
+   "date": "2026",
+   "narration": "लेकिन रेंज बढ़ाने का एक और तरीका है — रैमजेट। IIT मद्रास के रिसर्चर्स, जिनकी अगुवाई सेना के पूर्व DG आर्टिलरी लेफ़्टिनेंट जनरल पी.आर. शंकर कर रहे हैं, पिनाका में रैमजेट प्रोपल्शन लगाने पर काम कर रहे हैं। अनुमान है कि इससे 210-214 मिलीमीटर रॉकेट की रेंज 225 से 250 किलोमीटर हो जाएगी।",
+   "shots": [
+    {
+     "cue": "रैमजेट",
+     "type": "info",
+     "kind": "compare",
+     "title": "रैमजेट का वादा",
+     "items": [
+      {
+       "label": "अभी",
+       "value": "120 किमी",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "रैमजेट के बाद",
+       "value": "250 किमी",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "225",
+     "type": "info",
+     "kind": "bars",
+     "title": "रैमजेट रेंज",
+     "sub": "किलोमीटर",
+     "items": [
+      {
+       "label": "BM-21 अग्निबाण",
+       "value": 80.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "LRGR 120",
+       "value": 250.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "नेवी और एयर फ़ोर्स",
+   "date": "2026",
+   "narration": "और पिनाका अब सिर्फ़ ज़मीन तक सीमित नहीं। नेवी के लिए 75 किलोमीटर वाला वर्ज़न बन रहा है, जिसमें पानी के नीचे के इस्तेमाल भी शामिल हैं। एयर फ़ोर्स इसे मिराज-2000, तेजस और सुखोई-30MKI से चलाने की सोच रही है।",
+   "shots": [
+    {
+     "cue": "75",
+     "type": "info",
+     "kind": "bars",
+     "title": "वैरिएंट",
+     "sub": "रेंज, किमी",
+     "items": [
+      {
+       "label": "नेवी",
+       "value": 75.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "गाइडेड",
+       "value": 80.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "LRGR",
+       "value": 120.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "मिराज",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "तेजस और सुखोई"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Armenia"
+   ],
+   "highlight": [
+    "Armenia"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "आर्मेनिया को निर्यात",
+   "date": "2026",
+   "narration": "और सबसे मज़ेदार बात? ये हथियार अब निर्यात भी हो रहा है। 18 जनवरी 2026 को रक्षा मंत्री राजनाथ सिंह ने गाइडेड पिनाका का पहला बैच आर्मेनिया भेजने के लिए रवाना किया — नागपुर की Solar Defence की फ़ैक्टरी से।",
+   "shots": [
+    {
+     "cue": "जनवरी",
+     "type": "info",
+     "kind": "compare",
+     "title": "पहला एक्सपोर्ट",
+     "items": [
+      {
+       "label": "तारीख़",
+       "value": "18 जनवरी 2026",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "जगह",
+       "value": "नागपुर",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "नागपुर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "नागपुर फ़ैक्टरी"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "क्यों है ये ख़तरनाक",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "तीन हिस्से",
+   "date": "2026",
+   "narration": "अब वो सवाल जो हमने शुरू में पूछा था। 120 किलोमीटर दूर, सही निशाना कैसे? जवाब तीन हिस्सों में है। पहला — रॉकेट को पता है वो कहाँ है, INS और GPS से। दूसरा — उसे पता है उसे कहाँ जाना है। तीसरा — उड़ान के बीच उसका रास्ता सुधारा जाता है।",
+   "shots": [
+    {
+     "cue": "ins",
+     "type": "info",
+     "kind": "compare",
+     "title": "जवाब के तीन हिस्से",
+     "items": [
+      {
+       "label": "पहला",
+       "value": "INS + GPS",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "दूसरा",
+       "value": "टारगेट डेटा",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "रास्ता",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "उड़ान में सुधार"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "शूट एंड स्कूट",
+   "date": "2026",
+   "narration": "और चौथा हिस्सा — जो सबसे ज़रूरी है। लॉन्चर खुद को तुरंत स्थिर करता है, कोण सेट करता है, और फ़ायर करके वहाँ से हट जाता है। इसे कहते हैं shoot and scoot। जवाबी फ़ायर आने से पहले पिनाका गायब हो चुका होता है।",
+   "shots": [
+    {
+     "cue": "स्थिर",
+     "type": "info",
+     "kind": "compare",
+     "title": "शूट एंड स्कूट",
+     "items": [
+      {
+       "label": "काम",
+       "value": "फ़ायर और भागो",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "फ़ायदा",
+       "value": "जवाबी फ़ायर से बचो",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "जवाबी",
+     "type": "image",
+     "src": "images/bharat-ep20261229r1708/swathi_weapon_location_radar.jpg",
+     "caption": "जवाबी फ़ायर",
+     "sub": "रडार की नज़र",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "क़ीमत",
+   "items": [
+    {
+     "label": "पिनाका",
+     "value": "₹2.3 करोड़",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "M270",
+     "value": "₹19.5 करोड़",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2026",
+   "narration": "और ये सब इतना सस्ता भी है। एक पिनाका सिस्टम की क़ीमत करीब 2.3 करोड़ रुपये। अमेरिकी M270 की क़ीमत करीब 19.5 करोड़ रुपये। यानी एक की क़ीमत में लगभग आठ।",
+   "shots": [
+    {
+     "cue": "आठ",
+     "type": "info",
+     "kind": "bars",
+     "title": "क़ीमत की तुलना",
+     "sub": "करोड़ रुपये",
+     "items": [
+      {
+       "label": "पिनाका",
+       "value": 2.3,
+       "color": "#d4a843"
+      },
+      {
+       "label": "M270",
+       "value": 19.5,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "प्रोडक्शन",
+   "sub": "रॉकेट प्रति साल",
+   "items": [
+    {
+     "label": "2013 से पहले",
+     "value": 1000.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "2014 के बाद",
+     "value": 5000.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2026",
+   "narration": "इसीलिए प्रोडक्शन भी तेज़ी से बढ़ा। 2013 में सरकार ने 1,388 करोड़ रुपये मंज़ूर किए, और सालाना क्षमता 1,000 रॉकेट से 5,000 रॉकेट कर दी गई। 2025 में 10,147 करोड़ रुपये के दो बड़े ऑर्डर साइन हुए — अलग-अलग वैरिएंट के लिए।",
+   "shots": [
+    {
+     "cue": "1,388",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "प्रोडक्शन बूस्ट"
+    },
+    {
+     "cue": "10,147",
+     "type": "info",
+     "kind": "compare",
+     "title": "2025 के ऑर्डर",
+     "items": [
+      {
+       "label": "ADM Type 1",
+       "value": "₹4,500 करोड़",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "HEPF Mk-1 (E)",
+       "value": "₹5,700 करोड़",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "पिनाका की यात्रा",
+   "date": "2026",
+   "narration": "तो पिनाका की कहानी सिर्फ़ एक रॉकेट की नहीं है। ये एक ऐसा सिस्टम है जो 1983 की एक माँग से शुरू हुआ, करगिल में परखा गया, और आज 120 किलोमीटर से 300 किलोमीटर की तरफ़ बढ़ रहा है। आपको क्या लगता है — अगले 10 साल में पिनाका की रेंज कहाँ तक जाएगी? कमेंट में बताइए। मैं हूँ मीरा, ये था Polo Hindi — रोज़ एक नई कहानी के लिए सब्सक्राइब कीजिए, और मिलते हैं अगले वीडियो में।",
+   "shots": [
+    {
+     "cue": "1983",
+     "type": "info",
+     "kind": "bars",
+     "title": "रेंज की यात्रा",
+     "sub": "किलोमीटर",
+     "items": [
+      {
+       "label": "1983 की माँग",
+       "value": 45.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "गाइडेड",
+       "value": 80.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "LRGR 120",
+       "value": 120.0,
+       "color": "#2b8a57"
+      },
+      {
+       "label": "ELRGR",
+       "value": 300.0,
+       "color": "#2457a6"
+      }
+     ]
+    },
+    {
+     "cue": "कमेंट",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "अगला पड़ाव?"
+    }
+   ]
+  }
+ ]
+}

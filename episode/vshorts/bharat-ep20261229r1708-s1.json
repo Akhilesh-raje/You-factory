@@ -1,0 +1,69 @@
+{
+ "title": "FACT 1 / FROM THE VIDEO",
+ "shortTitle": [
+  "FACT 1",
+  "FROM THE VIDEO"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "narration": "44 सेकंड। बस इतना वक़्त लगता है एक पूरी पिनाका बैटरी को 72 रॉकेट दागने में — और एक वर्ग किलोमीटर का इलाका साफ़ हो जाता है। 1999 की करगिल जंग में इसी सिस्टम ने पहाड़ की चोटियों पर बैठे निशानों को उखाड़ दिया था। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi — और आज का सवाल ये है: ये रॉकेट 120 किलोमीटर दूर जाकर सही निशाना कैसे लगाता है?",
+   "shots": [],
+   "src": "images/bharat-ep20261229r1708/u_s_and_indian_army_demonstr.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "45 KM का सफ़र",
+   "narration": "लेकिन एक रॉकेट को 45 किलोमीटर दूर भेजना आसान है। उसे वहाँ जाकर ठीक उसी जगह गिराना — ये कठिन है। और यहीं पर पिनाका की सबसे दिलचस्प टेक्नोलॉजी छिपी है। पहले देखिए ये चीज़ असल में दिखती कैसी है।",
+   "shots": [],
+   "bg": "images/bharat-ep20261229r1708/indian_army_aviation_op_demo.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1708/swathi_weapon_location_radar.jpg",
+   "caption": "स्वाति रडार",
+   "sub": "आर्टिलरी की आँख",
+   "move": "out",
+   "narration": "लेकिन असली सवाल अभी बाकी है। छह लॉन्चर एक कमांड पोस्ट से जुड़े होते हैं। साथ में एक मौसम रडार — DIGICORA MET — जो हवा की स्पीड बताता है। क्योंकि हवा रॉकेट को धकेल देती है। और ये सिर्फ़ शुरुआत है।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "GPS + INS",
+   "narration": "तीसरा — और सबसे बड़ा — GPS और INS। रॉकेट को उसकी जगह पता होती है, और उसे पता होता है कि उसे कहाँ पहुँचना है। DRDO ने इसके लिए एक खास एंटीना भी बनाया — wraparound microstrip antenna।",
+   "shots": [],
+   "bg": "images/bharat-ep20261229r1708/fire_power_demo_by_artillery.jpg"
+  },
+  {
+   "type": "photo",
+   "narration": "लंबाई 4.8 मीटर। कैलिबर 300 मिलीमीटर। वज़न 535 किलोग्राम, जिसमें 110 किलोग्राम का वॉरहेड। और सबसे ज़रूरी बात — गलती की गुंजाइश हर रेंज पर 30 मीटर से भी कम।",
+   "shots": [],
+   "src": "images/bharat-ep20261229r1708/indian_army_field_artillery.jpg"
+  }
+ ]
+}

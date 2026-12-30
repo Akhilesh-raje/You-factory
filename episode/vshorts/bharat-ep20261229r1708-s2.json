@@ -1,0 +1,74 @@
+{
+ "title": "FACT 2 / FROM THE VIDEO",
+ "shortTitle": [
+  "FACT 2",
+  "FROM THE VIDEO"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1708/drdo_bhawan2.jpg",
+   "caption": "DRDO मुख्यालय",
+   "sub": "नई दिल्ली",
+   "move": "in",
+   "narration": "नाम है पिनाका — यानी भगवान शिव का धनुष। और ये कोई बाहर से मंगाया हुआ सामान नहीं है। ये पूरा सिस्टम भारत में बना है, DRDO ने बनाया है, भारतीय सेना के लिए। लेकिन इसकी कहानी 1999 से 16 साल पहले शुरू हुई थी... और वजह थी एक बहुत बड़ी कमी।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261229r1708/indian_army_field_artillery.jpg",
+   "caption": "ट्रक पर लॉन्चर",
+   "sub": "Pinaka",
+   "move": "left",
+   "narration": "पिनाका असल में एक ट्रक है — टात्रा ट्रक — जिसके पीछे रॉकेट का पॉड लगा है। एक लॉन्चर में 12 रॉकेट। छह लॉन्चर मिलकर एक बैटरी बनाते हैं। और ये छह अलग-अलग दिशाओं में भी फ़ायर कर सकते हैं।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Pakistan"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "पिनाका बैटरी नेटवर्क",
+   "narration": "सोचिए ज़रा। रॉकेट 45 किलोमीटर का सफ़र तय करता है, और टारगेट तक पहुँचने में उसे मिनटों लगते हैं। इस बीच हवा का एक झोंका उसे सैकड़ों मीटर दूर कर सकता है। तो फिर ये निशाना कैसे सधता है?",
+   "shots": [],
+   "bg": "images/bharat-ep20261229r1708/u_s_and_indian_army_demonstr.jpg"
+  },
+  {
+   "type": "photo",
+   "narration": "इसी सब का नतीजा है गाइडेड पिनाका। रेंज 75 से 80 किलोमीटर। और गलती की गुंजाइश — हर रेंज पर सिर्फ़ 60 से 80 मीटर। यानी 80 किलोमीटर दूर से एक ऐसा रॉकेट, जो गिरता है किसी फ़ुटबॉल मैदान जितनी जगह में।",
+   "shots": [],
+   "src": "images/bharat-ep20261229r1708/indian_army_aviation_op_demo.jpg"
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "दो पॉड, आठ रॉकेट",
+   "narration": "एक लॉन्चर पर LRGR के दो पॉड लगते हैं, हर पॉड में चार रॉकेट। यानी आठ रॉकेट, और हर एक 120 किलोमीटर तक। और खास बात — ये रॉकेट उन्हीं लॉन्चरों से चलते हैं जो सेना के पास पहले से हैं।",
+   "shots": [],
+   "bg": "images/bharat-ep20261229r1708/fire_power_demo_by_artillery.jpg"
+  }
+ ]
+}
