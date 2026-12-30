@@ -1,0 +1,866 @@
+{
+ "title": "Maharashtra Ne Ek DARPOK Gilehri Ko State Animal Kyun Banaya?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/malabar_giant_squirrel_by_n.jpg",
+   "caption": "शेखरू",
+   "sub": "Ratufa indica",
+   "move": "in",
+   "date": "आज",
+   "narration": "एक गिलहरी... जिसका वज़न 3 किलो तक जाता है। यानी एक छोटे कुत्ते जितनी भारी। और जब सामने तेंदुआ आ जाए... तो ये भागती नहीं। ये पेड़ के तने से बिल्कुल चिपक जाती है, एकदम स्थिर... जैसे पेड़ का ही कोई हिस्सा हो। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi। अब सोचिए — महाराष्ट्र ने अपना राज्य-पशु चुनने के लिए ऐसा जीव क्यों चुना?",
+   "shots": [
+    {
+     "cue": "तेंदुआ",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/indian_giant_squirrel_by_tis.jpg",
+     "caption": "जंगल में शेखरू",
+     "sub": "ओडिशा",
+     "move": "left"
+    },
+    {
+     "cue": "चिपक",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/ratufa_indica_maxima.jpg",
+     "caption": "चुपचाप, स्थिर",
+     "sub": "भारत",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "महाराष्ट्र",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "महाराष्ट्र"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/ratufa_indica_and_jack_fruit.jpg",
+   "caption": "शेखरू, फल के साथ",
+   "sub": "नागरहोल, 2012",
+   "move": "in",
+   "date": "आज",
+   "narration": "इसका नाम है शेखरू। मराठी में इसे शेखरू ही कहते हैं। अंग्रेज़ी में Indian giant squirrel, या Malabar giant squirrel। साइंस की भाषा में — Ratufa indica। पर ये नाम आपको धोखा दे सकते हैं। क्योंकि ये कोई एक जानवर नहीं... इसके अंदर चार अलग-अलग रूप छिपे हैं। और उनमें से एक... शायद अब इस दुनिया में बचा ही नहीं है!",
+   "shots": [
+    {
+     "cue": "ratufa",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/map_of_taprobana_1574.jpg",
+     "caption": "पुराना नक्शा",
+     "sub": "1574",
+     "move": "left",
+     "old": true
+    },
+    {
+     "cue": "चार",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "चार रूप"
+    },
+    {
+     "cue": "दुनिया",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/indian_giant_squirrel_in_kul.jpg",
+     "caption": "ओडिशा में",
+     "sub": "2025",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SIRF BHARAT MEIN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "सिर्फ़ भारत में",
+   "date": "आज",
+   "narration": "ये गिलहरी सिर्फ़ भारत में मिलती है। कहीं और नहीं। न अफ़्रीका में, न दक्षिण अमेरिका में। पश्चिमी घाट, पूर्वी घाट, और सतपुड़ा रेंज... यानी मध्य प्रदेश तक, लगभग 22° N उत्तर अक्षांश तक। और इसकी ऊँचाई? 180 मीटर से 2,300 मीटर तक। यानी समुद्र तल से ऊपर, पहाड़ों की ऊपरी मंज़िल तक।",
+   "shots": [
+    {
+     "cue": "पश्चिमी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "पश्चिमी घाट"
+    },
+    {
+     "cue": "उत्तर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "सतपुड़ा रेंज"
+    },
+    {
+     "cue": "2,300",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/india_relief_location_map.jpg",
+     "caption": "ऊँचाई का दायरा",
+     "sub": "180–2,300 m",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/group_of_animals_group_of_an.jpg",
+   "caption": "पुराना पन्ना",
+   "sub": "Cosmographia",
+   "move": "in",
+   "old": true,
+   "date": "आज",
+   "narration": "पर इसके साथ एक बड़ी दिक्कत है। ये गिलहरी ज़रा सा भी पर्यावरण का बदलाव सहन नहीं कर पाती। जंगल कटे, पेड़ छँटे... तो ये वहाँ से हमेशा के लिए गायब हो जाती है। इसलिए इसका इलाक़ा टुकड़ों में बँटा है — नक्शे पर बिखरे द्वीपों जैसा। और इसकी एक शर्त है... बहुत ऊँचे पेड़। औसतन 11 मीटर ऊँचे, ताकि शिकारी नीचे ही रह जाए।",
+   "shots": [
+    {
+     "cue": "टुकड़ों",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "टूटता इलाक़ा"
+    },
+    {
+     "cue": "11",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/monsoon_maharashtra_india_ra.jpg",
+     "caption": "मानसून, भीमाशंकर",
+     "sub": "महाराष्ट्र",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "हरा-भरा जंगल",
+   "date": "आज",
+   "narration": "और ये किस तरह के जंगल में रहना पसंद करती है? पतझड़ी जंगल, semi-deciduous जंगल — ख़ासकर नदी-नालों के पास घनी उगी हरियाली — और नम evergreen जंगल। यानी घना, हरा और ऊँचा इलाक़ा। खुला सूखा मैदान इसका घर नहीं हो सकता। और यही इसकी सबसे बड़ी कमज़ोरी बन जाती है।",
+   "shots": [
+    {
+     "cue": "evergreen",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "नम जंगल"
+    },
+    {
+     "cue": "कमज़ोरी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "छोटा घर"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "RANGON KA KHEL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/sciurus_indicus_malabaricus.jpg",
+   "caption": "रंगों की प्लेट",
+   "sub": "उपजातियाँ",
+   "move": "out",
+   "fit": "contain",
+   "old": true,
+   "date": "आज",
+   "narration": "इसके शरीर का रंग... सचमुच हैरान करने वाला है। एक ही जानवर में सफ़ेद, क्रीम, भूरा, रस्ट, मैरून और काला रंग — सब एक साथ मिल सकता है। पेट और अगले पैर आमतौर पर क्रीम रंग के होते हैं, और दोनों कानों के बीच एक distinctive सफ़ेद टिक्की होती है। ये रंग किसी पुरानी पेंटिंग जैसे लगते हैं।",
+   "shots": [
+    {
+     "cue": "टिक्की",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/malabar_giant_squirrel_by_n.jpg",
+     "caption": "सफ़ेद टिक्की",
+     "sub": "कानों के बीच",
+     "move": "right"
+    },
+    {
+     "cue": "पेंटिंग",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "रंगों का नक्शा"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "उपजातियाँ",
+   "date": "आज",
+   "narration": "दस उपजातियाँ कभी इतिहास में गिनी गई थीं... पर आज वैज्ञानिक सिर्फ़ चार को मान्यता देते हैं। मुंबई से कर्नाटक तक — शरीर गहरा लाल-मैरून और पूँछ की नोक सफ़ेद। सतपुड़ा और पूर्वी घाट में — कंधों पर काला रंग, और पूँछ भी पूरी काली। दक्षिणी घाट में — लगभग पूरी काली पूँछ। और दक्षिणी गुजरात में एक अलग ही रूप था... बिल्कुल क्रीम-बफ़ रंग और सफ़ेद पूँछ वाला।",
+   "shots": [
+    {
+     "cue": "सतपुड़ा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/ratufa_indica_bhadra_2006.jpg",
+     "caption": "भद्रा रिज़र्व",
+     "sub": "कर्नाटक",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "दक्षिणी",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/indian_giant_squirrel_by_tis.jpg",
+     "caption": "काला रूप",
+     "sub": "ओडिशा",
+     "move": "in"
+    },
+    {
+     "cue": "बिल्कुल",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/sciurus_indicus_malabaricus.jpg",
+     "caption": "क्रीम-बफ़ रूप",
+     "sub": "दक्षिणी गुजरात",
+     "move": "left",
+     "fit": "contain",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PED PAR HI ZINDAGI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/ratufa_indica_bhadra_2006.jpg",
+   "caption": "ऊपरी छतरी",
+   "sub": "भद्रा रिज़र्व",
+   "move": "out",
+   "fit": "contain",
+   "date": "आज",
+   "narration": "उस गुजरात वाले रूप का नाम था — dealbata। पर हाल के दशकों के सर्वे में वो कहीं नहीं मिला। हो सकता है... अब वो इस दुनिया में बचा ही न हो। वैसे ये दुनिया की सबसे बड़ी गिलहरियों में से एक है। शरीर 25 से 50 सेंटीमीटर लंबा, और पूँछ उतनी ही या उससे भी लंबी। औसत वज़न करीब 1.7 से 1.8 किलो तक.",
+   "shots": [
+    {
+     "cue": "दुनिया",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/indian_giant_squirrel_in_kul.jpg",
+     "caption": "6 मीटर की छलाँग",
+     "sub": "ओडिशा",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "सेंटीमीटर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "दिन का हिसाब"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/indian_scops_owl_at_tipeshwa.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "आज",
+   "narration": "ये ज़मीन पर लगभग कभी उतरती ही नहीं। इसकी पूरी ज़िंदगी पेड़ों की सबसे ऊपरी छतरी यानी upper canopy पर कटती है। एक पेड़ से दूसरे पेड़ पर जाने के लिए... ये सीधे 6 मीटर तक की लंबी छलाँग लगा देती है! बिना ज़मीन को छुए। सुबह और शाम के वक्त यह सबसे ज़्यादा active रहती है, और दोपहर में आराम करती है।",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "PEDON KE BEECH GHAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/india_relief_location_map.jpg",
+   "caption": "पेड़ों पर घोंसले",
+   "move": "out",
+   "fit": "contain",
+   "sub": "भद्रा रिज़र्व",
+   "date": "आज",
+   "narration": "इनका घर भी कम दिलचस्प नहीं है। ये हमेशा पतली शाखाओं पर बड़े-बड़े गोल घोंसले बनाती हैं — टहनियों और पत्तों को आपस में बुनकर। इतने ऊँचे और कमज़ोर छोर पर, जहाँ तेंदुआ या उल्लू जैसी बलाएँ पहुँच ही न सकें। और एक गिलहरी अपने छोटे से इलाके में कई घोंसले बनाती है। कुछ सिर्फ सोने के लिए, और एक खास घोंसला — अपने बच्चों के लिए।",
+   "shots": [
+    {
+     "cue": "शाखाओं",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ऊँचे घोंसले"
+    },
+    {
+     "cue": "तेंदुआ",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/indian_scops_owl_at_tipeshwa.jpg",
+     "caption": "उल्लू और शिकारी",
+     "sub": "टिपेश्वर",
+     "move": "in"
+    },
+    {
+     "cue": "सिर्फ",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/ratufa_indica_and_jack_fruit.jpg",
+     "caption": "सुरक्षित कोने",
+     "move": "out",
+     "sub": "पश्चिमी घाट"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/ratufa_indica_maxima.jpg",
+   "caption": "फल और बीज",
+   "move": "out",
+   "fit": "contain",
+   "sub": "नागरहोल",
+   "date": "आज",
+   "narration": "ये सिर्फ खुद को शिकारियों से नहीं बचातीं, बल्कि पूरे जंगल को ज़िंदा रखने का काम करती हैं। इनका मुख्य खाना क्या है? फल, फूल, नट्स और पेड़ों की छाल। कभी-कभी ये कीड़े या पक्षियों के अंडे भी खा लेती हैं। और जब ये फल खाकर बीज इधर-उधर गिराती हैं, तो नया जंगल उगता है। ये गिलहरियां असल में जंगल की असली मालकिन हैं — सीड डिस्पर्सल की मास्टर।",
+   "shots": [
+    {
+     "cue": "फूल",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "जंगल का भोजन"
+    },
+    {
+     "cue": "इधरउधर",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/group_of_animals_group_of_an.jpg",
+     "caption": "बीज बिखेरना",
+     "move": "out",
+     "sub": "ओडिशा"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/map_of_taprobana_1574.jpg",
+   "caption": "अकेली ज़िंदगी",
+   "move": "out",
+   "sub": "उपजातियाँ",
+   "date": "आज",
+   "narration": "अकेले रहना इनकी बुनियादी आदत है। ये या तो अकेली घूमती हैं या फिर जोड़े में। सिर्फ ब्रीडिंग के मौसम में ही ये एक-दूसरे के पास आती हैं। और इनके बच्चे? मलयन गिलहरी के डेटा के मुताबिक, जन्म के समय बच्चे बहुत नाज़ुक होते हैं — वजन सिर्फ 74.5 ग्राम और लंबाई 27.3 सेंटीमीटर। सोचिए, इतनी बड़ी माँ का बच्चा कितना छोटा होता होगा।",
+   "shots": [
+    {
+     "cue": "जोड़े",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "एकांत जीवन"
+    },
+    {
+     "cue": "नाज़ुक",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/monsoon_maharashtra_india_ra.jpg",
+     "caption": "छोटा बच्चा",
+     "move": "out",
+     "sub": "दक्षिणी घाट"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BHIMASHANKAR KA RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "भीमाशंकर सैंक्चुअरी",
+   "date": "आज",
+   "narration": "तो आख़िर महाराष्ट्र ने इसी नाज़ुक गिलहरी को अपना राज्य-पशु क्यों चुना? चलिए चलते हैं पुणे जिले के भीमाशंकर वाइल्डलाइफ सैंक्चुअरी में। इस अभ्यारण्य को बनाया ही इसलिए गया था — ताकि इस खास शेखरू की रक्षा की जा सके। यह कुल 131 वर्ग किलोमीटर में फैला है, पश्चिमी घाट के प्राचीन सह्याद्री रेंजेस के बीच।",
+   "shots": [
+    {
+     "cue": "पुणे",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/india_relief_location_map.jpg",
+     "caption": "भीमाशंकर जंगल",
+     "move": "left",
+     "fit": "contain",
+     "sub": "महाराष्ट्र"
+    },
+    {
+     "cue": "131",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "131 वर्ग किमी"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/sciurus_indicus_malabaricus.jpg",
+   "caption": "संरक्षित क्षेत्र",
+   "move": "left",
+   "fit": "contain",
+   "sub": "1985",
+   "date": "आज",
+   "narration": "साल 1985 में इसे वाइल्डलाइफ प्रोटेक्शन एक्ट के तहत आधिकारिक रूप से नोटिफाई किया गया था। इस पूरे इलाके में नौ आदिवासी गाँव बसे हुए हैं। सबसे बड़ी बात यह है कि यहाँ के जंगलों को पवित्र उपवनों — यानी sacred groves — के रूप में पीढ़ी-दर-पीढ़ी सहेज कर रखा गया है। ये उपवन असल में जीन पूल का काम करते हैं, जहाँ से जीवन आगे बढ़ता है।",
+   "shots": [
+    {
+     "cue": "गाँव",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "आदिवासी गाँव"
+    },
+    {
+     "cue": "उपवनों",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/ratufa_indica_and_jack_fruit.jpg",
+     "caption": "पवित्र उपवन",
+     "move": "left",
+     "sub": "महाराष्ट्र"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/ratufa_indica_bhadra_2006.jpg",
+   "caption": "प्राचीन जंगल",
+   "move": "left",
+   "fit": "contain",
+   "sub": "आहुपे",
+   "date": "आज",
+   "narration": "यहाँ आहुपे नाम के एक आदिवासी गाँव में — महादेव कोली जनजाति के इलाके में — 1984 में एक बहुत अनोखी खोज हुई थी। एक ऐसी बेल मिली जिसका नाम है खोंभल — Xantolis tomentosa। जब वैज्ञानिक जाँच हुई, तो पता चला कि वह अकेली बेल 800 से 1,000 साल पुरानी है! सोचिए, एक हज़ार साल पुरानी ज़िंदा बेल... आज भी उसी जंगल में सांस ले रही है।",
+   "shots": [
+    {
+     "cue": "खोंभल",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "आहुपे गाँव"
+    },
+    {
+     "cue": "पुरानी",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/malabar_giant_squirrel_by_n.jpg",
+     "caption": "1000 साल पुरानी",
+     "move": "left",
+     "sub": "जीन पूल"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/ratufa_indica_maxima.jpg",
+   "caption": "मानसून का जादू",
+   "move": "left",
+   "fit": "contain",
+   "sub": "भीमाशंकर",
+   "date": "आज",
+   "narration": "शायद यही वजह है कि महाराष्ट्र ने इस गिलहरी को चुना। यह सिर्फ एक जानवर नहीं है — यह उस प्राचीन, घने, बारिश से भीगे पश्चिमी घाट की आत्मा है जो हज़ारों सालों से बिना ज़मीन छोड़े पेड़ों पर जी रही है। मानसून के मौसम में यहाँ पेड़ों पर चमकने वाले mosses और bioluminescent फ़ंगी भी दिखाई देते हैं। क्या आपने कभी इस जादुई गिलहरी को देखा है? नीचे कमेंट में बताइए।",
+   "shots": [
+    {
+     "cue": "आत्मा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/indian_giant_squirrel_in_kul.jpg",
+     "caption": "शेखरू, राज्य-पशु",
+     "move": "left",
+     "fit": "contain",
+     "sub": "महाराष्ट्र"
+    },
+    {
+     "cue": "कमेंट",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "JUNGLE KE PADOSI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/group_of_animals_group_of_an.jpg",
+   "caption": "जंगल के जीव",
+   "move": "left",
+   "sub": "भीमाशंकर",
+   "date": "आज",
+   "narration": "भीमाशंकर के इन घने जंगलों में सिर्फ शेखरू अकेली नहीं रहती। इसके पड़ोसी भी काफ़ी ताक़तवर हैं। इस अभ्यारण्य में खतरनाक तेंदुए और सुनहरे सियार यानी golden jackal भी खुलकर घूमते हैं। इसके अलावा सांभर, बार्किंग डीयर, जंगली सुअर और भारतीय पंगोलिन जैसे जीव भी इसी जंगल में अपना आशियाना बनाते हैं।",
+   "shots": [
+    {
+     "cue": "तेंदुए",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/map_of_taprobana_1574.jpg",
+     "caption": "शिकारी और जीव",
+     "move": "left",
+     "sub": "टिपेश्वर"
+    },
+    {
+     "cue": "पंगोलिन",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "वन्य जीव"
+    },
+    {
+     "cue": "अपना",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/indian_giant_squirrel_by_tis.jpg",
+     "caption": "सुरक्षित जंगल",
+     "move": "left",
+     "sub": "महाराष्ट्र"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/monsoon_maharashtra_india_ra.jpg",
+   "caption": "माउस डीयर",
+   "move": "left",
+   "sub": "दुर्लभ जीव",
+   "date": "आज",
+   "narration": "और ज़मीन पर दौड़ने वाले सामान्य जीवों से अलग, यहाँ एक बेहद दुर्लभ जीव भी पाया जाता है — माउस डीयर यानी चूसिंका। यह दुनिया के सबसे छोटे खुर वाले जीवों में से एक है। झाड़ियों के बीच छिपकर रहने वाला यह छोटा सा जीव भीमाशंकर की जैव विविधता को और भी ज़्यादा समृद्ध बनाता है।",
+   "shots": [
+    {
+     "cue": "माउस",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "सबसे छोटा"
+    },
+    {
+     "cue": "झाड़ियों",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/indian_scops_owl_at_tipeshwa.jpg",
+     "caption": "घनी झाड़ियाँ",
+     "move": "left",
+     "sub": "भद्रा"
+    },
+    {
+     "cue": "विविधता",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/india_relief_location_map.jpg",
+     "caption": "प्राकृतिक संतुलन",
+     "move": "right",
+     "fit": "contain",
+     "sub": "पश्चिमी घाट"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/sciurus_indicus_malabaricus.jpg",
+   "caption": "मानसून का बदलाव",
+   "move": "right",
+   "fit": "contain",
+   "sub": "भीमाशंकर",
+   "date": "आज",
+   "narration": "इन विशाल पेड़ों के बीच तितलियों और कीटों की ऐसी हज़ारों प्रजातियाँ मिलती हैं जो दुनिया में शायद ही कहीं और दिखें। हर साल मानसून के आते ही यह सूखा दिखने वाला जंगल एक हरे-बरे कालीन में पूरी तरह बदल जाता है। और तभी शुरू होता है इस जंगल का असली जीवंत नाटक।",
+   "shots": [
+    {
+     "cue": "तितलियों",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "विशेष प्रजाति"
+    },
+    {
+     "cue": "कालीन",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/ratufa_indica_bhadra_2006.jpg",
+     "caption": "हरा कालीन",
+     "move": "right",
+     "fit": "contain",
+     "sub": "नागरहोल"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/ratufa_indica_and_jack_fruit.jpg",
+   "caption": "बदलता दौर",
+   "move": "right",
+   "sub": "ओडिशा",
+   "date": "आज",
+   "narration": "पर सबसे बड़ा सवाल यह है कि क्या यह नाज़ुक संतुलन आने वाले समय में बचा रहेगा? इंसानी बस्तियों का बढ़ता दबाव और जंगलों का लगातार सिकुड़ना इन पेड़ों के सबसे ऊँचे बाशिंदों के लिए हर दिन एक नया और कठिन इम्तहान लेकर आता है।",
+   "shots": [
+    {
+     "cue": "दबाव",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "बढ़ता खतरा"
+    },
+    {
+     "cue": "इम्तहान",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/malabar_giant_squirrel_by_n.jpg",
+     "caption": "अकेली जंग",
+     "move": "right",
+     "sub": "भारत"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EK NAYA SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/ratufa_indica_maxima.jpg",
+   "caption": "रंगीन परछाई",
+   "move": "right",
+   "fit": "contain",
+   "sub": "पश्चिमी घाट",
+   "date": "आज",
+   "narration": "तो अगली बार जब आप पश्चिमी घाट के किसी पुराने, घने जंगल में टहलें और ऊपर आसमान की तरफ किसी पेड़ पर अचानक एक रंगीन परछाई देखें... तो समझ जाइएगा कि आप किसी आम गिलहरी को नहीं देख रहे हैं।",
+   "shots": [
+    {
+     "cue": "पेड़",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ऊपरी छतरी"
+    },
+    {
+     "cue": "देख",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/indian_giant_squirrel_in_kul.jpg",
+     "caption": "शेखरू की नजर",
+     "move": "right",
+     "fit": "contain",
+     "sub": "कर्नाटक"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1727/group_of_animals_group_of_an.jpg",
+   "caption": "राज्य-पशु",
+   "move": "right",
+   "sub": "महाराष्ट्र",
+   "date": "आज",
+   "narration": "आप उस महाराष्ट्र राज्य के गर्व को देख रहे हैं, जिसने बिना ज़मीन पर उतरे, बिना अपनी पुरानी आदतें छोड़े, हज़ारों सालों से इस देश के जंगलों को थाम रखा है। क्या आपके राज्य का पशु भी इतना ही अनोखा है? नीचे कमेंट में बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "छोड़े",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "महाराष्ट्र का गर्व"
+    },
+    {
+     "cue": "कमेंट",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1727/map_of_taprobana_1574.jpg",
+     "caption": "भीमाशंकर",
+     "move": "right",
+     "sub": "अंतिम दृश्य"
+    }
+   ]
+  }
+ ]
+}
