@@ -1,0 +1,50 @@
+{
+ "title": "बिना आँखों के जीव / गुफाओं का अनोखा सच",
+ "shortTitle": [
+  "बिना आँखों के जीव",
+  "गुफाओं का अनोखा सच"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_jpg.jpg",
+   "caption": "Blind fish",
+   "sub": "Reference",
+   "move": "in",
+   "narration": "कुतुम्सार गुफाओं के पानी भरे गड्ढों में ऐसी मछलियाँ और मेंढक रहते हैं जिनकी आँखें नहीं होतीं।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261230r1715/garra_barreimiae.jpg",
+   "caption": "Cave adapted fish",
+   "sub": "Subterranean",
+   "move": "left",
+   "narration": "इवोल्यूशन के कारण इन्होंने अपनी दृष्टि खो दी और स्पर्श से जीना सीख लिया।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "narration": "पूरा वीडियो देखें Polo Hindi पर!",
+   "shots": [],
+   "bg": "images/bharat-ep20261230r1715/astyanax_mexicanus_01.jpg"
+  }
+ ]
+}

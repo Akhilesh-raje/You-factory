@@ -1,0 +1,50 @@
+{
+ "title": "तीरथगढ़ के झरने / दूधिया सुंदर नजारा",
+ "shortTitle": [
+  "तीरथगढ़ के झरने",
+  "दूधिया सुंदर नजारा"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261230r1715/kanger_valley11_jpg.jpg",
+   "caption": "Tirathgarh Falls",
+   "sub": "Bastar",
+   "move": "in",
+   "narration": "तीरथगढ़ वाटरफॉल को 'मिल्की फॉल' कहा जाता है क्योंकि इसका पानी चट्टानों से गिरते समय दूध जैसा सफेद दिखता है।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261230r1715/kanger_valley12_jpg.jpg",
+   "caption": "Water descending",
+   "sub": "Tirathgarh",
+   "move": "left",
+   "narration": "यह झरना मुगाबहार नदी पर 100 फीट से अधिक ऊँचाई से नीचे गिरता है।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "narration": "पूरी जानकारी के लिए Polo Hindi पर विजिट करें!",
+   "shots": [],
+   "bg": "images/bharat-ep20261230r1715/astyanax_mexicanus_01.jpg"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "title": "कांगेर घाटी नेशनल / यूनेस्को की सूची में",
+ "shortTitle": [
+  "कांगेर घाटी नेशनल",
+  "यूनेस्को की सूची में"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261230r1715/kanger_valley1_jpg.jpg",
+   "caption": "Park entrance",
+   "sub": "Kanger",
+   "move": "in",
+   "narration": "छत्तीसगढ़ का कांगेर घाटी नेशनल पार्क साल 1982 में बना था और 2025 में यह यूनेस्को की संभावित सूची में शामिल हुआ।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261230r1715/kanger_valley5_jpg.jpg",
+   "caption": "Limestone rocks",
+   "sub": "Bastar",
+   "move": "left",
+   "narration": "यह पार्क अपने घने जंगलों, चूना पत्थर की गुफाओं और जैव विविधता के लिए प्रसिद्ध है।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "POLO HINDI",
+   "narration": "सब्सक्राइब करें Polo Hindi ऐसे और वीडियो के लिए!",
+   "shots": [],
+   "bg": "images/bharat-ep20261230r1715/astyanax_mexicanus_01.jpg"
+  }
+ ]
+}

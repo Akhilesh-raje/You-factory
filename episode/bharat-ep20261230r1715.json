@@ -1,0 +1,979 @@
+{
+ "title": "Bastar ki is gufa mein ajeeb andhe jeev kaise bache?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley3_jpg.jpg",
+   "caption": "Kotumsar Cave entrance",
+   "sub": "Bastar",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "ज़मीन से 35 मीटर नीचे... जहाँ सूरज की रोशनी कभी नहीं पहुँचती। मैं हूँ मीरा, और आज हम बात कर रहे हैं बस्तर की उस अनोखी दुनिया की जिसके बारे में बहुत कम लोग जानते हैं।",
+   "shots": [
+    {
+     "cue": "नीचे",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley2_jpg.jpg",
+     "caption": "Cave interior chambers",
+     "sub": "Kutumsar",
+     "move": "left"
+    },
+    {
+     "cue": "दुनिया",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BASTAR REGION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley1_jpg.jpg",
+   "caption": "Kanger Valley Park",
+   "sub": "Chhattisgarh",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "छत्तीसगढ़ के कांगेर घाटी नेशनल पार्क के घने जंगलों में छिपी हैं कुतुम्सार गुफाएँ, जो लगभग 1,371 मीटर लंबी हैं और जहाँ का तापमान हमेशा 28 डिग्री सेल्सियस के आस-पास बना रहता है।",
+   "shots": [
+    {
+     "cue": "गुफाएँ",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley5_jpg.jpg",
+     "caption": "Limestone formations",
+     "sub": "Kutumsar",
+     "move": "in"
+    },
+    {
+     "cue": "रहता",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley4_jpg.jpg",
+     "caption": "Stalactites inside cave",
+     "sub": "Bastar",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley6_jpg.jpg",
+   "caption": "Cave water pools",
+   "sub": "Kutumsar",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "लेकिन असली हैरान करने वाली बात ये है कि इस गहरी पिच-डार्क गुफा के पानी भरे गड्ढों में अजीबोगरीब अंधे जीव ज़िंदा हैं।",
+   "shots": [
+    {
+     "cue": "गुफा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley8_jpg.jpg",
+     "caption": "Narrow cave passages",
+     "sub": "Bastar",
+     "move": "right"
+    },
+    {
+     "cue": "जीव",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_jpg.jpg",
+     "caption": "Blind cave fish reference",
+     "sub": "Subterranean",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KANGER VALLEY KI BHU-RACHNA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "KANGER VALLEY",
+   "date": "MODERN ERA",
+   "narration": "कांगेर घाटी नेशनल पार्क जुलाई 1982 में बना था। इसका कुल क्षेत्रफल लगभग 200 वर्ग किलोमीटर है, जो तीरथगढ़ से लेकर ओडिसा बॉर्डर तक फैला है।",
+   "shots": [
+    {
+     "cue": "बना",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley_national_park.jpg",
+     "caption": "Park entry permit",
+     "sub": "Kanger Valley",
+     "move": "out",
+     "fit": "contain"
+    },
+    {
+     "cue": "किलोमीटर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PARK BOUNDARY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley7_jpg.jpg",
+   "caption": "Limestone rocks",
+   "sub": "Kanger",
+   "move": "in",
+   "date": "MODERN ERA",
+   "narration": "यहाँ की चट्टानें मुख्य रूप से कड़प्पा समूह की चूना पत्थर और शेल चट्टानों से बनी हैं। ज़रा सोचिए, पानी इन चट्टानों से रिस-रिसकर लाखों सालों में क्या बनाता होगा?",
+   "shots": [
+    {
+     "cue": "चट्टानें",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley9_jpg.jpg",
+     "caption": "Stalagmites in cave",
+     "sub": "Kutumsar",
+     "move": "left"
+    },
+    {
+     "cue": "बनाता",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley10_jpg.jpg",
+     "caption": "Cave chambers",
+     "sub": "Bastar",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley12_jpg.jpg",
+   "caption": "Tirathgarh waterfall area",
+   "sub": "Kanger Valley",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "इन पानी के रिसाव ने नीचे की तरफ अद्भुत चूने की संरचनाएँ यानी स्टेलेक्टाइट और स्टेलेग्माइट्स गढ़े हैं, जो रासायनिक रूप से रीक्रिस्टलाइज्ड कैल्शियम कार्बोनेट से बने हैं।",
+   "shots": [
+    {
+     "cue": "रिसाव",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley11_jpg.jpg",
+     "caption": "Tirathgarh Falls",
+     "sub": "Bastar",
+     "move": "in"
+    },
+    {
+     "cue": "गढ़े",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley14_jpg.jpg",
+     "caption": "Water streams",
+     "sub": "Kanger",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANDHE JEEV AUR UNKA RAHASYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley13_jpg.jpg",
+   "caption": "Water flow rocks",
+   "sub": "Kanger",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "कुतुम्सार गुफाओं की खोज स्थानीय लोगों ने लगभग 1900 के आसपास की थी। बाद में 1951 में प्रसिद्ध भूगोलवेत्ता शंकर तिवारी ने इसका विस्तृत वैज्ञानिक अध्ययन किया।",
+   "shots": [
+    {
+     "cue": "लोगों",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley3_jpg.jpg",
+     "caption": "Cave stairs",
+     "sub": "Kutumsar",
+     "move": "right"
+    },
+    {
+     "cue": "अध्ययन",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley2_jpg.jpg",
+     "caption": "Cave interior",
+     "sub": "Bastar",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_01.jpg",
+   "caption": "Blind fish specimen",
+   "sub": "Reference",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "लेकिन इन गुफाओं के भीतर मिलने वाली मछलियाँ और मेंढक सबसे ज्यादा ध्यान खींचते हैं। उनकी आँखें नहीं होतीं! तो फिर वे अंधेरे में कैसे जिंदा रहते हैं?",
+   "shots": [
+    {
+     "cue": "मछलियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/bosco_delle_fate_astyanax_me.jpg",
+     "caption": "Cave fish swimming",
+     "sub": "Aquatic",
+     "move": "out"
+    },
+    {
+     "cue": "रहते",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/garra_barreimiae.jpg",
+     "caption": "Blind cave adapted fish",
+     "sub": "Subterranean",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_10_3897_s.jpg",
+   "caption": "Cave specimen study",
+   "sub": "Research",
+   "move": "in",
+   "fit": "contain",
+   "date": "MODERN ERA",
+   "narration": "वैज्ञानिक डॉ. जयंत बिश्वास ने इन गुफाओं के जीवों का बारीकी से दस्तावेजीकरण किया है। यहाँ चमगादड़, मकड़ियाँ, झींगुर, और केकड़े भी दीवारों पर पाए जाते हैं।",
+   "shots": [
+    {
+     "cue": "बारीकी",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley5_jpg.jpg",
+     "caption": "Cave rock formations",
+     "sub": "Kutumsar",
+     "move": "left"
+    },
+    {
+     "cue": "पाए",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley6_jpg.jpg",
+     "caption": "Cave ditch pools",
+     "sub": "Bastar",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "VIGYAN AUR ANADEKHI DUNIYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley8_jpg.jpg",
+   "caption": "Restricted cave depth",
+   "sub": "Kutumsar",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "इन गुफाओं के भीतर ऑक्सीजन की भी कमी हो जाती है जब आप बहुत गहराई में जाते हैं। इसीलिए सुरक्षा के लिहाज से कुछ हिस्सों के आगे जाना प्रतिबंधित है।",
+   "shots": [
+    {
+     "cue": "गहराई",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley9_jpg.jpg",
+     "caption": "Stalactites close up",
+     "sub": "Bastar",
+     "move": "in"
+    },
+    {
+     "cue": "प्रतिबंधित",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley10_jpg.jpg",
+     "caption": "Cave chambers",
+     "sub": "Kutumsar",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley4_jpg.jpg",
+   "caption": "Cave ceiling walls",
+   "sub": "Kanger",
+   "move": "out",
+   "date": "MODERN ERA",
+   "narration": "गुफा के अंदर चमगादड़ और कीट दीवारों पर लटके रहते हैं। उनके मल से निकलने वाले पोषक तत्व और जैविक कचरा ही पानी के जीवों का पेट भरते हैं।",
+   "shots": [
+    {
+     "cue": "रहते",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley7_jpg.jpg",
+     "caption": "Limestone dripstones",
+     "sub": "Bastar",
+     "move": "right"
+    },
+    {
+     "cue": "भरते",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/bosco_delle_fate_astyanax_me.jpg",
+     "caption": "Cave aquatic life",
+     "sub": "Subterranean",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_01.jpg",
+   "caption": "Evolutionary adaptation",
+   "sub": "Reference",
+   "move": "left",
+   "date": "MODERN ERA",
+   "narration": "इवोल्यूशन की इस अद्भुत प्रक्रिया में इन जीवों ने अपनी आँखें हमेशा के लिए खो दीं लेकिन स्पर्श और गंध की क्षमता बेहद तेज कर ली।",
+   "shots": [
+    {
+     "cue": "प्रक्रिया",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/garra_barreimiae.jpg",
+     "caption": "Blind fish adaptation",
+     "sub": "Cave",
+     "move": "out"
+    },
+    {
+     "cue": "तेज",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_jpg.jpg",
+     "caption": "Blind cave form",
+     "sub": "Reference",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BASTAR KA ANOKHA KHAZANA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "UNESCO TENTATIVE LIST",
+   "date": "MODERN ERA",
+   "narration": "2025 में इस पार्क को यूनेस्को की संभावित सूची में भी शामिल किया गया है। बस्तर का यह नेशनल पार्क अपनी जैव विविधता के लिए जाना जाता है।",
+   "shots": [
+    {
+     "cue": "सूची",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley1_jpg.jpg",
+     "caption": "Park entrance gate",
+     "sub": "Kanger",
+     "move": "left"
+    },
+    {
+     "cue": "जाता",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley11_jpg.jpg",
+     "caption": "Tirathgarh waterfall",
+     "sub": "Bastar",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley12_jpg.jpg",
+   "caption": "Tirathgarh Falls view",
+   "sub": "Bastar",
+   "move": "right",
+   "date": "MODERN ERA",
+   "narration": "यहाँ सिर्फ गुफाएँ ही नहीं, बल्कि तीरथगढ़ झरने और कांगेर धारा जैसे खूबसूरत प्राकृतिक स्थल भी हैं, जहाँ पानी सीढ़ीनुमा चट्टानों से नीचे गिरता है।",
+   "shots": [
+    {
+     "cue": "झरने",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley13_jpg.jpg",
+     "caption": "Kanger river cascades",
+     "sub": "Kanger",
+     "move": "in"
+    },
+    {
+     "cue": "स्थल",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley14_jpg.jpg",
+     "caption": "Milky waterfall view",
+     "sub": "Tirathgarh",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/india_relief_location_map.jpg",
+   "caption": "Kotumsar cave exit",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Bastar",
+   "date": "MODERN ERA",
+   "narration": "तो अगली बार जब आप प्रकृति के रहस्यों के बारे में सोचें, तो बस्तर की इन गहरी गुफाओं को जरूर याद रखिएगा। मैं हूँ मीरा, यह था Polo Hindi - सब्सक्राइब करें और मिलते हैं अगली मैप स्टोरी में!",
+   "shots": [
+    {
+     "cue": "रखिएगा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/winter_india_1903_1474025147.jpg",
+     "caption": "Cave interior view",
+     "move": "in",
+     "sub": "Kutumsar"
+    },
+    {
+     "cue": "स्टोरी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI MAP"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KAILASH GUFA KA RAHASYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/india_relief_location_map.jpg",
+   "caption": "Kailash cave area",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Bastar",
+   "date": "MODERN ERA",
+   "narration": "कुतुम्सार के अलावा कांगेर घाटी में एक और गुफा है। नाम है कैलाश गुफा। यह 1993 में खोजी गई थी और ज़मीन से 40 मीटर की ऊँचाई पर स्थित है।",
+   "shots": [
+    {
+     "cue": "कैलाश",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/winter_india_1903_1474025147.jpg",
+     "caption": "Cave surroundings",
+     "move": "out",
+     "sub": "Kanger"
+    },
+    {
+     "cue": "ऊँचाई",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley_national_park.jpg",
+     "caption": "Limestone layers",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Chhattisgarh"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_10_3897_s.jpg",
+   "caption": "Stalagmites structure",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Kailash Cave",
+   "date": "MODERN ERA",
+   "narration": "इस गुफा के अंदर जाते ही एक हैरान कर देने वाली चीज मिलती है। गुफा के अंत में एक विशाल स्टेलेग्माइट है जो बिल्कुल शिविलिंग के आकार का है।",
+   "shots": [
+    {
+     "cue": "अंदर",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/india_relief_location_map.jpg",
+     "caption": "Cave formations",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Bastar"
+    },
+    {
+     "cue": "विशाल",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley3_jpg.jpg",
+     "caption": "Cave chamber",
+     "move": "left",
+     "sub": "Kutumsar"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley1_jpg.jpg",
+   "caption": "Acoustic cave walls",
+   "move": "left",
+   "sub": "Bastar",
+   "date": "MODERN ERA",
+   "narration": "और सबसे दिलचस्प बात क्या है? जब आप इसकी खोखली दीवारों पर हाथ से थपथपाते हैं, तो इनसे संगीत जैसी आवाजें निकलती हैं।",
+   "shots": [
+    {
+     "cue": "बात",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley2_jpg.jpg",
+     "caption": "Cave rock texture",
+     "move": "left",
+     "sub": "Kailash"
+    },
+    {
+     "cue": "आवाजें",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley5_jpg.jpg",
+     "caption": "Rock formation",
+     "move": "left",
+     "sub": "Chhattisgarh"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BASTAR KI GEHRAAI AUR SAFAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GODAVARI BASIN",
+   "date": "MODERN ERA",
+   "narration": "यहाँ की नदियाँ और झरने इस इलाके की लाइफलाइन हैं। कांगेर नदी इन पहाड़ियों के बीच से बहती हुई गोदावरी बेसिन का जलग्रहण क्षेत्र बनाती है।",
+   "shots": [
+    {
+     "cue": "नदियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley4_jpg.jpg",
+     "caption": "Kanger river stream",
+     "move": "left",
+     "sub": "Bastar"
+    },
+    {
+     "cue": "बहती",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley6_jpg.jpg",
+     "caption": "Water flow",
+     "move": "left",
+     "sub": "Kanger Valley"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley8_jpg.jpg",
+   "caption": "Blind ecosystem",
+   "move": "left",
+   "sub": "Subterranean",
+   "date": "MODERN ERA",
+   "narration": "क्या आपने कभी ऐसे किसी अंधेरे पारिस्थितिकी तंत्र को देखा है जहाँ बिना सूरज के भी जीवन पनपता है? नीचे कमेंट में बताइए।",
+   "shots": [
+    {
+     "cue": "देखा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley7_jpg.jpg",
+     "caption": "Cave fish swimming",
+     "move": "left",
+     "sub": "Aquatic"
+    },
+    {
+     "cue": "बताइए",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley9_jpg.jpg",
+     "caption": "Park entrance",
+     "move": "left",
+     "sub": "Kanger Valley"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI",
+   "date": "MODERN ERA",
+   "narration": "प्रकृति के ऐसे ही अनछुए रहस्यों को जानने के लिए Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "रहस्यों",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley11_jpg.jpg",
+     "caption": "Tirathgarh falls",
+     "move": "left",
+     "sub": "Bastar"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley12_jpg.jpg",
+     "caption": "Park permit",
+     "move": "left",
+     "sub": "Kanger"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KROKOKODIL AUR GAHRE DARHA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley10_jpg.jpg",
+   "caption": "Deep water pool",
+   "move": "left",
+   "sub": "Kanger River",
+   "date": "MODERN ERA",
+   "narration": "कांगेर नदी सिर्फ गुफाओं के भीतर नहीं बहती, बल्कि यह कई जगहों पर गहरे पानी के कुंड भी बनाती है। इन्हें स्थानीय भाषा में दरहा कहा जाता है।",
+   "shots": [
+    {
+     "cue": "कुंड",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley14_jpg.jpg",
+     "caption": "River gorge",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Bastar"
+    },
+    {
+     "cue": "दरहा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley13_jpg.jpg",
+     "caption": "Water pool view",
+     "move": "left",
+     "sub": "Kanger"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/winter_india_1903_1474025147.jpg",
+   "caption": "Forest surrounding",
+   "move": "left",
+   "sub": "Bhainsa Darha",
+   "date": "MODERN ERA",
+   "narration": "ऐसी ही एक जगह है भैंसा दरहा, जो जगदलपुर से लगभग 65 किलोमीटर दूर स्थित है। चारों तरफ घने जंगलों और पहाड़ों से घिरी यह झील मगरमच्छों का ठिकाना है।",
+   "shots": [
+    {
+     "cue": "झील",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley_national_park.jpg",
+     "caption": "Dense greenery",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Bastar"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_jpg.jpg",
+   "caption": "Clear water pools",
+   "move": "left",
+   "sub": "Kanger River",
+   "date": "MODERN ERA",
+   "narration": "यहाँ पानी की गुणवत्ता इतनी साफ़ है कि आप आसानी से तैरते हुए जीवों को देख सकते हैं। लेकिन पानी के भीतर और क्या छिपा है?",
+   "shots": [
+    {
+     "cue": "साफ़",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_01.jpg",
+     "caption": "Water surface",
+     "move": "left",
+     "sub": "Bastar"
+    },
+    {
+     "cue": "छिपा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/bosco_delle_fate_astyanax_me.jpg",
+     "caption": "River bed rocks",
+     "move": "left",
+     "sub": "Kanger"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/garra_barreimiae.jpg",
+   "caption": "River banks",
+   "move": "left",
+   "sub": "Bhainsadarha",
+   "date": "MODERN ERA",
+   "narration": "मगरमच्छ धूप सेकने के लिए इन रेतीले किनारों का इस्तेमाल करते हैं। और उनके साथ यहाँ स्मूथ इंडियन ऊदबिलाव भी पाए जाते हैं जो पानी में तैरते हैं।",
+   "shots": [
+    {
+     "cue": "किनारों",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_10_3897_s.jpg",
+     "caption": "Sandy river bank",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Bastar"
+    },
+    {
+     "cue": "तैरते",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/india_relief_location_map.jpg",
+     "caption": "Water channel",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Kanger"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley3_jpg.jpg",
+   "caption": "River ecosystem",
+   "move": "right",
+   "sub": "Chhattisgarh",
+   "date": "MODERN ERA",
+   "narration": "यानी बस्तर का यह पार्क सिर्फ ज़मीन के ऊपर की खूबसूरती नहीं समेटे है, बल्कि नदी के अंदर भी एक अलग दुनिया बसती है।",
+   "shots": [
+    {
+     "cue": "खूबसूरती",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley1_jpg.jpg",
+     "caption": "Under water view",
+     "move": "right",
+     "sub": "Bastar"
+    },
+    {
+     "cue": "बसती",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley2_jpg.jpg",
+     "caption": "Stream flow",
+     "move": "right",
+     "sub": "Kanger Valley"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANDHERE MEIN JEEVAN KA SACH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley5_jpg.jpg",
+   "caption": "Blind cave life",
+   "move": "right",
+   "sub": "Reference",
+   "date": "MODERN ERA",
+   "narration": "तो सवाल यह है कि कुतुम्सार गुफाओं के ये अंधे जीव बिना सूरज की रोशनी के करोड़ों सालों से कैसे जिंदा बचे हुए हैं?",
+   "shots": [
+    {
+     "cue": "अंधे",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley4_jpg.jpg",
+     "caption": "Cave fish adaptation",
+     "move": "right",
+     "sub": "Subterranean"
+    },
+    {
+     "cue": "बचे",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley6_jpg.jpg",
+     "caption": "Blind aquatic organism",
+     "move": "right",
+     "sub": "Aquatic"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley8_jpg.jpg",
+   "caption": "Evolutionary traits",
+   "move": "right",
+   "sub": "Reference",
+   "date": "MODERN ERA",
+   "narration": "जवाब है प्रकृति का सबसे अनोखा अनुकूलन। जब कोई प्रजाति अंधेरे में कैद हो जाती है, तो शरीर ऊर्जा बचाने के लिए आँखें बनाना बंद कर देता है।",
+   "shots": [
+    {
+     "cue": "अनुकूलन",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley7_jpg.jpg",
+     "caption": "Biological adaptation",
+     "move": "right",
+     "sub": "Research"
+    },
+    {
+     "cue": "देता",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley9_jpg.jpg",
+     "caption": "Cave form specimen",
+     "move": "right",
+     "sub": "Reference"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley11_jpg.jpg",
+   "caption": "Sensory adaptation",
+   "move": "right",
+   "sub": "Aquatic",
+   "date": "MODERN ERA",
+   "narration": "इसके बदले उनकी अन्य इंद्रियाँ इतनी तेज हो जाती हैं कि वे पानी के कंपन और गंध से ही अपने शिकार का पता लगा लेते हैं।",
+   "shots": [
+    {
+     "cue": "इंद्रियाँ",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley12_jpg.jpg",
+     "caption": "Touch and smell",
+     "move": "right",
+     "sub": "Cave"
+    },
+    {
+     "cue": "लगा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley10_jpg.jpg",
+     "caption": "Cave fish in water",
+     "move": "right",
+     "sub": "Reference"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley14_jpg.jpg",
+   "caption": "Cave ecology",
+   "move": "right",
+   "fit": "contain",
+   "sub": "Kutumsar",
+   "date": "MODERN ERA",
+   "narration": "और भोजन के लिए वे चमगादड़ों के मल और गुफा की दीवारों से टपकने वाले जैविक कचरे पर निर्भर रहते हैं।",
+   "shots": [
+    {
+     "cue": "गुफा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/kanger_valley13_jpg.jpg",
+     "caption": "Cave pools",
+     "move": "right",
+     "sub": "Bastar"
+    },
+    {
+     "cue": "रहते",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/winter_india_1903_1474025147.jpg",
+     "caption": "Cave wall habitat",
+     "move": "right",
+     "sub": "Kutumsar"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1715/kanger_valley_national_park.jpg",
+   "caption": "Kotumsar cave deep inside",
+   "move": "right",
+   "fit": "contain",
+   "sub": "Bastar",
+   "date": "MODERN ERA",
+   "narration": "यही कारण है कि बिना सूरज की रोशनी के भी बस्तर की इन गुफाओं में जीवन अपनी पूरी खामोशी के साथ धड़क रहा है।",
+   "shots": [
+    {
+     "cue": "रोशनी",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_jpg.jpg",
+     "caption": "Dark cave chamber",
+     "move": "right",
+     "sub": "Kutumsar"
+    },
+    {
+     "cue": "धड़क",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/astyanax_mexicanus_01.jpg",
+     "caption": "Subterranean depths",
+     "move": "right",
+     "sub": "Bastar"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "POLO HINDI",
+   "date": "MODERN ERA",
+   "narration": "क्या आप कभी ऐसी किसी गुफा के अंदर गए हैं जहाँ पूरी तरह अंधेरा हो? नीचे कमेंट में बताइए। Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "अंधेरा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/bosco_delle_fate_astyanax_me.jpg",
+     "caption": "Kanger park gateway",
+     "move": "right",
+     "sub": "Kanger Valley"
+    },
+    {
+     "cue": "day",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1715/garra_barreimiae.jpg",
+     "caption": "Park entry permit",
+     "move": "right",
+     "sub": "Bastar"
+    }
+   ]
+  }
+ ]
+}
