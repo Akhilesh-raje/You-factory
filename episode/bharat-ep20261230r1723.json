@@ -1,0 +1,668 @@
+{
+ "title": "Is AIINE mein KAANCH kyun nahi hota? | The Metal Mirror Mystery",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/aranmula_mirror_high_quality.jpg",
+   "caption": "Aranmula Metal Mirror",
+   "sub": "Kerala, India",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "Kerala ke Pathanamthitta district mein ek aisi metallurgy sadiyon se zinda hai, jahan bina kaanch ke aaina banta hai. Ek front-surface metal mirror, jisme aam sheeshe ki tarah koi optical aberration ya double image nahi banti. Main hoon Meera, aur aap dekh rahe hain Polo Hindi... aaiye dekhte hain kaise mitti jaisa dikhne wala ek metal alloy itna shandar aaina ban jata hai.",
+   "shots": [
+    {
+     "cue": "mirror",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KERALA, INDIA"
+    },
+    {
+     "cue": "rahe",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/aranmula_mirrors.jpg",
+     "caption": "Reflective Surface",
+     "sub": "Aranmula",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PATHANAMTHITTA DISTRICT",
+   "date": "PRESENT DAY",
+   "narration": "Sochiye zara, ek aaina jisme kaanch ka ek katra bhi nahi hai... ye hai Aranmula Kannadi. Iska naam Kerala ke Pathanamthitta district ke ek chhote se mandir-shehar, Aranmula se aata hai. Ye koi aam factory-made mirror nahi, balki puri tarah haathon se bana ek metal-alloy mirror hai. Aur sabse hairan karne wali baat ye hai ki ye ek 'first surface mirror' hai. Par aakhir ek metal bina kaanch ke itna behtareen reflection kaise de sakta hai?",
+   "shots": [
+    {
+     "cue": "mirror",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/aranmula_kannadi_raw.jpg",
+     "caption": "Raw Metal Form",
+     "sub": "Aranmula",
+     "move": "in"
+    },
+    {
+     "cue": "surface",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/aranmula_temple_jpg.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Mirror Types",
+   "items": [
+    {
+     "label": "Normal Glass",
+     "value": "Second Surface",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Aranmula Metal",
+     "value": "First Surface",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "Aam glass mirrors mein roshni pehle kaanch ke paar jaakar piche lagi silver coating se takrati hai, jisse back-surface reflection ki wajah se secondary reflections aur optical aberrations bante hain. Lekin Aranmula Kannadi ek metal-alloy first surface mirror hai... yaani roshni seedhe front surface se reflect hoti hai, bina kisi secondary reflection ke. Par ek dhaley hue rough metal ko aaine jaisa chamakdar banane ke piche aakhir kya science hai?",
+   "shots": [
+    {
+     "cue": "reflection",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/aranmula_mirror_high_quality.jpg",
+     "caption": "Perfect Clarity",
+     "sub": "Metal Alloy",
+     "move": "right"
+    },
+    {
+     "cue": "hoti",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/gussmetallschmelze.jpg",
+     "caption": "Melting the Alloy",
+     "sub": "Workshop",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SECRET ALCHEMY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/travancore_anchal_box_krishn.jpg",
+   "caption": "The Molten Secret",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Traditional Casting",
+   "date": "18TH CENTURY",
+   "narration": "Is aaine ko banane ka raaz sadiyon se sirf kuch hi parivaron ke paas hai, jise wo kisi bahar wale ke saath share nahi karte. Ye log ek khaas handmade metal-alloy tayyar karte hain, jise dhaalne ke baad shuruwat mein dekhkar lagta hi nahi ki ye aaina ban sakta hai. Wo bas ek dula hua, bina chamak wala metal piece hota hai. Par is dhaley hue alloy ka asli jaadu shuru hota hai uski dinon lambi polishing process ke dauran.",
+   "shots": [
+    {
+     "cue": "alloy",
+     "type": "info",
+     "kind": "bars",
+     "title": "Alloy Components",
+     "sub": "Estimated",
+     "items": [
+      {
+       "label": "Copper",
+       "value": 70.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Tin",
+       "value": 30.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "polishing",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/aranmula_kannadi_raw.jpg",
+     "caption": "Unpolished State",
+     "sub": "Pre-Finish",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/sadananda_vaidyasala2.jpg",
+   "caption": "Traditional Materials",
+   "sub": "Kerala",
+   "move": "in",
+   "date": "18TH CENTURY",
+   "narration": "Ise chamkane ke liye kisi modern machine ka nahi, balki kayi dinon tak lagatar haathon ki mehnat ka sahara liya jata hai. Ek khaas abrasive paste banta hai—chawal ki bhusi yaani rice bran ko marotti tree, yaani Hydnocarpus pentandrus ke beejon se nikle tel ke saath mila kar. Is paste se dinon tak ghisai ke baad metal reflective banta hai aur aaine ka roop leta hai. Par sochiye zara, ye anokhi metallurgy is chhote se gaon tak aakhir aayi kahan se?",
+   "shots": [
+    {
+     "cue": "tel",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/kerala_jews_history_museum.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "roop",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KERALA & TAMIL NADU"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE TEMPLE CONNECTION",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/aranmula_temple_jpg.jpg",
+   "caption": "Parthasarathy Temple",
+   "sub": "Aranmula, Kerala",
+   "move": "right",
+   "fit": "contain",
+   "date": "CENTURIES AGO",
+   "narration": "Is aaine ki shuruwat judi hai yahan ke mashhoor Aranmula Parthasarathy Temple se, jo Pampa nadi ke kinare ek unchi jagah par bana hai. Local legend kehti hai ki sadiyon pehle ek royal chief ne Tamil Nadu ke Tirunelveli district se craftsmen aur artisans ke 8 parivaron ko yahan bulaya tha. Unhe khas taur par mandir ke liye ye mirrors banane ka kaam saupa gaya tha. According to local legend, centuries ago the royal chief brought eight families of temple artisans and craftsmen from Tirunelveli district in Tamil Nadu to Aranmula to create the mirrors for the temple.",
+   "shots": [
+    {
+     "cue": "pampa",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PAMPA RIVER"
+    },
+    {
+     "cue": "tirunelveli",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MIGRATION FROM TAMIL NADU"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/kerala_jews_history_museum_i.jpg",
+   "caption": "Temple Steps",
+   "move": "in",
+   "sub": "18 Steps to Tower",
+   "date": "CENTURIES AGO",
+   "narration": "Ye mandir Lord Krishna ko dedicated hai, jahan wo Kurukshetra war mein Arjuna ke charioteer yaani Parthasarathy roop mein virajman hain. 108 Vaishnava mandiron mein shamil is mandir ke Eastern Tower tak 18 seedhiyan hain, jabki Northern Tower se Pampa nadi tak 57 seedhiyan utarni padti hain. Locally, they are thought to bring prosperity and good luck.",
+   "shots": [
+    {
+     "cue": "virajman",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/travancore_anchal_box_krishn.jpg",
+     "caption": "Krishna Representation",
+     "sub": "Travancore History",
+     "move": "right",
+     "fit": "contain"
+    },
+    {
+     "cue": "pampa",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/quilon_syrian_copper_plate_r.jpg",
+     "caption": "Symbol of Luck",
+     "move": "in",
+     "sub": "Ashtamangalyam"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "AUSPICIOUS EIGHT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/aranmula_mirrors.jpg",
+   "caption": "Wedding Tradition",
+   "sub": "Ashtamangalyam",
+   "move": "left",
+   "date": "19TH CENTURY",
+   "narration": "Kerala ki traditional shaadiyon mein dulhan ki entry ke waqt rakhi jane wali 8 shubh cheezon, yaani 'ashtamangalyam' mein ye aaina shamil hota hai... prosperity aur good luck ka prateek. Iski aitihasik ahmiyat ka andaza is baat se lagaiye ki London ke British Museum mein bhi 45 centimetre lamba ek Aranmula mirror unke collection ka hissa hai. Par itne purane metal craft ki pehchan ko nakli dharon se bachana aakhir kaise mumkin hua?",
+   "shots": [
+    {
+     "cue": "shubh",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/museum_of_kerala_history_at.jpg",
+     "caption": "Kerala Cultural Artifacts",
+     "sub": "Museum",
+     "move": "out"
+    },
+    {
+     "cue": "london",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/kerala_jews_history_museum_r.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/history_casimir_church_kolla.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "19TH CENTURY",
+   "narration": "Is anokhi virasat ko sanjone aur nakli aainon se bachane ke liye saal 2005 mein ise Geographical Indication yaani GI tag diya gaya. Iska saaf matlab ye tha ki sirf Aranmula ke paramparik karigar hi ise 'Aranmula Kannadi' ke naam se bana aur bech sakte hain. Lekin is aitihasik mandir aur craft ko bachane ke liye sirf GI tag kaafi nahi tha... Aranmula ko ek aur badi modern chunauti ke khilaf khada hona pada tha.",
+   "shots": [
+    {
+     "cue": "matlab",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/gussmetallschmelze.jpg",
+     "caption": "Preserving the Craft",
+     "sub": "Traditional Casting",
+     "move": "left",
+     "fit": "contain"
+    },
+    {
+     "cue": "craft",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/kerala_jews_history_museum.jpg",
+     "caption": "Official GI Product",
+     "move": "out",
+     "sub": "Authentic Mirror"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE BATTLE FOR HERITAGE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ARANMULA PANCHAYAT",
+   "date": "2015",
+   "narration": "Aranmula ki ladai sirf ek aaine tak seemit nahi rahi... yahan ek proposed airport project aane wala tha, jiske khilaf bada environmental movement shuru hua. Aakhirkar 8 May 2015 ko Ministry of Defence ne is project se apna No Objection Certificate wapas le liya. Aur 25 May 2015 ko Ministry of Civil Aviation ne bhi iski in-principle approval radd karke PMO, Rashtrapati Bhavan aur Defence Ministry ko chithhi bhej di.",
+   "shots": [
+    {
+     "cue": "airport",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/kerala_jews_history_museum_i.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "approval",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/history_casimir_church_kolla.jpg",
+     "caption": "Official Records",
+     "sub": "Kerala",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/quilon_syrian_copper_plate_r.jpg",
+   "caption": "Protected Heritage",
+   "move": "out",
+   "sub": "Aranmula",
+   "date": "2015",
+   "narration": "Isse pehle 28 May 2014 ko hi National Green Tribunal yaani NGT ne Union Ministry of Environment and Forests dwara di gayi clearance ko cancel kar diya tha. Aranmula ke logon ne saabit kar diya ki Pampa nadi ke tat par basi unki sadiyon purani virasat aur mandir ka sthaan kisi bhi commercial project se bada hai. Aaj bhi yahan ki panchayat aur local log is aitihasik mitti ki pehchan ko bachaye rakhne ke liye datte hue hain.",
+   "shots": [
+    {
+     "cue": "tribunal",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/kerala_jews_history_museum_r.jpg",
+     "caption": "Ancient Records",
+     "move": "out",
+     "sub": "Kerala History"
+    },
+    {
+     "cue": "panchayat",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/sadananda_vaidyasala2.jpg",
+     "caption": "Local Administration",
+     "move": "out",
+     "sub": "Community Effort"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "A REFLECTION OF HISTORY",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/museum_of_kerala_history_at.jpg",
+   "caption": "The Ultimate Reflection",
+   "move": "out",
+   "sub": "Metal Science",
+   "date": "PRESENT DAY",
+   "narration": "Aranmula Kannadi koi mamooli shringar ka saaman nahi, balki Bharat ki unchi metallurgy ka ek zinda dastavez hai. Ek aisi front-surface mirror technology jisme bina kisi glass backing ke crystal clear reflection milta hai, jo modern optical aberrations ko poori tarah khatam kar deta hai. Tirunelveli se aaye un karigaron ke vanshaj aaj bhi marotti tel aur rice bran ke sahare is anokhe raaz ko zinda rakhe hue hain.",
+   "shots": [
+    {
+     "cue": "jisme",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/aranmula_mirrors.jpg",
+     "caption": "Ancestral Knowledge",
+     "move": "left",
+     "sub": "Kerala Museum"
+    },
+    {
+     "cue": "aaye",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/aranmula_temple_jpg.jpg",
+     "caption": "The Guardians",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Traditional Craft"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/gussmetallschmelze.jpg",
+   "caption": "Aranmula Legacy",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Polo Hindi",
+   "date": "PRESENT DAY",
+   "narration": "Toh agli baar jab aap aam sheeshe mein apni parchhai dekhein aur halki si ghost reflection nazar aaye, toh yaad kijiyega Kerala ke Aranmula ko... jahan ek metal ka tukda kaanch se zyada saaf reflection deta hai. Kya aapne kabhi kisi first-surface metal aaine ko dekha hai? Mujhe comments mein zaroor batayiye. Main hoon Meera, aur aap dekh rahe the Polo Hindi—subscribe kijiye rozana ek aisi hi kahani ke liye, aur milte hain agle map par.",
+   "shots": [
+    {
+     "cue": "saaf",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/aranmula_kannadi_raw.jpg",
+     "caption": "Crystal Clear",
+     "move": "left",
+     "sub": "Aranmula"
+    },
+    {
+     "cue": "map",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE SACRED GUARDIAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/travancore_anchal_box_krishn.jpg",
+   "caption": "Temple Treasures",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Aranmula, Kerala",
+   "date": "2015",
+   "narration": "Aranmula Parthasarathy Temple सिर्फ इन आइनों के लिए नहीं जाना जाता... यहाँ Sabarimala के Lord Ayyappa के 'Thanka Anki', यानी वो पवित्र सोने के आभूषण भी रखे जाते हैं। Tamil classics में दर्ज और Pampa नदी के किनारे बसा ये मंदिर इस पूरी परंपरा की जान है।",
+   "shots": [
+    {
+     "cue": "'thanka",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/aranmula_mirror_high_quality.jpg",
+     "caption": "Royal Heritage",
+     "move": "left",
+     "sub": "Travancore"
+    },
+    {
+     "cue": "दर्ज",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KERALA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/kerala_jews_history_museum.jpg",
+   "caption": "The 57 Steps",
+   "move": "left",
+   "sub": "Aranmula",
+   "date": "2015",
+   "narration": "जब यहाँ proposed Aranmula Airport बनाने की बात आई, तो विरोध सिर्फ ज़मीन का नहीं था। ये मंदिर और Pampa नदी के नाजुक पर्यावरण को बचाने की लड़ाई थी, जहाँ Northern Tower से 57 सीढ़ियाँ नीचे उतरते ही पवित्र नदी बहती है।",
+   "shots": [
+    {
+     "cue": "airport",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/kerala_jews_history_museum_i.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "pampa",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PAMPA RIVER"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/quilon_syrian_copper_plate_r.jpg",
+   "caption": "Environmental Fight",
+   "move": "left",
+   "sub": "Kerala History",
+   "date": "2015",
+   "narration": "इसी ऐतिहासिक धरती पर कवयित्री Sugathakumari जैसी हस्तियों ने इस पर्यावरण और विरासत को बचाने के लिए आवाज़ उठाई। इसी संघर्ष का नतीजा था कि ये संस्कृति बची रही... पर इस Kannadi का सबसे गहरा रहस्य आज भी इसकी metallurgy में छुपा है।",
+   "shots": [
+    {
+     "cue": "आवाज़",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/kerala_jews_history_museum_r.jpg",
+     "caption": "Saved Heritage",
+     "move": "left",
+     "sub": "Aranmula Kannadi"
+    },
+    {
+     "cue": "metallurgy",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/sadananda_vaidyasala2.jpg",
+     "caption": "The Molten Alloy",
+     "move": "left",
+     "sub": "Secret Ratio"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THE METALLURGY MASTERCLASS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Mirror Science",
+   "items": [
+    {
+     "label": "Standard Glass",
+     "value": "Back Surface",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Aranmula Metal",
+     "value": "Front Surface",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "तो इस धातु के आइने का वैज्ञानिक सच क्या है? साधारण glass mirror में पीछे silver कोटिंग होती है, जिससे light काँच पार करके टकराती है। लेकिन Aranmula Kannadi एक 'first surface reflection mirror' है... जहाँ परावर्तन सीधे सतह से होता है।",
+   "shots": [
+    {
+     "cue": "glass",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/history_casimir_church_kolla.jpg",
+     "caption": "Metal vs Glass",
+     "move": "left",
+     "sub": "Workshop"
+    },
+    {
+     "cue": "silver",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/museum_of_kerala_history_at.jpg",
+     "caption": "Direct Reflection",
+     "move": "left",
+     "sub": "No Glass Layer"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/aranmula_mirrors.jpg",
+   "caption": "Perfect Accuracy",
+   "move": "right",
+   "sub": "No Aberrations",
+   "date": "PRESENT DAY",
+   "narration": "Back-surface mirrors में रोशनी अंदर मुड़ने से secondary reflections और optical aberrations पैदा होते हैं। लेकिन Aranmula Kannadi में light सीधे metal alloy से टकराने के कारण ये सभी खामियाँ पूरी तरह खत्म हो जाती हैं।",
+   "shots": [
+    {
+     "cue": "पैदा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/aranmula_temple_jpg.jpg",
+     "caption": "The Final Product",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Aranmula"
+    },
+    {
+     "cue": "टकराने",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/gussmetallschmelze.jpg",
+     "caption": "Handmade Precision",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Kerala"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1723/aranmula_kannadi_raw.jpg",
+   "caption": "The Knowledge of Roots",
+   "move": "right",
+   "sub": "Kerala Museum",
+   "date": "PRESENT DAY",
+   "narration": "Rice bran और marotti tree के बीजों के तेल से घिसकर बना ये 2005 का GI tagged आइना हमारी प्राचीन metallurgy का बेजोड़ सबूत है। क्या हमारे पारंपरिक विज्ञान को और बढ़ावा मिलना चाहिए? कमेंट्स में ज़रूर बताइये। मैं हूँ मीरा... Subscribe कीजिये Polo Hindi को!",
+   "shots": [
+    {
+     "cue": "tagged",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1723/travancore_anchal_box_krishn.jpg",
+     "caption": "Aranmula Legacy",
+     "move": "right",
+     "fit": "contain",
+     "sub": "Polo Hindi"
+    },
+    {
+     "cue": "subscribe",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  }
+ ]
+}
