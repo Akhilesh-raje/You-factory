@@ -1,0 +1,909 @@
+{
+ "title": "ANDAMAN ke 'Salty' Magarmach: Insanon par hamle ki asli wajah kya hai?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/saltieskull_jpg.jpg",
+   "caption": "मगरमच्छ का विशाल कंकाल",
+   "sub": "Museum of Zoology",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "कल्पना कीजिए, एक ऐसा जीव जिसके जबड़े की ताकत 16,414 न्यूटन है। ये दुनिया का सबसे बड़ा रेंगने वाला जीव है, जो न सिर्फ नदियों में, बल्कि खुले समुद्र में भी राज करता है।",
+   "shots": [
+    {
+     "cue": "ताकत",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/andaman_ross_is.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "सिर्फ",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/saltwatercrocodile_maximo.jpg",
+     "caption": "15 फीट लंबा मैक्सिमो",
+     "sub": "St. Augustine",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/andaman.jpg",
+   "caption": "अंडमान के द्वीप",
+   "sub": "Aerial View",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi... आज हम अंडमान के उन 'साल्टी' मगरमच्छों की बात करेंगे जिनकी आक्रामकता ने पूरी दुनिया के वैज्ञानिकों को हैरान कर दिया है। लेकिन क्या आप जानते हैं कि ये खतरनाक शिकारी भारत कैसे पहुँचे?",
+   "shots": [
+    {
+     "cue": "'साल्टी'",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/saltwater_crocodile.jpg",
+     "caption": "अंडमान का साल्टी",
+     "sub": "Andaman Islands",
+     "move": "in"
+    },
+    {
+     "cue": "वैज्ञानिकों",
+     "type": "map",
+     "focus": [
+      "India",
+      "Australia",
+      "Indonesia"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SALTIE RANGE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "अफ्रीका से अंडमान तक का सफर",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Australia"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EVOLUTIONARY ROUTE",
+   "era": 1945,
+   "realm": "India",
+   "date": "25 MILLION YEARS AGO",
+   "narration": "वैज्ञानिकों का मानना है कि मगरमच्छों का ये खानदान करीब 25 मिलियन साल पहले अफ्रीका में शुरू हुआ था। वहाँ से ये धीरे-धीरे एशिया और ऑस्ट्रेलिया की तरफ फैले।",
+   "shots": [
+    {
+     "cue": "अफ्रीका",
+     "type": "map",
+     "focus": [
+      "South Africa",
+      "Dem. Rep. Congo",
+      "Tanzania"
+     ],
+     "highlight": [
+      "Dem. Rep. Congo"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ORIGIN POINT"
+    },
+    {
+     "cue": "एशिया",
+     "type": "map",
+     "focus": [
+      "India",
+      "Myanmar",
+      "Thailand",
+      "Malaysia"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MIGRATION"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/crocodile_crocodylus_porosus.jpg",
+   "caption": "खारे पानी का राजा",
+   "sub": "Estuarine Crocodile",
+   "move": "left",
+   "date": "25 MILLION YEARS AGO",
+   "narration": "इनकी सबसे बड़ी खूबी है समुद्र के खारे पानी में रहने की क्षमता, जो इन्हें दूसरे मगरमच्छों, जैसे कि 'मगर' (Mugger) से अलग बनाती है। इनके पास खास सॉल्ट ग्लैंड्स (salt glands) होते हैं जो शरीर से एक्स्ट्रा नमक निकाल देते हैं।",
+   "shots": [
+    {
+     "cue": "क्षमता",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/crocodylus_porosus_foraging.jpg",
+     "caption": "समुद्र की लहरों में शिकार",
+     "sub": "Philippines Coast",
+     "move": "out"
+    },
+    {
+     "cue": "नमक",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/lagerstroemia_indica_blanco1.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Australia",
+    "Papua New Guinea"
+   ],
+   "highlight": [
+    "Australia"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "590 KM TRAVEL",
+   "date": "25 MILLION YEARS AGO",
+   "narration": "लेकिन क्या ये सिर्फ तैरते हैं? नहीं, ये समुद्र की लहरों और करेंट्स (currents) का इस्तेमाल किसी प्रोफेशनल सर्फर की तरह करते हैं। एक रिसर्च में देखा गया कि एक मगरमच्छ ने सिर्फ 25 दिनों में 590 किलोमीटर का सफर तय किया!",
+   "shots": [
+    {
+     "cue": "लहरों",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/saltwater_crocodile_on_a_riv.jpg",
+     "caption": "पानी में तैरता मगरमच्छ",
+     "sub": "Northern Territory",
+     "move": "left"
+    },
+    {
+     "cue": "सफर",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/crocodile_in_broome_western.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "विशालकाय शरीर और ताकत",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Maximum Weight",
+   "items": [
+    {
+     "label": "Male Saltie",
+     "value": "1,500 KG",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Female Saltie",
+     "value": "120 KG",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "एक एडल्ट मेल साल्टी 6 मीटर यानी करीब 20 फीट तक लंबा हो सकता है और इसका वजन 1,500 किलो तक पहुँच जाता है। सोचिए, ये एक छोटी कार से भी भारी और लंबा होता है।",
+   "shots": [
+    {
+     "cue": "भारी",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/cassius_the_salt_water_croco.jpg",
+     "caption": "कैसियस: दुनिया का सबसे बड़ा मगरमच्छ",
+     "sub": "Australia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/saltieskull_jpg.jpg",
+   "caption": "विशाल जबड़ा",
+   "sub": "Skull Structure",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "इनका सिर इतना भारी होता है कि अकेले सिर का वजन ही 200 किलो से ज्यादा हो सकता है। इसी सिर में छिपी होती है वो मांसपेशियां जो इन्हें दुनिया का सबसे ताकतवर बाइट देती हैं।",
+   "shots": [
+    {
+     "cue": "मांसपेशियां",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/large_crocodile_in_park.jpg",
+     "caption": "बड़ा मगरमच्छ",
+     "sub": "Conservation Park",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/crocodile_in_broome_western.jpg",
+   "caption": "खाना खाता मगरमच्छ",
+   "sub": "Broome Zoo",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "दिलचस्प बात ये है कि इनके जबड़े बंद करने की ताकत तो बेमिसाल है, लेकिन खोलने वाली मांसपेशियां बहुत कमजोर होती हैं। अगर कोई इनके मुंह को कसकर पकड़ ले, तो ये उसे खोल नहीं पाएंगे। पर क्या आप जानते हैं कि ये इतने बड़े शरीर के साथ शिकार कैसे करते हैं?",
+   "shots": [
+    {
+     "cue": "जबड़े",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/saltwater_crocodile_crocodyl.jpg",
+     "caption": "खुला हुआ मुंह",
+     "sub": "Adelaide River",
+     "move": "out"
+    },
+    {
+     "cue": "शिकार",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/crocodylus_porosus_feeding_f.jpg",
+     "caption": "फीडिंग फ्रेंजी",
+     "sub": "Group Feeding",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "डेथ रोल और शिकार का तरीका",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/saltwater_crocodile_in_sunda.jpg",
+   "caption": "सुंदरबन का शिकारी",
+   "sub": "Hunting Mode",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "ये शिकारी 'घात लगाकर' हमला करने में माहिर होते हैं। ये पानी की सतह के नीचे बिल्कुल शांत रहते हैं और जैसे ही कोई जानवर किनारे पर पानी पीने आता है—झपट्टा! ये अपने शिकार को सीधे गहरे पानी में खींच ले जाते हैं।",
+   "shots": [
+    {
+     "cue": "शांत",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/saltwater_crocodiles_of_sund.jpg",
+     "caption": "धूप सेंकता मगरमच्छ",
+     "sub": "Riverbank",
+     "move": "left"
+    },
+    {
+     "cue": "हैझपट्टा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/crocodylus_porosus_feeding_f.jpg",
+     "caption": "अचानक हमला",
+     "sub": "Action Shot",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/magnt_sweetheart_jpg.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "यहाँ शुरू होता है इनका मशहूर 'डेथ रोल' (Death Roll)। ये अपने शिकार को पकड़कर पानी में गोल-गोल घूमते हैं ताकि मांस के टुकड़े अलग हो सकें। ये बंदरों को उनकी पूंछ से मारकर पानी में गिराने तक की समझ रखते हैं।",
+   "shots": [
+    {
+     "cue": "टुकड़े",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/saltwater_crocodile_in_sunda.jpg",
+     "caption": "शिकार के साथ मगरमच्छ",
+     "sub": "Sundarbans",
+     "move": "in"
+    },
+    {
+     "cue": "बंदरों",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/captivated_saltwater_crocodi.jpg",
+     "caption": "कैद में मगरमच्छ",
+     "sub": "Breeding Center",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/dugong_jpg.jpg",
+   "caption": "डूगोंग: एक संभावित शिकार",
+   "sub": "Andaman Sea",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "इनकी डाइट में मछली, कछुए, पक्षी और यहाँ तक कि बड़े भैंसे और बाघ भी शामिल हो सकते हैं। अंडमान में ये अक्सर समुद्र के किनारे पाए जाने वाले जानवरों और कभी-कभी बदकिस्मत इंसानों पर भी हमला कर देते हैं। लेकिन ये इतने आक्रामक क्यों हैं?",
+   "shots": [
+    {
+     "cue": "सकते",
+     "type": "info",
+     "kind": "bars",
+     "title": "Diet Variety",
+     "sub": "Prey Type",
+     "items": [
+      {
+       "label": "Fish",
+       "value": 40.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Mammals",
+       "value": 30.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Reptiles",
+       "value": 20.0,
+       "color": "#2b8a57"
+      },
+      {
+       "label": "Birds",
+       "value": 10.0,
+       "color": "#2457a6"
+      }
+     ]
+    },
+    {
+     "cue": "आक्रामक",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/saltwater_crocodile.jpg",
+     "caption": "गुस्सैल साल्टी",
+     "sub": "Aggressive Stance",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "इलाके की जंग और जेंडर का रहस्य",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/saltwater_crocodile_on_a_riv.jpg",
+   "caption": "अपने इलाके में",
+   "sub": "Territorial Guard",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "असली वजह है 'टेरिटोरियलिटी' यानी अपने इलाके को लेकर जुनून। साल्टवाटर मगरमच्छ दुनिया के सबसे कम सामाजिक और सबसे ज्यादा आक्रामक मगरमच्छ माने जाते हैं। बड़े मेल मगरमच्छ सबसे अच्छे इलाकों पर कब्जा कर लेते हैं।",
+   "shots": [
+    {
+     "cue": "जुनून",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/large_crocodile_in_park.jpg",
+     "caption": "विशालकाय मेल",
+     "sub": "Dominant Male",
+     "move": "out"
+    },
+    {
+     "cue": "कब्जा",
+     "type": "map",
+     "focus": [
+      "India",
+      "Sri Lanka",
+      "Bangladesh"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SUNDA TERRITORY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/hatchling_saltwater_crocodil.jpg",
+   "caption": "युवा मगरमच्छ",
+   "sub": "Juvenile",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "छोटे और युवा मगरमच्छों को इन इलाकों से बाहर खदेड़ दिया जाता है, जिसकी वजह से वे नए इलाकों की तलाश में समुद्र के किनारे या इंसानी बस्तियों के पास पहुँच जाते हैं। और यही संघर्ष की शुरुआत होती है।",
+   "shots": [
+    {
+     "cue": "खदेड़",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/crocodylus_porosus_foraging.jpg",
+     "caption": "किनारे पर भटकता",
+     "sub": "Coastal Search",
+     "move": "left"
+    },
+    {
+     "cue": "बस्तियों",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/cellular_jail_or_kaalaapani.jpg",
+     "caption": "पोर्ट ब्लेयर का इलाका",
+     "sub": "Human Settlement",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/front_view_of_cellular_jail.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "मगरमच्छों के बच्चों का जेंडर भी एक पहेली है। ये तापमान पर निर्भर करता है। अगर अंडों का तापमान 30 से 32 डिग्री के बीच है, तो 86% बच्चे मेल होंगे। क्या आप सोच सकते हैं कि ग्लोबल वार्मिंग इनके भविष्य को कैसे बदल सकती है?",
+   "shots": [
+    {
+     "cue": "तापमान",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/female_croc.jpg",
+     "caption": "मादा मगरमच्छ",
+     "sub": "Nesting Female",
+     "move": "in"
+    },
+    {
+     "cue": "भविष्य",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/hatchling_saltwater_crocodil.jpg",
+     "caption": "नन्हा बच्चा",
+     "sub": "Fresh Hatchling",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "अंडमान का बदलता माहौल",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/havelock_andaman_nicobar_isl.jpg",
+   "caption": "हैवलॉक का बीच",
+   "sub": "Tourist Spot",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "अंडमान के हैवलॉक और नील आइलैंड जैसे खूबसूरत टूरिस्ट स्पॉट्स पर अब मगरमच्छों की मौजूदगी एक बड़ी चिंता बन गई है। सुनामी के बाद इनके हैबिटेट में काफी बदलाव आया और ये उन जगहों पर भी दिखने लगे जहाँ पहले कभी नहीं थे।",
+   "shots": [
+    {
+     "cue": "चिंता",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/andaman_ross_is.jpg",
+     "caption": "रॉस आइलैंड",
+     "sub": "Post-Tsunami View",
+     "move": "right"
+    },
+    {
+     "cue": "बदलाव",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/coral_reef_elephant_beach_an.jpg",
+     "caption": "कोरल रीफ",
+     "sub": "Elephant Beach",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/ianthoenascolumboidessmit.jpg",
+   "caption": "अंडमान का राजा",
+   "move": "in",
+   "sub": "Crocodylus porosus",
+   "date": "PRESENT DAY",
+   "narration": "इंसानों और मगरमच्छों के बीच इस संघर्ष का कोई आसान हल नहीं है। एक तरफ इन शानदार जीवों का संरक्षण जरूरी है, तो दूसरी तरफ लोगों की सुरक्षा। पर एक बात साफ है—अंडमान का असली राजा आज भी ये साल्टी ही है।",
+   "shots": [
+    {
+     "cue": "हल",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/andaman_law_college.jpg",
+     "caption": "अंडमान का प्रशासन",
+     "sub": "Port Blair",
+     "move": "out"
+    },
+    {
+     "cue": "सुरक्षा",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/ross_island_netaji_subhas_bo.jpg",
+     "caption": "सुरक्षित पर्यटन",
+     "sub": "Ross Island",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/the_coral_reef_at_the_andama.jpg",
+   "caption": "अंडमान का समुद्र",
+   "sub": "Havelock",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "क्या आपको लगता है कि टूरिस्ट बीचेस पर मगरमच्छों को रोकने के लिए नेट लगाना सही रास्ता है? अपनी राय कमेंट्स में जरूर बताएं। मैं हूँ मीरा, और ये था Polo Hindi—हर दिन एक नई कहानी के लिए सब्सक्राइब करें, और मिलते हैं अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "रास्ता",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/shaheed_island_andaman_islan.jpg",
+     "caption": "नील आइलैंड",
+     "sub": "Shaheed Dweep",
+     "move": "left"
+    },
+    {
+     "cue": "कहानी",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/andeman_padauk_05.jpg",
+     "caption": "अंडमान का राजकीय पेड़",
+     "sub": "Andaman Padauk",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "दिमाग और धीरज का खेल",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/journal_pone_0031781_g003.jpg",
+   "caption": "शांत बैठा साल्टी",
+   "move": "in",
+   "sub": "Northern Territory",
+   "date": "PRESENT DAY",
+   "narration": "इन मगरमच्छों की एक और खूबी है जो आपको दंग कर देगी—इनका गजब का धीरज। साल्टी मगरमच्छ बिना कुछ खाए कई महीनों तक जिंदा रह सकते हैं। जब शिकार नहीं मिलता, तो ये अपनी एनर्जी बचाने के लिए घंटों तक पानी में किसी लकड़ी के लट्ठे की तरह बिल्कुल शांत पड़े रहते हैं... जैसे कोई पत्थर।",
+   "shots": [
+    {
+     "cue": "धीरज",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/saltwater_crocodiles_of_sund.jpg",
+     "caption": "धूप सेंकता मगरमच्छ",
+     "sub": "Sundarbans",
+     "move": "in"
+    },
+    {
+     "cue": "पत्थर",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/elephant_at_andaman_and_nico.jpg",
+     "caption": "विशालकाय मगरमच्छ",
+     "move": "in",
+     "sub": "Conservation Park"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/the_coral_reef_at_the_andama.jpg",
+   "caption": "अंडमान का कोरल रीफ",
+   "sub": "Havelock Island",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "क्या आप जानते हैं कि ये पानी के नीचे अपनी धड़कन को इतना धीमा कर सकते हैं कि ऑक्सीजन की भारी बचत हो सके? इसी वजह से ये दो घंटे से भी ज्यादा समय तक पानी के अंदर डूबे रह सकते हैं। रिसर्च बताती है कि ये 15 मीटर से भी ज्यादा गहराई तक गोता लगा सकते हैं। पर क्या इनका दिमाग भी उतना ही तेज है?",
+   "shots": [
+    {
+     "cue": "धड़कन",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/havelock_island_canopy_of_tr.jpg",
+     "caption": "",
+     "move": "in"
+    },
+    {
+     "cue": "गहराई",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/coral_reef_elephant_beach_an.jpg",
+     "caption": "एलिफेंट बीच का समुद्र",
+     "sub": "Andaman",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/ross_island_trees_panoramio.jpg",
+   "caption": "मगरमच्छ की खोपड़ी",
+   "move": "in",
+   "sub": "Museum of Zoology",
+   "date": "PRESENT DAY",
+   "narration": "इनका दिमाग इनके शरीर के वजन का सिर्फ 0.05% होता है, लेकिन इसे छोटा समझने की गलती मत कीजिएगा। ये शिकारी काफी स्मार्ट होते हैं और अपने शिकार के माइग्रेशन रूट्स (migration routes) को याद रखते हैं। ये मौसम बदलते ही समझ जाते हैं कि शिकार किस रास्ते से आएगा।",
+   "shots": [
+    {
+     "cue": "स्मार्ट",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/captivated_saltwater_crocodi.jpg",
+     "caption": "मगरमच्छ का व्यवहार",
+     "sub": "Karamjal, Sundarbans",
+     "move": "out"
+    },
+    {
+     "cue": "रास्ते",
+     "type": "map",
+     "focus": [
+      "India",
+      "Myanmar",
+      "Thailand",
+      "Indonesia"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MIGRATION ROUTES"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/saltwatercrocodile_maximo.jpg",
+   "caption": "ग्रुप फीडिंग",
+   "move": "out",
+   "sub": "Social Interaction",
+   "date": "PRESENT DAY",
+   "narration": "साल्टी मगरमच्छों के बीच का तालमेल भी काफी दिलचस्प है। हालांकि ये बहुत आक्रामक होते हैं, लेकिन इनके सोशल सिस्टम काफी डायनेमिक होते हैं। कुछ मगरमच्छों को 5 साल तक एक ही ग्रुप या इलाके में साथ रहते हुए देखा गया है, जो उनकी गहरी समझ को दिखाता है। लेकिन इनकी सबसे बड़ी खूबी ज़मीन पर नहीं, समुद्र में दिखती है।",
+   "shots": [
+    {
+     "cue": "तालमेल",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/lagerstroemia_indica_blanco1.jpg",
+     "caption": "इलाके का राजा",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Territorial Behavior"
+    },
+    {
+     "cue": "समुद्र",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/andaman.jpg",
+     "caption": "समुद्र की लहरों में",
+     "move": "out",
+     "sub": "Coastal Foraging"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/crocodile_crocodylus_porosus.jpg",
+   "caption": "अंडमान के द्वीप",
+   "move": "out",
+   "sub": "Aerial View",
+   "date": "PRESENT DAY",
+   "narration": "इनके शरीर पर कभी-कभी समुद्री जीव, जैसे 'बार्नैकल्स' (barnacles) जम जाते हैं। ये इस बात का पक्का सबूत है कि ये शिकारी हफ्तों तक खुले समुद्र में सफर करते रहते हैं। ये ज़मीन से मीलों दूर, गहरे नीले समंदर में भी शिकार करने की हिम्मत रखते हैं। और इस लंबे सफर के बाद शुरू होती है एक नई पीढ़ी की कहानी।",
+   "shots": [
+    {
+     "cue": "सफर",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/saltwater_crocodile_crocodyl.jpg",
+     "caption": "तैरता हुआ साल्टी",
+     "sub": "Adelaide River",
+     "move": "in"
+    },
+    {
+     "cue": "कहानी",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/magnt_sweetheart_jpg.jpg",
+     "caption": "नन्हा मगरमच्छ",
+     "move": "out",
+     "sub": "Life Cycle"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/female_croc.jpg",
+   "caption": "मादा साल्टी",
+   "sub": "Nesting Female",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "इनकी मादाएं बहुत ही प्रोटेक्टिव होती हैं। वे कीचड़ और पौधों से करीब 175 सेंटीमीटर लंबा घोंसला बनाती हैं। अंडों को सही गर्मी देने के लिए वे घोंसले के चारों तरफ पत्तों का ढेर लगा देती हैं, जिससे गजब की गर्माहट पैदा होती है। एक बार में ये 40 से 90 अंडे तक दे सकती हैं। लेकिन इन मासूम बच्चों का भविष्य इंसानों के हाथों में है।",
+   "shots": [
+    {
+     "cue": "घोंसला",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/cellular_jail_or_kaalaapani.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "भविष्य",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/front_view_of_cellular_jail.jpg",
+     "caption": "हफ्तों पुराना बच्चा",
+     "move": "out",
+     "sub": "Hatchling"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "इंसानी दुनिया और साल्टी का भविष्य",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/ianthoenascolumboidessmit.jpg",
+   "caption": "अंडमान का इतिहास",
+   "move": "out",
+   "sub": "Port Blair",
+   "date": "PRESENT DAY",
+   "narration": "इतिहास गवाह है कि 1970 के दशक तक इन मगरमच्छों का शिकार उनकी कीमती खाल के लिए बड़े पैमाने पर किया जाता था। आज ये IUCN की 'लीस्ट कंसर्न' कैटेगरी में हैं, लेकिन इंसानी दखल और अवैध शिकार आज भी इनके लिए एक बड़ा चैलेंज बना हुआ है। इस चैलेंज के बीच कुछ ऐसे मगरमच्छ भी थे जिन्होंने इतिहास रच दिया।",
+   "shots": [
+    {
+     "cue": "खाल",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/havelock_andaman_nicobar_isl.jpg",
+     "caption": "मगरमच्छ की खाल",
+     "move": "out",
+     "sub": "Texture View"
+    },
+    {
+     "cue": "चैलेंज",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/andaman_law_college.jpg",
+     "caption": "अंडमान प्रशासन",
+     "sub": "Port Blair",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/cassius_the_salt_water_croco.jpg",
+   "caption": "कैसियस",
+   "sub": "Largest Captive Croc",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "दुनिया के सबसे बड़े मगरमच्छों की बात करें, तो फिलीपींस का 'लोलोंग' (Lolong) एक लेजेंड था। उसकी लंबाई 6.17 मीटर थी और वजन 1,000 किलो से ज्यादा। ऐसे ही ऑस्ट्रेलिया का 'कैसियस' (Cassius) भी दशकों तक दुनिया का सबसे बड़ा कैप्टिव मगरमच्छ रहा। इनकी ताकत का अंदाजा लगाना भी मुश्किल है। मलेशिया में तो एक ऐसा मगरमच्छ था जिससे पूरी नदी थर्राती थी।",
+   "shots": [
+    {
+     "cue": "किलो",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/journal_pone_0031781_g003.jpg",
+     "caption": "",
+     "move": "out"
+    },
+    {
+     "cue": "मुश्किल",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/dugong_jpg.jpg",
+     "caption": "स्वीटहार्ट मगरमच्छ",
+     "move": "out",
+     "sub": "Darwin Museum"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/elephant_at_andaman_and_nico.jpg",
+   "caption": "शिकार के साथ साल्टी",
+   "move": "out",
+   "sub": "Sundarbans",
+   "date": "PRESENT DAY",
+   "narration": "मलेशिया में 'बुजांग सेनांग' (Bujang Senang) नाम का एक आदमखोर मगरमच्छ बहुत मशहूर था, जिसकी लंबाई करीब 5.7 मीटर थी। ये कहानियाँ हमें याद दिलाती हैं कि जब एक साल्टी अपनी पूरी ताकत पर होता है, तो उसके सामने कोई नहीं टिक सकता।",
+   "shots": [
+    {
+     "cue": "मशहूर",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/andeman_padauk_05.jpg",
+     "caption": "मगरमच्छ का हमला",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Broome Zoo"
+    },
+    {
+     "cue": "साल्टी",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/havelock_island_canopy_of_tr.jpg",
+     "caption": "हैवलॉक का समुद्र तट",
+     "move": "out",
+     "sub": "Andaman"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/ross_island_trees_panoramio.jpg",
+   "caption": "अंडमान के जंगल",
+   "move": "out",
+   "sub": "Tropical Canopy",
+   "date": "PRESENT DAY",
+   "narration": "अंडमान में बढ़ते हमलों की असली वजह है—इलाकों का ओवरलैप होना। जब इंसान उन मैंग्रोव और नदियों के पास पहुँचते हैं जहाँ ये मगरमच्छ सदियों से रह रहे हैं, तो संघर्ष होना लाज़मी है। ये अपनी टेरिटरी बचाने के लिए किसी भी हद तक जा सकते हैं। तो क्या साल्टी सिर्फ एक विलेन है या कुछ और?",
+   "shots": [
+    {
+     "cue": "ओवरलैप",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/shaheed_island_andaman_islan.jpg",
+     "caption": "इंसानी बस्ती",
+     "move": "out",
+     "sub": "Port Blair"
+    },
+    {
+     "cue": "विलेन",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/ross_island_netaji_subhas_bo.jpg",
+     "caption": "खतरनाक साल्टी",
+     "move": "out",
+     "sub": "Crocodylus porosus"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/andaman_ross_is.jpg",
+   "caption": "अंडमान का राजकीय पेड़",
+   "move": "left",
+   "sub": "Nature of Andaman",
+   "date": "PRESENT DAY",
+   "narration": "साल्टी मगरमच्छ कोई साधारण जानवर नहीं, बल्कि करोड़ों सालों से चला आ रहा एक परफेक्ट सर्वाइवर (survivor) है। अंडमान की खूबसूरती के पीछे छिपा ये खतरनाक सच ही उसे इतना रोमांचक बनाता है। ये हमारे इकोसिस्टम का वो बैलेंस बनाए रखते हैं जो प्रकृति के लिए बहुत जरूरी है। पर क्या हम उनके साथ रह सकते हैं?",
+   "shots": [
+    {
+     "cue": "सर्वाइवर",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/saltwatercrocodile_maximo.jpg",
+     "caption": "अंडमान का हाथी",
+     "move": "left",
+     "sub": "Island Wildlife"
+    },
+    {
+     "cue": "बैलेंस",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/lagerstroemia_indica_blanco1.jpg",
+     "caption": "समुद्री जीवन",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Coral Ecosystem"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20261230r1725/andaman.jpg",
+   "caption": "नील आइलैंड",
+   "move": "left",
+   "sub": "Shaheed Dweep",
+   "date": "PRESENT DAY",
+   "narration": "अंडमान का असली राज यही है कि यहाँ का असली मालिक इंसान नहीं, बल्कि ये प्राचीन शिकारी हैं। क्या आपको लगता है कि हमें इन खतरनाक इलाकों में इंसानी दखल पूरी तरह बंद कर देना चाहिए? अपनी राय कमेंट्स में जरूर बताएं। सब्सक्राइब करें Polo Hindi को ऐसी ही कहानियों के लिए। मिलते हैं अगले मैप पर।",
+   "shots": [
+    {
+     "cue": "दखल",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/crocodile_crocodylus_porosus.jpg",
+     "caption": "रॉस आइलैंड के पेड़",
+     "move": "left",
+     "sub": "South Andaman"
+    },
+    {
+     "cue": "कहानियों",
+     "type": "image",
+     "src": "images/bharat-ep20261230r1725/saltwater_crocodile_on_a_riv.jpg",
+     "caption": "अंडमान का पर्यटन",
+     "move": "left",
+     "sub": "Ross Island"
+    }
+   ]
+  }
+ ]
+}
