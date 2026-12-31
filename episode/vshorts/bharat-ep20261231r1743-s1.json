@@ -1,0 +1,55 @@
+{
+ "title": "चौखट पर लाल गेरू / और चावल का रहस्य?",
+ "shortTitle": [
+  "चौखट पर लाल गेरू",
+  "और चावल का रहस्य?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261231r1743/aipan_design.jpg",
+   "caption": "ऐपण कला",
+   "sub": "कुमाऊं",
+   "move": "in",
+   "fit": "contain",
+   "narration": "उत्तराखंड के कुमाऊं में घरों के दरवाजों पर लाल गेरू पोतकर पिसे हुए चावल के सफेद घोल से बारीक रेखाएं खींची जाती हैं।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261231r1743/aipan_wall_art_in_dehradun.jpg",
+   "caption": "दीवार पर ऐपण",
+   "sub": "देहरादून",
+   "move": "left",
+   "fit": "contain",
+   "narration": "इसे 'ऐपण' कहते हैं, जो संस्कृत के लेपन शब्द से बना है। लाल रंग सौभाग्य और उर्वरता का प्रतीक माना जाता है।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261231r1743/baijnath_temple.jpg",
+   "caption": "पवित्र परंपरा",
+   "sub": "उत्तराखंड",
+   "move": "out",
+   "narration": "मान्यता है कि ये ज्यामितीय आकृतियां दैवीय शक्तियों को बुलाती हैं और बुरी नजर को घर से दूर रखती हैं।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261231r1743/india_kumaon.jpg",
+   "caption": "Polo Hindi",
+   "sub": "कुमाऊं की खोज",
+   "move": "right",
+   "fit": "contain",
+   "narration": "इस प्राचीन पहाड़ी रहस्य की पूरी कहानी देखिए Polo Hindi के मुख्य वीडियो में!",
+   "shots": []
+  }
+ ]
+}

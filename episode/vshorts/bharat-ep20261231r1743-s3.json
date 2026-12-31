@@ -1,0 +1,62 @@
+{
+ "title": "अल्मोड़ा और चंद / राजाओं की ये कला?",
+ "shortTitle": [
+  "अल्मोड़ा और चंद",
+  "राजाओं की ये कला?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261231r1743/fort_and_the_capital_city_of.jpg",
+   "caption": "चंपावत का किला",
+   "sub": "चंद राजवंश की भूमि",
+   "move": "in",
+   "old": true,
+   "narration": "कुमाऊं की विश्वप्रसिद्ध ऐपण कला का असली विकास अल्मोड़ा में चंद राजवंश के शासनकाल के दौरान हुआ था।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "CHAND KINGDOM",
+   "narration": "दसवीं सदी में सोम चंद ने इस वंश की नींव रखी और धीरे-धीरे यह लोक कला हर घर की चौखट तक पहुंच गई।",
+   "shots": [],
+   "bg": "images/bharat-ep20261231r1743/panorama_of_himalayas_from_r.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261231r1743/aipan_design.jpg",
+   "caption": "पीढ़ियों की विरासत",
+   "sub": "कुमाऊं",
+   "move": "out",
+   "fit": "contain",
+   "narration": "माताओं ने अपनी बेटियों और बहुओं को सिखाकर बिना किसी जाति भेद के इस कला को सदियों तक जिंदा रखा।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20261231r1743/kosi_river_valley_near_almor.jpg",
+   "caption": "Polo Hindi",
+   "sub": "अल्मोड़ा का इतिहास",
+   "move": "right",
+   "narration": "कुमाऊं के इस अनदेखे शाही इतिहास को जानने के लिए जुड़िए Polo Hindi से!",
+   "shots": []
+  }
+ ]
+}
