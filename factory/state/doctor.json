@@ -1,13 +1,5 @@
 [
  {
-  "run": "51914564850",
-  "date": "2026-12-26 07:35",
-  "step": "1 Find topic",
-  "kind": "unknown",
-  "summary": "The doctor's AI was unavailable (All free LLMs failed:\n  gemini/gemini-flash-latest: HTTP 429 for https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateC), so this wasn't diagnosed.",
-  "action": "opened an issue and re-ran once"
- },
- {
   "run": "51915540357",
   "date": "2026-12-26 07:44",
   "step": "1 Find topic",
@@ -798,5 +790,13 @@
   "kind": "needs_user",
   "summary": "The YouTube upload failed because the Google/YouTube OAuth authentication token has expired or been revoked, causing all upload attempts since December 28 to fail during authentication.",
   "action": "opened an issue for you"
+ },
+ {
+  "run": "52991738273",
+  "date": "2026-12-31 15:48",
+  "step": "6 Upload to YouTube",
+  "kind": "quota",
+  "summary": "YouTube's daily video upload limit has been reached for this channel. YouTube restricts how many videos can be uploaded within a 24-hour window.",
+  "action": "free daily limit - the next scheduled run retries (limits reset at midnight Pacific)"
  }
 ]
