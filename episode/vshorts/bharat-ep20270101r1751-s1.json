@@ -1,0 +1,39 @@
+{
+ "title": "20°C MEIN BARAF? / ICE STUPA KA JADU",
+ "shortTitle": [
+  "20°C MEIN BARAF?",
+  "ICE STUPA KA JADU"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20270101r1751/ice_stupas_near_phyang_monas.jpg",
+   "caption": "Ice Stupa",
+   "sub": "Ladakh",
+   "move": "in",
+   "narration": "Ladakh ki 20 degree garmi mein bhi yeh baraf ka pahad nahi pighalta! Iska raaz hai iska 'Conical Shape'।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "narration": "Ek cone ka surface area bahut kam hota hai, isliye suraj ki garmi ise chu nahi pati।",
+   "shots": [],
+   "src": "images/bharat-ep20270101r1751/smiling_nomads_of_changpa.jpg"
+  },
+  {
+   "type": "stat",
+   "value": "25M Litres",
+   "label": "Water Stored",
+   "narration": "Bina kisi bijli ke, sirf gravity se banaye gaye yeh stupas karodon litre paani bachate hain। Puri kahani Polo Hindi par dekhiye!",
+   "shots": [],
+   "bg": "images/bharat-ep20270101r1751/mountains_of_ladakh.jpg"
+  }
+ ]
+}

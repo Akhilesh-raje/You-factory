@@ -1,0 +1,695 @@
+{
+ "title": "Ladakh Ke Registan Mein Baraf Kaise Bachayi? | ICE STUPA Ka Raaz",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/ice_stupas_near_phyang_monas.jpg",
+   "caption": "Phyang mein Ice Stupa",
+   "sub": "February 2018",
+   "move": "in",
+   "date": "2014",
+   "narration": "May ka mahina hai, dhoop tez hai, aur temperature 20 degree tak pahunch gaya hai... lekin aapke saamne baraf ka ek 6 meter uncha pahad khada hai jo pighalne ka naam nahi le raha।",
+   "shots": [
+    {
+     "cue": "degree",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/ladakh_landscape_during_summ.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/mountains_of_ladakh.jpg",
+   "caption": "Ladakh ke vishal pahad",
+   "sub": "Taglang La",
+   "move": "out",
+   "date": "2014",
+   "narration": "Main hoon Meera, aur aap dekh rahe hain Polo Hindi—aur sach kahun toh is kahani ne mera dimaag ghuma diya।",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2457a6",
+     "guide": false,
+     "margin": 0.25,
+     "label": "LADAKH, INDIA"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/ladakh_landscape_during_summ.jpg",
+   "caption": "Sakti Valley ka landscape",
+   "sub": "Summer season",
+   "move": "in",
+   "date": "2014",
+   "narration": "Ladakh ke is sookhe registan mein, jahan baraf ko dhoop se bachana namumkin lagta tha, wahan ek engineer ne physics ka aisa istemal kiya ki poori duniya hairan reh gayi... lekin yeh sab shuru hua ek pyaase khet se।",
+   "shots": [
+    {
+     "cue": "physics",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/aerial_view_of_landscape_of.jpg",
+     "caption": "Tso Moriri ka aerial view",
+     "sub": "September 2021",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PYAASA REGISTAN",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Annual Rainfall",
+   "sub": "Millimetres",
+   "items": [
+    {
+     "label": "Ladakh",
+     "value": 50.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Mumbai",
+     "value": 2200.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "Ladakh ek high-altitude cold desert hai, jahan saal bhar mein 50 millimetre se bhi kam baarish hoti hai—sochiye, lagbhag na ke barabar।",
+   "shots": [
+    {
+     "cue": "barabar",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/india_ladakh_trekking_063_sh.jpg",
+     "caption": "Ladakh ki nomadic Chang-pa mahila",
+     "sub": "Changthang valley",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "China",
+    "Pakistan"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "THE HIMALAYAS",
+   "date": "PRESENT DAY",
+   "narration": "Yahan kheti puri tarah se pighalti hui baraf par nirbhar hai, lekin Spring ke mausam mein, jab kisanon ko beej bone ke liye sabse zyada paani chahiye hota hai, tab nadiyaan sookh jati hain।",
+   "shots": [
+    {
+     "cue": "spring",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/smiling_nomads_of_changpa.jpg",
+     "caption": "Changpa nomads",
+     "sub": "April 2026",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/hial_campus_2023.jpg",
+   "caption": "HIAL Campus",
+   "sub": "December 2023",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Climate change ne mushkil aur badha di hai—garmiyan jaldi aati hain, baraf tezi se pighalti hai, aur kheti ke liye paani ka timing bigad gaya hai... lekin tabhi Sonam Wangchuk ne ek ajeeb cheez dekhi।",
+   "shots": [
+    {
+     "cue": "wangchuk",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/the_matterhorn_as_seen_from.jpg",
+     "caption": "",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PUL KE NEECHE KA RAAZ",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/image_from_page_328_of_trave.jpg",
+   "caption": "Old Himalayan Bridge",
+   "sub": "Archival photo",
+   "move": "in",
+   "date": "2013",
+   "narration": "May ke mahine mein, Wangchuk ne ek pul ke neeche baraf dekhi—Ladakh ki sabse kam unchai par bhi woh baraf pighli nahi thi kyunki us par seedhi dhoop nahi pad rahi thi।",
+   "shots": [
+    {
+     "cue": "pighli",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/aerial_view_of_ice_stupa_and.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "The Sun Problem",
+   "items": [
+    {
+     "label": "Flat Ice",
+     "value": "Melts Fast",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Shaded Ice",
+     "value": "Lasts Longer",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2013",
+   "narration": "Unhe samajh aaya ki agar baraf ko dhoop se bachaya jaye, toh woh garmiyon tak tik sakti hai—lekin itni sari baraf ko shade kaise den? Ek bada chhatri toh laga nahi sakte।",
+   "shots": [
+    {
+     "cue": "chhatri",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/the_matterhorn_as_seen_from.jpg",
+     "caption": "Matterhorn's natural shade",
+     "sub": "Swiss Alps",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/aerial_view_of_ice_stupa_and.jpg",
+   "caption": "Ice Stupa ka aerial view",
+   "sub": "Phyang Monastery",
+   "move": "in",
+   "date": "2013",
+   "narration": "Tab unhe ek idea aaya: Geometry! Agar baraf ko ek kon yaani cone ki shape mein jama kiya jaye, toh kya hoga? Jawab unke andaze se bhi behtar nikla।",
+   "shots": [
+    {
+     "cue": "cone",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/schamanismus_fr_her_und_heut.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "THERMAL GEOMETRY KA KAMAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Surface Area Comparison",
+   "items": [
+    {
+     "label": "Flat Sheet",
+     "value": "High Surface",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Cone",
+     "value": "Low Surface",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2014",
+   "narration": "Ek cone ka surface area uske volume ke muqable bahut kam hota hai—iska matlab hai ki bahut saari baraf ka sirf ek chhota sa hissa hi dhoop ke samne hota hai।",
+   "shots": [
+    {
+     "cue": "dhoop",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/geisterbeschw_rer_anfang_des.jpg",
+     "caption": "",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/ice_stupas_near_phyang_monas.jpg",
+   "caption": "Ice Stupa structure",
+   "sub": "Ladakh",
+   "move": "in",
+   "date": "2014",
+   "narration": "Is shape ki wajah se baraf 10 guna dheere pighalti hai, aur sabse mazedar baat? Ise banane ke liye kisi machine ya bijli ki zaroorat nahi hai।",
+   "shots": [
+    {
+     "cue": "bijli",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/mountains_of_ladakh.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/hial_campus_2023.jpg",
+   "caption": "Sustainable innovation",
+   "sub": "HIAL",
+   "move": "out",
+   "date": "2014",
+   "narration": "Bas ek pipe ko upar pahad se neeche laya jata hai, aur gravity ke pressure se paani raat ke waqt hawa mein spray kiya jata hai, jahan woh turant jam kar ek stupa ban jata hai... par kya yeh bade paimane par kaam karega?",
+   "shots": [
+    {
+     "cue": "spray",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/aerial_view_of_landscape_of.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "DUNIYA BHAR MEIN FAILTA JADU",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/india_ladakh_trekking_063_sh.jpg",
+   "caption": "",
+   "move": "out",
+   "fit": "contain",
+   "date": "2016-2026",
+   "narration": "Pehla prototype 1,50,000 litre paani store karne mein kamyab raha, aur 2016 mein Wangchuk ko iske liye Rolex Award se nawaza gaya।",
+   "shots": [
+    {
+     "cue": "rolex",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/schamanismus_fr_her_und_heut.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Switzerland"
+   ],
+   "highlight": [
+    "India",
+    "Chile",
+    "Switzerland"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "GLOBAL DEPLOYMENT",
+   "date": "2016-2026",
+   "narration": "Aaj Ladakh mein aise 25 se zyada stupas hain jo karodon litre paani bacha rahe hain, aur yeh technology ab Chile ke Andes pahadon aur Switzerland tak pahunch gayi hai।",
+   "shots": [
+    {
+     "cue": "switzerland",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/geisterbeschw_rer_anfang_des.jpg",
+     "caption": "Swiss Alps",
+     "move": "out",
+     "sub": "Zermatt"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/image_from_page_328_of_trave.jpg",
+   "caption": "SECMOL / HIAL Legacy",
+   "move": "out",
+   "sub": "Ladakh",
+   "date": "2016-2026",
+   "narration": "Lekin Sonam Wangchuk sirf ek engineer nahi hain—unka safar kendriya vidyalaya se lekar hunger strikes tak bahut hi uthal-puthal bhara raha hai, jisne unhe ek activist bana diya।",
+   "shots": [
+    {
+     "cue": "activist",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/smiling_nomads_of_changpa.jpg",
+     "caption": "",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "EK NAYI UMEED",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/ladakh_landscape_during_summ.jpg",
+   "caption": "",
+   "move": "left",
+   "date": "2026",
+   "narration": "Unhe 2025 mein arrest bhi kiya gaya, lekin unka junoon nahi kam hua—chahe woh NEET paper leak ke khilaf protests hon ya Ladakh ki autonomy ki mang, woh hamesha datte rahe।",
+   "shots": [
+    {
+     "cue": "protests",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/the_matterhorn_as_seen_from.jpg",
+     "caption": "Ladakh's resilient people",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Chang-pa region"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/aerial_view_of_ice_stupa_and.jpg",
+   "caption": "The future of water",
+   "move": "left",
+   "sub": "Phyang",
+   "date": "2026",
+   "narration": "Ant mein, Ice Stupa sirf baraf ka dher nahi hai, balki insani dimaag ki jeet hai jo nature ke sath milkar mushkilon ka hal nikalta hai।",
+   "shots": [
+    {
+     "cue": "nature",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/ice_stupas_near_phyang_monas.jpg",
+     "caption": "Hope for the desert",
+     "move": "left",
+     "sub": "Ladakh"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/aerial_view_of_landscape_of.jpg",
+   "caption": "Ladakh ki vishal duniya",
+   "move": "left",
+   "sub": "Polo Hindi",
+   "date": "2026",
+   "narration": "Kya aapko lagta hai ki humein aise low-tech solutions par zyada dhyan dena chahiye? Comment mein bataiye। Main hoon Meera, yeh tha Polo Hindi—subscribe kijiye rozana aisi hi hairatangez kahaniyon ke liye, aur milte hain agle map par।",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/mountains_of_ladakh.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MITTI, SURAJ AUR BORDER",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/india_ladakh_trekking_063_sh.jpg",
+   "caption": "Passive Solar Architecture",
+   "move": "left",
+   "fit": "contain",
+   "sub": "HIAL Campus",
+   "date": "2011-2021",
+   "narration": "Sonam Wangchuk ka dimaag sirf baraf par hi nahi ruka... 2011 mein unhone France ke CRAterre se earthen architecture mein diploma liya, taaki woh samajh saken ki mitti se ghar kaise bante hain। Unhone Ladakh aur anya kshetrom mein passive solar mud buildings design karne mein madad ki... isliye unhone SECMOL campus ko 'passive solar' technique se banaya। Iska matlab hai ki ghar ki deewarein din mein suraj ki garmi ko sokhti hain aur raat ko use andar chhodti hain... jise 'thermal mass' kaha jata hai। Is wajah se, bahar jab temperature -20 degree hota hai, tab bhi andar bina kisi heater ke garmi bani rehti hai। Yeh technique itni kamyab rahi ki 2016 mein ise International Terra Award mila, jo mitti ki imaraton ke liye duniya ka sabse bada samman hai।",
+   "shots": [
+    {
+     "cue": "france",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "France"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GRENOBLE, FRANCE"
+    },
+    {
+     "cue": "'passive",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/hial_campus_2023.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "terra",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/schamanismus_fr_her_und_heut.jpg",
+     "caption": "",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/geisterbeschw_rer_anfang_des.jpg",
+   "caption": "High Altitude Borders",
+   "move": "left",
+   "sub": "Ladakh",
+   "date": "2011-2021",
+   "narration": "Lekin unhone yeh vichaar tab banaya jab unhe pata chala ki high-altitude areas mein cold weather conditions mein lagbhag 50,000 Indian soldiers kaam kar rahe the... Wangchuk ne February 2021 mein Indian Army ke liye solar-powered tents banaye... Har aisa tent 10 soldiers ko accommodate karne mein samarth tha. Yeh tent din mein heat energy trap karta hai aur raat ko garm rakhne ke liye istemal karta hai... June 2020 mein India-China border skirmishes ke baad, unhone Indian logon se 'wallet power' ka istemal karne aur Chinese products ka boycott karne ki appeal ki thi... unka kehna tha ki Chinese products ka boycott karke hum unhe zyada bada jawab de sakte hain।",
+   "shots": [
+    {
+     "cue": "50,000",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/image_from_page_328_of_trave.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "heat",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/smiling_nomads_of_changpa.jpg",
+     "caption": "",
+     "move": "left"
+    },
+    {
+     "cue": "chinese",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/ladakh_landscape_during_summ.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/the_matterhorn_as_seen_from.jpg",
+   "caption": "Ladakh ki mahilaayein",
+   "move": "right",
+   "fit": "contain",
+   "sub": "FarmStays Project",
+   "date": "2011-2021",
+   "narration": "Wangchuk ne sirf technology hi nahi, balki Ladakh ki economy ko sudharne ke liye 'FarmStays Ladakh' bhi shuru kiya... iska maqsad tha ki tourist shehar ke hotels ke bajaye gaon ke gharon mein ruken। Ise zyadatar mahilaayein chala rahi hain, jisse unhe sidha fayda mil raha hai... lekin unki sabse badi ladai hamesha paani par hi rahi। 2015 mein jab Phugtal river par landslide hua aur ek khatarnak lake ban gayi, toh Wangchuk ne 'siphon technique' ka sujhaav diya tha... pipes ke zariye paani ko dheere-dheere nikalna। Sarkaar ne unki baat nahi mani aur natija? 7 May 2015 ko lake phat gayi aur sab kuch tabaah ho gaya। Phir 2016 mein Sikkim sarkaar ne unhe South Lhonak Lake ko bachane ke liye bulaya... wahan unki team ne 17,000 feet ki unchai par camp karke siphoning system lagaya aur ek bade khatre ko tal diya।",
+   "shots": [
+    {
+     "cue": "siphon",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/ice_stupas_near_phyang_monas.jpg",
+     "caption": "",
+     "move": "right"
+    },
+    {
+     "cue": "bade",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOUTH LHONAK LAKE, SIKKIM"
+    },
+    {
+     "cue": "diya।",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/aerial_view_of_ice_stupa_and.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "LANGUAGE KI DEEWAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/mountains_of_ladakh.jpg",
+   "caption": "Himalayan Education",
+   "move": "right",
+   "sub": "Archival photo",
+   "date": "1988-2026",
+   "narration": "Yeh sab karne ka jazba unhe unke bachpan ke kadve anubhavon se mila... 1977 mein, jab woh 12 saal ke the, woh Srinagar se akela Delhi bhag gaye the aur Kendriya Vidyalaya ke principal se admission ke liye plead kiya tha, kyunki Srinagar mein school mein unhe alag languages ki wajah se misunderstood kiya gaya tha... unki mother tongue Ladakhi thi। Unhone Kendriya Vidyalaya ke principal ko manaya aur admission liya... Wangchuk aur unke doston ne 1988 mein SECMOL banaya kyunki Ladakh ke bohot se students English aur Urdu mein board exams fail ho jaate the. 1994 mein 'Operation New Hope' launch kiya gaya taaki government school system mein reforms laye ja saken... unka manna hai ki agar aap baraf se stupa bana sakte hain, toh aap physics ko kisi bhi textbook se behtar samajh sakte hain।",
+   "shots": [
+    {
+     "cue": "1977",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SRINAGAR TO DELHI"
+    },
+    {
+     "cue": "secmol",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/aerial_view_of_landscape_of.jpg",
+     "caption": "",
+     "move": "right"
+    },
+    {
+     "cue": "hope",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/hial_campus_2023.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/india_ladakh_trekking_063_sh.jpg",
+   "caption": "Resilience of Ladakh",
+   "move": "right",
+   "fit": "contain",
+   "sub": "April 2026",
+   "date": "1988-2026",
+   "narration": "Lekin 2025 mein unka sabse mushkil samay shuru hua jab unhe 'National Security Act' yaani NSA ke tehat arrest kar liya gaya। Leh mein hinsa hui thi aur Ministry of Home Affairs ne unpar logon ko bhadkane ka ilzaam lagaya... Unhe Jodhpur ki ek prison mein rakha gaya aur Home Ministry ne SECMOL ka FCRA license bhi revoke kar diya. Unki patni Angmo ne Supreme Court mein habeas corpus petition file ki, aur Wangchuk 14 March 2026 ko riha hue. Phir 28 June 2026 ko unhone Jantar Mantar protests ke samarthan mein bhook hartal shuru ki jo 26 din chali... Cockroach Janta Party ke formation ke baad, Wangchuk ne khud ko 'honorary cockroach' bataya. Is fasting ke dauran unhone bataya ki fasting ki wajah se unka 11 kg wazan kam ho gaya tha... kyunki woh jante hain ki sachai ko geometry ki tarah jhuthlaya nahi ja sakta।",
+   "shots": [
+    {
+     "cue": "nsa",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/schamanismus_fr_her_und_heut.jpg",
+     "caption": "",
+     "move": "right"
+    },
+    {
+     "cue": "jodhpur",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#d4a843",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JODHPUR PRISON"
+    },
+    {
+     "cue": "11",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/geisterbeschw_rer_anfang_des.jpg",
+     "caption": "",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1751/image_from_page_328_of_trave.jpg",
+   "caption": "The Geometry of Survival",
+   "move": "right",
+   "sub": "Ice Stupa Project",
+   "date": "1988-2026",
+   "narration": "Ab aate hain us sawaal par: Kya ek cone sach mein registan ko bacha sakta hai? Science kehti hai—haan। Ice Stupa ka conical shape surface area ko kam rakhta hai, jisse suraj ki garmi baraf ko pighla nahi paati... Paani upstream se gravity ke dwara bina electricity ya machinery ke pipe kiya jata hai. Yeh cone-shaped ice heaps dry periods mein drinking water aur irrigation supplies dete hain. Chile ke Andes aur Switzerland tak yeh technology pahunch chuki hai aur ise WIPO GREEN platform par list kiya gaya hai. Comment mein bataiye। Main hoon Polo. Subscribe kijiye Polo Hindi ko rozana aisi hi hairatangez kahaniyon ke liye।",
+   "shots": [
+    {
+     "cue": "science",
+     "type": "info",
+     "kind": "compare",
+     "title": "Why a Cone?",
+     "items": [
+      {
+       "label": "Surface Area",
+       "value": "MINIMUM",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Water Volume",
+       "value": "MAXIMUM",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "chile",
+     "type": "map",
+     "focus": [
+      "Switzerland",
+      "India"
+     ],
+     "highlight": [
+      "Chile",
+      "Switzerland",
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "GLOBAL ADAPTATION"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1751/smiling_nomads_of_changpa.jpg",
+     "caption": "Polo Hindi",
+     "move": "right",
+     "sub": "Subscribe for more"
+    }
+   ]
+  }
+ ]
+}

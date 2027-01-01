@@ -1,0 +1,40 @@
+{
+ "title": "50MM BAARISH MEIN / LADAKH KA SANGHARSH",
+ "shortTitle": [
+  "50MM BAARISH MEIN",
+  "LADAKH KA SANGHARSH"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "narration": "Ladakh mein annual rainfall 50 millimetres se bhi kam hoti hai, aur agriculture snow aur glacier meltwater par dependent hai. Yahan kheti sirf pighalti baraf par chalti hai।",
+   "shots": [],
+   "src": "images/bharat-ep20270101r1751/smiling_nomads_of_changpa.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20270101r1751/mountains_of_ladakh.jpg",
+   "caption": "Changpa Nomads",
+   "sub": "Ladakh",
+   "move": "left",
+   "narration": "Lekin Spring mein nadiyaan sookh jati hain। Is mushkil ka hal nikala Ice Stupa ne, jo winter ka paani store karta hai।",
+   "shots": []
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20270101r1751/ice_stupas_near_phyang_monas.jpg",
+   "caption": "Ice Stupa",
+   "sub": "Innovation",
+   "move": "out",
+   "narration": "Physics aur nature ka yeh mel dekhne ke liye Polo Hindi par aaiye!",
+   "shots": []
+  }
+ ]
+}
