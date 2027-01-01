@@ -1,0 +1,747 @@
+{
+ "title": "Duniya Ki ENERGY Ka Sabse Khatarnak Rasta? | Strait of Hormuz",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/supertanker_abqaiq.jpg",
+   "caption": "Duniya ka energy lifeline",
+   "sub": "Persian Gulf",
+   "move": "in",
+   "date": "2023-2025",
+   "narration": "Agar aaj ye samudri rasta band ho jaye, toh kal subah aapki gadi ka petrol khatam ho sakta hai aur ghar ki bijli ja sakti hai। Duniya ka 25% samudri tel aur 20% natural gas sirf isi ek chhote se 'choke point' se guzarti hai।",
+   "shots": [
+    {
+     "cue": "petrol",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/hellespont_alhambra_223713_v.jpg",
+     "caption": "Giant oil tanker",
+     "sub": "Strait of Hormuz",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran",
+    "Oman",
+    "United Arab Emirates"
+   ],
+   "highlight": [
+    "Iran",
+    "Oman"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "STRAIT OF HORMUZ",
+   "date": "2023-2025",
+   "narration": "Main hoon Meera, aur aap dekh rahe hain Polo Hindi—aur sach kahun toh, is map ne mera dimaag hila diya hai। Kya aap yakeen karenge ki poori duniya ki economy sirf 39 kilometer chaudi ek patti par tiki hai?",
+   "shots": [
+    {
+     "cue": "meera",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/strait_of_hormuz.jpg",
+     "caption": "The Narrow Gateway",
+     "sub": "Satellite View",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/strait_of_hormuz_and_musanda.jpg",
+   "caption": "Musandam Peninsula",
+   "sub": "Oman Coast",
+   "move": "in",
+   "date": "2023-2025",
+   "narration": "Ye hai Strait of Hormuz, jo Persian Gulf ko khule samundar se jodta hai। Iske ek taraf Iran hai aur doosri taraf Oman ka Musandam Peninsula। Lekin yahan jahazon ke nikalne ke liye jagah itni kam hai ki ek choti si galti bhi mahayuddh shuru kar sakti hai।",
+   "shots": [
+    {
+     "cue": "musandam",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/iss_63_persian_gulf_at_night.jpg",
+     "caption": "Gulf at night",
+     "sub": "From Space",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Global Energy Flow",
+   "sub": "Percentage via Hormuz, 2023",
+   "items": [
+    {
+     "label": "LNG",
+     "value": 20.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Seaborne Oil",
+     "value": 25.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "2023-2025",
+   "narration": "Sochiye, har saal yahan se itna tel nikalta hai jo duniya ki 20% consumption ke barabar hai। Lekin kya aapne kabhi socha hai ki itne saare jahaz ek saath yahan se takraye bina kaise nikalte hain? Iska jawab ek traffic jam mein chhupa hai।",
+   "shots": [
+    {
+     "cue": "jam",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/amyntas_donges_1_by_ns.jpg",
+     "caption": "Massive Tanker",
+     "sub": "Maritime Trade",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAMUNDAR KA TRAFFIC JAM",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran",
+    "Oman"
+   ],
+   "highlight": [
+    "Oman"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SHIPPING LANES",
+   "date": "MODERN DAY",
+   "narration": "Takkar se bachne ke liye, yahan ek 'Traffic Separation Scheme' banai gayi hai। Iska matlab hai ki aane wale jahazon ke liye ek rasta aur jaane walon ke liye doosra। Lekin hairani ki baat ye hai ki ye raste sirf 3.7 kilometer chaude hain।",
+   "shots": [
+    {
+     "cue": "rasta",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/two_bunkering_tankers.jpg",
+     "caption": "Tankers in transit",
+     "sub": "Narrow Passage",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/bateaux_comparaison3.jpg",
+   "caption": "Ship Size Comparison",
+   "sub": "VLCC Tankers",
+   "move": "out",
+   "date": "MODERN DAY",
+   "narration": "Ye lanes Oman ke territorial waters mein aati hain। Magar bade jahazon ke liye ek musibat hai—Oman ki taraf samundar thoda uothla ya shallow hai। Isliye, sabse bade tankers ko majbooran Iran ke pani se guzarna padta hai।",
+   "shots": [
+    {
+     "cue": "iran",
+     "type": "map",
+     "focus": [
+      "Iran"
+     ],
+     "highlight": [
+      "Iran"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "IRANIAN WATERS"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/flickr_official_u_s_navy_ima.jpg",
+   "caption": "USS Porter",
+   "sub": "Patrolling the Strait",
+   "move": "in",
+   "date": "MODERN DAY",
+   "narration": "Ab sochiye, Iran ne UNCLOS treaty ko poori tarah sign nahi kiya hai। Wo kehta hai ki agar unhe khatra mehsoos hua, toh wo kisi bhi jahaz ko rok sakte hain। America aur baaki duniya ise 'Red Line' maanti hai। Par ye jagah itni important kab se ban gayi?",
+   "shots": [
+    {
+     "cue": "jahaz",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/cvn_69_transits_the_strait_o.jpg",
+     "caption": "Aircraft Carrier",
+     "sub": "US Navy Presence",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "HORMUZ: KHAJUR YA BHAGWAN?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANCIENT PERSIA",
+   "era": 1600,
+   "realm": "Safavid Empire",
+   "date": "10TH-17TH CENTURY",
+   "narration": "Hormuz naam kahan se aaya, is par historians aaj bhi behas karte hain। Kuch maante hain ki ye Persian shabd 'Hur-Mogh' se aaya hai, jiska matlab hai 'Khajur ki jagah'। Lekin ek aur kahani hai jo ise Zoroastrian bhagwan Ahura Mazda se jodti hai।",
+   "shots": [
+    {
+     "cue": "jiska",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/persian_gulf_imam_hassan_cit.jpg",
+     "caption": "Palm Trees by the Gulf",
+     "sub": "Iranian Coast",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran",
+    "India"
+   ],
+   "highlight": [
+    "Portugal"
+   ],
+   "color": "#a66d2e",
+   "guide": false,
+   "margin": 0.25,
+   "label": "PORTUGUESE EMPIRE",
+   "date": "10TH-17TH CENTURY",
+   "narration": "1st century ke mariners ise motiyon ke liye jaante the। 10th se 17th century tak yahan 'Kingdom of Ormus' ka raaj tha। Ye itna ameer tha ki 15th century mein Portugal ne ise kabze mein lene ke liye poori taqat jhonk di thi।",
+   "shots": [
+    {
+     "cue": "ormus",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/amh_6173_na_map_of_part_of_t.jpg",
+     "caption": "Ancient Chart",
+     "sub": "Persian Gulf",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/a_chart_of_the_coast_of_arab.jpg",
+   "caption": "1740 Map",
+   "sub": "Maritime Routes",
+   "move": "out",
+   "old": true,
+   "date": "10TH-17TH CENTURY",
+   "narration": "Portugal ke baad England aaya, aur ye rasta hamesha ke liye global power ka adda ban gaya। Lekin aaj yahan sirf bade jahaz nahi, balki andhere mein chalne wali choti speedboats bhi raaj karti hain।",
+   "shots": [
+    {
+     "cue": "speedboats",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/strait_of_hormuz_transits.jpg",
+     "caption": "Modern Transit",
+     "sub": "High Traffic",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ANDHERE KA KAROBAAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/elphinstone_inlet_aerial.jpg",
+   "caption": "Khasab Coastline",
+   "sub": "Oman",
+   "move": "in",
+   "date": "2020S",
+   "narration": "Oman ka Khasab shehar aur Iran ka sahil sirf 50 kilometer door hain। Yahan har raat ek khatarnak khel hota hai—Smuggling। Speedboats par electronics aur luxury gaadiyan UAE se Iran bheji jaati hain taaki sanctions se bacha ja sake।",
+   "shots": [
+    {
+     "cue": "khel",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/musandam_peninsula_aerial.jpg",
+     "caption": "Rugged Terrain",
+     "sub": "Smugglers' Haven",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Smuggling Economy",
+   "items": [
+    {
+     "label": "Electronics to Iran",
+     "value": "Billions",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Livestock to UAE",
+     "value": "Millions",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2020S",
+   "narration": "Badle mein Iran se bheden aur bakriyan UAE aur Saudi ke bazaron mein aati hain। Oman ke log ise ignore karte hain kyunki isse unki economy chalti hai, lekin Iran ke liye ye saalana arabon dollar ka nuksan hai।",
+   "shots": [
+    {
+     "cue": "economy",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/west_asia_non_political_with.jpg",
+     "caption": "Regional Trade",
+     "sub": "Cross-Strait",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/clouds_over_the_persian_gulf.jpg",
+   "caption": "Stormy Waters",
+   "sub": "Gulf Region",
+   "move": "in",
+   "date": "2020S",
+   "narration": "Lekin jab sanctions sakht hote hain, ye black market aur bada ho jata hai। Magar ye toh sirf choti chori hai। Asli darr tab shuru hua jab samundar mein 'Tanker War' chhid gaya।",
+   "shots": [
+    {
+     "cue": "sirf",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/volume_oil_strait_hormuz_201.jpg",
+     "caption": "Oil Volume Data",
+     "sub": "2014-2024",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TANKER WAR AUR KHOONI SAMUNDAR",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/the_battle_of_stirling_bridg.jpg",
+   "caption": "Conflict Visual",
+   "sub": "Historical Context",
+   "move": "out",
+   "date": "1980S",
+   "narration": "1981 mein Iraq ne Iran ke oil tankers par hamla shuru kiya। Badle mein Iran ne Iraq ke doston ke jahaz nishane par liye। Ye 'Tanker War' itna bhayanak tha ki America ko apni navy utarni padi।",
+   "shots": [
+    {
+     "cue": "navy",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/us_navy_050614_n_0120r_050_t.jpg",
+     "caption": "USS Kitty Hawk",
+     "sub": "Naval Power",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/sts059_238_074_strait_of_gib.jpg",
+   "caption": "",
+   "move": "in",
+   "fit": "contain",
+   "date": "1980S",
+   "narration": "3 July 1988 ko ek dardnak hadsa hua। US Navy ne galti se Iran Air 655 plane ko gira diya, jisme 290 masoom log maare gaye। Unhe laga ki wo ek dushman jet fighter hai। Is ek hadse ne rishton mein kabhi na bharne wala zakhm de diya।",
+   "shots": [
+    {
+     "cue": "zakhm",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/oilcleanupaftervaldezspill.jpg",
+     "caption": "Aftermath of Tragedy",
+     "sub": "Gulf Waters",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/fpso_diagram_png.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "1980S",
+   "narration": "Aaj bhi Iran ke paas 5,000 se zyada naval mines hain jo wo ghanton mein bicha sakta hai। 2025 mein aisi hi khabron ne poori duniya ko dara diya tha। Aur fir aaya wo saal, jisne dikha diya ki Hormuz band hone ka asli matlab kya hai।",
+   "shots": [
+    {
+     "cue": "dara",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/waves_in_pacifica_1.jpg",
+     "caption": "Turbulent Sea",
+     "sub": "Symbolic Danger",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "2026 KA MAHA-SANKAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Insurance Cost Spike",
+   "items": [
+    {
+     "label": "Before Crisis",
+     "value": "0.125%",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "During Crisis",
+     "value": "0.4%+",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "2026",
+   "narration": "2026 ke Iran war ke dauran, insurance ki keemtein 6 guna tak badh gayi thin। Ek bade tanker ke liye ye har chakkar par 2.5 lakh dollar ka extra kharcha tha। Tanker traffic 90% tak gir gaya aur duniya bhar mein tel ki keemtein aasmaan chhune lagin।",
+   "shots": [
+    {
+     "cue": "kharcha",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/cmm_model_ch_odniowca_typu_b.jpg",
+     "caption": "Cargo Ship Model",
+     "sub": "High Risk Trade",
+     "move": "left",
+     "old": true
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/portugal_imp_rio_total.jpg",
+   "caption": "",
+   "move": "in",
+   "date": "2026",
+   "narration": "April 2024 mein MSC Aries naam ke jahaz ko pakda gaya, jisme 17 Indian nationals sawar the। Aisi ghatnayein dikhati hain ki ye sirf ek geography ka sawal nahi hai, balki hazaron logon ki jaan ka sawal hai।",
+   "shots": [
+    {
+     "cue": "jaan",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/colours_of_the_persian_gulf.jpg",
+     "caption": "Strait View",
+     "sub": "Strategic Point",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "China's Vulnerability",
+   "sub": "Energy Imports via Hormuz",
+   "items": [
+    {
+     "label": "Dependence",
+     "value": 90.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "2026",
+   "narration": "March 2026 tak, Iran ne elaan kar diya ki koi bhi jahaz wahan se nahi guzrega। Trump ne baaki deshon se help maangi, lekin sab darr rahe the। China, jo apne 90% energy ke liye isi par nirbhar hai, wo bhi mushkil mein tha।",
+   "shots": [
+    {
+     "cue": "nirbhar",
+     "type": "map",
+     "focus": [
+      "China",
+      "Iran",
+      "India"
+     ],
+     "highlight": [
+      "China"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "ENERGY LIFELINE"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KYA YE RASTA KABHI KHULEGA?",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/violet_gulf.jpg",
+   "caption": "Sunset over Gulf",
+   "sub": "Deceptive Calm",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Sach toh ye hai ki Hormuz ko band karna Iran ke liye bhi 'economic suicide' hai। Unka apna saara tel isi raste se nikalta hai। Lekin jab tak yahan tanav rahega, tab tak har ship captain ka dil dhadakta rahega jab wo is 39 kilometer ki patti se guzrega।",
+   "shots": [
+    {
+     "cue": "suicide",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/persiangulf_vue_satellite_du.jpg",
+     "caption": "The Great Gulf",
+     "sub": "Final View",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "The Big Question",
+   "items": [
+    {
+     "label": "Stay in Hormuz",
+     "value": "Risk",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "New Routes",
+     "value": "Costly",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "Aapko kya lagta hai? Kya duniya ko is raste ka koi alternative dhoondhna chahiye, ya hum hamesha ke liye is chote se choke point ke gulam rahenge? Comments mein bataiye।",
+   "shots": [
+    {
+     "cue": "gulam",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/strait_of_hormuz.jpg",
+     "caption": "The Gateway",
+     "sub": "Polo Hindi",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/geography_of_the_persian_gul.jpg",
+   "caption": "Geography Matters",
+   "sub": "See you soon",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "Main hoon Meera, ye tha Polo Hindi। Aise hi aur dher saari hairatangez kahaniyon ke liye subscribe kijiye, aur milte hain agle map par।",
+   "shots": []
+  },
+  {
+   "type": "title",
+   "text": "ISLANDS AUR ANOKHA ITIHAAS",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iran",
+    "Oman"
+   ],
+   "highlight": [
+    "Iran"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ISLANDS OF THE STRAIT",
+   "date": "ANCIENT TO MODERN",
+   "narration": "Hormuz sirf ek pani ka rasta nahi hai, iske beech mein base hain kuch anokhe islands। Qeshm, Larak aur Hormuz Island—ye sab is strategic khel ke mohre hain। Qeshm itna bada hai ki iska apna Geopark hai aur yahan ke Naz islands toh low tide mein zameen se jud jaate hain।",
+   "shots": [
+    {
+     "cue": "geopark",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/geography_of_the_persian_gul.jpg",
+     "caption": "Qeshm Island Geography",
+     "sub": "Persian Gulf",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/safavid_ceramic_tile_art_pro.jpg",
+   "caption": "Safavid Era Art",
+   "sub": "Ancient Persia",
+   "move": "left",
+   "date": "ANCIENT TO MODERN",
+   "narration": "Lekin asli hairani inke logon ko dekh kar hoti hai। Yahan rehne wale kuch log Africa se aaye ghulamon ke vanshaj hain, jo sadiyon pehle yahan laye gaye the। Ye islands sirf mitti ke dheer nahi, balki sadiyon purani kahaniyan hain। Magar ye rasta sadiyon pehle kaisa dikhta tha?",
+   "shots": [
+    {
+     "cue": "africa",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/a_youthful_musician_persia_s.jpg",
+     "caption": "Cultural Heritage",
+     "sub": "Historic Trade",
+     "move": "out",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "Iraq",
+    "Iran",
+    "Oman"
+   ],
+   "highlight": [
+    "Iraq"
+   ],
+   "color": "#7a4ea3",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANCIENT MARINER MAP",
+   "era": 100,
+   "realm": "Parthian Empire",
+   "date": "ANCIENT TO MODERN",
+   "narration": "1st century ke purane 'Periplus' guide mein bhi is raste ka zikr hai, jahan log motiyon ke liye samundar mein dubki lagate the। Tab iske pahadon ko 'Asabon' aur 'Semiramis' kaha jata tha। 600 stadia ka ye rasta tab bhi utna hi zaroori tha jitna aaj hai।",
+   "shots": [
+    {
+     "cue": "motiyon",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/ancient_upper_mesopotamia.jpg",
+     "caption": "Ancient Trade Route",
+     "sub": "Mesopotamia",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/amh_6173_na_map_of_part_of_t.jpg",
+   "caption": "Navigational Control",
+   "sub": "1970s Expansion",
+   "move": "left",
+   "date": "ANCIENT TO MODERN",
+   "narration": "1971 mein Iran ne Greater aur Lesser Tunbs islands par kabza kar liya, jisse unka navigation channels par control aur badh gaya। Unhone apne territorial waters ko 12 nautical miles tak badha diya। Par asli khatra tab shuru hua jab samundar band ho gaya।",
+   "shots": [
+    {
+     "cue": "control",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/strait_of_hormuz_and_musanda.jpg",
+     "caption": "Strategic Islands",
+     "sub": "Gulf Waters",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SAMUNDAR KA SABSE BADA KHATRA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/strait_of_hormuz_transits.jpg",
+   "caption": "2026 Shipping Crisis",
+   "sub": "Strait of Hormuz",
+   "move": "right",
+   "date": "2026 CRISIS",
+   "narration": "2026 ke crisis mein, 12 March ko teen cargo vessels par hamla hua। Iran ne lagbhag ek darjan mines bicha diye aur oil aur LNG ka export poori tarah ruk gaya। Poori duniya mein hahakar mach gaya kyunki 10 million barrels tel har din kam ho gaya।",
+   "shots": [
+    {
+     "cue": "mines",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/oilcleanupaftervaldezspill.jpg",
+     "caption": "Environmental Risk",
+     "sub": "Conflict Zone",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/us_navy_050614_n_0120r_050_t.jpg",
+   "caption": "US Naval Presence",
+   "sub": "2026 Crisis",
+   "move": "left",
+   "date": "2026 CRISIS",
+   "narration": "Trump ne Britain, Japan aur South Korea se madad maangi aur warships bhejne ko kaha। Lekin NATO aur baaki allies ne mana kar diya kyunki wo yuddh nahi, diplomacy chahte the। Is inkar ne Washington aur uske purane doston ke beech ek darar paida kar di। Lekin America akele kab tak lad sakta tha?",
+   "shots": [
+    {
+     "cue": "japan",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/supertanker_abqaiq.jpg",
+     "caption": "Energy Security",
+     "sub": "Global Impact",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "China's Energy Risk",
+   "sub": "Imports via Hormuz",
+   "items": [
+    {
+     "label": "China Reliance",
+     "value": 90.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "2026 CRISIS",
+   "narration": "China apne 90% energy import ke liye isi raste par tika hai। Trump ne Xi Jinping ko dhamki di ki agar unhone help nahi ki toh summit radd ho jayegi। West Point ki analysis kehti hai ki ye blockade America ki defense industry ka gala ghot sakta hai।",
+   "shots": [
+    {
+     "cue": "defense",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/bateaux_comparaison3.jpg",
+     "caption": "Industrial Dependency",
+     "sub": "Maritime Supply",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270101r1753/colours_of_the_persian_gulf.jpg",
+   "caption": "The Fragile Gateway",
+   "sub": "Strait of Hormuz",
+   "move": "left",
+   "fit": "contain",
+   "date": "2026 CRISIS",
+   "narration": "Duniya ke 20% tel aur LNG ke bina hum survive nahi kar sakte। 2026 tak insurance rates 6 guna badh chuki thin aur tanker traffic gayab ho chuka tha। Kya aapko lagta hai ki India ko bhi aise choke points se bachne ke liye naye raste dhoondhne chahiye? Subscribe to Polo Hindi for a new story every day.",
+   "shots": [
+    {
+     "cue": "insurance",
+     "type": "image",
+     "src": "images/bharat-ep20270101r1753/iss_63_persian_gulf_at_night.jpg",
+     "caption": "Global Lifeline",
+     "sub": "Polo Hindi",
+     "move": "out"
+    }
+   ]
+  }
+ ]
+}
