@@ -1,0 +1,56 @@
+{
+ "title": "7 LEOPARD PER / POACHING KA ASLI SACH",
+ "shortTitle": [
+  "7 LEOPARD PER",
+  "POACHING KA ASLI SACH"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "narration": "भारत में तस्करों से पकड़ी गई हर एक बाघ की खाल के बदले कम से कम सात तेंदुओं की खालें मिलती हैं!",
+   "shots": [],
+   "src": "images/bharat-ep20270102r1772/western_ghats_karnataka_01.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20270102r1772/leopard_fur_skins_3_jpg.jpg",
+   "caption": "Wildlife Trade",
+   "sub": "Seized Pelts",
+   "move": "left",
+   "narration": "साल 2002 से 2010 के बीच अकेले भारत में हर हफ्ते औसतन 4 तेंदुए शिकारियों द्वारा मारे जा रहे थे।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India",
+    "Nepal",
+    "China"
+   ],
+   "highlight": [
+    "Nepal"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "SMUGGLING ROUTE",
+   "narration": "काठमांडू जैसे रास्तों से यह खालें तिब्बत और चीन के अवैध बाजारों तक पहुंचाई जाती हैं।",
+   "shots": [],
+   "bg": "images/bharat-ep20270102r1772/amba_ghat_north_western_ghat.jpg"
+  },
+  {
+   "type": "text",
+   "text": "Watch on Polo Hindi",
+   "narration": "तेंदुओं के संरक्षण की पूरी दास्तान जानने के लिए Polo Hindi से अभी जुड़िए!",
+   "shots": [],
+   "bg": "images/bharat-ep20270102r1772/amba_ghat_northern_western_g.jpg"
+  }
+ ]
+}

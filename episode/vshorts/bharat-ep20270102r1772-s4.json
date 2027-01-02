@@ -1,0 +1,60 @@
+{
+ "title": "KANHERI GUFAYEIN / 2400 SAAL PURANA",
+ "shortTitle": [
+  "KANHERI GUFAYEIN",
+  "2400 SAAL PURANA"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20270102r1772/landscapes_of_western_ghats.jpg",
+   "caption": "Ancient Rock Hills",
+   "sub": "Western Ghats Edge",
+   "move": "in",
+   "narration": "मुंबई के संजय गांधी नेशनल पार्क के ठीक बीच बेसाल्ट पत्थरों को काटकर बनाई गई 2,400 साल पुरानी गुफाएं मौजूद हैं!",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "KANHERI CAVES",
+   "era": 100,
+   "realm": "Kushan Empire",
+   "date": "100 CE",
+   "narration": "कन्हेरी गुफाओं को बौद्ध भिक्षुओं ने पहली सदी ईसा पूर्व से नौवीं सदी के बीच एक विशाल चट्टान से तराशा था।",
+   "shots": [],
+   "bg": "images/bharat-ep20270102r1772/western_ghats_karnataka_01.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20270102r1772/elephanta_caves_india_shiva.jpg",
+   "caption": "Ancient Pilgrimage",
+   "sub": "Historic Trade Path",
+   "move": "out",
+   "narration": "यह इलाका सोपारा और कल्याण के प्राचीन बंदरगाहों के बीच एक बेहद अहम तीर्थ और व्यापारिक केंद्र था।",
+   "shots": []
+  },
+  {
+   "type": "text",
+   "text": "Explore on Polo Hindi",
+   "narration": "मुंबई के इस ऐतिहासिक जंगल की अनसुनी दास्तान Polo Hindi पर अभी देखिए!",
+   "shots": [],
+   "bg": "images/bharat-ep20270102r1772/amba_ghat_north_western_ghat.jpg"
+  }
+ ]
+}

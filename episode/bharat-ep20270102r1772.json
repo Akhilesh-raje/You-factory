@@ -1,0 +1,765 @@
+{
+ "title": "Mumbai Ke Beech 50 LEOPARDS Kaise Zinda Hain?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/mumbai_skyline.jpg",
+   "caption": "Mumbai Skyline",
+   "sub": "Dense Urban Edge",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "दुनिया के सबसे घने महानगरों में से एक, मुंबई की ऊंची इमारतों के ठीक पीछे दर्जनों जंगली तेंदुए खामोशी से घूम रहे हैं। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi... सोचिए, यह अनोखा सह-अस्तित्व बना कैसे?",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/indian_male_leopard_cropped.jpg",
+     "caption": "Indian Leopard",
+     "sub": "Bandipur",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "MUMBAI SUBURBS",
+   "date": "PRESENT DAY",
+   "narration": "गोरेगांव, बोरीवली और मुलुंड की बालकनियों से नीचे झांकें, तो कंक्रीट के ठीक पास 103 square kilometre का घना जंगल दिखता है... यह है संजय गांधी नेशनल पार्क, जिसका 44 square kilometre हिस्सा तो खुद मुंबई सबअर्बन में है।",
+   "shots": [
+    {
+     "cue": "नेशनल",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/slums_of_mumbai_from_the_air.jpg",
+     "caption": "Urban Edge",
+     "sub": "Mumbai Settlements",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "SGNP Annual Visitors",
+   "sub": "in millions",
+   "items": [
+    {
+     "label": "Annual Visitors",
+     "value": 2.0,
+     "color": "#d4a843"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "हर साल 20 लाख से ज्यादा लोग यहां घूमने आते हैं। सोचिए ज़रा... एक तरफ लाखों इंसानों की चहल-पहल और दूसरी तरफ खुले घूमते तेंदुए, फिर भी इस घनी आबादी के बीच खूनी संघर्ष हर दिन की बात क्यों नहीं है?",
+   "shots": [
+    {
+     "cue": "खुले",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/leopard34.jpg",
+     "caption": "Wild Predator",
+     "sub": "Solitary Hunter",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/common_leopard_spotted_in_ch.jpg",
+   "caption": "Apex Stalker",
+   "sub": "High Density",
+   "move": "out",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "2022 की एक peer-reviewed स्टडी में सामने आया कि संजय गांधी नेशनल पार्क में तेंदुओं की डेंसिटी पूरी दुनिया में दर्ज सबसे ऊंचे स्तरों में से एक है! लेकिन इस विशाल शहर के बीच यह जंगल बचा कैसे?",
+   "shots": [
+    {
+     "cue": "दर्ज",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/mumbaiclimate.jpg",
+     "caption": "Mumbai Coast",
+     "sub": "Suburban Fringe",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "103 SQUARE KILOMETRE KA DWEEP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2b8a57",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANCIENT TRADE ROUTE",
+   "era": 100,
+   "realm": "Kushan Empire",
+   "date": "10 BCE TO 1981",
+   "narration": "बात ये है कि यह कोई नया जंगल नहीं है, इसका इतिहास 10 ईसा पूर्व से मिलता है... जब यह सोपारा और कल्याण के ऐतिहासिक बंदरगाहों को जोड़ने वाला एक बेहद व्यस्त और प्राचीन व्यापारिक रास्ता हुआ करता था।",
+   "shots": [
+    {
+     "cue": "रास्ता",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/elephanta_caves_india_shiva.jpg",
+     "caption": "Ancient Basalt Heritage",
+     "sub": "Western India",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/landscapes_of_western_ghats.jpg",
+   "caption": "Basalt Terrain",
+   "sub": "Maharashtra Hills",
+   "move": "out",
+   "date": "10 BCE TO 1981",
+   "narration": "पार्क के बिल्कुल बीच में 2,400 साल पुरानी कन्हेरी गुफाएं हैं, जिन्हें बौद्ध भिक्षुओं ने 9वीं से पहली सदी ईसा पूर्व के दौरान बेसाल्ट की विशाल चट्टानों को तराशकर ज्ञान और तीर्थ का केंद्र बनाया था।",
+   "shots": [
+    {
+     "cue": "पूर्व",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/western_ghats_matheran.jpg",
+     "caption": "Rock Formations",
+     "sub": "Matheran Hills",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "SGNP Area Expansion",
+   "items": [
+    {
+     "label": "Original Core",
+     "value": "87 sq km",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Expanded Park",
+     "value": "103.84 sq km",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "10 BCE TO 1981",
+   "narration": "आज़ादी से पहले यह कृष्णागिरि नेशनल पार्क था, फिर बोरीवली नेशनल पार्क बना... और 1981 में ठाणे के जंगलों को जोड़कर इसका दायरा 87 से बढ़ाकर 103.84 square kilometre करते हुए संजय गांधी नेशनल पार्क नाम दिया गया।",
+   "shots": [
+    {
+     "cue": "संजय",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/rajiv_gandhi_park_navi_mumba.jpg",
+     "caption": "Protected Woodland",
+     "sub": "Mumbai Region",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/lake_and_dam_south_of_mumbai.jpg",
+   "caption": "Reservoir Catchment",
+   "sub": "Freshwater Lakes",
+   "move": "out",
+   "date": "10 BCE TO 1981",
+   "narration": "19वीं सदी में मुंबई की प्यास बुझाने के लिए बने विहार और तुलसी तालाब इसी के कैचमेंट में आते हैं, और तुलसी झील में तो मगरमच्छ भी तैरते हैं... पर इस पूरे इलाके का असली बेताज बादशाह कोई और था।",
+   "shots": [
+    {
+     "cue": "तुलसी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/river_mumbai.jpg",
+     "caption": "Forest Waterbody",
+     "sub": "Park Drainage",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "KHABRON KA AJEEB SHIKAARI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/5w7a0891_2.jpg",
+   "caption": "Tiger Habitat Traces",
+   "sub": "Forest Track",
+   "move": "in",
+   "date": "2003 TO 2015",
+   "narration": "साल 2003 में यहां तब सनसनी फैल गई, जब जंगल में एक बंगाल टाइगर के पगमार्क और मल मिले... जबकि इलाके में आखिरी बाघ को ठीक 80 साल पहले गोली मारी गई थी! लेकिन क्या वह बाघ यहां टिका?",
+   "shots": [
+    {
+     "cue": "आखिरी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TIGER RANGE LANDSCAPE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/indian_leopard_in_jawai_band.jpg",
+   "caption": "Panthera Pardus Fusca",
+   "sub": "Adult Leopard",
+   "move": "out",
+   "date": "2003 TO 2015",
+   "narration": "बाघ दोबारा नहीं दिखा, पर तेंदुओं का दबदबा बरकरार रहा। 50 से 77 kilogram वजन वाला एक वयस्क नर तेंदुआ 58 kilometre प्रति घंटे की रफ्तार से दौड़कर अपने शिकार पर बिजली की तरह टूट सकता है।",
+   "shots": [
+    {
+     "cue": "रफ्तार",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/leopard_in_gir_ajt_johnsingh.jpg",
+     "caption": "Agile Stalker",
+     "sub": "Gir Forest",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/leopards_davidraju111.jpg",
+   "caption": "Tree Dweller",
+   "sub": "Central India",
+   "move": "in",
+   "date": "2003 TO 2015",
+   "narration": "यह शानदार शिकारी 6 metre लंबी छलांग लगा सकता है और 3 metre तक सीधा ऊंचा उछल सकता है। इतनी ताकत के बावजूद, यह रात के अंधेरे में इंसानों से छिपकर ही निकलता है... तो फिर टकराव की शुरुआत कहां से हुई?",
+   "shots": [
+    {
+     "cue": "बावजूद",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/black_panther_india.jpg",
+     "caption": "Melanistic Form",
+     "sub": "Nagarhole",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "TANAAV AUR HAMLE",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/slums_of_mumbai_from_the_air.jpg",
+   "caption": "Edge Settlements",
+   "sub": "Mulund Boundary",
+   "move": "out",
+   "date": "2012 TO 2015",
+   "narration": "टकराव तब भड़का जब बस्तियां जंगल की सीमा के मुहाने तक पहुंच गईं। 16 जुलाई 2012 को मुलुंड में अपने घर के ठीक बाहर खेल रही एक सात साल की मासूम बच्ची को तेंदुए ने शिकार बना लिया, जिससे शहर दहल उठा।",
+   "shots": [
+    {
+     "cue": "बच्ची",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THANE & MULUND EDGE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/nerul_lake_navi_mumbai_photo.jpg",
+   "caption": "Urban Buffer",
+   "sub": "Thane Suburbs",
+   "move": "in",
+   "date": "2012 TO 2015",
+   "narration": "2013 में भिवंडी में एक 40 साल की महिला पर जानलेवा हमला हुआ, हालांकि पांच दिन बाद एक 14 साल का चरवाहा बच गया। फिर अगस्त 2015 में ठाणे में चार हमले हुए, जहां एक मादा तेंदुआ अपने बच्चे संग रॉटवीलर कुत्ता तक खींच ले गई!",
+   "shots": [
+    {
+     "cue": "रॉटवीलर",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/leopard_cubs_satpura.jpg",
+     "caption": "Cubs in Hideout",
+     "sub": "Fringe Den",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/indian_male_leopard_cropped.jpg",
+   "caption": "Nocturnal Hunter",
+   "sub": "Perimeter Stalker",
+   "move": "out",
+   "date": "2012 TO 2015",
+   "narration": "शहर में खौफ बैठ गया कि तेंदुए आदमखोर हो चुके हैं... लेकिन क्या वे सचमुच इंसानों को शिकार बनाने आए थे? रिसर्च और वन विभाग की पड़ताल ने एक ऐसा सच उजागर किया, जिसे सुनकर हर कोई दंग रह गया।",
+   "shots": [
+    {
+     "cue": "विभाग",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/mumbai_river.jpg",
+     "caption": "Urban Drain Edge",
+     "sub": "City Boundary",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SHIKAAR KI BADALTI AADAT",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/two_rhesus_macaques_embracin.jpg",
+   "caption": "Natural Prey Base",
+   "sub": "Forest Primates",
+   "move": "in",
+   "fit": "contain",
+   "date": "ECOLOGICAL RESEARCH",
+   "narration": "तेंदुए रात में निकलने वाले बेहद शर्मीले शिकारी हैं। जंगल में चार सींग वाले मृग, माउस डियर और लंगूर मौजूद हैं, लेकिन इंसानी बस्तियों के खुले कचरे की ओर आवारा कुत्ते और सूअर भारी तादाद में खिंचे चले आते हैं।",
+   "shots": [
+    {
+     "cue": "कचरे",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/monkey_brothers.jpg",
+     "caption": "Wildlife Foraging",
+     "sub": "Park Edge",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/common_leopard_spotted_in_ch.jpg",
+   "caption": "Opportunistic Feeder",
+   "sub": "Silent Shadow",
+   "move": "out",
+   "fit": "contain",
+   "date": "ECOLOGICAL RESEARCH",
+   "narration": "तेंदुआ एक opportunistic यानी मौकापरस्त शिकारी है। वह इंसानों को नहीं, बल्कि बस्तियों के बाहर आसानी से मिलने वाले आवारा जानवरों को ढूंढता है... और दुखद हादसे सिर्फ तभी हुए जब अंधेरे में कोई अकेला बच्चा सामने आ गया।",
+   "shots": [
+    {
+     "cue": "जानवरों",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/amba_ghat_northern_western_g.jpg",
+     "caption": "Dense Scrub",
+     "sub": "Maharashtra Forest",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/leopard_in_gir_ajt_johnsingh.jpg",
+   "caption": "Defensive Stance",
+   "sub": "Natural Habit",
+   "move": "in",
+   "date": "ECOLOGICAL RESEARCH",
+   "narration": "अध्ययनों ने साफ कर दिया कि तेंदुआ खुद टकराव से बचता है और रास्ता मिलते ही चुपचाप निकल जाता है। यानी समस्या तेंदुए की मौजूदगी नहीं, बल्कि कचरा प्रबंधन और बस्तियों का फैलाव था... तो फिर इसका हल क्या निकला?",
+   "shots": [
+    {
+     "cue": "यानी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/leopard34.jpg",
+     "caption": "Captive Context",
+     "sub": "Protected Species",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BINA AAWAZ KA SAMJHAUTA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/mumbaiclimate.jpg",
+   "caption": "Suburban Lighting",
+   "sub": "Night Perimeter",
+   "move": "out",
+   "date": "2016 TO 2026",
+   "narration": "समाधान बंदूकों से नहीं, बल्कि अवेयरनेस और सावधानी से निकला। बस्तियों के किनारों से कचरा हटाया गया, झाड़ियों को छांटकर रोशनी का इंतज़ाम हुआ, ताकि शिकारी को छिपने की आड़ न मिले और आमने-सामने की भिड़ंत रुक सके।",
+   "shots": [
+    {
+     "cue": "छांटकर",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/western_ghats_karnataka_01.jpg",
+     "caption": "Buffer Zone Clearings",
+     "sub": "Vegetation Management",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ECO-SENSITIVE ZONE",
+   "date": "2016 TO 2026",
+   "narration": "दिसंबर 2016 में पर्यावरण मंत्रालय ने पार्क के इर्द-गिर्द 59.456 square kilometre का इको-सेंसिटिव ज़ोन नोटिफाई किया, और मार्च 2026 में महाराष्ट्र सरकार ने प्रदूषण और निर्माण पर लगाम लगाने वाला जोनल मास्टर प्लान भी पास कर दिया।",
+   "shots": [
+    {
+     "cue": "मास्टर",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/amba_ghat_north_western_ghat.jpg",
+     "caption": "Western Ghats Edge",
+     "sub": "Protected Landscape",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/leopard_fur_skins_3_jpg.jpg",
+   "caption": "Poaching Seizures",
+   "sub": "Illegal Wildlife Trade",
+   "move": "out",
+   "date": "2016 TO 2026",
+   "narration": "लेकिन चुनौतियां अभी खत्म नहीं हुई हैं। अवैध वन्यजीव व्यापार के लिए खाल और अंगों की तस्करी भारतीय तेंदुओं के वजूद के लिए सबसे बड़ा खतरा है, जिस पर मवेशियों के नुकसान के बदले होने वाले हमले आग में घी का काम करते हैं।",
+   "shots": [
+    {
+     "cue": "सबसे",
+     "type": "info",
+     "kind": "bars",
+     "title": "Poaching Haul Ratio",
+     "sub": "Skins Seized",
+     "items": [
+      {
+       "label": "Tiger Skins",
+       "value": 1.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Leopard Skins",
+       "value": 7.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/indian_leopard_in_jawai_band.jpg",
+   "caption": "Peaceful Coexistence",
+   "sub": "Urban Margin",
+   "move": "in",
+   "date": "2016 TO 2026",
+   "narration": "इसके बावजूद, मुंबई ने दुनिया को सिखाया कि अगर समझदारी और दूरी बरती जाए, तो लाखों की आबादी के ठीक मुहाने पर भी ये शातिर शिकारी बिना किसी बड़े टकराव के सह-अस्तित्व बनाकर जी सकते हैं।",
+   "shots": [
+    {
+     "cue": "शिकारी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/hanging_gardens_5.jpg",
+     "caption": "City Border",
+     "move": "in",
+     "sub": "Living Together"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/chowpatti.jpg",
+   "caption": "Mumbai Coastline",
+   "sub": "People and Nature",
+   "move": "out",
+   "date": "2016 TO 2026",
+   "narration": "क्या आपको लगता है कि भारत के बाकी शहरों को भी यह तरीका सीखना चाहिए? कमेंट में राय बताइए... मैं हूँ मीरा, और Polo Hindi पर अब देखिए वो सच, जो इस पूरे जंगल का नक्शा बदलने जा रहा है।",
+   "shots": [
+    {
+     "cue": "मीरा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "ZAMEEN KA ASLI SANGHARSH",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/landscapes_of_western_ghats.jpg",
+   "caption": "Bordering Ridges",
+   "sub": "Forest Landscape",
+   "move": "in",
+   "date": "1990S TO 2026",
+   "narration": "लेकिन इस हरे-भरे जंगल पर कंक्रीट का दबाव लगातार बढ़ता जा रहा है। वन विभाग के मुताबिक, पार्क के किनारों पर 43 बस्तियों में करीब 2,000 आदिवासी परिवार रहते हैं, जो खुद को यहां का मूल निवासी बताते हैं... पर असली कानूनी पेंच कुछ और है।",
+   "shots": [
+    {
+     "cue": "आदिवासी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/western_ghats_karnataka_04.jpg",
+     "caption": "Woodland Edge",
+     "sub": "Native Settlements",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "SGNP Boundary Settlements",
+   "items": [
+    {
+     "label": "Adivasi Families",
+     "value": "2,000",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Encroached Shanties",
+     "value": "24,951",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1990S TO 2026",
+   "narration": "हैरान करने वाला आंकड़ा यह है कि 24,951 परिवारों ने पार्क की ज़मीन पर बस्तियां बसा रखी हैं। बॉम्बे हाई कोर्ट 1990 के दशक से ही इन्हें हटाने और पुनर्वास के आदेश दे रहा है, लेकिन 2026 में भी भारी विरोध के चलते डिमोलिशन ड्राइव को रोकना पड़ गया।",
+   "shots": [
+    {
+     "cue": "पुनर्वास",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/nerul_lake_navi_mumbai_photo.jpg",
+     "caption": "Urban Fringe",
+     "sub": "Perimeter Buffer",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/western_ghats_matheran.jpg",
+   "caption": "Basalt Terrain",
+   "sub": "Subterranean Route",
+   "move": "in",
+   "date": "1990S TO 2026",
+   "narration": "अतिक्रमण के इस विवाद के बीच अब बुनियादी ढांचे की गाज गिरी है। ठाणे और बोरीवली को जोड़ने के लिए पार्क के नीचे से ट्विन टनल प्रोजेक्ट की योजना बनी, जिसकी अलाइनमेंट के चलते पूरे 1,567 पेड़ों पर सीधा असर पड़ने की बात सामने आई।",
+   "shots": [
+    {
+     "cue": "टनल",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "THANE BORIVALI TUNNEL"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/amba_ghat_northern_western_g.jpg",
+   "caption": "Dense Canopy",
+   "sub": "Reserved Forest",
+   "move": "out",
+   "date": "1990S TO 2026",
+   "narration": "2023 में टनल शाफ्ट और विस्फोटकों के लिए कोर एरिया और ESZ के 122 पेड़ काटने की मंजूरी दी गई थी। फिर 2025 में केंद्र सरकार ने 19.43 hectare रिज़र्व फॉरेस्ट लैंड इस प्रोजेक्ट के लिए डायवर्ट कर दी, जिससे जंगल के बिखरने की चिंता गहरी हो गई।",
+   "shots": [
+    {
+     "cue": "केंद्र",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/amba_ghat_north_western_ghat.jpg",
+     "caption": "Fragmented Hills",
+     "sub": "Ecological Buffer",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/mumbai_river_oo.jpg",
+   "caption": "Forest Drainage",
+   "sub": "Park Boundary",
+   "move": "in",
+   "fit": "contain",
+   "date": "1990S TO 2026",
+   "narration": "यही नहीं, 2024 में बोरीवली पूर्व के श्रीकृष्ण नगर पुल को चौड़ा करने के लिए भी पार्क की ज़मीन मांगी गई। पर्यावरणविदों का सीधा तर्क है कि जंगल की ज़मीन की इस टुकड़ा-टुकड़ा कटौती से वन्यजीवों का प्राकृतिक कॉरिडोर तबाह हो रहा है।",
+   "shots": [
+    {
+     "cue": "सीधा",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/leopards_davidraju111.jpg",
+     "caption": "Urban Leopard",
+     "sub": "Perimeter Stalker",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "SHAHRI JUNGLE KA BHAVISHYA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/lake_and_dam_south_of_mumbai.jpg",
+   "caption": "Catchment Lakes",
+   "sub": "SGNP Interior",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "तमाम दबावों के बावजूद इस पार्क की धड़कनें थमी नहीं हैं। 1970 के दशक से मशहूर 'वन रानी' मिनी ट्रेन, जो 2021 में तौकते चक्रवात से पटरियां टूटने के बाद बंद हो गई थी, 2026 में बैटरी पावर्ड सिस्टम के साथ फिर से पटरी पर लौट आई।",
+   "shots": [
+    {
+     "cue": "चक्रवात",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/western_ghats_karnataka_05.jpg",
+     "caption": "Regenerated Forest",
+     "sub": "Nature Trail Track",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/black_panther_india.jpg",
+   "caption": "Protected Big Cat",
+   "sub": "Conservation Zone",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "पार्क में 1975 से लायन सफारी और 1998 से टाइगर सफारी चल रही है, जिसे 2024 में 20 hectare के बड़े बाड़े में री-ओपन किया गया। वहीं 2025 में सरकार ने रेस्क्यू किए गए तेंदुओं के लिए एक नई लेपर्ड सफारी शुरू करने का ऐलान भी कर दिया।",
+   "shots": [
+    {
+     "cue": "सफारी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/leopard_cubs_satpura.jpg",
+     "caption": "Young Leopard",
+     "sub": "Captive Care",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/two_rhesus_macaques_embracin.jpg",
+   "caption": "Forest Inhabitants",
+   "sub": "Prey Ecosystem",
+   "move": "out",
+   "fit": "contain",
+   "date": "PRESENT DAY",
+   "narration": "इन तेंदुओं के शरीर पर बने रोसेट्स यानी छल्ले हर तेंदुए के लिए इंसानी फिंगरप्रिंट की तरह बिल्कुल अनोखे होते हैं। पहले ही साल में 41 से 50% शावकों की मौत के बावजूद, यह आबादी इस शहरी टापू पर सदियों से खुद को संभाले हुए है।",
+   "shots": [
+    {
+     "cue": "शावकों",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/monkey_brothers.jpg",
+     "caption": "Canopy Dwellers",
+     "sub": "SGNP Biodiversity",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "India Leopard Population",
+   "sub": "Surveyed counts",
+   "items": [
+    {
+     "label": "2015 Tiger Range",
+     "value": 7910.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "2022 Estimate",
+     "value": 13874.0,
+     "color": "#b83227"
+    }
+   ],
+   "date": "PRESENT DAY",
+   "narration": "2022 के आंकड़ों के मुताबिक पूरे भारत में 13,874 तेंदुए बचे हैं। मुंबई का यह पार्क मिसाल है कि अगर जंगल और इंसान एक-दूसरे की सीमाओं का सम्मान करें, तो 2 करोड़ की आबादी वाले महानगर के सीने पर भी वन्यजीवन धड़क सकता है।",
+   "shots": [
+    {
+     "cue": "इंसान",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/5w7a0891_2.jpg",
+     "caption": "Apex Predator",
+     "sub": "Urban Edge",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1772/mumbai_skyline.jpg",
+   "caption": "Mumbai Metropolis",
+   "sub": "Concrete Horizon",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "क्या बढ़ते शहरों की खातिर ऐसे संरक्षित जंगलों के नीचे सुरंगें और प्रोजेक्ट बनाना सही है? अपनी राय कमेंट्स में ज़रूर बताइए। मैं हूँ मीरा, Polo Hindi को सब्सक्राइब कीजिए और मिलते हैं अगली अनसुनी दास्तान में।",
+   "shots": [
+    {
+     "cue": "कमेंट्स",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1772/chowpatti.jpg",
+     "caption": "People of Mumbai",
+     "sub": "Urban Coexistence",
+     "move": "right"
+    }
+   ]
+  }
+ ]
+}
