@@ -1,0 +1,1230 @@
+{
+ "title": "Jam Nadi Ke Beech Yeh Khuni Mela Kyun Hota Hai? | Gotmar Mela",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/bloody_gotmar_fair_going_on.jpg",
+   "caption": "Gotmar Fair in Pandhurna",
+   "sub": "Jam River",
+   "move": "in",
+   "date": "PRESENT DAY",
+   "narration": "एक नदी के दो किनारे... और दोनों तरफ आमने-सामने खड़े हज़ारों लोगों के हाथों में सिर्फ भारी पत्थर! मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi... यह खौफ़नाक मंज़र किसी को भी सन्न कर दे।",
+   "shots": [
+    {
+     "cue": "हाथों",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PANDHURNA ON JAM RIVER"
+    },
+    {
+     "cue": "polo",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/sai_mandir_pandhurna_panoram.jpg",
+     "caption": "Pandhurna Town",
+     "sub": "Madhya Pradesh",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/bloody_gotmar_fair_going_on.jpg",
+   "caption": "Stone pelting ritual",
+   "sub": "Sawargaon and Pandhurna",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "मध्य प्रदेश के पांढुरना में, जाम नदी के ठीक बीचों-बीच गड़े एक निशान को लेकर यह पथराव शुरू होता है... जहां एक तरफ पांढुरना के बाशिंदे होते हैं, और दूसरी तरफ सावरगांव के लोग।",
+   "shots": [
+    {
+     "cue": "जाम",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JAM RIVER BORDER"
+    },
+    {
+     "cue": "सावरगांव",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/india_location_map_3.jpg",
+     "caption": "Central India location",
+     "sub": "Madhya Pradesh",
+     "move": "left",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/ritually_killed_indian_gorge.jpg",
+   "caption": "Historic battle terrain",
+   "sub": "Central India",
+   "move": "out",
+   "date": "PRESENT DAY",
+   "narration": "नदी की धार में सनसनाती आवाज़ के साथ अनगिनत पत्थर बरसते हैं... चारों तरफ चीखें, बहता ख़ून और ज़ख़्मी लोग, मगर मजाल है कि कोई भी पक्ष एक इंच भी पीछे हट जाए!",
+   "shots": [
+    {
+     "cue": "चारों",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/godavari_old_and_new_bridges.jpg",
+     "caption": "Rival sides on riverbank",
+     "move": "in",
+     "sub": "Gotmar Mela"
+    },
+    {
+     "cue": "पक्ष",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/pench_sunset.jpg",
+     "caption": "Satpura landscape",
+     "sub": "Madhya Pradesh",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/railway_platform_no_1_at_pan.jpg",
+   "caption": "Pandhurna Station",
+   "sub": "NH-47 corridor",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "आखिर एक शांत शहर के लोग साल में एक दिन इतने बेकाबू क्यों हो जाते हैं? इस ख़ूनी परंपरा की असली वजह क्या है... और क्या यह महज़ एक खेल है या सदियों पुरानी किसी दास्तान का असर?",
+   "shots": [
+    {
+     "cue": "शहर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PANDHURNA JUNCTION"
+    },
+    {
+     "cue": "असली",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/badal_mahal_deogarh_fort.jpg",
+     "caption": "Deogarh Fort remains",
+     "sub": "Chhindwara Plateau",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "सतपुड़ा की ज़मीन और जाम नदी",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "ELEVATION COMPARISON",
+   "sub": "Meters above sea level",
+   "items": [
+    {
+     "label": "Pandhurna",
+     "value": 474.0,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Chhindwara Avg",
+     "value": 675.0,
+     "color": "#b83227"
+    },
+    {
+     "label": "Satpura Peak",
+     "value": 1160.0,
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "GEOGRAPHY",
+   "narration": "अगर भूगोल देखें, तो पांढुरना समुद्र तल से करीब 474 मीटर की औसत ऊंचाई पर बसा है... जो नेशनल हाईवे 47 पर स्थित है और जाम नदी के तट पर बसा है।",
+   "shots": [
+    {
+     "cue": "नेशनल",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/generalized_geological_map_o.jpg",
+     "caption": "Geological map",
+     "sub": "Geological Survey of India",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Literacy Rate (2011)",
+   "items": [
+    {
+     "label": "Pandhurna City",
+     "value": "87.03%",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Madhya Pradesh Avg",
+     "value": "69.32%",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "GEOGRAPHY",
+   "narration": "2011 की जनगणना के अनुसार, पांढुरना म्युनिसिपैलिटी की आबादी करीब 193,818 थी... और यहां की साक्षरता दर 87.03 प्रतिशत है, जो मध्य प्रदेश के 69.32 प्रतिशत के औसत से कहीं बहुत आगे है!",
+   "shots": [
+    {
+     "cue": "आबादी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/railway_platform_no_1_at_pan.jpg",
+     "caption": "Pandhurna civic life",
+     "sub": "District center",
+     "move": "in"
+    },
+    {
+     "cue": "औसत",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/sai_mandir_pandhurna_panoram.jpg",
+     "caption": "Pandhurna town landscape",
+     "sub": "Madhya Pradesh",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/dummugudem_barrage_on_godava.jpg",
+   "caption": "Fair crowd at river",
+   "move": "in",
+   "sub": "Gotmar tradition",
+   "date": "GEOGRAPHY",
+   "narration": "जरा सोचिए... जहां पुरुषों की साक्षरता 91.02 प्रतिशत और महिलाओं की 82.76 प्रतिशत तक पहुंच चुकी हो।",
+   "shots": [
+    {
+     "cue": "महिलाओं",
+     "type": "info",
+     "kind": "bars",
+     "title": "Pandhurna Literacy Split",
+     "sub": "Percentage, Census 2011",
+     "items": [
+      {
+       "label": "Male",
+       "value": 91.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Female",
+       "value": 83.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "पहुंच",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/kulbehra_river_at_chhindwara.jpg",
+     "caption": "Riverbeds of the region",
+     "sub": "Rocky riverbanks",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CHHINDWARA & PANDHURNA",
+   "date": "GEOGRAPHY",
+   "narration": "पांढुरना पहले छिंदवाड़ा का हिस्सा था—जो अलग होने से पहले 10,293 वर्ग किलोमीटर के दायरे के साथ पूरे मध्य प्रदेश का सबसे बड़ा ज़िला हुआ करता था... और इसका इतिहास बेहद उथल-पुथल भरा रहा है।",
+   "shots": [
+    {
+     "cue": "वर्ग",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/kulbehra_river_at_chhindwara.jpg",
+     "caption": "Kulbehra River",
+     "sub": "Outskirts of Chhindwara",
+     "move": "out"
+    },
+    {
+     "cue": "ज़िला",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/badal_mahal_deogarh_fort.jpg",
+     "caption": "Historic stronghold",
+     "sub": "Deogarh",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "गोंड राजा और मंदिर का त्योहार",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/generalized_geological_map_o.jpg",
+   "caption": "Ancient plateau formations",
+   "sub": "Central Provinces",
+   "move": "in",
+   "date": "14TH CENTURY",
+   "narration": "ताम्रपत्रों के मुताबिक तीसरी सदी तक यहां वाकाटकों का दौर था, जिसके बाद गवली और राष्ट्रकूटों का शासन रहा... चौदहवीं सदी में जब तक गोंड शासक सत्ता में नहीं आए, तब तक के छिंदवाड़ा के पुराने इतिहास से जुड़े बेहद कम लिखित प्रमाण मिलते हैं।",
+   "shots": [
+    {
+     "cue": "वाकाटक",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "VAKATAKA & GAULI REGION",
+     "era": 400,
+     "realm": "Gupta Empire",
+     "date": "400 CE"
+    },
+    {
+     "cue": "गवली",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/the_aztec_ritual_offering_ag.jpg",
+     "caption": "Deogarh ruins",
+     "move": "in",
+     "sub": "Gauli seat of power"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/barela_adivasi_youths_going.jpg",
+   "caption": "Badal Mahal",
+   "move": "in",
+   "sub": "Deogarh Fort",
+   "date": "14TH CENTURY",
+   "narration": "देवगढ़ के पठार पर गवली हुकूमत की आखिरी गद्दी थी... तभी गोंड राजवंश की नींव रखने वाले राजा जाटबा, जिन्हें जातवा भी कहते हैं, उन्होंने सत्ता बदलने की एक खतरनाक चाल चली।",
+   "shots": [
+    {
+     "cue": "पठार",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DEOGARH KINGDOM"
+    },
+    {
+     "cue": "जाटबा",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/barela_adivasi_youths_going.jpg",
+     "caption": "Tribal heritage",
+     "sub": "Madhya Pradesh",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/the_aztec_ritual_offering_ag.jpg",
+   "caption": "Historic manuscript record",
+   "sub": "Ritual and conflict",
+   "move": "out",
+   "old": true,
+   "date": "14TH CENTURY",
+   "narration": "कहा जाता है कि एक मंदिर के त्योहार के दौरान ही जाटबा ने गवली सरदार रणसूर और घमसूर को मौत के घाट उतार दिया... और वहीं से देवगढ़ में शक्तिशाली गोंड साम्राज्य की शुरुआत हुई!",
+   "shots": [
+    {
+     "cue": "रणसूर",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/ritually_killed_indian_gorge.jpg",
+     "caption": "Historic battle grounds",
+     "sub": "Satpura hills",
+     "move": "right"
+    },
+    {
+     "cue": "वहीं",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/bhil_community_women_in_trad.jpg",
+     "caption": "Gotmar ritual battle",
+     "move": "in",
+     "fit": "contain",
+     "sub": "Pandhurna festival"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/portrait_of_a_bhil_community.jpg",
+   "caption": "Deogarh Fort",
+   "move": "in",
+   "fit": "contain",
+   "sub": "Gond capital",
+   "date": "14TH CENTURY",
+   "narration": "देवगढ़ आगे चलकर चार बड़े गोंड राज्यों में सबसे ताकतवर बना, जो बाद में मुगलों के बरार सूबे का एक सरकार भी रहा... मगर इस इलाके की जंग यहीं खत्म नहीं हुई थी।",
+   "shots": [
+    {
+     "cue": "मुगलों",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/pench_sunset.jpg",
+     "caption": "Wild Satpura landscape",
+     "sub": "Pench region",
+     "move": "out"
+    },
+    {
+     "cue": "इलाके",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "DEOGARH SARKAR"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "मुग़ल, मराठा और अंग्रेज़ों की तोपें",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BAKHT BULAND TERRITORY",
+   "date": "1700 - 1853",
+   "narration": "औरंगजेब के दौर में राजा बख्त बुलंद ने इस्लाम कबूल किया और काफी स्वायत्तता हासिल की... फिर मुगलों की ढलती ताकत देख उन्होंने वर्धा नदी के दोनों किनारों पर जोरदार हमले बोल दिए।",
+   "shots": [
+    {
+     "cue": "इस्लाम",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/traditional_silver_waist_bel.jpg",
+     "caption": "Seat of Bakht Buland",
+     "move": "in",
+     "sub": "Deogarh"
+    },
+    {
+     "cue": "वर्धा",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/godavari_old_and_new_bridges.jpg",
+     "caption": "Satpura river systems",
+     "move": "out",
+     "sub": "Chhindwara division"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/india_location_map_3.jpg",
+   "caption": "River crossings of Deccan",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Central Indian borderlands",
+   "date": "1700 - 1853",
+   "narration": "मगर चांद सुल्तान की मौत के बाद गद्दी के झगड़े में नागपुर के भोंसले मराठों ने दखल दिया... और आखिरकार पूरे देवगढ़ राज्य को अपने मराठा साम्राज्य में शामिल कर लिया।",
+   "shots": [
+    {
+     "cue": "मराठों",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "BHONSLE TERRITORY"
+    },
+    {
+     "cue": "राज्य",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/dummugudem_barrage_on_godava.jpg",
+     "caption": "Deccan waterworks",
+     "sub": "Historical boundary",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "BRITISH EXPANSION 1803",
+   "era": 1800,
+   "realm": "Qing Empire",
+   "date": "1700 - 1853",
+   "narration": "फिर तारीख आई 17 सितंबर 1803... ब्रिटिश ईस्ट इंडिया कंपनी ने रघुजी द्वितीय भोंसले को शिकस्त दे दी, और यहीं से इस पूरे भूभाग पर ब्रिटिश हुकूमत का शिकंजा कसना शुरू हुआ।",
+   "shots": [
+    {
+     "cue": "सितंबर",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/bhil_community_women_in_trad.jpg",
+     "caption": "Gorge battlefield",
+     "move": "out",
+     "fit": "contain",
+     "sub": "1803 operations"
+    },
+    {
+     "cue": "शिकस्त",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/portrait_of_a_bhil_community.jpg",
+     "caption": "Annexed fortifications",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Deogarh"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/traditional_silver_waist_bel.jpg",
+   "caption": "Central Provinces borders",
+   "move": "out",
+   "sub": "British administration",
+   "date": "1700 - 1853",
+   "narration": "1853 में 'डॉक्ट्रिन ऑफ लैप्स' के तहत नागपुर को पूरी तरह हड़प लिया गया... रियासतें तो नक्शे से मिट गईं, लेकिन इस मिट्टी में बसी पुरानी आक्रामकता और रिवाज़ों की ज़िद कभी नहीं मिट सकी।",
+   "shots": [
+    {
+     "cue": "नागपुर",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/godavari_old_and_new_bridges.jpg",
+     "caption": "Pandhurna railway",
+     "move": "left",
+     "sub": "Nagpur line"
+    },
+    {
+     "cue": "मिट्टी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/india_location_map_3.jpg",
+     "caption": "Villagers gathering",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Gotmar tradition"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "गोटमार का असली सच",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/dummugudem_barrage_on_godava.jpg",
+   "caption": "River waters of Satpura",
+   "move": "left",
+   "sub": "Five major rivers",
+   "date": "LEGACY",
+   "narration": "इस क्षेत्र में कन्हान, पेंच, कुलबहरा, शक्कर और दूधी जैसी नदियां बहती हैं... मगर पांढुरना के दिल से गुजरने वाली जाम नदी ही वह सरहद है, जो पांढुरना और सावरगांव को दो फाड़ करती है।",
+   "shots": [
+    {
+     "cue": "कन्हान",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "RIVERS OF CHHINDWARA"
+    },
+    {
+     "cue": "सावरगांव",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/kulbehra_river_at_chhindwara.jpg",
+     "caption": "Opposite riverbanks",
+     "move": "left",
+     "sub": "Jam River divide"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/pench_sunset.jpg",
+   "caption": "River center target",
+   "move": "left",
+   "sub": "Gotmar flag post",
+   "date": "LEGACY",
+   "narration": "गोटमार के दिन इसी जाम नदी के बीचों-बीच एक पेड़ का तना गाड़कर उस पर लाल झंडी लगाई जाती है... और दोनों गांवों की होड़ बस इतनी होती है कि उस झंडे को काटकर कौन अपने पाले में लाता है।",
+   "shots": [
+    {
+     "cue": "झंडी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/badal_mahal_deogarh_fort.jpg",
+     "caption": "Local festival customs",
+     "move": "left",
+     "sub": "Tribal culture"
+    },
+    {
+     "cue": "पाले",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/bloody_gotmar_fair_going_on.jpg",
+     "caption": "Traditional adornments",
+     "move": "left",
+     "sub": "Local community"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/railway_platform_no_1_at_pan.jpg",
+   "caption": "Stone barrage across water",
+   "move": "left",
+   "sub": "Gotmar action",
+   "date": "LEGACY",
+   "narration": "जैसे ही कोई नदी की धारा में उस झंडे को छूने बढ़ता है, पत्थरों की सनसनाती बौछार टूट पड़ती है... स्थानीय बोली में 'गोट' यानी पत्थर का टुकड़ा, और 'मार' का मतलब सीधा प्रहार!",
+   "shots": [
+    {
+     "cue": "बौछार",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/sai_mandir_pandhurna_panoram.jpg",
+     "caption": "Stony river basin",
+     "move": "left",
+     "sub": "Jam River terrain"
+    },
+    {
+     "cue": "प्रहार",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/generalized_geological_map_o.jpg",
+     "caption": "Regional population",
+     "move": "left",
+     "sub": "Madhya Pradesh"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/the_aztec_ritual_offering_ag.jpg",
+   "caption": "Pandhurna today",
+   "move": "left",
+   "sub": "District headquarters",
+   "date": "LEGACY",
+   "narration": "सैकड़ों लोग घायल होते हैं, प्रशासन हर साल पाबंदियों की पूरी कोशिश करता है, मगर यह परंपरा कभी नहीं रुकती... क्या ऐसी हिंसक प्रथाएं सिर्फ आस्था के नाम पर जायज़ हैं? लेकिन रुकिए, बात यहीं खत्म नहीं होती!",
+   "shots": [
+    {
+     "cue": "प्रशासन",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PANDHURNA DISTRICT"
+    },
+    {
+     "cue": "हिंसक",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/ritually_killed_indian_gorge.jpg",
+     "caption": "People of the Satpura belt",
+     "move": "left",
+     "sub": "Cultural roots"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "बॉर्डर का बंटवारा और पहचान",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "CENTRAL PROVINCES 1956",
+   "era": 1945,
+   "realm": "India",
+   "date": "1956 AND BEYOND",
+   "narration": "देश को आज़ादी मिलने के फ़ौरन बाद, छिंदवाड़ा ज़िले का मुख्य प्रशासनिक केंद्र नागपुर को बनाया गया था... लेकिन 1 नवंबर 1956 को जब भाषा के आधार पर नागपुर महाराष्ट्र में शामिल हुआ, तो यह इलाका हमेशा दो राज्यों और संस्कृतियों के मुहाने पर खड़ा रहा।",
+   "shots": [
+    {
+     "cue": "भाषा",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/barela_adivasi_youths_going.jpg",
+     "caption": "Historic southern routes",
+     "move": "left",
+     "sub": "Deccan corridor"
+    },
+    {
+     "cue": "महाराष्ट्र",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MAHARASHTRA MP BORDER"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Language Breakdown",
+   "sub": "Chhindwara residual district, Census 201",
+   "items": [
+    {
+     "label": "Hindi",
+     "value": 92.97,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Gondi",
+     "value": 2.47,
+     "color": "#b83227"
+    },
+    {
+     "label": "Korku",
+     "value": 1.88,
+     "color": "#2b8a57"
+    },
+    {
+     "label": "Marathi",
+     "value": 1.73,
+     "color": "#2457a6"
+    }
+   ],
+   "date": "1956 AND BEYOND",
+   "narration": "साल 2011 की जनगणना के मुताबिक, इस शेष ज़िले के 92.97% लोग हिंदी और करीब 1.73% लोग मराठी को अपनी मातृभाषा के तौर पर बोलते थे। और इसके अलावा गोंडी तथा कोरकू जैसी प्राचीन जनजातीय भाषाएं भी यहां की पहाड़ियों में आज भी सांस ले रही हैं।",
+   "shots": [
+    {
+     "cue": "district",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PANDHURNA BORDERLANDS"
+    },
+    {
+     "cue": "गोंडी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/bhil_community_women_in_trad.jpg",
+     "caption": "Satpura indigenous crafts",
+     "move": "left",
+     "fit": "contain",
+     "sub": "Central India heritage"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/portrait_of_a_bhil_community.jpg",
+   "caption": "Historical tribal records",
+   "move": "left",
+   "fit": "contain",
+   "sub": "Central Indian migrations",
+   "date": "1956 AND BEYOND",
+   "narration": "राजा बख्त बुलंद ने मालवा से पंवार राजपूतों को लाकर यहां बसाया था, जिनकी भोयरी-पवारी बोली आज भी गूंजती है... वहीं पातालकोट में भारिया जनजाति की भारियाती भाषा बोली जाती है। इतनी भाषाई विविधता के बावजूद, जाम नदी का किनारा सबको एक कर देता है।",
+   "shots": [
+    {
+     "cue": "मालवा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "MALWA TO SATPURA MIGRATION"
+    },
+    {
+     "cue": "जनजाति",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/traditional_silver_waist_bel.jpg",
+     "caption": "River geography",
+     "move": "left",
+     "sub": "Southern Satpura belt"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Temperature Extremes (°C)",
+   "items": [
+    {
+     "label": "Summer High",
+     "value": "42°C",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Winter Low",
+     "value": "4°C",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "1956 AND BEYOND",
+   "narration": "इस इलाके का मौसम भी बड़ा दिलचस्प है—गर्मियों में तापमान 42 डिग्री सेल्सियस तक चढ़ जाता है, जबकि सर्दियों में पारा गिरकर 4 से 6 डिग्री रह जाता है... Average annual rainfall is 1,183 mm in Chhindwara.",
+   "shots": [
+    {
+     "cue": "तापमान",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SATPURA CLIMATE ZONE"
+    },
+    {
+     "cue": "average",
+     "type": "info",
+     "kind": "bars",
+     "title": "Annual Rainfall (mm)",
+     "sub": "Chhindwara and Pandhurna Region",
+     "items": [
+      {
+       "label": "Average Annual",
+       "value": 1183.0,
+       "color": "#d4a843"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Pandhurna Worker Split",
+   "sub": "Percentage, Census Record",
+   "items": [
+    {
+     "label": "Main Work",
+     "value": 86.87,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Marginal Work",
+     "value": 13.13,
+     "color": "#b83227"
+    }
+   ],
+   "date": "1956 AND BEYOND",
+   "narration": "पांढुरना नगर पालिका के 30 वार्डों में कुल 10,243 घर हैं, और 18,265 कामगारों में से लगभग 87 प्रतिशत लोग मुख्य कामों से जुड़े हैं... यानी यह कोई पिछड़ा वीराना नहीं, बल्कि एक बेहद जागरूक, पढ़ा-लिखा और व्यस्त बाज़ार है।",
+   "shots": [
+    {
+     "cue": "लगभग",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PANDHURNA MUNICIPAL WARDS"
+    },
+    {
+     "cue": "पिछड़ा",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/godavari_old_and_new_bridges.jpg",
+     "caption": "Regional working community",
+     "move": "right",
+     "sub": "Madhya Pradesh"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/india_location_map_3.jpg",
+   "caption": "Traditions of Satpura belt",
+   "move": "right",
+   "fit": "contain",
+   "sub": "Festivals and rituals",
+   "date": "1956 AND BEYOND",
+   "narration": "लेकिन जैसे ही इस मेले की तारीख आती है, इस आधुनिक शहर की नब्ज़ अचानक बदल जाती है... सरकारी साक्षरता दर, आधुनिक विकास सब पीछे छूट जाते हैं, और लोग सीधे जाम नदी के पत्थरों की तरफ खिंचे चले आते हैं। आख़िर यह सदियों पुरानी ज़िद क्या साबित करना चाहती है?",
+   "shots": [
+    {
+     "cue": "आधुनिक",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PANDHURNA HIGHWAY CORRIDOR"
+    },
+    {
+     "cue": "पत्थरों",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/dummugudem_barrage_on_godava.jpg",
+     "caption": "Ancient river crossing",
+     "move": "right",
+     "sub": "Jam River divide"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "परंपरा की ज़िद और फैसला",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "info",
+   "kind": "bars",
+   "title": "Social Demographics (%)",
+   "sub": "Pandhurna Municipality",
+   "items": [
+    {
+     "label": "Scheduled Caste",
+     "value": 8.66,
+     "color": "#d4a843"
+    },
+    {
+     "label": "Scheduled Tribe",
+     "value": 6.02,
+     "color": "#b83227"
+    }
+   ],
+   "date": "THE VERDICT",
+   "narration": "पांढुरना में अनुसूचित जाति 8.66 प्रतिशत और अनुसूचित जनजाति करीब 6 प्रतिशत है... लेकिन इस मेले के दिन जाति, वर्ग और पेशे की हर दीवार टूट जाती है। कोई बड़ा हो या छोटा, पढ़ा-लिखा हो या अनपढ़—जाम नदी के किनारे सब एक ही कतार में खड़े दिखाई देते हैं।",
+   "shots": [
+    {
+     "cue": "जाति",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PANDHURNA DISTRICT MP"
+    },
+    {
+     "cue": "कतार",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/kulbehra_river_at_chhindwara.jpg",
+     "caption": "People of central India",
+     "move": "right",
+     "sub": "Shared community bond"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "SAWARGAON & PANDHURNA",
+   "date": "THE VERDICT",
+   "narration": "नदी के दोनों किनारों पर खड़े लोग कोई जानी दुश्मन नहीं होते—पांढुरना और सावरगांव में रोज़ाना रिश्ते-नाते, व्यापार और शादियां होती हैं... लेकिन उस दिन दोपहर से शाम तक वे एक-दूसरे पर यूं पत्थर बरसाते हैं, मानो सदियों पुराना कोई हिसाब चुका रहे हों।",
+   "shots": [
+    {
+     "cue": "व्यापार",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/pench_sunset.jpg",
+     "caption": "Dividing waters",
+     "move": "right",
+     "sub": "Jam River banks"
+    },
+    {
+     "cue": "पत्थर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "JAM RIVER FAIR SITE"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1769/badal_mahal_deogarh_fort.jpg",
+   "caption": "Sacred community relics",
+   "move": "right",
+   "sub": "Chandi Mata tradition",
+   "date": "THE VERDICT",
+   "narration": "शाम होते ही जैसे ही नदी के बीच से वह लाल झंडा काट लिया जाता है, यह जंग एक पल में खत्म हो जाती है... पत्थरबाज़ी तुरंत रुकती है, दोनों तरफ के लोग एक-दूसरे को गले लगाते हैं, ज़ख्मों पर मरहम लगाते हैं और एक साथ मिलकर पूजा करने चल पड़ते हैं।",
+   "shots": [
+    {
+     "cue": "झंडा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHANDI MANDIR PRECINCT"
+    },
+    {
+     "cue": "एकदूसरे",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/bloody_gotmar_fair_going_on.jpg",
+     "caption": "Ancient ritual heritage",
+     "move": "right",
+     "sub": "Devotional offerings"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Ritual Dynamics",
+   "items": [
+    {
+     "label": "Daytime",
+     "value": "Stone Battle",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Sunset",
+     "value": "Joint Worship",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "THE VERDICT",
+   "narration": "जानकार मानते हैं कि यह मेला दरअसल सदियों पुरानी क्षेत्रीय प्रतिद्वंद्विता और शौर्य को ज़िंदा रखने का एक प्रतीकात्मक तरीका है... यह महज़ हिंसा नहीं, बल्कि अपनी पहचान और ज़िद को बचाए रखने की एक ऐसी बेकाबू रस्म बन चुकी है जिसे कोई कानून नहीं दबा सका।",
+   "shots": [
+    {
+     "cue": "प्रतिद्वंद्विता",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SATPURA TRIBAL BELT"
+    },
+    {
+     "cue": "रस्म",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1769/railway_platform_no_1_at_pan.jpg",
+     "caption": "Traditional heritage",
+     "move": "right",
+     "sub": "Central Indian customs"
+    }
+   ]
+  },
+  {
+   "type": "info",
+   "kind": "compare",
+   "title": "Town Status",
+   "items": [
+    {
+     "label": "National Highway",
+     "value": "NH-47",
+     "sub": "approx.",
+     "color": "#b83227"
+    },
+    {
+     "label": "Avg Elevation",
+     "value": "474 m",
+     "sub": "approx.",
+     "color": "#2b8a57"
+    }
+   ],
+   "date": "THE VERDICT",
+   "narration": "भारत के मध्य प्रदेश में मौजूद पांढुरना एक नगर और नगरपालिका होने के साथ-साथ, पांढुरना ज़िले का मुख्य प्रशासनिक मुख्यालय भी है। फिर भी, हर साल जाम नदी के तट पर होने वाला यह खूनी मंज़र आज भी पूरी दुनिया को हैरत में डाल देता है।",
+   "shots": [
+    {
+     "cue": "madhya",
+     "type": "info",
+     "kind": "bars",
+     "title": "Literacy Benchmark",
+     "sub": "Census 2011 Data",
+     "items": [
+      {
+       "label": "Pandhurna",
+       "value": 87.03,
+       "color": "#d4a843"
+      },
+      {
+       "label": "MP State",
+       "value": 69.32,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "वाला",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PANDHURNA ON NH-47"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "EXPLORE INDIA WITH POLO",
+   "date": "THE VERDICT",
+   "narration": "तो असली सवाल यह है: क्या जानलेवा प्रथाओं को विरासत के नाम पर जारी रखना चाहिए, या वक्त के साथ इन पर पूरी रोक लगनी चाहिए? अपनी राय हमें कमेंट्स में ज़रूर बताइए... मैं हूँ मीरा, Polo Hindi को सब्सक्राइब करना बिल्कुल मत भूलिए!",
+   "shots": [
+    {
+     "cue": "चाहिए",
+     "type": "info",
+     "kind": "bars",
+     "title": "Tradition vs Safety",
+     "sub": "Public debate ratio",
+     "items": [
+      {
+       "label": "Preserve Ritual",
+       "value": 50.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Total Ban",
+       "value": 50.0,
+       "color": "#b83227"
+      }
+     ]
+    },
+    {
+     "cue": "कमेंट्स",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI COMMUNITY"
+    }
+   ]
+  }
+ ]
+}
