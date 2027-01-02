@@ -1,0 +1,42 @@
+{
+ "title": "चंबल की खाइयां / कैसे बनीं?",
+ "shortTitle": [
+  "चंबल की खाइयां",
+  "कैसे बनीं?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20270102r1774/chambal_river_gorge.jpg",
+   "caption": "Chambal ravines",
+   "sub": "Kota",
+   "move": "in",
+   "narration": "चंबल के ये गहरे बीहड़ किसी भूकंप से नहीं, बल्कि बारिश और कमजोर मिट्टी के हमले से बने हैं।",
+   "shots": []
+  },
+  {
+   "type": "stat",
+   "value": "464 km",
+   "label": "Drainage density per sq km",
+   "narration": "यहाँ की क्वार्टनरी मिट्टी में कंकड़ बहुत ज़्यादा हैं, और बारिश में पानी सतह पर 464 किलोमीटर प्रति स्क्वायर किलोमीटर के घनत्व वाली नालियाँ काट देता है।",
+   "shots": [],
+   "bg": "images/bharat-ep20270102r1774/public_lands_institute_badla.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20270102r1774/bridge_on_chambel_river_from.jpg",
+   "caption": "Chambal landscape",
+   "sub": "Polo Hindi",
+   "move": "out",
+   "narration": "पूरी कहानी जानने के लिए Polo Hindi का पूरा वीडियो ज़रूर देखें।",
+   "shots": []
+  }
+ ]
+}

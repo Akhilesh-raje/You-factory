@@ -1,0 +1,50 @@
+{
+ "title": "गंगा से भी पुरानी / चंबल नदी?",
+ "shortTitle": [
+  "गंगा से भी पुरानी",
+  "चंबल नदी?"
+ ],
+ "localVoice": "chatterbox:hi",
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "scenes": [
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20270102r1774/chambal_river_near_dhaulpur.jpg",
+   "caption": "Ancient Chambal",
+   "sub": "Dhaulpur",
+   "move": "in",
+   "narration": "भूविज्ञान के अनुसार चंबल नदी गंगा और यमुना से भी पुरानी मानी जाती है।",
+   "shots": []
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#b83227",
+   "guide": false,
+   "margin": 0.25,
+   "caption": "ANTERIOR DRAINAGE",
+   "narration": "यह एक एंटीरियर-ड्रेनेज नदी है, जो विंध्य पर्वतमाला को काटकर 1,024 किलोमीटर बहती है।",
+   "shots": [],
+   "bg": "images/bharat-ep20270102r1774/public_lands_institute_badla.jpg"
+  },
+  {
+   "type": "photo",
+   "src": "images/bharat-ep20270102r1774/chambal_river_gorge.jpg",
+   "caption": "Chambal river",
+   "sub": "Polo Hindi",
+   "move": "out",
+   "narration": "इस नदी के अनोखे इतिहास को समझिए Polo Hindi के फुल एपिसोड में।",
+   "shots": []
+  }
+ ]
+}

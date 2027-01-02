@@ -1,0 +1,800 @@
+{
+ "title": "Chambal Ki Zameen Mein Ye KHOOFNAK Khaiyan Kaise Bani?",
+ "localVoice": "chatterbox:hi",
+ "localSpeed": 1.0,
+ "captions": true,
+ "guide": false,
+ "localVoiceFallback": "hf_alpha",
+ "languageCode": "hi-IN",
+ "sarvamBudgetChars": 30000,
+ "scenes": [
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/chambal_river_gorge.jpg",
+   "caption": "Chambal gorge",
+   "sub": "Kota, Rajasthan",
+   "move": "in",
+   "date": "GEOLOGICAL ORIGINS",
+   "narration": "सेंट्रल इंडिया के इस इलाके को अगर आप आसमान से देखें... तो ऐसा लगता है जैसे किसी ने ज़मीन को हज़ारों गहरी खाइयों में चीरकर रख दिया हो। मैं हूँ मीरा, और आप देख रहे हैं Polo Hindi। पहली नज़र में यह किसी भयानक भूकंप का असर लगता है, लेकिन असलियत इससे भी ज़्यादा हैरान करने वाली है... क्योंकि इसे ज़मीन की हलचल ने नहीं, बल्कि बहते पानी ने तराशा है।",
+   "shots": [
+    {
+     "cue": "आसमान",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHAMBAL BASIN"
+    },
+    {
+     "cue": "भूकंप",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/badlands_at_the_blue_gate_ut.jpg",
+     "caption": "Eroded badlands",
+     "sub": "Erosion features",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/bridge_on_chambel_river_from.jpg",
+   "caption": "Chambal River Bridge",
+   "sub": "Rajasthan / MP Border",
+   "move": "right",
+   "date": "GEOLOGICAL ORIGINS",
+   "narration": "हम बात कर रहे हैं चंबल घाटी की, जो मध्य प्रदेश, राजस्थान और उत्तर प्रदेश की सीमाओं पर फैली है। यहाँ दूर-दूर तक कोई समतल खेत नहीं, सिर्फ बीहड़ों का एक अंतहीन चक्रव्यूह दिखता है। पर सबसे बड़ा सवाल यह है... कि जहाँ भारत की बाकी नदियाँ उपजाऊ मैदान बनाती हैं, वहाँ चंबल के किनारे ही यह भूल-भुलैया जैसी खाइयाँ क्यों बनीं?",
+   "shots": [
+    {
+     "cue": "दूरदूर",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRI-STATE BORDER"
+    },
+    {
+     "cue": "जहाँ",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/chambal_river_near_dhaulpur.jpg",
+     "caption": "Chambal at Dhaulpur",
+     "sub": "Rajasthan",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/badlands00503_jpg.jpg",
+   "caption": "Badlands topography",
+   "sub": "Sedimentary erosion",
+   "move": "out",
+   "date": "GEOLOGICAL ORIGINS",
+   "narration": "जियोलॉजिस्ट इस अनोखी ज़मीन को कहते हैं—बैडलैंड्स टोपोग्राफी। यानी वो सूखा इलाका जहाँ पानी ने नर्म चट्टानों और मिट्टी को बेरहमी से काटकर खाइयाँ बना दी हों, जहाँ न खेती हो सकती है न चलना आसान है। लेकिन चंबल में ऐसा क्या हुआ जो गंगा या यमुना के बाकी मैदानों में कभी नहीं दिखा? इस पहेली की शुरुआत एक बेहद पुरानी कहानी से होती है...",
+   "shots": [
+    {
+     "cue": "काटकर",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/calanchi1.jpg",
+     "caption": "Calanchi badlands",
+     "sub": "Eroded landscape",
+     "move": "right"
+    },
+    {
+     "cue": "पहेली",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/chambal_river_near_kota_raja.jpg",
+     "caption": "Chambal riverbed",
+     "sub": "Kota, Rajasthan",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "CHARMANVATI KA SHRAP",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#2457a6",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANCIENT CHARMANVATI",
+   "date": "VEDIC ERA",
+   "narration": "वैदिक काल और महाभारत में इस नदी को 'चर्मण्वती' कहा गया है। प्राचीन ग्रंथों के मुताबिक, राजा रंतिदेव के बड़े-बड़े यज्ञों में हज़ारों जानवरों की आहुति दी जाती थी। उनकी रसोई और खालों के ढेरों से जो तरल बहा, उससे यह नदी फूटी—और इसे नाम मिला चर्मण्वती, यानी वो नदी जिसके किनारों पर चमड़ा सुखाया जाता था।",
+   "shots": [
+    {
+     "cue": "महाभारत",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/0121521_sasbahu_sahasrabahu.jpg",
+     "caption": "Historic architecture",
+     "sub": "Central India",
+     "move": "out"
+    },
+    {
+     "cue": "रसोई",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/gwalior_fort_gwalior_madhya.jpg",
+     "caption": "Gwalior plateau",
+     "sub": "Madhya Pradesh",
+     "move": "right",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/chambal_river_near_dhaulpur.jpg",
+   "caption": "Pristine Chambal waters",
+   "sub": "Dhaulpur, Rajasthan",
+   "move": "in",
+   "date": "VEDIC ERA",
+   "narration": "कहा जाता है कि द्वापर युग में यह इलाका शकुनि के राज्य का हिस्सा था और यहीं वो कुख्यात चौपड़ का खेल खेला गया था। मान्यता है कि द्रौपदी के चीरहरण के बाद, उन्होंने चर्मण्वती नदी को शाप दे दिया था... कि जो कोई भी इसका पानी पिएगा, उसका कभी कल्याण नहीं होगा।",
+   "shots": [
+    {
+     "cue": "शकुनि",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "KURU KINGDOM BORDER"
+    },
+    {
+     "cue": "शाप",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/chambal_river_gorge.jpg",
+     "caption": "Deep gorge",
+     "sub": "Central India",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/big_mama_national_chambal_sa.jpg",
+   "caption": "Untouched river habitat",
+   "sub": "National Chambal Sanctuary",
+   "move": "right",
+   "date": "VEDIC ERA",
+   "narration": "दिलचस्प बात यह है कि इसी शाप की लोककथा ने चंबल को बचा लिया—न इसके किनारे बड़े शहर बसे, न भारी फैक्ट्रियों का कचरा आया, और यह देश की सबसे साफ नदियों में शुमार रही। मगर सवाल अपनी जगह है: अगर शाप महज़ एक कथा है, तो ज़मीन के इस खौफनाक कटाव की असली वजह क्या है? जवाब छिपा है चंबल की हैरान करने वाली उम्र में...",
+   "shots": [
+    {
+     "cue": "कचरा",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "PRISTINE BASIN"
+    },
+    {
+     "cue": "ज़मीन",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/bridge_on_chambel_river_from.jpg",
+     "caption": "Chambal river crossing",
+     "sub": "NH 3",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "GANGA SE BHI PURANI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "map",
+   "focus": [
+    "India"
+   ],
+   "highlight": [
+    "India"
+   ],
+   "color": "#d4a843",
+   "guide": false,
+   "margin": 0.25,
+   "label": "ANTERIOR DRAINAGE",
+   "date": "GEOLOGICAL EVOLUTION",
+   "narration": "जियोलॉजी बताती है कि चंबल एक 'एंटीरियर-ड्रेनेज' नदी है... यानी यह गंगा और यमुना से भी कहीं ज़्यादा पुरानी नदी है! जब मध्य भारत की विंध्य की चट्टानें बनी थीं और हिमालय का वजूद भी नया था, चंबल उस मेसोज़ोइक सतह पर अपना रास्ता पहले ही बना चुकी थी।",
+   "shots": [
+    {
+     "cue": "ज़्यादा",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/chambal_river_near_kota_raja.jpg",
+     "caption": "Ancient riverbed",
+     "sub": "Kota",
+     "move": "right"
+    },
+    {
+     "cue": "हिमालय",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/india_relief_location_map.jpg",
+     "caption": "Relief map",
+     "sub": "Indian subcontinent",
+     "move": "in",
+     "fit": "contain"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/gandhi_sagar_mandsaur1_jpg.jpg",
+   "caption": "Gandhi Sagar",
+   "sub": "Mandsaur, MP",
+   "move": "left",
+   "date": "GEOLOGICAL EVOLUTION",
+   "narration": "यह नदी मध्य प्रदेश के इंदौर ज़िले में, मांडव के पास विंध्य की जानापाव पहाड़ियों में मौजूद भड़कला झरने से 843 मीटर की ऊँचाई से निकलती है। यहाँ से यमुना में मिलने तक, यह 1,024 किलोमीटर का लंबा सफर तय करती है और करीब 144,591 स्क्वायर किलोमीटर का विशाल ड्रेनेज बेसिन समेटती है।",
+   "shots": [
+    {
+     "cue": "जानापाव",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#a66d2e",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SOURCE AT JANAPAV"
+    },
+    {
+     "cue": "ड्रेनेज",
+     "type": "info",
+     "kind": "compare",
+     "title": "Elevation Fall",
+     "items": [
+      {
+       "label": "Source Elevation",
+       "value": "843 m",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Yamuna Confluence",
+       "value": "123 m",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/panor_mica_de_las_m_dulas.jpg",
+   "caption": "Vindhyan sandstone gorge",
+   "move": "in",
+   "sub": "Rocky course",
+   "date": "GEOLOGICAL EVOLUTION",
+   "narration": "सोचिए, अपने उद्गम के शुरुआती 26 किलोमीटर में ही यह नदी 305 मीटर की सीधी ढलान नीचे उतर जाती है! आगे चलकर यह विंध्य के सैंडस्टोन, चूना पत्थर और शेल को चीरकर गहरी तंग घाटियाँ यानी गॉर्ज बनाती है। लेकिन असली भूगर्भीय खेल तब शुरू होता है, जब यह नदी पथरीले पहाड़ों से निकलकर कछारी मैदानों में आती है...",
+   "shots": [
+    {
+     "cue": "सैंडस्टोन",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/toadstool_geologic_park.jpg",
+     "caption": "Sedimentary rock layers",
+     "sub": "Geologic strata",
+     "move": "left"
+    },
+    {
+     "cue": "शुरू",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/hellshalfacre_jpg.jpg",
+     "caption": "Chambal alluvial plain",
+     "move": "in",
+     "sub": "Dhaulpur"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MITTI AUR BARISH KA HAMLA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/cheltenham_badlands_panorama.jpg",
+   "caption": "Exposed clay layers",
+   "sub": "Badlands erosion",
+   "move": "right",
+   "date": "QUATERNARY ERA",
+   "narration": "भूविज्ञानी हेरॉन की स्टडीज़ बताती हैं कि यहाँ विंध्य और अरावली के बीच प्लाइस्टोसीन काल का पुराना एल्युवियम यानी कांप मिट्टी जमा है। इस मिट्टी में 'कंकड़' यानी कैल्साइट की गांठें बहुत घनी हैं। यह कछारी परत बाहर से तो सूखी और सख्त दिखती है, लेकिन पानी पड़ते ही बेहद भुरभुरी होकर बिखरने लगती है।",
+   "shots": [
+    {
+     "cue": "कांप",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/tyrrell_museum_badlands_from.jpg",
+     "caption": "Sedimentary alluvium",
+     "sub": "Badlands trail",
+     "move": "in"
+    },
+    {
+     "cue": "बाहर",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/hellshalfacre_jpg.jpg",
+     "caption": "Deep ravines",
+     "sub": "Gully erosion",
+     "move": "left"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/bardenas_reales_10.jpg",
+   "caption": "Arid badlands terrain",
+   "sub": "Semi-arid soil",
+   "move": "out",
+   "date": "QUATERNARY ERA",
+   "narration": "यह पूरा इलाका सेमी-एरिड ज़ोन में आता है, जहाँ साल भर में सिर्फ 600 से 700 मिलीमीटर बारिश दर्ज होती है। महीनों तक कड़ी धूप में ज़मीन सूखकर अकड़ जाती है। फिर मॉनसून में अचानक कुछ ही घंटों में तेज़ मूसलाधार बारिश गिरती है—और सूखी, अभेद्य चिकनी मिट्टी में पानी रिसने के बजाय तेज़ी से सतह पर बहने लगता है।",
+   "shots": [
+    {
+     "cue": "सेमी-एरिड",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "SEMI-ARID TRACT"
+    },
+    {
+     "cue": "मूसलाधार",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/badlands_at_the_blue_gate_ut.jpg",
+     "caption": "Torrential run-off channels",
+     "sub": "Fluvial dissection",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/public_lands_institute_badla.jpg",
+   "caption": "Ravine formation",
+   "sub": "Badlands NP",
+   "move": "left",
+   "date": "QUATERNARY ERA",
+   "narration": "जब यह तूफानी पानी सतह पर तेज़ी से ढलान की ओर भागता है, तो भुरभुरी मिट्टी को काटते हुए पहले छोटी नालियाँ और फिर गहरी 'गलीज' और 'रैवीन्स' बना डालता है। बारिश की तेज़ बूँदें ऊपर की परत को उखाड़ती हैं और पानी की धार चौड़े नालों को जोड़ती चली जाती है—भूविज्ञान में इसे ही तीव्र 'गली इरोजन' कहते हैं।",
+   "shots": [
+    {
+     "cue": "छोटी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/hoodoos_in_bryce_canyon_nati.jpg",
+     "caption": "Steep interfluves",
+     "sub": "Deep erosion",
+     "move": "out"
+    },
+    {
+     "cue": "इरोजन",
+     "type": "info",
+     "kind": "bars",
+     "title": "Drainage Density Range",
+     "sub": "km per sq km",
+     "items": [
+      {
+       "label": "Min Badlands",
+       "value": 48.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Max Badlands",
+       "value": 464.0,
+       "color": "#b83227"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/panor_mica_de_las_m_dulas.jpg",
+   "caption": "Las Médulas badlands",
+   "sub": "León, Spain",
+   "move": "in",
+   "date": "QUATERNARY ERA",
+   "narration": "बैडलैंड्स टोपोग्राफी की पहचान होती है उसकी बेहिसाब 'ड्रेनेज डेंसिटी', जो 48 से लेकर 464 किलोमीटर प्रति स्क्वायर किलोमीटर तक जा सकती है! यानी हर एक वर्ग किलोमीटर ज़मीन में सैकड़ों किलोमीटर लंबे बरसाती नाले और खाइयाँ कटी होती हैं, जो तीखे टीलों और बीहड़ों का एक गहरा चक्रव्यूह खड़ा कर देती हैं।",
+   "shots": [
+    {
+     "cue": "सकती",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/linze_zhangye_gansu_china_pa.jpg",
+     "caption": "Zhangye badlands",
+     "sub": "Gansu, China",
+     "move": "left"
+    },
+    {
+     "cue": "तीखे",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/cheltenham_badlands_panorama.jpg",
+     "caption": "Cheltenham Badlands",
+     "sub": "Ontario, Canada",
+     "move": "out"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "BAAGHIYON KA BIHAD AUR ZINDA NADI",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/calanchi1.jpg",
+   "caption": "Maze of ravines",
+   "sub": "Natural fortress",
+   "move": "right",
+   "date": "PRESENT DAY",
+   "narration": "मिट्टी की इन खड़ी दीवारों और संकरी खाइयों में रास्ता खोजना नामुमकिन था, इसीलिए इतिहास में चंबल के ये बीहड़ बागियों और डकैतों का सबसे मुफीद ठिकाना बन गए। न यहाँ गाड़ियों के आने का कोई सीधा रास्ता था, और न ही बाहर से आए लोग इस प्राकृतिक भूल-भुलैया को समझ पाते थे।",
+   "shots": [
+    {
+     "cue": "भूल-भुलैया",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/gharial_and_turtle_at_the_cr.jpg",
+     "caption": "Chambal rugged terrain",
+     "move": "in",
+     "sub": "Highway bridge"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/vigd_sarvallavegur_iceland_p.jpg",
+   "caption": "Gharial and turtle",
+   "move": "in",
+   "sub": "River wildlife",
+   "date": "PRESENT DAY",
+   "narration": "मगर इंसानी खौफ से परे, इस बीहड़ ने कुदरत को एक अनोखा वरदान दिया। 1978 में मध्य प्रदेश, राजस्थान और उत्तर प्रदेश की सीमा पर 5,400 स्क्वायर किलोमीटर की 'नेशनल चंबल सेंचुरी' बनाई गई—जो आज गंभीर रूप से संकटग्रस्त घड़ियाल, रेड-क्राउन्ड रूफ टर्टल और गंगा डॉल्फिन का सबसे महफ़ूज़ बसेरा है।",
+   "shots": [
+    {
+     "cue": "सेंचुरी",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#b83227",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHAMBAL SANCTUARY"
+    },
+    {
+     "cue": "रेड-क्राउन्ड",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/red_crowned_roofed_turtle.jpg",
+     "caption": "Endangered turtle",
+     "sub": "National Chambal Sanctuary",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/gandhi_sagar_mandsaur1_jpg.jpg",
+   "caption": "Gandhi Sagar Dam",
+   "sub": "Madhya Pradesh",
+   "move": "left",
+   "date": "PRESENT DAY",
+   "narration": "गांधी सागर, राणा प्रताप सागर, जवाहर सागर और कोटा बैराज जैसे बांधों के बनने के बावजूद, चंबल का निचला हिस्सा अपने रेतीले तटों और बीहड़ों के साथ बचा रहा। जिस बीहड़ ने खेती और बड़े शहरों को यहाँ बसने से रोक दिया, उसी ने इन दुर्लभ जलीय जीवों को इंसानी दखल से पूरी तरह बचा लिया।",
+   "shots": [
+    {
+     "cue": "राणा",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/toadstool_geologic_park.jpg",
+     "caption": "Downstream Chambal",
+     "move": "out",
+     "sub": "Kota, Rajasthan"
+    },
+    {
+     "cue": "खेती",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/big_mama_national_chambal_sa.jpg",
+     "caption": "Gharial basking",
+     "sub": "Chambal River",
+     "move": "right"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/gharial_and_turtle_at_the_cr.jpg",
+   "caption": "Polo Hindi Chambal exploration",
+   "move": "out",
+   "sub": "The Grand Ravines",
+   "date": "PRESENT DAY",
+   "narration": "तो अगली बार जब आप चंबल का नाम सुनें, तो सिर्फ बागियों की कहानियाँ मत याद रखिएगा—याद रखिएगा लाखों साल पुरानी वो क्वार्टनरी मिट्टी जिसने यह अनोखा भूगोल गढ़ा। मैं हूँ मीरा, और Polo Hindi पर इस कहानी का सबसे बड़ा मोड़ अब आने वाला है... क्योंकि ज़मीन की यह चीर-फाड़ सिर्फ ऊपरी सतह तक सीमित नहीं थी, बल्कि इसके पाताल में भी एक खेल चल रहा था।",
+   "shots": [
+    {
+     "cue": "क्वार्टनरी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/india_relief_location_map.jpg",
+     "caption": "Chambal river banks",
+     "move": "out",
+     "fit": "contain",
+     "sub": "Central India"
+    },
+    {
+     "cue": "क्योंकि",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/badlands00503_jpg.jpg",
+     "caption": "Chambal landscape",
+     "move": "out",
+     "sub": "Polo Hindi"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "MITTI KE BHEETAR KA JAAL",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/public_lands_institute_badla.jpg",
+   "caption": "Subsurface piping erosion",
+   "sub": "Badlands NP",
+   "move": "right",
+   "date": "GEOMORPHOLOGY",
+   "narration": "जियोलॉजी में इस प्रक्रिया को 'पाइपिंग' कहा जाता है। जब मानसूनी बारिश का पानी ऊपरी दरारों से रिसकर भीतर उतरता है, तो वो ज़मीन के नीचे खोखली नालियाँ, पाइप और गुफाएं तराश देता है। फिर अचानक ऊपर की छत ढह जाती है, और बिना किसी चेतावनी के ज़मीन पर एक नई गहरी खाई जन्म ले लेती है।",
+   "shots": [
+    {
+     "cue": "उतरता",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/linze_zhangye_gansu_china_pa.jpg",
+     "caption": "Erosion fissures",
+     "move": "out",
+     "sub": "Geological strata"
+    },
+    {
+     "cue": "जाती",
+     "type": "info",
+     "kind": "compare",
+     "title": "Subsurface Erosion",
+     "items": [
+      {
+       "label": "Surface Runoff",
+       "value": "Gullies & Ravines",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Subsurface Piping",
+       "value": "Pipes & Caverns",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/tyrrell_museum_badlands_from.jpg",
+   "caption": "Thin regolith layers",
+   "sub": "Eroded soil profile",
+   "move": "out",
+   "date": "GEOMORPHOLOGY",
+   "narration": "बैडलैंड्स की एक बड़ी खासियत है उनकी बेहद पतली रेगॉलिथ यानी मिट्टी की ऊपरी परत, जो यहाँ महज़ 1 से 5 सेंटीमीटर मोटी है। इसके नीचे 10 से 40 सेंटीमीटर की शेल चिप्स वाली भुरभुरी परत है। इतनी उथली ज़मीन में बड़े दरख्तों की जड़ें टिक ही नहीं पातीं, इसलिए यहाँ सिर्फ बबूल और कंटीले थॉर्न फॉरेस्ट ही पनप पाते हैं।",
+   "shots": [
+    {
+     "cue": "रेगॉलिथ",
+     "type": "info",
+     "kind": "bars",
+     "title": "Regolith Layer Depth",
+     "sub": "Centimetres",
+     "items": [
+      {
+       "label": "Top Crust",
+       "value": 5.0,
+       "color": "#d4a843"
+      },
+      {
+       "label": "Sublayer",
+       "value": 10.0,
+       "color": "#b83227"
+      },
+      {
+       "label": "Shard Layer",
+       "value": 40.0,
+       "color": "#2b8a57"
+      }
+     ]
+    },
+    {
+     "cue": "इतनी",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/bardenas_reales_10.jpg",
+     "caption": "Sparse arid vegetation",
+     "sub": "Semi-arid scrub",
+     "move": "in"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/hoodoos_in_bryce_canyon_nati.jpg",
+   "caption": "Unprotected soil erosion",
+   "sub": "Steep slopes",
+   "move": "left",
+   "date": "GEOMORPHOLOGY",
+   "narration": "और जब ज़मीन पर घने जंगलों की सुरक्षा ढाल नहीं होती, तो मॉनसून की भारी बूँदें हथौड़े की तरह सीधे नर्म तलछट पर गिरती हैं। मिट्टी को थामने के लिए कोई गहरी जड़ें नहीं होतीं। नतीजा यह होता है कि हर बारिश में ढलानों की मिट्टी उखड़कर बह जाती है... पर क्या यह बीहड़ सिर्फ विनाश की दास्तान है, या इसमें ज़िंदगी की कोई उम्मीद भी है?",
+   "shots": [
+    {
+     "cue": "हथौड़े",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/vigd_sarvallavegur_iceland_p.jpg",
+     "caption": "Deep ravines",
+     "move": "out",
+     "sub": "Erosional landscape"
+    },
+    {
+     "cue": "बारिश",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#7a4ea3",
+     "guide": false,
+     "margin": 0.25,
+     "label": "CHAMBAL VALLEY"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "text": "PRAKRITI KA ANTIM KILA",
+   "narration": "",
+   "hold": 2
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/red_crowned_roofed_turtle.jpg",
+   "caption": "Gharial conservation",
+   "move": "out",
+   "sub": "Protected reptiles",
+   "date": "CONSERVATION & ORIGI",
+   "narration": "यह बीहड़ सिर्फ सूखी खाइयों का मंज़र नहीं, बल्कि दुर्लभ वन्यजीवों का नाज़ुक बसेरा है। मुरैना से संचालित इस अभयारण्य के रेतीले किनारों और खाइयों में भारत में पाई जाने वाली कछुओं की 26 दुर्लभ प्रजातियों में से 8 प्रजातियाँ पलती हैं। साथ ही मगरमच्छ, स्मूथ-कोटेड ऊदबिलाव, लकड़बग्घे और भारतीय भेड़िये जैसे शिकारी भी यहाँ सुरक्षित पनाह पाते हैं।",
+   "shots": [
+    {
+     "cue": "रेतीले",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/0121521_sasbahu_sahasrabahu.jpg",
+     "caption": "Endangered river turtle",
+     "move": "out",
+     "sub": "National Chambal Sanctuary"
+    },
+    {
+     "cue": "पलती",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "TRI-STATE SANCTUARY"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/gwalior_fort_gwalior_madhya.jpg",
+   "caption": "Natural badlands origins",
+   "move": "out",
+   "fit": "contain",
+   "sub": "Geological forces",
+   "date": "CONSERVATION & ORIGI",
+   "narration": "तो चंबल के इस भूगोल का असली वैज्ञानिक सच क्या है? क्यों यहाँ उपजाऊ मैदान के बदले यह बीहड़ बना? जवाब है तीन चीज़ों का अनोखा मेल: विंध्य और प्राचीन एल्युवियम की भुरभुरी तलछट, मॉनसून की अचानक होने वाली मूसलाधार बारिश, और ऊपर मिट्टी यानी रेगॉलिथ की पतली परत। किसी पौराणिक शाप ने नहीं, बल्कि कुदरत के इन भूगर्भीय नियमों ने इस भूल-भुलैया को तराशा है।",
+   "shots": [
+    {
+     "cue": "चीज़ों",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/toadstool_geologic_park.jpg",
+     "caption": "Carved landforms",
+     "move": "left",
+     "sub": "Erosional forces"
+    },
+    {
+     "cue": "नियमों",
+     "type": "info",
+     "kind": "compare",
+     "title": "Badland Drivers",
+     "items": [
+      {
+       "label": "Weak Surface",
+       "value": "Shale & Impermeable Clay",
+       "sub": "approx.",
+       "color": "#b83227"
+      },
+      {
+       "label": "Water Force",
+       "value": "Intense Rain & High Runoff",
+       "sub": "approx.",
+       "color": "#2b8a57"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "src": "images/bharat-ep20270102r1774/panor_mica_de_las_m_dulas.jpg",
+   "caption": "Chambal basin geography",
+   "move": "left",
+   "sub": "Central India",
+   "date": "CONSERVATION & ORIGI",
+   "narration": "कुदरत की इस बनावट ने यहाँ इंसानी खेती को भले ही रोक दिया, पर घड़ियाल और डॉल्फिन जैसे दुर्लभ जीवों को एक महफ़ूज़ पनाहगाह दे दी। क्या आपको लगता है कि ऐसे प्राकृतिक बीहड़ों को वन्यजीवों के लिए अछूता छोड़ देना चाहिए? अपने विचार कमेंट्स में ज़रूर साझा करें। मैं मिलूँगी आपसे अगली अनोखी दास्तान के साथ—Subscribe to Polo Hindi for a new story every day!",
+   "shots": [
+    {
+     "cue": "महफ़ूज़",
+     "type": "image",
+     "src": "images/bharat-ep20270102r1774/hellshalfacre_jpg.jpg",
+     "caption": "Vindhyan plateau edge",
+     "move": "left",
+     "sub": "Madhya Pradesh"
+    },
+    {
+     "cue": "कमेंट्स",
+     "type": "map",
+     "focus": [
+      "India"
+     ],
+     "highlight": [
+      "India"
+     ],
+     "color": "#2b8a57",
+     "guide": false,
+     "margin": 0.25,
+     "label": "POLO HINDI EXPLORATION"
+    }
+   ]
+  }
+ ]
+}
